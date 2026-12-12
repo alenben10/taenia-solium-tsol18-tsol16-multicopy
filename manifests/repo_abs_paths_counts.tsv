@@ -1,0 +1,7 @@
+# occurrences of /home/berg|/media/berg by module x kind (files in parentheses); my own new files (pattern definitions, machine example, env lock copies, the git-ignored config/paths.local.yml) excluded; source: repo_abs_paths_inventory.tsv (regenerated 2026-12-12 09:20 after the group-2 rewrite, owner != mine)
+module	owner	conda activation	documentation example	log or recorded provenance (keep)	tool binary	total_occurrences	total_files
+00_env	module, read by other teams (00/01/02/05)	0	0	1 (1)	0	1	1
+03_search	driver-protected (03/04/07)	0	1 (1)	0	2 (1)	3	2
+06_expression	other team	0	0	1 (1)	0	1	1
+07_run	driver-protected (03/04/07)	3 (3)	2 (1)	0	1 (1)	6	4
+12_reads	other team	0	0	1 (1)	0	1	1

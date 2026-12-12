@@ -1,0 +1,7 @@
+check	observed	reproduced
+EmuJ_000328500 among the top 1 % of genes in all three oncosphere libraries (published 4,060-11,241 RPKM)	99.91;99.91;99.89	yes
+EmuJ_000328500 oncosphere-enriched (published: Nonc/Aonc >> 4Wmet/Cmet)	oncosphere_enriched	yes
+EmuJ_000710400 among the top 1 % of genes in all three oncosphere libraries (published 4,060-11,241 RPKM)	99.83;99.89;99.84	yes
+EmuJ_000710400 oncosphere-enriched (published: Nonc/Aonc >> 4Wmet/Cmet)	oncosphere_enriched	yes
+EmuJ_000368620 induced on activation (published RPKM 17/40 non-activated vs 6,843 activated)	log2((Aonc+1)/(Nonc+1)) = 7.8656	yes
+EmuJ_000368610 silent (published 0 RPKM in all 5 libraries)	max TPM = 0.0	yes

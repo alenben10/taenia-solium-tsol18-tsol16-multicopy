@@ -1,0 +1,50 @@
+{
+ "params": {
+  "evalue": 1e-10,
+  "min_pident": 30.0,
+  "min_alnlen": 50,
+  "min_bits": null,
+  "member_evalue": 0.001,
+  "member_min_pident": 0.0,
+  "strict_members": false,
+  "max_intron": 10000,
+  "max_genomic_overlap": 30,
+  "max_target_overlap_aa": 15,
+  "max_target_overlap_frac": 0.3,
+  "min_exon_overlap_frac": 0.2,
+  "split_min_tile_tcov": 0.5,
+  "split_score_margin": 1.0,
+  "top_k": 10,
+  "fs_max_gap_nt": 60,
+  "fs_codon_tol_nt": 15,
+  "edge_nt": 2000,
+  "edge_missing_frac": 0.1,
+  "lc_window": 12,
+  "lc_entropy": 2.2,
+  "lc_top3_window": 20,
+  "lc_top3_frac": 0.75,
+  "lc_flag_frac": 0.4,
+  "repeat_min_loci": 10,
+  "repeat_max_tcov": 0.2,
+  "mito_regex": "mitochondri|\\bmtDNA\\b|\\bchrM\\b|\\bMT\\b"
+ },
+ "hits": [
+  "/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl/summary_fwd_f002/runs/hits_g0.25.tsv.gz"
+ ],
+ "metadata": [
+  "/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/library/library_metadata.tsv.gz",
+  "/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/library/self_set_metadata.tsv"
+ ],
+ "genome": "/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl/genome/forward.fna",
+ "meta_cols": {
+  "id": "accession",
+  "family": "primary_family",
+  "taxon": "taxon_group",
+  "organism": "organism_name|organism",
+  "description": "protein_name|description",
+  "self": "is_self",
+  "taxid": "taxid"
+ },
+ "self_taxid": "6204",
+ "self_organism_regex": "^Taenia solium\\b"
+}

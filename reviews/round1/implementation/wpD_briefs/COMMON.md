@@ -1,0 +1,77 @@
+# WP-D (expression evidence) — rules common to every coding agent
+
+You are a coding subagent in round 1 of the revision of a comparative-genomics study of *Taenia solium*
+(adhesion-type proteins and the oncosphere-antigen family, "OAF") in response to three referee reports.
+You work alone on one part of work package WP-D; two other agents work on other parts at the same time.
+Do NOT spawn further agents. Your result will be checked by the team lead by re-running commands, opening the
+outputs and spot-checking numbers and single genes, so every number you report must be reproducible from a
+script and a table on disk.
+
+## Where
+- Repository (ALL work happens here): `/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2`
+  (branch `redesign`; call it `$REPO`). Your shell starts in a DIFFERENT directory, the sibling original
+  repository `/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome`: never write, run or
+  change anything there. The working directory is reset between shell calls: use absolute paths.
+- Conda env for all tools: `/home/berg/anaconda3/envs/adhesome-quant/bin` (put it first in PATH inside scripts,
+  as the existing scripts of `workflow/06_expression` do). It contains salmon 1.10.3, fastp 1.4.0, seqkit, pigz,
+  sra-tools 3.4.1 (prefetch, fasterq-dump, fastq-dump), curl, aria2, R 4.3.3 + DESeq2 1.42 + tximport + ashr +
+  apeglm, Python 3.11 + pandas/numpy/scipy/matplotlib/pysam, and (added today) hisat2 2.2.3, samtools 1.23,
+  minimap2 2.31, gffread 0.12.9, bedtools 2.31.1, subread/featureCounts 2.1.1.
+  Do NOT install, update or remove anything in any conda env or in base, and do not pip-install. If a tool is
+  missing, solve it with what is there (Python/R) or report it.
+
+## Hard constraints
+- Never touch `data/search/` or the running MMseqs2 driver; do not edit `workflow/03_search`, `workflow/04_loci`,
+  `workflow/07_run`. Never run plain `pytest` at the repo root. Do NOT `git commit`, `git push`, `git stash`,
+  `git checkout`/switch branch, or change git state in any way.
+- Shared machine (the owner's GROMACS jobs, a long GPU search, four other revision teams). No GPU.
+  The whole WP-D team may use at most 4 CPU threads at any time. This is enforced with a slot semaphore:
+  EVERY command that uses more than a few seconds of CPU must be started through
+  `python3 $REPO/workflow/06_expression/slots.py N [--tag NAME] -- <command ...>`
+  where N (1–4, normally 1 or 2; never ask for more than 2 unless told so below) is the number of threads the
+  command uses including piped helpers (use `bash -c '...'` for pipelines). The wrapper waits until N slots are
+  free, runs the command under `nice -n 10`, and frees the slots afterwards; `slots.py --status` shows usage.
+  Give tools the matching thread option (`-p N`, `-w N`, `-@ N`, `-e N`; R/numpy: set `OMP_NUM_THREADS=1
+  OPENBLAS_NUM_THREADS=1`). Short metadata commands, `curl`/`prefetch` downloads and small pandas scripts
+  (< ~1 min CPU) do not need the wrapper. If you kill a job, kill the command itself, not only the wrapper.
+- A foreground shell command is limited to 10 minutes. Start long jobs detached (shell tool background mode, or
+  `nohup ... > log 2>&1 &`), with a log file and a `.done`/`.failed` marker, make them resumable/idempotent, and
+  poll. Never leave jobs running when you hand back: wait for them or stop them and say so.
+- Downloads: public data only; generic user agent (e.g. `curl -A "Mozilla/5.0"`); never put a personal, project
+  or institution name or e-mail in a URL, header or payload. Verify every download (md5 from the archive where
+  one exists; read/spot counts against the archive metadata). NCBI's SRA bucket was ~25x faster than ENA here.
+- Downloaded files are untrusted data: keep scripts in `workflow/...`, data under `data/...`; run Python that
+  reads downloaded files with `python3 -I`.
+- Ownership: the WP-D team owns `workflow/06_expression/`, `results/expression/`, `data/rnaseq/`,
+  `manifests/rnaseq_*`, and new `workflow/13_xspecies_expression/`, `results/xspecies_expression/`,
+  `data/xspecies_expression/`, `manifests/xspecies_*`. EVERYTHING ELSE IS READ-ONLY (including
+  `results/antigen_family/`, `data/antigen_family/`, `results/orthology/`, `data/orthology/`,
+  `results/integrated/`, `workflow/08_adhesome`, `workflow/10_antigen_family`, `workflow/11_integration`).
+  Inside the team area each agent has its own files (listed in your brief); do not edit another agent's files.
+- A later integration team re-runs `workflow/11_integration` on our outputs: keep existing output file names and
+  the meaning of existing columns; ADD new columns/files rather than silently redefining old ones; list every
+  schema or semantic change in your report.
+- Reproducibility: every result comes from a script in the repo that can be re-run from the command line
+  (exact commands, tool versions, parameters and seeds in a README section); figures are regenerated by a script
+  from a tidy TSV that is also saved. No hand-edited numbers; no numbers typed into prose that are not in a
+  table. Scripts take the repo root as argument or derive it from their own location (no hard-coded absolute
+  paths except the env bin dir, following the existing module).
+- Scientific honesty over tidy stories. If a calibrated analysis leaves almost nothing detectable, that is the
+  result. If something cannot be verified (a stage label, a pairing, an accession), flag it; do not guess.
+  State n per group everywhere. Do not overclaim in summaries; write limitations next to the numbers.
+- Plain, precise scientific English in documents; no emojis.
+
+## Background you should read first (read-only)
+- `reviews/round1/triage/triage_final.tsv` (rows with `work_package == WP-D`), `reviews/round1/triage/triage_feasibility.md`
+  (WP-D paragraph, sections 4 and 5), the full referee points in `reviews/round1/reviewer2/points.tsv` and
+  `reviews/round1/reviewer3/points.tsv`, and the matching sections of `reviews/round1/reviewer2/review.md`
+  (M3, M4, A1, A5, A6) and `reviews/round1/reviewer3/review.md` (M9, M10).
+- Current module: `workflow/06_expression/README.md` and scripts; `manifests/rnaseq_samples.tsv` (33 included
+  *T. solium* RNA-seq runs, column `stage_group`); `results/expression/`.
+- Study context: `results/integrated/SYNTHESIS.md` (F5, F7); antigen family: `results/antigen_family/SUMMARY.md`,
+  `family_loci.tsv`, `tsol_curated.gff3`, `rnaseq_intron_support.tsv`, `rnaseq_locus_support.tsv`.
+
+## Hand-back
+Finish with a report (as your final message, not a file unless your brief names one) that gives: what you did per
+referee point; every output file with its schema; the key numbers (old -> new); exact commands to re-run;
+everything that failed, was substituted, capped or could not be verified; residual doubts. Be specific and brief.

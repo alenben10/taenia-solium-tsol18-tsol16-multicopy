@@ -1,0 +1,331 @@
+family_id	species_tag	clade	pfam_only_n	pipeline_permissive_n	pipeline_strict_n	pipeline_permissive_with_pfam_ga_evidence_n	pfam_only_minus_permissive	pfam_only_minus_strict	pfam_only_over_permissive	pfam_only_over_strict	pfam_accessions_used
+protocadherin	tsol_wbps	Taeniidae	11	11	11	11	0	0	1	1	PF08266 OR PF08374
+cadherin	tsol_wbps	Taeniidae	46	53	53	46	-7	-7	0.868	0.868	PF00028 OR PF01049
+integrin	tsol_wbps	Taeniidae	5	5	5	5	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	tsol_wbps	Taeniidae	3	3	1	3	0	2	1	3	PF01825 OR PF16489
+icam	tsol_wbps	Taeniidae	0	0	0	0	0	0			PF03921
+claudin	tsol_wbps	Taeniidae	2	2	2	2	0	0	1	1	PF00822 OR PF13903
+laminin	tsol_wbps	Taeniidae	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	tsol_wbps	Taeniidae	0	0	0	0	0	0			PF00039
+aggrecan_link	tsol_wbps	Taeniidae	0	0	0	0	0	0			PF00193
+galectin	tsol_wbps	Taeniidae	1	2	2	1	-1	-1	0.5	0.5	PF00337
+lectin_ctype	tsol_wbps	Taeniidae	3	4	4	3	-1	-1	0.75	0.75	PF00059
+prok_invasin_intimin	tsol_wbps	Taeniidae	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	tsol_wbps	Taeniidae	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	tsol_wbps	Taeniidae	11	12	11	11	-1	0	0.917	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	tsol_wbps	Taeniidae	5	5	5	5	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	tsol_wbps	Taeniidae	8	15	2	8	-7	6	0.533	4	PF00090
+cub	tsol_wbps	Taeniidae	5	6	0	5	-1	5	0.833		PF00431
+ldla	tsol_wbps	Taeniidae	12	19	1	12	-7	11	0.632	12	PF00057
+vwa	tsol_wbps	Taeniidae	2	5	0	2	-3	2	0.4		PF00092
+igsf	tsol_wbps	Taeniidae	65	87	22	65	-22	43	0.747	2.955	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	tsol_wbps	Taeniidae	64	95	27	64	-31	37	0.674	2.37	PF00041
+egf	tsol_wbps	Taeniidae	34	50	5	34	-16	29	0.68	6.8	PF00008 OR PF07645 OR PF00053
+protocadherin	tsol_gb	Taeniidae (GenBank annot.)	11	11	11	11	0	0	1	1	PF08266 OR PF08374
+cadherin	tsol_gb	Taeniidae (GenBank annot.)	46	53	53	46	-7	-7	0.868	0.868	PF00028 OR PF01049
+integrin	tsol_gb	Taeniidae (GenBank annot.)	5	5	5	5	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	tsol_gb	Taeniidae (GenBank annot.)	3	3	1	3	0	2	1	3	PF01825 OR PF16489
+icam	tsol_gb	Taeniidae (GenBank annot.)	0	0	0	0	0	0			PF03921
+claudin	tsol_gb	Taeniidae (GenBank annot.)	2	2	2	2	0	0	1	1	PF00822 OR PF13903
+laminin	tsol_gb	Taeniidae (GenBank annot.)	4	4	4	4	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	tsol_gb	Taeniidae (GenBank annot.)	0	0	0	0	0	0			PF00039
+aggrecan_link	tsol_gb	Taeniidae (GenBank annot.)	0	0	0	0	0	0			PF00193
+galectin	tsol_gb	Taeniidae (GenBank annot.)	1	2	2	1	-1	-1	0.5	0.5	PF00337
+lectin_ctype	tsol_gb	Taeniidae (GenBank annot.)	3	4	4	3	-1	-1	0.75	0.75	PF00059
+prok_invasin_intimin	tsol_gb	Taeniidae (GenBank annot.)	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	tsol_gb	Taeniidae (GenBank annot.)	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	tsol_gb	Taeniidae (GenBank annot.)	11	12	11	11	-1	0	0.917	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	tsol_gb	Taeniidae (GenBank annot.)	5	5	5	5	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	tsol_gb	Taeniidae (GenBank annot.)	6	13	2	6	-7	4	0.462	3	PF00090
+cub	tsol_gb	Taeniidae (GenBank annot.)	5	6	0	5	-1	5	0.833		PF00431
+ldla	tsol_gb	Taeniidae (GenBank annot.)	10	17	0	10	-7	10	0.588		PF00057
+vwa	tsol_gb	Taeniidae (GenBank annot.)	2	4	0	2	-2	2	0.5		PF00092
+igsf	tsol_gb	Taeniidae (GenBank annot.)	63	86	21	63	-23	42	0.733	3	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	tsol_gb	Taeniidae (GenBank annot.)	64	94	25	64	-30	39	0.681	2.56	PF00041
+egf	tsol_gb	Taeniidae (GenBank annot.)	33	48	4	33	-15	29	0.688	8.25	PF00008 OR PF07645 OR PF00053
+protocadherin	tsag	Taeniidae	10	10	10	10	0	0	1	1	PF08266 OR PF08374
+cadherin	tsag	Taeniidae	38	40	40	38	-2	-2	0.95	0.95	PF00028 OR PF01049
+integrin	tsag	Taeniidae	5	5	5	5	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	tsag	Taeniidae	10	10	1	10	0	9	1	10	PF01825 OR PF16489
+icam	tsag	Taeniidae	0	0	0	0	0	0			PF03921
+claudin	tsag	Taeniidae	4	4	4	4	0	0	1	1	PF00822 OR PF13903
+laminin	tsag	Taeniidae	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	tsag	Taeniidae	0	0	0	0	0	0			PF00039
+aggrecan_link	tsag	Taeniidae	0	0	0	0	0	0			PF00193
+galectin	tsag	Taeniidae	1	2	2	1	-1	-1	0.5	0.5	PF00337
+lectin_ctype	tsag	Taeniidae	4	5	5	4	-1	-1	0.8	0.8	PF00059
+prok_invasin_intimin	tsag	Taeniidae	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	tsag	Taeniidae	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	tsag	Taeniidae	10	11	10	10	-1	0	0.909	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	tsag	Taeniidae	4	4	4	4	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	tsag	Taeniidae	6	13	1	6	-7	5	0.462	6	PF00090
+cub	tsag	Taeniidae	6	6	1	6	0	5	1	6	PF00431
+ldla	tsag	Taeniidae	5	13	2	5	-8	3	0.385	2.5	PF00057
+vwa	tsag	Taeniidae	2	8	0	2	-6	2	0.25		PF00092
+igsf	tsag	Taeniidae	48	68	36	48	-20	12	0.706	1.333	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	tsag	Taeniidae	96	174	68	96	-78	28	0.552	1.412	PF00041
+egf	tsag	Taeniidae	27	45	10	27	-18	17	0.6	2.7	PF00008 OR PF07645 OR PF00053
+protocadherin	tasi	Taeniidae	11	11	11	11	0	0	1	1	PF08266 OR PF08374
+cadherin	tasi	Taeniidae	43	45	45	43	-2	-2	0.956	0.956	PF00028 OR PF01049
+integrin	tasi	Taeniidae	5	6	6	5	-1	-1	0.833	0.833	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	tasi	Taeniidae	10	10	1	10	0	9	1	10	PF01825 OR PF16489
+icam	tasi	Taeniidae	0	0	0	0	0	0			PF03921
+claudin	tasi	Taeniidae	2	2	2	2	0	0	1	1	PF00822 OR PF13903
+laminin	tasi	Taeniidae	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	tasi	Taeniidae	0	0	0	0	0	0			PF00039
+aggrecan_link	tasi	Taeniidae	0	0	0	0	0	0			PF00193
+galectin	tasi	Taeniidae	1	2	2	1	-1	-1	0.5	0.5	PF00337
+lectin_ctype	tasi	Taeniidae	4	4	4	4	0	0	1	1	PF00059
+prok_invasin_intimin	tasi	Taeniidae	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	tasi	Taeniidae	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	tasi	Taeniidae	10	11	10	10	-1	0	0.909	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	tasi	Taeniidae	4	4	4	4	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	tasi	Taeniidae	5	11	1	5	-6	4	0.455	5	PF00090
+cub	tasi	Taeniidae	7	7	1	7	0	6	1	7	PF00431
+ldla	tasi	Taeniidae	6	22	2	6	-16	4	0.273	3	PF00057
+vwa	tasi	Taeniidae	2	8	0	2	-6	2	0.25		PF00092
+igsf	tasi	Taeniidae	49	69	40	49	-20	9	0.71	1.225	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	tasi	Taeniidae	83	159	72	83	-76	11	0.522	1.153	PF00041
+egf	tasi	Taeniidae	27	45	10	27	-18	17	0.6	2.7	PF00008 OR PF07645 OR PF00053
+protocadherin	tmul	Taeniidae	10	10	10	10	0	0	1	1	PF08266 OR PF08374
+cadherin	tmul	Taeniidae	37	39	39	37	-2	-2	0.949	0.949	PF00028 OR PF01049
+integrin	tmul	Taeniidae	5	5	5	5	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	tmul	Taeniidae	20	20	1	20	0	19	1	20	PF01825 OR PF16489
+icam	tmul	Taeniidae	0	0	0	0	0	0			PF03921
+claudin	tmul	Taeniidae	1	1	1	1	0	0	1	1	PF00822 OR PF13903
+laminin	tmul	Taeniidae	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	tmul	Taeniidae	0	0	0	0	0	0			PF00039
+aggrecan_link	tmul	Taeniidae	0	0	0	0	0	0			PF00193
+galectin	tmul	Taeniidae	1	2	2	1	-1	-1	0.5	0.5	PF00337
+lectin_ctype	tmul	Taeniidae	2	4	4	2	-2	-2	0.5	0.5	PF00059
+prok_invasin_intimin	tmul	Taeniidae	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	tmul	Taeniidae	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	tmul	Taeniidae	9	10	9	9	-1	0	0.9	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	tmul	Taeniidae	4	4	4	4	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	tmul	Taeniidae	6	12	3	6	-6	3	0.5	2	PF00090
+cub	tmul	Taeniidae	6	6	1	6	0	5	1	6	PF00431
+ldla	tmul	Taeniidae	5	15	1	5	-10	4	0.333	5	PF00057
+vwa	tmul	Taeniidae	2	8	0	2	-6	2	0.25		PF00092
+igsf	tmul	Taeniidae	40	54	28	40	-14	12	0.741	1.429	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	tmul	Taeniidae	115	219	78	115	-104	37	0.525	1.474	PF00041
+egf	tmul	Taeniidae	27	42	9	27	-15	18	0.643	3	PF00008 OR PF07645 OR PF00053
+protocadherin	htae	Taeniidae	11	11	11	11	0	0	1	1	PF08266 OR PF08374
+cadherin	htae	Taeniidae	46	58	57	46	-12	-11	0.793	0.807	PF00028 OR PF01049
+integrin	htae	Taeniidae	8	9	9	8	-1	-1	0.889	0.889	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	htae	Taeniidae	2	2	1	2	0	1	1	2	PF01825 OR PF16489
+icam	htae	Taeniidae	0	0	0	0	0	0			PF03921
+claudin	htae	Taeniidae	1	1	1	1	0	0	1	1	PF00822 OR PF13903
+laminin	htae	Taeniidae	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	htae	Taeniidae	0	0	0	0	0	0			PF00039
+aggrecan_link	htae	Taeniidae	0	0	0	0	0	0			PF00193
+galectin	htae	Taeniidae	1	2	2	1	-1	-1	0.5	0.5	PF00337
+lectin_ctype	htae	Taeniidae	2	2	2	2	0	0	1	1	PF00059
+prok_invasin_intimin	htae	Taeniidae	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	htae	Taeniidae	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	htae	Taeniidae	16	18	16	16	-2	0	0.889	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	htae	Taeniidae	3	3	3	3	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	htae	Taeniidae	5	11	1	5	-6	4	0.455	5	PF00090
+cub	htae	Taeniidae	10	10	0	10	0	10	1		PF00431
+ldla	htae	Taeniidae	8	12	1	8	-4	7	0.667	8	PF00057
+vwa	htae	Taeniidae	2	5	0	2	-3	2	0.4		PF00092
+igsf	htae	Taeniidae	57	79	20	57	-22	37	0.722	2.85	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	htae	Taeniidae	63	92	33	63	-29	30	0.685	1.909	PF00041
+egf	htae	Taeniidae	30	54	7	30	-24	23	0.556	4.286	PF00008 OR PF07645 OR PF00053
+protocadherin	emul	Taeniidae	10	10	10	10	0	0	1	1	PF08266 OR PF08374
+cadherin	emul	Taeniidae	37	39	39	37	-2	-2	0.949	0.949	PF00028 OR PF01049
+integrin	emul	Taeniidae	5	5	5	5	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	emul	Taeniidae	5	5	0	5	0	5	1		PF01825 OR PF16489
+icam	emul	Taeniidae	0	0	0	0	0	0			PF03921
+claudin	emul	Taeniidae	1	1	1	1	0	0	1	1	PF00822 OR PF13903
+laminin	emul	Taeniidae	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	emul	Taeniidae	0	0	0	0	0	0			PF00039
+aggrecan_link	emul	Taeniidae	0	0	0	0	0	0			PF00193
+galectin	emul	Taeniidae	1	1	1	1	0	0	1	1	PF00337
+lectin_ctype	emul	Taeniidae	4	5	5	4	-1	-1	0.8	0.8	PF00059
+prok_invasin_intimin	emul	Taeniidae	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	emul	Taeniidae	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	emul	Taeniidae	10	11	10	10	-1	0	0.909	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	emul	Taeniidae	5	5	5	5	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	emul	Taeniidae	5	11	2	5	-6	3	0.455	2.5	PF00090
+cub	emul	Taeniidae	5	5	1	5	0	4	1	5	PF00431
+ldla	emul	Taeniidae	7	14	3	7	-7	4	0.5	2.333	PF00057
+vwa	emul	Taeniidae	2	7	0	2	-5	2	0.286		PF00092
+igsf	emul	Taeniidae	47	66	35	47	-19	12	0.712	1.343	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	emul	Taeniidae	27	42	17	27	-15	10	0.643	1.588	PF00041
+egf	emul	Taeniidae	23	40	9	23	-17	14	0.575	2.556	PF00008 OR PF07645 OR PF00053
+protocadherin	egra	Taeniidae	12	12	12	12	0	0	1	1	PF08266 OR PF08374
+cadherin	egra	Taeniidae	39	41	41	39	-2	-2	0.951	0.951	PF00028 OR PF01049
+integrin	egra	Taeniidae	4	4	4	4	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	egra	Taeniidae	4	4	0	4	0	4	1		PF01825 OR PF16489
+icam	egra	Taeniidae	0	0	0	0	0	0			PF03921
+claudin	egra	Taeniidae	3	3	3	3	0	0	1	1	PF00822 OR PF13903
+laminin	egra	Taeniidae	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	egra	Taeniidae	0	0	0	0	0	0			PF00039
+aggrecan_link	egra	Taeniidae	0	0	0	0	0	0			PF00193
+galectin	egra	Taeniidae	1	1	1	1	0	0	1	1	PF00337
+lectin_ctype	egra	Taeniidae	4	6	6	4	-2	-2	0.667	0.667	PF00059
+prok_invasin_intimin	egra	Taeniidae	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	egra	Taeniidae	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	egra	Taeniidae	8	9	8	8	-1	0	0.889	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	egra	Taeniidae	5	5	5	5	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	egra	Taeniidae	4	10	2	4	-6	2	0.4	2	PF00090
+cub	egra	Taeniidae	4	4	1	4	0	3	1	4	PF00431
+ldla	egra	Taeniidae	7	13	3	7	-6	4	0.538	2.333	PF00057
+vwa	egra	Taeniidae	2	7	0	2	-5	2	0.286		PF00092
+igsf	egra	Taeniidae	43	61	35	43	-18	8	0.705	1.229	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	egra	Taeniidae	39	66	31	39	-27	8	0.591	1.258	PF00041
+egf	egra	Taeniidae	25	43	9	25	-18	16	0.581	2.778	PF00008 OR PF07645 OR PF00053
+protocadherin	hmic	other cestode	10	10	10	10	0	0	1	1	PF08266 OR PF08374
+cadherin	hmic	other cestode	40	42	42	40	-2	-2	0.952	0.952	PF00028 OR PF01049
+integrin	hmic	other cestode	4	4	4	4	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	hmic	other cestode	4	4	1	4	0	3	1	4	PF01825 OR PF16489
+icam	hmic	other cestode	0	0	0	0	0	0			PF03921
+claudin	hmic	other cestode	2	2	2	2	0	0	1	1	PF00822 OR PF13903
+laminin	hmic	other cestode	5	5	5	5	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	hmic	other cestode	0	0	0	0	0	0			PF00039
+aggrecan_link	hmic	other cestode	0	0	0	0	0	0			PF00193
+galectin	hmic	other cestode	1	2	2	1	-1	-1	0.5	0.5	PF00337
+lectin_ctype	hmic	other cestode	3	5	5	3	-2	-2	0.6	0.6	PF00059
+prok_invasin_intimin	hmic	other cestode	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	hmic	other cestode	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	hmic	other cestode	10	13	10	10	-3	0	0.769	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	hmic	other cestode	4	4	4	4	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	hmic	other cestode	9	14	3	9	-5	6	0.643	3	PF00090
+cub	hmic	other cestode	8	9	0	8	-1	8	0.889		PF00431
+ldla	hmic	other cestode	7	15	3	7	-8	4	0.467	2.333	PF00057
+vwa	hmic	other cestode	3	10	0	3	-7	3	0.3		PF00092
+igsf	hmic	other cestode	55	74	42	55	-19	13	0.743	1.31	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	hmic	other cestode	38	55	24	38	-17	14	0.691	1.583	PF00041
+egf	hmic	other cestode	28	52	9	28	-24	19	0.538	3.111	PF00008 OR PF07645 OR PF00053
+protocadherin	mcor	other cestode	9	9	9	9	0	0	1	1	PF08266 OR PF08374
+cadherin	mcor	other cestode	45	51	51	45	-6	-6	0.882	0.882	PF00028 OR PF01049
+integrin	mcor	other cestode	3	3	3	3	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	mcor	other cestode	4	4	2	4	0	2	1	2	PF01825 OR PF16489
+icam	mcor	other cestode	0	0	0	0	0	0			PF03921
+claudin	mcor	other cestode	6	6	6	6	0	0	1	1	PF00822 OR PF13903
+laminin	mcor	other cestode	4	4	4	4	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	mcor	other cestode	0	0	0	0	0	0			PF00039
+aggrecan_link	mcor	other cestode	0	0	0	0	0	0			PF00193
+galectin	mcor	other cestode	2	2	2	2	0	0	1	1	PF00337
+lectin_ctype	mcor	other cestode	4	7	7	4	-3	-3	0.571	0.571	PF00059
+prok_invasin_intimin	mcor	other cestode	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	mcor	other cestode	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	mcor	other cestode	10	11	10	10	-1	0	0.909	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	mcor	other cestode	6	6	6	6	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	mcor	other cestode	9	13	1	9	-4	8	0.692	9	PF00090
+cub	mcor	other cestode	5	6	1	5	-1	4	0.833	5	PF00431
+ldla	mcor	other cestode	7	15	1	7	-8	6	0.467	7	PF00057
+vwa	mcor	other cestode	2	8	0	2	-6	2	0.25		PF00092
+igsf	mcor	other cestode	68	88	30	68	-20	38	0.773	2.267	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	mcor	other cestode	61	89	26	61	-28	35	0.685	2.346	PF00041
+egf	mcor	other cestode	28	47	7	28	-19	21	0.596	4	PF00008 OR PF07645 OR PF00053
+protocadherin	sman	trematode	4	4	4	4	0	0	1	1	PF08266 OR PF08374
+cadherin	sman	trematode	41	43	43	41	-2	-2	0.953	0.953	PF00028 OR PF01049
+integrin	sman	trematode	4	4	4	4	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	sman	trematode	1	1	0	1	0	1	1		PF01825 OR PF16489
+icam	sman	trematode	0	0	0	0	0	0			PF03921
+claudin	sman	trematode	7	7	7	7	0	0	1	1	PF00822 OR PF13903
+laminin	sman	trematode	6	6	6	6	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	sman	trematode	0	0	0	0	0	0			PF00039
+aggrecan_link	sman	trematode	0	0	0	0	0	0			PF00193
+galectin	sman	trematode	2	2	2	2	0	0	1	1	PF00337
+lectin_ctype	sman	trematode	6	8	8	6	-2	-2	0.75	0.75	PF00059
+prok_invasin_intimin	sman	trematode	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	sman	trematode	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	sman	trematode	11	13	11	11	-2	0	0.846	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	sman	trematode	4	4	4	4	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	sman	trematode	12	17	4	12	-5	8	0.706	3	PF00090
+cub	sman	trematode	8	8	2	8	0	6	1	4	PF00431
+ldla	sman	trematode	4	9	4	4	-5	0	0.444	1	PF00057
+vwa	sman	trematode	4	9	0	4	-5	4	0.444		PF00092
+igsf	sman	trematode	55	77	48	55	-22	7	0.714	1.146	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	sman	trematode	28	37	19	28	-9	9	0.757	1.474	PF00041
+egf	sman	trematode	26	43	11	26	-17	15	0.605	2.364	PF00008 OR PF07645 OR PF00053
+protocadherin	smed	free-living	20	20	20	20	0	0	1	1	PF08266 OR PF08374
+cadherin	smed	free-living	89	90	89	89	-1	0	0.989	1	PF00028 OR PF01049
+integrin	smed	free-living	5	5	5	5	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	smed	free-living	5	5	5	5	0	0	1	1	PF01825 OR PF16489
+icam	smed	free-living	0	0	0	0	0	0			PF03921
+claudin	smed	free-living	14	14	14	14	0	0	1	1	PF00822 OR PF13903
+laminin	smed	free-living	11	11	11	11	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	smed	free-living	0	0	0	0	0	0			PF00039
+aggrecan_link	smed	free-living	0	0	0	0	0	0			PF00193
+galectin	smed	free-living	2	2	2	2	0	0	1	1	PF00337
+lectin_ctype	smed	free-living	34	49	45	34	-15	-11	0.694	0.756	PF00059
+prok_invasin_intimin	smed	free-living	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	smed	free-living	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	smed	free-living	17	21	17	17	-4	0	0.81	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	smed	free-living	5	5	5	5	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	smed	free-living	20	33	13	20	-13	7	0.606	1.538	PF00090
+cub	smed	free-living	12	13	2	12	-1	10	0.923	6	PF00431
+ldla	smed	free-living	21	34	10	21	-13	11	0.618	2.1	PF00057
+vwa	smed	free-living	14	30	1	14	-16	13	0.467	14	PF00092
+igsf	smed	free-living	109	142	95	109	-33	14	0.768	1.147	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	smed	free-living	40	64	26	40	-24	14	0.625	1.538	PF00041
+egf	smed	free-living	39	77	22	39	-38	17	0.506	1.773	PF00008 OR PF07645 OR PF00053
+protocadherin	mlig	free-living	17	17	17	17	0	0	1	1	PF08266 OR PF08374
+cadherin	mlig	free-living	202	210	208	202	-8	-6	0.962	0.971	PF00028 OR PF01049
+integrin	mlig	free-living	10	10	10	10	0	0	1	1	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	mlig	free-living	24	28	18	24	-4	6	0.857	1.333	PF01825 OR PF16489
+icam	mlig	free-living	0	0	0	0	0	0			PF03921
+claudin	mlig	free-living	32	32	32	32	0	0	1	1	PF00822 OR PF13903
+laminin	mlig	free-living	23	25	25	23	-2	-2	0.92	0.92	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	mlig	free-living	0	0	0	0	0	0			PF00039
+aggrecan_link	mlig	free-living	0	0	0	0	0	0			PF00193
+galectin	mlig	free-living	6	10	10	6	-4	-4	0.6	0.6	PF00337
+lectin_ctype	mlig	free-living	88	129	119	88	-41	-31	0.682	0.739	PF00059
+prok_invasin_intimin	mlig	free-living	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	mlig	free-living	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	mlig	free-living	39	50	39	39	-11	0	0.78	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	mlig	free-living	12	12	12	12	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	mlig	free-living	70	88	22	70	-18	48	0.795	3.182	PF00090
+cub	mlig	free-living	80	87	20	80	-7	60	0.92	4	PF00431
+ldla	mlig	free-living	74	89	32	74	-15	42	0.831	2.312	PF00057
+vwa	mlig	free-living	69	164	0	69	-95	69	0.421		PF00092
+igsf	mlig	free-living	190	253	146	190	-63	44	0.751	1.301	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	mlig	free-living	107	142	74	107	-35	33	0.754	1.446	PF00041
+egf	mlig	free-living	190	291	71	190	-101	119	0.653	2.676	PF00008 OR PF07645 OR PF00053
+protocadherin	hsap	host	65	65	65	65	0	0	1	1	PF08266 OR PF08374
+cadherin	hsap	host	112	115	114	112	-3	-2	0.974	0.982	PF00028 OR PF01049
+integrin	hsap	host	26	27	27	26	-1	-1	0.963	0.963	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	hsap	host	33	36	33	33	-3	0	0.917	1	PF01825 OR PF16489
+icam	hsap	host	5	5	5	5	0	0	1	1	PF03921
+claudin	hsap	host	45	46	46	45	-1	-1	0.978	0.978	PF00822 OR PF13903
+laminin	hsap	host	19	19	19	19	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	hsap	host	3	4	4	3	-1	-1	0.75	0.75	PF00039
+aggrecan_link	hsap	host	14	14	14	14	0	0	1	1	PF00193
+galectin	hsap	host	16	16	16	16	0	0	1	1	PF00337
+lectin_ctype	hsap	host	83	86	84	83	-3	-1	0.965	0.988	PF00059
+prok_invasin_intimin	hsap	host	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	hsap	host	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	hsap	host	79	85	79	79	-6	0	0.929	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	hsap	host	7	7	7	7	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	hsap	host	52	65	21	52	-13	31	0.8	2.476	PF00090
+cub	hsap	host	49	51	15	49	-2	34	0.961	3.267	PF00431
+ldla	hsap	host	43	47	9	43	-4	34	0.915	4.778	PF00057
+vwa	hsap	host	46	72	29	46	-26	17	0.639	1.586	PF00092
+igsf	hsap	host	685	736	314	685	-51	371	0.931	2.182	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	hsap	host	140	176	85	140	-36	55	0.795	1.647	PF00041
+egf	hsap	host	148	212	84	148	-64	64	0.698	1.762	PF00008 OR PF07645 OR PF00053
+protocadherin	sscr	host	28	28	28	28	0	0	1	1	PF08266 OR PF08374
+cadherin	sscr	host	83	84	83	83	-1	0	0.988	1	PF00028 OR PF01049
+integrin	sscr	host	29	30	30	29	-1	-1	0.967	0.967	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806
+adhesion_gpcr	sscr	host	34	36	35	34	-2	-1	0.944	0.971	PF01825 OR PF16489
+icam	sscr	host	6	6	6	6	0	0	1	1	PF03921
+claudin	sscr	host	45	53	53	45	-8	-8	0.849	0.849	PF00822 OR PF13903
+laminin	sscr	host	20	20	20	20	0	0	1	1	PF00055 OR PF00052 OR PF06008
+fibronectin_matrix	sscr	host	6	6	6	6	0	0	1	1	PF00039
+aggrecan_link	sscr	host	15	15	15	15	0	0	1	1	PF00193
+galectin	sscr	host	15	15	15	15	0	0	1	1	PF00337
+lectin_ctype	sscr	host	90	91	90	90	-1	0	0.989	1	PF00059
+prok_invasin_intimin	sscr	host	0	0	0	0	0	0			PF02369 OR PF07979 OR PF11924
+prok_adhesin	sscr	host	0	0	0	0	0	0			PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403
+collagen	sscr	host	77	90	77	77	-13	0	0.856	1	PF01391 OR PF01410 OR PF01413
+vinculin_talin	sscr	host	8	8	8	8	0	0	1	1	PF01044 OR PF09141 OR PF08913
+tsp1	sscr	host	50	66	17	50	-16	33	0.758	2.941	PF00090
+cub	sscr	host	62	63	15	62	-1	47	0.984	4.133	PF00431
+ldla	sscr	host	46	50	8	46	-4	38	0.92	5.75	PF00057
+vwa	sscr	host	48	72	25	48	-24	23	0.667	1.92	PF00092
+igsf	sscr	host	527	570	273	527	-43	254	0.925	1.93	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
+fn3	sscr	host	142	177	83	142	-35	59	0.802	1.711	PF00041
+egf	sscr	host	158	224	90	158	-66	68	0.705	1.756	PF00008 OR PF07645 OR PF00053

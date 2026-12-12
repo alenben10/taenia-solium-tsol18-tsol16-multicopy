@@ -1,0 +1,58 @@
+path	bytes	md5	description
+data/reads/bam_family/family_regions.bed	5023	498f986556fd0522f50c42e5f798457d	family BAM regions
+data/reads/variants/family/allruns_q0.mpileup_at_sites.vcf.gz	588306	9cadd07a7483886d82c8b1f538272cea	bcftools mpileup AD at all sites, 7 runs, MAPQ>=0
+data/reads/variants/family/allruns_q20.mpileup_at_sites.vcf.gz	555529	a3f0e2fed602f3a807bca8546c8da556	bcftools mpileup AD at all sites, 7 runs, MAPQ>=20
+data/reads/variants/family/baselines_all_runs_bedcov.tsv	254	59e5123e71a1e6ee4bfab232eb7fb587	BUSCO single-copy bedcov baselines, all 7 runs
+data/reads/variants/family/calling_regions.bed	4300	711591a28935ae317f022a3d922734d5	calling regions
+data/reads/variants/family/fragment_haplotype_windows.tsv.gz	3723658	8d2d187e2b0c49befa80e94ddbbeb13b	all fragment-combination windows
+data/reads/variants/family/illumina_q0.bcftools.vcf.gz	251186	b203dc030ee9ea0bcc7956cc26306c84	bcftools joint calls, Illumina, MAPQ>=0
+data/reads/variants/family/illumina_q0.freebayes.vcf.gz	482094	2ee4a1f8dc4bbb1e58adccf971396373	freebayes pooled-continuous, Illumina, MAPQ>=0
+data/reads/variants/family/illumina_q20.bcftools.vcf.gz	241615	320477ae878bf20d81d022882fa84f56	bcftools joint calls, Illumina, MAPQ>=20
+data/reads/variants/family/illumina_q20.freebayes.vcf.gz	442080	d7d308ad226895f80335d567ba60a380	freebayes pooled-continuous, Illumina, MAPQ>=20
+data/reads/variants/family/logs/37_headline_tables.md	41870	c11bef8b8196f12dc99d7a933a77c8c5	number tables behind the headlines
+data/reads/variants/family/model_translation_check.tsv	17280	d968618784eda5bc2d40cf341ae137af	gene models used by the annotator and translation checks
+data/reads/variants/family/published_alignments.tsv	19912	b3609f05871e3724f8d13247a4a63dd3	published sequences aligned to named-antigen contigs
+data/reads/variants/family/validation_codon_handcheck.tsv	1177	21ba94ca480e4627de8b2d69d98345ba	validation: hand-checked codons
+data/reads/variants/family/validation_counts_vs_bcftools.tsv	2699004	fa1788dcfb9da0d70073d80832c76af5	validation: own counts vs bcftools AD
+data/reads/variants/family/validation_counts_vs_samtools_mpileup.tsv	36932	239caa32b818747b8ffd1168143699ec	validation: own counts vs samtools mpileup
+data/reads/variants/family/validation_freebayes_vs_bcftools.tsv	35009	5fadbe5b66dd23e6ab3f017aa8d5988b	validation: freebayes vs bcftools
+manifests/reads_family_bams.tsv	2717	d86cf7d41e4d788325097e26f679e003	family BAM manifest (from 30)
+results/read_based/assembly_snv_read_check.tsv	100933	77ade633a395a8f705996fbcadb2f9b2	assembly-based isolate_variants_detail rows checked against reads
+results/read_based/fig_variant_map_data.tsv	20609	f4e7919628920961d7a0e4cb1cddb44a	plot-ready variant map of named antigens: locus, CDS/protein position, region, class, AF per run
+results/read_based/fragment_haplotypes.tsv	115602	d90299688b61144044b1a29bfa406f8b	locus x run: max distinct allele combinations within single fragments
+results/read_based/isolate_genotypes.tsv	326208	30f481cd6e6286d1b98273ce4af2a82c	locus x run: depth ratio/copy call, site counts by class, syn/nonsyn per class, aa changes by region, fixed Mexico-vs-Peru candidates, verdict
+results/read_based/named_antigen_site_matrix.tsv	94693	6dc0e6f335b8d17dfb6494a6be128ade	named antigens (TSOL18, TSOL16, Tso31/-like, TSO45-type): site x run AF (MAPQ0/20), depth, class
+results/read_based/psv_vs_depth.tsv	984	7b4bca22741099b920256a439ebb0d19	intermediate-AF sites per kb vs CDS depth ratio (bins, Spearman)
+results/read_based/published_variant_phasing.tsv	43451	dee0ea1cce19939db5908892816ecbaa	within-fragment combinations of each published sequence's differences (TSO45, TSOL16B, TSOL16A gene)
+results/read_based/published_variant_read_support.tsv	476905	6dc53e9be97e9548ef481f69ebe57502	every difference of a T. solium published sequence vs WBPS at named-antigen contigs with read counts per run
+results/read_based/structural_family_loci.tsv	17605	ed2e7670e8a58debd3727b657ea3820d	zero-coverage blocks / reference junction at family loci: depth, clips, split reads, spanning pairs, other assemblies, classification
+results/read_based/tandem_junction_evidence.tsv	17491	3beb966b79f0e3e627ffffe2e3f364c3	TSOL18 / TSOL16 tandem-junction search (clips, SA, outward pairs, mate partners)
+results/read_based/tsol16AB_distinguishing_positions.tsv	995	7a0123f950eab64165f04a517181b487	positions distinguishing TSOL16A (AY147841/AY147843) from TSOL16B (AY147842) with per-base read counts
+results/read_based/variants_family_headlines.md	21660	b236313b70e74d219acabf233cc8d441	number-first note for the team lead
+results/read_based/variants_family_loci.tsv	11978336	666bf6d7d3778cf767cfb23f03856d29	site x run (7 runs) allele counts MAPQ>=0/>=20, strand counts, depth context, coding consequence, published carriers, class (README_variants_family.md)
+workflow/12_reads/README_variants_family.md	20699	38e15ce3ba06d8b15d295605d83321da	methods, commands, parameters, classification rules, runtimes
+data/reads/bam_family/SRR524725.family.bam	86942877	321c46681d504debbbf4833d787d16c9	permanent family BAM (SRR524725)
+data/reads/bam_family/SRR524725.family.bam.bai	97984	da7e11636ccd3c1a9dda18d4fdde7b46	permanent family BAM (SRR524725)
+data/reads/bam_family/SRR646564.family.bam	48049793	3ca7f7643b30fd0654345aae832bf088	permanent family BAM (SRR646564)
+data/reads/bam_family/SRR646564.family.bam.bai	97936	8013271acd05ba7cda195eba658a7963	permanent family BAM (SRR646564)
+data/reads/bam_family/SRR650708.family.bam	64144288	27dce21faa010d9dd3af79c146334f8d	permanent family BAM (SRR650708)
+data/reads/bam_family/SRR650708.family.bam.bai	98064	f8ba9fde832b16ff9877aac652899a83	permanent family BAM (SRR650708)
+data/reads/bam_family/SRR522868.family.bam	17081161	0a105ee2f72d3405a6412e95ba560b96	permanent family BAM (SRR522868)
+data/reads/bam_family/SRR522868.family.bam.bai	97744	6c0979b98f12050dc28ebeb40c012dfa	permanent family BAM (SRR522868)
+data/reads/bam_family/SRR522869.family.bam	21295573	e339a267f6d972c5f1a6c948ee63cc2e	permanent family BAM (SRR522869)
+data/reads/bam_family/SRR522869.family.bam.bai	97856	b71efca6af17cb98c1baff451997be85	permanent family BAM (SRR522869)
+data/reads/bam_family/SRR644531.family.bam	5006029	3a1a90b5292972c0a726c9031bcd1d52	permanent family BAM (SRR644531)
+data/reads/bam_family/SRR644531.family.bam.bai	96608	bdba351d99474f4410433f1de2777c90	permanent family BAM (SRR644531)
+data/reads/bam_family/SRR14668031.family.bam	2855121	afdabb2d1a0840c115259280cbe86609	permanent family BAM (SRR14668031)
+data/reads/bam_family/SRR14668031.family.bam.bai	96336	1a8c2c6f74f37aa4f97690d5b7d55e3f	permanent family BAM (SRR14668031)
+workflow/12_reads/30_family_bams.py	4602	498f8a15c916ab7fd01143766e52b8db	script (agent C2)
+workflow/12_reads/31_call_family.sh	4390	ee4c9b8eacd813085c2b8d69e932e14b	script (agent C2)
+workflow/12_reads/31_regions.py	1753	5b27163b6a590a9cf7bbb86670570439	script (agent C2)
+workflow/12_reads/32_classify_sites.py	43170	77e2bf509251735a06bb05fdea4dbfbb	script (agent C2)
+workflow/12_reads/33_summaries.py	25586	27694b22c7cf450ed608232d29493809	script (agent C2)
+workflow/12_reads/34_fragment_haplotypes.py	12022	c3c728b500b8f15c055873dbd4f3547e	script (agent C2)
+workflow/12_reads/35_structural.py	22543	1a70143301323b536f87717ed607925f	script (agent C2)
+workflow/12_reads/36_validate.py	9765	3e8db9ffc712dfbfa080d03b463a5612	script (agent C2)
+workflow/12_reads/37_headline_tables.py	7730	e08a87e1617d291f33b61e63d6fedca1	script (agent C2)
+workflow/12_reads/38_manifest.sh	4827	9be37d477bb1c557b60fb573f02c5669	script (agent C2)
+workflow/12_reads/39_family_common.py	12916	27a5570b5c6c9cb1d301fdfe546c930a	script (agent C2)

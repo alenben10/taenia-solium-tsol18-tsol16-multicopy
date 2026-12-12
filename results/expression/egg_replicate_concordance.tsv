@@ -1,0 +1,26 @@
+metric	definition	rep1	rep2	either	both	jaccard	expected_both_if_independent	value	n	frac_ge1_other	frac_above_background_other	median_other
+set_overlap	old_flag_tpm1	3506.0	3557.0	5335.0	1728.0	0.324	1000.3					
+set_overlap	above_null_q99	212.0	300.0	453.0	59.0	0.13	5.1					
+set_overlap	above_background_joint_rule	211.0	296.0	451.0	56.0	0.124	5.0					
+set_overlap	spliced_S	730.0	421.0	887.0	264.0	0.298	24.7					
+spearman_rho	exon_frag_unique, all genes							0.41				
+spearman_rho	exon_frag_unique, genes with >= 1 fragment in either							-0.077	6897.0			
+spearman_rho	salmon TPM, all genes							0.351				
+concordance_by_count	genes with [0, 1) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								7236.0	0.23	0.007	0.0
+concordance_by_count	genes with [1, 2) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								780.0	0.583	0.04	1.0
+concordance_by_count	genes with [2, 5) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								790.0	0.644	0.029	1.5
+concordance_by_count	genes with [5, 10) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								355.0	0.775	0.003	3.0
+concordance_by_count	genes with [10, 20) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								148.0	0.736	0.007	20.0
+concordance_by_count	genes with [20, 50) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								158.0	0.544	0.025	1.0
+concordance_by_count	genes with [50, 100) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								146.0	0.582	0.021	2.0
+concordance_by_count	genes with [100, 1000) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								1320.0	0.552	0.031	1.0
+concordance_by_count	genes with [1000, 1000000000) unique exon fragments in rep1: fraction with >= 1 fragment / above background in rep2								1534.0	0.703	0.091	296.5
+concordance_by_count	genes with [0, 1) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								7475.0	0.255	0.005	0.0
+concordance_by_count	genes with [1, 2) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								627.0	0.715	0.03	3.0
+concordance_by_count	genes with [2, 5) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								396.0	0.725	0.018	4.0
+concordance_by_count	genes with [5, 10) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								143.0	0.594	0.0	2.0
+concordance_by_count	genes with [10, 20) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								147.0	0.578	0.007	2.0
+concordance_by_count	genes with [20, 50) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								235.0	0.613	0.0	3.0
+concordance_by_count	genes with [50, 100) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								201.0	0.567	0.0	1.0
+concordance_by_count	genes with [100, 1000) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								1533.0	0.586	0.022	2.0
+concordance_by_count	genes with [1000, 1000000000) unique exon fragments in rep2: fraction with >= 1 fragment / above background in rep1								1710.0	0.739	0.068	53.0

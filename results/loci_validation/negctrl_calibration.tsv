@@ -1,0 +1,3 @@
+run	covered_contigs_mb	evalue_rescale	prod_hsps	run_hsps	prod_anchors_E	run_anchors_E	prod_anchors_found_as_hsp_in_run	frac_prod_anchors_found	found_anchors_bits_identical	found_anchors_evalue_ratio_median	prod_loci	prod_loci_clean	prod_loci_strict	run_loci	run_loci_clean	prod_loci_recovered	prod_loci_clean_recovered	prod_loci_strict_recovered	frac_prod_loci_recovered	frac_prod_loci_clean_recovered	frac_prod_loci_strict_recovered	run_loci_not_overlapping_prod
+f002_E	7.736	496.637	117602	838	18398	45	38	0.0021	38	0.9997	296	280	53	13	13	10	10	5	0.0338	0.0357	0.0943	0
+kmer_s7.5_K300_E	7.736	1.0	117602	28318	18398	7200	7200	0.3913	7200	1.0	296	280	53	295	294	294	280	53	0.9932	1.0	1.0	0

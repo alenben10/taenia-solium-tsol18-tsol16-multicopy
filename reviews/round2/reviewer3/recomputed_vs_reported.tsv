@@ -1,0 +1,168 @@
+key	reported	recomputed	verdict	how
+oaf_only__tsol_wbps	39	39	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__tsol_wbps	3	3	match	same
+oncA_like__tsol_wbps	15	15	match	same
+oaf_members__tsol_wbps	42	42	match	OAF_only + mixed
+oncA_like_unit_bearing__tsol_wbps	18	18	match	oncA_only + mixed
+family_union__tsol_wbps	57	57	match	three classes, each gene once
+oaf_canonical_small_antigen__tsol_wbps	33	33	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__tsol_gb	35	35	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__tsol_gb	3	3	match	same
+oncA_like__tsol_gb	14	14	match	same
+oaf_members__tsol_gb	38	38	match	OAF_only + mixed
+oncA_like_unit_bearing__tsol_gb	17	17	match	oncA_only + mixed
+family_union__tsol_gb	52	52	match	three classes, each gene once
+oaf_canonical_small_antigen__tsol_gb	29	29	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__tsag	53	53	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__tsag	6	6	match	same
+oncA_like__tsag	64	64	match	same
+oaf_members__tsag	59	59	match	OAF_only + mixed
+oncA_like_unit_bearing__tsag	70	70	match	oncA_only + mixed
+family_union__tsag	123	123	match	three classes, each gene once
+oaf_canonical_small_antigen__tsag	35	35	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__tasi	65	65	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__tasi	6	6	match	same
+oncA_like__tasi	41	41	match	same
+oaf_members__tasi	71	71	match	OAF_only + mixed
+oncA_like_unit_bearing__tasi	47	47	match	oncA_only + mixed
+family_union__tasi	112	112	match	three classes, each gene once
+oaf_canonical_small_antigen__tasi	45	45	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__tmul	81	81	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__tmul	5	5	match	same
+oncA_like__tmul	84	84	match	same
+oaf_members__tmul	86	86	match	OAF_only + mixed
+oncA_like_unit_bearing__tmul	89	89	match	oncA_only + mixed
+family_union__tmul	170	170	match	three classes, each gene once
+oaf_canonical_small_antigen__tmul	58	58	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__htae	36	36	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__htae	0	0	match	same
+oncA_like__htae	19	19	match	same
+oaf_members__htae	36	36	match	OAF_only + mixed
+oncA_like_unit_bearing__htae	19	19	match	oncA_only + mixed
+family_union__htae	55	55	match	three classes, each gene once
+oaf_canonical_small_antigen__htae	29	29	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__emul	15	15	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__emul	1	1	match	same
+oncA_like__emul	1	1	match	same
+oaf_members__emul	16	16	match	OAF_only + mixed
+oncA_like_unit_bearing__emul	2	2	match	oncA_only + mixed
+family_union__emul	17	17	match	three classes, each gene once
+oaf_canonical_small_antigen__emul	13	13	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__egra	23	23	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__egra	0	0	match	same
+oncA_like__egra	13	13	match	same
+oaf_members__egra	23	23	match	OAF_only + mixed
+oncA_like_unit_bearing__egra	13	13	match	oncA_only + mixed
+family_union__egra	36	36	match	three classes, each gene once
+oaf_canonical_small_antigen__egra	22	22	match	canonical_small_antigen among OAF unit-bearing
+oaf_only__mcor	0	0	match	family_union_genes.tsv, class re-derived from unit strings
+oaf_oncA_mixed__mcor	0	0	match	same
+oncA_like__mcor	5	5	match	same
+oaf_members__mcor	0	0	match	OAF_only + mixed
+oncA_like_unit_bearing__mcor	5	5	match	oncA_only + mixed
+family_union__mcor	5	5	match	three classes, each gene once
+oaf_canonical_small_antigen__mcor	0	0	match	canonical_small_antigen among OAF unit-bearing
+genes_tsol_wbps	12356	12356	match	count of > in proteome FASTA
+genes_tsol_gb	11854	11854	match	count of > in proteome FASTA
+oaf_members_per10k__tsol_wbps	34	34.0	match	OAF unit-bearing / FASTA genes
+oaf_members_per10k__tsol_gb	32.1	32.1	match	OAF unit-bearing / FASTA genes
+oaf_members_per10k__tsag	44.8	44.8	match	OAF unit-bearing / FASTA genes
+oaf_members_per10k__tasi	53.3	53.3	match	OAF unit-bearing / FASTA genes
+oaf_members_per10k__tmul	68.8	68.8	match	OAF unit-bearing / FASTA genes
+oaf_members_per10k__htae	30.9	30.9	match	OAF unit-bearing / FASTA genes
+oaf_members_per10k__emul	15	15.0	match	OAF unit-bearing / FASTA genes
+oaf_members_per10k__egra	23	23.0	match	OAF unit-bearing / FASTA genes
+adhesome_permissive	356	356	match	module-08 permissive genes with >= 1 non-OAF family, union OAF unit-bearing genes (module 10)
+adhesome_strict	168	168	match	module-08 strict minus genes that lost the OAF label, union OAF unit-bearing (approximation: no re-classification of the lost genes)
+adhesome_strict_uniform	161	161	match	same on in_strict_uniform
+adhesome_strict_per10k	136	136.0	match	strict / genes
+adhesome_permissive_per10k	288.1	288.1	match	permissive / genes
+adhesome_xspecies_rate_tsol__strict_uniform_xspecies	130.3	130.3	match	strict uniform / genes
+adhesome_onco_class	42	42	match	OAF unit-bearing genes
+strict_class__classical_cam	88	88	match	recount on master (module-11 table)
+strict_class__taeniid_onco_antigen	42	42	match	recount on master (module-11 table)
+strict_class__ecm_component	22	22	match	recount on master (module-11 table)
+strict_class__junction_cytoplasmic	9	9	match	recount on master (module-11 table)
+strict_class__lectin	6	6	match	recount on master (module-11 table)
+strict_class__adhesion_gpcr	1	1	match	recount on master (module-11 table)
+adhesome_host__no_detectable_host_homologue	111	111	match	recount on master
+adhesome_host__moderate	49	49	match	recount on master
+lineage_enrichment_prespecified_counts	2/223 vs 120/7438	2/223 vs 120/7438	match	Pfam-GA genes; test = Pfam accession of a non-legacy family; OAF + oncA-like unit-bearing removed
+lineage_enrichment_prespecified_or	0.552 (95 % CI 0.066-2.062)	0.552 (95 % CI 0.066-2.062)	match	scipy conditional MLE + exact CI
+lineage_enrichment_secondary_keep_oncA_counts	10/236 vs 120/7438	10/236 vs 120/7438	match	OAF removed, oncA-like kept
+genome_egg_rna_evidence__spliced_replicated_strong	32	32	match	class re-derived from spliced_frag_unique_rep1/2, n_introns_annotated, assessable (K = 5, S = 1)
+genome_egg_rna_evidence__spliced_replicated	231	231	match	class re-derived from spliced_frag_unique_rep1/2, n_introns_annotated, assessable (K = 5, S = 1)
+genome_egg_rna_evidence__spliced_one_library	623	623	match	class re-derived from spliced_frag_unique_rep1/2, n_introns_annotated, assessable (K = 5, S = 1)
+genome_egg_rna_evidence__no_spliced_read_multiexon	9521	9521	match	class re-derived from spliced_frag_unique_rep1/2, n_introns_annotated, assessable (K = 5, S = 1)
+genome_egg_rna_evidence__not_assessable_single_exon	1910	1910	match	class re-derived from spliced_frag_unique_rep1/2, n_introns_annotated, assessable (K = 5, S = 1)
+genome_egg_rna_evidence__not_assessable	150	150	match	class re-derived from spliced_frag_unique_rep1/2, n_introns_annotated, assessable (K = 5, S = 1)
+oaf_egg_rna_evidence__spliced_replicated_strong	4 / 42	4 / 42	match	same, OAF unit-bearing genes of module 10
+oaf_egg_rna_evidence__spliced_replicated	1 / 42	1 / 42	match	same, OAF unit-bearing genes of module 10
+oaf_egg_rna_evidence__spliced_one_library	3 / 42	3 / 42	match	same, OAF unit-bearing genes of module 10
+oaf_egg_rna_evidence__no_spliced_read_multiexon	28 / 42	28 / 42	match	same, OAF unit-bearing genes of module 10
+oaf_egg_rna_evidence__not_assessable_single_exon	6 / 42	6 / 42	match	same, OAF unit-bearing genes of module 10
+tsol18_egg_spliced_fragments	1165 / 3114	1165 / 3114	match	egg_evidence_genes.tsv
+tsol16a_egg_spliced_fragments	1 / 0	1 / 0	match	egg_evidence_genes.tsv
+tso31_egg_spliced_fragments	0 / 0	0 / 0	match	egg_evidence_genes.tsv
+activation_responsive_genome	276 / 9986	276 / 9983	match (numerator); denominator 9983 vs 9986	own BH over gene x 6 contrasts on pvalue_lfc1 of de_results.tsv
+activation_responsive_triple	276 / 11 / 8	276 / 11 / 8	match	own BH; adhesome = master in_permissive; extracellular = master surface_candidate
+readcn_tsol18_unit	4.5 (4.0-6.5)	4.5 (4.0-6.5)	match	median (min-max) of per-library ratios, 5 interpretable libraries
+readcn_tsol18_cds	4.2 (3.3-8.0)	4.2 (3.3-8.0)	match	same
+readcn_tso31	1.1 (1.0-1.2)	1.1 (1.0-1.2)	match	same
+readcn_genome_frac_ge1_5	15.0-17.2 %	15.0-17.2 %	match	collapsed_summary.tsv frac_assembly_ge1.5, 5 libraries
+readcn_read_implied_genome_mb	190-236	190-236	match	read_implied_nuclear_Mb_gc, 5 libraries
+readcn_gene_frac_ge1_5__all_genes	11-14 %	11-14 %	match	gene_ratio_context.tsv frac_ge1_5, set 'all_WBPS_genes', 5 libraries [13.5, 11.1, 12.3, 10.8, 11.5]
+readcn_gene_frac_ge1_5__oaf_loci	52-73 %	52-73 %	match	gene_ratio_context.tsv frac_ge1_5, set 'OAF (all loci)', 5 libraries [73.2, 59.2, 63.4, 52.1, 57.8]
+readcn_gene_frac_ge1_5__oncA_like	33-50 %	33-50 %	match	gene_ratio_context.tsv frac_ge1_5, set 'oncA_like', 5 libraries [44.4, 44.4, 50.0, 33.3, 38.9]
+readcn_tsol18_unit_compatible_N_all_libraries	5	5	match	intersection of per-library compatible_N sets (authors' rule)
+loci__n_loci__tsol_wbps	5912	5912	match	rows of tsol_wbps.loci_final.tsv
+loci__n_loci_clean__tsol_wbps	3779	3779	match	clean
+loci__n_loci_high_confidence__tsol_wbps	1467	1467	match	high_confidence
+loci__n_loci_adhesome_set__tsol_wbps	281	281	match	adhesome_set
+loci__n_loci_adhesome_set_novel__tsol_wbps	15	15	match	adhesome_set & annotation_status novel
+loci__n_loci_novel_high_confidence__tsol_wbps	50	50	match	high_confidence & novel
+locval_negative_control_per_genome	110 (50-209) false loci, 37 (8-107) clean, 0 (0-45) high-confidence (Poisson 95 % intervals)	110 (50-209); 37 (8-107); 0 (0-45)	match	exact Poisson interval x 122.4/10.021
+locval_recall_pfam_genes__clean	240/249	240/249	match	bench_gene_recall
+locval_family_label_precision	6.3 % (196/3108)	6.3 % (196/3108)	match	bench_family_precision, clean
+locval_boundaries_both_ends_within_30nt	35.3 % of 133	35.3 % of 133	match	bench_boundary, clean
+locval_merges_on_truth_genes	73/213 (34.3 %)	73/213 (34.3 %)	match	bench_split_merge, clean
+locval_splits	6/240	6/240	match	bench_split_merge, clean
+locval_exon_recall_lt90nt	56.7 %	56.7 %	match	bench_exon_recall, clean, all positions, < 90 nt
+panel_gp50__tsol_wbps	25	25	match	panel_counts_by_species.tsv, definition signature
+panel_gp50_range__Taeniidae	7-83	7-83	match	Taeniidae gene sets ['egra', 'emul', 'htae', 'tasi', 'tmul', 'tsag', 'tsol_wbps']
+panel_gp50__hmic	41	41	match	same
+panel_tetraspanin__tsol_wbps	38	38	match	panel_counts_by_species.tsv, definition signature
+panel_tetraspanin_range__Taeniidae	24-41	24-41	match	Taeniidae gene sets ['egra', 'emul', 'htae', 'tasi', 'tmul', 'tsag', 'tsol_wbps']
+panel_tetraspanin__hmic	47	47	match	same
+xspecies_oaf_oncosphere_enriched__tmul	39/64 expressed (61 %) vs genome 5.0 %	39/64 expressed (61 %) vs genome 5.0 %	match	OAF_member + OAF_oncA_mixed rows of family_calls_by_revised_class.tsv
+xspecies_oaf_oncosphere_enriched__emul	12/14 expressed (86 %) vs genome 22.9 %	12/14 expressed (86 %) vs genome 22.9 %	match	OAF_member + OAF_oncA_mixed rows of family_calls_by_revised_class.tsv
+xspecies_oaf_oncosphere_enriched__egra	17/19 expressed (89 %) vs genome 13.2 %	17/19 expressed (89 %) vs genome 13.2 %	match	OAF_member + OAF_oncA_mixed rows of family_calls_by_revised_class.tsv
+panel_8kDa_antigen__tsol_wbps	11	11	match	panel_counts_by_species.tsv taeniidae_antigen_8kDa
+panel_8kDa_antigen_range__Taeniidae	4-37	4-37	match	Taeniidae
+panel_8kDa_antigen__hmic	7	7	match	hmic
+panel_8kDa_antigen_noncestode_sets_with_genes	0/10	0/10	match	non-cestode sets ['ctel', 'fhep', 'gsal', 'hsap', 'lgig', 'mgig', 'mlig', 'sman', 'smed', 'sscr']
+panel_gp50_noncestode_sets_with_genes	0/10	0/10	match	non-cestode sets
+readcn_gene_frac_ge1_5__large_orthogroups	38-46 %	38-46 %	match	gene_ratio_by_family_size.tsv >=10, five libraries [46.4, 41.3, 45.8, 37.7, 41.7]
+rnaseq_runs	33	33	match	rows of manifests/rnaseq_samples.tsv with included == yes (36 rows in all; 3 excluded non-RNA-seq runs)
+xspecies_runs	26	26	match	rows of manifests/xspecies_samples.tsv
+assembly_size_mb__tsol_wbps	122.4	122.4	match	sum of sequence lengths, WBPS19 genomic FASTA
+assembly_n50_kb__tsol_wbps	68	68	match	N50 from FASTA
+assembly_n_seqs__tsol_wbps	11237	11237	match	sequences in FASTA
+wpe_models__gene__RNA_supported	17	17	match	recount, model_selection.tsv row_type gene (module-11a table)
+wpe_models__gene__RNA_partially_supported	9	9	match	recount, model_selection.tsv row_type gene (module-11a table)
+wpe_models__gene__homology_only	21	21	match	recount, model_selection.tsv row_type gene (module-11a table)
+wpe_models__gene__contradicted_by_RNA	8	8	match	recount, model_selection.tsv row_type gene (module-11a table)
+wpe_models__gene__not_assessable_single_exon	5	5	match	recount, model_selection.tsv row_type gene (module-11a table)
+wpe_models_strength__gene__robust	16	16	match	recount, model_selection.tsv
+wpe_models_strength__gene__marginal_only	6	6	match	recount, model_selection.tsv
+wpe_models_strength__gene__includes_marginal	5	5	match	recount, model_selection.tsv
+wpe_models_strength__gene__none	28	28	match	recount, model_selection.tsv
+wpe_models_strength__gene__not_assessable	5	5	match	recount, model_selection.tsv
+wpe_models_source__gene__WBPS	44	44	match	recount, model_selection.tsv
+wpe_models_source__gene__curated	10	10	match	recount, model_selection.tsv
+wpe_models_source__gene__read_corrected_automatic	4	4	match	recount, model_selection.tsv
+wpe_models_source__gene__hybrid_automatic	2	2	match	recount, model_selection.tsv
+wpe_rna_supported_models	21	21	match	recount, all units
+wpe_rna_supported_models__with_rnaseq	16	16	match	recount
+wpe_needs_manual_review	28	28	match	recount
+wpe_model_unresolved	16	16	match	recount

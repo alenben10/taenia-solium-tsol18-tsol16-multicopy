@@ -1,0 +1,32 @@
+family_id	tier	b_route	pfam	uniprotkb_by_pfam	uniprotkb_by_name	library_by_domain	library_by_name	library_primary	c70_primary
+taeniid_onco_antigen	core_adhesion	no				0	19	15	15
+protocadherin	core_adhesion	yes	PF08266;PF08374	35029	35142	35018	35093	37113	5429
+cadherin	core_adhesion	yes	PF00028;PF01049	113497	80804	119530	80743	97694	31796
+integrin	core_adhesion	yes	PF08441;PF00357;PF00362;PF07965;PF08725	32802	46966	37377	46818	50765	10266
+selectin	core_adhesion	no			3115	2508	3115	3302	1021
+adhesion_gpcr	core_adhesion	yes	PF01825;PF16489	44345	30535	45721	30531	45408	11013
+icam	core_adhesion	yes	PF03921	2467	1715	2467	1715	2608	797
+claudin	core_adhesion	yes	PF00822;PF13903	47977	24071	48331	24071	50176	7969
+laminin	core_adhesion	yes	PF00055;PF00052;PF06008	28414	27131	28645	27119	36836	10353
+fibronectin_matrix	ecm	yes	PF00039	3871		4072	2906	4162	392
+aggrecan_link	ecm	yes	PF00193	14083	1860	14096	1860	14480	2787
+galectin	core_adhesion	yes	PF00337	20098	20576	20391	20574	22406	7056
+lectin_ctype	core_adhesion	yes	PF00059	111294	66974	120118	66972	119916	56750
+prok_invasin_intimin	core_adhesion	yes	PF02369;PF07979;PF11924	2965	1750	3098	1750	3810	2547
+prok_adhesin	core_adhesion	yes	PF00419;PF09222;PF03627;PF05658;PF03895;PF02986;PF05737;PF10425;PF09403	20205	33225	20205	33225	49405	30256
+collagen	ecm	yes	PF01391;PF01410;PF01413	107122	84321	107139	84302	125977	44047
+alpha_catulin	junction_cytoplasmic	no			1867	2173	1867	2192	389
+catenin	junction_cytoplasmic	no			20947	14602	20943	20622	3267
+vinculin_talin	junction_cytoplasmic	yes	PF01044;PF09141;PF08913	17253		17248	6870	9594	1541
+tsp1	core_adhesion	yes	PF00090	71634		75539	26347	70708	15472
+cub	core_adhesion	yes	PF00431	78595		81543	13326	73264	19608
+ldla	core_adhesion	yes	PF00057	72968		75190	21055	50015	16371
+vwa	core_adhesion	yes	PF00092	99096		100047	42938	78778	26114
+igsf	core_adhesion	yes	PF00047;PF07679;PF13927;PF07686;PF13895;PF08205	578016	61592	597556	61584	582652	156372
+fn3	core_adhesion	yes	PF00041	264219	90373	303670	90357	177872	64981
+egf	core_adhesion	yes	PF00008;PF07645;PF00053	228680		271317	43419	141613	37663
+cam_named	core_adhesion	no			56379	0	56374	5431	1846
+lectin_other	core_adhesion	no			168539	0	168442	90074	49544
+dystrophin	legacy_not_adhesion	no	PF00435;PF09068;PF09069	60238	7978	7726	7976	7222	1635
+vimentin	legacy_not_adhesion	no	PF00038	54922	1488	1058	1487	1487	215
+ph_domain	legacy_not_adhesion	no	PF00169	278931	49124	44867	49048	49139	10211

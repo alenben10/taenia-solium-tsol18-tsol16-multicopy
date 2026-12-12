@@ -1,0 +1,1729 @@
+family_id	definition	node	node_type	parent	tips_below	observed_count	dollo_state	dollo_event	wagner_count	wagner_mpr_min	wagner_mpr_max	wagner_branch_change
+taeniid_onco_antigen	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+taeniid_onco_antigen	permissive	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+taeniid_onco_antigen	permissive	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	permissive	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1	gain	16	16	23	16.0
+taeniid_onco_antigen	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		36	36	36	20.0
+taeniid_onco_antigen	permissive	htae	tip	N9	htae	36.0	1		36	36	36	0.0
+taeniid_onco_antigen	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		42	42	42	6.0
+taeniid_onco_antigen	permissive	tsol_wbps	tip	N10	tsol_wbps	42.0	1		42	42	42	0.0
+taeniid_onco_antigen	permissive	N11	internal	N10	tasi,tmul,tsag		1		59	59	71	17.0
+taeniid_onco_antigen	permissive	tmul	tip	N11	tmul	86.0	1		86	86	86	27.0
+taeniid_onco_antigen	permissive	N12	internal	N11	tasi,tsag		1		59	59	71	0.0
+taeniid_onco_antigen	permissive	tsag	tip	N12	tsag	59.0	1		59	59	59	0.0
+taeniid_onco_antigen	permissive	tasi	tip	N12	tasi	71.0	1		71	71	71	12.0
+taeniid_onco_antigen	permissive	N8	internal	N7	egra,emul		1		16	16	23	0.0
+taeniid_onco_antigen	permissive	emul	tip	N8	emul	16.0	1		16	16	16	0.0
+taeniid_onco_antigen	permissive	egra	tip	N8	egra	23.0	1		23	23	23	7.0
+protocadherin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	12	12	28	
+protocadherin	permissive	N1	internal	root	hsap,sscr		1		28	28	28	16.0
+protocadherin	permissive	sscr	tip	N1	sscr	28.0	1		28	28	28	0.0
+protocadherin	permissive	hsap	tip	N1	hsap	65.0	1		65	65	65	37.0
+protocadherin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	20	0.0
+protocadherin	permissive	mlig	tip	N2	mlig	12.0	1		12	12	12	0.0
+protocadherin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	20	0.0
+protocadherin	permissive	smed	tip	N3	smed	20.0	1		20	20	20	8.0
+protocadherin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		10	9	10	-2.0
+protocadherin	permissive	sman	tip	N4	sman	4.0	1		4	4	4	-6.0
+protocadherin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		10	9	10	0.0
+protocadherin	permissive	mcor	tip	N5	mcor	9.0	1		9	9	9	-1.0
+protocadherin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+protocadherin	permissive	hmic	tip	N6	hmic	10.0	1		10	10	10	0.0
+protocadherin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+protocadherin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+protocadherin	permissive	htae	tip	N9	htae	11.0	1		11	11	11	1.0
+protocadherin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+protocadherin	permissive	tsol_wbps	tip	N10	tsol_wbps	11.0	1		11	11	11	1.0
+protocadherin	permissive	N11	internal	N10	tasi,tmul,tsag		1		10	10	11	0.0
+protocadherin	permissive	tmul	tip	N11	tmul	10.0	1		10	10	10	0.0
+protocadherin	permissive	N12	internal	N11	tasi,tsag		1		10	10	11	0.0
+protocadherin	permissive	tsag	tip	N12	tsag	10.0	1		10	10	10	0.0
+protocadherin	permissive	tasi	tip	N12	tasi	11.0	1		11	11	11	1.0
+protocadherin	permissive	N8	internal	N7	egra,emul		1		10	10	11	0.0
+protocadherin	permissive	emul	tip	N8	emul	10.0	1		10	10	10	0.0
+protocadherin	permissive	egra	tip	N8	egra	12.0	1		12	12	12	2.0
+cadherin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	90	90	115	
+cadherin	permissive	N1	internal	root	hsap,sscr		1		90	90	115	0.0
+cadherin	permissive	sscr	tip	N1	sscr	84.0	1		84	84	84	-6.0
+cadherin	permissive	hsap	tip	N1	hsap	115.0	1		115	115	115	25.0
+cadherin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		90	90	115	0.0
+cadherin	permissive	mlig	tip	N2	mlig	140.0	1		140	140	140	50.0
+cadherin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		90	90	90	0.0
+cadherin	permissive	smed	tip	N3	smed	90.0	1		90	90	90	0.0
+cadherin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		51	43	51	-39.0
+cadherin	permissive	sman	tip	N4	sman	43.0	1		43	43	43	-8.0
+cadherin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		51	43	51	0.0
+cadherin	permissive	mcor	tip	N5	mcor	51.0	1		51	51	51	0.0
+cadherin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		51	42	51	0.0
+cadherin	permissive	hmic	tip	N6	hmic	42.0	1		42	42	42	-9.0
+cadherin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		51	42	51	0.0
+cadherin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		51	42	53	0.0
+cadherin	permissive	htae	tip	N9	htae	58.0	1		58	58	58	7.0
+cadherin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		51	42	53	0.0
+cadherin	permissive	tsol_wbps	tip	N10	tsol_wbps	53.0	1		53	53	53	2.0
+cadherin	permissive	N11	internal	N10	tasi,tmul,tsag		1		45	40	45	-6.0
+cadherin	permissive	tmul	tip	N11	tmul	39.0	1		39	39	39	-6.0
+cadherin	permissive	N12	internal	N11	tasi,tsag		1		45	40	45	0.0
+cadherin	permissive	tsag	tip	N12	tsag	40.0	1		40	40	40	-5.0
+cadherin	permissive	tasi	tip	N12	tasi	45.0	1		45	45	45	0.0
+cadherin	permissive	N8	internal	N7	egra,emul		1		41	41	41	-10.0
+cadherin	permissive	emul	tip	N8	emul	39.0	1		39	39	39	-2.0
+cadherin	permissive	egra	tip	N8	egra	41.0	1		41	41	41	0.0
+integrin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	27	
+integrin	permissive	N1	internal	root	hsap,sscr		1		27	27	27	23.0
+integrin	permissive	sscr	tip	N1	sscr	30.0	1		30	30	30	3.0
+integrin	permissive	hsap	tip	N1	hsap	27.0	1		27	27	27	0.0
+integrin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+integrin	permissive	mlig	tip	N2	mlig	4.0	1		4	4	4	0.0
+integrin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+integrin	permissive	smed	tip	N3	smed	5.0	1		5	5	5	1.0
+integrin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+integrin	permissive	sman	tip	N4	sman	4.0	1		4	4	4	0.0
+integrin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+integrin	permissive	mcor	tip	N5	mcor	3.0	1		3	3	3	-1.0
+integrin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+integrin	permissive	hmic	tip	N6	hmic	4.0	1		4	4	4	0.0
+integrin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+integrin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	1.0
+integrin	permissive	htae	tip	N9	htae	9.0	1		9	9	9	4.0
+integrin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+integrin	permissive	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+integrin	permissive	N11	internal	N10	tasi,tmul,tsag		1		5	5	5	0.0
+integrin	permissive	tmul	tip	N11	tmul	5.0	1		5	5	5	0.0
+integrin	permissive	N12	internal	N11	tasi,tsag		1		5	5	5	0.0
+integrin	permissive	tsag	tip	N12	tsag	5.0	1		5	5	5	0.0
+integrin	permissive	tasi	tip	N12	tasi	6.0	1		6	6	6	1.0
+integrin	permissive	N8	internal	N7	egra,emul		1		4	4	5	0.0
+integrin	permissive	emul	tip	N8	emul	5.0	1		5	5	5	1.0
+integrin	permissive	egra	tip	N8	egra	4.0	1		4	4	4	0.0
+selectin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+selectin	permissive	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+selectin	permissive	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+selectin	permissive	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+selectin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+selectin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+selectin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+selectin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+selectin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+selectin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+selectin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+selectin	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+selectin	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+selectin	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+selectin	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+selectin	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+selectin	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+selectin	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+selectin	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+adhesion_gpcr	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	17	17	36	
+adhesion_gpcr	permissive	N1	internal	root	hsap,sscr		1		36	36	36	19.0
+adhesion_gpcr	permissive	sscr	tip	N1	sscr	36.0	1		36	36	36	0.0
+adhesion_gpcr	permissive	hsap	tip	N1	hsap	36.0	1		36	36	36	0.0
+adhesion_gpcr	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		17	17	17	0.0
+adhesion_gpcr	permissive	mlig	tip	N2	mlig	17.0	1		17	17	17	0.0
+adhesion_gpcr	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-12.0
+adhesion_gpcr	permissive	smed	tip	N3	smed	5.0	1		5	5	5	0.0
+adhesion_gpcr	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		4	4	4	-1.0
+adhesion_gpcr	permissive	sman	tip	N4	sman	1.0	1		1	1	1	-3.0
+adhesion_gpcr	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+adhesion_gpcr	permissive	mcor	tip	N5	mcor	4.0	1		4	4	4	0.0
+adhesion_gpcr	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+adhesion_gpcr	permissive	hmic	tip	N6	hmic	4.0	1		4	4	4	0.0
+adhesion_gpcr	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+adhesion_gpcr	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		4	3	4	0.0
+adhesion_gpcr	permissive	htae	tip	N9	htae	2.0	1		2	2	2	-2.0
+adhesion_gpcr	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		4	3	4	0.0
+adhesion_gpcr	permissive	tsol_wbps	tip	N10	tsol_wbps	3.0	1		3	3	3	-1.0
+adhesion_gpcr	permissive	N11	internal	N10	tasi,tmul,tsag		1		10	10	10	6.0
+adhesion_gpcr	permissive	tmul	tip	N11	tmul	20.0	1		20	20	20	10.0
+adhesion_gpcr	permissive	N12	internal	N11	tasi,tsag		1		10	10	10	0.0
+adhesion_gpcr	permissive	tsag	tip	N12	tsag	10.0	1		10	10	10	0.0
+adhesion_gpcr	permissive	tasi	tip	N12	tasi	10.0	1		10	10	10	0.0
+adhesion_gpcr	permissive	N8	internal	N7	egra,emul		1		4	4	4	0.0
+adhesion_gpcr	permissive	emul	tip	N8	emul	5.0	1		5	5	5	1.0
+adhesion_gpcr	permissive	egra	tip	N8	egra	4.0	1		4	4	4	0.0
+icam	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	5	
+icam	permissive	N1	internal	root	hsap,sscr		1	gain	5	5	5	5.0
+icam	permissive	sscr	tip	N1	sscr	6.0	1		6	6	6	1.0
+icam	permissive	hsap	tip	N1	hsap	5.0	1		5	5	5	0.0
+icam	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+icam	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+icam	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+icam	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+icam	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+icam	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+icam	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+icam	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+icam	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+icam	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+icam	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+icam	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+icam	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+icam	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+icam	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+claudin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	11	11	46	
+claudin	permissive	N1	internal	root	hsap,sscr		1		46	46	46	35.0
+claudin	permissive	sscr	tip	N1	sscr	53.0	1		53	53	53	7.0
+claudin	permissive	hsap	tip	N1	hsap	46.0	1		46	46	46	0.0
+claudin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	14	0.0
+claudin	permissive	mlig	tip	N2	mlig	11.0	1		11	11	11	0.0
+claudin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	14	0.0
+claudin	permissive	smed	tip	N3	smed	14.0	1		14	14	14	3.0
+claudin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		7	7	7	-4.0
+claudin	permissive	sman	tip	N4	sman	7.0	1		7	7	7	0.0
+claudin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-1.0
+claudin	permissive	mcor	tip	N5	mcor	6.0	1		6	6	6	0.0
+claudin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-4.0
+claudin	permissive	hmic	tip	N6	hmic	2.0	1		2	2	2	0.0
+claudin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+claudin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+claudin	permissive	htae	tip	N9	htae	1.0	1		1	1	1	-1.0
+claudin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+claudin	permissive	tsol_wbps	tip	N10	tsol_wbps	2.0	1		2	2	2	0.0
+claudin	permissive	N11	internal	N10	tasi,tmul,tsag		1		2	2	2	0.0
+claudin	permissive	tmul	tip	N11	tmul	1.0	1		1	1	1	-1.0
+claudin	permissive	N12	internal	N11	tasi,tsag		1		2	2	2	0.0
+claudin	permissive	tsag	tip	N12	tsag	4.0	1		4	4	4	2.0
+claudin	permissive	tasi	tip	N12	tasi	2.0	1		2	2	2	0.0
+claudin	permissive	N8	internal	N7	egra,emul		1		2	2	2	0.0
+claudin	permissive	emul	tip	N8	emul	1.0	1		1	1	1	-1.0
+claudin	permissive	egra	tip	N8	egra	3.0	1		3	3	3	1.0
+laminin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	16	16	19	
+laminin	permissive	N1	internal	root	hsap,sscr		1		19	19	19	3.0
+laminin	permissive	sscr	tip	N1	sscr	20.0	1		20	20	20	1.0
+laminin	permissive	hsap	tip	N1	hsap	19.0	1		19	19	19	0.0
+laminin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		16	16	16	0.0
+laminin	permissive	mlig	tip	N2	mlig	16.0	1		16	16	16	0.0
+laminin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	11	-5.0
+laminin	permissive	smed	tip	N3	smed	11.0	1		11	11	11	0.0
+laminin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-5.0
+laminin	permissive	sman	tip	N4	sman	6.0	1		6	6	6	0.0
+laminin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-1.0
+laminin	permissive	mcor	tip	N5	mcor	4.0	1		4	4	4	-1.0
+laminin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	permissive	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+laminin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	permissive	htae	tip	N9	htae	5.0	1		5	5	5	0.0
+laminin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	permissive	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+laminin	permissive	N11	internal	N10	tasi,tmul,tsag		1		5	5	5	0.0
+laminin	permissive	tmul	tip	N11	tmul	5.0	1		5	5	5	0.0
+laminin	permissive	N12	internal	N11	tasi,tsag		1		5	5	5	0.0
+laminin	permissive	tsag	tip	N12	tsag	5.0	1		5	5	5	0.0
+laminin	permissive	tasi	tip	N12	tasi	5.0	1		5	5	5	0.0
+laminin	permissive	N8	internal	N7	egra,emul		1		5	5	5	0.0
+laminin	permissive	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+laminin	permissive	egra	tip	N8	egra	5.0	1		5	5	5	0.0
+fibronectin_matrix	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	4	
+fibronectin_matrix	permissive	N1	internal	root	hsap,sscr		1	gain	4	4	4	4.0
+fibronectin_matrix	permissive	sscr	tip	N1	sscr	6.0	1		6	6	6	2.0
+fibronectin_matrix	permissive	hsap	tip	N1	hsap	4.0	1		4	4	4	0.0
+fibronectin_matrix	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+fibronectin_matrix	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+fibronectin_matrix	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+fibronectin_matrix	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+fibronectin_matrix	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	14	
+aggrecan_link	permissive	N1	internal	root	hsap,sscr		1	gain	14	14	14	14.0
+aggrecan_link	permissive	sscr	tip	N1	sscr	15.0	1		15	15	15	1.0
+aggrecan_link	permissive	hsap	tip	N1	hsap	14.0	1		14	14	14	0.0
+aggrecan_link	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+aggrecan_link	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+aggrecan_link	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+aggrecan_link	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+aggrecan_link	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+galectin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	6	6	15	
+galectin	permissive	N1	internal	root	hsap,sscr		1		15	15	15	9.0
+galectin	permissive	sscr	tip	N1	sscr	15.0	1		15	15	15	0.0
+galectin	permissive	hsap	tip	N1	hsap	16.0	1		16	16	16	1.0
+galectin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+galectin	permissive	mlig	tip	N2	mlig	6.0	1		6	6	6	0.0
+galectin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-4.0
+galectin	permissive	smed	tip	N3	smed	2.0	1		2	2	2	0.0
+galectin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	permissive	sman	tip	N4	sman	2.0	1		2	2	2	0.0
+galectin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	permissive	mcor	tip	N5	mcor	2.0	1		2	2	2	0.0
+galectin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	permissive	hmic	tip	N6	hmic	2.0	1		2	2	2	0.0
+galectin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	permissive	htae	tip	N9	htae	2.0	1		2	2	2	0.0
+galectin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	permissive	tsol_wbps	tip	N10	tsol_wbps	2.0	1		2	2	2	0.0
+galectin	permissive	N11	internal	N10	tasi,tmul,tsag		1		2	2	2	0.0
+galectin	permissive	tmul	tip	N11	tmul	2.0	1		2	2	2	0.0
+galectin	permissive	N12	internal	N11	tasi,tsag		1		2	2	2	0.0
+galectin	permissive	tsag	tip	N12	tsag	2.0	1		2	2	2	0.0
+galectin	permissive	tasi	tip	N12	tasi	2.0	1		2	2	2	0.0
+galectin	permissive	N8	internal	N7	egra,emul		1		1	1	1	-1.0
+galectin	permissive	emul	tip	N8	emul	1.0	1		1	1	1	0.0
+galectin	permissive	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+lectin_ctype	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	86	86	91	
+lectin_ctype	permissive	N1	internal	root	hsap,sscr		1		86	86	91	0.0
+lectin_ctype	permissive	sscr	tip	N1	sscr	91.0	1		91	91	91	5.0
+lectin_ctype	permissive	hsap	tip	N1	hsap	86.0	1		86	86	86	0.0
+lectin_ctype	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		86	86	91	0.0
+lectin_ctype	permissive	mlig	tip	N2	mlig	91.0	1		91	91	91	5.0
+lectin_ctype	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		49	49	49	-37.0
+lectin_ctype	permissive	smed	tip	N3	smed	49.0	1		49	49	49	0.0
+lectin_ctype	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		8	8	8	-41.0
+lectin_ctype	permissive	sman	tip	N4	sman	8.0	1		8	8	8	0.0
+lectin_ctype	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		7	7	7	-1.0
+lectin_ctype	permissive	mcor	tip	N5	mcor	7.0	1		7	7	7	0.0
+lectin_ctype	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-2.0
+lectin_ctype	permissive	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+lectin_ctype	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+lectin_ctype	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	-1.0
+lectin_ctype	permissive	htae	tip	N9	htae	2.0	1		2	2	2	-2.0
+lectin_ctype	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+lectin_ctype	permissive	tsol_wbps	tip	N10	tsol_wbps	4.0	1		4	4	4	0.0
+lectin_ctype	permissive	N11	internal	N10	tasi,tmul,tsag		1		4	4	4	0.0
+lectin_ctype	permissive	tmul	tip	N11	tmul	4.0	1		4	4	4	0.0
+lectin_ctype	permissive	N12	internal	N11	tasi,tsag		1		4	4	4	0.0
+lectin_ctype	permissive	tsag	tip	N12	tsag	5.0	1		5	5	5	1.0
+lectin_ctype	permissive	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+lectin_ctype	permissive	N8	internal	N7	egra,emul		1		5	5	5	0.0
+lectin_ctype	permissive	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+lectin_ctype	permissive	egra	tip	N8	egra	6.0	1		6	6	6	1.0
+prok_invasin_intimin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+prok_invasin_intimin	permissive	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+prok_invasin_intimin	permissive	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+prok_invasin_intimin	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+prok_invasin_intimin	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+prok_invasin_intimin	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+prok_invasin_intimin	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+prok_adhesin	permissive	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+prok_adhesin	permissive	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+prok_adhesin	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+prok_adhesin	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+prok_adhesin	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+prok_adhesin	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+collagen	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	39	39	85	
+collagen	permissive	N1	internal	root	hsap,sscr		1		85	85	85	46.0
+collagen	permissive	sscr	tip	N1	sscr	90.0	1		90	90	90	5.0
+collagen	permissive	hsap	tip	N1	hsap	85.0	1		85	85	85	0.0
+collagen	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		39	39	39	0.0
+collagen	permissive	mlig	tip	N2	mlig	39.0	1		39	39	39	0.0
+collagen	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		21	21	21	-18.0
+collagen	permissive	smed	tip	N3	smed	21.0	1		21	21	21	0.0
+collagen	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		13	13	13	-8.0
+collagen	permissive	sman	tip	N4	sman	13.0	1		13	13	13	0.0
+collagen	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		13	12	13	0.0
+collagen	permissive	mcor	tip	N5	mcor	11.0	1		11	11	11	-2.0
+collagen	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		13	12	13	0.0
+collagen	permissive	hmic	tip	N6	hmic	13.0	1		13	13	13	0.0
+collagen	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		13	12	13	0.0
+collagen	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		13	12	13	0.0
+collagen	permissive	htae	tip	N9	htae	18.0	1		18	18	18	5.0
+collagen	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		12	12	12	-1.0
+collagen	permissive	tsol_wbps	tip	N10	tsol_wbps	12.0	1		12	12	12	0.0
+collagen	permissive	N11	internal	N10	tasi,tmul,tsag		1		11	11	11	-1.0
+collagen	permissive	tmul	tip	N11	tmul	10.0	1		10	10	10	-1.0
+collagen	permissive	N12	internal	N11	tasi,tsag		1		11	11	11	0.0
+collagen	permissive	tsag	tip	N12	tsag	11.0	1		11	11	11	0.0
+collagen	permissive	tasi	tip	N12	tasi	11.0	1		11	11	11	0.0
+collagen	permissive	N8	internal	N7	egra,emul		1		11	11	11	-2.0
+collagen	permissive	emul	tip	N8	emul	11.0	1		11	11	11	0.0
+collagen	permissive	egra	tip	N8	egra	9.0	1		9	9	9	-2.0
+alpha_catulin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	1	1	1	
+alpha_catulin	permissive	N1	internal	root	hsap,sscr		1		1	1	1	0.0
+alpha_catulin	permissive	sscr	tip	N1	sscr	0.0	0	loss	0	0	0	-1.0
+alpha_catulin	permissive	hsap	tip	N1	hsap	1.0	1		1	1	1	0.0
+alpha_catulin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+alpha_catulin	permissive	mlig	tip	N2	mlig	1.0	1		1	1	1	0.0
+alpha_catulin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+alpha_catulin	permissive	smed	tip	N3	smed	1.0	1		1	1	1	0.0
+alpha_catulin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0	loss	0	0	0	-1.0
+alpha_catulin	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+alpha_catulin	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+alpha_catulin	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+alpha_catulin	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+alpha_catulin	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+catenin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	9	9	10	
+catenin	permissive	N1	internal	root	hsap,sscr		1		9	9	10	0.0
+catenin	permissive	sscr	tip	N1	sscr	10.0	1		10	10	10	1.0
+catenin	permissive	hsap	tip	N1	hsap	9.0	1		9	9	9	0.0
+catenin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		9	9	10	0.0
+catenin	permissive	mlig	tip	N2	mlig	12.0	1		12	12	12	3.0
+catenin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-4.0
+catenin	permissive	smed	tip	N3	smed	5.0	1		5	5	5	0.0
+catenin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	permissive	sman	tip	N4	sman	5.0	1		5	5	5	0.0
+catenin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	permissive	mcor	tip	N5	mcor	5.0	1		5	5	5	0.0
+catenin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	permissive	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+catenin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	permissive	htae	tip	N9	htae	5.0	1		5	5	5	0.0
+catenin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+catenin	permissive	tsol_wbps	tip	N10	tsol_wbps	4.0	1		4	4	4	-1.0
+catenin	permissive	N11	internal	N10	tasi,tmul,tsag		1		5	4	5	0.0
+catenin	permissive	tmul	tip	N11	tmul	5.0	1		5	5	5	0.0
+catenin	permissive	N12	internal	N11	tasi,tsag		1		4	4	4	-1.0
+catenin	permissive	tsag	tip	N12	tsag	4.0	1		4	4	4	0.0
+catenin	permissive	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+catenin	permissive	N8	internal	N7	egra,emul		1		5	5	5	0.0
+catenin	permissive	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+catenin	permissive	egra	tip	N8	egra	8.0	1		8	8	8	3.0
+vinculin_talin	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	5	5	7	
+vinculin_talin	permissive	N1	internal	root	hsap,sscr		1		7	7	7	2.0
+vinculin_talin	permissive	sscr	tip	N1	sscr	8.0	1		8	8	8	1.0
+vinculin_talin	permissive	hsap	tip	N1	hsap	7.0	1		7	7	7	0.0
+vinculin_talin	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+vinculin_talin	permissive	mlig	tip	N2	mlig	5.0	1		5	5	5	0.0
+vinculin_talin	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+vinculin_talin	permissive	smed	tip	N3	smed	5.0	1		5	5	5	0.0
+vinculin_talin	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	permissive	sman	tip	N4	sman	4.0	1		4	4	4	-1.0
+vinculin_talin	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	permissive	mcor	tip	N5	mcor	6.0	1		6	6	6	1.0
+vinculin_talin	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	permissive	hmic	tip	N6	hmic	4.0	1		4	4	4	-1.0
+vinculin_talin	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	permissive	htae	tip	N9	htae	3.0	1		3	3	3	-2.0
+vinculin_talin	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	permissive	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+vinculin_talin	permissive	N11	internal	N10	tasi,tmul,tsag		1		4	4	4	-1.0
+vinculin_talin	permissive	tmul	tip	N11	tmul	4.0	1		4	4	4	0.0
+vinculin_talin	permissive	N12	internal	N11	tasi,tsag		1		4	4	4	0.0
+vinculin_talin	permissive	tsag	tip	N12	tsag	4.0	1		4	4	4	0.0
+vinculin_talin	permissive	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+vinculin_talin	permissive	N8	internal	N7	egra,emul		1		5	5	5	0.0
+vinculin_talin	permissive	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+vinculin_talin	permissive	egra	tip	N8	egra	5.0	1		5	5	5	0.0
+tsp1	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	55	55	65	
+tsp1	permissive	N1	internal	root	hsap,sscr		1		65	65	65	10.0
+tsp1	permissive	sscr	tip	N1	sscr	66.0	1		66	66	66	1.0
+tsp1	permissive	hsap	tip	N1	hsap	65.0	1		65	65	65	0.0
+tsp1	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		55	55	55	0.0
+tsp1	permissive	mlig	tip	N2	mlig	55.0	1		55	55	55	0.0
+tsp1	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		33	33	33	-22.0
+tsp1	permissive	smed	tip	N3	smed	33.0	1		33	33	33	0.0
+tsp1	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		17	17	17	-16.0
+tsp1	permissive	sman	tip	N4	sman	17.0	1		17	17	17	0.0
+tsp1	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		14	13	14	-3.0
+tsp1	permissive	mcor	tip	N5	mcor	13.0	1		13	13	13	-1.0
+tsp1	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		14	13	14	0.0
+tsp1	permissive	hmic	tip	N6	hmic	14.0	1		14	14	14	0.0
+tsp1	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		12	11	12	-2.0
+tsp1	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		12	11	12	0.0
+tsp1	permissive	htae	tip	N9	htae	11.0	1		11	11	11	-1.0
+tsp1	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		12	12	12	0.0
+tsp1	permissive	tsol_wbps	tip	N10	tsol_wbps	15.0	1		15	15	15	3.0
+tsp1	permissive	N11	internal	N10	tasi,tmul,tsag		1		12	12	12	0.0
+tsp1	permissive	tmul	tip	N11	tmul	12.0	1		12	12	12	0.0
+tsp1	permissive	N12	internal	N11	tasi,tsag		1		12	12	12	0.0
+tsp1	permissive	tsag	tip	N12	tsag	13.0	1		13	13	13	1.0
+tsp1	permissive	tasi	tip	N12	tasi	11.0	1		11	11	11	-1.0
+tsp1	permissive	N8	internal	N7	egra,emul		1		11	11	11	-1.0
+tsp1	permissive	emul	tip	N8	emul	11.0	1		11	11	11	0.0
+tsp1	permissive	egra	tip	N8	egra	10.0	1		10	10	10	-1.0
+cub	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	51	51	61	
+cub	permissive	N1	internal	root	hsap,sscr		1		51	51	61	0.0
+cub	permissive	sscr	tip	N1	sscr	63.0	1		63	63	63	12.0
+cub	permissive	hsap	tip	N1	hsap	51.0	1		51	51	51	0.0
+cub	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		51	51	61	0.0
+cub	permissive	mlig	tip	N2	mlig	61.0	1		61	61	61	10.0
+cub	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	13	13	-38.0
+cub	permissive	smed	tip	N3	smed	13.0	1		13	13	13	0.0
+cub	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		8	8	8	-5.0
+cub	permissive	sman	tip	N4	sman	8.0	1		8	8	8	0.0
+cub	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		8	6	8	0.0
+cub	permissive	mcor	tip	N5	mcor	6.0	1		6	6	6	-2.0
+cub	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		8	6	8	0.0
+cub	permissive	hmic	tip	N6	hmic	9.0	1		9	9	9	1.0
+cub	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		8	6	8	0.0
+cub	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		8	6	8	0.0
+cub	permissive	htae	tip	N9	htae	10.0	1		10	10	10	2.0
+cub	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		6	6	6	-2.0
+cub	permissive	tsol_wbps	tip	N10	tsol_wbps	6.0	1		6	6	6	0.0
+cub	permissive	N11	internal	N10	tasi,tmul,tsag		1		6	6	6	0.0
+cub	permissive	tmul	tip	N11	tmul	6.0	1		6	6	6	0.0
+cub	permissive	N12	internal	N11	tasi,tsag		1		6	6	6	0.0
+cub	permissive	tsag	tip	N12	tsag	6.0	1		6	6	6	0.0
+cub	permissive	tasi	tip	N12	tasi	7.0	1		7	7	7	1.0
+cub	permissive	N8	internal	N7	egra,emul		1		5	5	5	-3.0
+cub	permissive	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+cub	permissive	egra	tip	N8	egra	4.0	1		4	4	4	-1.0
+ldla	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	47	47	50	
+ldla	permissive	N1	internal	root	hsap,sscr		1		47	47	50	0.0
+ldla	permissive	sscr	tip	N1	sscr	50.0	1		50	50	50	3.0
+ldla	permissive	hsap	tip	N1	hsap	47.0	1		47	47	47	0.0
+ldla	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		47	47	50	0.0
+ldla	permissive	mlig	tip	N2	mlig	54.0	1		54	54	54	7.0
+ldla	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		34	34	34	-13.0
+ldla	permissive	smed	tip	N3	smed	34.0	1		34	34	34	0.0
+ldla	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		15	15	15	-19.0
+ldla	permissive	sman	tip	N4	sman	9.0	1		9	9	9	-6.0
+ldla	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		15	15	15	0.0
+ldla	permissive	mcor	tip	N5	mcor	15.0	1		15	15	15	0.0
+ldla	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		15	15	15	0.0
+ldla	permissive	hmic	tip	N6	hmic	15.0	1		15	15	15	0.0
+ldla	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		15	14	15	0.0
+ldla	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		15	14	15	0.0
+ldla	permissive	htae	tip	N9	htae	12.0	1		12	12	12	-3.0
+ldla	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		15	15	15	0.0
+ldla	permissive	tsol_wbps	tip	N10	tsol_wbps	19.0	1		19	19	19	4.0
+ldla	permissive	N11	internal	N10	tasi,tmul,tsag		1		15	15	15	0.0
+ldla	permissive	tmul	tip	N11	tmul	15.0	1		15	15	15	0.0
+ldla	permissive	N12	internal	N11	tasi,tsag		1		15	15	15	0.0
+ldla	permissive	tsag	tip	N12	tsag	13.0	1		13	13	13	-2.0
+ldla	permissive	tasi	tip	N12	tasi	22.0	1		22	22	22	7.0
+ldla	permissive	N8	internal	N7	egra,emul		1		14	14	14	-1.0
+ldla	permissive	emul	tip	N8	emul	14.0	1		14	14	14	0.0
+ldla	permissive	egra	tip	N8	egra	13.0	1		13	13	13	-1.0
+vwa	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	72	72	72	
+vwa	permissive	N1	internal	root	hsap,sscr		1		72	72	72	0.0
+vwa	permissive	sscr	tip	N1	sscr	72.0	1		72	72	72	0.0
+vwa	permissive	hsap	tip	N1	hsap	72.0	1		72	72	72	0.0
+vwa	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		72	72	72	0.0
+vwa	permissive	mlig	tip	N2	mlig	104.0	1		104	104	104	32.0
+vwa	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		30	30	30	-42.0
+vwa	permissive	smed	tip	N3	smed	30.0	1		30	30	30	0.0
+vwa	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		9	9	9	-21.0
+vwa	permissive	sman	tip	N4	sman	9.0	1		9	9	9	0.0
+vwa	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		9	8	9	0.0
+vwa	permissive	mcor	tip	N5	mcor	8.0	1		8	8	8	-1.0
+vwa	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		9	8	9	0.0
+vwa	permissive	hmic	tip	N6	hmic	10.0	1		10	10	10	1.0
+vwa	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	7	-2.0
+vwa	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		7	5	7	0.0
+vwa	permissive	htae	tip	N9	htae	5.0	1		5	5	5	-2.0
+vwa	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		7	5	7	0.0
+vwa	permissive	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	-2.0
+vwa	permissive	N11	internal	N10	tasi,tmul,tsag		1		8	8	8	1.0
+vwa	permissive	tmul	tip	N11	tmul	8.0	1		8	8	8	0.0
+vwa	permissive	N12	internal	N11	tasi,tsag		1		8	8	8	0.0
+vwa	permissive	tsag	tip	N12	tsag	8.0	1		8	8	8	0.0
+vwa	permissive	tasi	tip	N12	tasi	8.0	1		8	8	8	0.0
+vwa	permissive	N8	internal	N7	egra,emul		1		7	7	7	0.0
+vwa	permissive	emul	tip	N8	emul	7.0	1		7	7	7	0.0
+vwa	permissive	egra	tip	N8	egra	7.0	1		7	7	7	0.0
+igsf	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	145	145	570	
+igsf	permissive	N1	internal	root	hsap,sscr		1		570	570	570	425.0
+igsf	permissive	sscr	tip	N1	sscr	570.0	1		570	570	570	0.0
+igsf	permissive	hsap	tip	N1	hsap	736.0	1		736	736	736	166.0
+igsf	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		145	145	145	0.0
+igsf	permissive	mlig	tip	N2	mlig	145.0	1		145	145	145	0.0
+igsf	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		142	142	142	-3.0
+igsf	permissive	smed	tip	N3	smed	142.0	1		142	142	142	0.0
+igsf	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		88	77	88	-54.0
+igsf	permissive	sman	tip	N4	sman	77.0	1		77	77	77	-11.0
+igsf	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		88	77	88	0.0
+igsf	permissive	mcor	tip	N5	mcor	88.0	1		88	88	88	0.0
+igsf	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		79	74	79	-9.0
+igsf	permissive	hmic	tip	N6	hmic	74.0	1		74	74	74	-5.0
+igsf	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		79	74	79	0.0
+igsf	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		79	74	79	0.0
+igsf	permissive	htae	tip	N9	htae	79.0	1		79	79	79	0.0
+igsf	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		79	74	79	0.0
+igsf	permissive	tsol_wbps	tip	N10	tsol_wbps	87.0	1		87	87	87	8.0
+igsf	permissive	N11	internal	N10	tasi,tmul,tsag		1		69	68	69	-10.0
+igsf	permissive	tmul	tip	N11	tmul	54.0	1		54	54	54	-15.0
+igsf	permissive	N12	internal	N11	tasi,tsag		1		69	68	69	0.0
+igsf	permissive	tsag	tip	N12	tsag	68.0	1		68	68	68	-1.0
+igsf	permissive	tasi	tip	N12	tasi	69.0	1		69	69	69	0.0
+igsf	permissive	N8	internal	N7	egra,emul		1		66	66	66	-13.0
+igsf	permissive	emul	tip	N8	emul	66.0	1		66	66	66	0.0
+igsf	permissive	egra	tip	N8	egra	61.0	1		61	61	61	-5.0
+fn3	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	97	97	176	
+fn3	permissive	N1	internal	root	hsap,sscr		1		176	176	176	79.0
+fn3	permissive	sscr	tip	N1	sscr	177.0	1		177	177	177	1.0
+fn3	permissive	hsap	tip	N1	hsap	176.0	1		176	176	176	0.0
+fn3	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		97	97	97	0.0
+fn3	permissive	mlig	tip	N2	mlig	97.0	1		97	97	97	0.0
+fn3	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		66	64	66	-31.0
+fn3	permissive	smed	tip	N3	smed	64.0	1		64	64	64	-2.0
+fn3	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		66	64	66	0.0
+fn3	permissive	sman	tip	N4	sman	37.0	1		37	37	37	-29.0
+fn3	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		66	64	66	0.0
+fn3	permissive	mcor	tip	N5	mcor	89.0	1		89	89	89	23.0
+fn3	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		66	64	66	0.0
+fn3	permissive	hmic	tip	N6	hmic	55.0	1		55	55	55	-11.0
+fn3	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		66	64	66	0.0
+fn3	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		92	92	92	26.0
+fn3	permissive	htae	tip	N9	htae	92.0	1		92	92	92	0.0
+fn3	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		95	95	95	3.0
+fn3	permissive	tsol_wbps	tip	N10	tsol_wbps	95.0	1		95	95	95	0.0
+fn3	permissive	N11	internal	N10	tasi,tmul,tsag		1		159	159	174	64.0
+fn3	permissive	tmul	tip	N11	tmul	219.0	1		219	219	219	60.0
+fn3	permissive	N12	internal	N11	tasi,tsag		1		159	159	174	0.0
+fn3	permissive	tsag	tip	N12	tsag	174.0	1		174	174	174	15.0
+fn3	permissive	tasi	tip	N12	tasi	159.0	1		159	159	159	0.0
+fn3	permissive	N8	internal	N7	egra,emul		1		66	64	66	0.0
+fn3	permissive	emul	tip	N8	emul	42.0	1		42	42	42	-24.0
+fn3	permissive	egra	tip	N8	egra	66.0	1		66	66	66	0.0
+egf	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	194	194	212	
+egf	permissive	N1	internal	root	hsap,sscr		1		212	212	212	18.0
+egf	permissive	sscr	tip	N1	sscr	224.0	1		224	224	224	12.0
+egf	permissive	hsap	tip	N1	hsap	212.0	1		212	212	212	0.0
+egf	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		194	194	194	0.0
+egf	permissive	mlig	tip	N2	mlig	194.0	1		194	194	194	0.0
+egf	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		77	77	77	-117.0
+egf	permissive	smed	tip	N3	smed	77.0	1		77	77	77	0.0
+egf	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		50	47	50	-27.0
+egf	permissive	sman	tip	N4	sman	43.0	1		43	43	43	-7.0
+egf	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		50	47	50	0.0
+egf	permissive	mcor	tip	N5	mcor	47.0	1		47	47	47	-3.0
+egf	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		50	47	50	0.0
+egf	permissive	hmic	tip	N6	hmic	52.0	1		52	52	52	2.0
+egf	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		50	47	50	0.0
+egf	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		50	47	50	0.0
+egf	permissive	htae	tip	N9	htae	54.0	1		54	54	54	4.0
+egf	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		50	47	50	0.0
+egf	permissive	tsol_wbps	tip	N10	tsol_wbps	50.0	1		50	50	50	0.0
+egf	permissive	N11	internal	N10	tasi,tmul,tsag		1		45	45	45	-5.0
+egf	permissive	tmul	tip	N11	tmul	42.0	1		42	42	42	-3.0
+egf	permissive	N12	internal	N11	tasi,tsag		1		45	45	45	0.0
+egf	permissive	tsag	tip	N12	tsag	45.0	1		45	45	45	0.0
+egf	permissive	tasi	tip	N12	tasi	45.0	1		45	45	45	0.0
+egf	permissive	N8	internal	N7	egra,emul		1		43	43	43	-7.0
+egf	permissive	emul	tip	N8	emul	40.0	1		40	40	40	-3.0
+egf	permissive	egra	tip	N8	egra	43.0	1		43	43	43	0.0
+cam_named	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+cam_named	permissive	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+cam_named	permissive	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+cam_named	permissive	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+cam_named	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+cam_named	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+cam_named	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+cam_named	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+cam_named	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+cam_named	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+cam_named	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+cam_named	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+cam_named	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+cam_named	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+cam_named	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+cam_named	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+cam_named	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+cam_named	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+cam_named	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+lectin_other	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+lectin_other	permissive	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+lectin_other	permissive	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+lectin_other	permissive	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+lectin_other	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+lectin_other	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+lectin_other	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+lectin_other	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+lectin_other	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+lectin_other	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+lectin_other	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	permissive	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+lectin_other	permissive	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+lectin_other	permissive	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+lectin_other	permissive	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+lectin_other	permissive	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+lectin_other	permissive	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+lectin_other	permissive	N8	internal	N7	egra,emul		0		0	0	0	0.0
+lectin_other	permissive	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+lectin_other	permissive	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+fn3_excl_onco_antigen	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	97	97	176	
+fn3_excl_onco_antigen	permissive	N1	internal	root	hsap,sscr		1		176	176	176	79.0
+fn3_excl_onco_antigen	permissive	sscr	tip	N1	sscr	177.0	1		177	177	177	1.0
+fn3_excl_onco_antigen	permissive	hsap	tip	N1	hsap	176.0	1		176	176	176	0.0
+fn3_excl_onco_antigen	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		97	97	97	0.0
+fn3_excl_onco_antigen	permissive	mlig	tip	N2	mlig	97.0	1		97	97	97	0.0
+fn3_excl_onco_antigen	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		64	64	64	-33.0
+fn3_excl_onco_antigen	permissive	smed	tip	N3	smed	64.0	1		64	64	64	0.0
+fn3_excl_onco_antigen	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		64	55	64	0.0
+fn3_excl_onco_antigen	permissive	sman	tip	N4	sman	37.0	1		37	37	37	-27.0
+fn3_excl_onco_antigen	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		64	55	64	0.0
+fn3_excl_onco_antigen	permissive	mcor	tip	N5	mcor	89.0	1		89	89	89	25.0
+fn3_excl_onco_antigen	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		64	55	64	0.0
+fn3_excl_onco_antigen	permissive	hmic	tip	N6	hmic	55.0	1		55	55	55	-9.0
+fn3_excl_onco_antigen	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		64	55	64	0.0
+fn3_excl_onco_antigen	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		66	66	66	2.0
+fn3_excl_onco_antigen	permissive	htae	tip	N9	htae	66.0	1		66	66	66	0.0
+fn3_excl_onco_antigen	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		70	70	70	4.0
+fn3_excl_onco_antigen	permissive	tsol_wbps	tip	N10	tsol_wbps	70.0	1		70	70	70	0.0
+fn3_excl_onco_antigen	permissive	N11	internal	N10	tasi,tmul,tsag		1		103	103	131	33.0
+fn3_excl_onco_antigen	permissive	tmul	tip	N11	tmul	166.0	1		166	166	166	63.0
+fn3_excl_onco_antigen	permissive	N12	internal	N11	tasi,tsag		1		103	103	131	0.0
+fn3_excl_onco_antigen	permissive	tsag	tip	N12	tsag	131.0	1		131	131	131	28.0
+fn3_excl_onco_antigen	permissive	tasi	tip	N12	tasi	103.0	1		103	103	103	0.0
+fn3_excl_onco_antigen	permissive	N8	internal	N7	egra,emul		1		50	50	50	-14.0
+fn3_excl_onco_antigen	permissive	emul	tip	N8	emul	35.0	1		35	35	35	-15.0
+fn3_excl_onco_antigen	permissive	egra	tip	N8	egra	50.0	1		50	50	50	0.0
+fn3_excl_oaf_and_oncA_like	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	97	97	176	
+fn3_excl_oaf_and_oncA_like	permissive	N1	internal	root	hsap,sscr		1		176	176	176	79.0
+fn3_excl_oaf_and_oncA_like	permissive	sscr	tip	N1	sscr	177.0	1		177	177	177	1.0
+fn3_excl_oaf_and_oncA_like	permissive	hsap	tip	N1	hsap	176.0	1		176	176	176	0.0
+fn3_excl_oaf_and_oncA_like	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		97	97	97	0.0
+fn3_excl_oaf_and_oncA_like	permissive	mlig	tip	N2	mlig	97.0	1		97	97	97	0.0
+fn3_excl_oaf_and_oncA_like	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		64	64	64	-33.0
+fn3_excl_oaf_and_oncA_like	permissive	smed	tip	N3	smed	64.0	1		64	64	64	0.0
+fn3_excl_oaf_and_oncA_like	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		64	55	64	0.0
+fn3_excl_oaf_and_oncA_like	permissive	sman	tip	N4	sman	37.0	1		37	37	37	-27.0
+fn3_excl_oaf_and_oncA_like	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		64	55	64	0.0
+fn3_excl_oaf_and_oncA_like	permissive	mcor	tip	N5	mcor	84.0	1		84	84	84	20.0
+fn3_excl_oaf_and_oncA_like	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		55	55	55	-9.0
+fn3_excl_oaf_and_oncA_like	permissive	hmic	tip	N6	hmic	55.0	1		55	55	55	0.0
+fn3_excl_oaf_and_oncA_like	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		55	47	55	0.0
+fn3_excl_oaf_and_oncA_like	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		55	47	55	0.0
+fn3_excl_oaf_and_oncA_like	permissive	htae	tip	N9	htae	47.0	1		47	47	47	-8.0
+fn3_excl_oaf_and_oncA_like	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		56	56	56	1.0
+fn3_excl_oaf_and_oncA_like	permissive	tsol_wbps	tip	N10	tsol_wbps	56.0	1		56	56	56	0.0
+fn3_excl_oaf_and_oncA_like	permissive	N11	internal	N10	tasi,tmul,tsag		1		64	64	72	8.0
+fn3_excl_oaf_and_oncA_like	permissive	tmul	tip	N11	tmul	82.0	1		82	82	82	18.0
+fn3_excl_oaf_and_oncA_like	permissive	N12	internal	N11	tasi,tsag		1		64	64	72	0.0
+fn3_excl_oaf_and_oncA_like	permissive	tsag	tip	N12	tsag	72.0	1		72	72	72	8.0
+fn3_excl_oaf_and_oncA_like	permissive	tasi	tip	N12	tasi	64.0	1		64	64	64	0.0
+fn3_excl_oaf_and_oncA_like	permissive	N8	internal	N7	egra,emul		1		37	37	37	-18.0
+fn3_excl_oaf_and_oncA_like	permissive	emul	tip	N8	emul	35.0	1		35	35	35	-2.0
+fn3_excl_oaf_and_oncA_like	permissive	egra	tip	N8	egra	37.0	1		37	37	37	0.0
+ALL_ADHESOME	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	893	893	1406	
+ALL_ADHESOME	permissive	N1	internal	root	hsap,sscr		1		1406	1406	1406	513.0
+ALL_ADHESOME	permissive	sscr	tip	N1	sscr	1406.0	1		1406	1406	1406	0.0
+ALL_ADHESOME	permissive	hsap	tip	N1	hsap	1555.0	1		1555	1555	1555	149.0
+ALL_ADHESOME	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		893	893	893	0.0
+ALL_ADHESOME	permissive	mlig	tip	N2	mlig	893.0	1		893	893	893	0.0
+ALL_ADHESOME	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		502	502	502	-391.0
+ALL_ADHESOME	permissive	smed	tip	N3	smed	502.0	1		502	502	502	0.0
+ALL_ADHESOME	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		324	262	324	-178.0
+ALL_ADHESOME	permissive	sman	tip	N4	sman	243.0	1		243	243	243	-81.0
+ALL_ADHESOME	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		324	262	324	0.0
+ALL_ADHESOME	permissive	mcor	tip	N5	mcor	324.0	1		324	324	324	0.0
+ALL_ADHESOME	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		324	262	324	0.0
+ALL_ADHESOME	permissive	hmic	tip	N6	hmic	262.0	1		262	262	262	-62.0
+ALL_ADHESOME	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		324	262	324	0.0
+ALL_ADHESOME	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		342	342	342	18.0
+ALL_ADHESOME	permissive	htae	tip	N9	htae	342.0	1		342	342	342	0.0
+ALL_ADHESOME	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		350	350	350	8.0
+ALL_ADHESOME	permissive	tsol_wbps	tip	N10	tsol_wbps	350.0	1		350	350	350	0.0
+ALL_ADHESOME	permissive	N11	internal	N10	tasi,tmul,tsag		1		387	387	391	37.0
+ALL_ADHESOME	permissive	tmul	tip	N11	tmul	447.0	1		447	447	447	60.0
+ALL_ADHESOME	permissive	N12	internal	N11	tasi,tsag		1		387	387	391	0.0
+ALL_ADHESOME	permissive	tsag	tip	N12	tsag	391.0	1		391	391	391	4.0
+ALL_ADHESOME	permissive	tasi	tip	N12	tasi	387.0	1		387	387	387	0.0
+ALL_ADHESOME	permissive	N8	internal	N7	egra,emul		1		259	259	259	-65.0
+ALL_ADHESOME	permissive	emul	tip	N8	emul	237.0	1		237	237	237	-22.0
+ALL_ADHESOME	permissive	egra	tip	N8	egra	259.0	1		259	259	259	0.0
+oncA_like_FnIII_group	permissive	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncA_like_FnIII_group	permissive	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	permissive	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	0	0	5	0.0
+oncA_like_FnIII_group	permissive	mcor	tip	N5	mcor	5.0	1		5	5	5	5.0
+oncA_like_FnIII_group	permissive	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	5	0.0
+oncA_like_FnIII_group	permissive	hmic	tip	N6	hmic	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	permissive	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	13	2.0
+oncA_like_FnIII_group	permissive	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		18	18	19	16.0
+oncA_like_FnIII_group	permissive	htae	tip	N9	htae	19.0	1		19	19	19	1.0
+oncA_like_FnIII_group	permissive	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		18	18	19	0.0
+oncA_like_FnIII_group	permissive	tsol_wbps	tip	N10	tsol_wbps	18.0	1		18	18	18	0.0
+oncA_like_FnIII_group	permissive	N11	internal	N10	tasi,tmul,tsag		1		47	47	70	29.0
+oncA_like_FnIII_group	permissive	tmul	tip	N11	tmul	89.0	1		89	89	89	42.0
+oncA_like_FnIII_group	permissive	N12	internal	N11	tasi,tsag		1		47	47	70	0.0
+oncA_like_FnIII_group	permissive	tsag	tip	N12	tsag	70.0	1		70	70	70	23.0
+oncA_like_FnIII_group	permissive	tasi	tip	N12	tasi	47.0	1		47	47	47	0.0
+oncA_like_FnIII_group	permissive	N8	internal	N7	egra,emul		1		2	2	13	0.0
+oncA_like_FnIII_group	permissive	emul	tip	N8	emul	2.0	1		2	2	2	0.0
+oncA_like_FnIII_group	permissive	egra	tip	N8	egra	13.0	1		13	13	13	11.0
+taeniid_onco_antigen	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+taeniid_onco_antigen	strict	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+taeniid_onco_antigen	strict	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	strict	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniid_onco_antigen	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+taeniid_onco_antigen	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1	gain	16	16	23	16.0
+taeniid_onco_antigen	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		36	36	36	20.0
+taeniid_onco_antigen	strict	htae	tip	N9	htae	36.0	1		36	36	36	0.0
+taeniid_onco_antigen	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		42	42	42	6.0
+taeniid_onco_antigen	strict	tsol_wbps	tip	N10	tsol_wbps	42.0	1		42	42	42	0.0
+taeniid_onco_antigen	strict	N11	internal	N10	tasi,tmul,tsag		1		59	59	71	17.0
+taeniid_onco_antigen	strict	tmul	tip	N11	tmul	86.0	1		86	86	86	27.0
+taeniid_onco_antigen	strict	N12	internal	N11	tasi,tsag		1		59	59	71	0.0
+taeniid_onco_antigen	strict	tsag	tip	N12	tsag	59.0	1		59	59	59	0.0
+taeniid_onco_antigen	strict	tasi	tip	N12	tasi	71.0	1		71	71	71	12.0
+taeniid_onco_antigen	strict	N8	internal	N7	egra,emul		1		16	16	23	0.0
+taeniid_onco_antigen	strict	emul	tip	N8	emul	16.0	1		16	16	16	0.0
+taeniid_onco_antigen	strict	egra	tip	N8	egra	23.0	1		23	23	23	7.0
+protocadherin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	12	12	28	
+protocadherin	strict	N1	internal	root	hsap,sscr		1		28	28	28	16.0
+protocadherin	strict	sscr	tip	N1	sscr	28.0	1		28	28	28	0.0
+protocadherin	strict	hsap	tip	N1	hsap	65.0	1		65	65	65	37.0
+protocadherin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	20	0.0
+protocadherin	strict	mlig	tip	N2	mlig	12.0	1		12	12	12	0.0
+protocadherin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	20	0.0
+protocadherin	strict	smed	tip	N3	smed	20.0	1		20	20	20	8.0
+protocadherin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		10	9	10	-2.0
+protocadherin	strict	sman	tip	N4	sman	4.0	1		4	4	4	-6.0
+protocadherin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		10	9	10	0.0
+protocadherin	strict	mcor	tip	N5	mcor	9.0	1		9	9	9	-1.0
+protocadherin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+protocadherin	strict	hmic	tip	N6	hmic	10.0	1		10	10	10	0.0
+protocadherin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+protocadherin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+protocadherin	strict	htae	tip	N9	htae	11.0	1		11	11	11	1.0
+protocadherin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+protocadherin	strict	tsol_wbps	tip	N10	tsol_wbps	11.0	1		11	11	11	1.0
+protocadherin	strict	N11	internal	N10	tasi,tmul,tsag		1		10	10	11	0.0
+protocadherin	strict	tmul	tip	N11	tmul	10.0	1		10	10	10	0.0
+protocadherin	strict	N12	internal	N11	tasi,tsag		1		10	10	11	0.0
+protocadherin	strict	tsag	tip	N12	tsag	10.0	1		10	10	10	0.0
+protocadherin	strict	tasi	tip	N12	tasi	11.0	1		11	11	11	1.0
+protocadherin	strict	N8	internal	N7	egra,emul		1		10	10	11	0.0
+protocadherin	strict	emul	tip	N8	emul	10.0	1		10	10	10	0.0
+protocadherin	strict	egra	tip	N8	egra	12.0	1		12	12	12	2.0
+cadherin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	89	89	114	
+cadherin	strict	N1	internal	root	hsap,sscr		1		89	89	114	0.0
+cadherin	strict	sscr	tip	N1	sscr	83.0	1		83	83	83	-6.0
+cadherin	strict	hsap	tip	N1	hsap	114.0	1		114	114	114	25.0
+cadherin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		89	89	114	0.0
+cadherin	strict	mlig	tip	N2	mlig	139.0	1		139	139	139	50.0
+cadherin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		89	89	89	0.0
+cadherin	strict	smed	tip	N3	smed	89.0	1		89	89	89	0.0
+cadherin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		51	43	51	-38.0
+cadherin	strict	sman	tip	N4	sman	43.0	1		43	43	43	-8.0
+cadherin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		51	43	51	0.0
+cadherin	strict	mcor	tip	N5	mcor	51.0	1		51	51	51	0.0
+cadherin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		51	42	51	0.0
+cadherin	strict	hmic	tip	N6	hmic	42.0	1		42	42	42	-9.0
+cadherin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		51	42	51	0.0
+cadherin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		51	42	53	0.0
+cadherin	strict	htae	tip	N9	htae	57.0	1		57	57	57	6.0
+cadherin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		51	42	53	0.0
+cadherin	strict	tsol_wbps	tip	N10	tsol_wbps	53.0	1		53	53	53	2.0
+cadherin	strict	N11	internal	N10	tasi,tmul,tsag		1		45	40	45	-6.0
+cadherin	strict	tmul	tip	N11	tmul	39.0	1		39	39	39	-6.0
+cadherin	strict	N12	internal	N11	tasi,tsag		1		45	40	45	0.0
+cadherin	strict	tsag	tip	N12	tsag	40.0	1		40	40	40	-5.0
+cadherin	strict	tasi	tip	N12	tasi	45.0	1		45	45	45	0.0
+cadherin	strict	N8	internal	N7	egra,emul		1		41	41	41	-10.0
+cadherin	strict	emul	tip	N8	emul	39.0	1		39	39	39	-2.0
+cadherin	strict	egra	tip	N8	egra	41.0	1		41	41	41	0.0
+integrin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	27	
+integrin	strict	N1	internal	root	hsap,sscr		1		27	27	27	23.0
+integrin	strict	sscr	tip	N1	sscr	30.0	1		30	30	30	3.0
+integrin	strict	hsap	tip	N1	hsap	27.0	1		27	27	27	0.0
+integrin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+integrin	strict	mlig	tip	N2	mlig	4.0	1		4	4	4	0.0
+integrin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+integrin	strict	smed	tip	N3	smed	5.0	1		5	5	5	1.0
+integrin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+integrin	strict	sman	tip	N4	sman	4.0	1		4	4	4	0.0
+integrin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+integrin	strict	mcor	tip	N5	mcor	3.0	1		3	3	3	-1.0
+integrin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+integrin	strict	hmic	tip	N6	hmic	4.0	1		4	4	4	0.0
+integrin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+integrin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	1.0
+integrin	strict	htae	tip	N9	htae	9.0	1		9	9	9	4.0
+integrin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+integrin	strict	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+integrin	strict	N11	internal	N10	tasi,tmul,tsag		1		5	5	5	0.0
+integrin	strict	tmul	tip	N11	tmul	5.0	1		5	5	5	0.0
+integrin	strict	N12	internal	N11	tasi,tsag		1		5	5	5	0.0
+integrin	strict	tsag	tip	N12	tsag	5.0	1		5	5	5	0.0
+integrin	strict	tasi	tip	N12	tasi	6.0	1		6	6	6	1.0
+integrin	strict	N8	internal	N7	egra,emul		1		4	4	5	0.0
+integrin	strict	emul	tip	N8	emul	5.0	1		5	5	5	1.0
+integrin	strict	egra	tip	N8	egra	4.0	1		4	4	4	0.0
+selectin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+selectin	strict	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+selectin	strict	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+selectin	strict	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+selectin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+selectin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+selectin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+selectin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+selectin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+selectin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+selectin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+selectin	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+selectin	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+selectin	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+selectin	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+selectin	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+selectin	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+selectin	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+selectin	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+selectin	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+adhesion_gpcr	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	11	11	33	
+adhesion_gpcr	strict	N1	internal	root	hsap,sscr		1		33	33	33	22.0
+adhesion_gpcr	strict	sscr	tip	N1	sscr	35.0	1		35	35	35	2.0
+adhesion_gpcr	strict	hsap	tip	N1	hsap	33.0	1		33	33	33	0.0
+adhesion_gpcr	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	11	0.0
+adhesion_gpcr	strict	mlig	tip	N2	mlig	11.0	1		11	11	11	0.0
+adhesion_gpcr	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-6.0
+adhesion_gpcr	strict	smed	tip	N3	smed	5.0	1		5	5	5	0.0
+adhesion_gpcr	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	1	2	-3.0
+adhesion_gpcr	strict	sman	tip	N4	sman	0.0	0	loss	0	0	0	-2.0
+adhesion_gpcr	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		2	1	2	0.0
+adhesion_gpcr	strict	mcor	tip	N5	mcor	2.0	1		2	2	2	0.0
+adhesion_gpcr	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+adhesion_gpcr	strict	hmic	tip	N6	hmic	1.0	1		1	1	1	0.0
+adhesion_gpcr	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+adhesion_gpcr	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+adhesion_gpcr	strict	htae	tip	N9	htae	1.0	1		1	1	1	0.0
+adhesion_gpcr	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+adhesion_gpcr	strict	tsol_wbps	tip	N10	tsol_wbps	1.0	1		1	1	1	0.0
+adhesion_gpcr	strict	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+adhesion_gpcr	strict	tmul	tip	N11	tmul	1.0	1		1	1	1	0.0
+adhesion_gpcr	strict	N12	internal	N11	tasi,tsag		1		1	1	1	0.0
+adhesion_gpcr	strict	tsag	tip	N12	tsag	1.0	1		1	1	1	0.0
+adhesion_gpcr	strict	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+adhesion_gpcr	strict	N8	internal	N7	egra,emul		0	loss	0	0	0	-1.0
+adhesion_gpcr	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+adhesion_gpcr	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+icam	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	5	
+icam	strict	N1	internal	root	hsap,sscr		1	gain	5	5	5	5.0
+icam	strict	sscr	tip	N1	sscr	6.0	1		6	6	6	1.0
+icam	strict	hsap	tip	N1	hsap	5.0	1		5	5	5	0.0
+icam	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+icam	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+icam	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+icam	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+icam	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+icam	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+icam	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+icam	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+icam	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+icam	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+icam	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+icam	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+icam	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+icam	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+icam	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+icam	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+claudin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	11	11	46	
+claudin	strict	N1	internal	root	hsap,sscr		1		46	46	46	35.0
+claudin	strict	sscr	tip	N1	sscr	53.0	1		53	53	53	7.0
+claudin	strict	hsap	tip	N1	hsap	46.0	1		46	46	46	0.0
+claudin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	14	0.0
+claudin	strict	mlig	tip	N2	mlig	11.0	1		11	11	11	0.0
+claudin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	14	0.0
+claudin	strict	smed	tip	N3	smed	14.0	1		14	14	14	3.0
+claudin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		7	7	7	-4.0
+claudin	strict	sman	tip	N4	sman	7.0	1		7	7	7	0.0
+claudin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-1.0
+claudin	strict	mcor	tip	N5	mcor	6.0	1		6	6	6	0.0
+claudin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-4.0
+claudin	strict	hmic	tip	N6	hmic	2.0	1		2	2	2	0.0
+claudin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+claudin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+claudin	strict	htae	tip	N9	htae	1.0	1		1	1	1	-1.0
+claudin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+claudin	strict	tsol_wbps	tip	N10	tsol_wbps	2.0	1		2	2	2	0.0
+claudin	strict	N11	internal	N10	tasi,tmul,tsag		1		2	2	2	0.0
+claudin	strict	tmul	tip	N11	tmul	1.0	1		1	1	1	-1.0
+claudin	strict	N12	internal	N11	tasi,tsag		1		2	2	2	0.0
+claudin	strict	tsag	tip	N12	tsag	4.0	1		4	4	4	2.0
+claudin	strict	tasi	tip	N12	tasi	2.0	1		2	2	2	0.0
+claudin	strict	N8	internal	N7	egra,emul		1		2	2	2	0.0
+claudin	strict	emul	tip	N8	emul	1.0	1		1	1	1	-1.0
+claudin	strict	egra	tip	N8	egra	3.0	1		3	3	3	1.0
+laminin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	16	16	19	
+laminin	strict	N1	internal	root	hsap,sscr		1		19	19	19	3.0
+laminin	strict	sscr	tip	N1	sscr	20.0	1		20	20	20	1.0
+laminin	strict	hsap	tip	N1	hsap	19.0	1		19	19	19	0.0
+laminin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		16	16	16	0.0
+laminin	strict	mlig	tip	N2	mlig	16.0	1		16	16	16	0.0
+laminin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	11	-5.0
+laminin	strict	smed	tip	N3	smed	11.0	1		11	11	11	0.0
+laminin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-5.0
+laminin	strict	sman	tip	N4	sman	6.0	1		6	6	6	0.0
+laminin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-1.0
+laminin	strict	mcor	tip	N5	mcor	4.0	1		4	4	4	-1.0
+laminin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	strict	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+laminin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	strict	htae	tip	N9	htae	5.0	1		5	5	5	0.0
+laminin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+laminin	strict	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+laminin	strict	N11	internal	N10	tasi,tmul,tsag		1		5	5	5	0.0
+laminin	strict	tmul	tip	N11	tmul	5.0	1		5	5	5	0.0
+laminin	strict	N12	internal	N11	tasi,tsag		1		5	5	5	0.0
+laminin	strict	tsag	tip	N12	tsag	5.0	1		5	5	5	0.0
+laminin	strict	tasi	tip	N12	tasi	5.0	1		5	5	5	0.0
+laminin	strict	N8	internal	N7	egra,emul		1		5	5	5	0.0
+laminin	strict	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+laminin	strict	egra	tip	N8	egra	5.0	1		5	5	5	0.0
+fibronectin_matrix	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	4	
+fibronectin_matrix	strict	N1	internal	root	hsap,sscr		1	gain	4	4	4	4.0
+fibronectin_matrix	strict	sscr	tip	N1	sscr	6.0	1		6	6	6	2.0
+fibronectin_matrix	strict	hsap	tip	N1	hsap	4.0	1		4	4	4	0.0
+fibronectin_matrix	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+fibronectin_matrix	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+fibronectin_matrix	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+fibronectin_matrix	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+fibronectin_matrix	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+fibronectin_matrix	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+aggrecan_link	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	14	
+aggrecan_link	strict	N1	internal	root	hsap,sscr		1	gain	14	14	14	14.0
+aggrecan_link	strict	sscr	tip	N1	sscr	15.0	1		15	15	15	1.0
+aggrecan_link	strict	hsap	tip	N1	hsap	14.0	1		14	14	14	0.0
+aggrecan_link	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+aggrecan_link	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+aggrecan_link	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+aggrecan_link	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+aggrecan_link	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+aggrecan_link	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+aggrecan_link	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+aggrecan_link	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+galectin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	6	6	15	
+galectin	strict	N1	internal	root	hsap,sscr		1		15	15	15	9.0
+galectin	strict	sscr	tip	N1	sscr	15.0	1		15	15	15	0.0
+galectin	strict	hsap	tip	N1	hsap	16.0	1		16	16	16	1.0
+galectin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+galectin	strict	mlig	tip	N2	mlig	6.0	1		6	6	6	0.0
+galectin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-4.0
+galectin	strict	smed	tip	N3	smed	2.0	1		2	2	2	0.0
+galectin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	strict	sman	tip	N4	sman	2.0	1		2	2	2	0.0
+galectin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	strict	mcor	tip	N5	mcor	2.0	1		2	2	2	0.0
+galectin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	strict	hmic	tip	N6	hmic	2.0	1		2	2	2	0.0
+galectin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	strict	htae	tip	N9	htae	2.0	1		2	2	2	0.0
+galectin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+galectin	strict	tsol_wbps	tip	N10	tsol_wbps	2.0	1		2	2	2	0.0
+galectin	strict	N11	internal	N10	tasi,tmul,tsag		1		2	2	2	0.0
+galectin	strict	tmul	tip	N11	tmul	2.0	1		2	2	2	0.0
+galectin	strict	N12	internal	N11	tasi,tsag		1		2	2	2	0.0
+galectin	strict	tsag	tip	N12	tsag	2.0	1		2	2	2	0.0
+galectin	strict	tasi	tip	N12	tasi	2.0	1		2	2	2	0.0
+galectin	strict	N8	internal	N7	egra,emul		1		1	1	1	-1.0
+galectin	strict	emul	tip	N8	emul	1.0	1		1	1	1	0.0
+galectin	strict	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+lectin_ctype	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	84	84	86	
+lectin_ctype	strict	N1	internal	root	hsap,sscr		1		84	84	86	0.0
+lectin_ctype	strict	sscr	tip	N1	sscr	90.0	1		90	90	90	6.0
+lectin_ctype	strict	hsap	tip	N1	hsap	84.0	1		84	84	84	0.0
+lectin_ctype	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		84	84	86	0.0
+lectin_ctype	strict	mlig	tip	N2	mlig	86.0	1		86	86	86	2.0
+lectin_ctype	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		45	45	45	-39.0
+lectin_ctype	strict	smed	tip	N3	smed	45.0	1		45	45	45	0.0
+lectin_ctype	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		8	8	8	-37.0
+lectin_ctype	strict	sman	tip	N4	sman	8.0	1		8	8	8	0.0
+lectin_ctype	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		7	7	7	-1.0
+lectin_ctype	strict	mcor	tip	N5	mcor	7.0	1		7	7	7	0.0
+lectin_ctype	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-2.0
+lectin_ctype	strict	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+lectin_ctype	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+lectin_ctype	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	-1.0
+lectin_ctype	strict	htae	tip	N9	htae	2.0	1		2	2	2	-2.0
+lectin_ctype	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+lectin_ctype	strict	tsol_wbps	tip	N10	tsol_wbps	4.0	1		4	4	4	0.0
+lectin_ctype	strict	N11	internal	N10	tasi,tmul,tsag		1		4	4	4	0.0
+lectin_ctype	strict	tmul	tip	N11	tmul	4.0	1		4	4	4	0.0
+lectin_ctype	strict	N12	internal	N11	tasi,tsag		1		4	4	4	0.0
+lectin_ctype	strict	tsag	tip	N12	tsag	5.0	1		5	5	5	1.0
+lectin_ctype	strict	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+lectin_ctype	strict	N8	internal	N7	egra,emul		1		5	5	5	0.0
+lectin_ctype	strict	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+lectin_ctype	strict	egra	tip	N8	egra	6.0	1		6	6	6	1.0
+prok_invasin_intimin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+prok_invasin_intimin	strict	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+prok_invasin_intimin	strict	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_invasin_intimin	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+prok_invasin_intimin	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+prok_invasin_intimin	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+prok_invasin_intimin	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+prok_invasin_intimin	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+prok_adhesin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+prok_adhesin	strict	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+prok_adhesin	strict	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+prok_adhesin	strict	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+prok_adhesin	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+prok_adhesin	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+prok_adhesin	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+prok_adhesin	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+prok_adhesin	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+prok_adhesin	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+prok_adhesin	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+collagen	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	29	29	77	
+collagen	strict	N1	internal	root	hsap,sscr		1		77	77	77	48.0
+collagen	strict	sscr	tip	N1	sscr	77.0	1		77	77	77	0.0
+collagen	strict	hsap	tip	N1	hsap	79.0	1		79	79	79	2.0
+collagen	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		29	29	29	0.0
+collagen	strict	mlig	tip	N2	mlig	29.0	1		29	29	29	0.0
+collagen	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		17	17	17	-12.0
+collagen	strict	smed	tip	N3	smed	17.0	1		17	17	17	0.0
+collagen	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		11	11	11	-6.0
+collagen	strict	sman	tip	N4	sman	11.0	1		11	11	11	0.0
+collagen	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		10	10	10	-1.0
+collagen	strict	mcor	tip	N5	mcor	10.0	1		10	10	10	0.0
+collagen	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+collagen	strict	hmic	tip	N6	hmic	10.0	1		10	10	10	0.0
+collagen	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+collagen	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+collagen	strict	htae	tip	N9	htae	16.0	1		16	16	16	6.0
+collagen	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		10	10	11	0.0
+collagen	strict	tsol_wbps	tip	N10	tsol_wbps	11.0	1		11	11	11	1.0
+collagen	strict	N11	internal	N10	tasi,tmul,tsag		1		10	10	10	0.0
+collagen	strict	tmul	tip	N11	tmul	9.0	1		9	9	9	-1.0
+collagen	strict	N12	internal	N11	tasi,tsag		1		10	10	10	0.0
+collagen	strict	tsag	tip	N12	tsag	10.0	1		10	10	10	0.0
+collagen	strict	tasi	tip	N12	tasi	10.0	1		10	10	10	0.0
+collagen	strict	N8	internal	N7	egra,emul		1		10	10	10	0.0
+collagen	strict	emul	tip	N8	emul	10.0	1		10	10	10	0.0
+collagen	strict	egra	tip	N8	egra	8.0	1		8	8	8	-2.0
+alpha_catulin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	1	1	1	
+alpha_catulin	strict	N1	internal	root	hsap,sscr		1		1	1	1	0.0
+alpha_catulin	strict	sscr	tip	N1	sscr	0.0	0	loss	0	0	0	-1.0
+alpha_catulin	strict	hsap	tip	N1	hsap	1.0	1		1	1	1	0.0
+alpha_catulin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+alpha_catulin	strict	mlig	tip	N2	mlig	1.0	1		1	1	1	0.0
+alpha_catulin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+alpha_catulin	strict	smed	tip	N3	smed	1.0	1		1	1	1	0.0
+alpha_catulin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0	loss	0	0	0	-1.0
+alpha_catulin	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+alpha_catulin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+alpha_catulin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+alpha_catulin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+alpha_catulin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+alpha_catulin	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+alpha_catulin	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+alpha_catulin	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+alpha_catulin	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+alpha_catulin	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+alpha_catulin	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+alpha_catulin	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+alpha_catulin	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+alpha_catulin	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+catenin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	9	9	10	
+catenin	strict	N1	internal	root	hsap,sscr		1		9	9	10	0.0
+catenin	strict	sscr	tip	N1	sscr	10.0	1		10	10	10	1.0
+catenin	strict	hsap	tip	N1	hsap	9.0	1		9	9	9	0.0
+catenin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		9	9	10	0.0
+catenin	strict	mlig	tip	N2	mlig	12.0	1		12	12	12	3.0
+catenin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-4.0
+catenin	strict	smed	tip	N3	smed	5.0	1		5	5	5	0.0
+catenin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	strict	sman	tip	N4	sman	5.0	1		5	5	5	0.0
+catenin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	strict	mcor	tip	N5	mcor	5.0	1		5	5	5	0.0
+catenin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	strict	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+catenin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+catenin	strict	htae	tip	N9	htae	5.0	1		5	5	5	0.0
+catenin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+catenin	strict	tsol_wbps	tip	N10	tsol_wbps	4.0	1		4	4	4	-1.0
+catenin	strict	N11	internal	N10	tasi,tmul,tsag		1		5	4	5	0.0
+catenin	strict	tmul	tip	N11	tmul	5.0	1		5	5	5	0.0
+catenin	strict	N12	internal	N11	tasi,tsag		1		4	4	4	-1.0
+catenin	strict	tsag	tip	N12	tsag	4.0	1		4	4	4	0.0
+catenin	strict	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+catenin	strict	N8	internal	N7	egra,emul		1		5	5	5	0.0
+catenin	strict	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+catenin	strict	egra	tip	N8	egra	8.0	1		8	8	8	3.0
+vinculin_talin	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	5	5	7	
+vinculin_talin	strict	N1	internal	root	hsap,sscr		1		7	7	7	2.0
+vinculin_talin	strict	sscr	tip	N1	sscr	8.0	1		8	8	8	1.0
+vinculin_talin	strict	hsap	tip	N1	hsap	7.0	1		7	7	7	0.0
+vinculin_talin	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+vinculin_talin	strict	mlig	tip	N2	mlig	5.0	1		5	5	5	0.0
+vinculin_talin	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+vinculin_talin	strict	smed	tip	N3	smed	5.0	1		5	5	5	0.0
+vinculin_talin	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	strict	sman	tip	N4	sman	4.0	1		4	4	4	-1.0
+vinculin_talin	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	strict	mcor	tip	N5	mcor	6.0	1		6	6	6	1.0
+vinculin_talin	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	strict	hmic	tip	N6	hmic	4.0	1		4	4	4	-1.0
+vinculin_talin	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	strict	htae	tip	N9	htae	3.0	1		3	3	3	-2.0
+vinculin_talin	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+vinculin_talin	strict	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+vinculin_talin	strict	N11	internal	N10	tasi,tmul,tsag		1		4	4	4	-1.0
+vinculin_talin	strict	tmul	tip	N11	tmul	4.0	1		4	4	4	0.0
+vinculin_talin	strict	N12	internal	N11	tasi,tsag		1		4	4	4	0.0
+vinculin_talin	strict	tsag	tip	N12	tsag	4.0	1		4	4	4	0.0
+vinculin_talin	strict	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+vinculin_talin	strict	N8	internal	N7	egra,emul		1		5	5	5	0.0
+vinculin_talin	strict	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+vinculin_talin	strict	egra	tip	N8	egra	5.0	1		5	5	5	0.0
+tsp1	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	12	12	17	
+tsp1	strict	N1	internal	root	hsap,sscr		1		17	17	17	5.0
+tsp1	strict	sscr	tip	N1	sscr	17.0	1		17	17	17	0.0
+tsp1	strict	hsap	tip	N1	hsap	21.0	1		21	21	21	4.0
+tsp1	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	13	0.0
+tsp1	strict	mlig	tip	N2	mlig	12.0	1		12	12	12	0.0
+tsp1	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	13	0.0
+tsp1	strict	smed	tip	N3	smed	13.0	1		13	13	13	1.0
+tsp1	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		4	4	4	-8.0
+tsp1	strict	sman	tip	N4	sman	4.0	1		4	4	4	0.0
+tsp1	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	2	3	-1.0
+tsp1	strict	mcor	tip	N5	mcor	1.0	1		1	1	1	-2.0
+tsp1	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	2	3	0.0
+tsp1	strict	hmic	tip	N6	hmic	3.0	1		3	3	3	0.0
+tsp1	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-1.0
+tsp1	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+tsp1	strict	htae	tip	N9	htae	1.0	1		1	1	1	-1.0
+tsp1	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+tsp1	strict	tsol_wbps	tip	N10	tsol_wbps	2.0	1		2	2	2	0.0
+tsp1	strict	N11	internal	N10	tasi,tmul,tsag		1		2	2	2	0.0
+tsp1	strict	tmul	tip	N11	tmul	3.0	1		3	3	3	1.0
+tsp1	strict	N12	internal	N11	tasi,tsag		1		1	1	1	-1.0
+tsp1	strict	tsag	tip	N12	tsag	1.0	1		1	1	1	0.0
+tsp1	strict	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+tsp1	strict	N8	internal	N7	egra,emul		1		2	2	2	0.0
+tsp1	strict	emul	tip	N8	emul	2.0	1		2	2	2	0.0
+tsp1	strict	egra	tip	N8	egra	2.0	1		2	2	2	0.0
+cub	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	15	15	15	
+cub	strict	N1	internal	root	hsap,sscr		1		15	15	15	0.0
+cub	strict	sscr	tip	N1	sscr	15.0	1		15	15	15	0.0
+cub	strict	hsap	tip	N1	hsap	15.0	1		15	15	15	0.0
+cub	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		15	15	15	0.0
+cub	strict	mlig	tip	N2	mlig	15.0	1		15	15	15	0.0
+cub	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-13.0
+cub	strict	smed	tip	N3	smed	2.0	1		2	2	2	0.0
+cub	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+cub	strict	sman	tip	N4	sman	2.0	1		2	2	2	0.0
+cub	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+cub	strict	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+cub	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	0	1	0.0
+cub	strict	hmic	tip	N6	hmic	0.0	0	loss	0	0	0	-1.0
+cub	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	0	1	0.0
+cub	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	0	1	0.0
+cub	strict	htae	tip	N9	htae	0.0	0	loss	0	0	0	-1.0
+cub	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	0	1	0.0
+cub	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0	loss	0	0	0	-1.0
+cub	strict	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+cub	strict	tmul	tip	N11	tmul	1.0	1		1	1	1	0.0
+cub	strict	N12	internal	N11	tasi,tsag		1		1	1	1	0.0
+cub	strict	tsag	tip	N12	tsag	1.0	1		1	1	1	0.0
+cub	strict	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+cub	strict	N8	internal	N7	egra,emul		1		1	1	1	0.0
+cub	strict	emul	tip	N8	emul	1.0	1		1	1	1	0.0
+cub	strict	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+ldla	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	9	9	10	
+ldla	strict	N1	internal	root	hsap,sscr		1		9	9	9	0.0
+ldla	strict	sscr	tip	N1	sscr	8.0	1		8	8	8	-1.0
+ldla	strict	hsap	tip	N1	hsap	9.0	1		9	9	9	0.0
+ldla	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		9	9	10	0.0
+ldla	strict	mlig	tip	N2	mlig	21.0	1		21	21	21	12.0
+ldla	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		9	9	10	0.0
+ldla	strict	smed	tip	N3	smed	10.0	1		10	10	10	1.0
+ldla	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		4	4	4	-5.0
+ldla	strict	sman	tip	N4	sman	4.0	1		4	4	4	0.0
+ldla	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	3	3	-1.0
+ldla	strict	mcor	tip	N5	mcor	1.0	1		1	1	1	-2.0
+ldla	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+ldla	strict	hmic	tip	N6	hmic	3.0	1		3	3	3	0.0
+ldla	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+ldla	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-2.0
+ldla	strict	htae	tip	N9	htae	1.0	1		1	1	1	0.0
+ldla	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+ldla	strict	tsol_wbps	tip	N10	tsol_wbps	1.0	1		1	1	1	0.0
+ldla	strict	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+ldla	strict	tmul	tip	N11	tmul	1.0	1		1	1	1	0.0
+ldla	strict	N12	internal	N11	tasi,tsag		1		2	2	2	1.0
+ldla	strict	tsag	tip	N12	tsag	2.0	1		2	2	2	0.0
+ldla	strict	tasi	tip	N12	tasi	2.0	1		2	2	2	0.0
+ldla	strict	N8	internal	N7	egra,emul		1		3	3	3	0.0
+ldla	strict	emul	tip	N8	emul	3.0	1		3	3	3	0.0
+ldla	strict	egra	tip	N8	egra	3.0	1		3	3	3	0.0
+vwa	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	0	0	25	
+vwa	strict	N1	internal	root	hsap,sscr		1		25	25	25	25.0
+vwa	strict	sscr	tip	N1	sscr	25.0	1		25	25	25	0.0
+vwa	strict	hsap	tip	N1	hsap	29.0	1		29	29	29	4.0
+vwa	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		0	0	1	0.0
+vwa	strict	mlig	tip	N2	mlig	0.0	0	loss	0	0	0	0.0
+vwa	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		0	0	1	0.0
+vwa	strict	smed	tip	N3	smed	1.0	1		1	1	1	1.0
+vwa	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0	loss	0	0	0	0.0
+vwa	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+vwa	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+vwa	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+vwa	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+vwa	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+vwa	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+vwa	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+vwa	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+vwa	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+vwa	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+vwa	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+vwa	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+vwa	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+vwa	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+vwa	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+vwa	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+vwa	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+vwa	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+igsf	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	75	75	273	
+igsf	strict	N1	internal	root	hsap,sscr		1		273	273	273	198.0
+igsf	strict	sscr	tip	N1	sscr	273.0	1		273	273	273	0.0
+igsf	strict	hsap	tip	N1	hsap	314.0	1		314	314	314	41.0
+igsf	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		75	75	95	0.0
+igsf	strict	mlig	tip	N2	mlig	75.0	1		75	75	75	0.0
+igsf	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		75	75	95	0.0
+igsf	strict	smed	tip	N3	smed	95.0	1		95	95	95	20.0
+igsf	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		48	48	48	-27.0
+igsf	strict	sman	tip	N4	sman	48.0	1		48	48	48	0.0
+igsf	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		42	35	42	-6.0
+igsf	strict	mcor	tip	N5	mcor	30.0	1		30	30	30	-12.0
+igsf	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		42	35	42	0.0
+igsf	strict	hmic	tip	N6	hmic	42.0	1		42	42	42	0.0
+igsf	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		35	35	35	-7.0
+igsf	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		28	22	28	-7.0
+igsf	strict	htae	tip	N9	htae	20.0	1		20	20	20	-8.0
+igsf	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		28	22	28	0.0
+igsf	strict	tsol_wbps	tip	N10	tsol_wbps	22.0	1		22	22	22	-6.0
+igsf	strict	N11	internal	N10	tasi,tmul,tsag		1		28	28	28	0.0
+igsf	strict	tmul	tip	N11	tmul	28.0	1		28	28	28	0.0
+igsf	strict	N12	internal	N11	tasi,tsag		1		36	36	36	8.0
+igsf	strict	tsag	tip	N12	tsag	36.0	1		36	36	36	0.0
+igsf	strict	tasi	tip	N12	tasi	40.0	1		40	40	40	4.0
+igsf	strict	N8	internal	N7	egra,emul		1		35	35	35	0.0
+igsf	strict	emul	tip	N8	emul	35.0	1		35	35	35	0.0
+igsf	strict	egra	tip	N8	egra	35.0	1		35	35	35	0.0
+fn3	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	48	48	83	
+fn3	strict	N1	internal	root	hsap,sscr		1		83	83	83	35.0
+fn3	strict	sscr	tip	N1	sscr	83.0	1		83	83	83	0.0
+fn3	strict	hsap	tip	N1	hsap	85.0	1		85	85	85	2.0
+fn3	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		48	48	48	0.0
+fn3	strict	mlig	tip	N2	mlig	48.0	1		48	48	48	0.0
+fn3	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		26	26	26	-22.0
+fn3	strict	smed	tip	N3	smed	26.0	1		26	26	26	0.0
+fn3	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		26	26	26	0.0
+fn3	strict	sman	tip	N4	sman	19.0	1		19	19	19	-7.0
+fn3	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		26	26	26	0.0
+fn3	strict	mcor	tip	N5	mcor	26.0	1		26	26	26	0.0
+fn3	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		26	26	26	0.0
+fn3	strict	hmic	tip	N6	hmic	24.0	1		24	24	24	-2.0
+fn3	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		26	26	31	0.0
+fn3	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		33	33	37	7.0
+fn3	strict	htae	tip	N9	htae	37.0	1		37	37	37	4.0
+fn3	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		33	33	37	0.0
+fn3	strict	tsol_wbps	tip	N10	tsol_wbps	33.0	1		33	33	33	0.0
+fn3	strict	N11	internal	N10	tasi,tmul,tsag		1		79	79	84	46.0
+fn3	strict	tmul	tip	N11	tmul	91.0	1		91	91	91	12.0
+fn3	strict	N12	internal	N11	tasi,tsag		1		79	79	84	0.0
+fn3	strict	tsag	tip	N12	tsag	79.0	1		79	79	79	0.0
+fn3	strict	tasi	tip	N12	tasi	84.0	1		84	84	84	5.0
+fn3	strict	N8	internal	N7	egra,emul		1		26	26	31	0.0
+fn3	strict	emul	tip	N8	emul	18.0	1		18	18	18	-8.0
+fn3	strict	egra	tip	N8	egra	31.0	1		31	31	31	5.0
+egf	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	47	47	84	
+egf	strict	N1	internal	root	hsap,sscr		1		84	84	84	37.0
+egf	strict	sscr	tip	N1	sscr	90.0	1		90	90	90	6.0
+egf	strict	hsap	tip	N1	hsap	84.0	1		84	84	84	0.0
+egf	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		47	47	47	0.0
+egf	strict	mlig	tip	N2	mlig	47.0	1		47	47	47	0.0
+egf	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		22	22	22	-25.0
+egf	strict	smed	tip	N3	smed	22.0	1		22	22	22	0.0
+egf	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		11	11	11	-11.0
+egf	strict	sman	tip	N4	sman	11.0	1		11	11	11	0.0
+egf	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		9	9	9	-2.0
+egf	strict	mcor	tip	N5	mcor	7.0	1		7	7	7	-2.0
+egf	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		9	9	9	0.0
+egf	strict	hmic	tip	N6	hmic	9.0	1		9	9	9	0.0
+egf	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		9	9	9	0.0
+egf	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		9	7	9	0.0
+egf	strict	htae	tip	N9	htae	7.0	1		7	7	7	-2.0
+egf	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		9	7	9	0.0
+egf	strict	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	-4.0
+egf	strict	N11	internal	N10	tasi,tmul,tsag		1		9	9	9	0.0
+egf	strict	tmul	tip	N11	tmul	9.0	1		9	9	9	0.0
+egf	strict	N12	internal	N11	tasi,tsag		1		10	10	10	1.0
+egf	strict	tsag	tip	N12	tsag	10.0	1		10	10	10	0.0
+egf	strict	tasi	tip	N12	tasi	10.0	1		10	10	10	0.0
+egf	strict	N8	internal	N7	egra,emul		1		9	9	9	0.0
+egf	strict	emul	tip	N8	emul	9.0	1		9	9	9	0.0
+egf	strict	egra	tip	N8	egra	9.0	1		9	9	9	0.0
+cam_named	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+cam_named	strict	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+cam_named	strict	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+cam_named	strict	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+cam_named	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+cam_named	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+cam_named	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+cam_named	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+cam_named	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+cam_named	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+cam_named	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+cam_named	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+cam_named	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+cam_named	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+cam_named	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+cam_named	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+cam_named	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+cam_named	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+cam_named	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+cam_named	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+lectin_other	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+lectin_other	strict	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+lectin_other	strict	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+lectin_other	strict	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+lectin_other	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+lectin_other	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+lectin_other	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+lectin_other	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+lectin_other	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+lectin_other	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+lectin_other	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+lectin_other	strict	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+lectin_other	strict	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+lectin_other	strict	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+lectin_other	strict	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+lectin_other	strict	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+lectin_other	strict	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+lectin_other	strict	N8	internal	N7	egra,emul		0		0	0	0	0.0
+lectin_other	strict	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+lectin_other	strict	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+fn3_excl_onco_antigen	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	48	48	83	
+fn3_excl_onco_antigen	strict	N1	internal	root	hsap,sscr		1		83	83	83	35.0
+fn3_excl_onco_antigen	strict	sscr	tip	N1	sscr	83.0	1		83	83	83	0.0
+fn3_excl_onco_antigen	strict	hsap	tip	N1	hsap	85.0	1		85	85	85	2.0
+fn3_excl_onco_antigen	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		48	48	48	0.0
+fn3_excl_onco_antigen	strict	mlig	tip	N2	mlig	48.0	1		48	48	48	0.0
+fn3_excl_onco_antigen	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		26	26	26	-22.0
+fn3_excl_onco_antigen	strict	smed	tip	N3	smed	26.0	1		26	26	26	0.0
+fn3_excl_onco_antigen	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		26	24	26	0.0
+fn3_excl_onco_antigen	strict	sman	tip	N4	sman	19.0	1		19	19	19	-7.0
+fn3_excl_onco_antigen	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		26	24	26	0.0
+fn3_excl_onco_antigen	strict	mcor	tip	N5	mcor	26.0	1		26	26	26	0.0
+fn3_excl_onco_antigen	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		24	24	24	-2.0
+fn3_excl_onco_antigen	strict	hmic	tip	N6	hmic	24.0	1		24	24	24	0.0
+fn3_excl_onco_antigen	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		15	12	15	-9.0
+fn3_excl_onco_antigen	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		15	11	15	0.0
+fn3_excl_onco_antigen	strict	htae	tip	N9	htae	11.0	1		11	11	11	-4.0
+fn3_excl_onco_antigen	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		15	11	15	0.0
+fn3_excl_onco_antigen	strict	tsol_wbps	tip	N10	tsol_wbps	10.0	1		10	10	10	-5.0
+fn3_excl_onco_antigen	strict	N11	internal	N10	tasi,tmul,tsag		1		31	31	37	16.0
+fn3_excl_onco_antigen	strict	tmul	tip	N11	tmul	39.0	1		39	39	39	8.0
+fn3_excl_onco_antigen	strict	N12	internal	N11	tasi,tsag		1		31	31	37	0.0
+fn3_excl_onco_antigen	strict	tsag	tip	N12	tsag	37.0	1		37	37	37	6.0
+fn3_excl_onco_antigen	strict	tasi	tip	N12	tasi	31.0	1		31	31	31	0.0
+fn3_excl_onco_antigen	strict	N8	internal	N7	egra,emul		1		15	12	15	0.0
+fn3_excl_onco_antigen	strict	emul	tip	N8	emul	12.0	1		12	12	12	-3.0
+fn3_excl_onco_antigen	strict	egra	tip	N8	egra	15.0	1		15	15	15	0.0
+fn3_excl_oaf_and_oncA_like	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	48	48	83	
+fn3_excl_oaf_and_oncA_like	strict	N1	internal	root	hsap,sscr		1		83	83	83	35.0
+fn3_excl_oaf_and_oncA_like	strict	sscr	tip	N1	sscr	83.0	1		83	83	83	0.0
+fn3_excl_oaf_and_oncA_like	strict	hsap	tip	N1	hsap	85.0	1		85	85	85	2.0
+fn3_excl_oaf_and_oncA_like	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		48	48	48	0.0
+fn3_excl_oaf_and_oncA_like	strict	mlig	tip	N2	mlig	48.0	1		48	48	48	0.0
+fn3_excl_oaf_and_oncA_like	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		26	26	26	-22.0
+fn3_excl_oaf_and_oncA_like	strict	smed	tip	N3	smed	26.0	1		26	26	26	0.0
+fn3_excl_oaf_and_oncA_like	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		24	24	24	-2.0
+fn3_excl_oaf_and_oncA_like	strict	sman	tip	N4	sman	19.0	1		19	19	19	-5.0
+fn3_excl_oaf_and_oncA_like	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		24	24	24	0.0
+fn3_excl_oaf_and_oncA_like	strict	mcor	tip	N5	mcor	24.0	1		24	24	24	0.0
+fn3_excl_oaf_and_oncA_like	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		24	24	24	0.0
+fn3_excl_oaf_and_oncA_like	strict	hmic	tip	N6	hmic	24.0	1		24	24	24	0.0
+fn3_excl_oaf_and_oncA_like	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		13	12	13	-11.0
+fn3_excl_oaf_and_oncA_like	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		13	10	13	0.0
+fn3_excl_oaf_and_oncA_like	strict	htae	tip	N9	htae	10.0	1		10	10	10	-3.0
+fn3_excl_oaf_and_oncA_like	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		13	10	13	0.0
+fn3_excl_oaf_and_oncA_like	strict	tsol_wbps	tip	N10	tsol_wbps	10.0	1		10	10	10	-3.0
+fn3_excl_oaf_and_oncA_like	strict	N11	internal	N10	tasi,tmul,tsag		1		21	21	21	8.0
+fn3_excl_oaf_and_oncA_like	strict	tmul	tip	N11	tmul	21.0	1		21	21	21	0.0
+fn3_excl_oaf_and_oncA_like	strict	N12	internal	N11	tasi,tsag		1		25	25	25	4.0
+fn3_excl_oaf_and_oncA_like	strict	tsag	tip	N12	tsag	25.0	1		25	25	25	0.0
+fn3_excl_oaf_and_oncA_like	strict	tasi	tip	N12	tasi	26.0	1		26	26	26	1.0
+fn3_excl_oaf_and_oncA_like	strict	N8	internal	N7	egra,emul		1		13	12	13	0.0
+fn3_excl_oaf_and_oncA_like	strict	emul	tip	N8	emul	12.0	1		12	12	12	-1.0
+fn3_excl_oaf_and_oncA_like	strict	egra	tip	N8	egra	13.0	1		13	13	13	0.0
+ALL_ADHESOME	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	422	422	748	
+ALL_ADHESOME	strict	N1	internal	root	hsap,sscr		1		748	748	748	326.0
+ALL_ADHESOME	strict	sscr	tip	N1	sscr	748.0	1		748	748	748	0.0
+ALL_ADHESOME	strict	hsap	tip	N1	hsap	799.0	1		799	799	799	51.0
+ALL_ADHESOME	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		422	422	422	0.0
+ALL_ADHESOME	strict	mlig	tip	N2	mlig	422.0	1		422	422	422	0.0
+ALL_ADHESOME	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		299	299	299	-123.0
+ALL_ADHESOME	strict	smed	tip	N3	smed	299.0	1		299	299	299	0.0
+ALL_ADHESOME	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		144	144	144	-155.0
+ALL_ADHESOME	strict	sman	tip	N4	sman	142.0	1		142	142	142	-2.0
+ALL_ADHESOME	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		144	144	144	0.0
+ALL_ADHESOME	strict	mcor	tip	N5	mcor	144.0	1		144	144	144	0.0
+ALL_ADHESOME	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		144	144	144	0.0
+ALL_ADHESOME	strict	hmic	tip	N6	hmic	133.0	1		133	133	133	-11.0
+ALL_ADHESOME	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		144	144	146	0.0
+ALL_ADHESOME	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		161	161	163	17.0
+ALL_ADHESOME	strict	htae	tip	N9	htae	163.0	1		163	163	163	2.0
+ALL_ADHESOME	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		161	161	163	0.0
+ALL_ADHESOME	strict	tsol_wbps	tip	N10	tsol_wbps	161.0	1		161	161	161	0.0
+ALL_ADHESOME	strict	N11	internal	N10	tasi,tmul,tsag		1		203	203	214	42.0
+ALL_ADHESOME	strict	tmul	tip	N11	tmul	222.0	1		222	222	222	19.0
+ALL_ADHESOME	strict	N12	internal	N11	tasi,tsag		1		203	203	214	0.0
+ALL_ADHESOME	strict	tsag	tip	N12	tsag	203.0	1		203	203	203	0.0
+ALL_ADHESOME	strict	tasi	tip	N12	tasi	214.0	1		214	214	214	11.0
+ALL_ADHESOME	strict	N8	internal	N7	egra,emul		1		144	144	146	0.0
+ALL_ADHESOME	strict	emul	tip	N8	emul	131.0	1		131	131	131	-13.0
+ALL_ADHESOME	strict	egra	tip	N8	egra	146.0	1		146	146	146	2.0
+oncA_like_FnIII_group	strict	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncA_like_FnIII_group	strict	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+oncA_like_FnIII_group	strict	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	strict	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	strict	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	strict	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	strict	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	strict	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	strict	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	strict	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	strict	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	0	0	5	0.0
+oncA_like_FnIII_group	strict	mcor	tip	N5	mcor	5.0	1		5	5	5	5.0
+oncA_like_FnIII_group	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	5	0.0
+oncA_like_FnIII_group	strict	hmic	tip	N6	hmic	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	13	2.0
+oncA_like_FnIII_group	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		18	18	19	16.0
+oncA_like_FnIII_group	strict	htae	tip	N9	htae	19.0	1		19	19	19	1.0
+oncA_like_FnIII_group	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		18	18	19	0.0
+oncA_like_FnIII_group	strict	tsol_wbps	tip	N10	tsol_wbps	18.0	1		18	18	18	0.0
+oncA_like_FnIII_group	strict	N11	internal	N10	tasi,tmul,tsag		1		47	47	70	29.0
+oncA_like_FnIII_group	strict	tmul	tip	N11	tmul	89.0	1		89	89	89	42.0
+oncA_like_FnIII_group	strict	N12	internal	N11	tasi,tsag		1		47	47	70	0.0
+oncA_like_FnIII_group	strict	tsag	tip	N12	tsag	70.0	1		70	70	70	23.0
+oncA_like_FnIII_group	strict	tasi	tip	N12	tasi	47.0	1		47	47	47	0.0
+oncA_like_FnIII_group	strict	N8	internal	N7	egra,emul		1		2	2	13	0.0
+oncA_like_FnIII_group	strict	emul	tip	N8	emul	2.0	1		2	2	2	0.0
+oncA_like_FnIII_group	strict	egra	tip	N8	egra	13.0	1		13	13	13	11.0

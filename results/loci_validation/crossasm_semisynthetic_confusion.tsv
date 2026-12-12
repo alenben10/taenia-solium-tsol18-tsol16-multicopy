@@ -1,0 +1,21 @@
+op	truth	absent	not_assessable	present	present_degraded	n	n_correct	accuracy
+break_in_flank	present	0.0	0.0	4.0	0.0	4	4	1.0
+break_in_locus	present_or_not_assessable	0.0	0.0	4.0	0.0	4	4	1.0
+delete	absent	8.0	4.0	0.0	0.0	12	8	0.6667
+delete_break	not_assessable	0.0	5.0	0.0	0.0	5	5	1.0
+delete_break_flank	not_assessable	0.0	5.0	0.0	0.0	5	5	1.0
+delete_edge	not_assessable	0.0	4.0	0.0	0.0	4	4	1.0
+drop_contig	not_assessable	0.0	13.0	0.0	0.0	13	13	1.0
+nrun	not_assessable	0.0	5.0	0.0	0.0	5	5	1.0
+relocate	present	0.0	0.0	5.0	0.0	5	5	1.0
+subst2	present	0.0	0.0	9.0	1.0	10	10	1.0
+tandem_dup	present	0.0	0.0	5.0	0.0	5	5	1.0
+untouched	present	0.0	0.0	580.0	0.0	580	580	1.0
+ALL	absent	8.0	4.0	0.0	0.0	12	8	0.6667
+ALL	not_assessable	0.0	32.0	0.0	0.0	32	32	1.0
+ALL	present	0.0	0.0	603.0	1.0	604	604	1.0
+ALL	present_or_not_assessable	0.0	0.0	4.0	0.0	4	4	1.0
+CHECK	tandem_dup_called_multi_copy					5	5	1.0
+CHECK	relocate_called_nonsyntenic					5	5	1.0
+CHECK	lifted_untouched_called_reciprocal					594	593	0.9983
+CHECK	false_absent_total					652	0	0.0

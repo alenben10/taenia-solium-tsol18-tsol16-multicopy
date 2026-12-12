@@ -1,3 +1,6 @@
+# SUPERSEDED - 2024 BLASTX pipeline test, kept for provenance (see docs/LEGACY.md and tests/README.md).
+# The v2 study is in workflow/ and its tests are tests/v2 and workflow/*/tests. Collected only with
+# ADHESOME_RUN_LEGACY=1 or when this file is named explicitly on the pytest command line.
 """Integration and Methods-compliance tests across all pipeline modules and data/demo/.
 
 Verifies:
@@ -35,6 +38,9 @@ from analysis.summarize_adhesome import build_adhesome_summary_table
 from src.config import PROTEIN_FAMILIES, REPO_ROOT
 from src.families import count_database_proteins_by_family
 from src.prepare_raw_metrics import extract_raw_metrics
+
+# 2024 pipeline: every test in this module carries the 'legacy' marker (see pytest.ini / tests/README.md).
+pytestmark = pytest.mark.legacy
 
 DEMO_DIR: Path = REPO_ROOT / "data" / "demo"
 

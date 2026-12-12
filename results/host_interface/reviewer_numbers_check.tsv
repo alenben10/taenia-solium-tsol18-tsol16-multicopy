@@ -1,0 +1,22 @@
+family_id	quantity	reviewer_value	this_panel	match	reviewer_note
+tetraspanin	tsol_wbps	38	38	yes	genes (PF00335)
+tetraspanin	in_adhesome	0	0	yes	of the T. solium genes
+gp50	tsol_wbps	23	25	no	blastp of Q6XR71, E <= 1e-10 (reviewer); here: PF18997 GA
+taeniidae_antigen_8kDa	tsol_wbps	11	11	yes	genes (PF05596)
+taeniidae_antigen_8kDa	tsag	28	28	yes	
+taeniidae_antigen_8kDa	tmul	37	37	yes	
+taeniidae_antigen_8kDa	hmic	7	7	yes	
+taeniidae_antigen_8kDa	mcor	1	1	yes	
+taeniidae_antigen_8kDa	Taeniidae_range	4-37	4-37	yes	
+taeniidae_antigen_8kDa	non_cestode_sets	0	0	yes	none outside cestodes
+kunitz	tsol_wbps	26	26	yes	
+kunitz	in_adhesome	1	1	yes	
+papain_c1	tsol_wbps	10	10	yes	
+papain_c1	in_adhesome	0	0	yes	
+fasciclin	tsol_wbps	3	3	yes	
+glypican	tsol_wbps	3	3	yes	
+syndecan	tsol_wbps	1	2	no	
+cd36	tsol_wbps	5	5	yes	
+tetraspanin	Taeniidae_range	24-41	24-41	yes	triage: 'not expanded (24-41 vs 38-59 in the other flatworms, M. lignano aside)'
+tetraspanin	other_flatworms_excl_mlig_range	38-59	38-59	yes	
+gp50	tsol_wbps_blastp_Q6XR71_E1e-10_reproduced	23	23	yes	BLAST+ blastp, default scoring (10_seeded_family_calibration.py)

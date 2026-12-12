@@ -1,0 +1,228 @@
+# Registered statements of module summaries (and of the summary-like notes in EXTRA_DOCS) that quote a number which is
+# also a key of results/integrated/key_numbers.tsv (checked by 11_lint_summaries.py; R3-27). C001-C008: seed set; C009-: headline
+# numbers registered in phase 3 of the round-1 integration (summary fixes, 2026-12-12), so that an upstream change makes a stale
+# summary fail. anchor_regex: Python regex (re.M) with exactly one capture group around the number; transform: as-is | round-N |
+# percent | nth-K[,T] (K-th number of a compound key value). note `known_mismatch_not_editable...` is honoured only on EXTRA_DOCS.
+file	claim_id	anchor_regex	key_name	transform	note
+results/adhesome/SUMMARY.md	C001	\(`TsM_\*`, ([\d,]+) genes\)	genes_tsol_wbps	as-is	WBPS19 gene count (one protein per gene)
+results/adhesome/SUMMARY.md	C002	BUSCO C \(metazoa_odb12; Taeniidae (\d+[–-]\d+) %	proteome_complete_pct_range__Taeniidae	as-is	proteome completeness range, Taeniidae
+results/adhesome/SUMMARY.md	C003	complete incl\. duplicated: Taeniidae (\d+[–-]\d+) %	flatworm_core_complete_pct_range__Taeniidae	as-is	flatworm-core completeness range, Taeniidae
+results/adhesome/SUMMARY.md	C004	Taeniidae \d+[–-]\d+ %, \*T\. solium\* (\d+) %, other flatworms	flatworm_core_complete_pct__tsol_wbps	round-0	T. solium flatworm-core completeness, quoted to integer
+results/orthology/SUMMARY.md	C005	Scope: ([\d,]+) \*T\. solium\* genes	genes_tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C006	compared across (\d+) proteomes	n_species_orthology	as-is	OrthoFinder species
+results/expression/splice_evidence/SUMMARY.md	C007	35 BAMs: (\d+) libraries x first	rnaseq_runs	as-is	RNA-seq libraries aligned
+results/host_interface/SUMMARY.md	C008	is not in the ([\d,]+)-gene proteome	genes_tsol_wbps	as-is	
+results/adhesome/SUMMARY.md	C009	at any evidence level \| \*\*(\d+)\*\*	adhesome_permissive	as-is	permissive adhesome
+results/adhesome/SUMMARY.md	C010	junction-cytoplasmic\} \| \*\*(\d+)\*\*	adhesome_strict	as-is	strict, gene-level topology (r1 recount)
+results/adhesome/SUMMARY.md	C011	\((\d+) with the uniform cross-species topology\)	adhesome_strict_uniform	as-is	
+results/adhesome/SUMMARY.md	C012	cross-species topology\) \| (\d+) \(	adhesome_strict_per10k	as-is	
+results/adhesome/SUMMARY.md	C013	\| 136 \((\d+\.\d)\) \|	adhesome_xspecies_rate_tsol__strict_uniform_xspecies	as-is	
+results/adhesome/SUMMARY.md	C014	\*\*Evidence\*\* \(permissive\): Pfam-GA (\d+);	evidence__Pfam_GA	as-is	
+results/adhesome/SUMMARY.md	C015	InterPro non-Pfam member DB only (\d+);	evidence__InterPro_other_member_DB	as-is	
+results/adhesome/SUMMARY.md	C016	OAF unit rule of module 10\s+\(round 1\) only (\d+);	evidence__OAF_unit_rule_module_10_round_1_only	as-is	
+results/adhesome/SUMMARY.md	C017	\*\*classical CAM (\d+)\*\*	permissive_class__classical_cam	as-is	
+results/adhesome/SUMMARY.md	C018	\*\*taeniid oncosphere-antigen\s+family (\d+)\*\*	adhesome_onco_class	as-is	OAF architecture class = OAF unit-bearing genes
+results/adhesome/SUMMARY.md	C019	\(= the (\d+) OAF unit-bearing genes\)	oaf_members__tsol_wbps	as-is	
+results/adhesome/SUMMARY.md	C020	\*\*ECM component (\d+)\*\*	permissive_class__ecm_component	as-is	
+results/adhesome/SUMMARY.md	C021	uncertain (\d+) \(76 of them	permissive_class__uncertain	as-is	
+results/adhesome/SUMMARY.md	C022	\(strict\): cadherin (\d+),	strict_primary__cadherin	as-is	
+results/adhesome/SUMMARY.md	C023	cadherin \d+, oncosphere antigen (\d+), Ig	strict_primary__taeniid_onco_antigen	as-is	
+results/adhesome/SUMMARY.md	C024	collagen \d+,\s+FnIII (\d+), vinculin	strict_primary__fn3	as-is	
+results/adhesome/SUMMARY.md	C025	not localisation; column `surface_candidate`\):\s+\*\*(\d+)\*\* permissive	adhesome_surface	as-is	
+results/adhesome/SUMMARY.md	C026	\*\*(\d+)\*\* strict \(conservative SP	adhesome_surface_strict	as-is	
+results/adhesome/SUMMARY.md	C027	UniProt SignalP:\s+(\d+) / \d+\); 12 unknown	adhesome_surface_conservative	as-is	
+results/adhesome/SUMMARY.md	C028	UniProt SignalP:\s+\d+ / (\d+)\); 12 unknown	adhesome_surface_conservative_strict	as-is	
+results/adhesome/SUMMARY.md	C029	egg_evidence_genes\.tsv`\): (\d+) / 217 \(	surface_egg_rna_evidence	nth-1	calibrated egg RNA evidence among the 217
+results/adhesome/SUMMARY.md	C030	egg_evidence_genes\.tsv`\): \d+ / (\d+) \(	surface_egg_rna_evidence	nth-2	
+results/adhesome/SUMMARY.md	C031	activation_response\.tsv`\): (\d+) / 217	surface_activation_responsive	nth-1	
+results/adhesome/SUMMARY.md	C032	(\d+) of [\d,]+ tested genes \(2\.8 %\)	activation_responsive_genome	nth-1	
+results/adhesome/SUMMARY.md	C033	\d+ of ([\d,]+) tested genes \(2\.8 %\)	activation_responsive_genome	nth-2	
+results/adhesome/SUMMARY.md	C034	OAF genes: \*T\. solium\* (\d+) \(34\)	oaf_members__tsol_wbps	as-is	
+results/adhesome/SUMMARY.md	C035	\*T\. multiceps\* (\d+) \(67\)	oaf_members__tmul	as-is	
+results/adhesome/SUMMARY.md	C036	\((\d+\.\d–\d+\.\d) per 10k in Taeniidae	oaf_rate_range_taeniidae	as-is	
+results/adhesome/SUMMARY.md	C037	\*T\. solium\* ranks (\d+/\d+) among the Taeniidae	oaf_tsol_rank_taeniidae	as-is	
+results/adhesome/SUMMARY.md	C038	Strict genes per 10k: Taeniidae (\d+–\d+) \(	adhesome_rate_range_taeniidae__strict_uniform_xspecies	round-0	
+results/adhesome/SUMMARY.md	C039	\*T\. solium\* (\d+) \(125\), rank	adhesome_xspecies_rate_tsol__strict_uniform_xspecies	round-0	
+results/adhesome/SUMMARY.md	C040	\(125\), rank (\d+/\d+), lowest	adhesome_tsol_rank_taeniidae__strict_uniform_xspecies	as-is	
+results/adhesome/SUMMARY.md	C041	\(log2 (−\d+\.\d+) per 10k\)	adhesome_log2_taeniid_vs_hosts__strict_uniform_xspecies	as-is	
+results/adhesome/SUMMARY.md	C042	carries them too \((\d+) and \d+ genes\)	panel_gp50__hmic	as-is	
+results/adhesome/SUMMARY.md	C043	screen of all orthogroups finds (\d+) Taeniidae-restricted	screen_taeniid_restricted_multicopy_root_ogs	as-is	
+results/orthology/SUMMARY.md	C044	\*\*(\d+\.\d) % of [\d,]+ genes fall into	orthofinder_pct_in_orthogroups	as-is	
+results/orthology/SUMMARY.md	C045	\| \*\*([\d,]+) \(\d+\.\d %\)\*\*	genome_no_host_homologue	nth-1	
+results/orthology/SUMMARY.md	C046	\| \*\*[\d,]+ \((\d+\.\d) %\)\*\*	genome_no_host_homologue	nth-2	
+results/orthology/SUMMARY.md	C047	canonical adhesome of (\d+) \*T\. solium\* genes	adhesome_permissive	as-is	
+results/orthology/SUMMARY.md	C048	older of the orthogroup and DIAMOND calls\): (\d+) widespread	adhesome_phyletic__widespread	as-is	
+results/orthology/SUMMARY.md	C049	\d+ widespread, (\d+) taeniid-specific, \d+ flatworm-specific,\s+\d+ cestode-specific, \d+ host-shared	adhesome_phyletic__taeniid_specific	as-is	
+results/orthology/SUMMARY.md	C050	\*\*Host similarity:\*\* (\d+) remote	adhesome_host__remote_domain_level	as-is	
+results/orthology/SUMMARY.md	C051	(\d+) without a host hit at E ≤ 1e-5, \d+ moderate	adhesome_host__no_detectable_host_homologue	as-is	
+results/orthology/SUMMARY.md	C052	without a host hit at E ≤ 1e-5, (\d+) moderate	adhesome_host__moderate	as-is	
+results/orthology/SUMMARY.md	C053	\*\*OR (\d\.\d+) \(95 % CI \d	lineage_enrichment_prespecified_or	nth-1,round-2	the one pre-specified comparison (descriptive)
+results/orthology/SUMMARY.md	C054	\*\*OR \d\.\d+ \(95 % CI (\d\.\d+)–	lineage_enrichment_prespecified_or	nth-3,round-2	
+results/orthology/SUMMARY.md	C055	\*\*OR \d\.\d+ \(95 % CI \d\.\d+–(\d\.\d+)\)	lineage_enrichment_prespecified_or	nth-4,round-2	
+results/orthology/SUMMARY.md	C056	Pfam-GA evidence (\d+)/\d+ \(0\.9 %\)	lineage_enrichment_prespecified_counts	nth-1	
+results/orthology/SUMMARY.md	C057	Pfam-GA evidence \d+/(\d+) \(0\.9 %\)	lineage_enrichment_prespecified_counts	nth-2	
+results/orthology/SUMMARY.md	C058	keeping the oncA-like FnIII genes,\s+(\d+)/\d+ \(	lineage_enrichment_secondary_keep_oncA_counts	nth-1	
+results/orthology/SUMMARY.md	C059	\*\*class 1, (\d+) genes:\*\*	parasite_specific_tier1	as-is	module-09 rule on the canonical adhesome (descriptive class, not a candidate tier)
+results/orthology/SUMMARY.md	C060	(\d+) are OAF unit-bearing genes \(none of them	parasite_specific_tier1__OAF_member	as-is	
+results/orthology/SUMMARY.md	C061	; (\d+) are oncA-like only\.	parasite_specific_tier1__oncA_like_FnIII	as-is	
+results/orthology/SUMMARY.md	C062	(\d+) are not family members:	parasite_specific_tier1__other	as-is	
+results/orthology/SUMMARY.md	C063	The (\d+) \*T\. solium\* family genes	family_union__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C064	round 1: (\d+) OAF unit-bearing \+	oaf_members__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C065	OAF unit-bearing \+\s+(\d+) oncA-like unit-bearing genes	oncA_like_unit_bearing__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C066	\| \*T\. solium\* \| (\d+) \| \d+ \| \d+ \|	oaf_members__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C067	\| \*T\. solium\* \| \d+ \| (\d+) \| \d+ \|	oncA_like_unit_bearing__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C068	\| \*T\. solium\* \| \d+ \| \d+ \| (\d+) \|	family_union__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C069	\| \*T\. multiceps\* \| (\d+) \| \d+ \| \d+ \|	oaf_members__tmul	as-is	
+results/orthology/SUMMARY.md	C070	\| \*M\. corti\* \| \d+ \| (\d+) \| \d+ \|	oncA_like_unit_bearing__mcor	as-is	
+results/orthology/SUMMARY.md	C071	\| \(i\) Taeniidae-restricted multi-copy \| (\d+) /	screen_taeniid_restricted_multicopy_root_ogs	as-is	
+results/orthology/SUMMARY.md	C072	\| \(i\) \| \*\*(\d+)/\d+\*\* \| \*\*1/308	screen_oaf_superfamily_rank	nth-1	
+results/orthology/SUMMARY.md	C073	\| \(i\) \| \*\*\d+/(\d+)\*\* \| \*\*1/308	screen_oaf_superfamily_rank	nth-2	
+results/orthology/SUMMARY.md	C074	\*\*GP50 \(PF18997\):\*\* (\d+)/83	panel_gp50__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C075	Median \*T\. solium\* share: (\d\.\d+)\.	largefam_median_share__tsol_wbps	as-is	
+results/orthology/SUMMARY.md	C076	\| OAF \(333\) \| \d+, (\d\.\d+)×, P\d+ \|	oaf_size_matched_ratio__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C077	\| T\. solium WBPS (\d+) / \d+, T\. solium GenBank	oaf_members__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C078	\| T\. solium WBPS \d+ / (\d+), T\. solium GenBank	oaf_canonical_small_antigen__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C079	T\. saginata (\d+) / \d+, T\. asiatica	oaf_members__tsag	as-is	
+results/antigen_family/SUMMARY.md	C080	T\. multiceps (\d+) / \d+, H\. taeniaeformis	oaf_members__tmul	as-is	
+results/antigen_family/SUMMARY.md	C081	E\. multilocularis (\d+) / \d+, E\. granulosus	oaf_members__emul	as-is	
+results/antigen_family/SUMMARY.md	C082	E\. granulosus (\d+) / \d+; T\. crassiceps	oaf_members__egra	as-is	
+results/antigen_family/SUMMARY.md	C083	\| oncA-like genes \| T\. solium WBPS (\d+),	oncA_like_unit_bearing__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C084	\| oncA-like genes \|[^\n]*M\. corti (\d+), H\. microstoma	oncA_like_unit_bearing__mcor	as-is	
+results/antigen_family/SUMMARY.md	C085	\| T\. solium (\d+) \(\d+\) \+ \d+ / \d+ \(	oaf_genome_loci__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C086	\| T\. solium \d+ \((\d+)\) \+ \d+ / \d+ \(	oaf_genome_loci_complete__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C087	\| T\. solium \d+ \(\d+\) \+ (\d+) / \d+ \(	oaf_genome_orf_only_fragments__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C088	\| T\. solium \d+ \(\d+\) \+ \d+ / (\d+) \(	oaf_genome_loci__tsol_mex	as-is	
+results/antigen_family/SUMMARY.md	C089	T\. pisiformis (\d+), T\. hydatigena	oaf_members__extra__tpis_genome	as-is	
+results/antigen_family/SUMMARY.md	C090	recall at (\d\.\d+) / \d\.\d+ substitutions per site from a known member	unit_rule_recall90_subs_per_site	as-is	
+results/antigen_family/SUMMARY.md	C091	recall at \d\.\d+ / (\d\.\d+) substitutions per site from a known member	unit_rule_recall50_subs_per_site	as-is	
+results/antigen_family/SUMMARY.md	C092	0 / ([\d,]+) generic FnIII units, 0 / 868	unit_rule_false_positives_generic_FnIII	nth-2	
+results/antigen_family/SUMMARY.md	C093	\| (\d\.\d+) substitutions per site \(IQR	unit_rule_expected_subs_per_site__hymenolepididae	round-2	
+results/antigen_family/SUMMARY.md	C094	predicted recall (\d+\.\d) % \(IQR	unit_rule_predicted_recall__hymenolepididae	percent	
+results/antigen_family/SUMMARY.md	C095	\| (\d+) loci encoding the same protein	tmul_to18_genome_loci	as-is	
+results/antigen_family/SUMMARY.md	C096	all non-cestode units\) only at (\d+\.\d) bits	unit_discreteness_bits__OAF	as-is	
+results/antigen_family/SUMMARY.md	C097	coordinates, (\d+) contain OAF loci of >= 2 genera	synteny_groups_OAF_in_ge2_genera_positional	as-is	
+results/antigen_family/SUMMARY.md	C098	Existing models at the (\d+) loci with a complete curated model	wpe_15loci__loci_compared	as-is	
+results/antigen_family/SUMMARY.md	C099	\| WBPS19: (\d+) identical to the curated	wpe_15loci__identical_models	as-is	
+results/antigen_family/SUMMARY.md	C100	identical to the curated \(homology\) model, (\d+) differ;	wpe_15loci__differ_from_curated	as-is	replaces '9 of 15 wrong exon boundaries'
+results/antigen_family/SUMMARY.md	C101	RNA validates the correction at (\d+) \(TSOL18 by spliced	wpe_15loci__correction_of_WBPS_supported_by_RNA	as-is	
+results/antigen_family/SUMMARY.md	C102	supports the WBPS model against the curated one at (\d+) \(L021	wpe_15loci__RNA_supports_WBPS_against_curated	as-is	
+results/antigen_family/SUMMARY.md	C103	contradicts both at (\d+) \(L034, L076\)	wpe_15loci__both_contradicted	as-is	
+results/antigen_family/SUMMARY.md	C104	and part of the WBPS model at (\d+); \d+ differ without	wpe_15loci__WBPS_supported_in_part_and_contradicted_in_part	as-is	
+results/antigen_family/SUMMARY.md	C105	; (\d+) differ without RNA evidence either way \(`results	wpe_15loci__differ_from_homology_model_only	as-is	
+results/antigen_family/SUMMARY.md	C106	TSOL18: ([\d,]+) / [\d,]+ unique spliced fragments on its WBPS19	tsol18_egg_spliced_fragments	nth-1	
+results/antigen_family/SUMMARY.md	C107	TSOL18: [\d,]+ / ([\d,]+) unique spliced fragments on its WBPS19	tsol18_egg_spliced_fragments	nth-2	
+results/antigen_family/SUMMARY.md	C108	the (\d+) WBPS OAF unit-bearing genes: \d+ spliced	oaf_members__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C109	WBPS OAF unit-bearing genes: (\d+) spliced_replicated_strong	oaf_egg_rna_evidence__spliced_replicated_strong	nth-1	
+results/antigen_family/SUMMARY.md	C110	spliced_replicated_strong, (\d+) spliced_replicated, \d+ spliced in one library, \d+ without	oaf_egg_rna_evidence__spliced_replicated	nth-1	
+results/antigen_family/SUMMARY.md	C111	spliced_replicated, (\d+) spliced in one library, \d+ without a spliced read, \d+ single-exon \(	oaf_egg_rna_evidence__spliced_one_library	nth-1	
+results/antigen_family/SUMMARY.md	C112	spliced in one library, (\d+) without a spliced read, \d+ single-exon \(	oaf_egg_rna_evidence__no_spliced_read_multiexon	nth-1	
+results/antigen_family/SUMMARY.md	C113	without a spliced read, (\d+) single-exon \(	oaf_egg_rna_evidence__not_assessable_single_exon	nth-1	
+results/antigen_family/SUMMARY.md	C114	read depth gives TSOL18 tandem unit (\d\.\d \(\d\.\d-\d\.\d\))	readcn_tsol18_unit	as-is	
+results/antigen_family/SUMMARY.md	C115	and TSOL16 contig (\d\.\d \(\d\.\d-\d\.\d\)) copies per haploid	readcn_tsol16_contig	as-is	
+results/antigen_family/SUMMARY.md	C116	; Tso31 (\d\.\d \(\d\.\d-\d\.\d\))\.	readcn_tso31	as-is	
+results/antigen_family/SUMMARY.md	C117	\| (\d+) candidate fixed Mexico-vs-Peru SNVs in the 91	read_fixed_mex_vs_peru_sites	as-is	
+results/antigen_family/SUMMARY.md	C118	SNVs in the 91 family and oncA-like regions, (\d+) in a CDS	read_fixed_mex_vs_peru_sites_in_cds	as-is	
+results/antigen_family/SUMMARY.md	C119	\(([\d,]+)-bp zero-coverage block\) in Peru	read_l013_zero_coverage_block_bp	as-is	
+results/antigen_family/SUMMARY.md	C120	can be placed on WBPS, (\d+) are confirmed fixed	read_assembly_snv_peru_confirmed_fixed	as-is	
+results/antigen_family/SUMMARY.md	C121	exon-3 acceptor by (\d+) nt	wpe_tsol18_acceptor_shift_nt	as-is	C37: 5 nt, not 3
+results/antigen_family/SUMMARY.md	C122	The WBPS intron has\s+(\d+) unique spliced fragments in 35 libraries	wpe_tsol18_wbps_intron_unique_fragments	as-is	
+results/antigen_family/SUMMARY.md	C123	the curated intron has ([\d,]+) \(full-depth	wpe_tsol18_curated_intron_unique_fragments	as-is	
+results/antigen_family/SUMMARY.md	C124	3'-UTR intron 3007-3084 \(([\d,]+) unique fragments	wpe_tsol18_utr_junction_major_unique_fragments	as-is	
+results/antigen_family/SUMMARY.md	C125	The result is a (\d+)-aa protein instead of \d+ aa	wpe_tsol18_wbps_length_aa	as-is	
+results/antigen_family/SUMMARY.md	C126	The result is a \d+-aa protein instead of (\d+) aa	wpe_tsol18_curated_length_aa	as-is	
+results/antigen_family/SUMMARY.md	C127	published cDNAs only: (\d+) spliced RNA-seq fragments in 35 libraries	wpe_tso31_selected_model_spliced_fragments_35_libraries	as-is	
+results/antigen_family/SUMMARY.md	C128	(\d+) member-table rows\s+\(	wpe_members_cyst_spliced_no_egg	as-is	
+results/antigen_family/SUMMARY.md	C129	member-table rows\s+\((\d+) of them WBPS genes\)	wpe_members_cyst_spliced_no_egg__gene	as-is	
+results/antigen_family/SUMMARY.md	C130	\| T\. solium WBPS \| 42 \| 33 \| 33 \| 9 \| 3 \| 18 \| (\d+) \|	family_union__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C131	\| T\. solium WBPS \| 42 \| 33 \| 33 \| 9 \| (\d+) \|	oaf_oncA_mixed__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C132	OAF minus mixed, e\.g\. (\d+) in T\. solium WBPS	oaf_only__tsol_wbps	as-is	
+results/expression/SUMMARY.md	C133	egg n = (\d+);	rnaseq_runs__egg	as-is	
+results/expression/SUMMARY.md	C134	\| all_WBPS19_genes \|(?: [^|]+ \|){9} (\d+) \|	genome_egg_rna_evidence__spliced_replicated_strong	as-is	
+results/expression/SUMMARY.md	C135	\| all_WBPS19_genes \|(?: [^|]+ \|){10} (\d+) \|	genome_egg_rna_evidence__spliced_replicated	as-is	
+results/expression/SUMMARY.md	C136	\| all_WBPS19_genes \|(?: [^|]+ \|){11} (\d+) \|	genome_egg_rna_evidence__spliced_one_library	as-is	
+results/expression/SUMMARY.md	C137	\| all_WBPS19_genes \|(?: [^|]+ \|){12} ([\d,]+) \|	genome_egg_rna_evidence__no_spliced_read_multiexon	as-is	
+results/expression/SUMMARY.md	C138	\| all_WBPS19_genes \|(?: [^|]+ \|){13} ([\d,]+) \|	genome_egg_rna_evidence__not_assessable_single_exon	as-is	
+results/expression/SUMMARY.md	C139	\| OAF_WBPS_genes_current_proteome_file \| (\d+) \|	oaf_members__tsol_wbps	as-is	
+results/expression/SUMMARY.md	C140	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){9} (\d+) \|	oaf_egg_rna_evidence__spliced_replicated_strong	nth-1	
+results/expression/SUMMARY.md	C141	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){10} (\d+) \|	oaf_egg_rna_evidence__spliced_replicated	nth-1	
+results/expression/SUMMARY.md	C142	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){11} (\d+) \|	oaf_egg_rna_evidence__spliced_one_library	nth-1	
+results/expression/SUMMARY.md	C143	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){12} (\d+) \|	oaf_egg_rna_evidence__no_spliced_read_multiexon	nth-1	
+results/expression/SUMMARY.md	C144	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){13} (\d+) \|	oaf_egg_rna_evidence__not_assessable_single_exon	nth-1	
+results/expression/SUMMARY.md	C145	\| oncA_like_WBPS_genes_current_proteome_file \| (\d+) \|	oncA_like_unit_bearing__tsol_wbps	as-is	
+results/expression/SUMMARY.md	C146	\| oncA_like_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){11} (\d+) \|	oncA_like_egg_rna_evidence__spliced_one_library	nth-1	
+results/expression/SUMMARY.md	C147	\| oncA_like_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){12} (\d+) \|	oncA_like_egg_rna_evidence__no_spliced_read_multiexon	nth-1	
+results/expression/SUMMARY.md	C148	\| surface_candidates_217 \| (\d+) \|	adhesome_surface	as-is	
+results/expression/SUMMARY.md	C149	Now: (\d+) of the 217 genes whose adhesion-type domain	surface_egg_rna_evidence	nth-1	
+results/expression/SUMMARY.md	C150	\| genome \| [\d,]+ \| [\d,]+ \| [\d,]+ \| [\d,]+ \| (\d+) \|	activation_responsive_genome	nth-1	
+results/expression/SUMMARY.md	C151	\| genome \| ([\d,]+) \| [\d,]+ \| [\d,]+ \| [\d,]+ \| \d+ \|	activation_responsive_genome	nth-2	
+results/expression/SUMMARY.md	C152	^\| adhesome_356(?: \| [^|]+){4} \| (\d+)(?: \| [^|]+){5} \|$	activation_responsive_adhesome	as-is	
+results/expression/SUMMARY.md	C153	^\| surface_candidates_217 \| 217(?: \| [^|]+){3} \| (\d+)(?: \| [^|]+){5} \|$	surface_activation_responsive	nth-1	
+results/expression/SUMMARY.md	C154	\| genome \|(?: [^|]+ \|){8} (\d+) \|	taurocholate_responsive_genome	as-is	
+results/expression/SUMMARY.md	C155	\| genome \| [\d,]+ \| [\d,]+ \| ([\d,]+) \| [\d,]+ \| \d+ \|	withdrawn_r0__activation_5contrast	nth-1	old 5-contrast count shown as old (labelled column)
+results/expression/SUMMARY.md	C156	\| TsM_000390400 \| (\d+) / \d+ \|	tsol18_egg_spliced_fragments	nth-1	
+results/expression/SUMMARY.md	C157	\| TsM_000390400 \| \d+ / (\d+) \|	tsol18_egg_spliced_fragments	nth-2	
+results/expression/splice_evidence/SUMMARY.md	C158	\+ (\d+) existing full-depth egg BAMs	rnaseq_runs__egg	as-is	
+results/expression/splice_evidence/SUMMARY.md	C159	2\(vs 2394-2951:(\d+)\)	wpe_tsol18_curated_intron_unique_fragments	as-is	
+results/expression/splice_evidence/SUMMARY.md	C160	\| 2005 \| 2222 \|(?: [^|]+ \|){6} (\d+) \|	wpe_restored_l084_restored_intron_fragments	nth-3	
+results/expression/splice_evidence/SUMMARY.md	C161	pass2_available = True for (\d+) of \d+ BAMs	rnaseq_hisat2_bams	as-is	
+results/expression/splice_evidence/SUMMARY.md	C162	\| all \| (\d+) \| \d+ \| \d+ \| \d+ \| \d+ \|	est_n	as-is	ESTs fetched
+results/expression/splice_evidence/SUMMARY.md	C163	is_est\[filter\]; count=(\d+);	est_n	as-is	
+results/expression/splice_evidence/SUMMARY.md	C164	\| (SAMN\d+) Taenia solium cysticerca cDNA library \| Cysticerca	est_caveat_library	as-is	library whose stage label conflicts with the RNA-seq
+results/expression/splice_evidence/SUMMARY.md	C165	\| tsol_wbps:L060 TsM_000334200 \| WBPS:TsM_000334200 \| 2\.0 \| 7351 \| 7569 \|(?: [^|]+ \|){6} (\d+) \|	wpe_restored_l060_restored_intron_fragments	nth-3	
+results/xspecies_expression/SUMMARY.md	C166	tmul, all 7 libraries: (\d+)/\d+ expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__tmul	nth-1	counting rule: OAF_member + OAF_oncA_mixed
+results/xspecies_expression/SUMMARY.md	C167	tmul, all 7 libraries: \d+/(\d+) expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__tmul	nth-2	
+results/xspecies_expression/SUMMARY.md	C168	tmul, all 7 libraries: \d+/\d+ expressed OAF unit-bearing genes enriched \((\d+) %\)	xspecies_oaf_oncosphere_enriched__tmul	nth-3	
+results/xspecies_expression/SUMMARY.md	C169	tmul, all 7 libraries: [^\n]*?\(\d+ %\) vs (\d\.\d) % of	xspecies_oaf_oncosphere_enriched__tmul	nth-4	
+results/xspecies_expression/SUMMARY.md	C170	emul: (\d+)/\d+ expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__emul	nth-1	
+results/xspecies_expression/SUMMARY.md	C171	emul: \d+/(\d+) expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__emul	nth-2	
+results/xspecies_expression/SUMMARY.md	C172	emul: \d+/\d+ expressed OAF unit-bearing genes enriched \(\d+ %\) vs (\d+\.\d) %	xspecies_oaf_oncosphere_enriched__emul	nth-4	
+results/xspecies_expression/SUMMARY.md	C173	egra: (\d+)/\d+ expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__egra	nth-1	
+results/xspecies_expression/SUMMARY.md	C174	egra: \d+/(\d+) expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__egra	nth-2	
+results/xspecies_expression/SUMMARY.md	C175	egra: \d+/\d+ expressed OAF unit-bearing genes higher in activated oncospheres \(\d+ %\) vs (\d+\.\d) %	xspecies_oaf_oncosphere_enriched__egra	nth-4	
+results/xspecies_expression/SUMMARY.md	C176	All (\d+) runs \(the 18 of the brief	xspecies_runs	as-is	
+results/host_interface/SUMMARY.md	C177	\| gp50 \| (\d+) \| 83 \|	panel_gp50__tsol_wbps	as-is	
+results/host_interface/SUMMARY.md	C178	\*\*GP50 \(PF18997/DUF5727\)\.\*\* T\. solium \d+; Taeniidae (\d+-\d+);	panel_gp50_range__Taeniidae	as-is	
+results/host_interface/SUMMARY.md	C179	Taeniidae \d+-\d+; H\. microstoma (\d+), M\. corti 0\.	panel_gp50__hmic	as-is	
+results/host_interface/SUMMARY.md	C180	\(PF05596\)\.\*\* T\. solium (\d+) genes	panel_8kDa_antigen__tsol_wbps	as-is	
+results/host_interface/SUMMARY.md	C181	T\. multiceps 37\); H\. microstoma (\d+), M\. corti 1;	panel_8kDa_antigen__hmic	as-is	
+results/host_interface/SUMMARY.md	C182	\*\*Tetraspanins \(PF00335\)\.\*\* T\. solium (\d+);	panel_tetraspanin__tsol_wbps	as-is	
+results/host_interface/SUMMARY.md	C183	\| oncosphere_antigen_family_OAF \| (\d+) \| 59 \|	oaf_members__tsol_wbps	as-is	
+results/host_interface/SUMMARY.md	C184	\| oncA_like_FnIII_group \| (\d+) \| 70 \|	oncA_like_unit_bearing__tsol_wbps	as-is	
+results/host_interface/SUMMARY.md	C185	\(reference row, antigen team's table\)\.\*\* Taeniidae (\d+-\d+),	oaf_members_range__Taeniidae	as-is	
+results/host_interface/SUMMARY.md	C186	egg-specific genes 64 -> \*\*(\d+)\*\*	egg_specific_calibrated_genes	as-is	
+results/host_interface/SUMMARY.md	C187	egg-specific genes (\d+) -> \*\*\d+\*\*	withdrawn_r0__egg_specific_incl_unspliced_classes	as-is	old value shown as old
+results/host_interface/SUMMARY.md	C188	secreted or GPI 10 -> \*\*(\d+)\*\*	egg_specific_calibrated_secreted_gpi	as-is	
+results/host_interface/SUMMARY.md	C189	OAF among them\s+5 -> \*\*(\d+)\*\*	egg_specific_calibrated_secreted_gpi_oaf	as-is	
+results/host_interface/SUMMARY.md	C190	\* (\d+) genes are egg-specific on the calibrated scale	egg_specific_calibrated_genes	as-is	
+results/host_interface/SUMMARY.md	C191	on the calibrated scale \(spliced egg reads, < 2 TPM in all 31 cyst libraries\); (\d+) of them	egg_specific_calibrated_secreted_gpi	as-is	
+results/host_interface/SUMMARY.md	C192	and (\d+) of these 8 are OAF members	egg_specific_calibrated_secreted_gpi_oaf	as-is	
+results/host_interface/SUMMARY.md	C193	Only \*\*(\d+)\*\* of them are < 2 TPM	egg_specific_calibrated_genes	as-is	
+results/host_interface/SUMMARY.md	C194	\| egg_specific_strict \| (\d+) \|	egg_specific_interim_strict_lenient	nth-1	interim rule (withdrawn) table
+results/host_interface/SUMMARY.md	C195	\| egg_specific_lenient \| (\d+) \|	egg_specific_interim_strict_lenient	nth-2	interim rule (withdrawn) table
+results/read_based/depth_headlines.md	C196	\*\*TSOL18 tandem unit\*\* \([^)]*\)(?: \| [^|]+){6} \| \*\*([^*]+)\*\*	readcn_tsol18_unit	as-is	
+results/read_based/depth_headlines.md	C197	\| TSOL18 L050 CDS(?: \| [^|]+){6} \| ([^|]+?) \|	readcn_tsol18_cds	as-is	
+results/read_based/depth_headlines.md	C198	\*\*TSOL16 contig\*\* \([^)]*\)(?: \| [^|]+){6} \| \*\*([^*]+)\*\*	readcn_tsol16_contig	as-is	
+results/read_based/depth_headlines.md	C199	\*\*Tso31 L012\*\*(?: \| [^|]+){6} \| \*\*([^*]+)\*\*	readcn_tso31	as-is	
+results/read_based/depth_headlines.md	C200	\| \(ii\) 15 complete models \| 15 \| 7 / 6 \| (\d\.\d+) \(	readcn_family_dosage__complete_models	nth-1	
+results/read_based/depth_headlines.md	C201	\| \(ii\) 15 complete models \| 15 \| 7 / 6 \| \d\.\d+ \((\d\.\d+)-	readcn_family_dosage__complete_models	nth-2	known_mismatch_not_editable: headline note 1.86 vs key 1.88 (family_dosage.tsv); module-12 owner to refresh the note
+results/read_based/depth_headlines.md	C202	\| \(ii\) 15 complete models \| 15 \| 7 / 6 \| \d\.\d+ \(\d\.\d+-(\d\.\d+)\)	readcn_family_dosage__complete_models	nth-3	known_mismatch_not_editable: headline note 2.98 vs key 2.97
+results/read_based/depth_headlines.md	C203	\| \(iii\) 52 modelled loci \| 52 \| 31 / 26 \| (\d\.\d+) \(	readcn_family_dosage__modelled_loci	nth-1	known_mismatch_not_editable: headline note 2.85 vs key 2.84
+results/read_based/depth_headlines.md	C204	\| \(iii\) 52 modelled loci \| 52 \| 31 / 26 \| [^|]+ \| (\d+) \(	readcn_family_dosage__modelled_loci	nth-4	
+results/read_based/depth_headlines.md	C205	\| all 71 OAF loci \(for continuity\) \| 71 \| 42 / 35 \| (\d\.\d+) \(	readcn_family_dosage__all_loci	nth-1	round-0 71-locus list (C36)
+results/read_based/depth_headlines.md	C206	\| all 71 OAF loci \(for continuity\) \| 71 \| 42 / 35 \| [^|]+ \| (\d+) \(	readcn_family_dosage__all_loci	nth-4	round-0 71-locus list (C36)
+results/read_based/depth_headlines.md	C207	\| \(v\) 18 oncA-like genes \| 18 \| 7 / 6 \| (\d\.\d+) \(	readcn_family_dosage__oncA_like	nth-1	known_mismatch_not_editable: headline note 2.66 vs key 2.65
+results/read_based/depth_headlines.md	C208	Read-implied nuclear size: (\d+-\d+) Mb	readcn_read_implied_genome_mb	as-is	
+results/read_based/variants_family_headlines.md	C209	\*\*(\d+) candidate fixed Mexico-vs-Peru SNVs, none in a CDS\*\*	read_fixed_mex_vs_peru_sites	as-is	
+results/read_based/variants_family_headlines.md	C210	\*\*\d+ fixed differences, (\d+) in CDS	read_fixed_mex_vs_peru_sites_in_cds	as-is	
+results/read_based/variants_family_headlines.md	C211	\*\*one ([\d,]+)-bp deletion \(Tso31-like L013\)	read_l013_deletion_bp_report	as-is	report-text key
+results/read_based/variants_family_headlines.md	C212	\*\*one ([\d,]+)-bp deletion \(Tso31-like L013\)	read_l013_zero_coverage_block_bp	as-is	known_mismatch_not_editable: report text 4,585 bp vs zero-coverage block 4,582 bp (phase-1 disagreement); owner to state which
+results/read_based/variants_family_headlines.md	C213	\(50 hua/pun rows\), \*\*(\d+) are confirmed fixed differences\*\*	read_assembly_snv_peru_confirmed_fixed	as-is	
+results/read_based/variants_genomewide_headlines.md	C214	\| SRR524725 vs SRR646564 \| (0\.\d+) \(	read_sample_identity_opposite_homozygotes_per_kb	nth-3,round-4	
+results/read_based/variants_genomewide_headlines.md	C215	\| SRR524725 vs SRR650708 \| (0\.\d+) \(	read_sample_identity_opposite_homozygotes_per_kb	nth-6,round-4	
+results/read_based/variants_genomewide_headlines.md	C216	\*\*(\d+) opposite homozygotes in [\d.]+ Mb\.\*\*	read_identity_peru_pair_opposite_homozygotes	as-is	
+results/loci/wbps_validation.md	C217	\| \*\*loci\*\* \| \*\*([\d,]+)\*\* \|	loci__n_loci__tsol_wbps	as-is	
+results/loci/wbps_validation.md	C218	\| \"clean\" \([^|]*\| ([\d,]+) \|	loci__n_loci_clean__tsol_wbps	as-is	
+results/loci/wbps_validation.md	C219	\| high_confidence \(definition §6\) \| ([\d,]+) \(novel \d+\)	loci__n_loci_high_confidence__tsol_wbps	as-is	
+results/loci/wbps_validation.md	C220	\| high_confidence \(definition §6\) \| [\d,]+ \(novel (\d+)\)	loci__n_loci_novel_high_confidence__tsol_wbps	as-is	
+results/loci/wbps_validation.md	C221	\| \*\*(\d+)\*\* \(novel \d+\) \|	loci__n_loci_adhesome_set__tsol_wbps	as-is	
+results/loci/wbps_validation.md	C222	\| \*\*\d+\*\* \(novel (\d+)\) \|	loci__n_loci_adhesome_set_novel__tsol_wbps	as-is	

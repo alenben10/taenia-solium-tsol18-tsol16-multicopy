@@ -1,0 +1,10 @@
+stratum	n_done	orfs_lost_any	lost_hsps	orfs_lost_anchor_E	orfs_lost_anchor_bits60	orfs_lost_anchor_bits68	pass1_rows_not_reproduced	N_population_final_dataset	ub95_frac_orfs_lost_anchor_E	census	note
+acc100_999_deep	105	4	4	0	0	0	0	219	0.0281276240036764	False	
+acc100_999_shallow	65	0	0	0	0	0	0	323	0.0450422581230135	False	
+acc10_99_deep	95	10	11	0	0	0	0	290	0.0310420118679548	False	
+acc10_99_shallow	105	2	5	0	0	0	0	3898	0.0281276240036764	False	
+acc1_9_deep	95	5	7	0	0	0	0	129	0.0310420118679548	False	
+acc1_9_shallow	125	0	0	0	0	0	0	17242	0.0236809575103348	False	
+hitless	1000	0	0	0	0	0	0	2464666	0.0029912495450953	False	
+nb_acc	45	0	0	0	0	0	0	45	0.0	True	all ORFs of the stratum re-searched (census): no sampling uncertainty
+nb_rank	464	62	109	0	1	0	0	464	0.0	True	all ORFs of the stratum re-searched (census): no sampling uncertainty; the one bits>=60 loss is a 62-bit HSP (fails the 63-bit rule)

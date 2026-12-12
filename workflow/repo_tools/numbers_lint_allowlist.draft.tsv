@@ -1,0 +1,31 @@
+id	class	pattern	reason
+A01	section_ref	§\d+	cross-reference to a section of the brief
+A02	section_ref	\bTier[ -][123]\b	name of a candidate tier (definition in F7), not a count
+A03	section_ref	\b[Mm]odules?[- ]\d{2}(?:(?:–|/)\d{2})*\b|^\s*10 already shows	module number = directory name workflow/NN_* (second alternative: 'Module' wrapped at line end; rewrap, then delete it)
+A04	date	\b2024 (?:draft|claim|keywords|scripts)\b	year of the 2024 draft (fixed historical fact)
+A05	date	\(2013 Mexican\b|\b2013 genome project\b|\bCDS-only 2013 models\b	year of the 2013 genome project (fixed historical fact)
+A06	database_release	\bWormBase ParaSite 19\b	database release used (also WBPS19)
+A07	software_version	\b(?:Pfam|InterProScan|DeepSig|TMbed|OrthoFinder|salmon|DESeq2|SignalP)\s+\d+(?:[.-]\d+)*\b	software / database version; must equal the environment lock (checked elsewhere)
+A08	software_version	^1\.2\.5 and TMbed \d+(?:\.\d+)+	DeepSig version wrapped onto the next template line (rewrap the line, then delete this row)
+A09	method_threshold	\bE ≤ 1e-5\b	E-value cut-off of the OAF profile rule and of the host search (config constant)
+A10	method_threshold	\bmargin > 5 bits\b	reciprocal margin of the canonical OAF rule (module 10 constant)
+A11	method_threshold	\(≥ 0\.70, only with a signal peptide\)	PredGPI probability cut-off (module 08 constant)
+A12	method_threshold	≥ 60 % identity\s+over ≥ 70 %|≥ 60 % identity$|^over ≥ 70 % of both proteins	host 'high identity' class definition (module 09 constant; sentence wraps)
+A13	method_parameter	\b90/70/50 % identity\b|\bthe 50 % set\b|\b50 %-identity library\b	library clustering identities (module 02 constants)
+A14	method_threshold	\bTPM ≥ 1 or module-10 exon-RPM ≥ 1 in ≥ 1 egg library\b	criterion C5 definition (06_candidate_tiers.py constant)
+A15	method_threshold	> 1 exon-RPM\b	expression cut-off for OAF loci (08_key_numbers.py constant)
+A16	unit	\bper 10k\b|\bper 10,000 genes\b|\b10k genes\b	rate unit
+A17	unit	\b3' bias\b|\b3'-UTR\b	transcript end, not a number
+A18	identifier	\bdomains 2/3\b	integrin-α Ig-like domain numbering (PF20805/PF20806)
+A19	identifier	\b18-kDa clade\b	clade named after the 18-kDa antigen TSOL18
+A20	study_design	\b[Aa]ll four\b|\bthe four assemblies\b|\bother three assemblies\b|\bThree further assemblies\b|\bfour \*T\. solium\* assemblies\b	the four T. solium assemblies chosen by design (data section); not a result
+A21	structural_word	\bone-protein-per-gene\b|\bone row per\b	definition, not a count
+A22	structural_word	\bTwo sets are defined\b|\bat least one adhesion family\b|\bolder of the two\b|\bOne canonical OAF definition\b|\bthe two \*T\. solium\* annotations\b|\bthe two annotations\b|\bin two annotations\b	definitions / the two annotations of one genome
+A23	structural_word	\bsix-frame\b|\bfive criteria\b|\ball five criteria\b|\bexactly one criterion\b|\btwo failed\b|\bat least one egg library\b|\ball three modules\b|\btwo assemblies of the same isolate\b|\bpredictions from two$|\bOne of these\b	method / rule definitions and pointers
+A24	structural_word	\bdifferences under twofold\b	interpretation threshold (method constant)
+A25	structural_word	\bThe one lineage-specific innovation\b|\bOne taeniid-restricted family\b	headline wording, refers to the OAF
+A26	legacy_parameter	\bthree assemblies\)|"Three assemblies and one larval transcriptome	wording of the 2024 draft (quoted)
+A27	legacy_parameter	\bqcovhsp & scovhsp ≥ 70 %|\bdefault E = 10 with 500 targets per contig\b	parameters of the archived 2024 scripts (legacy/notion_2024), quoted
+A28	study_design	\(one per non-taeniid family\)|\brests on one genome per$	comparator design: one genome per non-taeniid family (data section)
+A29	method_parameter	\bpig and three non-cestode flatworms\b	composition of the module-10 negative FnIII set (design); its size (457) is a key
+A30	study_design	\bconsensus assemblies, and one$|^\s*Peruvian assembly pools two worms\b	provenance of GCA_002221735.1 (BioSample metadata, fixed input fact; sentence wraps)

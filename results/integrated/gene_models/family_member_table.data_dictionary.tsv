@@ -1,0 +1,101 @@
+column	group	source	definition
+row_type	1_identity	results/integrated/gene_models/intermediate/units.tsv	gene = WBPS19 gene of family_union_genes.tsv (tag tsol_wbps); locus_without_gene_model = final-family module-10 locus with a curated or locus model and no WBPS family gene
+gene_id	1_identity	results/antigen_family/family_union_genes.tsv	WBPS19 gene id (empty for locus rows); primary key with module10_loci
+module10_loci	1_identity	results/integrated/gene_models/intermediate/gene_locus_links.tsv	module-10 locus id(s) linked to the gene (module-10 self-mapping and same-strand overlap) or the locus of a locus row
+contig	1_identity	results/integrated/gene_models/revised_models.gff3	WBPS19 contig of the selected model
+start	1_identity	results/integrated/gene_models/revised_models.gff3	first CDS base of the selected model (1-based, without a stop codon outside the CDS)
+end	1_identity	results/integrated/gene_models/revised_models.gff3	last CDS base of the selected model
+strand	1_identity	results/integrated/gene_models/revised_models.gff3	strand of the selected model
+family_class	1_identity	results/antigen_family/family_union_genes.tsv; locus_membership_r1.tsv	final round-1 class under the frozen unit-level rule (OAF_member, OAF_oncA_mixed, oncA_like, family_associated_noFnIII)
+named_type	1_identity	results/antigen_family/family_union_genes.tsv named_type_call; locus_membership_r1.tsv	named OAF type under the unit rule (18K, 16K, 45W_d1/d2, Tso31_d1/d2, EG95, oncB) or divergent_unnamed; not_applicable_no_OAF_unit for oncA-like / no-FnIII rows
+nearest_named_type	1_identity	results/antigen_family/family_union_genes.tsv	nearest named type of the best OAF unit (similarity label, not a clade)
+corrected_name	1_identity	results/integrated/gene_models/nomenclature_synonyms.tsv	name under the adopted convention (protein names TSOL18/TSOL16A, Tso31 as published, TSO45 gene names); 'unnamed' otherwise. TsM_001089500 = TSO45-4-type two-FnIII product (contig-edge model)
+synonyms_and_records	1_identity	results/integrated/gene_models/nomenclature_synonyms.tsv	synonyms and GenBank / UniProt records supporting the name
+round0_label	1_identity	workflow/11_integration/gene_models/inputs_round0/candidate_tiers.tsv	label used in round 0 where it was wrong (TSO45-4B for TsM_001089500); NA otherwise
+architecture	1_identity	results/antigen_family/family_union_genes.tsv; locus_membership_r1.tsv	module-10 architecture of the WBPS19 protein / locus protein
+unit_order	1_identity	results/antigen_family/family_union_genes.tsv; locus_membership_r1.tsv	FnIII unit order N->C of the WBPS19 protein / locus protein (module 10)
+canonical_small_antigen	1_identity	results/antigen_family/family_union_genes.tsv; locus_membership_r1.tsv	module 10: all FnIII units OAF, 1-2 units, <= 300 aa
+model_selected	2_model	results/integrated/gene_models/model_selection.tsv	selected model (WBPS:<gene>, curated:<locus>, locus_model:<locus>, revised:<unit>:<construction>)
+model_selected_source	2_model	results/integrated/gene_models/model_selection.tsv	WBPS (WBPS19 annotation) / curated (module-10 homology model) / locus_model (module-10 miniprot model) / read_corrected_automatic (built by code from spliced junctions) / hybrid_automatic (curated 5' part + WBPS 3' part, built by code); the two *_automatic values are automatic constructions, not manual curation
+round0_model	2_model	results/integrated/gene_models/model_selection.tsv	model used in round 0 (tsol_adhesome_master.tsv model_used, frozen in inputs_round0/)
+changed_vs_round0	2_model	results/integrated/gene_models/model_selection.tsv	yes if the selected protein differs from the round-0 model's protein; not_in_round0 for loci new in round 1
+model_evidence_class	2_model	results/integrated/gene_models/model_evidence.tsv	RNA_supported / RNA_partially_supported / homology_only / contradicted_by_RNA / not_assessable_single_exon (definitions.tsv)
+model_support_strength	2_model	results/integrated/gene_models/model_evidence.tsv	robust (every RNA-supported intron has non-marginal support) / includes_marginal / marginal_only (every supported intron rests on exactly 2 unique fragments or on caveat-library ESTs only) / none (no supported intron) / not_assessable (single exon); definitions.tsv
+model_evidence_sources	2_model	results/integrated/gene_models/model_evidence.tsv; model_intron_evidence.tsv	sources supporting >= 1 intron of the selected model: RNAseq (>= 2 unique spliced fragments in >= 1 of 35 libraries), EST (outside the caveat library) or EST_caveat_library_only, published_cDNA (exact splice of a published T. solium mRNA); none / not_assessable_single_exon. No 'RNAseq' token = no library has >= 2 spliced fragments on any intron (e.g. Tso31: published cDNAs only)
+needs_manual_review	2_model	results/integrated/gene_models/models_for_manual_review.tsv	yes for automatic models (read_corrected_automatic, hybrid_automatic), model_unresolved units and marginal_only support (round-2 work list); no otherwise
+manual_review_reasons	2_model	results/integrated/gene_models/models_for_manual_review.tsv	why the model needs manual review (';'-separated); empty if needs_manual_review = no
+n_introns	2_model	results/integrated/gene_models/model_evidence.tsv	introns of the selected model
+n_introns_supported	2_model	results/integrated/gene_models/model_evidence.tsv	introns with RNA support (>= 2 unique fragments in >= 1 library, exact EST splice or exact published cDNA splice)
+n_introns_supported_marginal	2_model	results/integrated/gene_models/model_evidence.tsv	supported introns resting on exactly 2 fragments or only on ESTs of the caveat library SAMN00168559
+n_introns_contradicted	2_model	results/integrated/gene_models/model_evidence.tsv	introns contradicted by RNA (expression team's rule)
+model_unresolved	2_model	results/integrated/gene_models/model_selection.tsv	True if the selected model is contradicted by RNA or conflicts with a supported junction (no conflict-free RNA-supported alternative)
+protein_length	2_model	results/integrated/gene_models/revised_models.faa	length of the selected protein (aa)
+family_class_of_selected_protein	2_model	results/integrated/gene_models/model_features_all.tsv	module-10 frozen rule re-applied to the selected protein (22_classify_units.py)
+unit_order_of_selected_protein	2_model	results/integrated/gene_models/model_features_all.tsv	unit order of the selected protein under the frozen rule
+integrity_pass	3_integrity	results/integrated/gene_models/model_integrity.tsv	complete ORF (Met, stop, no internal stop, frame), no module-10 frameshift/stop at the locus, defining FnIII unit present and not truncated, not contig-edge partial, not a probable pseudogene
+integrity_fail_reasons	3_integrity	results/integrated/gene_models/model_integrity.tsv	reasons for failing integrity_pass
+integrity_flags_module10	3_integrity	results/antigen_family/family_union_genes.tsv; locus_membership_r1.tsv	module-10 integrity_flags of the WBPS protein / locus protein
+secretion_prediction	4_prediction	results/integrated/gene_models/model_features_all.tsv	plain-language prediction for the selected protein (predicted secreted / predicted GPI-anchored / predicted membrane / no signal peptide predicted / unknown (N-terminally incomplete model)); localisation wording is not used (nomenclature_wording_rules.tsv W1, W2)
+sp_call	4_prediction	results/integrated/gene_models/model_features_all.tsv	module-08 SP call (DeepSig or TMbed; unknown if the model lacks an initiator Met)
+sp_deepsig	4_prediction	results/integrated/gene_models/model_features_all.tsv	DeepSig 1.2.5 signal peptide (yes/no)
+sp_tmbed	4_prediction	results/integrated/gene_models/model_features_all.tsv	TMbed 1.0.2 (CPU) signal peptide (yes/no)
+gpi_call_predgpi	4_prediction	results/integrated/gene_models/model_features_all.tsv	PredGPI score >= 0.70 and SP predicted (module-08 rule)
+predgpi_omega_probability	4_prediction	results/integrated/gene_models/model_features_all.tsv	PredGPI omega-site probability (tool output)
+n_tm	4_prediction	results/integrated/gene_models/model_features_all.tsv	TMbed TM segments after the SP (GPI signal excluded)
+prediction_WBPS_model	4_prediction	results/integrated/gene_models/model_features_all.tsv	prediction for the WBPS19 protein
+prediction_curated_model	4_prediction	results/integrated/gene_models/model_features_all.tsv	prediction for the module-10 curated protein (first curated locus)
+prediction_differs_WBPS_vs_curated	4_prediction	results/integrated/gene_models/model_features_all.tsv	yes if the WBPS and curated predictions differ (dependence of the call on the model)
+prediction_basis	4_prediction	workflow/08_adhesome/40_topology_classify.py	tools and rule behind the prediction
+host_sequence_similarity	5_host	results/orthology/tsol_host_similarity.tsv	module-09 host_similarity_class reworded as 'no host hit at E <= 1e-5 at sequence level (the fold is FnIII-like)' (nomenclature_wording_rules.tsv W3)
+host_best_hit_symbol	5_host	results/orthology/tsol_host_similarity.tsv	best host hit symbol (module 09)
+host_similarity_note	5_host	results/orthology/tsol_host_similarity.tsv	which protein was searched
+egg_rna_evidence_gene	6_egg	results/expression/egg_evidence_genes.tsv	calibrated egg evidence of the WBPS19 gene (spliced fragments on annotated introns; expression team)
+egg_spliced_unique_rep1	6_egg	results/expression/egg_evidence_genes.tsv	unique spliced fragments, full-depth egg library SRR14668032 (WBPS19 introns)
+egg_spliced_unique_rep2	6_egg	results/expression/egg_evidence_genes.tsv	unique spliced fragments, full-depth egg library SRR14668033 (WBPS19 introns)
+egg_rna_evidence_other_models	6_egg	results/expression/egg_evidence_family_loci.tsv	egg_rna_evidence of the curated / locus models of the linked loci (locus|model_type:class)
+egg_spliced_selected_model_rep1	6_egg	results/integrated/gene_models/model_intron_evidence.tsv	unique spliced egg fragments (SRR14668032) summed over the introns of the selected model
+egg_spliced_selected_model_rep2	6_egg	results/integrated/gene_models/model_intron_evidence.tsv	same, SRR14668033
+junctions_outside_selected_cds_gene_strand	6_egg	results/integrated/gene_models/intermediate/junction_context.tsv	pooled junctions (>= 2 unique) on the gene strand outside the selected CDS: position(5p/3p):junction:pooled unique fragments (all libraries)
+egg_absence_statement	6_egg	results/expression/egg_detection_power.tsv	detection limit: absence of egg reads is uninformative below these TPM
+max_cyst_stage_mean_TPM	7_other_stages	results/expression/gene_stage_summary.tsv	maximum stage-group mean TPM over the non-egg stage groups (WBPS19 transcript)
+max_cyst_stage	7_other_stages	results/expression/gene_stage_summary.tsv	stage group of that maximum
+spliced_unique_non_egg_libraries_selected_model	7_other_stages	results/integrated/gene_models/model_intron_evidence.tsv	unique spliced fragments on the selected model's introns in the cyst / scolex / bladder-wall libraries (10 M pairs each)
+non_egg_stage_groups_with_spliced_reads	7_other_stages	results/integrated/gene_models/model_intron_evidence.tsv	non-egg stage groups with >= 1 unique spliced fragment on the selected model
+expression_reliability	7_other_stages	results/integrated/gene_models/model_evidence.tsv	whether the WBPS19-transcript TPM can be trusted given the model evidence
+activation_responsive	7_other_stages	results/expression/activation_response.tsv	expression team's fixed activation-response call
+activation_direction	7_other_stages	results/expression/activation_response.tsv	direction of the activation response
+tmul_oncosphere_call	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	T. multiceps orthologue stage call (descriptive, n = 1 library per stage)
+tmul_orthology_type	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	1:1 / 1:many / many:1 / many:many
+tmul_n_orthologues	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	number of T. multiceps orthologues
+emul_oncosphere_call	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	E. multilocularis orthologue stage call
+emul_orthology_type	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	orthology type
+emul_n_orthologues	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	number of orthologues
+egra_oncosphere_call	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	E. granulosus orthologue stage call (activated oncospheres vs adult only)
+egra_orthology_type	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	orthology type
+egra_n_orthologues	8_xspecies	results/xspecies_expression/tsol_stage_evidence_digest.tsv	number of orthologues
+xspecies_transfer_note	8_xspecies	results/xspecies_expression/definitions.tsv	a many:many call transfers to a subfamily, not to a gene
+copy_number_target	9_copy_number	results/read_based/copy_number_cross_library.tsv	read-team target joined by coordinate overlap with the selected CDS span (not by name)
+depth_ratio_median_5lib	9_copy_number	results/read_based/copy_number_cross_library.tsv	median depth ratio over the five interpretable libraries (1.0 = single-copy BUSCO depth)
+depth_ratio_range_5lib	9_copy_number	results/read_based/copy_number_cross_library.tsv	min-max over the five libraries
+copy_number_call	9_copy_number	results/read_based/copy_number_cross_library.tsv	read team's call; not_measured if not in the frozen target list
+copy_number_uncertainty	9_copy_number	results/read_based/copy_number_cross_library.tsv	read team's uncertainty statement
+integer_copy_number_depth_and_allele_fraction	9_copy_number	results/read_based/af_depth_compatibility.tsv	integer copies per haploid genome compatible with depth AND PSV allele fraction in every library (TSOL18, TSOL16 only)
+variation_locus	10_variation	results/read_based/isolate_genotypes.tsv	locus / gene id of the read team's variant table
+n_PSV_candidate_sites_max_illumina	10_variation	results/read_based/isolate_genotypes.tsv	paralogous-sequence-variant candidate sites (max over the three Illumina runs)
+n_fixed_mex_vs_peru_candidates	10_variation	results/read_based/isolate_genotypes.tsv	candidate fixed Mexico-vs-Peru differences
+n_sample_specific_in_collapsed_max	10_variation	results/read_based/isolate_genotypes.tsv	sites present in one isolate within collapsed sequence (copy vs allele undecidable)
+coding_changes_PSV	10_variation	results/read_based/isolate_genotypes.tsv	amino-acid changes by protein region (PSV classes)
+variation_verdict_mexico	10_variation	results/read_based/isolate_genotypes.tsv	read team's verdict for the Mexican Illumina run SRR524725
+structural_difference	10_variation	results/read_based/structural_family_loci.tsv	structural finding at the locus (e.g. L013 deletion in Peruvian material)
+published_variant_forms	10_variation	results/read_based/published_variant_read_support.tsv; variants_family_headlines.md	published variant forms mapping to this locus as copy differences
+orthogroup	11_conservation	results/orthology/tsol_gene_orthology.tsv	OrthoFinder orthogroup
+hog_N0	11_conservation	results/orthology/tsol_gene_orthology.tsv	root HOG
+hog_Taenia	11_conservation	results/orthology/tsol_gene_orthology.tsv	Taenia-level HOG
+n_tsag_in_orthogroup	11_conservation	results/orthology/tsol_gene_orthology.tsv	T. saginata genes in the orthogroup
+n_tasi_in_orthogroup	11_conservation	results/orthology/tsol_gene_orthology.tsv	T. asiatica genes in the orthogroup
+n_tmul_in_orthogroup	11_conservation	results/orthology/tsol_gene_orthology.tsv	T. multiceps genes in the orthogroup
+n_htae_in_orthogroup	11_conservation	results/orthology/tsol_gene_orthology.tsv	H. taeniaeformis genes in the orthogroup
+n_emul_in_orthogroup	11_conservation	results/orthology/tsol_gene_orthology.tsv	E. multilocularis genes in the orthogroup
+n_egra_in_orthogroup	11_conservation	results/orthology/tsol_gene_orthology.tsv	E. granulosus genes in the orthogroup
+phyletic_class	11_conservation	results/orthology/tsol_gene_orthology.tsv	robust phyletic class (module 09)
+named_type_copies_by_species	11_conservation	results/antigen_family/oaf_named_type_counts_by_species.tsv	loci / genes of the named type per species (named types only)

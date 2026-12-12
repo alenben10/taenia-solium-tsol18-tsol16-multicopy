@@ -1,0 +1,11 @@
+clade	species	split_present_in_inferred_tree	orthofinder_node
+hosts	hsap,sscr	yes	N1
+Platyhelminthes	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps	yes	N2
+Rhabditophora_minus_Macrostomorpha	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps	yes	N3
+Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps	yes	N4
+Cestoda(Cyclophyllidea)	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps	yes	N5
+Taeniidae	egra,emul,htae,tasi,tmul,tsag,tsol_wbps	yes	N7
+Echinococcus	egra,emul	yes	N8
+Taenia	tasi,tmul,tsag,tsol_wbps	yes	N10
+T.saginata+T.asiatica	tasi,tsag	yes	N12
+STRIDE root (first pass)	hsap,mlig,sscr | egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps	no (hosts not separated: M. lignano grouped with hosts; long-branch artefact)	re-rooted on hosts for all analyses

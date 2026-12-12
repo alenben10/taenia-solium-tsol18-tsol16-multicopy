@@ -1,0 +1,203 @@
+dataset	section	item	from	to	region	n
+pilot	redundancy	all_loci:n_loci			all	254.0
+pilot	redundancy	all_loci:n_loci_with_nonself_support			all	194.0
+pilot	redundancy	all_loci:sum_nonself_targets			all	32536.0
+pilot	redundancy	all_loci:sum_nonself_support_clusters			all	31267.0
+pilot	redundancy	all_loci:sum_nonself_platy_targets			all	2719.0
+pilot	redundancy	all_loci:median_nonself_targets			all	3.0
+pilot	redundancy	all_loci:median_nonself_support_clusters			all	2.0
+pilot	redundancy	all_loci:loci_nonself_support_platy_only			all	25.0
+pilot	redundancy	all_loci:loci_taxon_group_best_platyhelminthes			all	42.0
+pilot	redundancy	all_loci:loci_>=3_targets_but_<3_clusters			all	3.0
+pilot	redundancy	all_loci:loci_>=3_targets_all_platy			all	11.0
+pilot	redundancy	clean_loci:n_loci			all	185.0
+pilot	redundancy	clean_loci:n_loci_with_nonself_support			all	185.0
+pilot	redundancy	clean_loci:sum_nonself_targets			all	19174.0
+pilot	redundancy	clean_loci:sum_nonself_support_clusters			all	18259.0
+pilot	redundancy	clean_loci:sum_nonself_platy_targets			all	2117.0
+pilot	redundancy	clean_loci:median_nonself_targets			all	2.0
+pilot	redundancy	clean_loci:median_nonself_support_clusters			all	2.0
+pilot	redundancy	clean_loci:loci_nonself_support_platy_only			all	25.0
+pilot	redundancy	clean_loci:loci_taxon_group_best_platyhelminthes			all	41.0
+pilot	redundancy	clean_loci:loci_>=3_targets_but_<3_clusters			all	3.0
+pilot	redundancy	clean_loci:loci_>=3_targets_all_platy			all	11.0
+pilot	redundancy	novel_loci:n_loci			all	67.0
+pilot	redundancy	novel_loci:n_loci_with_nonself_support			all	14.0
+pilot	redundancy	novel_loci:sum_nonself_targets			all	957.0
+pilot	redundancy	novel_loci:sum_nonself_support_clusters			all	956.0
+pilot	redundancy	novel_loci:sum_nonself_platy_targets			all	11.0
+pilot	redundancy	novel_loci:median_nonself_targets			all	4.5
+pilot	redundancy	novel_loci:median_nonself_support_clusters			all	4.5
+pilot	redundancy	novel_loci:loci_nonself_support_platy_only			all	4.0
+pilot	redundancy	novel_loci:loci_taxon_group_best_platyhelminthes			all	4.0
+pilot	redundancy	novel_loci:loci_>=3_targets_but_<3_clusters			all	1.0
+pilot	redundancy	novel_loci:loci_>=3_targets_all_platy			all	1.0
+pilot	redundancy	clean_novel_loci:n_loci			all	7.0
+pilot	redundancy	clean_novel_loci:n_loci_with_nonself_support			all	7.0
+pilot	redundancy	clean_novel_loci:sum_nonself_targets			all	153.0
+pilot	redundancy	clean_novel_loci:sum_nonself_support_clusters			all	152.0
+pilot	redundancy	clean_novel_loci:sum_nonself_platy_targets			all	6.0
+pilot	redundancy	clean_novel_loci:median_nonself_targets			all	3.0
+pilot	redundancy	clean_novel_loci:median_nonself_support_clusters			all	2.0
+pilot	redundancy	clean_novel_loci:loci_nonself_support_platy_only			all	4.0
+pilot	redundancy	clean_novel_loci:loci_taxon_group_best_platyhelminthes			all	4.0
+pilot	redundancy	clean_novel_loci:loci_>=3_targets_but_<3_clusters			all	1.0
+pilot	redundancy	clean_novel_loci:loci_>=3_targets_all_platy			all	1.0
+pilot	novel_support	clean_novel_with_support_v0			all	4.0
+pilot	novel_support	clean_novel_with_support_v1			all	3.0
+pilot	novel_support	clean_novel_with_support_v2			all	3.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=False	all	3.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=True	all	0.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=False	all	1.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=True	all	3.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=False	all	3.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=True	all	0.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=False	all	1.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=True	all	3.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=False	all	4.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=True	all	0.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=False	all	0.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=True	all	3.0
+pilot	confidence_v0_v1	all_loci	flagged	flagged	all	69.0
+pilot	confidence_v0_v1	all_loci	flagged	clean_not_hc	all	0.0
+pilot	confidence_v0_v1	all_loci	flagged	high_confidence	all	0.0
+pilot	confidence_v0_v1	all_loci	clean_not_hc	flagged	all	0.0
+pilot	confidence_v0_v1	all_loci	clean_not_hc	clean_not_hc	all	130.0
+pilot	confidence_v0_v1	all_loci	clean_not_hc	high_confidence	all	0.0
+pilot	confidence_v0_v1	all_loci	high_confidence	flagged	all	0.0
+pilot	confidence_v0_v1	all_loci	high_confidence	clean_not_hc	all	0.0
+pilot	confidence_v0_v1	all_loci	high_confidence	high_confidence	all	55.0
+pilot	confidence_v0_v1	novel_loci	flagged	flagged	all	60.0
+pilot	confidence_v0_v1	novel_loci	flagged	clean_not_hc	all	0.0
+pilot	confidence_v0_v1	novel_loci	flagged	high_confidence	all	0.0
+pilot	confidence_v0_v1	novel_loci	clean_not_hc	flagged	all	0.0
+pilot	confidence_v0_v1	novel_loci	clean_not_hc	clean_not_hc	all	7.0
+pilot	confidence_v0_v1	novel_loci	clean_not_hc	high_confidence	all	0.0
+pilot	confidence_v0_v1	novel_loci	high_confidence	flagged	all	0.0
+pilot	confidence_v0_v1	novel_loci	high_confidence	clean_not_hc	all	0.0
+pilot	confidence_v0_v1	novel_loci	high_confidence	high_confidence	all	0.0
+pilot	confidence_v0_v2	all_loci	flagged	flagged	all	69.0
+pilot	confidence_v0_v2	all_loci	flagged	clean_not_hc	all	0.0
+pilot	confidence_v0_v2	all_loci	flagged	high_confidence	all	0.0
+pilot	confidence_v0_v2	all_loci	clean_not_hc	flagged	all	0.0
+pilot	confidence_v0_v2	all_loci	clean_not_hc	clean_not_hc	all	130.0
+pilot	confidence_v0_v2	all_loci	clean_not_hc	high_confidence	all	0.0
+pilot	confidence_v0_v2	all_loci	high_confidence	flagged	all	0.0
+pilot	confidence_v0_v2	all_loci	high_confidence	clean_not_hc	all	0.0
+pilot	confidence_v0_v2	all_loci	high_confidence	high_confidence	all	55.0
+pilot	confidence_v0_v2	novel_loci	flagged	flagged	all	60.0
+pilot	confidence_v0_v2	novel_loci	flagged	clean_not_hc	all	0.0
+pilot	confidence_v0_v2	novel_loci	flagged	high_confidence	all	0.0
+pilot	confidence_v0_v2	novel_loci	clean_not_hc	flagged	all	0.0
+pilot	confidence_v0_v2	novel_loci	clean_not_hc	clean_not_hc	all	7.0
+pilot	confidence_v0_v2	novel_loci	clean_not_hc	high_confidence	all	0.0
+pilot	confidence_v0_v2	novel_loci	high_confidence	flagged	all	0.0
+pilot	confidence_v0_v2	novel_loci	high_confidence	clean_not_hc	all	0.0
+pilot	confidence_v0_v2	novel_loci	high_confidence	high_confidence	all	0.0
+pilot	family_vote	loci_family_changed_cluster_vote			all	2.0
+pilot	family_vote	clean_loci_family_changed_cluster_vote			all	2.0
+pilot	family_vote	median_family_vote_frac_target			all	1.0
+pilot	family_vote	median_family_vote_frac_cluster			all	1.0
+pilot	family_vote	family->family_cluster	ldla	igsf	all	1.0
+pilot	family_vote	family->family_cluster	taeniid_onco_antigen	fn3	all	1.0
+pilot	redundancy	all_loci:n_loci			pilot	254.0
+pilot	redundancy	all_loci:n_loci_with_nonself_support			pilot	194.0
+pilot	redundancy	all_loci:sum_nonself_targets			pilot	32536.0
+pilot	redundancy	all_loci:sum_nonself_support_clusters			pilot	31267.0
+pilot	redundancy	all_loci:sum_nonself_platy_targets			pilot	2719.0
+pilot	redundancy	all_loci:median_nonself_targets			pilot	3.0
+pilot	redundancy	all_loci:median_nonself_support_clusters			pilot	2.0
+pilot	redundancy	all_loci:loci_nonself_support_platy_only			pilot	25.0
+pilot	redundancy	all_loci:loci_taxon_group_best_platyhelminthes			pilot	42.0
+pilot	redundancy	all_loci:loci_>=3_targets_but_<3_clusters			pilot	3.0
+pilot	redundancy	all_loci:loci_>=3_targets_all_platy			pilot	11.0
+pilot	redundancy	clean_loci:n_loci			pilot	185.0
+pilot	redundancy	clean_loci:n_loci_with_nonself_support			pilot	185.0
+pilot	redundancy	clean_loci:sum_nonself_targets			pilot	19174.0
+pilot	redundancy	clean_loci:sum_nonself_support_clusters			pilot	18259.0
+pilot	redundancy	clean_loci:sum_nonself_platy_targets			pilot	2117.0
+pilot	redundancy	clean_loci:median_nonself_targets			pilot	2.0
+pilot	redundancy	clean_loci:median_nonself_support_clusters			pilot	2.0
+pilot	redundancy	clean_loci:loci_nonself_support_platy_only			pilot	25.0
+pilot	redundancy	clean_loci:loci_taxon_group_best_platyhelminthes			pilot	41.0
+pilot	redundancy	clean_loci:loci_>=3_targets_but_<3_clusters			pilot	3.0
+pilot	redundancy	clean_loci:loci_>=3_targets_all_platy			pilot	11.0
+pilot	redundancy	novel_loci:n_loci			pilot	67.0
+pilot	redundancy	novel_loci:n_loci_with_nonself_support			pilot	14.0
+pilot	redundancy	novel_loci:sum_nonself_targets			pilot	957.0
+pilot	redundancy	novel_loci:sum_nonself_support_clusters			pilot	956.0
+pilot	redundancy	novel_loci:sum_nonself_platy_targets			pilot	11.0
+pilot	redundancy	novel_loci:median_nonself_targets			pilot	4.5
+pilot	redundancy	novel_loci:median_nonself_support_clusters			pilot	4.5
+pilot	redundancy	novel_loci:loci_nonself_support_platy_only			pilot	4.0
+pilot	redundancy	novel_loci:loci_taxon_group_best_platyhelminthes			pilot	4.0
+pilot	redundancy	novel_loci:loci_>=3_targets_but_<3_clusters			pilot	1.0
+pilot	redundancy	novel_loci:loci_>=3_targets_all_platy			pilot	1.0
+pilot	redundancy	clean_novel_loci:n_loci			pilot	7.0
+pilot	redundancy	clean_novel_loci:n_loci_with_nonself_support			pilot	7.0
+pilot	redundancy	clean_novel_loci:sum_nonself_targets			pilot	153.0
+pilot	redundancy	clean_novel_loci:sum_nonself_support_clusters			pilot	152.0
+pilot	redundancy	clean_novel_loci:sum_nonself_platy_targets			pilot	6.0
+pilot	redundancy	clean_novel_loci:median_nonself_targets			pilot	3.0
+pilot	redundancy	clean_novel_loci:median_nonself_support_clusters			pilot	2.0
+pilot	redundancy	clean_novel_loci:loci_nonself_support_platy_only			pilot	4.0
+pilot	redundancy	clean_novel_loci:loci_taxon_group_best_platyhelminthes			pilot	4.0
+pilot	redundancy	clean_novel_loci:loci_>=3_targets_but_<3_clusters			pilot	1.0
+pilot	redundancy	clean_novel_loci:loci_>=3_targets_all_platy			pilot	1.0
+pilot	novel_support	clean_novel_with_support_v0			pilot	4.0
+pilot	novel_support	clean_novel_with_support_v1			pilot	3.0
+pilot	novel_support	clean_novel_with_support_v2			pilot	3.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=False	pilot	3.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=True	pilot	0.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=False	pilot	1.0
+pilot	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=True	pilot	3.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=False	pilot	3.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=True	pilot	0.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=False	pilot	1.0
+pilot	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=True	pilot	3.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=False	pilot	4.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=True	pilot	0.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=False	pilot	0.0
+pilot	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=True	pilot	3.0
+pilot	confidence_v0_v1	all_loci	flagged	flagged	pilot	69.0
+pilot	confidence_v0_v1	all_loci	flagged	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v1	all_loci	flagged	high_confidence	pilot	0.0
+pilot	confidence_v0_v1	all_loci	clean_not_hc	flagged	pilot	0.0
+pilot	confidence_v0_v1	all_loci	clean_not_hc	clean_not_hc	pilot	130.0
+pilot	confidence_v0_v1	all_loci	clean_not_hc	high_confidence	pilot	0.0
+pilot	confidence_v0_v1	all_loci	high_confidence	flagged	pilot	0.0
+pilot	confidence_v0_v1	all_loci	high_confidence	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v1	all_loci	high_confidence	high_confidence	pilot	55.0
+pilot	confidence_v0_v1	novel_loci	flagged	flagged	pilot	60.0
+pilot	confidence_v0_v1	novel_loci	flagged	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v1	novel_loci	flagged	high_confidence	pilot	0.0
+pilot	confidence_v0_v1	novel_loci	clean_not_hc	flagged	pilot	0.0
+pilot	confidence_v0_v1	novel_loci	clean_not_hc	clean_not_hc	pilot	7.0
+pilot	confidence_v0_v1	novel_loci	clean_not_hc	high_confidence	pilot	0.0
+pilot	confidence_v0_v1	novel_loci	high_confidence	flagged	pilot	0.0
+pilot	confidence_v0_v1	novel_loci	high_confidence	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v1	novel_loci	high_confidence	high_confidence	pilot	0.0
+pilot	confidence_v0_v2	all_loci	flagged	flagged	pilot	69.0
+pilot	confidence_v0_v2	all_loci	flagged	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v2	all_loci	flagged	high_confidence	pilot	0.0
+pilot	confidence_v0_v2	all_loci	clean_not_hc	flagged	pilot	0.0
+pilot	confidence_v0_v2	all_loci	clean_not_hc	clean_not_hc	pilot	130.0
+pilot	confidence_v0_v2	all_loci	clean_not_hc	high_confidence	pilot	0.0
+pilot	confidence_v0_v2	all_loci	high_confidence	flagged	pilot	0.0
+pilot	confidence_v0_v2	all_loci	high_confidence	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v2	all_loci	high_confidence	high_confidence	pilot	55.0
+pilot	confidence_v0_v2	novel_loci	flagged	flagged	pilot	60.0
+pilot	confidence_v0_v2	novel_loci	flagged	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v2	novel_loci	flagged	high_confidence	pilot	0.0
+pilot	confidence_v0_v2	novel_loci	clean_not_hc	flagged	pilot	0.0
+pilot	confidence_v0_v2	novel_loci	clean_not_hc	clean_not_hc	pilot	7.0
+pilot	confidence_v0_v2	novel_loci	clean_not_hc	high_confidence	pilot	0.0
+pilot	confidence_v0_v2	novel_loci	high_confidence	flagged	pilot	0.0
+pilot	confidence_v0_v2	novel_loci	high_confidence	clean_not_hc	pilot	0.0
+pilot	confidence_v0_v2	novel_loci	high_confidence	high_confidence	pilot	0.0
+pilot	family_vote	loci_family_changed_cluster_vote			pilot	2.0
+pilot	family_vote	clean_loci_family_changed_cluster_vote			pilot	2.0
+pilot	family_vote	median_family_vote_frac_target			pilot	1.0
+pilot	family_vote	median_family_vote_frac_cluster			pilot	1.0
+pilot	family_vote	family->family_cluster	ldla	igsf	pilot	1.0
+pilot	family_vote	family->family_cluster	taeniid_onco_antigen	fn3	pilot	1.0

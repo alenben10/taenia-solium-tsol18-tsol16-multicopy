@@ -1,0 +1,67 @@
+line	col	literal	kind	context
+26	69	297	digit	 has {{genes_tsol_gb}} genes; NCBI FCS-GX removed 297 contaminant sequences, mostly pig),
+30	69	6	digit	re are {{n_gene_sets}} one-protein-per-gene sets: 6 other Taeniidae, *Hymenolepis microstoma*,
+36	107	22	digit	s with the 2024 keywords, Pfam 39.0 signatures of 22
+37	24	37	digit	adhesion families, and 37 curated positive controls. It holds {{library_acc
+57	97	457	digit	 higher against curated family seeds than against 457 generic FnIII
+62	75	14	digit	ilarity** (module 09). OrthoFinder 3.2 was run on 14 species
+71	32	21	digit	- cyst activation time course: 21 runs;
+72	47	9	digit	- scolex / vesicular / racemose bladder wall: 9 runs;
+73	24	1	digit	- Chinese cysticercus: 1 run.
+80	94	7,896/7,896	ratio	bels did not change reproduced module 08 exactly (7,896/7,896).
+102	51	11	digit	(permissive). The *T. solium* z-score against the 11 other flatworm sets is {{adhesome_z_tsol__strict}
+103	104	2.5×	digit	sts__strict}}, i.e. the taeniid adhesome is about 2.5× smaller.
+109	31	two	word	but a slightly different set (two OAF genes gain a signal peptide from the curated 
+109	94	two	word	but a slightly different set (two OAF genes gain a signal peptide from the curated 
+109	103	one	word	ignal peptide from the curated model and two lose one; item C05 in §9).
+112	48	56–86 %	range	Gene-set completeness differs between species (56–86 % among flatworms), so differences under twofold ar
+121	65	7	digit	{{oaf_rate_range_taeniidae}} per 10k genes in the 7 taeniid sets and {{oaf_rate_range_otherflat}} in
+155	61	10–20	range	d TSO45 genes and TSOL16B are not assembled), and 10–20 loci per assembly lie at contig edges.
+169	86	7	digit	orti* and *S. mansoni* are equally low. *Caveat*: 7 vs 5 gene sets, and the
+169	91	5	digit	 and *S. mansoni* are equally low. *Caveat*: 7 vs 5 gene sets, and the
+183	32	two	word	detectable host homologue. The two exceptions, {{oaf_moderate_with_host_hit}}, are b
+201	84	3	digit	egg_exon_rpm}}. Spliced reads support the curated 3-exon,
+202	45	151	digit	{{tsol18_curated_length}}-aa model, not the 151-aa WBPS model.
+204	8	34	digit	Of the 34 OAF members, {{oaf_egg_evidence}} have egg transc
+212	7	two	word	- The two egg libraries are made from 2 stool-derived eggs 
+212	39	2	digit	- The two egg libraries are made from 2 stool-derived eggs each, with ~1.5 % parasite rea
+212	71	~1.5 %	digit	ies are made from 2 stool-derived eggs each, with ~1.5 % parasite reads, and the replicates
+213	20	0.15	digit	disagree (TSOL16 0.15 vs 82 exon-RPM).
+213	28	82	digit	disagree (TSOL16 0.15 vs 82 exon-RPM).
+230	35	434	digit	TSOL18: GenBank TSMEX_007196 is a 434-aa fusion model whose residues 1–119 are identica
+230	70	1–119	range	EX_007196 is a 434-aa fusion model whose residues 1–119 are identical to TSOL18 (exons 1–2 of
+230	107	1–2	range	ose residues 1–119 are identical to TSOL18 (exons 1–2 of
+231	35	130–434	range	TsM_000390400) and whose residues 130–434 are identical to TsM_000955400, 8 kb downstream o
+231	75	8	digit	 residues 130–434 are identical to TsM_000955400, 8 kb downstream on the same contig. The
+261	77	three	word	of the known vaccine antigens TSOL18, TSOL16A and three TSO45-type genes, plus 9 uncharacterised
+261	106	9	digit	 TSOL18, TSOL16A and three TSO45-type genes, plus 9 uncharacterised
+262	17	Two	word	OAF paralogues. Two of the 14 (TsM_000794200, TsM_000819700) are prob
+262	28	14	digit	OAF paralogues. Two of the 14 (TsM_000794200, TsM_000819700) are probable pseud
+265	72	Three	word	Tier 2, listed below, fail exactly one criterion. Three are cestode-specific secreted FnIII
+266	51	one	word	proteins outside the strict architecture classes, one is a taeniid-specific collagen predicted intracel
+267	1	four	word	four are widespread.
+277	46	8	digit	- **Most sensitive to the stage criterion**: 8 genes if both egg libraries must agree, 24 if the
+277	88	24	digit	rion**: 8 genes if both egg libraries must agree, 24 if the criterion is
+278	12	1	digit	dropped, 1 if only activation counts.
+279	107	3	digit	s**: the conservative signal-peptide rule removes 3 genes.
+297	1	Two	word	Two concrete weaknesses of the canonical rule were fo
+300	67	13	digit	oup labels are not orthology.** Module 10 reports 13 \"OAF18-type\" loci in *T. multiceps* as an
+301	87	one	word	e its own supported 18-kDa clade contains exactly one *T. multiceps* protein. Such
+304	25	8	digit	- **Within module 10**, 8 protein members have no overlapping genomic core 
+304	87	4	digit	mbers have no overlapping genomic core locus, and 4 core loci overlap models that
+305	88	~29 %	digit	 is TsM_000955400, whose N-terminal FnIII is only ~29 % identical to TSOL18 over 126 aa (so it is a paral
+305	119	126	digit	inal FnIII is only ~29 % identical to TSOL18 over 126 aa (so it is a paralogue, not a duplicate TSOL18 
+318	14	1,066,030	digit	| Library of 1,066,030 sequences \"built from Pfam clans and InterPro ent
+320	4	228,995	digit	| \"228,995 filtered HSPs, 50.84 % fibronectin, lectin, cadhe
+320	27	50.84 %	digit	| \"228,995 filtered HSPs, 50.84 % fibronectin, lectin, cadherin, adhesion\" | not me
+338	44	56–86 %	range	- Caveat: gene-set completeness varies (56–86 %); domain-defined families are promiscuous.
+349	54	130	digit	TSOL18, whose egg-specific expression and curated 130-aa structure are directly supported by spliced re
+350	62	8 to 24	range	: the egg libraries are poor; Tier 1 changes from 8 to 24 genes with the stage criterion.
+354	3	~70 %	digit	~70 % complete). Near-identical paralogues are collapse
+358	30	2	digit	- **Egg RNA-seq.** There are 2 libraries from stool-derived eggs with ~1.5 % par
+358	71	~1.5 %	digit	here are 2 libraries from stool-derived eggs with ~1.5 % parasite reads and 3' bias, with poor
+372	43	7	digit	- **Statistics.** Cross-species tests use 7 taeniid against 5 other flatworm gene sets, which
+372	61	5	digit	tics.** Cross-species tests use 7 taeniid against 5 other flatworm gene sets, which are phylogenetica
+378	75	1.5	digit	ning (`workflow/07_run`; expected to finish about 1.5 days after this brief). Until then:
+409	1	Five	word	Five existing figures must be regenerated because they
+416	139	196	digit	locus without a gene model ({{master_rows}} rows, 196 columns) |

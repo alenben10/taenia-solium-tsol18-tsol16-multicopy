@@ -1,0 +1,40 @@
+{
+  "90": {
+    "representatives": 1013880,
+    "residues": 688216066,
+    "protected_singletons": 15269,
+    "largest_cluster_unique_seqs": 1013
+  },
+  "70": {
+    "representatives": 627922,
+    "residues": 395658073,
+    "protected_singletons": 15269,
+    "largest_cluster_unique_seqs": 2648
+  },
+  "50": {
+    "representatives": 444769,
+    "residues": 268904741,
+    "protected_singletons": 15269,
+    "largest_cluster_unique_seqs": 5668
+  },
+  "nr100": {
+    "unique_sequences": 1966162,
+    "residues": 1615525208,
+    "protected": 15269
+  },
+  "params": {
+    "tool": "mmseqs cluster (cascaded)",
+    "mmseqs_version": "ae60ef6964f3de689139bcfe290d9fad18f70b06",
+    "min_seq_id": [
+      90,
+      70,
+      50
+    ],
+    "coverage": 0.8,
+    "cov_mode": 0,
+    "cluster_mode": 0,
+    "cluster_reassign": 1,
+    "hierarchical": "nr100->90->70->50 (each level clusters previous representatives)",
+    "protected": "Platyhelminthes + route C controls kept as singleton representatives"
+  }
+}

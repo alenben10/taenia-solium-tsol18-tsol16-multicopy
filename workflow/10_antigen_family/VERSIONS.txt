@@ -1,0 +1,27 @@
+## module 10 tool versions, recorded 2026-12-12T10:28Z by record_versions.sh (binaries called directly)
+## tool            env                version string
+HMMER            adhesome           # HMMER 3.4 (Aug 2023); http://hmmer.org/
+Easel            adhesome           # Easel 0.49 (Aug 2023)
+MMseqs2          adhesome           20.ae60e
+mcl              adhesome           mcl 22-282
+MAFFT            adhesome           v7.526 (2024/Apr/26)
+MUSCLE5          adhesome-antigen   muscle 5.3.linux64 []
+MUSCLE3          adhesome           MUSCLE v3.8.1551 by Robert C. Edgar (not used by 40_; MUSCLE 5 is)
+FAMSA            adhesome           FAMSA version 2.4.1-45c9b2b (2025-05-09)
+trimAl           adhesome           trimAl v1.5.rev1 build[2025-11-25]
+IQ-TREE          adhesome           IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+miniprot         adhesome           0.18-r281
+BLAST+           adhesome           blastp: 2.17.0+
+hhsuite          adhesome-antigen   HHalign 3.3.0
+seqkit           adhesome           seqkit v2.14.0
+NCBI-datasets    adhesome           datasets version: 18.42.0
+minimap2         adhesome-antigen   2.28-r1209
+samtools         adhesome-antigen   samtools 1.21
+HISAT2           adhesome-antigen   hisat2-align-s version 2.2.1
+StringTie        adhesome-antigen   2.2.3
+EMBOSS           adhesome-antigen   EMBOSS 6.6.0.0 (sigcleave)
+PAML             adhesome-antigen   paml 4.10.7 (only dat/lg.dat used)
+bedtools         adhesome-antigen   bedtools v2.31.1
+DeepSig          adhesome-deepsig   deepsig 1.2.5 (module 08 env, read-only)
+## python (env adhesome)
+python 3.11.18  pandas 3.1.2  numpy 2.4.6  scipy 1.17.1  sklearn 1.9.1  matplotlib 3.11.2  Bio 1.88  pytest 9.2.0

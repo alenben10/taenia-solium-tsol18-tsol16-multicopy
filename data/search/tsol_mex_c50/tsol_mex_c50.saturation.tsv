@@ -1,0 +1,19 @@
+metric	value
+dataset	tsol_mex_c50
+n_target_sequences	444769
+n_orfs_searched	2643628
+n_orfs_with_hit	25701
+n_alignments	4554641
+pass1_max_seqs	4000
+pass1_n_orfs_prefilter_full	2643610
+pass1_max_hits_per_orf	4000
+saturation_rule	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)
+pass1_n_orfs_saturated	1657
+pass2_n_orfs_researched	1657
+pass2_max_seqs	444769
+pass2_uncapped	yes
+pass2_alignments_gained	2075317
+max_hits_per_orf_final	36916
+n_orfs_full_prefilter_with_hits_not_researched	24037
+max_hits_among_not_researched	1492
+deepest_accepted_rank_among_not_researched	1999

@@ -1,0 +1,396 @@
+sentence_id	section	kind	keywords	sentence
+S0001	Abstract > Background	title		Background
+S0002	Abstract > Background	paragraph	cysticerc,egg	Neurocysticercosis is a disease caused by the oral ingestion of eggs from the human parasitic worm Taenia solium.
+S0003	Abstract > Background	paragraph		Although drugs are available they are controversial because of the side effects and poor efficiency.
+S0004	Abstract > Background	paragraph	stage,librar,mrna	An expressed sequence tag (EST) library is a method used to describe the gene expression profile and sequence of mRNA from a specific organism and stage.
+S0005	Abstract > Background	paragraph		Such information can be used in order to find new targets for the development of drugs and to get a better understanding of the parasite biology.
+S0006	Abstract > Methods and Findings	title		Methods and Findings
+S0007	Abstract > Methods and Findings	paragraph	cysticerc,pig,stage,librar	Here an EST library consisting of 5760 sequences from the pig cysticerca stage has been constructed.
+S0008	Abstract > Methods and Findings	paragraph	librar	In the library 1650 unique sequences were found and of these, 845 sequences (52%) were novel to T. solium and not identified within other EST libraries.
+S0009	Abstract > Methods and Findings	paragraph		Furthermore, 918 sequences (55%) were of unknown function.
+S0010	Abstract > Methods and Findings	paragraph		Amongst the 25 most frequently expressed sequences 6 had no relevant similarity to other sequences found in the Genbank NR DNA database.
+S0011	Abstract > Methods and Findings	paragraph		A prediction of putative signal peptides was also performed and 4 among the 25 were found to be predicted with a signal peptide.
+S0012	Abstract > Methods and Findings	paragraph	tsol18,tso	Proposed vaccine and diagnostic targets T24, Tsol18/HP6 and Tso31d could also be identified among the 25 most frequently expressed.
+S0013	Abstract > Conclusions	title		Conclusions
+S0014	Abstract > Conclusions	paragraph	cysticerc,pig,librar	An EST library has been produced from pig cysticerca and analyzed.
+S0015	Abstract > Conclusions	paragraph		More than half of the different ESTs sequenced contained a sequence with no suggested function and 845 novel EST sequences have been identified.
+S0016	Abstract > Conclusions	paragraph	librar	The library increases the knowledge about what genes are expressed and to what level.
+S0017	Abstract > Conclusions	paragraph		It can also be used to study different areas of research such as drug and diagnostic development together with parasite fitness via e.g. immune modulation.
+S0018	Body > Introduction	title		Introduction
+S0019	Body > Introduction	paragraph		Taenia solium is a parasitic tapeworm infecting approximately 50 million people worldwide [1].
+S0020	Body > Introduction	paragraph	pig,host	Humans are the definitive host whereas pigs are the intermediate.
+S0021	Body > Introduction	paragraph	cysticerc,egg,host	Cysticercosis is caused when humans accidentally act as the intermediate host and ingest the eggs from tapeworms.
+S0022	Body > Introduction	paragraph	oncospher,oncosphere	The cysts are developed into oncospheres which penetrate the epithelial cells, then migrate to different parts of the body.
+S0023	Body > Introduction	paragraph	oncospher,oncosphere	After migration the oncospheres are established in the tissues as cysts.
+S0024	Body > Introduction	paragraph		The cysts can vary in number and size.
+S0025	Body > Introduction	paragraph	cysticerc	Cysts which end up in the central nervous system most commonly give symptoms and are the cause of neurocysticercosis (NCC) [2].
+S0026	Body > Introduction	paragraph		The clinical picture of NCC can range from asymptomatic, mild headache and seizures to death [3].
+S0027	Body > Introduction	paragraph		Annually NCC is responsible for at least 50 000 deaths [4].
+S0028	Body > Introduction	paragraph		In parts of Latin America more than 80% of the population with seizures has been diagnosed with NCC [5], [6], [7], [8].
+S0029	Body > Introduction	paragraph		Also a correlation between epilepsy and NCC can be seen and in endemic countries NCC accounts for 30–50% of all late-onset epilepsy [9].
+S0030	Body > Introduction	paragraph	oncospher,antigen,oncosphere	It has also been demonstrated that oncospheres or the cysts have a rich source of antigens which can be capable of stimulating a protective immune response [10].
+S0031	Body > Introduction	paragraph		Several projects are underway to identify an affordable and effective vaccine, but currently the treatment of choice is drugs [11], [12], [13].
+S0032	Body > Introduction	paragraph		Different lines of treatment are available, such as albendazole and praziquantel.
+S0033	Body > Introduction	paragraph		Those treatments are controversial as they only are partially effective and side effects have been reported [14].
+S0034	Body > Introduction	paragraph		Another drawback is the availability diagnostic methods in endemic areas.
+S0035	Body > Introduction	paragraph		They include the use of X-ray computed tomography (CT), a method not affordable to the majority of the patients with NCC.
+S0036	Body > Introduction	paragraph	antigen	Other methods include detecting specific antibodies or antigens, which seldom are used as routine within local diagnostic settings [15].
+S0037	Body > Introduction	paragraph	antigen	The above problems have been recognized and projects have been initiated to use molecular tools in order to give aid to drug discoveries, vaccine candidates and diagnostic antigens.
+S0038	Body > Introduction	paragraph	cysticerc,pig,stage,librar	Recently an EST library from the pig cysticerca stage consisting of 812 unique ESTs was published [16] and a consortium has been established in order to sequence the T. solium genome [1].
+S0039	Body > Introduction	paragraph	librar	At the National Center for Biotechnology Information (NCBI), there are different EST libraries from the genus Taenia published.
+S0040	Body > Introduction	paragraph	larva,stage	The published ESTs from T. solium are distributed between the adult stage (45%) and the larval stage (55%).
+S0041	Body > Introduction	paragraph		EST analysis is a very cost effective method to discover novel genes and to see expression of these and known genes together with identifying different protein groups (e.g. proteins with signal peptides).
+S0042	Body > Introduction	paragraph	librar	Once an EST library has been established it also can be used to identify genes behind different amino acid sequences which have derived from different peptides of interest [17], [18].
+S0043	Body > Introduction	paragraph	pig,stage,librar,host	In order to extend our knowledge about these issues and to have a library for common use which contains sequence fragments from proposed expressed genes, an EST library from the cyst stage in the intermediate pig host has been made.
+S0044	Body > Introduction	paragraph	librar	The library consists of 4674 high quality sequences.
+S0045	Body > Introduction	paragraph		Analyses of these sequences demonstrate that over 50% of the identified unique ESTs cannot be described, 25% previously identified within other worm species and 20% of the genes are conserved throughout the eukaryotic kingdom.
+S0046	Body > Introduction	paragraph	oncospher,oncosphere	Among the 25 most highly expressed genes identified, 3 are suggested in literature to be associated to the oncosphere surface and therefore potential targets for vaccine development.
+S0047	Body > Introduction	paragraph	antigen,tso,45w	Also identified within this group is a novel proposed surface protein with homology to T. ovis 45W antigen, designated Tsol15.
+S0048	Body > Materials and Methods	title		Materials and Methods
+S0049	Body > Materials and Methods > Transformation and excision	title		Transformation and excision
+S0050	Body > Materials and Methods > Transformation and excision	paragraph	cysticerc,pig,muscle,librar,mrna	A cDNA library, Uni-ZAP XR (Stratagene), constructed from polyA+ selected mRNA from 1.75g cysticerci isolated from muscle of a naturally infected Peruvian pig was used (kindly given by Kathy Hancock, CDC [19]).
+S0051	Body > Materials and Methods > Transformation and excision	paragraph	librar,host	The library was transformed into the ampicillin resistant vector phagemid pBluescript SK (+/−) and host bacteria (XLOLR) using mass excision protocol as described by the manufacturer (ZAP Express cDNA Synthesis Kit and ZAP Express cDNAGigapack III Gold Cloning Kit, Instruction manual, Strategene).
+S0052	Body > Materials and Methods > Transformation and excision	paragraph		As insertion of the cDNA disrupts the expression of the LacZ gene, X-gal [20 mg/ml] was streaked on 14 cm Ø Petri dishes containing agar and ampicillin.
+S0053	Body > Materials and Methods > Transformation and excision	paragraph	host	To induce the expression of LacZ, IPTG [100 mg/ml] was also added prior to streaking on host bacteria.
+S0054	Body > Materials and Methods > Transformation and excision	paragraph		Clones without insertion and thus a functional LacZ gene are able to digest X-gal, resulting in a blue staining.
+S0055	Body > Materials and Methods > Preparation and sequencing	title		Preparation and sequencing
+S0056	Body > Materials and Methods > Preparation and sequencing	paragraph		Positive, uncolored colonies were picked and dropped into 96 well microtiter plates.
+S0057	Body > Materials and Methods > Preparation and sequencing	paragraph		Wells contained 5µl TempliPhi Denature Buffer (GE HealthCare).
+S0058	Body > Materials and Methods > Preparation and sequencing	paragraph		The toothpicks were lifted into new 96 well microtiter plate wells containing LB media, DMSO and ampicillin, incubated ∼20h, at 37°C and then frozen for storage.
+S0059	Body > Materials and Methods > Preparation and sequencing	paragraph		Microtiter plates with denature buffer and bacteria were heated 95°C for 3min, and after an addition of 5µl TempliPhi Premix (GE Healthcare) incubated at 30°C overnight.
+S0060	Body > Materials and Methods > Preparation and sequencing	paragraph		A rolling circle PCR program with reverse M13 primer was run prior to ethanol precipitation.
+S0061	Body > Materials and Methods > Preparation and sequencing	paragraph		Samples were dried and 5µl loading buffer was added prior to sequencing.
+S0062	Body > Materials and Methods > Preparation and sequencing	paragraph		Preparation and PCR were conducted accordingly to DYEnamic ET Dye Terminator Cycle Sequencing Kit for MegaBace DNA Analysis System (GE Healthcare).
+S0063	Body > Materials and Methods > Preparation and sequencing	paragraph		The reagent amounts and concentrations were modified and optimized at the Center for Genomics and Bioinformatics, Karolinska Institutet, Stockholm, Sweden.
+S0064	Body > Materials and Methods > Preparation and sequencing	paragraph		The sequencing process was done by a MegaBace 1000 sequencing system (Amersham Biosciences).
+S0065	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	title		Assembly, sequence analysis and signal peptide prediction
+S0066	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		Computational analyses were done using Phred for base calling and Phrap to assemble sequences.
+S0067	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		Cross match was used to do queries within the ESTs, cut out vector sequences and assemble contigs [20], [21], [22].
+S0068	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		To compare the generated ESTs against database on both a protein and a gene level BLAST search was used (NCBI).
+S0069	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		To disregard irrelevant or low BLAST scores a cut off E-value of <10−5 was used.
+S0070	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		The translation of the DNA sequences into 3 different frames was performed using Virtual Ribosome - version 1.1 [23].
+S0071	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		Translation was done in 2 groups; first, all sequences were translated and second, only sequences with an initiation codon were translated.
+S0072	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		SignalP 3.0 Server was used in order to predict signal sequences within all open reading frames (ORF) where the start codon ATG could be detected [24].
+S0073	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		The D-score in the implemented Neural Network together with Hidden Markov models was chosen.
+S0074	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		The D-score is an average of S-mean and Y-max, where S-mean is a calculation of the length of the predicted signal peptide and Y-max gives a cleavage site prediction.
+S0075	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		The result of the D-score is given as: yes or no to the question of whether signal peptide is present.
+S0076	Body > Materials and Methods > Assembly, sequence analysis and signal peptide prediction	paragraph		Besides the straightforward prediction of the presence of signal peptide, it also shows a probability of signal peptide.
+S0077	Body > Materials and Methods > Taxonomic classification	title		Taxonomic classification
+S0078	Body > Materials and Methods > Taxonomic classification	paragraph		Of all the unique sequences the most probable putative protein of each contig and singlet were put into one of seven different hierarchic taxonomy categories.
+S0079	Body > Materials and Methods > Taxonomic classification	paragraph		According to the BLASTX results, the organisms producing the putative proteins were set to the taxonomy group last shared with T. solium and BLASTX scores with E-value <10−5 were set as unknowns.
+S0080	Body > Materials and Methods > Gene annotation	title		Gene annotation
+S0081	Body > Materials and Methods > Gene annotation	paragraph		The software Blast2GO was used as described earlier [25].
+S0082	Body > Materials and Methods > Gene annotation	paragraph		Sequences in fasta format were loaded into the program and the default settings were used to assign GO terms.
+S0083	Body > Materials and Methods > Gene annotation	paragraph		From a BLAST search, the annotation of the sequences were performed and pie charts were made using 2nd level GO terms based on Biological processes, Molecular functions and Cellular components.
+S0084	Body > Materials and Methods > Gene annotation	paragraph		InterProscan was also used within the Blast2GO software and result merged together with the GO terms, as described [25].
+S0085	Body > Materials and Methods > Gene annotation	paragraph	egg	Analysis of metabolic pathways were also performed by Blast2GO and KOBAS [26], [27] using the KEGG data base [25].
+S0086	Body > Results	title		Results
+S0087	Body > Results > Overall EST analysis	title		Overall EST analysis
+S0088	Body > Results > Overall EST analysis	paragraph	cysticerc,pig,librar	Summarized in Table 1, a library consisting of 5760 ESTs from pig cysticercus was generated.
+S0089	Body > Results > Overall EST analysis	paragraph		Readable sequences were generated with 5551 ESTs (96.4%).
+S0090	Body > Results > Overall EST analysis	paragraph		After conducting base call and disregarding short sequences and vector sequences, 4674 high quality ESTs were saved (GenBank accession numbers, GT889435–GT894161).
+S0091	Body > Results > Overall EST analysis	paragraph		Using Phred and Phrap [20], [21], [22] 1650 unique sequences could be identified (Table 1; Figure S1).
+S0092	Body > Results > Overall EST analysis	paragraph		The contigs were comprised of 3462 sequences, which corresponded to 438 unique contigs, mean of 7.9 sequences per contig.
+S0093	Body > Results > Overall EST analysis	paragraph		Contigs mean length were 558 nucleotides (variation between 142–1886 nucleotides).
+S0094	Body > Results > Overall EST analysis	paragraph		The remaining 1212 sequences were identified as single unique sequences (Table 1).
+S0095	Body > Results > Overall EST analysis	paragraph		The percentage of ESTs identified with a poly-A tail was 18% and the majority of these were found within the contigs, 40%.
+S0096	Body > Results > Overall EST analysis	title		Summary of T. solium ESTs.
+S0097	Body > Results > Overall EST analysis	table_cell		Description
+S0098	Body > Results > Overall EST analysis	table_cell		Number
+S0099	Body > Results > Overall EST analysis	table_cell		Percentage
+S0100	Body > Results > Overall EST analysis	table_cell		Total number of sequenced clones
+S0101	Body > Results > Overall EST analysis	table_cell		5760
+S0102	Body > Results > Overall EST analysis	table_cell		Total number of successful sequences
+S0103	Body > Results > Overall EST analysis	table_cell		5551
+S0104	Body > Results > Overall EST analysis	table_cell		96.4%a
+S0105	Body > Results > Overall EST analysis	table_cell		Number of high quality sequences
+S0106	Body > Results > Overall EST analysis	table_cell		4674
+S0107	Body > Results > Overall EST analysis	table_cell		84.2%b
+S0108	Body > Results > Overall EST analysis	table_cell		Unique sequences
+S0109	Body > Results > Overall EST analysis	table_cell		1650
+S0110	Body > Results > Overall EST analysis	table_cell		35.3%c
+S0111	Body > Results > Overall EST analysis	table_cell		Number of contigs
+S0112	Body > Results > Overall EST analysis	table_cell		434
+S0113	Body > Results > Overall EST analysis	table_cell		Number of clones included in contigs
+S0114	Body > Results > Overall EST analysis	table_cell		3462
+S0115	Body > Results > Overall EST analysis	table_cell		74.1%c
+S0116	Body > Results > Overall EST analysis	table_cell		Average clones per contig
+S0117	Body > Results > Overall EST analysis	table_cell		7,9
+S0118	Body > Results > Overall EST analysis	table_cell		Number of singletons
+S0119	Body > Results > Overall EST analysis	table_cell		1212
+S0120	Body > Results > Overall EST analysis	table_cell		25.9%
+S0121	Body > Results > Overall EST analysis	paragraph		Percentages are calculated as, part of total number of ESTs (a), part of successful sequences (b) and part of number of high quality sequences (c).
+S0122	Body > Results > Overall EST analysis	paragraph		The expression pattern of the 25 most abundant ESTs with a BLASTX cut off E-value of 10−5, revealed these to make up 34.5% of all high quality sequences (Table 2; Table S1).
+S0123	Body > Results > Overall EST analysis	paragraph		The four most common are a set of conserved genes found within the eukaryotic kingdom, representing the antioxidant enzyme PHGPx, the structural proteins Tubulin and Actin and a lysomal enzyme, ATPase (Table 2).
+S0124	Body > Results > Overall EST analysis	paragraph		These enzymes and structural proteins accounted for 19% of all the ESTs sequenced.
+S0125	Body > Results > Overall EST analysis	paragraph		The other 21 putative proteins in the top 25 list are other conserved proteins specific to cestodes, unknown proteins and mitochondrial proteins.
+S0126	Body > Results > Overall EST analysis	paragraph	tsol18,tso	Among the highly expressed cestode proteins were the vaccine and diagnostic candidates Tsol18/HP6 [28] and T24 [19].
+S0127	Body > Results > Overall EST analysis	paragraph	antigen,45w	Also identified was a novel proposed surface protein with homology to T. ovis 45W antigen, ToW5/7 (Figure 1).
+S0128	Body > Results > Overall EST analysis	paragraph	tso	The molecular weight of this protein is predicted to be 15 kDa and was therefore given the name Tsol15 (GenBank accession number, GU338867).
+S0129	Body > Results > Overall EST analysis	title	tso	Alignment of Tsol15 and T. ovis 45 ToW 5/7 amino acid sequences.
+S0130	Body > Results > Overall EST analysis	paragraph	tso	Alignment of Tsol15, T. solium (genbank accession no.
+S0131	Body > Results > Overall EST analysis	paragraph		GU338867) and 45 ToW 5/7, T. ovis (genbank accession no. gb|AAC47532.1|).
+S0132	Body > Results > Overall EST analysis	paragraph		Identical aminoacids are marked in grey.
+S0133	Body > Results > Overall EST analysis	paragraph		Numbers indicate the following amino acid number.
+S0134	Body > Results > Overall EST analysis	title		Summary of the 25 most abundant ESTs and their putative identity.
+S0135	Body > Results > Overall EST analysis	table_cell		Contig.
+S0136	Body > Results > Overall EST analysis	table_cell		Putative identity (BLASTX)
+S0137	Body > Results > Overall EST analysis	table_cell		Length (nt)
+S0138	Body > Results > Overall EST analysis	table_cell		No. of ESTs
+S0139	Body > Results > Overall EST analysis	table_cell		Percentage (%) of high quality sequences.
+S0140	Body > Results > Overall EST analysis	table_cell	librar	Identified within other EST libraries from T. solium
+S0141	Body > Results > Overall EST analysis	table_cell		Poly-A tail identified
+S0142	Body > Results > Overall EST analysis	table_cell		Contig476
+S0143	Body > Results > Overall EST analysis	table_cell		gi|189235991|ref|XP_972419.2|PREDICTED: similar to DNA-J, putative
+S0144	Body > Results > Overall EST analysis	table_cell		1012
+S0145	Body > Results > Overall EST analysis	table_cell		17
+S0146	Body > Results > Overall EST analysis	table_cell		0,36%
+S0147	Body > Results > Overall EST analysis	table_cell		+
+S0148	Body > Results > Overall EST analysis	table_cell		−
+S0149	Body > Results > Overall EST analysis	table_cell		Contig477
+S0150	Body > Results > Overall EST analysis	table_cell		gi|188485737|gb|ACD50951.1|Nc-DigChim-324430 [synthetic construct]
+S0151	Body > Results > Overall EST analysis	table_cell		1120
+S0152	Body > Results > Overall EST analysis	table_cell		20
+S0153	Body > Results > Overall EST analysis	table_cell		0,43%
+S0154	Body > Results > Overall EST analysis	table_cell		Contig478 *
+S0155	Body > Results > Overall EST analysis	table_cell	oncospher,tso,oncosphere	gi|59709858|gb|AAW88559.1|oncosphere protein Tso31d [Taenia solium]
+S0156	Body > Results > Overall EST analysis	table_cell		1011
+S0157	Body > Results > Overall EST analysis	table_cell		21
+S0158	Body > Results > Overall EST analysis	table_cell		0,45%
+S0159	Body > Results > Overall EST analysis	table_cell		Contig479
+S0160	Body > Results > Overall EST analysis	table_cell		gi|149364041|gb|ABR24229.1|gyceraldehyde-3-phosphate dehydrogenase [Taenia solium]
+S0161	Body > Results > Overall EST analysis	table_cell		1182
+S0162	Body > Results > Overall EST analysis	table_cell		Contig480
+S0163	Body > Results > Overall EST analysis	table_cell		Unknown 6
+S0164	Body > Results > Overall EST analysis	table_cell		851
+S0165	Body > Results > Overall EST analysis	table_cell		Contig481
+S0166	Body > Results > Overall EST analysis	table_cell		gi|37778984|gb|AAP20152.1|alpha-actin protein [Pagrus major]
+S0167	Body > Results > Overall EST analysis	table_cell		931
+S0168	Body > Results > Overall EST analysis	table_cell		22
+S0169	Body > Results > Overall EST analysis	table_cell		0,47%
+S0170	Body > Results > Overall EST analysis	table_cell		Contig482
+S0171	Body > Results > Overall EST analysis	table_cell		gi|221113094|ref|XP_002155286.1|PREDICTED: similar to Annexin-B12
+S0172	Body > Results > Overall EST analysis	table_cell		1167
+S0173	Body > Results > Overall EST analysis	table_cell		24
+S0174	Body > Results > Overall EST analysis	table_cell		0,51%
+S0175	Body > Results > Overall EST analysis	table_cell		Contig483
+S0176	Body > Results > Overall EST analysis	table_cell		gi|116687782|gb|AAT74668.2|cysteine-rich secreted protein 2 precursor
+S0177	Body > Results > Overall EST analysis	table_cell		878
+S0178	Body > Results > Overall EST analysis	table_cell		Contig484
+S0179	Body > Results > Overall EST analysis	table_cell		Unknown 5
+S0180	Body > Results > Overall EST analysis	table_cell		667
+S0181	Body > Results > Overall EST analysis	table_cell		25
+S0182	Body > Results > Overall EST analysis	table_cell		0,53%
+S0183	Body > Results > Overall EST analysis	table_cell		Contig485
+S0184	Body > Results > Overall EST analysis	table_cell		Unknown 4
+S0185	Body > Results > Overall EST analysis	table_cell		1086
+S0186	Body > Results > Overall EST analysis	table_cell		28
+S0187	Body > Results > Overall EST analysis	table_cell		0,60%
+S0188	Body > Results > Overall EST analysis	table_cell		Contig486
+S0189	Body > Results > Overall EST analysis	table_cell		Unknown 3
+S0190	Body > Results > Overall EST analysis	table_cell		767
+S0191	Body > Results > Overall EST analysis	table_cell		29
+S0192	Body > Results > Overall EST analysis	table_cell		0,62%
+S0193	Body > Results > Overall EST analysis	table_cell		Contig487
+S0194	Body > Results > Overall EST analysis	table_cell		Unknown 2
+S0195	Body > Results > Overall EST analysis	table_cell		442
+S0196	Body > Results > Overall EST analysis	table_cell		30
+S0197	Body > Results > Overall EST analysis	table_cell		0,64%
+S0198	Body > Results > Overall EST analysis	table_cell		Contig488
+S0199	Body > Results > Overall EST analysis	table_cell		gi|13539680|gb|AAK29203.1|AF225905_1ribosomal protein S15a [Taenia solium]
+S0200	Body > Results > Overall EST analysis	table_cell		982
+S0201	Body > Results > Overall EST analysis	table_cell		34
+S0202	Body > Results > Overall EST analysis	table_cell		0,75%
+S0203	Body > Results > Overall EST analysis	table_cell		Contig489
+S0204	Body > Results > Overall EST analysis	table_cell		dbj|AB086256.1| Taenia solium mitochondrial DNA
+S0205	Body > Results > Overall EST analysis	table_cell		983
+S0206	Body > Results > Overall EST analysis	table_cell		35
+S0207	Body > Results > Overall EST analysis	table_cell		Contig490
+S0208	Body > Results > Overall EST analysis	table_cell		Unknown 1
+S0209	Body > Results > Overall EST analysis	table_cell		991
+S0210	Body > Results > Overall EST analysis	table_cell		37
+S0211	Body > Results > Overall EST analysis	table_cell		0,79%
+S0212	Body > Results > Overall EST analysis	table_cell		Contig491 *
+S0213	Body > Results > Overall EST analysis	table_cell		gi|158934366|emb|CAO82075.1|HP6 protein [Taenia solium]
+S0214	Body > Results > Overall EST analysis	table_cell		1111
+S0215	Body > Results > Overall EST analysis	table_cell		39
+S0216	Body > Results > Overall EST analysis	table_cell		0,83%
+S0217	Body > Results > Overall EST analysis	table_cell		Contig492 *
+S0218	Body > Results > Overall EST analysis	table_cell	antigen,tso,45w	gi|2114399|gb|AAC47532.1|45W antigen ToW5/7 [Taenia ovis]/Tsol15
+S0219	Body > Results > Overall EST analysis	table_cell		1088
+S0220	Body > Results > Overall EST analysis	table_cell		40
+S0221	Body > Results > Overall EST analysis	table_cell		0,86%
+S0222	Body > Results > Overall EST analysis	table_cell		Contig493
+S0223	Body > Results > Overall EST analysis	table_cell		gi|56753429|gb|AAW24918.1|SJCHGC05540 protein [Schistosoma japonicum]
+S0224	Body > Results > Overall EST analysis	table_cell		965
+S0225	Body > Results > Overall EST analysis	table_cell		58
+S0226	Body > Results > Overall EST analysis	table_cell		1,24%
+S0227	Body > Results > Overall EST analysis	table_cell		Contig494
+S0228	Body > Results > Overall EST analysis	table_cell		gi|37786712|gb|AAP47268.1| t24[Taenia solium]
+S0229	Body > Results > Overall EST analysis	table_cell		817
+S0230	Body > Results > Overall EST analysis	table_cell		69
+S0231	Body > Results > Overall EST analysis	table_cell		1,48%
+S0232	Body > Results > Overall EST analysis	table_cell		Contig495
+S0233	Body > Results > Overall EST analysis	table_cell		gi|256050212|ref|XP_002569521.1|hypothetical protein [Schistosoma mansoni]
+S0234	Body > Results > Overall EST analysis	table_cell		813
+S0235	Body > Results > Overall EST analysis	table_cell		70
+S0236	Body > Results > Overall EST analysis	table_cell		1,50%
+S0237	Body > Results > Overall EST analysis	table_cell		Contig496
+S0238	Body > Results > Overall EST analysis	table_cell		1235
+S0239	Body > Results > Overall EST analysis	table_cell		74
+S0240	Body > Results > Overall EST analysis	table_cell		1,58%
+S0241	Body > Results > Overall EST analysis	table_cell		Contig497 *
+S0242	Body > Results > Overall EST analysis	table_cell		gb|AAH30393.1| ATPase, H+ transporting, lysosomal V0 subunit B
+S0243	Body > Results > Overall EST analysis	table_cell		803
+S0244	Body > Results > Overall EST analysis	table_cell		99
+S0245	Body > Results > Overall EST analysis	table_cell		2,12%
+S0246	Body > Results > Overall EST analysis	table_cell		Contig498
+S0247	Body > Results > Overall EST analysis	table_cell		dbj|BAD88768.1| tubulin
+S0248	Body > Results > Overall EST analysis	table_cell		1865
+S0249	Body > Results > Overall EST analysis	table_cell		143
+S0250	Body > Results > Overall EST analysis	table_cell		3,12%
+S0251	Body > Results > Overall EST analysis	table_cell		Contig499
+S0252	Body > Results > Overall EST analysis	table_cell		gi|207298859|gb|ACI23578.1|beta-actin
+S0253	Body > Results > Overall EST analysis	table_cell		1251
+S0254	Body > Results > Overall EST analysis	table_cell		214
+S0255	Body > Results > Overall EST analysis	table_cell		4,58%
+S0256	Body > Results > Overall EST analysis	table_cell		Contig500
+S0257	Body > Results > Overall EST analysis	table_cell		gi|117956206|gb|ABK58679.1|PHGPx isoform 1
+S0258	Body > Results > Overall EST analysis	table_cell		1359
+S0259	Body > Results > Overall EST analysis	table_cell		414
+S0260	Body > Results > Overall EST analysis	table_cell		8,86%
+S0261	Body > Results > Overall EST analysis	paragraph		BLASTX was used with an E-value cut off <10−5.
+S0262	Body > Results > Overall EST analysis	paragraph		*Putative signal peptide.
+S0263	Body > Results > Taxonomic classification of the different EST	title		Taxonomic classification of the different EST
+S0264	Body > Results > Taxonomic classification of the different EST	paragraph		Of the 1650 unique EST sequences, 754 different EST sequences could be identified as putative genes found in other organisms in the eukaryotic kingdom.
+S0265	Body > Results > Taxonomic classification of the different EST	paragraph		A classification according to taxonomical closeness to T. solium using NCBI Entrez Taxonomy database was conducted (Figure 2) [29].
+S0266	Body > Results > Taxonomic classification of the different EST	paragraph		Unknown or novel sequences accounted for 54% of 1650 unique sequences.
+S0267	Body > Results > Taxonomic classification of the different EST	paragraph		The second largest group was Platyhelminthes, which accounted for 25% of the ESTs.
+S0268	Body > Results > Taxonomic classification of the different EST	paragraph		Within this group, 5% of the ESTs were unique to the Taeniidae and 3% unique to Taenia species.
+S0269	Body > Results > Taxonomic classification of the different EST	paragraph		Conserved within the eukaryotic kingdom was 20% of all the different EST.
+S0270	Body > Results > Taxonomic classification of the different EST	paragraph		Also found was a small group, less than 1%, shared with Nematoda.
+S0271	Body > Results > Taxonomic classification of the different EST	title		Taxonomical categories.
+S0272	Body > Results > Taxonomic classification of the different EST	paragraph		EST submitted to Genbank NR database and categorized according to taxonomical closeness to T. solium.
+S0273	Body > Results > Taxonomic classification of the different EST	paragraph		Scores with a value higher than E−5 were set as unknowns.
+S0274	Body > Results > Identification of putative secretory proteins	title		Identification of putative secretory proteins
+S0275	Body > Results > Identification of putative secretory proteins	paragraph		Secretory proteins have been suggested to play a major role in the pathogenesis of parasites [30], [31].
+S0276	Body > Results > Identification of putative secretory proteins	paragraph		The secretory proteins may also act in immunomodulation processes [32].
+S0277	Body > Results > Identification of putative secretory proteins	paragraph		We therefore searched our ESTs for putative signal peptides according to the criteria given by SignalP 3.0 [24].
+S0278	Body > Results > Identification of putative secretory proteins	paragraph		The ESTs were translated into 3 different reading frames and the longest ORF from each EST was chosen as the relevant putative protein and used in the SignalP 3.0 prediction software.
+S0279	Body > Results > Identification of putative secretory proteins	paragraph		We found 154 ESTs sequences with predicted signal peptides, representing 9.3% of the unique sequences.
+S0280	Body > Results > Identification of putative secretory proteins	paragraph		Of these, 119 (78%) were derived from ESTs with no significant BLASTX hit (E-value <10−5) to the NR database in Genbank.
+S0281	Body > Results > Identification of putative secretory proteins	paragraph		Among the 35 predicted signal peptides with a significant hit in the BLASTX database were 4 ESTs identified within the 25 most abundant groups of ESTs (Table 2, Table S2).
+S0282	Body > Results > Identification of putative secretory proteins	paragraph	tsol18,antigen,tso	These 4 ESTs were found to have similarity to an ATPase, Tso31d [33], HP6/Tsol18 [11], and an antigen earlier described in T. ovis (Figure 1, Table 2, Table S2).
+S0283	Body > Results > Identification of putative secretory proteins	paragraph		Notable, also among the predicted secreted proteins are at least 2 different proteinase inhibitors, a serine proteinase inhibitor, detected as a single EST (TSCC.R39.esd, Table S2) and a proteinase inhibitor belonging to the Kunitz family.
+S0284	Body > Results > Identification of putative secretory proteins	paragraph		The ESTs with homology to the Kunitz family consisted of three ESTs (TS.
+S0285	Body > Results > Identification of putative secretory proteins	paragraph		Contig318_rframe2_ORF, Table S2).
+S0286	Body > Results > Identification of putative secretory proteins	paragraph	stage,host	Putative roles of these proteins are immunomodulation of the host [32] or to act and interfere with host physiological processes at the initial stages of infection [34].
+S0287	Body > Results > Gene annotation	title		Gene annotation
+S0288	Body > Results > Gene annotation	paragraph		All of the 1650 unique ESTs were analyzed for their similarities to proteins within the Genbank NR database.
+S0289	Body > Results > Gene annotation	paragraph		The automated software Blast2GO was used, which also annotated the different sequences when possible to a gene ontology (GO) group described by the Gene Ontology Consortium [35].
+S0290	Body > Results > Gene annotation	paragraph		The annotations to GO groups were also performed with InterProScan.
+S0291	Body > Results > Gene annotation	paragraph		Results were merged together within the Blast2GO and further analyzed [25]. 754 ESTs scored a significant hit (E-value <10−5) and 634 of these were able to obtain a GO term (Figure 3, Table S3).
+S0292	Body > Results > Gene annotation	paragraph		Presented in Figure 3 are percentages of 2nd level GO terms as graphs.
+S0293	Body > Results > Gene annotation	paragraph		The 3 different graphs are presented as Cellular components (Figure 3a), Molecular functions (Figure 3b) and Biological processes (Figure 3c).
+S0294	Body > Results > Gene annotation	paragraph		In the Cellular components, 3 different major categories could be found; cell (46%), organelle (30%) and macromolecular complex (18%, Figure 3a).
+S0295	Body > Results > Gene annotation	paragraph		In the Molecular function category the main categories were ESTs involved in binding activities, 50%, and proteins involved in catalytic activities, 33% (Figure 3b).
+S0296	Body > Results > Gene annotation	paragraph		In the third category, Biological process, 26% belong to cellular processes and 20% to metabolic processes.
+S0297	Body > Results > Gene annotation	paragraph		Other ESTs were divided into smaller categories and no major category could be identified (Figure 3c).
+S0298	Body > Results > Gene annotation	title		Pie charts of 2nd level gene ontology (GO) terms.
+S0299	Body > Results > Gene annotation	paragraph		Together, 620 unique ESTs and contigs were given a GO category.
+S0300	Body > Results > Gene annotation	paragraph		The three GO categories is presented include, Cellular components (A), Molecular functions (B) and Biological processes (C).
+S0301	Body > Results > Gene annotation	paragraph	egg	The ESTs with an assigned GO group were mapped into different metabolic pathways by 2 different web-based programs, KOBAS (KEGG Orthology-Based Annotation System) [26], [27] and Blast2GO [25].
+S0302	Body > Results > Gene annotation	paragraph		The ESTs mapped in to 60 different metabolic pathways using Blast2GO and in most pathways several ESTs could be found (Figure S2).
+S0303	Body > Results > Gene annotation	paragraph		Similar results were also obtained from KOBAS web based program even if presented in a broader spectrum with no strict rule to metabolic pathways (Table S4).
+S0304	Body > Discussion	title		Discussion
+S0305	Body > Discussion	paragraph		NCC is responsible for over 50 000 deaths annually.
+S0306	Body > Discussion	paragraph	stage	In order to increase our understanding about the disease causing stage we have sequenced over 5000 ESTs from this stage.
+S0307	Body > Discussion	paragraph	stage,librar	Another EST library containing 817 sequences from the same stage can be found in the literature [16].
+S0308	Body > Discussion	paragraph		However, in order to get an overview of the expression profile more ESTs are needed.
+S0309	Body > Discussion	paragraph	cysticerc,librar	This library will add data to the understanding of T. solium and it is to our knowledge the biggest EST library from T. solium cysticerca analyzed to date.
+S0310	Body > Discussion	paragraph		A BLAST search against published ESTs at NCBI from Taenia species was performed (Table S5).
+S0311	Body > Discussion	paragraph	librar	The result demonstrates that 845 (52% of the whole library) unique ESTs are added to the NCBI archive.
+S0312	Body > Discussion	paragraph	librar	The library can be divided into 2 groups, ESTs represented as a single sequence and as contigs which contain several ESTs (Table 1).
+S0313	Body > Discussion	paragraph		Most of the unique ESTs are found within the single group, 62%, meanwhile the more expressed contigs have less unique ESTs, 28%.
+S0314	Body > Discussion	paragraph		Previously described ESTs from different parasitic nematodes and trematodes suggest, in accordance with our study, that a large number of the ESTs belong to a group of unknown sequences with no similarity to other sequences found within the Genbank NR database [16], [36], [37].
+S0315	Body > Discussion	paragraph		The large size of this group is most likely due to the relatively few genome projects performed on trematodes to date (Figure 1).
+S0316	Body > Discussion	paragraph		The only 2 whole genome sequences of trematodes that has been annotated and recently released to the public are the Schistosoma mansoni and S. japonicum genomes [38], [39].
+S0317	Body > Discussion	paragraph		This also is visualized in the GO hits demonstrated within this study; 57% of the ESTs are found to have similarity to genes in S. mansoni and S. japonicum.
+S0318	Body > Discussion	paragraph		The GO predictions present data which differ from earlier described analyses by Almeida, C.
+S0319	Body > Discussion	paragraph		R. et al [16].
+S0320	Body > Discussion	paragraph		In Figure 3c, a decrease in ESTs responsible for cellular processes is seen, from 61% to 26%.
+S0321	Body > Discussion	paragraph		Meanwhile, the class for metabolic processes is found to be similar, 15% versus 20%.
+S0322	Body > Discussion	paragraph		In the binding category (Figure 3b) an increase from 41% to 50% is seen and the catalytic activity increases from 29% to 33% [16].
+S0323	Body > Discussion	paragraph		The changes seen are most likely due to the size of the different data sets used, 96 annotated sequences [16] compared to 634 (this study).
+S0324	Body > Discussion	paragraph		Among the ESTs found to be most highly expressed were structural proteins (e.g. tubulin and actin) together with different enzymes (e.g.
+S0325	Body > Discussion	paragraph		PHGPx isoform 1 and ATPase, Table 2).
+S0326	Body > Discussion	paragraph	oncospher,larva,stage,oncosphere	Genes proposed to be expressed at the membrane of the human oncospheres and involved in the establishment of the human larval stage also is highly expressed.
+S0327	Body > Discussion	paragraph	tsol18,tso	Examples of such genes are Tso31d [33], T24 [19] and HP6/Tsol18 [11], a candidate vaccine protein [40], [41].
+S0328	Body > Discussion	paragraph		Several of the highly expressed ESTs have unknown functions and further characterization are needed.
+S0329	Body > Discussion	paragraph		Other highly expressed sequences have homology to genes found in other species and can therefore be proposed to a function or to become a target molecule for example, vaccine development.
+S0330	Body > Discussion	paragraph	cysticerc,stage	An example can be found in Table 2 where a cestode specific EST, predicted to contain a signal peptide, is the ninth most common expressed protein in the cysticercal stage.
+S0331	Body > Discussion	paragraph	mrna	The whole sequence of this mRNA could be obtained from contig 492 (GenBank accession number, GU338867, Figure S1) and analysis of the same revealed an open reading frame (ORF) corresponding to a protein with a predicted molecular weight of 15.3 kDa.
+S0332	Body > Discussion	paragraph	antigen,45w	Results from a BLAST search revealed a similarity to a family of 45W antigens from Taenia ovis, E-value <10−6 (Figure 2).
+S0333	Body > Discussion	paragraph	oncospher,antigen,45w,oncosphere	The 45W family of antigens are known to be expressed at the surface of oncospheres [42].
+S0334	Body > Discussion	paragraph	tso	The new protein was named Tsol15.
+S0335	Body > Discussion	paragraph	antigen,tso	Other Tsol-proteins have been suggested to be valuable target molecules for diagnostic and vaccine purposes and Tsol15 could also join in as a proposed diagnostic antigen.
+S0336	Body > Discussion	paragraph	librar	This EST library could also give crucial information with different word searches.
+S0337	Body > Discussion	paragraph	host	The searches for molecules that have effects on immunomodulation of host defense are presented here.
+S0338	Body > Discussion	paragraph	host	Several molecules have been described to play a role in host cellular immune responses.
+S0339	Body > Discussion	paragraph		Examples of such molecules are different protein inhibitors, cystatin, prostaglandin, nonintegrin, TGF-beta and macrophage migration inhibitory factor [32], [43], [44].
+S0340	Body > Discussion	paragraph		Of these a general serine protein inhibitor and a Kunitz type 8 of serine protein inhibitors were identified within the group of predicted secreted molecules (Table S2).
+S0341	Body > Discussion	paragraph	host	Both inhibitors have been identified in the cestode Echinococcus granulosus and suggested to be involved in the interface between parasite and host [34],[45].
+S0342	Body > Discussion	paragraph		Also cystatin and TGF-beta signal transducer were identified (Table S1).
+S0343	Body > Discussion	paragraph		However, more work is needed in order to be able to draw any conclusions.
+S0344	Body > Discussion	paragraph		Another example of the use is to identify drug targets.
+S0345	Body > Discussion	paragraph	cysticerc	Patients suffering from schistosomiasis or cysticercosis will be treated (if at all) with Praziquantel, a drug that disrupts calcium homeostasis within the parasite.
+S0346	Body > Discussion	paragraph		This drug is freely distributed among several (but not all) countries via the ‘Schistosomiasis Control Initiative’ (SCI; http://www.schisto.org).
+S0347	Body > Discussion	paragraph		The ubiquitous use of Praziquantel will most certainly lead to the development of resistance among various species of flatworm.
+S0348	Body > Discussion	paragraph		Because Praziquantel, in many cases, is the only available drug, the development of resistance is a very serious problem.
+S0349	Body > Discussion	paragraph		In order to identify new drug targets metabolic pathways could be studied and enzymes unique to the cestodes be found.
+S0350	Body > Discussion	paragraph		Presented in Figure S2 are single ESTs which have been annotated and mapped in to 60 different metabolic pathways.
+S0351	Body > Discussion	paragraph		The code of single ESTs are given and from there the nucleotide sequence be obtained.
+S0352	Body > Discussion	paragraph		In Figure S2 proposed drug targets can be identified, e.g. 6-phosphofructokinase (TSBR.R48.esd), glutathione synthetase (TSBV.R85.esd) and thioredoxin glutathione reductase (TS.seq.
+S0353	Body > Discussion	paragraph		Contig445) [46], [47].
+S0354	Body > Discussion	paragraph		Another way of identifying possible drug targets would be to use the strategy by Crowther G.
+S0355	Body > Discussion	paragraph		J., et al [48].
+S0356	Body > Discussion	paragraph		The authors describe an in silico method to identify prioritized drug targets in neglected disease pathogens.
+S0357	Body > Discussion	paragraph		The work also highlights the fact that data are lacking for less studied pathogens, e.g. helminths and how to overcome this by mapping data from homologues genes in well studied organisms [48].
+S0358	Body > Discussion	paragraph	librar	Using a similar approach several ESTs from this library could be identified as having homology to S. mansoni drug targets.
+S0359	Body > Discussion	paragraph		Examples are ATPase subunit alpha (TSAO.R53.esd), tubulin alpha (TSAF.R50.esd), guanine nucleotide-binding protein (TS.seq.
+S0360	Body > Discussion	paragraph		Contig375), beta-tubulin (TSBB.R23.esd), 6-phosphofructokinase (TSBR.R48.esd) and proteasome subunit beta 1 (TSAB.R74.esd).
+S0361	Body > Discussion	paragraph	cysticerc	Cysticercosis is a major health problem in many developing countries where this disease is endemic affecting both humans and animals.
+S0362	Body > Discussion	paragraph		The persistence of this zoonosis is intimately associated to cultural patterns and mainly to the extreme poverty of the human populations.
+S0363	Body > Discussion	paragraph		This disease is a neglected problem, probably partly due to it is being mainly restricted to low income countries.
+S0364	Body > Discussion	paragraph	librar	Although several predictions are made and EST libraries can be used to identify genes which might be important to novel drug discoveries or used in new diagnostic tools, the intriguing results are the vast majority of ESTs that have an unknown function today.
+S0365	Body > Discussion	paragraph	cysticerc	A solution to increase the understanding of this group and possibly get data which will favor the patients with neurocysticercosis would be to increase the resources in the field of neglected parasitic worms.
+S0366	Body > Supporting Information	title		Supporting Information
+S0367	Body > Supporting Information	paragraph		Sequences from 1650 unique ESTs in fasta format.
+S0368	Body > Supporting Information	paragraph		(2.04 MB DOC)
+S0369	Body > Supporting Information	paragraph		Click here for additional data file.
+S0370	Body > Supporting Information	paragraph	egg	Metabolic pathways and their mapped ESTs according to KEGG within the Blast2GO program.
+S0371	Body > Supporting Information	paragraph		(2.00 MB PDF)
+S0372	Body > Supporting Information	paragraph		Result from BLAST search with a score <10−5 of 1650 unique ESTs.
+S0373	Body > Supporting Information	paragraph		(0.66 MB DOC)
+S0374	Body > Supporting Information	paragraph		Result from BLAST search with a score <10−5 of 154 unique ESTs predicted to contain a signal peptide.
+S0375	Body > Supporting Information	paragraph		(0.05 MB DOC)
+S0376	Body > Supporting Information	paragraph		Result from Blast2GO web based annotation program.
+S0377	Body > Supporting Information	paragraph		Results are presented as hits with a score <10−5.
+S0378	Body > Supporting Information	paragraph		Results are divided into C = Cellular component, F = Molecular function and P = Biological process.
+S0379	Body > Supporting Information	paragraph		(0.48 MB XLS)
+S0380	Body > Supporting Information	paragraph		Result from KOBAS web based annotation program.
+S0381	Body > Supporting Information	paragraph		Values in the column “Count and ratio” are divided into two rows per pathway.
+S0382	Body > Supporting Information	paragraph		The top row corresponds to actual value.
+S0383	Body > Supporting Information	paragraph		Bottom row corresponds to value in C. elegans for comparison.
+S0384	Body > Supporting Information	paragraph		(0.48 MB DOC)
+S0385	Body > Supporting Information	paragraph		Result from BLAST search with a score <10−5 of 1650 unique ESTs towards Taenia solium total ESTs at NCBI.
+S0386	Body > Supporting Information	paragraph		(0.93 MB DOC)
+S0387	Back	paragraph	librar	The authors would like to thank Kathy Hancock for providing the cDNA library and Hamid Darban for technical assistance.
+S0388	Back	paragraph		Also Staffan Svärd for useful discussions.
+S0389	Back	paragraph		The authors have declared that no competing interests exist.
+S0390	Back	paragraph		This project was supported by Swedish international development cooperation agency (Sida) in the programme health research corporation with National Autonomous University of Nicaragua-Leon.
+S0391	Back	paragraph	collect	The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+S0392	Back	title		References
+S0393	Figure caption Figure 1	caption	tso	Alignment of Tsol15, T. solium (genbank accession no. GU338867) and 45 ToW 5/7, T. ovis (genbank accession no. gb|AAC47532.1|). Identical aminoacids are marked in grey. Numbers indicate the following amino acid number.
+S0394	Figure caption Figure 2	caption		EST submitted to Genbank NR database and categorized according to taxonomical closeness to T. solium. Scores with a value higher than E−5 were set as unknowns.
+S0395	Figure caption Figure 3	caption		Together, 620 unique ESTs and contigs were given a GO category. The three GO categories is presented include, Cellular components (A), Molecular functions (B) and Biological processes (C).

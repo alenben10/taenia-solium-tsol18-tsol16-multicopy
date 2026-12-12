@@ -1,0 +1,12 @@
+stratum	N_population	n_sampled	n_done	residues_done	pass1_hsps	uncapped_hsps	pass1_rows_not_reproduced	orfs_with_hit_uncapped	orfs_lost_any	lost_hsps	best_lost_evalue	best_lost_bits	lost_rank_min	lost_rank_median	orfs_lost_anchor_E	lost_anchor_hsps_E	ub95_frac_orfs_lost_anchor_E	orfs_lost_anchor_bits60	lost_anchor_hsps_bits60	ub95_frac_orfs_lost_anchor_bits60	orfs_lost_anchor_bits68	lost_anchor_hsps_bits68	ub95_frac_orfs_lost_anchor_bits68	orfs_lost_anchor_bits75	lost_anchor_hsps_bits75	ub95_frac_orfs_lost_anchor_bits75	note
+saturated	1311	10	10	2320	15467	29593	0	10	8	14126	2.042e-17	81.0	4001	8834	1	1341	0.3942	2	1941	0.5069	1	400	0.3942	1	25	0.3942	positive control (re-searched in production pass 2): lost_* = gained by uncapped vs pass 1
+nb_acc	42	42	42	4578	50285	50285	0	42	0	0					0	0	0.06884	0	0	0.06884	0	0	0.06884	0	0	0.06884	
+nb_rank	369	130	130	21839	24557	24578	0	130	9	21	6.15e-06	50.0	4006	7022	0	0	0.02278	0	0	0.02278	0	0	0.02278	0	0	0.02278	
+acc100_999_deep	188	60	60	8198	13755	13757	0	60	2	2	2.586e-06	51.0	4710	48961	0	0	0.0487	0	0	0.0487	0	0	0.0487	0	0	0.0487	
+acc10_99_deep	247	50	50	7890	2054	2058	0	50	4	4	0.0002942	46.0	4094	6843	0	0	0.05816	0	0	0.05816	0	0	0.05816	0	0	0.05816	
+acc1_9_deep	106	50	50	11382	178	184	0	50	4	6	9.712e-07	59.0	4373	22421	0	0	0.05816	0	0	0.05816	0	0	0.05816	0	0	0.05816	
+acc100_999_shallow	280	40	40	5248	5534	5534	0	40	0	0					0	0	0.07216	0	0	0.07216	0	0	0.07216	0	0	0.07216	
+acc10_99_shallow	3160	80	80	9599	2264	2269	0	80	2	5	2.139e-08	55.0	7464	20488	0	0	0.03675	0	0	0.03675	0	0	0.03675	0	0	0.03675	
+acc1_9_shallow	14313	100	100	11156	274	274	0	100	0	0					0	0	0.02951	0	0	0.02951	0	0	0.02951	0	0	0.02951	
+hitless	1879984	500	500	25224	0	0	0	0	0	0					0	0	0.005974	0	0	0.005974	0	0	0.005974	0	0	0.005974	hit-less in pass 1; orfs_with_hit_uncapped must be 0
+ALL_NOT_SATURATED_weighted	1898689		1052				0		21 (est. population 139.1)	38 (est. population 295.9)					0 (est. population 0.0)	0	0.006231	0 (est. population 0.0)	0	0.006231	0 (est. population 0.0)	0	0.006231	0 (est. population 0.0)	0	0.006231	population-weighted over not-saturated strata; ub95 = sum_h N_h*UB_h / N (conservative)

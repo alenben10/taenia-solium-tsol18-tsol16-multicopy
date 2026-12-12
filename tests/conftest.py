@@ -1,3 +1,6 @@
+# SUPERSEDED - 2024 BLASTX pipeline test, kept for provenance (see docs/LEGACY.md and tests/README.md).
+# The v2 study is in workflow/ and its tests are tests/v2 and workflow/*/tests. Collected only with
+# ADHESOME_RUN_LEGACY=1 or when this file is named explicitly on the pytest command line.
 """Shared pytest fixtures generating synthetic BLAST XML, FASTA, and CSV data."""
 
 from __future__ import annotations

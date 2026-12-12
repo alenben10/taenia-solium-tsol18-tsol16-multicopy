@@ -1,0 +1,12 @@
+set	split	n	n_confident	n_discarded_plddt_lt70	fraction_confident
+OAF	heldout	50	36	14	0.72
+OAF	reference	50	37	13	0.74
+candidate_primary	NA	6	5	1	0.833
+context_TsM_000955400	NA	1	1	0	1.0
+context_candidate_gene_units	NA	3	3	0	1.0
+context_hmic_interval	NA	12	0	12	0.0
+context_mixed_architecture	NA	20	17	3	0.85
+context_nontaeniid_rows	NA	14	14	0	1.0
+generic_FnIII	heldout	51	47	4	0.922
+generic_FnIII	reference	49	45	4	0.918
+oncA_like	NA	50	43	7	0.86

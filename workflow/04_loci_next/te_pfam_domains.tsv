@@ -1,0 +1,85 @@
+# Curated transposable-element (TE) associated Pfam-A families for te_repeat_filter.py (R1-30).
+# Every accession/name pair was looked up in data/pfam/Pfam-A.hmm.dat.gz (Pfam-A 39.0); the test
+# tests/v2/test_next_te.py re-checks the pairs against that file when it is present.
+# strength: strong = domain essentially restricted to TE-encoded proteins (RT, integrase, transposase
+#           catalytic/DNA-binding domains, retrotransposon gag/protease); one hit vetoes a "novel gene" call.
+#           weak   = TE-associated but also present in host (domesticated or ancestral) genes; reported as
+#           evidence, never used alone to fail a locus.
+# Notes: Pfam 39 has no "Retrotrans_gag" / "PiggyBac" names: PF03732 is now "PEG10_N-capsid" (retrotransposon gag
+#        capsid; PEG10 is a mammalian domestication, absent from flatworms -> kept strong) and the piggyBac
+#        transposase is PF13843 "DDE_Tnp_1_7" (Transposase IS4). L1 ORF1 = PF02994 Transposase_22 (L1-specific, strong);
+#        the L1/RTE endonuclease is PF14529 Exo_endo_phos_2 ("Endonuclease-reverse transcriptase", strong) while the
+#        generic Exo_endo_phos PF03372 (APE1, inositol phosphatases, ...) is weak.
+pfam_acc	pfam_name	te_class	strength	comment
+PF00078	RVT_1	reverse_transcriptase	strong	RT of LINEs/LTR retrotransposons/retroviruses (telomerase has its own TERT domains)
+PF07727	RVT_2	reverse_transcriptase	strong	RT of copia/Ty1 LTR retrotransposons
+PF13456	RVT_3	reverse_transcriptase	strong	RT-associated RNase H-like
+PF13655	RVT_N	reverse_transcriptase	strong	N-terminal domain of RT
+PF06817	RVT_thumb	reverse_transcriptase	strong	RT thumb
+PF13966	zf-RVT	reverse_transcriptase	strong	zinc-binding in RT (LINE ORF2)
+PF17917	RT_RNaseH	reverse_transcriptase	strong	RNase H-like domain of RT
+PF17919	RT_RNaseH_2	reverse_transcriptase	strong	RNase H-like domain of RT
+PF05380	Pao_retrotransp	reverse_transcriptase	strong	Pao/BEL LTR retrotransposon RNase H-like
+PF14529	Exo_endo_phos_2	line_endonuclease	strong	endonuclease-reverse transcriptase (LINE/RTE APE)
+PF02994	Transposase_22	line_orf1	strong	L1 ORF1 RNA-binding domain
+PF00665	rve	integrase	strong	integrase core (LTR retrotransposons, retroviruses, DDE transposons)
+PF13333	rve_2	integrase	strong	integrase core
+PF13683	rve_3	integrase	strong	integrase core
+PF17921	Integrase_H2C2	integrase	strong	integrase zinc-binding
+PF13976	gag_pre-integrs	integrase	strong	GAG-pre-integrase (copia)
+PF09337	zf-H2C2	integrase	strong	H2C2 zinc finger of retrotransposon integrases
+PF00077	RVP	retro_protease	strong	retroviral aspartyl protease
+PF08284	RVP_2	retro_protease	strong	retroviral aspartyl protease
+PF13975	gag-asp_proteas	retro_protease	strong	gag-polyprotein aspartyl protease
+PF12382	Peptidase_A2_2	retro_protease	strong	retrotransposon peptidase
+PF03732	PEG10_N-capsid	retro_gag	strong	ex-Retrotrans_gag; retrotransposon gag capsid
+PF14223	Retrotran_gag_2	retro_gag	strong	gag of copia LTR elements
+PF14244	Retrotran_gag_3	retro_gag	strong	gag of copia LTR elements
+PF31709	Gag_capsid	retro_gag	strong	retrotransposon Gag capsid
+PF03184	DDE_1	dna_transposase	strong	DDE endonuclease (Tc1/mariner/pogo)
+PF13358	DDE_3	dna_transposase	strong	DDE endonuclease (Tc1/mariner)
+PF13359	DDE_Tnp_4	dna_transposase	strong	DDE endonuclease (Harbinger/PIF)
+PF01609	DDE_Tnp_1	dna_transposase	strong	transposase DDE
+PF13586	DDE_Tnp_1_2	dna_transposase	strong	transposase DDE
+PF13612	DDE_Tnp_1_3	dna_transposase	strong	transposase DDE
+PF13701	DDE_Tnp_1_4	dna_transposase	strong	transposase DDE
+PF13737	DDE_Tnp_1_5	dna_transposase	strong	transposase DDE
+PF13751	DDE_Tnp_1_6	dna_transposase	strong	transposase DDE
+PF13843	DDE_Tnp_1_7	dna_transposase	strong	piggyBac transposase (Transposase IS4)
+PF01359	Transposase_1	dna_transposase	strong	mariner transposase (partial DDE)
+PF02992	Transposase_21	dna_transposase	strong	tnp2 (CACTA/En-Spm)
+PF04195	Transposase_28	dna_transposase	strong	putative gypsy-type transposon
+PF00872	Transposase_mut	dna_transposase	strong	Mutator transposase
+PF10551	MULE	dna_transposase	strong	MULE transposase
+PF03108	DBD_Tnp_Mut	dna_transposase	strong	MuDR transposase DNA-binding
+PF05699	Dimer_Tnp_hAT	dna_transposase	strong	hAT dimerisation
+PF14372	hAT-like_RNase-H	dna_transposase	strong	hAT RNase-H fold
+PF10683	DBD_Tnp_Hermes	dna_transposase	strong	Hermes (hAT) DNA-binding
+PF12017	Tnp_P_element	dna_transposase	strong	P-element transposase HTH
+PF12596	Tnp_P_element_C	dna_transposase	strong	P-element 87 kDa transposase
+PF01498	HTH_Tnp_Tc3_2	dna_transposase	strong	Tc1/mariner transposase HTH
+PF11427	HTH_Tnp_Tc3_1	dna_transposase	strong	Tc3 transposase
+PF17906	HTH_48	dna_transposase	strong	Mos1 transposase HTH
+PF03221	HTH_Tnp_Tc5	dna_transposase	strong	Tc5 transposase DNA-binding (also in CENP-B-like/jerky; kept strong as in bench_lib)
+PF04236	Transp_Tc5_C	dna_transposase	strong	Tc5 transposase C-terminal
+PF01527	HTH_Tnp_1	dna_transposase	strong	transposase HTH
+PF13613	HTH_Tnp_4	dna_transposase	strong	HTH of DDE endonuclease
+PF14214	Helitron_like_N	helitron	strong	Helitron helicase-like N-terminal
+PF03372	Exo_endo_phos	host_shared	weak	generic endo/exonuclease/phosphatase (APE1, INPP5, ...); also LINE EN
+PF19580	Exo_endo_phos_3	host_shared	weak	endo/exonuclease/phosphatase
+PF00098	zf-CCHC	host_shared	weak	zinc knuckle (gag NC, but also many host RNA-binding proteins)
+PF14392	zf-CCHC_4	host_shared	weak	zinc knuckle
+PF14787	zf-CCHC_5	host_shared	weak	GAG-polyprotein viral zinc finger
+PF00385	Chromo	host_shared	weak	chromo domain (HP1, Polycomb; also chromoviruses)
+PF00075	RNase_H	host_shared	weak	RNase H (host RNASEH1 and retroelement RT)
+PF13482	RNase_H_2	host_shared	weak	RNase H superfamily
+PF13650	Asp_protease_2	host_shared	weak	aspartyl protease (host DDI1 and retroelements)
+PF04218	CENP-B_N	host_shared	weak	CENP-B / pogo transposase N-terminal DNA-binding
+PF05225	HTH_psq	host_shared	weak	Psq HTH (pogo transposases and host TFs)
+PF05585	DUF1758	host_shared	weak	putative peptidase of Pao elements (nematode-rich)
+PF03564	DUF1759	host_shared	weak	Pao-element associated (in bench_lib TE set)
+PF13961	DUF4219	host_shared	weak	TE-associated DUF
+PF04937	DUF659	host_shared	weak	hAT-associated DUF
+PF02892	zf-BED	host_shared	weak	BED zinc finger (hAT transposases and host ZBED genes)
+PF05485	THAP	host_shared	weak	THAP (P-element and host THAP proteins)
+PF01541	GIY-YIG	host_shared	weak	GIY-YIG nuclease (Penelope-like elements and host SLX1)

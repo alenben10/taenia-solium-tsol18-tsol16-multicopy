@@ -1,0 +1,168 @@
+{
+ "permissive": 356,
+ "strict": 167,
+ "strict_by_tier": {
+  "core_adhesion": 147,
+  "ecm": 11,
+  "junction_cytoplasmic": 9
+ },
+ "permissive_by_tier": {
+  "core_adhesion": 335,
+  "ecm": 12,
+  "junction_cytoplasmic": 9
+ },
+ "strict_by_class": {
+  "classical_cam": 89,
+  "taeniid_onco_antigen": 40,
+  "ecm_component": 22,
+  "junction_cytoplasmic": 9,
+  "lectin": 6,
+  "adhesion_gpcr": 1
+ },
+ "permissive_by_class": {
+  "classical_cam": 89,
+  "uncertain": 88,
+  "secreted_with_adhesion_module": 43,
+  "taeniid_onco_antigen": 40,
+  "receptor_with_adhesion_ectodomain": 35,
+  "ecm_component": 22,
+  "intracellular_with_promiscuous_domain": 14,
+  "junction_cytoplasmic": 9,
+  "receptor_with_adhesion_ectodomain_enzyme": 9,
+  "lectin": 6,
+  "adhesion_gpcr": 1
+ },
+ "strict_by_primary_family": {
+  "cadherin": 42,
+  "taeniid_onco_antigen": 40,
+  "igsf": 22,
+  "protocadherin": 11,
+  "collagen": 11,
+  "fn3": 7,
+  "vinculin_talin": 5,
+  "laminin": 5,
+  "integrin": 5,
+  "catenin": 4,
+  "lectin_ctype": 4,
+  "ldla": 3,
+  "claudin": 2,
+  "tsp1": 2,
+  "galectin": 2,
+  "cub": 1,
+  "adhesion_gpcr": 1
+ },
+ "permissive_by_primary_family": {
+  "igsf": 83,
+  "fn3": 55,
+  "cadherin": 42,
+  "taeniid_onco_antigen": 41,
+  "egf": 38,
+  "ldla": 17,
+  "tsp1": 16,
+  "collagen": 12,
+  "protocadherin": 11,
+  "cub": 6,
+  "vinculin_talin": 5,
+  "vwa": 5,
+  "laminin": 5,
+  "integrin": 5,
+  "catenin": 4,
+  "lectin_ctype": 4,
+  "adhesion_gpcr": 3,
+  "claudin": 2,
+  "galectin": 2
+ },
+ "permissive_by_evidence": {
+  "Pfam-GA": 249,
+  "InterPro-other-member-DB": 86,
+  "homology-to-validated-antigen only": 18,
+  "Pfam-sub-GA only": 2,
+  "homology-to-validated-antigen only (weak)": 1
+ },
+ "topology_permissive": {
+  "no_sp_no_tm": 122,
+  "secreted": 92,
+  "type_I_single_pass": 58,
+  "other_single_pass": 53,
+  "gpi_anchored": 13,
+  "unknown_nterm_incomplete": 12,
+  "multi_pass": 6
+ },
+ "topology_strict": {
+  "secreted": 47,
+  "type_I_single_pass": 37,
+  "other_single_pass": 34,
+  "no_sp_no_tm": 31,
+  "gpi_anchored": 13,
+  "multi_pass": 3,
+  "unknown_nterm_incomplete": 2
+ },
+ "surface_candidates_permissive": 217,
+ "surface_candidates_strict": 132,
+ "surface_unknown_permissive": 12,
+ "surface_conservative_permissive": 182,
+ "surface_conservative_strict": 109,
+ "uncertain_reasons": {
+  "no_sp_no_tm_without_intracellular_evidence": 76,
+  "nterm_incomplete_no_tm": 9,
+  "low_confidence_evidence_only": 3
+ },
+ "no_met_permissive": 18,
+ "no_met_strict": 4,
+ "adjacent_same_family_permissive": 98,
+ "tsol_gb_model_differs_permissive": 76,
+ "no_tsol_gb_counterpart": 10,
+ "surface_egg_rna_evidence": 13,
+ "surface_egg_rna_evidence_replicated": 6,
+ "surface_activation_responsive": 8,
+ "surface_strict_egg_rna_evidence": 9,
+ "surface_strict_egg_rna_evidence_replicated": 4,
+ "surface_strict_activation_responsive": 6,
+ "background_egg_rna_evidence_fraction_all_genes": 0.071,
+ "background_activation_responsive_fraction_tested_genes": 0.028,
+ "egg_rna_evidence_fraction_permissive": 0.056,
+ "activation_responsive_fraction_permissive": 0.031,
+ "egg_rna_evidence_fraction_strict": 0.072,
+ "activation_responsive_fraction_strict": 0.054,
+ "egg_rna_evidence_fraction_surface_permissive": 0.06,
+ "activation_responsive_fraction_surface_permissive": 0.037,
+ "egg_rna_evidence_fraction_surface_strict": 0.068,
+ "activation_responsive_fraction_surface_strict": 0.045,
+ "sp_agreement_deepsig_tmbed": {
+  "no": {
+   "no": 192,
+   "yes": 0
+  },
+  "yes": {
+   "no": 56,
+   "yes": 108
+  }
+ },
+ "sp_local_vs_uniprot": {
+  "NA": {
+   "no": 3,
+   "unknown": 2,
+   "yes": 5
+  },
+  "no": {
+   "no": 171,
+   "unknown": 15,
+   "yes": 56
+  },
+  "yes": {
+   "no": 1,
+   "unknown": 0,
+   "yes": 103
+  }
+ },
+ "tm_local_vs_uniprot": {
+  "false": {
+   "false": 239,
+   "true": 4
+  },
+  "true": {
+   "false": 0,
+   "true": 113
+  }
+ }
+}

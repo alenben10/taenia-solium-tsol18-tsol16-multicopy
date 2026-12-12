@@ -1,0 +1,23 @@
+metric	value
+main.hsps_total	932
+main.hsps_anchor	45
+main.hsps_member	378
+main.hsps_fail_evalue	827
+main.hsps_fail_pident	385
+main.hsps_fail_alnlen	240
+main.contigs_with_hsps	117
+main.chains	38
+main.hsps_in_chains	52
+chains_total	38
+loci_total	13
+loci_flag_low_complexity	0
+loci_flag_mito_contig	0
+loci_flag_self_only	0
+loci_flag_frame_shift_or_stop	0
+loci_flag_partial_at_contig_edge	1
+loci_flag_repeat_like	0
+loci_clean(no low_complexity/mito/self_only/repeat_like)	13
+loci_with_bridging_chains	0
+chains_bridging	0
+seconds_chaining	7.9
+seconds_loci	0.7

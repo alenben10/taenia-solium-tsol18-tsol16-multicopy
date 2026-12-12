@@ -1,0 +1,51 @@
+production_locus	contig	start	end	strand	family	prod_n_nonself_targets	region	bits_locus	bits_annotation_status	overlap_bp	bits_n_nonself_targets	bits_n_nonself_clusters	bits_n_nonself_platy_targets	bits_n_nonself_nonplaty_targets	bits_n_taxon_groups_platy_merged	targets_protected	targets_protected_platy	clusters_of_targets	clusters_of_protected_targets	protected_targets_collapsed	hc_v0	hc_v1	hc_v2	reasons_v0	reasons_v1	reasons_v2	outcome_v1	outcome_v2
+L000664	pathogen_TSM_contig_00694	34409	35130	+	fn3	17	rest	L000651	novel	722	16	14	16	0	1	16	16	14	14	2	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L000680	pathogen_TSM_scaffold_01161	20472	23936	+	fn3	9	rest	L000666	novel	3465	10	6	10	0	1	10	10	6	6	4	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L000947	pathogen_TSM_contig_03259	3928	4102	-	igsf	4	rest	L000924	novel	175	4	4	0	4	2	0	0	4	0	0	True	True	True				keeps_hc	keeps_hc
+L000963	pathogen_TSM_contig_03985	184	1053	+	fn3	27	rest	L000940	novel	870	25	22	25	0	1	25	25	22	22	3	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L001020	pathogen_TSM_contig_00524	18587	18889	-	cub	299	rest	L000995	partially_annotated	303	1232	1192	82	1150	7	82	82	1192	47	35	True	True	True				keeps_hc	keeps_hc
+L001021	pathogen_TSM_contig_00524	27637	27888	-	cub	40	rest	L000995	partially_annotated	252	1232	1192	82	1150	7	82	82	1192	47	35	True	True	True				keeps_hc	keeps_hc
+L001086	pathogen_TSM_contig_05145	1494	1766	-	fn3	8	rest	L001064	novel	273	8	7	8	0	1	8	8	7	7	1	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L001382	pathogen_TSM_contig_00154	8932	14392	+	tsp1	29	rest	L001357	novel	5461	34	18	33	1	2	33	33	18	17	16	True	True	True				keeps_hc	keeps_hc
+L001554	pathogen_TSM_contig_00388	73894	74343	-	igsf	5	rest	L001531	novel	450	5	5	4	1	2	4	4	5	4	0	True	True	True				keeps_hc	keeps_hc
+L001873	pathogen_TSM_contig_00255	36771	37259	-	cub	6	rest	L001833	novel	489	6	6	6	0	1	6	6	6	6	0	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002092	pathogen_TSM_scaffold_01620	6843	7773	+	fn3	30	rest	L002050	novel	931	30	26	30	0	1	30	30	26	26	4	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002141	pathogen_TSM_contig_03281	1272	1634	+	fn3	3	rest	L002096	novel	360	3	3	3	0	1	3	3	3	3	0	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002146	pathogen_TSM_contig_04413	527	1103	-	taeniid_onco_antigen	7	rest	L002101	novel	577	7	2	7	0	1	7	7	2	2	5	True	False	False		novel_with_<3_nonself_support_clusters	novel_with_<2_taxon_groups_and_<1_nonplaty_targets	loses_hc	loses_hc
+L002150	pathogen_TSM_contig_04461	1344	2266	-	igsf	50	rest	L002105	novel	923	50	36	50	0	1	50	50	36	36	14	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002411	pathogen_TSM_contig_01944	9	1747	-	fn3	15	rest	L002359	novel	1739	15	10	15	0	1	15	15	10	10	5	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002507	pathogen_TSM_contig_00642	43915	46756	-	fn3	4	rest	L002452	novel	2842	5	3	5	0	1	5	5	3	3	2	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002612	pathogen_TSM_contig_00470	48638	58828	-	lectin_other	4	rest	L002555	novel	10191	4	3	4	0	1	4	4	3	3	1	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002728	pathogen_TSM_contig_05008	1	378	+	fn3	4	rest	L002671	novel	378	4	4	4	0	1	4	4	4	4	0	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002752	pathogen_TSM_contig_08084	377	739	-	fn3	15	rest	L002694	novel	363	15	12	15	0	1	15	15	12	12	3	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002947	pathogen_TSM_contig_04506	63	2179	+	adhesion_gpcr	9	rest	L002883	novel	2117	9	6	9	0	1	9	9	6	6	3	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L002953	pathogen_TSM_contig_04611	1	654	-	fn3	12	rest	L002889	novel	654	13	11	13	0	1	13	13	11	11	2	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L003264	pathogen_TSM_contig_01222	16827	17151	+	cub	17	rest	L003193	novel	325	17	17	0	17	2	0	0	17	0	0	True	True	True				keeps_hc	keeps_hc
+L003275	pathogen_TSM_contig_00224	35308	38468	+	ldla	32	rest	L003204	novel	3161	32	32	0	32	6	0	0	32	0	0	True	True	True				keeps_hc	keeps_hc
+L003277	pathogen_TSM_contig_00224	58495	65481	-	claudin	5	rest	L003206	novel	6987	5	5	0	5	2	0	0	5	0	0	True	True	True				keeps_hc	keeps_hc
+L003278	pathogen_TSM_contig_00224	97084	104376	-	claudin	5	rest	L003207	novel	7293	5	5	0	5	2	0	0	5	0	0	True	True	True				keeps_hc	keeps_hc
+L003372	pathogen_TSM_contig_03586	1620	3386	-	fn3	5	rest	L003299	novel	1764	3	2	3	0	1	3	3	2	2	1	True	False	False		novel_with_<3_nonself_support_clusters	novel_with_<2_taxon_groups_and_<1_nonplaty_targets	loses_hc	loses_hc
+L003387	pathogen_TSM_contig_08169	1	642	+	igsf	638	rest	L003314	novel	642	661	608	125	536	8	125	125	608	72	53	True	True	True				keeps_hc	keeps_hc
+L003637	pathogen_TSM_contig_04917	1656	1916	+	igsf	74	rest	L003552	novel	261	72	47	27	45	5	27	27	47	4	23	True	True	True				keeps_hc	keeps_hc
+L003705	pathogen_TSM_contig_00080	124657	125079	+	igsf	11	rest	L003618	novel	423	11	11	0	11	4	0	0	11	0	0	True	True	True				keeps_hc	keeps_hc
+L003709	pathogen_TSM_contig_00111	25169	33725	-	cadherin	1547	rest	L003622	novel	8557	1864	1839	121	1743	8	121	121	1839	96	25	True	True	True				keeps_hc	keeps_hc
+L004017	pathogen_TSM_contig_06340	930	1193	+	igsf	75	rest	L003926	novel	264	74	48	27	47	5	27	27	48	4	23	True	True	True				keeps_hc	keeps_hc
+L004120	pathogen_TSM_scaffold_00753	11017	13880	-	igsf	47	rest	L004026	novel	2864	69	66	9	60	6	9	9	66	6	3	True	True	True				keeps_hc	keeps_hc
+L004158	pathogen_TSM_contig_01017	10578	10817	+	tsp1	401	rest	L004064	novel	234	315	310	9	306	7	9	9	310	5	4	True	True	True				keeps_hc	keeps_hc
+L004640	pathogen_TSM_contig_02527	6506	6725	+	igsf	5	rest	L004523	novel	220	4	4	0	4	2	0	0	4	0	0	True	True	True				keeps_hc	keeps_hc
+L004644	pathogen_TSM_contig_02542	5665	6042	-	fn3	4	rest	L004527	novel	378	4	4	4	0	1	4	4	4	4	0	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L004692	pathogen_TSM_contig_04437	1496	2169	-	fn3	22	rest	L004574	novel	674	19	18	19	0	1	19	19	18	18	1	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L004698	pathogen_TSM_contig_04775	901	1632	-	fn3	4	rest	L004581	novel	732	4	1	4	0	1	4	4	1	1	3	True	False	False		novel_with_<3_nonself_support_clusters	novel_with_<2_taxon_groups_and_<1_nonplaty_targets	loses_hc	loses_hc
+L004706	pathogen_TSM_contig_06870	1	1053	+	cub	21	rest	L004589	novel	1053	25	25	0	25	5	0	0	25	0	0	True	True	True				keeps_hc	keeps_hc
+L004737	pathogen_TSM_contig_00065	155311	156092	-	lectin_ctype	11	rest	L004618	novel	782	17	17	1	16	3	1	1	17	1	0	True	True	True				keeps_hc	keeps_hc
+L004872	pathogen_TSM_contig_05300	169	576	+	fn3	3	rest	L004744	novel	408	4	4	4	0	1	4	4	4	4	0	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L004880	pathogen_TSM_contig_06451	2	1165	+	igsf	14	rest	L004752	novel	1164	14	11	14	0	1	14	14	11	11	3	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L004969	pathogen_TSM_contig_00736	19777	22640	-	igsf	47	rest	L004838	novel	2864	69	66	9	60	6	9	9	66	6	3	True	True	True				keeps_hc	keeps_hc
+L004982	pathogen_TSM_contig_00843	24995	25258	+	fn3	4	rest	L004851	novel	264	4	3	4	0	1	4	4	3	3	1	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L005111	pathogen_TSM_contig_05282	1426	1674	+	igsf	3	rest	L004977	novel	249	3	3	0	3	2	0	0	3	0	0	True	True	True				keeps_hc	keeps_hc
+L005120	pathogen_TSM_contig_07564	659	901	+	igsf	70	rest	L004986	novel	243	69	44	27	42	5	27	27	44	4	23	True	True	True				keeps_hc	keeps_hc
+L005131	pathogen_TSM_contig_10113	3	583	-	adhesion_gpcr	8	rest	L004997	novel	581	7	5	7	0	1	7	7	5	5	2	False	False	False	repeat_like	repeat_like	repeat_like;novel_with_<2_taxon_groups_and_<1_nonplaty_targets	loses_hc	loses_hc
+L005331	pathogen_TSM_contig_01295	1452	2787	+	cub	25	rest	L005186	novel	1336	25	25	0	25	5	0	0	25	0	0	True	True	True				keeps_hc	keeps_hc
+L005365	pathogen_TSM_contig_01665	10670	11517	-	fn3	10	rest	L005219	novel	376	10	8	10	0	1	10	10	8	8	2	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L005369	pathogen_TSM_contig_01668	5915	8720	-	fn3	8	rest	L005222	novel	2806	8	6	8	0	1	8	8	6	6	2	True	True	False			novel_with_<2_taxon_groups_and_<1_nonplaty_targets	keeps_hc	loses_hc
+L005376	pathogen_TSM_contig_01699	9045	9377	+	taeniid_onco_antigen	3	rest	L005228	novel	321	3	2	3	0	1	3	3	2	2	1	False	False	False	evalue>1e-20	evalue>1e-20;novel_with_<3_nonself_support_clusters	evalue>1e-20;novel_with_<2_taxon_groups_and_<1_nonplaty_targets	loses_hc	loses_hc

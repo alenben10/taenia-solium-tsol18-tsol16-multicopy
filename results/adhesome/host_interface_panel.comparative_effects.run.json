@@ -1,0 +1,22 @@
+{
+ "script": "workflow/08_adhesome/51_comparative_effects.py",
+ "python": "3.11.18",
+ "pandas": "3.1.2",
+ "numpy": "2.4.6",
+ "inputs": {
+  "extra_counts": "results/adhesome/host_interface_panel.counts_mlig_c95.tsv",
+  "extra_counts_md5": "1017731093fa5c2738b0c6d5b2a86dee",
+  "tree": "results/adhesome/outgroups/species_tree_20taxa.nwk"
+ },
+ "pseudo_counts": {
+  "n_genes": 0.64155,
+  "per_10k_genes": 0.5,
+  "per_10k_complete_adj": 0.6785149818463883,
+  "per_1k_busco_complete": 1.4917789686288478,
+  "per_1k_core_complete": 0.29349366751494343
+ },
+ "n_busco_metazoa_odb12": 672,
+ "decision_rule": "call retained only if it holds under all 4 denominators, mlig collapsed AND excluded, every leave-one-out variant and every definition present; mlig raw = record only",
+ "core_denominator_host_arm": "per_1k_busco_complete (no flatworm core is defined for hosts)",
+ "note": "same rules as the main run, applied to an external long counts table"
+}

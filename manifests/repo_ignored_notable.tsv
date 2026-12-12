@@ -1,0 +1,132 @@
+path	bytes	files	ignored	reason	destination
+data/topology/predgpi/	739751	63	yes	nested third-party git repository (PredGPI, GPL-3, github.com/BolognaBiocomp/predgpi commit 35ac13788771); would be added as a gitlink	not redistributed; cite URL + commit in Methods
+data/topology/hf_cache/	4833114504	26	yes	HuggingFace model cache (ProtT5 weights for TMbed)	not redistributed; pin model revision
+data/interpro/interproscan-5.78-109.0/	52189442419	87517	yes	third-party InterProScan 5.78-109.0 install (data + binaries)	not redistributed; tarball md5 tracked (data/interpro/dist/*.md5)
+data/interpro/dist/interproscan-5.78-109.0-64-bit.tar.gz	7037746512	1	yes	third-party tarball	not redistributed
+data/interpro/compleasm_lib/	539133419	851	yes	compleasm/BUSCO lineage downloads	not redistributed; regenerable
+data/interpro/egra.ips.tsv.gz	119446	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/emul.ips.tsv.gz	115520	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/hmic.ips.tsv.gz	127492	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/hsap.ips.tsv.gz	750906	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/htae.ips.tsv.gz	107300	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/mcor.ips.tsv.gz	124940	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/mlig.ips.tsv.gz	674778	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/sman.ips.tsv.gz	118813	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/smed.ips.tsv.gz	237225	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/sscr.ips.tsv.gz	710547	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/tasi.ips.tsv.gz	145825	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/tmul.ips.tsv.gz	137804	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/tsag.ips.tsv.gz	144595	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/tsol_gb.ips.tsv.gz	111095	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/tsol_wbps.ips.tsv.gz	172055	1	yes	InterProScan outputs per species (module 08 input)	deposit: gene-level tables
+data/interpro/out/	41546758	115	partly (whitelisted provenance files tracked)	InterProScan raw outputs	deposit (gene-level tables) or regenerable
+data/library/library_main.fasta.gz	817656969	1	yes	production library (UniProt 2026_04)	deposit: library block
+data/library/library_metadata.tsv.gz	167922786	1	yes	library metadata	deposit: library block
+data/library/clusters/	849852881	6	partly (whitelisted provenance files tracked)	c90/c70/c50 representatives and members	deposit: library block
+data/library/records/	903057157	12	partly (whitelisted provenance files tracked)	UniProt records per query	deposit: library block (or regenerable only until UniProt 2027_01)
+data/library/mmseqs/	1720961806	32	partly (whitelisted provenance files tracked)	clustering work files	regenerable
+data/search/tsol_wbps_c50/tsol_wbps_c50.hits.tsv.gz	349789952	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_wbps_self/tsol_wbps_self.hits.tsv.gz	1481537	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_wbps_c50/tsol_wbps_c50.alnseq.tsv.gz	416563026	1	yes	production search alignment strings	deposit: search-results block
+data/search/tsol_wbps_self/tsol_wbps_self.alnseq.tsv.gz	2138024	1	yes	production search alignment strings	deposit: search-results block
+data/search/tsol_mex_c50/result/	0	0	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_wbps_c50/result/	449575648	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_wbps_self/result/	2572933	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_mex_c50/aln/	152291	6	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_wbps_c50/aln/	949126960	37	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_wbps_self/aln/	94923470	32	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_mex_c50/db/	416586829	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
+data/search/tsol_wbps_c50/db/	388555369	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
+data/search/tsol_wbps_self/db/	388555370	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
+data/search/targetdb/	857891658	33	partly (whitelisted provenance files tracked)	mmseqs target DBs (manifests tracked)	regenerable from the library
+data/search_validation/	8820443850	2603	partly (whitelisted provenance files tracked)	validation search/locus runs (summaries, params, run records tracked)	regenerable; summaries tracked
+data/genomes/	279009100	23	partly (whitelisted provenance files tracked)	assemblies (checksums tracked)	public (WBPS19/NCBI); FCS-cleaned FASTA to deposit
+data/annotation/	389450099	37	partly (whitelisted provenance files tracked)	gene models (checksums tracked)	public (WBPS19/NCBI)
+data/proteomes/	183812830	54	partly (whitelisted provenance files tracked)	proteomes (checksums tracked)	public (UniProt/WBPS)
+data/outgroups/	923639343	4122	partly (whitelisted provenance files tracked)	outgroup proteomes (checksums tracked)	public
+data/pfam/	4307361684	8	partly (whitelisted provenance files tracked)	Pfam 39.0 HMMs (checksums tracked)	public
+data/orthology/	1709563761	127564	partly (whitelisted provenance files tracked)	OrthoFinder working directories	deposit: Orthogroups/ and trees only
+data/antigen_family/	22416915223	2014	partly (whitelisted provenance files tracked)	antigen-family searches and alignments	deposit: OAF block (HMMs, trees); rest regenerable
+data/topology/	4949322000	143	partly (whitelisted provenance files tracked)	DeepSig/TMbed/PredGPI predictions	deposit: gene-level tables (predictions only)
+data/rnaseq/	158538423605	3331	partly (whitelisted provenance files tracked)	RNA-seq reads, salmon outputs (meta tracked)	reads: SRA/ENA; quant.sf to deposit (expression block)
+data/reads/	75687648346	945	partly (whitelisted provenance files tracked)	genomic reads and BAMs (meta tracked)	SRA/ENA; BAMs regenerable
+data/xspecies_expression/	47667966032	851	partly (whitelisted provenance files tracked)	cross-species RNA-seq (meta tracked)	SRA/ENA; quant to deposit
+data/assembly_qc/	4291661841	8575	partly (whitelisted provenance files tracked)	compleasm runs	regenerable; summary in results/assembly_qc
+data/reads/meta/papers/	851742	10	yes	full-text paper downloads (licence not checked)	not redistributed
+data/xspecies_expression/meta/papers/	1091210	11	yes	full-text paper downloads (licence not checked)	not redistributed
+results/integrated/work/	53537098	15	yes	regenerable work files (DIAMOND DBs, SAM, FASTA copies)	regenerable (module 11)
+results/domains/ctel.pfam.clansubset.raw.tsv	4872607	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/ctel.pfam.clansubset.tsv	3358330	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/egra.pfam.raw.tsv	3587232	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/egra.pfam.subGA_adhesion.tsv	112052	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/egra.pfam.tsv	2780297	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/emul.pfam.raw.tsv	4112724	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/emul.pfam.subGA_adhesion.tsv	114644	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/emul.pfam.tsv	3177117	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/fhep.pfam.clansubset.raw.tsv	2073574	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/fhep.pfam.clansubset.tsv	1543009	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/gsal.pfam.clansubset.raw.tsv	2289197	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/gsal.pfam.clansubset.tsv	1685159	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/hmic.pfam.raw.tsv	4248649	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/hmic.pfam.subGA_adhesion.tsv	123918	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/hmic.pfam.tsv	3239231	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/hsap.pfam.raw.tsv	14276746	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/hsap.pfam.subGA_adhesion.tsv	477198	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/hsap.pfam.tsv	10631076	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/htae.pfam.raw.tsv	3874526	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/htae.pfam.subGA_adhesion.tsv	116976	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/htae.pfam.tsv	3050257	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/lgig.pfam.clansubset.raw.tsv	3900361	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/lgig.pfam.clansubset.tsv	2684299	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mcor.pfam.raw.tsv	3813160	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mcor.pfam.subGA_adhesion.tsv	121536	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mcor.pfam.tsv	2978964	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mgig.pfam.clansubset.raw.tsv	5861128	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mgig.pfam.clansubset.tsv	3975466	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mlig.pfam.raw.tsv	24380719	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mlig.pfam.subGA_adhesion.tsv	586886	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/mlig.pfam.tsv	17427270	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/sman.pfam.raw.tsv	4049248	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/sman.pfam.subGA_adhesion.tsv	124626	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/sman.pfam.tsv	3160928	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/smed.pfam.raw.tsv	7821530	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/smed.pfam.subGA_adhesion.tsv	229277	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/smed.pfam.tsv	5646577	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/sscr.pfam.raw.tsv	15421444	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/sscr.pfam.subGA_adhesion.tsv	472218	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/sscr.pfam.tsv	11399998	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tasi.pfam.raw.tsv	4651462	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tasi.pfam.subGA_adhesion.tsv	150900	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tasi.pfam.tsv	3644429	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tmul.pfam.raw.tsv	3772998	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tmul.pfam.subGA_adhesion.tsv	120965	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tmul.pfam.tsv	2993106	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsag.pfam.raw.tsv	4544521	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsag.pfam.subGA_adhesion.tsv	147777	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsag.pfam.tsv	3560234	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsol_gb.pfam.raw.tsv	3782621	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsol_gb.pfam.subGA_adhesion.tsv	110962	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsol_gb.pfam.tsv	2946727	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsol_wbps.pfam.raw.tsv	4069259	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsol_wbps.pfam.subGA_adhesion.tsv	117667	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/domains/tsol_wbps.pfam.tsv	3174691	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
+results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.raw.tsv	5754555	1	yes	Pfam per-domain tables (outgroups)	deposit: gene-level tables; regenerable
+results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.tsv	4000172	1	yes	Pfam per-domain tables (outgroups)	deposit: gene-level tables; regenerable
+results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.raw.tsv	3105365	1	yes	Pfam per-domain tables (outgroups)	deposit: gene-level tables; regenerable
+results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.tsv	2224216	1	yes	Pfam per-domain tables (outgroups)	deposit: gene-level tables; regenerable
+results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.raw.tsv	1649070	1	yes	Pfam per-domain tables (outgroups)	deposit: gene-level tables; regenerable
+results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.tsv	1227336	1	yes	Pfam per-domain tables (outgroups)	deposit: gene-level tables; regenerable
+results/expression/de_results.tsv	49219867	1	yes	> 10 MB gene-level table (read by module 11 in place)	deposit: expression block
+results/expression/host_decoy_gene_effect.tsv	51733443	1	yes	> 10 MB gene-level table	deposit: expression block
+results/expression/de_racemose_sensitivity_genes.tsv	10207779	1	yes	> 10 MB gene-level table	deposit: expression block
+results/expression/salmon_collapsed_identical_genes.tsv	269	1	partly (whitelisted provenance files tracked)	salmon count/TPM matrices	deposit: expression block
+results/expression/salmon_gene_counts.tsv	3205123	1	yes	salmon count/TPM matrices	deposit: expression block
+results/expression/salmon_gene_tpm.tsv	2887681	1	yes	salmon count/TPM matrices	deposit: expression block
+results/expression/salmon_transcript_counts.tsv	3204923	1	yes	salmon count/TPM matrices	deposit: expression block
+results/expression/salmon_transcript_tpm.tsv	2887687	1	yes	salmon count/TPM matrices	deposit: expression block
+results/read_based/targets.tsv	30049571	1	yes	> 10 MB table	deposit: gene-level tables
+results/read_based/locus_depth_copy_number.tsv	32180400	1	yes	> 10 MB table	deposit: gene-level tables
+results/orthology/taeniid_expansion_screen_units.tsv	21429670	1	yes	> 10 MB table	deposit: orthology block
+results/antigen_family/blast_presence_bitscore_rethreshold.tsv	18041159	1	yes	> 10 MB table	deposit: OAF block
+manifests/rnaseq_est_records.tsv	22794506	1	yes	22.8 MB per-record EST table	deposit: expression block
+reviews/round1/reviewer3/scratch/	16574997	314	yes	reviewer scratch (reviewer3/scratch/repo is a full repository copy)	not tracked

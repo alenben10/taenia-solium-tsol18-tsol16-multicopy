@@ -1,0 +1,14 @@
+# PROPOSAL, not applied to any live environment (adds 5 tools; re-solve and re-lock with sync_envs.py --write after the production run)
+--- a/envs/adhesome.yml
++++ b/envs/proposed/adhesome.yml
+@@ -39,3 +39,10 @@
+   - curl
+   - wget
+   - pigz
++  # --- proposed (R3-03): tools used by stages that run in `adhesome`, now declared explicitly ---------------
++  - mmseqs2=20.ae60e        # CPU build of the GPU release commit; tests/v2, 02_library, 04_loci_next (now only an orthofinder dependency)
++  - blast=2.17.0            # 10_antigen_family (blastp/blastn/makeblastdb), 09 07b, 14; now only an orthofinder dependency
++  - aria2=1.37.0            # 08_adhesome/00_install_interproscan.sh:14 (now taken from adhesome-quant)
++  - minimap2=2.28           # 11_integration join_loci.py:55, 01_validate_crosswalk.py:53, 09_inventory_manifest.py:105;
++                            # 04_loci_next/cross_assembly.py; 10 42_synteny.py:56, 37_extra_species_raw.py:129 (adhesome-antigen)
++  - samtools=1.21           # 10 13_rnaseq_support.py:20, 26/29/06_call_loci/fig_maps; 14 31_egg_bam_evidence.py:32 (adhesome-antigen)

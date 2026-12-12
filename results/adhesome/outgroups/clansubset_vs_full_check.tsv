@@ -1,0 +1,13 @@
+species_tag	table	level	n_full_rows_in_T	n_subset_rows	identical	value_mismatch	missing	extra	n_families_in_T	n_families_with_hits_full	n_families_with_gene_set_difference	subset_rows_outside_T	full_table	subset_table
+tsol_wbps	resolved	domain_rows	5093	5093	5093	0	0	0	7889	1430		0	results/domains/tsol_wbps.pfam.tsv	results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.tsv
+tsol_wbps	resolved	family_gene_sets	4126	4126	7889				7889	1430	0	0	results/domains/tsol_wbps.pfam.tsv	results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.tsv
+tsol_wbps	raw	domain_rows	6867	6867	6867	0	0	0	7889	1531		0	results/domains/tsol_wbps.pfam.raw.tsv	results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.raw.tsv
+tsol_wbps	raw	family_gene_sets	5411	5411	7889				7889	1531	0	0	results/domains/tsol_wbps.pfam.raw.tsv	results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.raw.tsv
+smed	resolved	domain_rows	9437	9437	9437	0	0	0	7889	1716		0	results/domains/smed.pfam.tsv	results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.tsv
+smed	resolved	family_gene_sets	7422	7422	7889				7889	1716	0	0	results/domains/smed.pfam.tsv	results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.tsv
+smed	raw	domain_rows	13185	13185	13185	0	0	0	7889	1847		0	results/domains/smed.pfam.raw.tsv	results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.raw.tsv
+smed	raw	family_gene_sets	10234	10234	7889				7889	1847	0	0	results/domains/smed.pfam.raw.tsv	results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.raw.tsv
+hsap	resolved	domain_rows	19201	19201	19201	0	0	0	7889	2657		0	results/domains/hsap.pfam.tsv	results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.tsv
+hsap	resolved	family_gene_sets	13701	13701	7889				7889	2657	0	0	results/domains/hsap.pfam.tsv	results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.tsv
+hsap	raw	domain_rows	27655	27655	27655	0	0	0	7889	2788		0	results/domains/hsap.pfam.raw.tsv	results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.raw.tsv
+hsap	raw	family_gene_sets	18995	18995	7889				7889	2788	0	0	results/domains/hsap.pfam.raw.tsv	results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.raw.tsv

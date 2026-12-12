@@ -1,0 +1,830 @@
+##gff-version 3
+# OAF core family loci, T. solium assemblies (contig names as in each assembly)
+pathogen_TSM_contig_00392	OAF_curation	gene	73555	75157	.	-	.	ID=tsol_wbps_L004;Name=tsol_wbps_L004;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_00392	OAF_curation	mRNA	73555	75157	.	-	.	ID=tsol_wbps_L004.t1;Parent=tsol_wbps_L004
+pathogen_TSM_contig_00392	OAF_curation	CDS	75020	75157	.	-	0	ID=tsol_wbps_L004.cds;Parent=tsol_wbps_L004.t1
+pathogen_TSM_contig_00392	OAF_curation	CDS	73555	73761	.	-	0	ID=tsol_wbps_L004.cds;Parent=tsol_wbps_L004.t1
+pathogen_TSM_contig_00664	OAF_curation	gene	6	564	.	-	.	ID=tsol_wbps_L007;Name=tsol_wbps_L007;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_00664	OAF_curation	mRNA	6	564	.	-	.	ID=tsol_wbps_L007.t1;Parent=tsol_wbps_L007
+pathogen_TSM_contig_00664	OAF_curation	CDS	273	564	.	-	0	ID=tsol_wbps_L007.cds;Parent=tsol_wbps_L007.t1
+pathogen_TSM_contig_00664	OAF_curation	CDS	6	55	.	-	2	ID=tsol_wbps_L007.cds;Parent=tsol_wbps_L007.t1
+pathogen_TSM_contig_00794	OAF_curation	gene	2	1301	.	-	.	ID=tsol_wbps_L011;Name=tsol_wbps_L011;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_00794	OAF_curation	mRNA	2	1301	.	-	.	ID=tsol_wbps_L011.t1;Parent=tsol_wbps_L011
+pathogen_TSM_contig_00794	OAF_curation	CDS	1232	1301	.	-	0	ID=tsol_wbps_L011.cds;Parent=tsol_wbps_L011.t1
+pathogen_TSM_contig_00794	OAF_curation	CDS	724	1023	.	-	2	ID=tsol_wbps_L011.cds;Parent=tsol_wbps_L011.t1
+pathogen_TSM_contig_00794	OAF_curation	CDS	2	180	.	-	2	ID=tsol_wbps_L011.cds;Parent=tsol_wbps_L011.t1
+pathogen_TSM_contig_00794	OAF_curation	gene	15174	17366	.	-	.	ID=tsol_wbps_L012;Name=tsol_wbps_L012;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA Tso31a (Q08EV8)
+pathogen_TSM_contig_00794	OAF_curation	mRNA	15174	17366	.	-	.	ID=tsol_wbps_L012.t1;Parent=tsol_wbps_L012
+pathogen_TSM_contig_00794	OAF_curation	CDS	17282	17366	.	-	0	ID=tsol_wbps_L012.cds;Parent=tsol_wbps_L012.t1
+pathogen_TSM_contig_00794	OAF_curation	CDS	16786	17073	.	-	2	ID=tsol_wbps_L012.cds;Parent=tsol_wbps_L012.t1
+pathogen_TSM_contig_00794	OAF_curation	CDS	15488	15778	.	-	2	ID=tsol_wbps_L012.cds;Parent=tsol_wbps_L012.t1
+pathogen_TSM_contig_00794	OAF_curation	CDS	15174	15271	.	-	2	ID=tsol_wbps_L012.cds;Parent=tsol_wbps_L012.t1
+pathogen_TSM_contig_00794	OAF_curation	gene	22551	22943	.	+	.	ID=tsol_wbps_L013;Name=tsol_wbps_L013;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_00794	OAF_curation	mRNA	22551	22943	.	+	.	ID=tsol_wbps_L013.t1;Parent=tsol_wbps_L013
+pathogen_TSM_contig_00794	OAF_curation	CDS	22551	22943	.	+	0	ID=tsol_wbps_L013.cds;Parent=tsol_wbps_L013.t1
+pathogen_TSM_contig_00794	OAF_curation	gene	35248	36640	.	+	.	ID=tsol_wbps_L014;Name=tsol_wbps_L014;assembly=tsol_wbps;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_00794	OAF_curation	mRNA	35248	36640	.	+	.	ID=tsol_wbps_L014.t1;Parent=tsol_wbps_L014
+pathogen_TSM_contig_00794	OAF_curation	CDS	35248	35548	.	+	0	ID=tsol_wbps_L014.cds;Parent=tsol_wbps_L014.t1
+pathogen_TSM_contig_00794	OAF_curation	CDS	36068	36326	.	+	2	ID=tsol_wbps_L014.cds;Parent=tsol_wbps_L014.t1
+pathogen_TSM_contig_00794	OAF_curation	CDS	36543	36640	.	+	1	ID=tsol_wbps_L014.cds;Parent=tsol_wbps_L014.t1
+pathogen_TSM_contig_00865	OAF_curation	gene	3069	5029	.	-	.	ID=tsol_wbps_L019;Name=tsol_wbps_L019;assembly=tsol_wbps;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_00865	OAF_curation	mRNA	3069	5029	.	-	.	ID=tsol_wbps_L019.t1;Parent=tsol_wbps_L019
+pathogen_TSM_contig_00865	OAF_curation	CDS	4843	5029	.	-	0	ID=tsol_wbps_L019.cds;Parent=tsol_wbps_L019.t1
+pathogen_TSM_contig_00865	OAF_curation	CDS	3313	3633	.	-	2	ID=tsol_wbps_L019.cds;Parent=tsol_wbps_L019.t1
+pathogen_TSM_contig_00865	OAF_curation	CDS	3069	3127	.	-	2	ID=tsol_wbps_L019.cds;Parent=tsol_wbps_L019.t1
+pathogen_TSM_contig_00906	OAF_curation	gene	21860	22610	.	-	.	ID=tsol_wbps_L021;Name=tsol_wbps_L021;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_00906	OAF_curation	mRNA	21860	22610	.	-	.	ID=tsol_wbps_L021.t1;Parent=tsol_wbps_L021
+pathogen_TSM_contig_00906	OAF_curation	CDS	22535	22610	.	-	0	ID=tsol_wbps_L021.cds;Parent=tsol_wbps_L021.t1
+pathogen_TSM_contig_00906	OAF_curation	CDS	21860	22167	.	-	2	ID=tsol_wbps_L021.cds;Parent=tsol_wbps_L021.t1
+pathogen_TSM_contig_00923	OAF_curation	gene	20544	21796	.	+	.	ID=tsol_wbps_L022;Name=tsol_wbps_L022;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_00923	OAF_curation	mRNA	20544	21796	.	+	.	ID=tsol_wbps_L022.t1;Parent=tsol_wbps_L022
+pathogen_TSM_contig_00923	OAF_curation	CDS	20544	20655	.	+	0	ID=tsol_wbps_L022.cds;Parent=tsol_wbps_L022.t1
+pathogen_TSM_contig_00923	OAF_curation	CDS	21414	21796	.	+	2	ID=tsol_wbps_L022.cds;Parent=tsol_wbps_L022.t1
+pathogen_TSM_contig_00923	OAF_curation	gene	28433	29577	.	-	.	ID=tsol_wbps_L023;Name=tsol_wbps_L023;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_00923	OAF_curation	mRNA	28433	29577	.	-	.	ID=tsol_wbps_L023.t1;Parent=tsol_wbps_L023
+pathogen_TSM_contig_00923	OAF_curation	CDS	29499	29577	.	-	0	ID=tsol_wbps_L023.cds;Parent=tsol_wbps_L023.t1
+pathogen_TSM_contig_00923	OAF_curation	CDS	28678	28995	.	-	2	ID=tsol_wbps_L023.cds;Parent=tsol_wbps_L023.t1
+pathogen_TSM_contig_00923	OAF_curation	CDS	28433	28485	.	-	2	ID=tsol_wbps_L023.cds;Parent=tsol_wbps_L023.t1
+pathogen_TSM_contig_01105	OAF_curation	gene	5013	5931	.	+	.	ID=tsol_wbps_L029;Name=tsol_wbps_L029;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01105	OAF_curation	mRNA	5013	5931	.	+	.	ID=tsol_wbps_L029.t1;Parent=tsol_wbps_L029
+pathogen_TSM_contig_01105	OAF_curation	CDS	5013	5088	.	+	0	ID=tsol_wbps_L029.cds;Parent=tsol_wbps_L029.t1
+pathogen_TSM_contig_01105	OAF_curation	CDS	5462	5931	.	+	2	ID=tsol_wbps_L029.cds;Parent=tsol_wbps_L029.t1
+pathogen_TSM_contig_01105	OAF_curation	gene	20699	21827	.	-	.	ID=tsol_wbps_L030;Name=tsol_wbps_L030;assembly=tsol_wbps;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_01105	OAF_curation	mRNA	20699	21827	.	-	.	ID=tsol_wbps_L030.t1;Parent=tsol_wbps_L030
+pathogen_TSM_contig_01105	OAF_curation	CDS	21749	21827	.	-	0	ID=tsol_wbps_L030.cds;Parent=tsol_wbps_L030.t1
+pathogen_TSM_contig_01105	OAF_curation	CDS	21093	21392	.	-	2	ID=tsol_wbps_L030.cds;Parent=tsol_wbps_L030.t1
+pathogen_TSM_contig_01105	OAF_curation	CDS	20699	20778	.	-	2	ID=tsol_wbps_L030.cds;Parent=tsol_wbps_L030.t1
+pathogen_TSM_contig_01192	OAF_curation	gene	2061	7523	.	-	.	ID=tsol_wbps_L033;Name=tsol_wbps_L033;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01192	OAF_curation	mRNA	2061	7523	.	-	.	ID=tsol_wbps_L033.t1;Parent=tsol_wbps_L033
+pathogen_TSM_contig_01192	OAF_curation	CDS	7394	7523	.	-	0	ID=tsol_wbps_L033.cds;Parent=tsol_wbps_L033.t1
+pathogen_TSM_contig_01192	OAF_curation	CDS	6807	7118	.	-	2	ID=tsol_wbps_L033.cds;Parent=tsol_wbps_L033.t1
+pathogen_TSM_contig_01192	OAF_curation	CDS	3573	3634	.	-	2	ID=tsol_wbps_L033.cds;Parent=tsol_wbps_L033.t1
+pathogen_TSM_contig_01192	OAF_curation	CDS	3305	3349	.	-	0	ID=tsol_wbps_L033.cds;Parent=tsol_wbps_L033.t1
+pathogen_TSM_contig_01192	OAF_curation	CDS	2530	2860	.	-	0	ID=tsol_wbps_L033.cds;Parent=tsol_wbps_L033.t1
+pathogen_TSM_contig_01192	OAF_curation	CDS	2061	2437	.	-	2	ID=tsol_wbps_L033.cds;Parent=tsol_wbps_L033.t1
+pathogen_TSM_contig_01192	OAF_curation	gene	6141	8203	.	-	.	ID=tsol_wbps_L034;Name=tsol_wbps_L034;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01192	OAF_curation	mRNA	6141	8203	.	-	.	ID=tsol_wbps_L034.t1;Parent=tsol_wbps_L034
+pathogen_TSM_contig_01192	OAF_curation	CDS	8137	8203	.	-	0	ID=tsol_wbps_L034.cds;Parent=tsol_wbps_L034.t1
+pathogen_TSM_contig_01192	OAF_curation	CDS	7394	7720	.	-	2	ID=tsol_wbps_L034.cds;Parent=tsol_wbps_L034.t1
+pathogen_TSM_contig_01192	OAF_curation	CDS	6141	6580	.	-	2	ID=tsol_wbps_L034.cds;Parent=tsol_wbps_L034.t1
+pathogen_TSM_contig_01265	OAF_curation	gene	2909	4079	.	+	.	ID=tsol_wbps_L038;Name=tsol_wbps_L038;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01265	OAF_curation	mRNA	2909	4079	.	+	.	ID=tsol_wbps_L038.t1;Parent=tsol_wbps_L038
+pathogen_TSM_contig_01265	OAF_curation	CDS	2909	2978	.	+	0	ID=tsol_wbps_L038.cds;Parent=tsol_wbps_L038.t1
+pathogen_TSM_contig_01265	OAF_curation	CDS	3616	4079	.	+	2	ID=tsol_wbps_L038.cds;Parent=tsol_wbps_L038.t1
+pathogen_TSM_contig_01265	OAF_curation	gene	18682	19160	.	+	.	ID=tsol_wbps_L039;Name=tsol_wbps_L039;assembly=tsol_wbps;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_01265	OAF_curation	mRNA	18682	19160	.	+	.	ID=tsol_wbps_L039.t1;Parent=tsol_wbps_L039
+pathogen_TSM_contig_01265	OAF_curation	CDS	18682	19160	.	+	0	ID=tsol_wbps_L039.cds;Parent=tsol_wbps_L039.t1
+pathogen_TSM_contig_01352	OAF_curation	gene	14818	15375	.	-	.	ID=tsol_wbps_L046;Name=tsol_wbps_L046;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01352	OAF_curation	mRNA	14818	15375	.	-	.	ID=tsol_wbps_L046.t1;Parent=tsol_wbps_L046
+pathogen_TSM_contig_01352	OAF_curation	CDS	14818	15375	.	-	0	ID=tsol_wbps_L046.cds;Parent=tsol_wbps_L046.t1
+pathogen_TSM_contig_01377	OAF_curation	gene	3283	5224	.	+	.	ID=tsol_wbps_L047;Name=tsol_wbps_L047;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01377	OAF_curation	mRNA	3283	5224	.	+	.	ID=tsol_wbps_L047.t1;Parent=tsol_wbps_L047
+pathogen_TSM_contig_01377	OAF_curation	CDS	3283	3352	.	+	0	ID=tsol_wbps_L047.cds;Parent=tsol_wbps_L047.t1
+pathogen_TSM_contig_01377	OAF_curation	CDS	3561	3863	.	+	2	ID=tsol_wbps_L047.cds;Parent=tsol_wbps_L047.t1
+pathogen_TSM_contig_01377	OAF_curation	CDS	4620	4910	.	+	2	ID=tsol_wbps_L047.cds;Parent=tsol_wbps_L047.t1
+pathogen_TSM_contig_01377	OAF_curation	CDS	5127	5224	.	+	2	ID=tsol_wbps_L047.cds;Parent=tsol_wbps_L047.t1
+pathogen_TSM_contig_01386	OAF_curation	gene	15636	17302	.	-	.	ID=tsol_wbps_L048;Name=tsol_wbps_L048;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01386	OAF_curation	mRNA	15636	17302	.	-	.	ID=tsol_wbps_L048.t1;Parent=tsol_wbps_L048
+pathogen_TSM_contig_01386	OAF_curation	CDS	16963	17302	.	-	0	ID=tsol_wbps_L048.cds;Parent=tsol_wbps_L048.t1
+pathogen_TSM_contig_01386	OAF_curation	CDS	15928	16248	.	-	2	ID=tsol_wbps_L048.cds;Parent=tsol_wbps_L048.t1
+pathogen_TSM_contig_01386	OAF_curation	CDS	15636	15799	.	-	2	ID=tsol_wbps_L048.cds;Parent=tsol_wbps_L048.t1
+pathogen_TSM_contig_01408	OAF_curation	gene	1843	2986	.	+	.	ID=tsol_wbps_L050;Name=tsol_wbps_L050;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL18 (O96346)
+pathogen_TSM_contig_01408	OAF_curation	mRNA	1843	2986	.	+	.	ID=tsol_wbps_L050.t1;Parent=tsol_wbps_L050
+pathogen_TSM_contig_01408	OAF_curation	CDS	1843	1894	.	+	0	ID=tsol_wbps_L050.cds;Parent=tsol_wbps_L050.t1
+pathogen_TSM_contig_01408	OAF_curation	CDS	2088	2393	.	+	2	ID=tsol_wbps_L050.cds;Parent=tsol_wbps_L050.t1
+pathogen_TSM_contig_01408	OAF_curation	CDS	2952	2986	.	+	2	ID=tsol_wbps_L050.cds;Parent=tsol_wbps_L050.t1
+pathogen_TSM_contig_01766	OAF_curation	gene	3823	4452	.	-	.	ID=tsol_wbps_L056;Name=tsol_wbps_L056;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01766	OAF_curation	mRNA	3823	4452	.	-	.	ID=tsol_wbps_L056.t1;Parent=tsol_wbps_L056
+pathogen_TSM_contig_01766	OAF_curation	CDS	4137	4452	.	-	0	ID=tsol_wbps_L056.cds;Parent=tsol_wbps_L056.t1
+pathogen_TSM_contig_01766	OAF_curation	CDS	3823	3917	.	-	2	ID=tsol_wbps_L056.cds;Parent=tsol_wbps_L056.t1
+pathogen_TSM_contig_01878	OAF_curation	gene	5158	7922	.	+	.	ID=tsol_wbps_L060;Name=tsol_wbps_L060;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01878	OAF_curation	mRNA	5158	7922	.	+	.	ID=tsol_wbps_L060.t1;Parent=tsol_wbps_L060
+pathogen_TSM_contig_01878	OAF_curation	CDS	5158	5227	.	+	0	ID=tsol_wbps_L060.cds;Parent=tsol_wbps_L060.t1
+pathogen_TSM_contig_01878	OAF_curation	CDS	7036	7350	.	+	2	ID=tsol_wbps_L060.cds;Parent=tsol_wbps_L060.t1
+pathogen_TSM_contig_01878	OAF_curation	CDS	7765	7922	.	+	2	ID=tsol_wbps_L060.cds;Parent=tsol_wbps_L060.t1
+pathogen_TSM_contig_01894	OAF_curation	gene	4	3094	.	-	.	ID=tsol_wbps_L062;Name=tsol_wbps_L062;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01894	OAF_curation	mRNA	4	3094	.	-	.	ID=tsol_wbps_L062.t1;Parent=tsol_wbps_L062
+pathogen_TSM_contig_01894	OAF_curation	CDS	3025	3094	.	-	0	ID=tsol_wbps_L062.cds;Parent=tsol_wbps_L062.t1
+pathogen_TSM_contig_01894	OAF_curation	CDS	1712	2046	.	-	2	ID=tsol_wbps_L062.cds;Parent=tsol_wbps_L062.t1
+pathogen_TSM_contig_01894	OAF_curation	CDS	595	685	.	-	0	ID=tsol_wbps_L062.cds;Parent=tsol_wbps_L062.t1
+pathogen_TSM_contig_01894	OAF_curation	CDS	4	194	.	-	2	ID=tsol_wbps_L062.cds;Parent=tsol_wbps_L062.t1
+pathogen_TSM_contig_01944	OAF_curation	gene	36	1747	.	-	.	ID=tsol_wbps_L064;Name=tsol_wbps_L064;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_01944	OAF_curation	mRNA	36	1747	.	-	.	ID=tsol_wbps_L064.t1;Parent=tsol_wbps_L064
+pathogen_TSM_contig_01944	OAF_curation	CDS	1654	1747	.	-	0	ID=tsol_wbps_L064.cds;Parent=tsol_wbps_L064.t1
+pathogen_TSM_contig_01944	OAF_curation	CDS	36	373	.	-	2	ID=tsol_wbps_L064.cds;Parent=tsol_wbps_L064.t1
+pathogen_TSM_contig_02078	OAF_curation	gene	876	2281	.	-	.	ID=tsol_wbps_L066;Name=tsol_wbps_L066;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02078	OAF_curation	mRNA	876	2281	.	-	.	ID=tsol_wbps_L066.t1;Parent=tsol_wbps_L066
+pathogen_TSM_contig_02078	OAF_curation	CDS	2008	2281	.	-	0	ID=tsol_wbps_L066.cds;Parent=tsol_wbps_L066.t1
+pathogen_TSM_contig_02078	OAF_curation	CDS	876	964	.	-	2	ID=tsol_wbps_L066.cds;Parent=tsol_wbps_L066.t1
+pathogen_TSM_contig_02189	OAF_curation	gene	2310	5878	.	-	.	ID=tsol_wbps_L069;Name=tsol_wbps_L069;assembly=tsol_wbps;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_02189	OAF_curation	mRNA	2310	5878	.	-	.	ID=tsol_wbps_L069.t1;Parent=tsol_wbps_L069
+pathogen_TSM_contig_02189	OAF_curation	CDS	5809	5878	.	-	0	ID=tsol_wbps_L069.cds;Parent=tsol_wbps_L069.t1
+pathogen_TSM_contig_02189	OAF_curation	CDS	4110	4430	.	-	2	ID=tsol_wbps_L069.cds;Parent=tsol_wbps_L069.t1
+pathogen_TSM_contig_02189	OAF_curation	CDS	2695	3016	.	-	2	ID=tsol_wbps_L069.cds;Parent=tsol_wbps_L069.t1
+pathogen_TSM_contig_02189	OAF_curation	CDS	2310	2527	.	-	1	ID=tsol_wbps_L069.cds;Parent=tsol_wbps_L069.t1
+pathogen_TSM_contig_02309	OAF_curation	gene	954	2061	.	+	.	ID=tsol_wbps_L072;Name=tsol_wbps_L072;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02309	OAF_curation	mRNA	954	2061	.	+	.	ID=tsol_wbps_L072.t1;Parent=tsol_wbps_L072
+pathogen_TSM_contig_02309	OAF_curation	CDS	954	1026	.	+	0	ID=tsol_wbps_L072.cds;Parent=tsol_wbps_L072.t1
+pathogen_TSM_contig_02309	OAF_curation	CDS	1637	2061	.	+	2	ID=tsol_wbps_L072.cds;Parent=tsol_wbps_L072.t1
+pathogen_TSM_contig_02359	OAF_curation	gene	2274	5472	.	+	.	ID=tsol_wbps_L076;Name=tsol_wbps_L076;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02359	OAF_curation	mRNA	2274	5472	.	+	.	ID=tsol_wbps_L076.t1;Parent=tsol_wbps_L076
+pathogen_TSM_contig_02359	OAF_curation	CDS	2274	2343	.	+	0	ID=tsol_wbps_L076.cds;Parent=tsol_wbps_L076.t1
+pathogen_TSM_contig_02359	OAF_curation	CDS	3350	3727	.	+	2	ID=tsol_wbps_L076.cds;Parent=tsol_wbps_L076.t1
+pathogen_TSM_contig_02359	OAF_curation	CDS	5294	5472	.	+	2	ID=tsol_wbps_L076.cds;Parent=tsol_wbps_L076.t1
+pathogen_TSM_contig_02359	OAF_curation	gene	6930	7526	.	+	.	ID=tsol_wbps_L077;Name=tsol_wbps_L077;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02359	OAF_curation	mRNA	6930	7526	.	+	.	ID=tsol_wbps_L077.t1;Parent=tsol_wbps_L077
+pathogen_TSM_contig_02359	OAF_curation	CDS	6930	7023	.	+	0	ID=tsol_wbps_L077.cds;Parent=tsol_wbps_L077.t1
+pathogen_TSM_contig_02359	OAF_curation	CDS	7225	7526	.	+	2	ID=tsol_wbps_L077.cds;Parent=tsol_wbps_L077.t1
+pathogen_TSM_contig_02541	OAF_curation	gene	3245	5749	.	+	.	ID=tsol_wbps_L079;Name=tsol_wbps_L079;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL16A (Q867R3)
+pathogen_TSM_contig_02541	OAF_curation	mRNA	3245	5749	.	+	.	ID=tsol_wbps_L079.t1;Parent=tsol_wbps_L079
+pathogen_TSM_contig_02541	OAF_curation	CDS	3245	3314	.	+	0	ID=tsol_wbps_L079.cds;Parent=tsol_wbps_L079.t1
+pathogen_TSM_contig_02541	OAF_curation	CDS	4563	4868	.	+	2	ID=tsol_wbps_L079.cds;Parent=tsol_wbps_L079.t1
+pathogen_TSM_contig_02541	OAF_curation	CDS	5724	5749	.	+	2	ID=tsol_wbps_L079.cds;Parent=tsol_wbps_L079.t1
+pathogen_TSM_contig_02542	OAF_curation	gene	4402	6006	.	-	.	ID=tsol_wbps_L080;Name=tsol_wbps_L080;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02542	OAF_curation	mRNA	4402	6006	.	-	.	ID=tsol_wbps_L080.t1;Parent=tsol_wbps_L080
+pathogen_TSM_contig_02542	OAF_curation	CDS	5685	6006	.	-	0	ID=tsol_wbps_L080.cds;Parent=tsol_wbps_L080.t1
+pathogen_TSM_contig_02542	OAF_curation	CDS	4402	4553	.	-	2	ID=tsol_wbps_L080.cds;Parent=tsol_wbps_L080.t1
+pathogen_TSM_contig_02701	OAF_curation	gene	266	820	.	-	.	ID=tsol_wbps_L083;Name=tsol_wbps_L083;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02701	OAF_curation	mRNA	266	820	.	-	.	ID=tsol_wbps_L083.t1;Parent=tsol_wbps_L083
+pathogen_TSM_contig_02701	OAF_curation	CDS	266	820	.	-	0	ID=tsol_wbps_L083.cds;Parent=tsol_wbps_L083.t1
+pathogen_TSM_contig_02710	OAF_curation	gene	1712	4264	.	-	.	ID=tsol_wbps_L084;Name=tsol_wbps_L084;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02710	OAF_curation	mRNA	1712	4264	.	-	.	ID=tsol_wbps_L084.t1;Parent=tsol_wbps_L084
+pathogen_TSM_contig_02710	OAF_curation	CDS	4195	4264	.	-	0	ID=tsol_wbps_L084.cds;Parent=tsol_wbps_L084.t1
+pathogen_TSM_contig_02710	OAF_curation	CDS	2223	2537	.	-	2	ID=tsol_wbps_L084.cds;Parent=tsol_wbps_L084.t1
+pathogen_TSM_contig_02710	OAF_curation	CDS	1712	1809	.	-	2	ID=tsol_wbps_L084.cds;Parent=tsol_wbps_L084.t1
+pathogen_TSM_contig_02714	OAF_curation	gene	4781	5146	.	+	.	ID=tsol_wbps_L085;Name=tsol_wbps_L085;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02714	OAF_curation	mRNA	4781	5146	.	+	.	ID=tsol_wbps_L085.t1;Parent=tsol_wbps_L085
+pathogen_TSM_contig_02714	OAF_curation	CDS	4781	5146	.	+	0	ID=tsol_wbps_L085.cds;Parent=tsol_wbps_L085.t1
+pathogen_TSM_contig_02782	OAF_curation	gene	301	786	.	+	.	ID=tsol_wbps_L086;Name=tsol_wbps_L086;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02782	OAF_curation	mRNA	301	786	.	+	.	ID=tsol_wbps_L086.t1;Parent=tsol_wbps_L086
+pathogen_TSM_contig_02782	OAF_curation	CDS	301	786	.	+	0	ID=tsol_wbps_L086.cds;Parent=tsol_wbps_L086.t1
+pathogen_TSM_contig_02900	OAF_curation	gene	608	1346	.	-	.	ID=tsol_wbps_L093;Name=tsol_wbps_L093;assembly=tsol_wbps;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_02900	OAF_curation	mRNA	608	1346	.	-	.	ID=tsol_wbps_L093.t1;Parent=tsol_wbps_L093
+pathogen_TSM_contig_02900	OAF_curation	CDS	1271	1346	.	-	0	ID=tsol_wbps_L093.cds;Parent=tsol_wbps_L093.t1
+pathogen_TSM_contig_02900	OAF_curation	CDS	608	1044	.	-	2	ID=tsol_wbps_L093.cds;Parent=tsol_wbps_L093.t1
+pathogen_TSM_contig_03159	OAF_curation	gene	3	888	.	+	.	ID=tsol_wbps_L098;Name=tsol_wbps_L098;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_03159	OAF_curation	mRNA	3	888	.	+	.	ID=tsol_wbps_L098.t1;Parent=tsol_wbps_L098
+pathogen_TSM_contig_03159	OAF_curation	CDS	3	292	.	+	0	ID=tsol_wbps_L098.cds;Parent=tsol_wbps_L098.t1
+pathogen_TSM_contig_03159	OAF_curation	CDS	705	888	.	+	1	ID=tsol_wbps_L098.cds;Parent=tsol_wbps_L098.t1
+pathogen_TSM_contig_03267	OAF_curation	gene	14	2363	.	+	.	ID=tsol_wbps_L100;Name=tsol_wbps_L100;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_03267	OAF_curation	mRNA	14	2363	.	+	.	ID=tsol_wbps_L100.t1;Parent=tsol_wbps_L100
+pathogen_TSM_contig_03267	OAF_curation	CDS	14	277	.	+	0	ID=tsol_wbps_L100.cds;Parent=tsol_wbps_L100.t1
+pathogen_TSM_contig_03267	OAF_curation	CDS	1757	2090	.	+	0	ID=tsol_wbps_L100.cds;Parent=tsol_wbps_L100.t1
+pathogen_TSM_contig_03267	OAF_curation	CDS	2208	2363	.	+	2	ID=tsol_wbps_L100.cds;Parent=tsol_wbps_L100.t1
+pathogen_TSM_contig_03689	OAF_curation	gene	2345	2950	.	-	.	ID=tsol_wbps_L105;Name=tsol_wbps_L105;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_03689	OAF_curation	mRNA	2345	2950	.	-	.	ID=tsol_wbps_L105.t1;Parent=tsol_wbps_L105
+pathogen_TSM_contig_03689	OAF_curation	CDS	2345	2950	.	-	0	ID=tsol_wbps_L105.cds;Parent=tsol_wbps_L105.t1
+pathogen_TSM_contig_03697	OAF_curation	gene	937	1287	.	+	.	ID=tsol_wbps_L106;Name=tsol_wbps_L106;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_03697	OAF_curation	mRNA	937	1287	.	+	.	ID=tsol_wbps_L106.t1;Parent=tsol_wbps_L106
+pathogen_TSM_contig_03697	OAF_curation	CDS	937	1287	.	+	0	ID=tsol_wbps_L106.cds;Parent=tsol_wbps_L106.t1
+pathogen_TSM_contig_03879	OAF_curation	gene	966	1355	.	+	.	ID=tsol_wbps_L108;Name=tsol_wbps_L108;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_03879	OAF_curation	mRNA	966	1355	.	+	.	ID=tsol_wbps_L108.t1;Parent=tsol_wbps_L108
+pathogen_TSM_contig_03879	OAF_curation	CDS	966	1355	.	+	0	ID=tsol_wbps_L108.cds;Parent=tsol_wbps_L108.t1
+pathogen_TSM_contig_03884	OAF_curation	gene	1977	2940	.	+	.	ID=tsol_wbps_L111;Name=tsol_wbps_L111;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_03884	OAF_curation	mRNA	1977	2940	.	+	.	ID=tsol_wbps_L111.t1;Parent=tsol_wbps_L111
+pathogen_TSM_contig_03884	OAF_curation	CDS	1977	2191	.	+	0	ID=tsol_wbps_L111.cds;Parent=tsol_wbps_L111.t1
+pathogen_TSM_contig_03884	OAF_curation	CDS	2640	2940	.	+	1	ID=tsol_wbps_L111.cds;Parent=tsol_wbps_L111.t1
+pathogen_TSM_contig_03886	OAF_curation	gene	2096	2652	.	-	.	ID=tsol_wbps_L112;Name=tsol_wbps_L112;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_03886	OAF_curation	mRNA	2096	2652	.	-	.	ID=tsol_wbps_L112.t1;Parent=tsol_wbps_L112
+pathogen_TSM_contig_03886	OAF_curation	CDS	2371	2652	.	-	0	ID=tsol_wbps_L112.cds;Parent=tsol_wbps_L112.t1
+pathogen_TSM_contig_03886	OAF_curation	CDS	2096	2186	.	-	0	ID=tsol_wbps_L112.cds;Parent=tsol_wbps_L112.t1
+pathogen_TSM_contig_03923	OAF_curation	gene	945	1343	.	-	.	ID=tsol_wbps_L114;Name=tsol_wbps_L114;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_03923	OAF_curation	mRNA	945	1343	.	-	.	ID=tsol_wbps_L114.t1;Parent=tsol_wbps_L114
+pathogen_TSM_contig_03923	OAF_curation	CDS	945	1343	.	-	0	ID=tsol_wbps_L114.cds;Parent=tsol_wbps_L114.t1
+pathogen_TSM_contig_04413	OAF_curation	gene	503	1103	.	-	.	ID=tsol_wbps_L119;Name=tsol_wbps_L119;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_04413	OAF_curation	mRNA	503	1103	.	-	.	ID=tsol_wbps_L119.t1;Parent=tsol_wbps_L119
+pathogen_TSM_contig_04413	OAF_curation	CDS	1034	1103	.	-	0	ID=tsol_wbps_L119.cds;Parent=tsol_wbps_L119.t1
+pathogen_TSM_contig_04413	OAF_curation	CDS	503	852	.	-	2	ID=tsol_wbps_L119.cds;Parent=tsol_wbps_L119.t1
+pathogen_TSM_contig_04719	OAF_curation	gene	1108	1736	.	-	.	ID=tsol_wbps_L122;Name=tsol_wbps_L122;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_04719	OAF_curation	mRNA	1108	1736	.	-	.	ID=tsol_wbps_L122.t1;Parent=tsol_wbps_L122
+pathogen_TSM_contig_04719	OAF_curation	CDS	1349	1736	.	-	0	ID=tsol_wbps_L122.cds;Parent=tsol_wbps_L122.t1
+pathogen_TSM_contig_04719	OAF_curation	CDS	1108	1181	.	-	2	ID=tsol_wbps_L122.cds;Parent=tsol_wbps_L122.t1
+pathogen_TSM_contig_05008	OAF_curation	gene	1	408	.	+	.	ID=tsol_wbps_L124;Name=tsol_wbps_L124;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_05008	OAF_curation	mRNA	1	408	.	+	.	ID=tsol_wbps_L124.t1;Parent=tsol_wbps_L124
+pathogen_TSM_contig_05008	OAF_curation	CDS	1	408	.	+	0	ID=tsol_wbps_L124.cds;Parent=tsol_wbps_L124.t1
+pathogen_TSM_contig_05300	OAF_curation	gene	190	606	.	+	.	ID=tsol_wbps_L126;Name=tsol_wbps_L126;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_05300	OAF_curation	mRNA	190	606	.	+	.	ID=tsol_wbps_L126.t1;Parent=tsol_wbps_L126
+pathogen_TSM_contig_05300	OAF_curation	CDS	190	606	.	+	0	ID=tsol_wbps_L126.cds;Parent=tsol_wbps_L126.t1
+pathogen_TSM_contig_05755	OAF_curation	gene	1123	1420	.	+	.	ID=tsol_wbps_L130;Name=tsol_wbps_L130;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_05755	OAF_curation	mRNA	1123	1420	.	+	.	ID=tsol_wbps_L130.t1;Parent=tsol_wbps_L130
+pathogen_TSM_contig_05755	OAF_curation	CDS	1123	1420	.	+	0	ID=tsol_wbps_L130.cds;Parent=tsol_wbps_L130.t1
+pathogen_TSM_contig_06687	OAF_curation	gene	8	933	.	+	.	ID=tsol_wbps_L134;Name=tsol_wbps_L134;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_contig_06687	OAF_curation	mRNA	8	933	.	+	.	ID=tsol_wbps_L134.t1;Parent=tsol_wbps_L134
+pathogen_TSM_contig_06687	OAF_curation	CDS	8	299	.	+	0	ID=tsol_wbps_L134.cds;Parent=tsol_wbps_L134.t1
+pathogen_TSM_contig_06687	OAF_curation	CDS	788	933	.	+	2	ID=tsol_wbps_L134.cds;Parent=tsol_wbps_L134.t1
+pathogen_TSM_contig_10131	OAF_curation	gene	42	448	.	-	.	ID=tsol_wbps_L141;Name=tsol_wbps_L141;assembly=tsol_wbps;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+pathogen_TSM_contig_10131	OAF_curation	mRNA	42	448	.	-	.	ID=tsol_wbps_L141.t1;Parent=tsol_wbps_L141
+pathogen_TSM_contig_10131	OAF_curation	CDS	42	448	.	-	0	ID=tsol_wbps_L141.cds;Parent=tsol_wbps_L141.t1
+pathogen_TSM_scaffold_01048	OAF_curation	gene	24357	25912	.	-	.	ID=tsol_wbps_L147;Name=tsol_wbps_L147;assembly=tsol_wbps;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+pathogen_TSM_scaffold_01048	OAF_curation	mRNA	24357	25912	.	-	.	ID=tsol_wbps_L147.t1;Parent=tsol_wbps_L147
+pathogen_TSM_scaffold_01048	OAF_curation	CDS	25588	25912	.	-	0	ID=tsol_wbps_L147.cds;Parent=tsol_wbps_L147.t1
+pathogen_TSM_scaffold_01048	OAF_curation	CDS	25277	25350	.	-	2	ID=tsol_wbps_L147.cds;Parent=tsol_wbps_L147.t1
+pathogen_TSM_scaffold_01048	OAF_curation	CDS	24593	24852	.	-	0	ID=tsol_wbps_L147.cds;Parent=tsol_wbps_L147.t1
+pathogen_TSM_scaffold_01048	OAF_curation	CDS	24357	24513	.	-	1	ID=tsol_wbps_L147.cds;Parent=tsol_wbps_L147.t1
+MIEF01000539.1	OAF_curation	gene	1179	1586	.	-	.	ID=tsol_mex_L003;Name=tsol_mex_L003;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01000539.1	OAF_curation	mRNA	1179	1586	.	-	.	ID=tsol_mex_L003.t1;Parent=tsol_mex_L003
+MIEF01000539.1	OAF_curation	CDS	1179	1586	.	-	0	ID=tsol_mex_L003.cds;Parent=tsol_mex_L003.t1
+MIEF01000594.1	OAF_curation	gene	5561	6166	.	+	.	ID=tsol_mex_L004;Name=tsol_mex_L004;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01000594.1	OAF_curation	mRNA	5561	6166	.	+	.	ID=tsol_mex_L004.t1;Parent=tsol_mex_L004
+MIEF01000594.1	OAF_curation	CDS	5561	6166	.	+	0	ID=tsol_mex_L004.cds;Parent=tsol_mex_L004.t1
+MIEF01001578.1	OAF_curation	gene	374760	376077	.	-	.	ID=tsol_mex_L010;Name=tsol_mex_L010;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01001578.1	OAF_curation	mRNA	374760	376077	.	-	.	ID=tsol_mex_L010.t1;Parent=tsol_mex_L010
+MIEF01001578.1	OAF_curation	CDS	376008	376077	.	-	0	ID=tsol_mex_L010.cds;Parent=tsol_mex_L010.t1
+MIEF01001578.1	OAF_curation	CDS	374760	375220	.	-	2	ID=tsol_mex_L010.cds;Parent=tsol_mex_L010.t1
+MIEF01001578.1	OAF_curation	gene	385539	386017	.	-	.	ID=tsol_mex_L011;Name=tsol_mex_L011;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01001578.1	OAF_curation	mRNA	385539	386017	.	-	.	ID=tsol_mex_L011.t1;Parent=tsol_mex_L011
+MIEF01001578.1	OAF_curation	CDS	385539	386017	.	-	0	ID=tsol_mex_L011.cds;Parent=tsol_mex_L011.t1
+MIEF01002275.1	OAF_curation	gene	1974	3597	.	+	.	ID=tsol_mex_L017;Name=tsol_mex_L017;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01002275.1	OAF_curation	mRNA	1974	3597	.	+	.	ID=tsol_mex_L017.t1;Parent=tsol_mex_L017
+MIEF01002275.1	OAF_curation	CDS	1974	2298	.	+	0	ID=tsol_mex_L017.cds;Parent=tsol_mex_L017.t1
+MIEF01002275.1	OAF_curation	CDS	3124	3597	.	+	2	ID=tsol_mex_L017.cds;Parent=tsol_mex_L017.t1
+MIEF01002755.1	OAF_curation	gene	124	415	.	-	.	ID=tsol_mex_L024;Name=tsol_mex_L024;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01002755.1	OAF_curation	mRNA	124	415	.	-	.	ID=tsol_mex_L024.t1;Parent=tsol_mex_L024
+MIEF01002755.1	OAF_curation	CDS	124	415	.	-	0	ID=tsol_mex_L024.cds;Parent=tsol_mex_L024.t1
+MIEF01003369.1	OAF_curation	gene	1063	1363	.	+	.	ID=tsol_mex_L027;Name=tsol_mex_L027;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01003369.1	OAF_curation	mRNA	1063	1363	.	+	.	ID=tsol_mex_L027.t1;Parent=tsol_mex_L027
+MIEF01003369.1	OAF_curation	CDS	1063	1363	.	+	0	ID=tsol_mex_L027.cds;Parent=tsol_mex_L027.t1
+MIEF01003840.1	OAF_curation	gene	24921	26326	.	-	.	ID=tsol_mex_L028;Name=tsol_mex_L028;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01003840.1	OAF_curation	mRNA	24921	26326	.	-	.	ID=tsol_mex_L028.t1;Parent=tsol_mex_L028
+MIEF01003840.1	OAF_curation	CDS	26053	26326	.	-	0	ID=tsol_mex_L028.cds;Parent=tsol_mex_L028.t1
+MIEF01003840.1	OAF_curation	CDS	24921	25009	.	-	2	ID=tsol_mex_L028.cds;Parent=tsol_mex_L028.t1
+MIEF01004940.1	OAF_curation	gene	211	561	.	+	.	ID=tsol_mex_L036;Name=tsol_mex_L036;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01004940.1	OAF_curation	mRNA	211	561	.	+	.	ID=tsol_mex_L036.t1;Parent=tsol_mex_L036
+MIEF01004940.1	OAF_curation	CDS	211	561	.	+	0	ID=tsol_mex_L036.cds;Parent=tsol_mex_L036.t1
+MIEF01005462.1	OAF_curation	gene	63806	64363	.	-	.	ID=tsol_mex_L042;Name=tsol_mex_L042;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01005462.1	OAF_curation	mRNA	63806	64363	.	-	.	ID=tsol_mex_L042.t1;Parent=tsol_mex_L042
+MIEF01005462.1	OAF_curation	CDS	63806	64363	.	-	0	ID=tsol_mex_L042.cds;Parent=tsol_mex_L042.t1
+MIEF01005855.1	OAF_curation	gene	954	2061	.	+	.	ID=tsol_mex_L053;Name=tsol_mex_L053;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01005855.1	OAF_curation	mRNA	954	2061	.	+	.	ID=tsol_mex_L053.t1;Parent=tsol_mex_L053
+MIEF01005855.1	OAF_curation	CDS	954	1026	.	+	0	ID=tsol_mex_L053.cds;Parent=tsol_mex_L053.t1
+MIEF01005855.1	OAF_curation	CDS	1637	2061	.	+	2	ID=tsol_mex_L053.cds;Parent=tsol_mex_L053.t1
+MIEF01005989.1	OAF_curation	gene	92	1486	.	-	.	ID=tsol_mex_L056;Name=tsol_mex_L056;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01005989.1	OAF_curation	mRNA	92	1486	.	-	.	ID=tsol_mex_L056.t1;Parent=tsol_mex_L056
+MIEF01005989.1	OAF_curation	CDS	1417	1486	.	-	0	ID=tsol_mex_L056.cds;Parent=tsol_mex_L056.t1
+MIEF01005989.1	OAF_curation	CDS	933	1235	.	-	2	ID=tsol_mex_L056.cds;Parent=tsol_mex_L056.t1
+MIEF01005989.1	OAF_curation	CDS	92	384	.	-	2	ID=tsol_mex_L056.cds;Parent=tsol_mex_L056.t1
+MIEF01005995.1	OAF_curation	gene	1712	4264	.	-	.	ID=tsol_mex_L058;Name=tsol_mex_L058;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01005995.1	OAF_curation	mRNA	1712	4264	.	-	.	ID=tsol_mex_L058.t1;Parent=tsol_mex_L058
+MIEF01005995.1	OAF_curation	CDS	4195	4264	.	-	0	ID=tsol_mex_L058.cds;Parent=tsol_mex_L058.t1
+MIEF01005995.1	OAF_curation	CDS	2223	2537	.	-	2	ID=tsol_mex_L058.cds;Parent=tsol_mex_L058.t1
+MIEF01005995.1	OAF_curation	CDS	1712	1809	.	-	2	ID=tsol_mex_L058.cds;Parent=tsol_mex_L058.t1
+MIEF01006242.1	OAF_curation	gene	21860	22610	.	-	.	ID=tsol_mex_L066;Name=tsol_mex_L066;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01006242.1	OAF_curation	mRNA	21860	22610	.	-	.	ID=tsol_mex_L066.t1;Parent=tsol_mex_L066
+MIEF01006242.1	OAF_curation	CDS	22535	22610	.	-	0	ID=tsol_mex_L066.cds;Parent=tsol_mex_L066.t1
+MIEF01006242.1	OAF_curation	CDS	21860	22167	.	-	2	ID=tsol_mex_L066.cds;Parent=tsol_mex_L066.t1
+MIEF01006243.1	OAF_curation	gene	966	1355	.	+	.	ID=tsol_mex_L067;Name=tsol_mex_L067;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01006243.1	OAF_curation	mRNA	966	1355	.	+	.	ID=tsol_mex_L067.t1;Parent=tsol_mex_L067
+MIEF01006243.1	OAF_curation	CDS	966	1355	.	+	0	ID=tsol_mex_L067.cds;Parent=tsol_mex_L067.t1
+MIEF01006369.1	OAF_curation	gene	4032	7088	.	-	.	ID=tsol_mex_L072;Name=tsol_mex_L072;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01006369.1	OAF_curation	mRNA	4032	7088	.	-	.	ID=tsol_mex_L072.t1;Parent=tsol_mex_L072
+MIEF01006369.1	OAF_curation	CDS	7019	7088	.	-	0	ID=tsol_mex_L072.cds;Parent=tsol_mex_L072.t1
+MIEF01006369.1	OAF_curation	CDS	4032	4414	.	-	2	ID=tsol_mex_L072.cds;Parent=tsol_mex_L072.t1
+MIEF01006403.1	OAF_curation	gene	14694	16364	.	-	.	ID=tsol_mex_L073;Name=tsol_mex_L073;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01006403.1	OAF_curation	mRNA	14694	16364	.	-	.	ID=tsol_mex_L073.t1;Parent=tsol_mex_L073
+MIEF01006403.1	OAF_curation	CDS	16274	16364	.	-	0	ID=tsol_mex_L073.cds;Parent=tsol_mex_L073.t1
+MIEF01006403.1	OAF_curation	CDS	14694	15016	.	-	2	ID=tsol_mex_L073.cds;Parent=tsol_mex_L073.t1
+MIEF01006473.1	OAF_curation	gene	4	3094	.	-	.	ID=tsol_mex_L076;Name=tsol_mex_L076;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01006473.1	OAF_curation	mRNA	4	3094	.	-	.	ID=tsol_mex_L076.t1;Parent=tsol_mex_L076
+MIEF01006473.1	OAF_curation	CDS	3025	3094	.	-	0	ID=tsol_mex_L076.cds;Parent=tsol_mex_L076.t1
+MIEF01006473.1	OAF_curation	CDS	1712	2046	.	-	2	ID=tsol_mex_L076.cds;Parent=tsol_mex_L076.t1
+MIEF01006473.1	OAF_curation	CDS	595	685	.	-	0	ID=tsol_mex_L076.cds;Parent=tsol_mex_L076.t1
+MIEF01006473.1	OAF_curation	CDS	4	194	.	-	2	ID=tsol_mex_L076.cds;Parent=tsol_mex_L076.t1
+MIEF01006732.1	OAF_curation	gene	2522	3692	.	+	.	ID=tsol_mex_L079;Name=tsol_mex_L079;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01006732.1	OAF_curation	mRNA	2522	3692	.	+	.	ID=tsol_mex_L079.t1;Parent=tsol_mex_L079
+MIEF01006732.1	OAF_curation	CDS	2522	2591	.	+	0	ID=tsol_mex_L079.cds;Parent=tsol_mex_L079.t1
+MIEF01006732.1	OAF_curation	CDS	3229	3692	.	+	2	ID=tsol_mex_L079.cds;Parent=tsol_mex_L079.t1
+MIEF01006814.1	OAF_curation	gene	1520	9657	.	+	.	ID=tsol_mex_L082;Name=tsol_mex_L082;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01006814.1	OAF_curation	mRNA	1520	9657	.	+	.	ID=tsol_mex_L082.t1;Parent=tsol_mex_L082
+MIEF01006814.1	OAF_curation	CDS	1520	1599	.	+	0	ID=tsol_mex_L082.cds;Parent=tsol_mex_L082.t1
+MIEF01006814.1	OAF_curation	CDS	2444	2801	.	+	1	ID=tsol_mex_L082.cds;Parent=tsol_mex_L082.t1
+MIEF01006814.1	OAF_curation	CDS	6402	6751	.	+	0	ID=tsol_mex_L082.cds;Parent=tsol_mex_L082.t1
+MIEF01006814.1	OAF_curation	CDS	9433	9657	.	+	1	ID=tsol_mex_L082.cds;Parent=tsol_mex_L082.t1
+MIEF01007009.1	OAF_curation	gene	4626	6018	.	-	.	ID=tsol_mex_L091;Name=tsol_mex_L091;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01007009.1	OAF_curation	mRNA	4626	6018	.	-	.	ID=tsol_mex_L091.t1;Parent=tsol_mex_L091
+MIEF01007009.1	OAF_curation	CDS	5718	6018	.	-	0	ID=tsol_mex_L091.cds;Parent=tsol_mex_L091.t1
+MIEF01007009.1	OAF_curation	CDS	4940	5198	.	-	2	ID=tsol_mex_L091.cds;Parent=tsol_mex_L091.t1
+MIEF01007009.1	OAF_curation	CDS	4626	4723	.	-	1	ID=tsol_mex_L091.cds;Parent=tsol_mex_L091.t1
+MIEF01007009.1	OAF_curation	gene	18323	18715	.	-	.	ID=tsol_mex_L092;Name=tsol_mex_L092;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007009.1	OAF_curation	mRNA	18323	18715	.	-	.	ID=tsol_mex_L092.t1;Parent=tsol_mex_L092
+MIEF01007009.1	OAF_curation	CDS	18323	18715	.	-	0	ID=tsol_mex_L092.cds;Parent=tsol_mex_L092.t1
+MIEF01007009.1	OAF_curation	gene	23900	26092	.	+	.	ID=tsol_mex_L093;Name=tsol_mex_L093;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA Tso31a (Q08EV8)
+MIEF01007009.1	OAF_curation	mRNA	23900	26092	.	+	.	ID=tsol_mex_L093.t1;Parent=tsol_mex_L093
+MIEF01007009.1	OAF_curation	CDS	23900	23984	.	+	0	ID=tsol_mex_L093.cds;Parent=tsol_mex_L093.t1
+MIEF01007009.1	OAF_curation	CDS	24193	24480	.	+	2	ID=tsol_mex_L093.cds;Parent=tsol_mex_L093.t1
+MIEF01007009.1	OAF_curation	CDS	25488	25778	.	+	2	ID=tsol_mex_L093.cds;Parent=tsol_mex_L093.t1
+MIEF01007009.1	OAF_curation	CDS	25995	26092	.	+	2	ID=tsol_mex_L093.cds;Parent=tsol_mex_L093.t1
+MIEF01007009.1	OAF_curation	gene	39965	41690	.	+	.	ID=tsol_mex_L094;Name=tsol_mex_L094;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSO45-4B(gene) (Q9BKD3)
+MIEF01007009.1	OAF_curation	mRNA	39965	41690	.	+	.	ID=tsol_mex_L094.t1;Parent=tsol_mex_L094
+MIEF01007009.1	OAF_curation	CDS	39965	40034	.	+	0	ID=tsol_mex_L094.cds;Parent=tsol_mex_L094.t1
+MIEF01007009.1	OAF_curation	CDS	40243	40542	.	+	2	ID=tsol_mex_L094.cds;Parent=tsol_mex_L094.t1
+MIEF01007009.1	OAF_curation	CDS	41086	41376	.	+	2	ID=tsol_mex_L094.cds;Parent=tsol_mex_L094.t1
+MIEF01007009.1	OAF_curation	CDS	41593	41690	.	+	2	ID=tsol_mex_L094.cds;Parent=tsol_mex_L094.t1
+MIEF01007009.1	OAF_curation	gene	46916	48857	.	+	.	ID=tsol_mex_L095;Name=tsol_mex_L095;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007009.1	OAF_curation	mRNA	46916	48857	.	+	.	ID=tsol_mex_L095.t1;Parent=tsol_mex_L095
+MIEF01007009.1	OAF_curation	CDS	46916	46985	.	+	0	ID=tsol_mex_L095.cds;Parent=tsol_mex_L095.t1
+MIEF01007009.1	OAF_curation	CDS	47194	47496	.	+	2	ID=tsol_mex_L095.cds;Parent=tsol_mex_L095.t1
+MIEF01007009.1	OAF_curation	CDS	48253	48543	.	+	2	ID=tsol_mex_L095.cds;Parent=tsol_mex_L095.t1
+MIEF01007009.1	OAF_curation	CDS	48760	48857	.	+	2	ID=tsol_mex_L095.cds;Parent=tsol_mex_L095.t1
+MIEF01007021.1	OAF_curation	gene	945	1343	.	-	.	ID=tsol_mex_L096;Name=tsol_mex_L096;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007021.1	OAF_curation	mRNA	945	1343	.	-	.	ID=tsol_mex_L096.t1;Parent=tsol_mex_L096
+MIEF01007021.1	OAF_curation	CDS	945	1343	.	-	0	ID=tsol_mex_L096.cds;Parent=tsol_mex_L096.t1
+MIEF01007027.1	OAF_curation	gene	608	1346	.	-	.	ID=tsol_mex_L097;Name=tsol_mex_L097;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007027.1	OAF_curation	mRNA	608	1346	.	-	.	ID=tsol_mex_L097.t1;Parent=tsol_mex_L097
+MIEF01007027.1	OAF_curation	CDS	1271	1346	.	-	0	ID=tsol_mex_L097.cds;Parent=tsol_mex_L097.t1
+MIEF01007027.1	OAF_curation	CDS	608	1044	.	-	2	ID=tsol_mex_L097.cds;Parent=tsol_mex_L097.t1
+MIEF01007071.1	OAF_curation	gene	4781	5146	.	+	.	ID=tsol_mex_L100;Name=tsol_mex_L100;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007071.1	OAF_curation	mRNA	4781	5146	.	+	.	ID=tsol_mex_L100.t1;Parent=tsol_mex_L100
+MIEF01007071.1	OAF_curation	CDS	4781	5146	.	+	0	ID=tsol_mex_L100.cds;Parent=tsol_mex_L100.t1
+MIEF01007514.1	OAF_curation	gene	5428	7406	.	-	.	ID=tsol_mex_L108;Name=tsol_mex_L108;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007514.1	OAF_curation	mRNA	5428	7406	.	-	.	ID=tsol_mex_L108.t1;Parent=tsol_mex_L108
+MIEF01007514.1	OAF_curation	CDS	7340	7406	.	-	0	ID=tsol_mex_L108.cds;Parent=tsol_mex_L108.t1
+MIEF01007514.1	OAF_curation	CDS	5428	6002	.	-	2	ID=tsol_mex_L108.cds;Parent=tsol_mex_L108.t1
+MIEF01007537.1	OAF_curation	gene	266	820	.	-	.	ID=tsol_mex_L109;Name=tsol_mex_L109;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007537.1	OAF_curation	mRNA	266	820	.	-	.	ID=tsol_mex_L109.t1;Parent=tsol_mex_L109
+MIEF01007537.1	OAF_curation	CDS	266	820	.	-	0	ID=tsol_mex_L109.cds;Parent=tsol_mex_L109.t1
+MIEF01007566.1	OAF_curation	gene	15381	17187	.	-	.	ID=tsol_mex_L110;Name=tsol_mex_L110;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007566.1	OAF_curation	mRNA	15381	17187	.	-	.	ID=tsol_mex_L110.t1;Parent=tsol_mex_L110
+MIEF01007566.1	OAF_curation	CDS	17094	17187	.	-	0	ID=tsol_mex_L110.cds;Parent=tsol_mex_L110.t1
+MIEF01007566.1	OAF_curation	CDS	15622	16008	.	-	2	ID=tsol_mex_L110.cds;Parent=tsol_mex_L110.t1
+MIEF01007566.1	OAF_curation	CDS	15381	15454	.	-	2	ID=tsol_mex_L110.cds;Parent=tsol_mex_L110.t1
+MIEF01007566.1	OAF_curation	gene	31518	34716	.	+	.	ID=tsol_mex_L111;Name=tsol_mex_L111;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007566.1	OAF_curation	mRNA	31518	34716	.	+	.	ID=tsol_mex_L111.t1;Parent=tsol_mex_L111
+MIEF01007566.1	OAF_curation	CDS	31518	31587	.	+	0	ID=tsol_mex_L111.cds;Parent=tsol_mex_L111.t1
+MIEF01007566.1	OAF_curation	CDS	32594	32971	.	+	2	ID=tsol_mex_L111.cds;Parent=tsol_mex_L111.t1
+MIEF01007566.1	OAF_curation	CDS	34538	34716	.	+	2	ID=tsol_mex_L111.cds;Parent=tsol_mex_L111.t1
+MIEF01007566.1	OAF_curation	gene	36174	43151	.	+	.	ID=tsol_mex_L112;Name=tsol_mex_L112;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007566.1	OAF_curation	mRNA	36174	43151	.	+	.	ID=tsol_mex_L112.t1;Parent=tsol_mex_L112
+MIEF01007566.1	OAF_curation	CDS	36174	36267	.	+	0	ID=tsol_mex_L112.cds;Parent=tsol_mex_L112.t1
+MIEF01007566.1	OAF_curation	CDS	36469	36800	.	+	2	ID=tsol_mex_L112.cds;Parent=tsol_mex_L112.t1
+MIEF01007566.1	OAF_curation	CDS	40897	40934	.	+	0	ID=tsol_mex_L112.cds;Parent=tsol_mex_L112.t1
+MIEF01007566.1	OAF_curation	CDS	41143	41276	.	+	1	ID=tsol_mex_L112.cds;Parent=tsol_mex_L112.t1
+MIEF01007566.1	OAF_curation	CDS	43000	43151	.	+	2	ID=tsol_mex_L112.cds;Parent=tsol_mex_L112.t1
+MIEF01007593.1	OAF_curation	gene	27069	28044	.	+	.	ID=tsol_mex_L113;Name=tsol_mex_L113;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007593.1	OAF_curation	mRNA	27069	28044	.	+	.	ID=tsol_mex_L113.t1;Parent=tsol_mex_L113
+MIEF01007593.1	OAF_curation	CDS	27069	27162	.	+	0	ID=tsol_mex_L113.cds;Parent=tsol_mex_L113.t1
+MIEF01007593.1	OAF_curation	CDS	27752	28044	.	+	2	ID=tsol_mex_L113.cds;Parent=tsol_mex_L113.t1
+MIEF01007865.1	OAF_curation	gene	2429	3572	.	+	.	ID=tsol_mex_L115;Name=tsol_mex_L115;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL18 (O96346)
+MIEF01007865.1	OAF_curation	mRNA	2429	3572	.	+	.	ID=tsol_mex_L115.t1;Parent=tsol_mex_L115
+MIEF01007865.1	OAF_curation	CDS	2429	2480	.	+	0	ID=tsol_mex_L115.cds;Parent=tsol_mex_L115.t1
+MIEF01007865.1	OAF_curation	CDS	2674	2979	.	+	2	ID=tsol_mex_L115.cds;Parent=tsol_mex_L115.t1
+MIEF01007865.1	OAF_curation	CDS	3538	3572	.	+	2	ID=tsol_mex_L115.cds;Parent=tsol_mex_L115.t1
+MIEF01007940.1	OAF_curation	gene	1001	2605	.	-	.	ID=tsol_mex_L117;Name=tsol_mex_L117;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01007940.1	OAF_curation	mRNA	1001	2605	.	-	.	ID=tsol_mex_L117.t1;Parent=tsol_mex_L117
+MIEF01007940.1	OAF_curation	CDS	2284	2605	.	-	0	ID=tsol_mex_L117.cds;Parent=tsol_mex_L117.t1
+MIEF01007940.1	OAF_curation	CDS	1001	1152	.	-	2	ID=tsol_mex_L117.cds;Parent=tsol_mex_L117.t1
+MIEF01008148.1	OAF_curation	gene	4968	6112	.	+	.	ID=tsol_mex_L119;Name=tsol_mex_L119;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008148.1	OAF_curation	mRNA	4968	6112	.	+	.	ID=tsol_mex_L119.t1;Parent=tsol_mex_L119
+MIEF01008148.1	OAF_curation	CDS	4968	5046	.	+	0	ID=tsol_mex_L119.cds;Parent=tsol_mex_L119.t1
+MIEF01008148.1	OAF_curation	CDS	5550	5867	.	+	2	ID=tsol_mex_L119.cds;Parent=tsol_mex_L119.t1
+MIEF01008148.1	OAF_curation	CDS	6060	6112	.	+	2	ID=tsol_mex_L119.cds;Parent=tsol_mex_L119.t1
+MIEF01008248.1	OAF_curation	gene	5013	5931	.	+	.	ID=tsol_mex_L120;Name=tsol_mex_L120;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008248.1	OAF_curation	mRNA	5013	5931	.	+	.	ID=tsol_mex_L120.t1;Parent=tsol_mex_L120
+MIEF01008248.1	OAF_curation	CDS	5013	5088	.	+	0	ID=tsol_mex_L120.cds;Parent=tsol_mex_L120.t1
+MIEF01008248.1	OAF_curation	CDS	5462	5931	.	+	2	ID=tsol_mex_L120.cds;Parent=tsol_mex_L120.t1
+MIEF01008248.1	OAF_curation	gene	20699	21827	.	-	.	ID=tsol_mex_L121;Name=tsol_mex_L121;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01008248.1	OAF_curation	mRNA	20699	21827	.	-	.	ID=tsol_mex_L121.t1;Parent=tsol_mex_L121
+MIEF01008248.1	OAF_curation	CDS	21749	21827	.	-	0	ID=tsol_mex_L121.cds;Parent=tsol_mex_L121.t1
+MIEF01008248.1	OAF_curation	CDS	21093	21392	.	-	2	ID=tsol_mex_L121.cds;Parent=tsol_mex_L121.t1
+MIEF01008248.1	OAF_curation	CDS	20699	20778	.	-	2	ID=tsol_mex_L121.cds;Parent=tsol_mex_L121.t1
+MIEF01008365.1	OAF_curation	gene	1526	2431	.	+	.	ID=tsol_mex_L124;Name=tsol_mex_L124;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008365.1	OAF_curation	mRNA	1526	2431	.	+	.	ID=tsol_mex_L124.t1;Parent=tsol_mex_L124
+MIEF01008365.1	OAF_curation	CDS	1526	1604	.	+	0	ID=tsol_mex_L124.cds;Parent=tsol_mex_L124.t1
+MIEF01008365.1	OAF_curation	CDS	2028	2431	.	+	2	ID=tsol_mex_L124.cds;Parent=tsol_mex_L124.t1
+MIEF01008365.1	OAF_curation	gene	2878	3252	.	+	.	ID=tsol_mex_L125;Name=tsol_mex_L125;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008365.1	OAF_curation	mRNA	2878	3252	.	+	.	ID=tsol_mex_L125.t1;Parent=tsol_mex_L125
+MIEF01008365.1	OAF_curation	CDS	2878	3252	.	+	0	ID=tsol_mex_L125.cds;Parent=tsol_mex_L125.t1
+MIEF01008365.1	OAF_curation	gene	16522	21984	.	-	.	ID=tsol_mex_L126;Name=tsol_mex_L126;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008365.1	OAF_curation	mRNA	16522	21984	.	-	.	ID=tsol_mex_L126.t1;Parent=tsol_mex_L126
+MIEF01008365.1	OAF_curation	CDS	21855	21984	.	-	0	ID=tsol_mex_L126.cds;Parent=tsol_mex_L126.t1
+MIEF01008365.1	OAF_curation	CDS	21268	21579	.	-	2	ID=tsol_mex_L126.cds;Parent=tsol_mex_L126.t1
+MIEF01008365.1	OAF_curation	CDS	18034	18095	.	-	2	ID=tsol_mex_L126.cds;Parent=tsol_mex_L126.t1
+MIEF01008365.1	OAF_curation	CDS	17766	17810	.	-	0	ID=tsol_mex_L126.cds;Parent=tsol_mex_L126.t1
+MIEF01008365.1	OAF_curation	CDS	16991	17321	.	-	0	ID=tsol_mex_L126.cds;Parent=tsol_mex_L126.t1
+MIEF01008365.1	OAF_curation	CDS	16522	16898	.	-	2	ID=tsol_mex_L126.cds;Parent=tsol_mex_L126.t1
+MIEF01008365.1	OAF_curation	gene	20602	22664	.	-	.	ID=tsol_mex_L127;Name=tsol_mex_L127;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008365.1	OAF_curation	mRNA	20602	22664	.	-	.	ID=tsol_mex_L127.t1;Parent=tsol_mex_L127
+MIEF01008365.1	OAF_curation	CDS	22598	22664	.	-	0	ID=tsol_mex_L127.cds;Parent=tsol_mex_L127.t1
+MIEF01008365.1	OAF_curation	CDS	21855	22181	.	-	2	ID=tsol_mex_L127.cds;Parent=tsol_mex_L127.t1
+MIEF01008365.1	OAF_curation	CDS	20602	21041	.	-	2	ID=tsol_mex_L127.cds;Parent=tsol_mex_L127.t1
+MIEF01008406.1	OAF_curation	gene	2008	3091	.	+	.	ID=tsol_mex_L130;Name=tsol_mex_L130;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01008406.1	OAF_curation	mRNA	2008	3091	.	+	.	ID=tsol_mex_L130.t1;Parent=tsol_mex_L130
+MIEF01008406.1	OAF_curation	CDS	2008	2222	.	+	0	ID=tsol_mex_L130.cds;Parent=tsol_mex_L130.t1
+MIEF01008406.1	OAF_curation	CDS	2671	2973	.	+	1	ID=tsol_mex_L130.cds;Parent=tsol_mex_L130.t1
+MIEF01008406.1	OAF_curation	CDS	3013	3091	.	+	1	ID=tsol_mex_L130.cds;Parent=tsol_mex_L130.t1
+MIEF01008434.1	OAF_curation	gene	15636	17302	.	-	.	ID=tsol_mex_L131;Name=tsol_mex_L131;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008434.1	OAF_curation	mRNA	15636	17302	.	-	.	ID=tsol_mex_L131.t1;Parent=tsol_mex_L131
+MIEF01008434.1	OAF_curation	CDS	16963	17302	.	-	0	ID=tsol_mex_L131.cds;Parent=tsol_mex_L131.t1
+MIEF01008434.1	OAF_curation	CDS	15928	16248	.	-	2	ID=tsol_mex_L131.cds;Parent=tsol_mex_L131.t1
+MIEF01008434.1	OAF_curation	CDS	15636	15799	.	-	2	ID=tsol_mex_L131.cds;Parent=tsol_mex_L131.t1
+MIEF01008723.1	OAF_curation	gene	5158	7922	.	+	.	ID=tsol_mex_L139;Name=tsol_mex_L139;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008723.1	OAF_curation	mRNA	5158	7922	.	+	.	ID=tsol_mex_L139.t1;Parent=tsol_mex_L139
+MIEF01008723.1	OAF_curation	CDS	5158	5227	.	+	0	ID=tsol_mex_L139.cds;Parent=tsol_mex_L139.t1
+MIEF01008723.1	OAF_curation	CDS	7036	7350	.	+	2	ID=tsol_mex_L139.cds;Parent=tsol_mex_L139.t1
+MIEF01008723.1	OAF_curation	CDS	7765	7922	.	+	2	ID=tsol_mex_L139.cds;Parent=tsol_mex_L139.t1
+MIEF01008739.1	OAF_curation	gene	3685	4937	.	+	.	ID=tsol_mex_L140;Name=tsol_mex_L140;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008739.1	OAF_curation	mRNA	3685	4937	.	+	.	ID=tsol_mex_L140.t1;Parent=tsol_mex_L140
+MIEF01008739.1	OAF_curation	CDS	3685	3796	.	+	0	ID=tsol_mex_L140.cds;Parent=tsol_mex_L140.t1
+MIEF01008739.1	OAF_curation	CDS	4555	4937	.	+	2	ID=tsol_mex_L140.cds;Parent=tsol_mex_L140.t1
+MIEF01008857.1	OAF_curation	gene	1079	4053	.	+	.	ID=tsol_mex_L142;Name=tsol_mex_L142;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008857.1	OAF_curation	mRNA	1079	4053	.	+	.	ID=tsol_mex_L142.t1;Parent=tsol_mex_L142
+MIEF01008857.1	OAF_curation	CDS	1079	1490	.	+	0	ID=tsol_mex_L142.cds;Parent=tsol_mex_L142.t1
+MIEF01008857.1	OAF_curation	CDS	2010	2091	.	+	2	ID=tsol_mex_L142.cds;Parent=tsol_mex_L142.t1
+MIEF01008857.1	OAF_curation	CDS	3936	4053	.	+	1	ID=tsol_mex_L142.cds;Parent=tsol_mex_L142.t1
+MIEF01008989.1	OAF_curation	gene	213307	214664	.	-	.	ID=tsol_mex_L145;Name=tsol_mex_L145;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01008989.1	OAF_curation	mRNA	213307	214664	.	-	.	ID=tsol_mex_L145.t1;Parent=tsol_mex_L145
+MIEF01008989.1	OAF_curation	CDS	214460	214664	.	-	0	ID=tsol_mex_L145.cds;Parent=tsol_mex_L145.t1
+MIEF01008989.1	OAF_curation	CDS	213621	213911	.	-	2	ID=tsol_mex_L145.cds;Parent=tsol_mex_L145.t1
+MIEF01008989.1	OAF_curation	CDS	213307	213404	.	-	2	ID=tsol_mex_L145.cds;Parent=tsol_mex_L145.t1
+MIEF01009038.1	OAF_curation	gene	1157	1454	.	+	.	ID=tsol_mex_L146;Name=tsol_mex_L146;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01009038.1	OAF_curation	mRNA	1157	1454	.	+	.	ID=tsol_mex_L146.t1;Parent=tsol_mex_L146
+MIEF01009038.1	OAF_curation	CDS	1157	1454	.	+	0	ID=tsol_mex_L146.cds;Parent=tsol_mex_L146.t1
+MIEF01009986.1	OAF_curation	gene	5421	7925	.	+	.	ID=tsol_mex_L154;Name=tsol_mex_L154;assembly=tsol_mex;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL16A (Q867R3)
+MIEF01009986.1	OAF_curation	mRNA	5421	7925	.	+	.	ID=tsol_mex_L154.t1;Parent=tsol_mex_L154
+MIEF01009986.1	OAF_curation	CDS	5421	5490	.	+	0	ID=tsol_mex_L154.cds;Parent=tsol_mex_L154.t1
+MIEF01009986.1	OAF_curation	CDS	6739	7044	.	+	2	ID=tsol_mex_L154.cds;Parent=tsol_mex_L154.t1
+MIEF01009986.1	OAF_curation	CDS	7900	7925	.	+	2	ID=tsol_mex_L154.cds;Parent=tsol_mex_L154.t1
+MIEF01011389.1	OAF_curation	gene	3629	4009	.	-	.	ID=tsol_mex_L170;Name=tsol_mex_L170;assembly=tsol_mex;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01011389.1	OAF_curation	mRNA	3629	4009	.	-	.	ID=tsol_mex_L170.t1;Parent=tsol_mex_L170
+MIEF01011389.1	OAF_curation	CDS	3629	4009	.	-	0	ID=tsol_mex_L170.cds;Parent=tsol_mex_L170.t1
+MIEF01011516.1	OAF_curation	gene	42	448	.	-	.	ID=tsol_mex_L171;Name=tsol_mex_L171;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01011516.1	OAF_curation	mRNA	42	448	.	-	.	ID=tsol_mex_L171.t1;Parent=tsol_mex_L171
+MIEF01011516.1	OAF_curation	CDS	42	448	.	-	0	ID=tsol_mex_L171.cds;Parent=tsol_mex_L171.t1
+MIEF01011783.1	OAF_curation	gene	6	564	.	-	.	ID=tsol_mex_L174;Name=tsol_mex_L174;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01011783.1	OAF_curation	mRNA	6	564	.	-	.	ID=tsol_mex_L174.t1;Parent=tsol_mex_L174
+MIEF01011783.1	OAF_curation	CDS	273	564	.	-	0	ID=tsol_mex_L174.cds;Parent=tsol_mex_L174.t1
+MIEF01011783.1	OAF_curation	CDS	6	55	.	-	2	ID=tsol_mex_L174.cds;Parent=tsol_mex_L174.t1
+MIEF01011930.1	OAF_curation	gene	3304	5264	.	-	.	ID=tsol_mex_L175;Name=tsol_mex_L175;assembly=tsol_mex;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01011930.1	OAF_curation	mRNA	3304	5264	.	-	.	ID=tsol_mex_L175.t1;Parent=tsol_mex_L175
+MIEF01011930.1	OAF_curation	CDS	5078	5264	.	-	0	ID=tsol_mex_L175.cds;Parent=tsol_mex_L175.t1
+MIEF01011930.1	OAF_curation	CDS	3548	3868	.	-	2	ID=tsol_mex_L175.cds;Parent=tsol_mex_L175.t1
+MIEF01011930.1	OAF_curation	CDS	3304	3362	.	-	2	ID=tsol_mex_L175.cds;Parent=tsol_mex_L175.t1
+MIEF01012585.1	OAF_curation	gene	15	1132	.	-	.	ID=tsol_mex_L180;Name=tsol_mex_L180;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+MIEF01012585.1	OAF_curation	mRNA	15	1132	.	-	.	ID=tsol_mex_L180.t1;Parent=tsol_mex_L180
+MIEF01012585.1	OAF_curation	CDS	772	1132	.	-	0	ID=tsol_mex_L180.cds;Parent=tsol_mex_L180.t1
+MIEF01012585.1	OAF_curation	CDS	249	426	.	-	2	ID=tsol_mex_L180.cds;Parent=tsol_mex_L180.t1
+MIEF01012585.1	OAF_curation	CDS	15	127	.	-	1	ID=tsol_mex_L180.cds;Parent=tsol_mex_L180.t1
+MIEF01013026.1	OAF_curation	gene	8	933	.	+	.	ID=tsol_mex_L181;Name=tsol_mex_L181;assembly=tsol_mex;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+MIEF01013026.1	OAF_curation	mRNA	8	933	.	+	.	ID=tsol_mex_L181.t1;Parent=tsol_mex_L181
+MIEF01013026.1	OAF_curation	CDS	8	299	.	+	0	ID=tsol_mex_L181.cds;Parent=tsol_mex_L181.t1
+MIEF01013026.1	OAF_curation	CDS	788	933	.	+	2	ID=tsol_mex_L181.cds;Parent=tsol_mex_L181.t1
+AOMU01000375.1	OAF_curation	gene	7113	8031	.	-	.	ID=tsol_hua_L007;Name=tsol_hua_L007;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01000375.1	OAF_curation	mRNA	7113	8031	.	-	.	ID=tsol_hua_L007.t1;Parent=tsol_hua_L007
+AOMU01000375.1	OAF_curation	CDS	7956	8031	.	-	0	ID=tsol_hua_L007.cds;Parent=tsol_hua_L007.t1
+AOMU01000375.1	OAF_curation	CDS	7113	7582	.	-	2	ID=tsol_hua_L007.cds;Parent=tsol_hua_L007.t1
+AOMU01000409.1	OAF_curation	gene	3	661	.	+	.	ID=tsol_hua_L009;Name=tsol_hua_L009;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01000409.1	OAF_curation	mRNA	3	661	.	+	.	ID=tsol_hua_L009.t1;Parent=tsol_hua_L009
+AOMU01000409.1	OAF_curation	CDS	3	276	.	+	0	ID=tsol_hua_L009.cds;Parent=tsol_hua_L009.t1
+AOMU01000409.1	OAF_curation	CDS	444	661	.	+	2	ID=tsol_hua_L009.cds;Parent=tsol_hua_L009.t1
+AOMU01001494.1	OAF_curation	gene	1899	3042	.	+	.	ID=tsol_hua_L021;Name=tsol_hua_L021;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL18 (O96346)
+AOMU01001494.1	OAF_curation	mRNA	1899	3042	.	+	.	ID=tsol_hua_L021.t1;Parent=tsol_hua_L021
+AOMU01001494.1	OAF_curation	CDS	1899	1950	.	+	0	ID=tsol_hua_L021.cds;Parent=tsol_hua_L021.t1
+AOMU01001494.1	OAF_curation	CDS	2144	2449	.	+	2	ID=tsol_hua_L021.cds;Parent=tsol_hua_L021.t1
+AOMU01001494.1	OAF_curation	CDS	3008	3042	.	+	2	ID=tsol_hua_L021.cds;Parent=tsol_hua_L021.t1
+AOMU01001931.1	OAF_curation	gene	2487	4990	.	+	.	ID=tsol_hua_L024;Name=tsol_hua_L024;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL16A (Q867R3)
+AOMU01001931.1	OAF_curation	mRNA	2487	4990	.	+	.	ID=tsol_hua_L024.t1;Parent=tsol_hua_L024
+AOMU01001931.1	OAF_curation	CDS	2487	2556	.	+	0	ID=tsol_hua_L024.cds;Parent=tsol_hua_L024.t1
+AOMU01001931.1	OAF_curation	CDS	3805	4110	.	+	2	ID=tsol_hua_L024.cds;Parent=tsol_hua_L024.t1
+AOMU01001931.1	OAF_curation	CDS	4965	4990	.	+	2	ID=tsol_hua_L024.cds;Parent=tsol_hua_L024.t1
+AOMU01001981.1	OAF_curation	gene	7625	8753	.	-	.	ID=tsol_hua_L025;Name=tsol_hua_L025;assembly=tsol_hua;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01001981.1	OAF_curation	mRNA	7625	8753	.	-	.	ID=tsol_hua_L025.t1;Parent=tsol_hua_L025
+AOMU01001981.1	OAF_curation	CDS	8675	8753	.	-	0	ID=tsol_hua_L025.cds;Parent=tsol_hua_L025.t1
+AOMU01001981.1	OAF_curation	CDS	8019	8318	.	-	2	ID=tsol_hua_L025.cds;Parent=tsol_hua_L025.t1
+AOMU01001981.1	OAF_curation	CDS	7625	7704	.	-	2	ID=tsol_hua_L025.cds;Parent=tsol_hua_L025.t1
+AOMU01001983.1	OAF_curation	gene	13330	15271	.	-	.	ID=tsol_hua_L026;Name=tsol_hua_L026;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01001983.1	OAF_curation	mRNA	13330	15271	.	-	.	ID=tsol_hua_L026.t1;Parent=tsol_hua_L026
+AOMU01001983.1	OAF_curation	CDS	15202	15271	.	-	0	ID=tsol_hua_L026.cds;Parent=tsol_hua_L026.t1
+AOMU01001983.1	OAF_curation	CDS	14691	14993	.	-	2	ID=tsol_hua_L026.cds;Parent=tsol_hua_L026.t1
+AOMU01001983.1	OAF_curation	CDS	13644	13934	.	-	2	ID=tsol_hua_L026.cds;Parent=tsol_hua_L026.t1
+AOMU01001983.1	OAF_curation	CDS	13330	13427	.	-	2	ID=tsol_hua_L026.cds;Parent=tsol_hua_L026.t1
+AOMU01002590.1	OAF_curation	gene	2406	3550	.	-	.	ID=tsol_hua_L034;Name=tsol_hua_L034;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01002590.1	OAF_curation	mRNA	2406	3550	.	-	.	ID=tsol_hua_L034.t1;Parent=tsol_hua_L034
+AOMU01002590.1	OAF_curation	CDS	3472	3550	.	-	0	ID=tsol_hua_L034.cds;Parent=tsol_hua_L034.t1
+AOMU01002590.1	OAF_curation	CDS	2651	2968	.	-	2	ID=tsol_hua_L034.cds;Parent=tsol_hua_L034.t1
+AOMU01002590.1	OAF_curation	CDS	2406	2458	.	-	2	ID=tsol_hua_L034.cds;Parent=tsol_hua_L034.t1
+AOMU01002834.1	OAF_curation	gene	1	1357	.	-	.	ID=tsol_hua_L035;Name=tsol_hua_L035;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01002834.1	OAF_curation	mRNA	1	1357	.	-	.	ID=tsol_hua_L035.t1;Parent=tsol_hua_L035
+AOMU01002834.1	OAF_curation	CDS	1288	1357	.	-	0	ID=tsol_hua_L035.cds;Parent=tsol_hua_L035.t1
+AOMU01002834.1	OAF_curation	CDS	780	1079	.	-	2	ID=tsol_hua_L035.cds;Parent=tsol_hua_L035.t1
+AOMU01002834.1	OAF_curation	CDS	1	236	.	-	2	ID=tsol_hua_L035.cds;Parent=tsol_hua_L035.t1
+AOMU01002834.1	OAF_curation	gene	15230	17422	.	-	.	ID=tsol_hua_L036;Name=tsol_hua_L036;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA Tso31a (Q08EV8)
+AOMU01002834.1	OAF_curation	mRNA	15230	17422	.	-	.	ID=tsol_hua_L036.t1;Parent=tsol_hua_L036
+AOMU01002834.1	OAF_curation	CDS	17338	17422	.	-	0	ID=tsol_hua_L036.cds;Parent=tsol_hua_L036.t1
+AOMU01002834.1	OAF_curation	CDS	16842	17129	.	-	2	ID=tsol_hua_L036.cds;Parent=tsol_hua_L036.t1
+AOMU01002834.1	OAF_curation	CDS	15544	15834	.	-	2	ID=tsol_hua_L036.cds;Parent=tsol_hua_L036.t1
+AOMU01002834.1	OAF_curation	CDS	15230	15327	.	-	2	ID=tsol_hua_L036.cds;Parent=tsol_hua_L036.t1
+AOMU01002834.1	OAF_curation	gene	30719	31742	.	+	.	ID=tsol_hua_L037;Name=tsol_hua_L037;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01002834.1	OAF_curation	mRNA	30719	31742	.	+	.	ID=tsol_hua_L037.t1;Parent=tsol_hua_L037
+AOMU01002834.1	OAF_curation	CDS	30719	31019	.	+	0	ID=tsol_hua_L037.cds;Parent=tsol_hua_L037.t1
+AOMU01002834.1	OAF_curation	CDS	31539	31742	.	+	2	ID=tsol_hua_L037.cds;Parent=tsol_hua_L037.t1
+AOMU01002980.1	OAF_curation	gene	1638	2808	.	-	.	ID=tsol_hua_L039;Name=tsol_hua_L039;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01002980.1	OAF_curation	mRNA	1638	2808	.	-	.	ID=tsol_hua_L039.t1;Parent=tsol_hua_L039
+AOMU01002980.1	OAF_curation	CDS	2739	2808	.	-	0	ID=tsol_hua_L039.cds;Parent=tsol_hua_L039.t1
+AOMU01002980.1	OAF_curation	CDS	1638	2101	.	-	2	ID=tsol_hua_L039.cds;Parent=tsol_hua_L039.t1
+AOMU01003580.1	OAF_curation	gene	1163	1791	.	-	.	ID=tsol_hua_L042;Name=tsol_hua_L042;assembly=tsol_hua;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01003580.1	OAF_curation	mRNA	1163	1791	.	-	.	ID=tsol_hua_L042.t1;Parent=tsol_hua_L042
+AOMU01003580.1	OAF_curation	CDS	1404	1791	.	-	0	ID=tsol_hua_L042.cds;Parent=tsol_hua_L042.t1
+AOMU01003580.1	OAF_curation	CDS	1163	1236	.	-	2	ID=tsol_hua_L042.cds;Parent=tsol_hua_L042.t1
+AOMU01003612.1	OAF_curation	gene	4773	5138	.	+	.	ID=tsol_hua_L043;Name=tsol_hua_L043;assembly=tsol_hua;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01003612.1	OAF_curation	mRNA	4773	5138	.	+	.	ID=tsol_hua_L043.t1;Parent=tsol_hua_L043
+AOMU01003612.1	OAF_curation	CDS	4773	5138	.	+	0	ID=tsol_hua_L043.cds;Parent=tsol_hua_L043.t1
+AOMU01003643.1	OAF_curation	gene	6	383	.	-	.	ID=tsol_hua_L044;Name=tsol_hua_L044;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01003643.1	OAF_curation	mRNA	6	383	.	-	.	ID=tsol_hua_L044.t1;Parent=tsol_hua_L044
+AOMU01003643.1	OAF_curation	CDS	6	383	.	-	0	ID=tsol_hua_L044.cds;Parent=tsol_hua_L044.t1
+AOMU01003868.1	OAF_curation	gene	140	3278	.	-	.	ID=tsol_hua_L046;Name=tsol_hua_L046;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01003868.1	OAF_curation	mRNA	140	3278	.	-	.	ID=tsol_hua_L046.t1;Parent=tsol_hua_L046
+AOMU01003868.1	OAF_curation	CDS	3209	3278	.	-	0	ID=tsol_hua_L046.cds;Parent=tsol_hua_L046.t1
+AOMU01003868.1	OAF_curation	CDS	1896	2230	.	-	2	ID=tsol_hua_L046.cds;Parent=tsol_hua_L046.t1
+AOMU01003868.1	OAF_curation	CDS	779	869	.	-	0	ID=tsol_hua_L046.cds;Parent=tsol_hua_L046.t1
+AOMU01003868.1	OAF_curation	CDS	140	378	.	-	2	ID=tsol_hua_L046.cds;Parent=tsol_hua_L046.t1
+AOMU01003924.1	OAF_curation	gene	417	973	.	+	.	ID=tsol_hua_L047;Name=tsol_hua_L047;assembly=tsol_hua;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01003924.1	OAF_curation	mRNA	417	973	.	+	.	ID=tsol_hua_L047.t1;Parent=tsol_hua_L047
+AOMU01003924.1	OAF_curation	CDS	417	698	.	+	0	ID=tsol_hua_L047.cds;Parent=tsol_hua_L047.t1
+AOMU01003924.1	OAF_curation	CDS	883	973	.	+	0	ID=tsol_hua_L047.cds;Parent=tsol_hua_L047.t1
+AOMU01004030.1	OAF_curation	gene	3	326	.	+	.	ID=tsol_hua_L048;Name=tsol_hua_L048;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01004030.1	OAF_curation	mRNA	3	326	.	+	.	ID=tsol_hua_L048.t1;Parent=tsol_hua_L048
+AOMU01004030.1	OAF_curation	CDS	3	326	.	+	0	ID=tsol_hua_L048.cds;Parent=tsol_hua_L048.t1
+AOMU01004408.1	OAF_curation	gene	14000	15960	.	+	.	ID=tsol_hua_L050;Name=tsol_hua_L050;assembly=tsol_hua;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01004408.1	OAF_curation	mRNA	14000	15960	.	+	.	ID=tsol_hua_L050.t1;Parent=tsol_hua_L050
+AOMU01004408.1	OAF_curation	CDS	14000	14186	.	+	0	ID=tsol_hua_L050.cds;Parent=tsol_hua_L050.t1
+AOMU01004408.1	OAF_curation	CDS	15396	15716	.	+	2	ID=tsol_hua_L050.cds;Parent=tsol_hua_L050.t1
+AOMU01004408.1	OAF_curation	CDS	15902	15960	.	+	2	ID=tsol_hua_L050.cds;Parent=tsol_hua_L050.t1
+AOMU01004530.1	OAF_curation	gene	16436	17841	.	+	.	ID=tsol_hua_L053;Name=tsol_hua_L053;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01004530.1	OAF_curation	mRNA	16436	17841	.	+	.	ID=tsol_hua_L053.t1;Parent=tsol_hua_L053
+AOMU01004530.1	OAF_curation	CDS	16436	16709	.	+	0	ID=tsol_hua_L053.cds;Parent=tsol_hua_L053.t1
+AOMU01004530.1	OAF_curation	CDS	17753	17841	.	+	2	ID=tsol_hua_L053.cds;Parent=tsol_hua_L053.t1
+AOMU01005001.1	OAF_curation	gene	3387	3803	.	-	.	ID=tsol_hua_L056;Name=tsol_hua_L056;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01005001.1	OAF_curation	mRNA	3387	3803	.	-	.	ID=tsol_hua_L056.t1;Parent=tsol_hua_L056
+AOMU01005001.1	OAF_curation	CDS	3387	3803	.	-	0	ID=tsol_hua_L056.cds;Parent=tsol_hua_L056.t1
+AOMU01005015.1	OAF_curation	gene	943	2050	.	+	.	ID=tsol_hua_L057;Name=tsol_hua_L057;assembly=tsol_hua;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01005015.1	OAF_curation	mRNA	943	2050	.	+	.	ID=tsol_hua_L057.t1;Parent=tsol_hua_L057
+AOMU01005015.1	OAF_curation	CDS	943	1015	.	+	0	ID=tsol_hua_L057.cds;Parent=tsol_hua_L057.t1
+AOMU01005015.1	OAF_curation	CDS	1626	2050	.	+	2	ID=tsol_hua_L057.cds;Parent=tsol_hua_L057.t1
+AOMU01005198.1	OAF_curation	gene	3	1215	.	-	.	ID=tsol_hua_L059;Name=tsol_hua_L059;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01005198.1	OAF_curation	mRNA	3	1215	.	-	.	ID=tsol_hua_L059.t1;Parent=tsol_hua_L059
+AOMU01005198.1	OAF_curation	CDS	1149	1215	.	-	0	ID=tsol_hua_L059.cds;Parent=tsol_hua_L059.t1
+AOMU01005198.1	OAF_curation	CDS	406	732	.	-	2	ID=tsol_hua_L059.cds;Parent=tsol_hua_L059.t1
+AOMU01005198.1	OAF_curation	CDS	3	130	.	-	2	ID=tsol_hua_L059.cds;Parent=tsol_hua_L059.t1
+AOMU01005210.1	OAF_curation	gene	4132	4610	.	+	.	ID=tsol_hua_L060;Name=tsol_hua_L060;assembly=tsol_hua;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01005210.1	OAF_curation	mRNA	4132	4610	.	+	.	ID=tsol_hua_L060.t1;Parent=tsol_hua_L060
+AOMU01005210.1	OAF_curation	CDS	4132	4610	.	+	0	ID=tsol_hua_L060.cds;Parent=tsol_hua_L060.t1
+AOMU01005894.1	OAF_curation	gene	1395	2024	.	+	.	ID=tsol_hua_L064;Name=tsol_hua_L064;assembly=tsol_hua;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01005894.1	OAF_curation	mRNA	1395	2024	.	+	.	ID=tsol_hua_L064.t1;Parent=tsol_hua_L064
+AOMU01005894.1	OAF_curation	CDS	1395	1710	.	+	0	ID=tsol_hua_L064.cds;Parent=tsol_hua_L064.t1
+AOMU01005894.1	OAF_curation	CDS	1930	2024	.	+	2	ID=tsol_hua_L064.cds;Parent=tsol_hua_L064.t1
+AOMU01005965.1	OAF_curation	gene	1143	2460	.	-	.	ID=tsol_hua_L065;Name=tsol_hua_L065;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01005965.1	OAF_curation	mRNA	1143	2460	.	-	.	ID=tsol_hua_L065.t1;Parent=tsol_hua_L065
+AOMU01005965.1	OAF_curation	CDS	2391	2460	.	-	0	ID=tsol_hua_L065.cds;Parent=tsol_hua_L065.t1
+AOMU01005965.1	OAF_curation	CDS	1143	1603	.	-	2	ID=tsol_hua_L065.cds;Parent=tsol_hua_L065.t1
+AOMU01006331.1	OAF_curation	gene	2035	2397	.	-	.	ID=tsol_hua_L067;Name=tsol_hua_L067;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01006331.1	OAF_curation	mRNA	2035	2397	.	-	.	ID=tsol_hua_L067.t1;Parent=tsol_hua_L067
+AOMU01006331.1	OAF_curation	CDS	2035	2397	.	-	0	ID=tsol_hua_L067.cds;Parent=tsol_hua_L067.t1
+AOMU01006343.1	OAF_curation	gene	437	3635	.	-	.	ID=tsol_hua_L068;Name=tsol_hua_L068;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01006343.1	OAF_curation	mRNA	437	3635	.	-	.	ID=tsol_hua_L068.t1;Parent=tsol_hua_L068
+AOMU01006343.1	OAF_curation	CDS	3566	3635	.	-	0	ID=tsol_hua_L068.cds;Parent=tsol_hua_L068.t1
+AOMU01006343.1	OAF_curation	CDS	2182	2559	.	-	2	ID=tsol_hua_L068.cds;Parent=tsol_hua_L068.t1
+AOMU01006343.1	OAF_curation	CDS	437	615	.	-	2	ID=tsol_hua_L068.cds;Parent=tsol_hua_L068.t1
+AOMU01006534.1	OAF_curation	gene	2162	3828	.	+	.	ID=tsol_hua_L071;Name=tsol_hua_L071;assembly=tsol_hua;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01006534.1	OAF_curation	mRNA	2162	3828	.	+	.	ID=tsol_hua_L071.t1;Parent=tsol_hua_L071
+AOMU01006534.1	OAF_curation	CDS	2162	2501	.	+	0	ID=tsol_hua_L071.cds;Parent=tsol_hua_L071.t1
+AOMU01006534.1	OAF_curation	CDS	3216	3536	.	+	2	ID=tsol_hua_L071.cds;Parent=tsol_hua_L071.t1
+AOMU01006534.1	OAF_curation	CDS	3665	3828	.	+	2	ID=tsol_hua_L071.cds;Parent=tsol_hua_L071.t1
+AOMU01006632.1	OAF_curation	gene	149	1360	.	-	.	ID=tsol_hua_L072;Name=tsol_hua_L072;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01006632.1	OAF_curation	mRNA	149	1360	.	-	.	ID=tsol_hua_L072.t1;Parent=tsol_hua_L072
+AOMU01006632.1	OAF_curation	CDS	1195	1360	.	-	0	ID=tsol_hua_L072.cds;Parent=tsol_hua_L072.t1
+AOMU01006632.1	OAF_curation	CDS	149	647	.	-	2	ID=tsol_hua_L072.cds;Parent=tsol_hua_L072.t1
+AOMU01006752.1	OAF_curation	gene	128	502	.	+	.	ID=tsol_hua_L073;Name=tsol_hua_L073;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01006752.1	OAF_curation	mRNA	128	502	.	+	.	ID=tsol_hua_L073.t1;Parent=tsol_hua_L073
+AOMU01006752.1	OAF_curation	CDS	128	502	.	+	0	ID=tsol_hua_L073.cds;Parent=tsol_hua_L073.t1
+AOMU01007130.1	OAF_curation	gene	6	230	.	-	.	ID=tsol_hua_L077;Name=tsol_hua_L077;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01007130.1	OAF_curation	mRNA	6	230	.	-	.	ID=tsol_hua_L077.t1;Parent=tsol_hua_L077
+AOMU01007130.1	OAF_curation	CDS	6	230	.	-	0	ID=tsol_hua_L077.cds;Parent=tsol_hua_L077.t1
+AOMU01007437.1	OAF_curation	gene	6	230	.	-	.	ID=tsol_hua_L078;Name=tsol_hua_L078;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01007437.1	OAF_curation	mRNA	6	230	.	-	.	ID=tsol_hua_L078.t1;Parent=tsol_hua_L078
+AOMU01007437.1	OAF_curation	CDS	6	230	.	-	0	ID=tsol_hua_L078.cds;Parent=tsol_hua_L078.t1
+AOMU01007977.1	OAF_curation	gene	4383	5133	.	+	.	ID=tsol_hua_L081;Name=tsol_hua_L081;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01007977.1	OAF_curation	mRNA	4383	5133	.	+	.	ID=tsol_hua_L081.t1;Parent=tsol_hua_L081
+AOMU01007977.1	OAF_curation	CDS	4383	4458	.	+	0	ID=tsol_hua_L081.cds;Parent=tsol_hua_L081.t1
+AOMU01007977.1	OAF_curation	CDS	4826	5133	.	+	2	ID=tsol_hua_L081.cds;Parent=tsol_hua_L081.t1
+AOMU01008226.1	OAF_curation	gene	136	542	.	+	.	ID=tsol_hua_L083;Name=tsol_hua_L083;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01008226.1	OAF_curation	mRNA	136	542	.	+	.	ID=tsol_hua_L083.t1;Parent=tsol_hua_L083
+AOMU01008226.1	OAF_curation	CDS	136	542	.	+	0	ID=tsol_hua_L083.cds;Parent=tsol_hua_L083.t1
+AOMU01008238.1	OAF_curation	gene	24893	27920	.	-	.	ID=tsol_hua_L084;Name=tsol_hua_L084;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01008238.1	OAF_curation	mRNA	24893	27920	.	-	.	ID=tsol_hua_L084.t1;Parent=tsol_hua_L084
+AOMU01008238.1	OAF_curation	CDS	27845	27920	.	-	0	ID=tsol_hua_L084.cds;Parent=tsol_hua_L084.t1
+AOMU01008238.1	OAF_curation	CDS	27200	27618	.	-	2	ID=tsol_hua_L084.cds;Parent=tsol_hua_L084.t1
+AOMU01008238.1	OAF_curation	CDS	26508	26561	.	-	0	ID=tsol_hua_L084.cds;Parent=tsol_hua_L084.t1
+AOMU01008238.1	OAF_curation	CDS	24893	24925	.	-	0	ID=tsol_hua_L084.cds;Parent=tsol_hua_L084.t1
+AOMU01008468.1	OAF_curation	gene	41	815	.	+	.	ID=tsol_hua_L086;Name=tsol_hua_L086;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01008468.1	OAF_curation	mRNA	41	815	.	+	.	ID=tsol_hua_L086.t1;Parent=tsol_hua_L086
+AOMU01008468.1	OAF_curation	CDS	41	365	.	+	0	ID=tsol_hua_L086.cds;Parent=tsol_hua_L086.t1
+AOMU01008468.1	OAF_curation	CDS	583	815	.	+	2	ID=tsol_hua_L086.cds;Parent=tsol_hua_L086.t1
+AOMU01009163.1	OAF_curation	gene	1191	2140	.	-	.	ID=tsol_hua_L093;Name=tsol_hua_L093;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01009163.1	OAF_curation	mRNA	1191	2140	.	-	.	ID=tsol_hua_L093.t1;Parent=tsol_hua_L093
+AOMU01009163.1	OAF_curation	CDS	1825	2140	.	-	0	ID=tsol_hua_L093.cds;Parent=tsol_hua_L093.t1
+AOMU01009163.1	OAF_curation	CDS	1191	1336	.	-	2	ID=tsol_hua_L093.cds;Parent=tsol_hua_L093.t1
+AOMU01009556.1	OAF_curation	gene	3435	6199	.	-	.	ID=tsol_hua_L094;Name=tsol_hua_L094;assembly=tsol_hua;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01009556.1	OAF_curation	mRNA	3435	6199	.	-	.	ID=tsol_hua_L094.t1;Parent=tsol_hua_L094
+AOMU01009556.1	OAF_curation	CDS	6130	6199	.	-	0	ID=tsol_hua_L094.cds;Parent=tsol_hua_L094.t1
+AOMU01009556.1	OAF_curation	CDS	4007	4321	.	-	2	ID=tsol_hua_L094.cds;Parent=tsol_hua_L094.t1
+AOMU01009556.1	OAF_curation	CDS	3435	3592	.	-	2	ID=tsol_hua_L094.cds;Parent=tsol_hua_L094.t1
+AOMU01009580.1	OAF_curation	gene	49	1039	.	-	.	ID=tsol_hua_L095;Name=tsol_hua_L095;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01009580.1	OAF_curation	mRNA	49	1039	.	-	.	ID=tsol_hua_L095.t1;Parent=tsol_hua_L095
+AOMU01009580.1	OAF_curation	CDS	825	1039	.	-	0	ID=tsol_hua_L095.cds;Parent=tsol_hua_L095.t1
+AOMU01009580.1	OAF_curation	CDS	49	376	.	-	1	ID=tsol_hua_L095.cds;Parent=tsol_hua_L095.t1
+AOMU01009587.1	OAF_curation	gene	998	1692	.	-	.	ID=tsol_hua_L096;Name=tsol_hua_L096;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01009587.1	OAF_curation	mRNA	998	1692	.	-	.	ID=tsol_hua_L096.t1;Parent=tsol_hua_L096
+AOMU01009587.1	OAF_curation	CDS	1371	1692	.	-	0	ID=tsol_hua_L096.cds;Parent=tsol_hua_L096.t1
+AOMU01009587.1	OAF_curation	CDS	998	1203	.	-	2	ID=tsol_hua_L096.cds;Parent=tsol_hua_L096.t1
+AOMU01010840.1	OAF_curation	gene	132	482	.	+	.	ID=tsol_hua_L103;Name=tsol_hua_L103;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01010840.1	OAF_curation	mRNA	132	482	.	+	.	ID=tsol_hua_L103.t1;Parent=tsol_hua_L103
+AOMU01010840.1	OAF_curation	CDS	132	482	.	+	0	ID=tsol_hua_L103.cds;Parent=tsol_hua_L103.t1
+AOMU01011079.1	OAF_curation	gene	2	274	.	-	.	ID=tsol_hua_L104;Name=tsol_hua_L104;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+AOMU01011079.1	OAF_curation	mRNA	2	274	.	-	.	ID=tsol_hua_L104.t1;Parent=tsol_hua_L104
+AOMU01011079.1	OAF_curation	CDS	2	274	.	-	0	ID=tsol_hua_L104.cds;Parent=tsol_hua_L104.t1
+AOMU01016988.1	OAF_curation	gene	12	228	.	-	.	ID=tsol_hua_L120;Name=tsol_hua_L120;assembly=tsol_hua;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+AOMU01016988.1	OAF_curation	mRNA	12	228	.	-	.	ID=tsol_hua_L120.t1;Parent=tsol_hua_L120
+AOMU01016988.1	OAF_curation	CDS	12	228	.	-	0	ID=tsol_hua_L120.cds;Parent=tsol_hua_L120.t1
+JSUL01000455.1	OAF_curation	gene	24893	27920	.	-	.	ID=tsol_pun_L002;Name=tsol_pun_L002;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01000455.1	OAF_curation	mRNA	24893	27920	.	-	.	ID=tsol_pun_L002.t1;Parent=tsol_pun_L002
+JSUL01000455.1	OAF_curation	CDS	27845	27920	.	-	0	ID=tsol_pun_L002.cds;Parent=tsol_pun_L002.t1
+JSUL01000455.1	OAF_curation	CDS	27200	27618	.	-	2	ID=tsol_pun_L002.cds;Parent=tsol_pun_L002.t1
+JSUL01000455.1	OAF_curation	CDS	26508	26561	.	-	0	ID=tsol_pun_L002.cds;Parent=tsol_pun_L002.t1
+JSUL01000455.1	OAF_curation	CDS	24893	24925	.	-	0	ID=tsol_pun_L002.cds;Parent=tsol_pun_L002.t1
+JSUL01000622.1	OAF_curation	gene	6178	7495	.	+	.	ID=tsol_pun_L006;Name=tsol_pun_L006;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01000622.1	OAF_curation	mRNA	6178	7495	.	+	.	ID=tsol_pun_L006.t1;Parent=tsol_pun_L006
+JSUL01000622.1	OAF_curation	CDS	6178	6247	.	+	0	ID=tsol_pun_L006.cds;Parent=tsol_pun_L006.t1
+JSUL01000622.1	OAF_curation	CDS	7035	7495	.	+	2	ID=tsol_pun_L006.cds;Parent=tsol_pun_L006.t1
+JSUL01000985.1	OAF_curation	gene	1042	2767	.	-	.	ID=tsol_pun_L008;Name=tsol_pun_L008;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSO45-4B(gene) (Q9BKD3)
+JSUL01000985.1	OAF_curation	mRNA	1042	2767	.	-	.	ID=tsol_pun_L008.t1;Parent=tsol_pun_L008
+JSUL01000985.1	OAF_curation	CDS	2698	2767	.	-	0	ID=tsol_pun_L008.cds;Parent=tsol_pun_L008.t1
+JSUL01000985.1	OAF_curation	CDS	2190	2489	.	-	2	ID=tsol_pun_L008.cds;Parent=tsol_pun_L008.t1
+JSUL01000985.1	OAF_curation	CDS	1356	1646	.	-	2	ID=tsol_pun_L008.cds;Parent=tsol_pun_L008.t1
+JSUL01000985.1	OAF_curation	CDS	1042	1139	.	-	2	ID=tsol_pun_L008.cds;Parent=tsol_pun_L008.t1
+JSUL01000985.1	OAF_curation	gene	16640	18832	.	-	.	ID=tsol_pun_L009;Name=tsol_pun_L009;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA Tso31a (Q08EV8)
+JSUL01000985.1	OAF_curation	mRNA	16640	18832	.	-	.	ID=tsol_pun_L009.t1;Parent=tsol_pun_L009
+JSUL01000985.1	OAF_curation	CDS	18748	18832	.	-	0	ID=tsol_pun_L009.cds;Parent=tsol_pun_L009.t1
+JSUL01000985.1	OAF_curation	CDS	18252	18539	.	-	2	ID=tsol_pun_L009.cds;Parent=tsol_pun_L009.t1
+JSUL01000985.1	OAF_curation	CDS	16954	17244	.	-	2	ID=tsol_pun_L009.cds;Parent=tsol_pun_L009.t1
+JSUL01000985.1	OAF_curation	CDS	16640	16737	.	-	2	ID=tsol_pun_L009.cds;Parent=tsol_pun_L009.t1
+JSUL01000985.1	OAF_curation	gene	32129	33209	.	+	.	ID=tsol_pun_L010;Name=tsol_pun_L010;assembly=tsol_pun;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01000985.1	OAF_curation	mRNA	32129	33209	.	+	.	ID=tsol_pun_L010.t1;Parent=tsol_pun_L010
+JSUL01000985.1	OAF_curation	CDS	32129	32429	.	+	0	ID=tsol_pun_L010.cds;Parent=tsol_pun_L010.t1
+JSUL01000985.1	OAF_curation	CDS	32949	33209	.	+	2	ID=tsol_pun_L010.cds;Parent=tsol_pun_L010.t1
+JSUL01001049.1	OAF_curation	gene	25917	27877	.	+	.	ID=tsol_pun_L014;Name=tsol_pun_L014;assembly=tsol_pun;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01001049.1	OAF_curation	mRNA	25917	27877	.	+	.	ID=tsol_pun_L014.t1;Parent=tsol_pun_L014
+JSUL01001049.1	OAF_curation	CDS	25917	26103	.	+	0	ID=tsol_pun_L014.cds;Parent=tsol_pun_L014.t1
+JSUL01001049.1	OAF_curation	CDS	27313	27633	.	+	2	ID=tsol_pun_L014.cds;Parent=tsol_pun_L014.t1
+JSUL01001049.1	OAF_curation	CDS	27819	27877	.	+	2	ID=tsol_pun_L014.cds;Parent=tsol_pun_L014.t1
+JSUL01001246.1	OAF_curation	gene	864	2269	.	-	.	ID=tsol_pun_L020;Name=tsol_pun_L020;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01001246.1	OAF_curation	mRNA	864	2269	.	-	.	ID=tsol_pun_L020.t1;Parent=tsol_pun_L020
+JSUL01001246.1	OAF_curation	CDS	1996	2269	.	-	0	ID=tsol_pun_L020.cds;Parent=tsol_pun_L020.t1
+JSUL01001246.1	OAF_curation	CDS	864	952	.	-	2	ID=tsol_pun_L020.cds;Parent=tsol_pun_L020.t1
+JSUL01001404.1	OAF_curation	gene	2301	5065	.	+	.	ID=tsol_pun_L026;Name=tsol_pun_L026;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01001404.1	OAF_curation	mRNA	2301	5065	.	+	.	ID=tsol_pun_L026.t1;Parent=tsol_pun_L026
+JSUL01001404.1	OAF_curation	CDS	2301	2370	.	+	0	ID=tsol_pun_L026.cds;Parent=tsol_pun_L026.t1
+JSUL01001404.1	OAF_curation	CDS	4179	4493	.	+	2	ID=tsol_pun_L026.cds;Parent=tsol_pun_L026.t1
+JSUL01001404.1	OAF_curation	CDS	4908	5065	.	+	2	ID=tsol_pun_L026.cds;Parent=tsol_pun_L026.t1
+JSUL01001533.1	OAF_curation	gene	14286	16227	.	-	.	ID=tsol_pun_L028;Name=tsol_pun_L028;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01001533.1	OAF_curation	mRNA	14286	16227	.	-	.	ID=tsol_pun_L028.t1;Parent=tsol_pun_L028
+JSUL01001533.1	OAF_curation	CDS	16158	16227	.	-	0	ID=tsol_pun_L028.cds;Parent=tsol_pun_L028.t1
+JSUL01001533.1	OAF_curation	CDS	15647	15949	.	-	2	ID=tsol_pun_L028.cds;Parent=tsol_pun_L028.t1
+JSUL01001533.1	OAF_curation	CDS	14600	14890	.	-	2	ID=tsol_pun_L028.cds;Parent=tsol_pun_L028.t1
+JSUL01001533.1	OAF_curation	CDS	14286	14383	.	-	2	ID=tsol_pun_L028.cds;Parent=tsol_pun_L028.t1
+JSUL01001612.1	OAF_curation	gene	1214	2880	.	+	.	ID=tsol_pun_L032;Name=tsol_pun_L032;assembly=tsol_pun;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01001612.1	OAF_curation	mRNA	1214	2880	.	+	.	ID=tsol_pun_L032.t1;Parent=tsol_pun_L032
+JSUL01001612.1	OAF_curation	CDS	1214	1553	.	+	0	ID=tsol_pun_L032.cds;Parent=tsol_pun_L032.t1
+JSUL01001612.1	OAF_curation	CDS	2268	2588	.	+	2	ID=tsol_pun_L032.cds;Parent=tsol_pun_L032.t1
+JSUL01001612.1	OAF_curation	CDS	2717	2880	.	+	2	ID=tsol_pun_L032.cds;Parent=tsol_pun_L032.t1
+JSUL01001748.1	OAF_curation	gene	5992	6742	.	-	.	ID=tsol_pun_L034;Name=tsol_pun_L034;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01001748.1	OAF_curation	mRNA	5992	6742	.	-	.	ID=tsol_pun_L034.t1;Parent=tsol_pun_L034
+JSUL01001748.1	OAF_curation	CDS	6667	6742	.	-	0	ID=tsol_pun_L034.cds;Parent=tsol_pun_L034.t1
+JSUL01001748.1	OAF_curation	CDS	5992	6299	.	-	2	ID=tsol_pun_L034.cds;Parent=tsol_pun_L034.t1
+JSUL01001752.1	OAF_curation	gene	10914	14029	.	-	.	ID=tsol_pun_L035;Name=tsol_pun_L035;assembly=tsol_pun;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01001752.1	OAF_curation	mRNA	10914	14029	.	-	.	ID=tsol_pun_L035.t1;Parent=tsol_pun_L035
+JSUL01001752.1	OAF_curation	CDS	13963	14029	.	-	0	ID=tsol_pun_L035.cds;Parent=tsol_pun_L035.t1
+JSUL01001752.1	OAF_curation	CDS	12393	12698	.	-	2	ID=tsol_pun_L035.cds;Parent=tsol_pun_L035.t1
+JSUL01001752.1	OAF_curation	CDS	11583	11963	.	-	2	ID=tsol_pun_L035.cds;Parent=tsol_pun_L035.t1
+JSUL01001752.1	OAF_curation	CDS	10914	11131	.	-	2	ID=tsol_pun_L035.cds;Parent=tsol_pun_L035.t1
+JSUL01001819.1	OAF_curation	gene	8536	9643	.	+	.	ID=tsol_pun_L036;Name=tsol_pun_L036;assembly=tsol_pun;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01001819.1	OAF_curation	mRNA	8536	9643	.	+	.	ID=tsol_pun_L036.t1;Parent=tsol_pun_L036
+JSUL01001819.1	OAF_curation	CDS	8536	8608	.	+	0	ID=tsol_pun_L036.cds;Parent=tsol_pun_L036.t1
+JSUL01001819.1	OAF_curation	CDS	9219	9643	.	+	2	ID=tsol_pun_L036.cds;Parent=tsol_pun_L036.t1
+JSUL01002168.1	OAF_curation	gene	7113	8031	.	-	.	ID=tsol_pun_L038;Name=tsol_pun_L038;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01002168.1	OAF_curation	mRNA	7113	8031	.	-	.	ID=tsol_pun_L038.t1;Parent=tsol_pun_L038
+JSUL01002168.1	OAF_curation	CDS	7956	8031	.	-	0	ID=tsol_pun_L038.cds;Parent=tsol_pun_L038.t1
+JSUL01002168.1	OAF_curation	CDS	7113	7582	.	-	2	ID=tsol_pun_L038.cds;Parent=tsol_pun_L038.t1
+JSUL01002218.1	OAF_curation	gene	7625	8753	.	-	.	ID=tsol_pun_L041;Name=tsol_pun_L041;assembly=tsol_pun;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01002218.1	OAF_curation	mRNA	7625	8753	.	-	.	ID=tsol_pun_L041.t1;Parent=tsol_pun_L041
+JSUL01002218.1	OAF_curation	CDS	8675	8753	.	-	0	ID=tsol_pun_L041.cds;Parent=tsol_pun_L041.t1
+JSUL01002218.1	OAF_curation	CDS	8019	8318	.	-	2	ID=tsol_pun_L041.cds;Parent=tsol_pun_L041.t1
+JSUL01002218.1	OAF_curation	CDS	7625	7704	.	-	2	ID=tsol_pun_L041.cds;Parent=tsol_pun_L041.t1
+JSUL01002247.1	OAF_curation	gene	7632	10770	.	+	.	ID=tsol_pun_L043;Name=tsol_pun_L043;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01002247.1	OAF_curation	mRNA	7632	10770	.	+	.	ID=tsol_pun_L043.t1;Parent=tsol_pun_L043
+JSUL01002247.1	OAF_curation	CDS	7632	7701	.	+	0	ID=tsol_pun_L043.cds;Parent=tsol_pun_L043.t1
+JSUL01002247.1	OAF_curation	CDS	8680	9014	.	+	2	ID=tsol_pun_L043.cds;Parent=tsol_pun_L043.t1
+JSUL01002247.1	OAF_curation	CDS	10041	10131	.	+	0	ID=tsol_pun_L043.cds;Parent=tsol_pun_L043.t1
+JSUL01002247.1	OAF_curation	CDS	10532	10770	.	+	2	ID=tsol_pun_L043.cds;Parent=tsol_pun_L043.t1
+JSUL01002584.1	OAF_curation	gene	5538	7344	.	+	.	ID=tsol_pun_L047;Name=tsol_pun_L047;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01002584.1	OAF_curation	mRNA	5538	7344	.	+	.	ID=tsol_pun_L047.t1;Parent=tsol_pun_L047
+JSUL01002584.1	OAF_curation	CDS	5538	5631	.	+	0	ID=tsol_pun_L047.cds;Parent=tsol_pun_L047.t1
+JSUL01002584.1	OAF_curation	CDS	6717	7103	.	+	2	ID=tsol_pun_L047.cds;Parent=tsol_pun_L047.t1
+JSUL01002584.1	OAF_curation	CDS	7271	7344	.	+	2	ID=tsol_pun_L047.cds;Parent=tsol_pun_L047.t1
+JSUL01002943.1	OAF_curation	gene	2294	2772	.	-	.	ID=tsol_pun_L049;Name=tsol_pun_L049;assembly=tsol_pun;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01002943.1	OAF_curation	mRNA	2294	2772	.	-	.	ID=tsol_pun_L049.t1;Parent=tsol_pun_L049
+JSUL01002943.1	OAF_curation	CDS	2294	2772	.	-	0	ID=tsol_pun_L049.cds;Parent=tsol_pun_L049.t1
+JSUL01003160.1	OAF_curation	gene	4773	5138	.	+	.	ID=tsol_pun_L050;Name=tsol_pun_L050;assembly=tsol_pun;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01003160.1	OAF_curation	mRNA	4773	5138	.	+	.	ID=tsol_pun_L050.t1;Parent=tsol_pun_L050
+JSUL01003160.1	OAF_curation	CDS	4773	5138	.	+	0	ID=tsol_pun_L050.cds;Parent=tsol_pun_L050.t1
+JSUL01003179.1	OAF_curation	gene	897	3401	.	-	.	ID=tsol_pun_L051;Name=tsol_pun_L051;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL16A (Q867R3)
+JSUL01003179.1	OAF_curation	mRNA	897	3401	.	-	.	ID=tsol_pun_L051.t1;Parent=tsol_pun_L051
+JSUL01003179.1	OAF_curation	CDS	3332	3401	.	-	0	ID=tsol_pun_L051.cds;Parent=tsol_pun_L051.t1
+JSUL01003179.1	OAF_curation	CDS	1778	2083	.	-	2	ID=tsol_pun_L051.cds;Parent=tsol_pun_L051.t1
+JSUL01003179.1	OAF_curation	CDS	897	922	.	-	2	ID=tsol_pun_L051.cds;Parent=tsol_pun_L051.t1
+JSUL01003216.1	OAF_curation	gene	127	408	.	-	.	ID=tsol_pun_L052;Name=tsol_pun_L052;assembly=tsol_pun;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01003216.1	OAF_curation	mRNA	127	408	.	-	.	ID=tsol_pun_L052.t1;Parent=tsol_pun_L052
+JSUL01003216.1	OAF_curation	CDS	127	408	.	-	0	ID=tsol_pun_L052.cds;Parent=tsol_pun_L052.t1
+JSUL01003286.1	OAF_curation	gene	1794	4992	.	+	.	ID=tsol_pun_L056;Name=tsol_pun_L056;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01003286.1	OAF_curation	mRNA	1794	4992	.	+	.	ID=tsol_pun_L056.t1;Parent=tsol_pun_L056
+JSUL01003286.1	OAF_curation	CDS	1794	1863	.	+	0	ID=tsol_pun_L056.cds;Parent=tsol_pun_L056.t1
+JSUL01003286.1	OAF_curation	CDS	2870	3247	.	+	2	ID=tsol_pun_L056.cds;Parent=tsol_pun_L056.t1
+JSUL01003286.1	OAF_curation	CDS	4814	4992	.	+	2	ID=tsol_pun_L056.cds;Parent=tsol_pun_L056.t1
+JSUL01003484.1	OAF_curation	gene	1680	2823	.	-	.	ID=tsol_pun_L059;Name=tsol_pun_L059;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=T. solium cDNA TSOL18 (O96346)
+JSUL01003484.1	OAF_curation	mRNA	1680	2823	.	-	.	ID=tsol_pun_L059.t1;Parent=tsol_pun_L059
+JSUL01003484.1	OAF_curation	CDS	2772	2823	.	-	0	ID=tsol_pun_L059.cds;Parent=tsol_pun_L059.t1
+JSUL01003484.1	OAF_curation	CDS	2273	2578	.	-	2	ID=tsol_pun_L059.cds;Parent=tsol_pun_L059.t1
+JSUL01003484.1	OAF_curation	CDS	1680	1714	.	-	2	ID=tsol_pun_L059.cds;Parent=tsol_pun_L059.t1
+JSUL01003815.1	OAF_curation	gene	3331	3747	.	-	.	ID=tsol_pun_L062;Name=tsol_pun_L062;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01003815.1	OAF_curation	mRNA	3331	3747	.	-	.	ID=tsol_pun_L062.t1;Parent=tsol_pun_L062
+JSUL01003815.1	OAF_curation	CDS	3331	3747	.	-	0	ID=tsol_pun_L062.cds;Parent=tsol_pun_L062.t1
+JSUL01003851.1	OAF_curation	gene	178	1322	.	+	.	ID=tsol_pun_L064;Name=tsol_pun_L064;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01003851.1	OAF_curation	mRNA	178	1322	.	+	.	ID=tsol_pun_L064.t1;Parent=tsol_pun_L064
+JSUL01003851.1	OAF_curation	CDS	178	256	.	+	0	ID=tsol_pun_L064.cds;Parent=tsol_pun_L064.t1
+JSUL01003851.1	OAF_curation	CDS	760	1077	.	+	2	ID=tsol_pun_L064.cds;Parent=tsol_pun_L064.t1
+JSUL01003851.1	OAF_curation	CDS	1270	1322	.	+	2	ID=tsol_pun_L064.cds;Parent=tsol_pun_L064.t1
+JSUL01003965.1	OAF_curation	gene	753	2080	.	-	.	ID=tsol_pun_L065;Name=tsol_pun_L065;assembly=tsol_pun;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01003965.1	OAF_curation	mRNA	753	2080	.	-	.	ID=tsol_pun_L065.t1;Parent=tsol_pun_L065
+JSUL01003965.1	OAF_curation	CDS	1748	2080	.	-	0	ID=tsol_pun_L065.cds;Parent=tsol_pun_L065.t1
+JSUL01003965.1	OAF_curation	CDS	753	954	.	-	0	ID=tsol_pun_L065.cds;Parent=tsol_pun_L065.t1
+JSUL01004103.1	OAF_curation	gene	48	1218	.	+	.	ID=tsol_pun_L070;Name=tsol_pun_L070;assembly=tsol_pun;completeness=complete;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01004103.1	OAF_curation	mRNA	48	1218	.	+	.	ID=tsol_pun_L070.t1;Parent=tsol_pun_L070
+JSUL01004103.1	OAF_curation	CDS	48	117	.	+	0	ID=tsol_pun_L070.cds;Parent=tsol_pun_L070.t1
+JSUL01004103.1	OAF_curation	CDS	755	1218	.	+	2	ID=tsol_pun_L070.cds;Parent=tsol_pun_L070.t1
+JSUL01004736.1	OAF_curation	gene	167	796	.	-	.	ID=tsol_pun_L075;Name=tsol_pun_L075;assembly=tsol_pun;completeness=incomplete_alignment;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01004736.1	OAF_curation	mRNA	167	796	.	-	.	ID=tsol_pun_L075.t1;Parent=tsol_pun_L075
+JSUL01004736.1	OAF_curation	CDS	481	796	.	-	0	ID=tsol_pun_L075.cds;Parent=tsol_pun_L075.t1
+JSUL01004736.1	OAF_curation	CDS	167	261	.	-	2	ID=tsol_pun_L075.cds;Parent=tsol_pun_L075.t1
+JSUL01004903.1	OAF_curation	gene	1191	2134	.	-	.	ID=tsol_pun_L076;Name=tsol_pun_L076;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01004903.1	OAF_curation	mRNA	1191	2134	.	-	.	ID=tsol_pun_L076.t1;Parent=tsol_pun_L076
+JSUL01004903.1	OAF_curation	CDS	1825	2134	.	-	0	ID=tsol_pun_L076.cds;Parent=tsol_pun_L076.t1
+JSUL01004903.1	OAF_curation	CDS	1191	1336	.	-	2	ID=tsol_pun_L076.cds;Parent=tsol_pun_L076.t1
+JSUL01004999.1	OAF_curation	gene	3	311	.	+	.	ID=tsol_pun_L077;Name=tsol_pun_L077;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01004999.1	OAF_curation	mRNA	3	311	.	+	.	ID=tsol_pun_L077.t1;Parent=tsol_pun_L077
+JSUL01004999.1	OAF_curation	CDS	3	311	.	+	0	ID=tsol_pun_L077.cds;Parent=tsol_pun_L077.t1
+JSUL01005220.1	OAF_curation	gene	681	1893	.	+	.	ID=tsol_pun_L079;Name=tsol_pun_L079;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01005220.1	OAF_curation	mRNA	681	1893	.	+	.	ID=tsol_pun_L079.t1;Parent=tsol_pun_L079
+JSUL01005220.1	OAF_curation	CDS	681	747	.	+	0	ID=tsol_pun_L079.cds;Parent=tsol_pun_L079.t1
+JSUL01005220.1	OAF_curation	CDS	1164	1490	.	+	2	ID=tsol_pun_L079.cds;Parent=tsol_pun_L079.t1
+JSUL01005220.1	OAF_curation	CDS	1766	1893	.	+	2	ID=tsol_pun_L079.cds;Parent=tsol_pun_L079.t1
+JSUL01005679.1	OAF_curation	gene	597	1587	.	+	.	ID=tsol_pun_L084;Name=tsol_pun_L084;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01005679.1	OAF_curation	mRNA	597	1587	.	+	.	ID=tsol_pun_L084.t1;Parent=tsol_pun_L084
+JSUL01005679.1	OAF_curation	CDS	597	811	.	+	0	ID=tsol_pun_L084.cds;Parent=tsol_pun_L084.t1
+JSUL01005679.1	OAF_curation	CDS	1260	1587	.	+	1	ID=tsol_pun_L084.cds;Parent=tsol_pun_L084.t1
+JSUL01006062.1	OAF_curation	gene	409	961	.	+	.	ID=tsol_pun_L086;Name=tsol_pun_L086;assembly=tsol_pun;completeness=disrupted;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01006062.1	OAF_curation	mRNA	409	961	.	+	.	ID=tsol_pun_L086.t1;Parent=tsol_pun_L086
+JSUL01006062.1	OAF_curation	CDS	409	961	.	+	0	ID=tsol_pun_L086.cds;Parent=tsol_pun_L086.t1
+JSUL01006312.1	OAF_curation	gene	139	465	.	-	.	ID=tsol_pun_L087;Name=tsol_pun_L087;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01006312.1	OAF_curation	mRNA	139	465	.	-	.	ID=tsol_pun_L087.t1;Parent=tsol_pun_L087
+JSUL01006312.1	OAF_curation	CDS	139	465	.	-	0	ID=tsol_pun_L087.cds;Parent=tsol_pun_L087.t1
+JSUL01007957.1	OAF_curation	gene	621	998	.	+	.	ID=tsol_pun_L097;Name=tsol_pun_L097;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01007957.1	OAF_curation	mRNA	621	998	.	+	.	ID=tsol_pun_L097.t1;Parent=tsol_pun_L097
+JSUL01007957.1	OAF_curation	CDS	621	998	.	+	0	ID=tsol_pun_L097.cds;Parent=tsol_pun_L097.t1
+JSUL01011195.1	OAF_curation	gene	428	652	.	+	.	ID=tsol_pun_L104;Name=tsol_pun_L104;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01011195.1	OAF_curation	mRNA	428	652	.	+	.	ID=tsol_pun_L104.t1;Parent=tsol_pun_L104
+JSUL01011195.1	OAF_curation	CDS	428	652	.	+	0	ID=tsol_pun_L104.cds;Parent=tsol_pun_L104.t1
+JSUL01011231.1	OAF_curation	gene	6	230	.	-	.	ID=tsol_pun_L105;Name=tsol_pun_L105;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01011231.1	OAF_curation	mRNA	6	230	.	-	.	ID=tsol_pun_L105.t1;Parent=tsol_pun_L105
+JSUL01011231.1	OAF_curation	CDS	6	230	.	-	0	ID=tsol_pun_L105.cds;Parent=tsol_pun_L105.t1
+JSUL01012098.1	OAF_curation	gene	121	471	.	-	.	ID=tsol_pun_L108;Name=tsol_pun_L108;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01012098.1	OAF_curation	mRNA	121	471	.	-	.	ID=tsol_pun_L108.t1;Parent=tsol_pun_L108
+JSUL01012098.1	OAF_curation	CDS	121	471	.	-	0	ID=tsol_pun_L108.cds;Parent=tsol_pun_L108.t1
+JSUL01012166.1	OAF_curation	gene	72	593	.	-	.	ID=tsol_pun_L109;Name=tsol_pun_L109;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01012166.1	OAF_curation	mRNA	72	593	.	-	.	ID=tsol_pun_L109.t1;Parent=tsol_pun_L109
+JSUL01012166.1	OAF_curation	CDS	72	593	.	-	0	ID=tsol_pun_L109.cds;Parent=tsol_pun_L109.t1
+JSUL01012253.1	OAF_curation	gene	3	326	.	+	.	ID=tsol_pun_L110;Name=tsol_pun_L110;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01012253.1	OAF_curation	mRNA	3	326	.	+	.	ID=tsol_pun_L110.t1;Parent=tsol_pun_L110
+JSUL01012253.1	OAF_curation	CDS	3	326	.	+	0	ID=tsol_pun_L110.cds;Parent=tsol_pun_L110.t1
+JSUL01012401.1	OAF_curation	gene	43	449	.	-	.	ID=tsol_pun_L111;Name=tsol_pun_L111;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=true;basis=miniprot best family query
+JSUL01012401.1	OAF_curation	mRNA	43	449	.	-	.	ID=tsol_pun_L111.t1;Parent=tsol_pun_L111
+JSUL01012401.1	OAF_curation	CDS	43	449	.	-	0	ID=tsol_pun_L111.cds;Parent=tsol_pun_L111.t1
+JSUL01013909.1	OAF_curation	gene	12	386	.	-	.	ID=tsol_pun_L114;Name=tsol_pun_L114;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01013909.1	OAF_curation	mRNA	12	386	.	-	.	ID=tsol_pun_L114.t1;Parent=tsol_pun_L114
+JSUL01013909.1	OAF_curation	CDS	12	386	.	-	0	ID=tsol_pun_L114.cds;Parent=tsol_pun_L114.t1
+JSUL01015392.1	OAF_curation	gene	6	365	.	+	.	ID=tsol_pun_L116;Name=tsol_pun_L116;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01015392.1	OAF_curation	mRNA	6	365	.	+	.	ID=tsol_pun_L116.t1;Parent=tsol_pun_L116
+JSUL01015392.1	OAF_curation	CDS	6	365	.	+	0	ID=tsol_pun_L116.cds;Parent=tsol_pun_L116.t1
+JSUL01016651.1	OAF_curation	gene	1	255	.	+	.	ID=tsol_pun_L117;Name=tsol_pun_L117;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01016651.1	OAF_curation	mRNA	1	255	.	+	.	ID=tsol_pun_L117.t1;Parent=tsol_pun_L117
+JSUL01016651.1	OAF_curation	CDS	1	255	.	+	0	ID=tsol_pun_L117.cds;Parent=tsol_pun_L117.t1
+JSUL01017253.1	OAF_curation	gene	2	202	.	+	.	ID=tsol_pun_L118;Name=tsol_pun_L118;assembly=tsol_pun;completeness=partial_contig_edge;pseudogene_evidence=false;basis=miniprot best family query
+JSUL01017253.1	OAF_curation	mRNA	2	202	.	+	.	ID=tsol_pun_L118.t1;Parent=tsol_pun_L118
+JSUL01017253.1	OAF_curation	CDS	2	202	.	+	0	ID=tsol_pun_L118.cds;Parent=tsol_pun_L118.t1

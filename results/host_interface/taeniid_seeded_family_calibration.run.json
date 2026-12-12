@@ -1,0 +1,18 @@
+{
+  "Z": 53275,
+  "blastp": "blastp: 2.17.0+",
+  "gp50_tsol_summary": {
+    "blastp_Q6XR71_hits_E1e10": 23,
+    "blastp_Q6XR71_only": 1,
+    "blastp_any_seed_hits_E1e10": 26,
+    "both": 22,
+    "pf18997_members": 25,
+    "pfam_only": 3
+  },
+  "hmm_file": "data/outgroups/pfam_clansubset/Pfam-A.clansubset.hmm",
+  "hmm_file_md5": "0a0eac22ceee6f5a8c64cbb4e1573ee5",
+  "pyhmmer": "0.12.3",
+  "script": "workflow/14_host_interface/10_seeded_family_calibration.py",
+  "seeds": "data/outgroups/gp50_seeds/gp50_seeds.fasta",
+  "seeds_md5": "f3432630b5a8d85299a9937d2279dcf8"
+}

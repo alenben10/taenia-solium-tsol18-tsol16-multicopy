@@ -1,0 +1,29 @@
+locus_id	locus_key	v1_relation	oaf_loci	r1_addition_loci	wbps_models	category	model_introns	model_introns_supported_p1	spliced_unique_pooled_all_models	novel_junctions_ge10_unique_pooled	max_exon_rpm_10M	est_overlapping	est_overlapping_excl_caveat_libs	model_introns_with_est	model_introns_with_est_excl_caveat_libs	spliced_read_support	est_support
+SE001	pathogen_TSM_contig_00083:182303-182518	new_in_v2		tsol_wbps:O155		no_gene_model_ORF_fragment_only	0	0	0	0	0.0	0	0	0	0	False	False
+SE003	pathogen_TSM_contig_00365:48244-58827	v2_contains_v1		tsol_wbps:L001	TsM_000383800	neither_supported_no_spliced_reads	7	0	0	0	0.212	0	0	0	0	False	False
+SE007	pathogen_TSM_contig_00514:52851-54656	new_in_v2			TsM_000497000	neither_supported_no_spliced_reads	2	0	0	0	8.799	0	0	0	0	False	False
+SE017	pathogen_TSM_contig_00831:14475-15968	new_in_v2			TsM_000303600	neither_supported_other_junctions_observed	2	0	6	12	250.495	8	8	0	0	False	False
+SE018	pathogen_TSM_contig_00838:30371-31044	new_in_v2		tsol_wbps:L018		neither_supported_no_spliced_reads	1	0	0	0	0.316	0	0	0	0	False	False
+SE020	pathogen_TSM_contig_00868:4814-5487	new_in_v2		tsol_wbps:L020		neither_supported_no_spliced_reads	1	0	0	0	0.316	0	0	0	0	False	False
+SE022	pathogen_TSM_contig_00923:20544-22426	v2_contains_v1	tsol_wbps:L022		TsM_000742100	curated_supported_only	3	2	15	2	6.386	0	0	0	0	True	False
+SE024	pathogen_TSM_contig_00950:27340-28842	new_in_v2			TsM_000321800	neither_supported_no_spliced_reads	2	0	0	0	0.242	3	0	2	0	False	True
+SE026	pathogen_TSM_contig_01035:24807-26736	v2_contains_v1		tsol_wbps:L027	TsM_000655300	neither_supported_no_spliced_reads	4	0	0	0	0.0	0	0	0	0	False	False
+SE029	pathogen_TSM_contig_01079:23756-25938	new_in_v2		tsol_wbps:L028	TsM_000085200	neither_supported_no_spliced_reads	4	0	0	0	5.279	1	0	3	0	False	True
+SE031	pathogen_TSM_contig_01105:20699-22293	v2_contains_v1	tsol_wbps:L030		TsM_001083500	neither_supported_other_junctions_observed	4	0	2	0	0.106	0	0	0	0	False	False
+SE042	pathogen_TSM_contig_01408:11403-15153	new_in_v2		tsol_wbps:O167	TsM_000955400	neither_supported_other_junctions_observed	5	0	1	1	292.185	11	0	1	0	False	True
+SE043	pathogen_TSM_contig_01604:2523-4315	v2_contains_v1	tsol_wbps:O170		TsM_001066600	neither_supported_other_junctions_observed	3	0	3	0	0.236	0	0	0	0	False	False
+SE044	pathogen_TSM_contig_01665:10691-11797	new_in_v2		tsol_wbps:L052		neither_supported_no_spliced_reads	2	0	0	0	0.0	0	0	0	0	False	False
+SE052	pathogen_TSM_contig_01954:1422-2000	new_in_v2			TsM_000235800	partial_support_only	2	1	16	1	78.767	6	0	2	0	True	True
+SE053	pathogen_TSM_contig_02024:1329-9763	new_in_v2		tsol_wbps:L065	TsM_000984800	neither_supported_other_junctions_observed	6	0	0	2	20.848	0	0	0	0	False	False
+SE057	pathogen_TSM_contig_02230:3190-4212	v2_contains_v1	tsol_wbps:O176	tsol_wbps:L071	TsM_000308000	neither_supported_no_spliced_reads	2	0	0	0	0.0	6	0	0	0	False	False
+SE062	pathogen_TSM_contig_02362:5424-7152	new_in_v2		tsol_wbps:L078	TsM_001169900	locus_model_supported_only	2	2	2722	1	352.952	1	1	2	2	True	True
+SE071	pathogen_TSM_contig_02813:4167-5395	v2_contains_v1		tsol_wbps:L088	TsM_001069200	neither_supported_no_spliced_reads	2	0	0	0	0.0	0	0	0	0	False	False
+SE073	pathogen_TSM_contig_02871:824-1417	new_in_v2		tsol_wbps:L092		neither_supported_no_spliced_reads	1	0	0	0	0.0	0	0	0	0	False	False
+SE076	pathogen_TSM_contig_03149:642-3417	v2_contains_v1		tsol_wbps:L096	TsM_001105300	locus_model_supported_only	6	4	18	0	5.95	0	0	0	0	True	False
+SE078	pathogen_TSM_contig_03204:1303-1896	new_in_v2		tsol_wbps:L099		neither_supported_no_spliced_reads	1	0	0	0	0.0	0	0	0	0	False	False
+SE082	pathogen_TSM_contig_03666:106-811	new_in_v2		tsol_wbps:L104		neither_supported_no_spliced_reads	1	0	0	0	0.105	0	0	0	0	False	False
+SE085	pathogen_TSM_contig_03699:2-2205	new_in_v2		tsol_wbps:L107		neither_supported_no_spliced_reads	2	0	0	0	28.207	0	0	0	0	False	False
+SE091	pathogen_TSM_contig_04235:1949-2475	new_in_v2		tsol_wbps:L118		neither_supported_no_spliced_reads	1	0	0	0	0.0	0	0	0	0	False	False
+SE097	pathogen_TSM_contig_05354:992-1585	new_in_v2		tsol_wbps:L127		neither_supported_no_spliced_reads	1	0	0	0	0.0	0	0	0	0	False	False
+SE099	pathogen_TSM_contig_05896:1162-1364	new_in_v2		tsol_wbps:L131		no_intron_to_test	0	0	0	0	0.0	0	0	0	0	False	False
+SE107	pathogen_TSM_scaffold_01161:19022-23891	new_in_v2		tsol_wbps:L148		neither_supported_other_junctions_observed	2	0	0	0	70.978	0	0	0	0	False	False

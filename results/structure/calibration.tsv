@@ -1,0 +1,21 @@
+name	value	definition
+n_positives_heldout_OAF	36	confident held-out OAF units (Delta vs reference halves)
+n_negatives_heldout_generic	47	confident held-out generic FnIII units
+n_positives_LOTO	28	confident named-type OAF units (both halves) scored with their own type group (both domains of 45W / Tso31) removed from the OAF reference
+AUC	1.0	ROC AUC of Delta, held-out OAF vs held-out generic (sklearn roc_auc_score)
+AUC_CI95_low	1.0	2.5th percentile of 2,000 bootstrap AUCs (positives and negatives resampled separately with replacement; numpy default_rng(20261212))
+AUC_CI95_high	1.0	97.5th percentile of the same bootstrap
+AUC_LOTO	1.0	ROC AUC of LOTO Delta (named-type units) vs the same held-out generic negatives
+AUC_LOTO_CI95_low	1.0	bootstrap as above (reported, not part of the rule)
+AUC_LOTO_CI95_high	1.0	bootstrap as above (reported, not part of the rule)
+can_discriminate	True	AUC >= 0.90 and AUC_CI95_low >= 0.80 and AUC_LOTO >= 0.80
+t_gen95	-0.0731	95th percentile of Delta among held-out generic units (numpy.percentile, linear)
+t_oaf05	0.078	5th percentile of LOTO Delta among named-type OAF units (numpy.percentile, linear)
+t_hi	0.078	max(t_gen95, t_oaf05)
+t_lo	-0.0731	min(t_gen95, t_oaf05)
+esmfold_vs_afdb_n_pairs_compared	21	ESMFold unit models of UniProt-named units with an AFDB model
+esmfold_vs_afdb_n_pairs_used	18	pairs with ESMFold envelope pLDDT >= 70 and AFDB envelope pLDDT >= 70
+esmfold_vs_afdb_median_TM	0.848	median TM-score (TM-align, normalised by the ESMFold model) of the used pairs; AFDB model cut to the same residues
+predictor_adequacy	adequate	>= 0.70 adequate; < 0.50 unreliable (structure does not decide); else flagged
+secondary_SL_separation_TM	0.7816	single linkage on Foldseek TM-mode similarity (mean of qTM and tTM, max over directions): similarity at which the first held-out generic unit joins an OAF reference unit; clusters read just above it
+AUC_oncA_vs_heldout_generic	0.7561	ROC AUC of Delta, confident oncA-like vs held-out generic

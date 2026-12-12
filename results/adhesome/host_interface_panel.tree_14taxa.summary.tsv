@@ -1,0 +1,35 @@
+family_id	definition	tips_used	dollo_n_gains	dollo_gain_node	dollo_n_losses	dollo_loss_branches	wagner_total_change	wagner_largest_branch_changes
+tetraspanin	signature	14	1	root (root: not polarised)	0		102.0	mlig:+24;N2:+17;htae:-14;mcor:-9;smed:+7
+tetraspanin	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		101.0	mlig:+20;N2:+18;htae:-15;smed:+9;mcor:-8
+gp50	signature	14	1	N6	0		132.0	hmic:+32;N11:+31;N12:+19;N10:+16;emul:+15
+gp50	signature_secreted_or_membrane	14	1	N6	0		82.0	N12:+31;hmic:+15;emul:+14;tsag:+8;N6:+6
+taeniidae_antigen_8kDa	signature	14	1	N5	0		57.0	tmul:+23;tsag:+14;N6:+6;N10:+4;htae:-3
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	14	1	N5	0		50.0	tmul:+21;tsag:+12;N6:+5;htae:-3;N8:+2
+kunitz	signature	14	1	root (root: not polarised)	0		56.0	N4:+11;N1:+10;sscr:+9;mcor:+6;egra:-6
+kunitz	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		47.0	N1:+11;N4:+9;htae:-9;emul:+6;sscr:+4
+papain_c1	signature	14	1	root (root: not polarised)	0		29.0	smed:+7;egra:+6;htae:-4;N5:-3;hmic:-3
+papain_c1	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		28.0	smed:+7;N5:-6;N8:+3;N1:+2;mlig:-2
+trypsin_s1	signature	14	1	root (root: not polarised)	0		148.0	N1:+92;sscr:+17;N5:-17;mlig:-6;sman:+6
+trypsin_s1	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		99.0	N1:+81;N4:-7;smed:+4;hmic:+2;N9:-2
+fasciclin	signature	14	1	root (root: not polarised)	0		5.0	sscr:+2;N3:-1;N8:-1;htae:-1
+fasciclin	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		5.0	N1:+1;sscr:+1;N4:-1;N6:-1;tmul:+1
+glypican	signature	14	1	root (root: not polarised)	0		5.0	N1:+2;smed:-1;N6:-1;emul:+1
+glypican	signature_secreted_or_membrane	14	1	root (root: not polarised)	2	htae,tmul	10.0	N1:+3;emul:+2;N4:-1;N5:-1;htae:-1
+syndecan	signature	14	1	root (root: not polarised)	0		8.0	sscr:+3;N3:-2;mlig:+1;N4:-1;tsol_wbps:+1
+syndecan	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		8.0	sscr:+3;N3:-2;mlig:+1;N4:-1;tsol_wbps:+1
+cd36	signature	14	1	root (root: not polarised)	0		15.0	mcor:+4;sscr:+2;mlig:+2;smed:-2;hsap:-1
+cd36	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		11.0	sscr:+2;mlig:+2;N8:+2;hsap:-1;smed:-1
+innexin	signature	14	1	root (root: not polarised)	0		112.0	smed:+51;mlig:+34;N2:+13;N6:+4;tsol_wbps:+2
+innexin	signature_secreted_or_membrane	14	1	root (root: not polarised)	0		73.0	smed:+35;mlig:+24;N2:+4;hmic:+4;N6:+1
+neurexin_iv_caspr	signature	14	1	root (root: not polarised)	2	tmul,emul	8.0	N1:+3;hsap:+2;N3:-1;tmul:-1;emul:-1
+neurexin_iv_caspr	signature_secreted_or_membrane	14	1	root (root: not polarised)	3	tmul,tsag,emul	9.0	hsap:+3;N1:+2;N3:-1;tmul:-1;tsag:-1
+enolase	signature	14	1	root (root: not polarised)	0		8.0	N1:+1;sscr:+1;smed:+1;sman:-1;mcor:-1
+enolase	signature_secreted_or_membrane	14	0		0		0.0	
+annexin	signature	14	1	root (root: not polarised)	0		32.0	hmic:+11;N1:+6;smed:-5;N4:+5;N12:-2
+annexin	signature_secreted_or_membrane	14	1	N11	0		2.0	N11:+1;N12:+1
+protein_14_3_3	signature	14	1	root (root: not polarised)	0		10.0	hsap:-3;N4:-3;sman:-2;mlig:+1;N6:-1
+protein_14_3_3	signature_secreted_or_membrane	14	0		0		0.0	
+oncosphere_antigen_family_OAF	signature	14	1	N7	0		105.0	tmul:+27;N9:+20;N11:+17;N7:+16;tasi:+12
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	14	1	N7	0		53.0	tmul:+19;N10:+13;N7:+10;N11:+7;N8:+4
+oncA_like_FnIII_group	signature	14	1	N5	1	hmic	129.0	tmul:+42;N11:+29;tsag:+23;N9:+16;egra:+11
+oncA_like_FnIII_group	signature_secreted_or_membrane	14	1	N5	2	hmic,emul	52.0	tmul:+20;N11:+15;tsag:+8;N9:+4;egra:+3

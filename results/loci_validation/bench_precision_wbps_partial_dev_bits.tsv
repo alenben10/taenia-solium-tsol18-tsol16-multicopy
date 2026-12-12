@@ -1,0 +1,16 @@
+locus_set	region	n_loci	annotated	partially_annotated	antisense_only	novel	frac_annotated	frac_annotated_or_partial	frac_novel_incl_antisense
+all	all	3370	2950	114	54	252	0.8754	0.9092	0.0908
+all	pilot	191	170	7	5	9	0.8901	0.9267	0.0733
+all	rest	3179	2780	107	49	243	0.8745	0.9081	0.0919
+clean	all	3165	2914	100	14	137	0.9207	0.9523	0.0477
+clean	pilot	180	168	7	1	4	0.9333	0.9722	0.0278
+clean	rest	2985	2746	93	13	133	0.9199	0.9511	0.0489
+hc_v0	all	894	846	31	0	17	0.9463	0.981	0.019
+hc_v0	pilot	52	48	4	0	0	0.9231	1.0	0.0
+hc_v0	rest	842	798	27	0	17	0.9477	0.9798	0.0202
+hc_v1	all	894	846	31	0	17	0.9463	0.981	0.019
+hc_v1	pilot	52	48	4	0	0	0.9231	1.0	0.0
+hc_v1	rest	842	798	27	0	17	0.9477	0.9798	0.0202
+hc_v2	all	890	846	31	0	13	0.9506	0.9854	0.0146
+hc_v2	pilot	52	48	4	0	0	0.9231	1.0	0.0
+hc_v2	rest	838	798	27	0	13	0.9523	0.9845	0.0155

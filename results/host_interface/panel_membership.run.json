@@ -1,0 +1,135 @@
+{
+  "inputs": {
+    "ctel": {
+      "domain_table": "results/domains/ctel.pfam.clansubset.tsv",
+      "domain_table_md5": "6433a7e91d9b2307f5770408ced09185",
+      "proteome_md5": "58cc48746f929948f5f7e1de24817b2d",
+      "topology": false
+    },
+    "egra": {
+      "domain_table": "results/domains/egra.pfam.tsv",
+      "domain_table_md5": "090b2fd445991cbd900f9e9d15de1864",
+      "proteome_md5": "d904f670e1704f193c9714d306f7adca",
+      "topology": true
+    },
+    "emul": {
+      "domain_table": "results/domains/emul.pfam.tsv",
+      "domain_table_md5": "590609473abfd4014f79f1c7ad1451cf",
+      "proteome_md5": "e4bff9c03b13c49e166e9bf290b9778e",
+      "topology": true
+    },
+    "fhep": {
+      "domain_table": "results/domains/fhep.pfam.clansubset.tsv",
+      "domain_table_md5": "caa66fe9c9c08f5cde44078efa8c4491",
+      "proteome_md5": "4440ac7ae1e3b8f83e4ad1abdc00a61a",
+      "topology": false
+    },
+    "gsal": {
+      "domain_table": "results/domains/gsal.pfam.clansubset.tsv",
+      "domain_table_md5": "ee15312faa8d7513e04c575c08bb1a16",
+      "proteome_md5": "c712c37e475f3dc0536971197b4768af",
+      "topology": false
+    },
+    "hmic": {
+      "domain_table": "results/domains/hmic.pfam.tsv",
+      "domain_table_md5": "f1d609f3ad01331d99810f57c7be8b84",
+      "proteome_md5": "967251cdaa567bce4057afcdb66bf792",
+      "topology": true
+    },
+    "hsap": {
+      "domain_table": "results/domains/hsap.pfam.tsv",
+      "domain_table_md5": "e03577fccef927fe3ff1924a6050a5f3",
+      "proteome_md5": "13217d8bb9fcff0b2729fc69e8dde520",
+      "topology": true
+    },
+    "htae": {
+      "domain_table": "results/domains/htae.pfam.tsv",
+      "domain_table_md5": "2eaa84d13f3a3bde1570430a234175e1",
+      "proteome_md5": "b6dc1af42fa03ad5309126760a6f0790",
+      "topology": true
+    },
+    "lgig": {
+      "domain_table": "results/domains/lgig.pfam.clansubset.tsv",
+      "domain_table_md5": "7cb60896df13b045ad5f82254e20e0f7",
+      "proteome_md5": "ae471e0f076b1d035a566fc79f261a73",
+      "topology": false
+    },
+    "mcor": {
+      "domain_table": "results/domains/mcor.pfam.tsv",
+      "domain_table_md5": "1feab0a60918ee969ce9bc4c40b5de2a",
+      "proteome_md5": "9bf7bf42ec599d64b8fcb8fb76e78ccf",
+      "topology": true
+    },
+    "mgig": {
+      "domain_table": "results/domains/mgig.pfam.clansubset.tsv",
+      "domain_table_md5": "6f51d8f018e2194c16821ac0d59b1a44",
+      "proteome_md5": "d57c8c59f0871a2aa14220a44cb8cef2",
+      "topology": false
+    },
+    "mlig": {
+      "domain_table": "results/domains/mlig.pfam.tsv",
+      "domain_table_md5": "ec777811ce88ad00716e85f994aa9443",
+      "proteome_md5": "938df3063ceae52be1c80a63aa84ca80",
+      "topology": true
+    },
+    "sman": {
+      "domain_table": "results/domains/sman.pfam.tsv",
+      "domain_table_md5": "2b2fd5cef26cc8c17f8eda4967c0e8d1",
+      "proteome_md5": "1b8cf89765ebb2c59e46f36411cdbd43",
+      "topology": true
+    },
+    "smed": {
+      "domain_table": "results/domains/smed.pfam.tsv",
+      "domain_table_md5": "4acf818c43c3b2bd55e5dd506e59c0ac",
+      "proteome_md5": "583d5429623b4d8a011c020359353716",
+      "topology": true
+    },
+    "sscr": {
+      "domain_table": "results/domains/sscr.pfam.tsv",
+      "domain_table_md5": "a4607e0ba537d8018d0019f7cf2be3e5",
+      "proteome_md5": "b2c6befd908e26b9070faccfe6387020",
+      "topology": true
+    },
+    "tasi": {
+      "domain_table": "results/domains/tasi.pfam.tsv",
+      "domain_table_md5": "91425fc1e18faf013d133c1a3b4b0477",
+      "proteome_md5": "8f1f39de5ebc8cacd849eae0180044aa",
+      "topology": true
+    },
+    "tmul": {
+      "domain_table": "results/domains/tmul.pfam.tsv",
+      "domain_table_md5": "8d696b9e004b8bf33347f0a13d50c468",
+      "proteome_md5": "0b2fa61ff77219ea5148eb71fb6cd446",
+      "topology": true
+    },
+    "tsag": {
+      "domain_table": "results/domains/tsag.pfam.tsv",
+      "domain_table_md5": "4a67ad4f5aea6a2eacee765973bd45bf",
+      "proteome_md5": "bbed24494fee20c85f34268a60a287ee",
+      "topology": true
+    },
+    "tsol_gb": {
+      "domain_table": "results/domains/tsol_gb.pfam.tsv",
+      "domain_table_md5": "36218c8094e0d71eb99517e794aaaa44",
+      "proteome_md5": "3c1dd8c386f0361a37901d6f37de75dd",
+      "topology": true
+    },
+    "tsol_wbps": {
+      "domain_table": "results/domains/tsol_wbps.pfam.tsv",
+      "domain_table_md5": "539f20b1af9485c7fdedfa7054343de0",
+      "proteome_md5": "3bbe43fed304c7676cd9b4951a39b1cd",
+      "topology": true
+    }
+  },
+  "oaf_members": {
+    "md5": "3490b892ef382a63b859430d0142d7ce",
+    "path": "results/antigen_family/proteome_family_members.tsv"
+  },
+  "onca_like": {
+    "md5": "d162698a2e815419357e9de572d3b03f",
+    "path": "results/antigen_family/proteome_oncA_like.tsv"
+  },
+  "panel_config_md5": "e4787c91ed29e34b98beddea77f675aa",
+  "script": "workflow/14_host_interface/20_panel_membership.py",
+  "topology_rules_source_md5": "b9132839e8426e7839317bc06cbdd6ec"
+}

@@ -1,0 +1,816 @@
+gene_id	contig	region	strand	start	end	cds_bp	n_cds_exons	gene_families	locus_set	n_loci	loci	locus_families	found_any	found_strict	found_lenient	cds_cov	split	merged_locus
+TsM_000018700	pathogen_TSM_contig_00065	rest	-	161699	179099	2262	12	igsf	all	1	L004738	igsf	True	True	True	0.9854	False	False
+TsM_000018700	pathogen_TSM_contig_00065	rest	-	161699	179099	2262	12	igsf	clean	1	L004738	igsf	True	True	True	0.9854	False	False
+TsM_000018700	pathogen_TSM_contig_00065	rest	-	161699	179099	2262	12	igsf	hc_v0	1	L004738	igsf	True	True	True	0.9854	False	False
+TsM_000018700	pathogen_TSM_contig_00065	rest	-	161699	179099	2262	12	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000018700	pathogen_TSM_contig_00065	rest	-	161699	179099	2262	12	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000019700	pathogen_TSM_contig_00394	rest	-	32738	45872	4221	7	cadherin	all	1	L001475	protocadherin	True	False	True	0.9993	False	False
+TsM_000019700	pathogen_TSM_contig_00394	rest	-	32738	45872	4221	7	cadherin	clean	1	L001475	protocadherin	True	False	True	0.9993	False	False
+TsM_000019700	pathogen_TSM_contig_00394	rest	-	32738	45872	4221	7	cadherin	hc_v0	1	L001475	protocadherin	True	False	True	0.9993	False	False
+TsM_000019700	pathogen_TSM_contig_00394	rest	-	32738	45872	4221	7	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000019700	pathogen_TSM_contig_00394	rest	-	32738	45872	4221	7	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000024800	pathogen_TSM_contig_00750	rest	+	12835	32475	3072	9	cadherin	all	1	L003759	cadherin	True	True	True	0.999	False	False
+TsM_000024800	pathogen_TSM_contig_00750	rest	+	12835	32475	3072	9	cadherin	clean	1	L003759	cadherin	True	True	True	0.999	False	False
+TsM_000024800	pathogen_TSM_contig_00750	rest	+	12835	32475	3072	9	cadherin	hc_v0	1	L003759	cadherin	True	True	True	0.999	False	False
+TsM_000024800	pathogen_TSM_contig_00750	rest	+	12835	32475	3072	9	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000024800	pathogen_TSM_contig_00750	rest	+	12835	32475	3072	9	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000035800	pathogen_TSM_contig_00146	rest	+	24964	33280	936	4	fn3;igsf	all	1	L001763	igsf	True	True	True	0.9573	False	True
+TsM_000035800	pathogen_TSM_contig_00146	rest	+	24964	33280	936	4	fn3;igsf	clean	1	L001763	igsf	True	True	True	0.9573	False	True
+TsM_000035800	pathogen_TSM_contig_00146	rest	+	24964	33280	936	4	fn3;igsf	hc_v0	1	L001763	igsf	True	True	True	0.9573	False	True
+TsM_000035800	pathogen_TSM_contig_00146	rest	+	24964	33280	936	4	fn3;igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000035800	pathogen_TSM_contig_00146	rest	+	24964	33280	936	4	fn3;igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000042500	pathogen_TSM_contig_00017	rest	-	30845	47754	4218	4	fn3;igsf	all	1	L005477	igsf	True	True	True	0.9993	False	False
+TsM_000042500	pathogen_TSM_contig_00017	rest	-	30845	47754	4218	4	fn3;igsf	clean	1	L005477	igsf	True	True	True	0.9993	False	False
+TsM_000042500	pathogen_TSM_contig_00017	rest	-	30845	47754	4218	4	fn3;igsf	hc_v0	1	L005477	igsf	True	True	True	0.9993	False	False
+TsM_000042500	pathogen_TSM_contig_00017	rest	-	30845	47754	4218	4	fn3;igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000042500	pathogen_TSM_contig_00017	rest	-	30845	47754	4218	4	fn3;igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000048900	pathogen_TSM_contig_01107	rest	-	1434	11652	2661	5	catenin	all	1	L003234	catenin	True	True	True	0.9989	False	False
+TsM_000048900	pathogen_TSM_contig_01107	rest	-	1434	11652	2661	5	catenin	clean	1	L003234	catenin	True	True	True	0.9989	False	False
+TsM_000048900	pathogen_TSM_contig_01107	rest	-	1434	11652	2661	5	catenin	hc_v0	1	L003234	catenin	True	True	True	0.9989	False	False
+TsM_000048900	pathogen_TSM_contig_01107	rest	-	1434	11652	2661	5	catenin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000048900	pathogen_TSM_contig_01107	rest	-	1434	11652	2661	5	catenin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000053000	pathogen_TSM_contig_00040	rest	+	2710	21789	2805	15	vinculin_talin	all	1	L003937	vinculin_talin	True	True	True	1.0	False	False
+TsM_000053000	pathogen_TSM_contig_00040	rest	+	2710	21789	2805	15	vinculin_talin	clean	1	L003937	vinculin_talin	True	True	True	1.0	False	False
+TsM_000053000	pathogen_TSM_contig_00040	rest	+	2710	21789	2805	15	vinculin_talin	hc_v0	1	L003937	vinculin_talin	True	True	True	1.0	False	False
+TsM_000053000	pathogen_TSM_contig_00040	rest	+	2710	21789	2805	15	vinculin_talin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000053000	pathogen_TSM_contig_00040	rest	+	2710	21789	2805	15	vinculin_talin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000053200	pathogen_TSM_contig_00040	rest	+	151757	164626	1926	5	igsf	all	1	L003946	igsf	True	True	True	0.8879	False	False
+TsM_000053200	pathogen_TSM_contig_00040	rest	+	151757	164626	1926	5	igsf	clean	1	L003946	igsf	True	True	True	0.8879	False	False
+TsM_000053200	pathogen_TSM_contig_00040	rest	+	151757	164626	1926	5	igsf	hc_v0	1	L003946	igsf	True	True	True	0.8879	False	False
+TsM_000053200	pathogen_TSM_contig_00040	rest	+	151757	164626	1926	5	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000053200	pathogen_TSM_contig_00040	rest	+	151757	164626	1926	5	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000059700	pathogen_TSM_contig_00658	rest	-	7960	20989	3513	5	cadherin	all	1	L005023	cadherin	True	True	True	0.9991	False	False
+TsM_000059700	pathogen_TSM_contig_00658	rest	-	7960	20989	3513	5	cadherin	clean	1	L005023	cadherin	True	True	True	0.9991	False	False
+TsM_000059700	pathogen_TSM_contig_00658	rest	-	7960	20989	3513	5	cadherin	hc_v0	1	L005023	cadherin	True	True	True	0.9991	False	False
+TsM_000059700	pathogen_TSM_contig_00658	rest	-	7960	20989	3513	5	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000059700	pathogen_TSM_contig_00658	rest	-	7960	20989	3513	5	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000066100	pathogen_TSM_contig_00508	rest	-	17955	33102	4299	6	cadherin	all	1	L003612	cadherin	True	True	True	0.9993	False	False
+TsM_000066100	pathogen_TSM_contig_00508	rest	-	17955	33102	4299	6	cadherin	clean	1	L003612	cadherin	True	True	True	0.9993	False	False
+TsM_000066100	pathogen_TSM_contig_00508	rest	-	17955	33102	4299	6	cadherin	hc_v0	1	L003612	cadherin	True	True	True	0.9993	False	False
+TsM_000066100	pathogen_TSM_contig_00508	rest	-	17955	33102	4299	6	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000066100	pathogen_TSM_contig_00508	rest	-	17955	33102	4299	6	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000067600	pathogen_TSM_contig_00050	rest	+	13204	24410	4356	6	cadherin	all	1	L004250	cadherin	True	True	True	0.9805	False	False
+TsM_000067600	pathogen_TSM_contig_00050	rest	+	13204	24410	4356	6	cadherin	clean	1	L004250	cadherin	True	True	True	0.9805	False	False
+TsM_000067600	pathogen_TSM_contig_00050	rest	+	13204	24410	4356	6	cadherin	hc_v0	1	L004250	cadherin	True	True	True	0.9805	False	False
+TsM_000067600	pathogen_TSM_contig_00050	rest	+	13204	24410	4356	6	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000067600	pathogen_TSM_contig_00050	rest	+	13204	24410	4356	6	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000073600	pathogen_TSM_contig_01251	rest	+	9784	21719	4530	20	igsf	all	1	L003798	igsf	True	True	True	0.9987	False	False
+TsM_000073600	pathogen_TSM_contig_01251	rest	+	9784	21719	4530	20	igsf	clean	1	L003798	igsf	True	True	True	0.9987	False	False
+TsM_000073600	pathogen_TSM_contig_01251	rest	+	9784	21719	4530	20	igsf	hc_v0	1	L003798	igsf	True	True	True	0.9987	False	False
+TsM_000073600	pathogen_TSM_contig_01251	rest	+	9784	21719	4530	20	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000073600	pathogen_TSM_contig_01251	rest	+	9784	21719	4530	20	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000086800	pathogen_TSM_contig_00008	pilot	-	77547	79754	2208	1	cadherin;protocadherin	all	1	L000183	protocadherin	True	True	True	0.9986	False	True
+TsM_000086800	pathogen_TSM_contig_00008	pilot	-	77547	79754	2208	1	cadherin;protocadherin	clean	1	L000183	protocadherin	True	True	True	0.9986	False	True
+TsM_000086800	pathogen_TSM_contig_00008	pilot	-	77547	79754	2208	1	cadherin;protocadherin	hc_v0	1	L000183	protocadherin	True	True	True	0.9986	False	True
+TsM_000086800	pathogen_TSM_contig_00008	pilot	-	77547	79754	2208	1	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000086800	pathogen_TSM_contig_00008	pilot	-	77547	79754	2208	1	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000087300	pathogen_TSM_contig_00008	pilot	-	131080	163149	4035	16	igsf	all	1	L000187	igsf	True	True	True	0.999	False	True
+TsM_000087300	pathogen_TSM_contig_00008	pilot	-	131080	163149	4035	16	igsf	clean	1	L000187	igsf	True	True	True	0.999	False	True
+TsM_000087300	pathogen_TSM_contig_00008	pilot	-	131080	163149	4035	16	igsf	hc_v0	1	L000187	igsf	True	True	True	0.999	False	True
+TsM_000087300	pathogen_TSM_contig_00008	pilot	-	131080	163149	4035	16	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000087300	pathogen_TSM_contig_00008	pilot	-	131080	163149	4035	16	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000100500	pathogen_TSM_contig_01096	rest	-	1683	3422	1740	1	cadherin;protocadherin	all	1	L004855	protocadherin	True	True	True	0.9983	False	False
+TsM_000100500	pathogen_TSM_contig_01096	rest	-	1683	3422	1740	1	cadherin;protocadherin	clean	1	L004855	protocadherin	True	True	True	0.9983	False	False
+TsM_000100500	pathogen_TSM_contig_01096	rest	-	1683	3422	1740	1	cadherin;protocadherin	hc_v0	1	L004855	protocadherin	True	True	True	0.9983	False	False
+TsM_000100500	pathogen_TSM_contig_01096	rest	-	1683	3422	1740	1	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000100500	pathogen_TSM_contig_01096	rest	-	1683	3422	1740	1	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000100600	pathogen_TSM_contig_00706	rest	-	33188	41009	2241	6	cadherin	all	1	L001221	cadherin	True	True	True	0.9978	False	False
+TsM_000100600	pathogen_TSM_contig_00706	rest	-	33188	41009	2241	6	cadherin	clean	1	L001221	cadherin	True	True	True	0.9978	False	False
+TsM_000100600	pathogen_TSM_contig_00706	rest	-	33188	41009	2241	6	cadherin	hc_v0	1	L001221	cadherin	True	True	True	0.9978	False	False
+TsM_000100600	pathogen_TSM_contig_00706	rest	-	33188	41009	2241	6	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000100600	pathogen_TSM_contig_00706	rest	-	33188	41009	2241	6	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000106200	pathogen_TSM_contig_00275	rest	+	23937	28532	2892	3	cadherin;protocadherin	all	1	L001979	protocadherin	True	True	True	0.999	False	False
+TsM_000106200	pathogen_TSM_contig_00275	rest	+	23937	28532	2892	3	cadherin;protocadherin	clean	1	L001979	protocadherin	True	True	True	0.999	False	False
+TsM_000106200	pathogen_TSM_contig_00275	rest	+	23937	28532	2892	3	cadherin;protocadherin	hc_v0	1	L001979	protocadherin	True	True	True	0.999	False	False
+TsM_000106200	pathogen_TSM_contig_00275	rest	+	23937	28532	2892	3	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000106200	pathogen_TSM_contig_00275	rest	+	23937	28532	2892	3	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000109100	pathogen_TSM_contig_00211	rest	+	74791	91572	3195	8	cadherin	all	1	L003179	cadherin	True	True	True	0.9991	False	True
+TsM_000109100	pathogen_TSM_contig_00211	rest	+	74791	91572	3195	8	cadherin	clean	1	L003179	cadherin	True	True	True	0.9991	False	True
+TsM_000109100	pathogen_TSM_contig_00211	rest	+	74791	91572	3195	8	cadherin	hc_v0	1	L003179	cadherin	True	True	True	0.9991	False	True
+TsM_000109100	pathogen_TSM_contig_00211	rest	+	74791	91572	3195	8	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000109100	pathogen_TSM_contig_00211	rest	+	74791	91572	3195	8	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000112200	pathogen_TSM_contig_00167	rest	+	110478	128285	4134	6	cadherin	all	1	L001715	cadherin	True	True	True	0.9993	False	False
+TsM_000112200	pathogen_TSM_contig_00167	rest	+	110478	128285	4134	6	cadherin	clean	1	L001715	cadherin	True	True	True	0.9993	False	False
+TsM_000112200	pathogen_TSM_contig_00167	rest	+	110478	128285	4134	6	cadherin	hc_v0	1	L001715	cadherin	True	True	True	0.9993	False	False
+TsM_000112200	pathogen_TSM_contig_00167	rest	+	110478	128285	4134	6	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000112200	pathogen_TSM_contig_00167	rest	+	110478	128285	4134	6	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000112400	pathogen_TSM_contig_00043	rest	-	67901	75427	951	3	cadherin	all	1	L004585	cadherin	True	True	True	0.9748	False	True
+TsM_000112400	pathogen_TSM_contig_00043	rest	-	67901	75427	951	3	cadherin	clean	1	L004585	cadherin	True	True	True	0.9748	False	True
+TsM_000112400	pathogen_TSM_contig_00043	rest	-	67901	75427	951	3	cadherin	hc_v0	1	L004585	cadherin	True	True	True	0.9748	False	True
+TsM_000112400	pathogen_TSM_contig_00043	rest	-	67901	75427	951	3	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000112400	pathogen_TSM_contig_00043	rest	-	67901	75427	951	3	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000120000	pathogen_TSM_contig_02710	rest	-	1910	2621	456	3	taeniid_onco_antigen	all	0			False	False	False	0.0	False	False
+TsM_000120000	pathogen_TSM_contig_02710	rest	-	1910	2621	456	3	taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_000120000	pathogen_TSM_contig_02710	rest	-	1910	2621	456	3	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000120000	pathogen_TSM_contig_02710	rest	-	1910	2621	456	3	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000120000	pathogen_TSM_contig_02710	rest	-	1910	2621	456	3	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000120700	pathogen_TSM_contig_00072	rest	-	153127	179083	4899	23	egf;laminin	all	1	L002185	laminin	True	True	True	0.9992	False	False
+TsM_000120700	pathogen_TSM_contig_00072	rest	-	153127	179083	4899	23	egf;laminin	clean	1	L002185	laminin	True	True	True	0.9992	False	False
+TsM_000120700	pathogen_TSM_contig_00072	rest	-	153127	179083	4899	23	egf;laminin	hc_v0	1	L002185	laminin	True	True	True	0.9992	False	False
+TsM_000120700	pathogen_TSM_contig_00072	rest	-	153127	179083	4899	23	egf;laminin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000120700	pathogen_TSM_contig_00072	rest	-	153127	179083	4899	23	egf;laminin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000121200	pathogen_TSM_contig_01894	rest	-	320	685	366	1	taeniid_onco_antigen	all	1	L002926	fn3	True	False	False	0.8852	False	False
+TsM_000121200	pathogen_TSM_contig_01894	rest	-	320	685	366	1	taeniid_onco_antigen	clean	1	L002926	fn3	True	False	False	0.8852	False	False
+TsM_000121200	pathogen_TSM_contig_01894	rest	-	320	685	366	1	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000121200	pathogen_TSM_contig_01894	rest	-	320	685	366	1	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000121200	pathogen_TSM_contig_01894	rest	-	320	685	366	1	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000123600	pathogen_TSM_contig_00287	rest	+	17842	67624	23970	118	egf;igsf;laminin;ldla	all	1	L001247	laminin	True	True	True	0.9795	False	False
+TsM_000123600	pathogen_TSM_contig_00287	rest	+	17842	67624	23970	118	egf;igsf;laminin;ldla	clean	1	L001247	laminin	True	True	True	0.9795	False	False
+TsM_000123600	pathogen_TSM_contig_00287	rest	+	17842	67624	23970	118	egf;igsf;laminin;ldla	hc_v0	1	L001247	laminin	True	True	True	0.9795	False	False
+TsM_000123600	pathogen_TSM_contig_00287	rest	+	17842	67624	23970	118	egf;igsf;laminin;ldla	hc_v1	0			False	False	False	0.0	False	False
+TsM_000123600	pathogen_TSM_contig_00287	rest	+	17842	67624	23970	118	egf;igsf;laminin;ldla	hc_v2	0			False	False	False	0.0	False	False
+TsM_000130200	pathogen_TSM_contig_02541	rest	+	3245	5749	402	3	taeniid_onco_antigen	all	1	L002682	taeniid_onco_antigen	True	True	True	0.9328	False	False
+TsM_000130200	pathogen_TSM_contig_02541	rest	+	3245	5749	402	3	taeniid_onco_antigen	clean	1	L002682	taeniid_onco_antigen	True	True	True	0.9328	False	False
+TsM_000130200	pathogen_TSM_contig_02541	rest	+	3245	5749	402	3	taeniid_onco_antigen	hc_v0	1	L002682	taeniid_onco_antigen	True	True	True	0.9328	False	False
+TsM_000130200	pathogen_TSM_contig_02541	rest	+	3245	5749	402	3	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000130200	pathogen_TSM_contig_02541	rest	+	3245	5749	402	3	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000137300	pathogen_TSM_contig_00357	rest	-	49728	60715	1728	8	cub;ldla	all	1	L003575	cub	True	True	True	0.9977	False	True
+TsM_000137300	pathogen_TSM_contig_00357	rest	-	49728	60715	1728	8	cub;ldla	clean	1	L003575	cub	True	True	True	0.9977	False	True
+TsM_000137300	pathogen_TSM_contig_00357	rest	-	49728	60715	1728	8	cub;ldla	hc_v0	1	L003575	cub	True	True	True	0.9977	False	True
+TsM_000137300	pathogen_TSM_contig_00357	rest	-	49728	60715	1728	8	cub;ldla	hc_v1	0			False	False	False	0.0	False	False
+TsM_000137300	pathogen_TSM_contig_00357	rest	-	49728	60715	1728	8	cub;ldla	hc_v2	0			False	False	False	0.0	False	False
+TsM_000148100	pathogen_TSM_contig_00685	rest	-	770	10291	2682	9	fn3	all	1	L001911	fn3	True	True	True	0.9989	False	True
+TsM_000148100	pathogen_TSM_contig_00685	rest	-	770	10291	2682	9	fn3	clean	1	L001911	fn3	True	True	True	0.9989	False	True
+TsM_000148100	pathogen_TSM_contig_00685	rest	-	770	10291	2682	9	fn3	hc_v0	1	L001911	fn3	True	True	True	0.9989	False	True
+TsM_000148100	pathogen_TSM_contig_00685	rest	-	770	10291	2682	9	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000148100	pathogen_TSM_contig_00685	rest	-	770	10291	2682	9	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000165600	pathogen_TSM_contig_00008	pilot	+	261778	269744	4212	20	fn3;igsf	all	1	L000193	igsf	True	True	True	0.9874	False	False
+TsM_000165600	pathogen_TSM_contig_00008	pilot	+	261778	269744	4212	20	fn3;igsf	clean	1	L000193	igsf	True	True	True	0.9874	False	False
+TsM_000165600	pathogen_TSM_contig_00008	pilot	+	261778	269744	4212	20	fn3;igsf	hc_v0	1	L000193	igsf	True	True	True	0.9874	False	False
+TsM_000165600	pathogen_TSM_contig_00008	pilot	+	261778	269744	4212	20	fn3;igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000165600	pathogen_TSM_contig_00008	pilot	+	261778	269744	4212	20	fn3;igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000174200	pathogen_TSM_contig_00392	rest	+	29636	44558	3141	12	igsf	all	1	L001461	igsf	True	True	True	0.9984	False	True
+TsM_000174200	pathogen_TSM_contig_00392	rest	+	29636	44558	3141	12	igsf	clean	1	L001461	igsf	True	True	True	0.9984	False	True
+TsM_000174200	pathogen_TSM_contig_00392	rest	+	29636	44558	3141	12	igsf	hc_v0	1	L001461	igsf	True	True	True	0.9984	False	True
+TsM_000174200	pathogen_TSM_contig_00392	rest	+	29636	44558	3141	12	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000174200	pathogen_TSM_contig_00392	rest	+	29636	44558	3141	12	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000185800	pathogen_TSM_contig_00327	rest	+	59804	64390	1824	9	cadherin	all	1	L002490	cadherin	True	True	True	0.9797	False	True
+TsM_000185800	pathogen_TSM_contig_00327	rest	+	59804	64390	1824	9	cadherin	clean	1	L002490	cadherin	True	True	True	0.9797	False	True
+TsM_000185800	pathogen_TSM_contig_00327	rest	+	59804	64390	1824	9	cadherin	hc_v0	1	L002490	cadherin	True	True	True	0.9797	False	True
+TsM_000185800	pathogen_TSM_contig_00327	rest	+	59804	64390	1824	9	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000185800	pathogen_TSM_contig_00327	rest	+	59804	64390	1824	9	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000195700	pathogen_TSM_contig_01105	rest	+	5013	6229	603	4	taeniid_onco_antigen	all	1	L003231	fn3	True	False	False	0.5124	False	False
+TsM_000195700	pathogen_TSM_contig_01105	rest	+	5013	6229	603	4	taeniid_onco_antigen	clean	1	L003231	fn3	True	False	False	0.5124	False	False
+TsM_000195700	pathogen_TSM_contig_01105	rest	+	5013	6229	603	4	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000195700	pathogen_TSM_contig_01105	rest	+	5013	6229	603	4	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000195700	pathogen_TSM_contig_01105	rest	+	5013	6229	603	4	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000203100	pathogen_TSM_contig_00794	rest	+	21807	23111	468	3	fn3;taeniid_onco_antigen	all	1	L002834	taeniid_onco_antigen	True	True	True	0.9338	False	False
+TsM_000203100	pathogen_TSM_contig_00794	rest	+	21807	23111	468	3	fn3;taeniid_onco_antigen	clean	1	L002834	taeniid_onco_antigen	True	True	True	0.9338	False	False
+TsM_000203100	pathogen_TSM_contig_00794	rest	+	21807	23111	468	3	fn3;taeniid_onco_antigen	hc_v0	1	L002834	taeniid_onco_antigen	True	True	True	0.9338	False	False
+TsM_000203100	pathogen_TSM_contig_00794	rest	+	21807	23111	468	3	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000203100	pathogen_TSM_contig_00794	rest	+	21807	23111	468	3	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000203200	pathogen_TSM_contig_00794	rest	-	15174	17351	735	4	taeniid_onco_antigen	all	2	L002832,L002833	taeniid_onco_antigen,taeniid_onco_antigen	True	True	True	0.9959	True	False
+TsM_000203200	pathogen_TSM_contig_00794	rest	-	15174	17351	735	4	taeniid_onco_antigen	clean	2	L002832,L002833	taeniid_onco_antigen,taeniid_onco_antigen	True	True	True	0.9959	True	False
+TsM_000203200	pathogen_TSM_contig_00794	rest	-	15174	17351	735	4	taeniid_onco_antigen	hc_v0	2	L002832,L002833	taeniid_onco_antigen,taeniid_onco_antigen	True	True	True	0.9959	True	False
+TsM_000203200	pathogen_TSM_contig_00794	rest	-	15174	17351	735	4	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000203200	pathogen_TSM_contig_00794	rest	-	15174	17351	735	4	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000233200	pathogen_TSM_contig_00071	rest	+	1602	14430	3222	11	igsf	all	1	L002169	igsf	True	True	True	0.9981	False	True
+TsM_000233200	pathogen_TSM_contig_00071	rest	+	1602	14430	3222	11	igsf	clean	1	L002169	igsf	True	True	True	0.9981	False	True
+TsM_000233200	pathogen_TSM_contig_00071	rest	+	1602	14430	3222	11	igsf	hc_v0	1	L002169	igsf	True	True	True	0.9981	False	True
+TsM_000233200	pathogen_TSM_contig_00071	rest	+	1602	14430	3222	11	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000233200	pathogen_TSM_contig_00071	rest	+	1602	14430	3222	11	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000250000	pathogen_TSM_contig_00050	rest	-	60840	75886	1353	6	igsf	all	1	L004252	igsf	True	True	True	0.9956	False	False
+TsM_000250000	pathogen_TSM_contig_00050	rest	-	60840	75886	1353	6	igsf	clean	1	L004252	igsf	True	True	True	0.9956	False	False
+TsM_000250000	pathogen_TSM_contig_00050	rest	-	60840	75886	1353	6	igsf	hc_v0	1	L004252	igsf	True	True	True	0.9956	False	False
+TsM_000250000	pathogen_TSM_contig_00050	rest	-	60840	75886	1353	6	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000250000	pathogen_TSM_contig_00050	rest	-	60840	75886	1353	6	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000255200	pathogen_TSM_contig_00437	rest	+	37640	58691	3309	6	cadherin;protocadherin	all	1	L001158	protocadherin	True	True	True	0.9991	False	True
+TsM_000255200	pathogen_TSM_contig_00437	rest	+	37640	58691	3309	6	cadherin;protocadherin	clean	1	L001158	protocadherin	True	True	True	0.9991	False	True
+TsM_000255200	pathogen_TSM_contig_00437	rest	+	37640	58691	3309	6	cadherin;protocadherin	hc_v0	1	L001158	protocadherin	True	True	True	0.9991	False	True
+TsM_000255200	pathogen_TSM_contig_00437	rest	+	37640	58691	3309	6	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000255200	pathogen_TSM_contig_00437	rest	+	37640	58691	3309	6	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000261500	pathogen_TSM_contig_00260	rest	-	27375	32802	3831	11	collagen	all	1	L001888	collagen	True	True	True	0.9992	False	True
+TsM_000261500	pathogen_TSM_contig_00260	rest	-	27375	32802	3831	11	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000261500	pathogen_TSM_contig_00260	rest	-	27375	32802	3831	11	collagen	hc_v0	1	L001888	collagen	True	True	True	0.9992	False	True
+TsM_000261500	pathogen_TSM_contig_00260	rest	-	27375	32802	3831	11	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000261500	pathogen_TSM_contig_00260	rest	-	27375	32802	3831	11	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000268500	pathogen_TSM_contig_00291	rest	+	33615	46294	3354	15	lectin_ctype	all	1	L003308	lectin_ctype	True	True	True	0.9958	False	True
+TsM_000268500	pathogen_TSM_contig_00291	rest	+	33615	46294	3354	15	lectin_ctype	clean	1	L003308	lectin_ctype	True	True	True	0.9958	False	True
+TsM_000268500	pathogen_TSM_contig_00291	rest	+	33615	46294	3354	15	lectin_ctype	hc_v0	1	L003308	lectin_ctype	True	True	True	0.9958	False	True
+TsM_000268500	pathogen_TSM_contig_00291	rest	+	33615	46294	3354	15	lectin_ctype	hc_v1	0			False	False	False	0.0	False	False
+TsM_000268500	pathogen_TSM_contig_00291	rest	+	33615	46294	3354	15	lectin_ctype	hc_v2	0			False	False	False	0.0	False	False
+TsM_000276300	pathogen_TSM_scaffold_00257	rest	+	39820	49029	3408	4	cadherin;protocadherin	all	1	L001876	protocadherin	True	True	True	0.9833	False	True
+TsM_000276300	pathogen_TSM_scaffold_00257	rest	+	39820	49029	3408	4	cadherin;protocadherin	clean	1	L001876	protocadherin	True	True	True	0.9833	False	True
+TsM_000276300	pathogen_TSM_scaffold_00257	rest	+	39820	49029	3408	4	cadherin;protocadherin	hc_v0	1	L001876	protocadherin	True	True	True	0.9833	False	True
+TsM_000276300	pathogen_TSM_scaffold_00257	rest	+	39820	49029	3408	4	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000276300	pathogen_TSM_scaffold_00257	rest	+	39820	49029	3408	4	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000280300	pathogen_TSM_contig_00093	rest	-	46788	63244	4026	7	cadherin	all	1	L002247	cadherin	True	True	True	0.9993	False	False
+TsM_000280300	pathogen_TSM_contig_00093	rest	-	46788	63244	4026	7	cadherin	clean	1	L002247	cadherin	True	True	True	0.9993	False	False
+TsM_000280300	pathogen_TSM_contig_00093	rest	-	46788	63244	4026	7	cadherin	hc_v0	1	L002247	cadherin	True	True	True	0.9993	False	False
+TsM_000280300	pathogen_TSM_contig_00093	rest	-	46788	63244	4026	7	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000280300	pathogen_TSM_contig_00093	rest	-	46788	63244	4026	7	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000283700	pathogen_TSM_scaffold_00532	rest	+	29271	41116	3399	7	cadherin	all	1	L002568	protocadherin	True	False	True	0.9991	False	True
+TsM_000283700	pathogen_TSM_scaffold_00532	rest	+	29271	41116	3399	7	cadherin	clean	1	L002568	protocadherin	True	False	True	0.9991	False	True
+TsM_000283700	pathogen_TSM_scaffold_00532	rest	+	29271	41116	3399	7	cadherin	hc_v0	1	L002568	protocadherin	True	False	True	0.9991	False	True
+TsM_000283700	pathogen_TSM_scaffold_00532	rest	+	29271	41116	3399	7	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000283700	pathogen_TSM_scaffold_00532	rest	+	29271	41116	3399	7	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000308000	pathogen_TSM_contig_02230	rest	+	3414	4212	177	2	taeniid_onco_antigen	all	0			False	False	False	0.0	False	False
+TsM_000308000	pathogen_TSM_contig_02230	rest	+	3414	4212	177	2	taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_000308000	pathogen_TSM_contig_02230	rest	+	3414	4212	177	2	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000308000	pathogen_TSM_contig_02230	rest	+	3414	4212	177	2	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000308000	pathogen_TSM_contig_02230	rest	+	3414	4212	177	2	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000334200	pathogen_TSM_contig_01878	rest	+	6430	7664	417	3	taeniid_onco_antigen	all	0			False	False	False	0.0	False	False
+TsM_000334200	pathogen_TSM_contig_01878	rest	+	6430	7664	417	3	taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_000334200	pathogen_TSM_contig_01878	rest	+	6430	7664	417	3	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000334200	pathogen_TSM_contig_01878	rest	+	6430	7664	417	3	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000334200	pathogen_TSM_contig_01878	rest	+	6430	7664	417	3	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000354200	pathogen_TSM_contig_00027	rest	+	231645	238212	993	8	igsf	all	1	L000301	igsf	True	True	True	0.995	False	True
+TsM_000354200	pathogen_TSM_contig_00027	rest	+	231645	238212	993	8	igsf	clean	1	L000301	igsf	True	True	True	0.995	False	True
+TsM_000354200	pathogen_TSM_contig_00027	rest	+	231645	238212	993	8	igsf	hc_v0	1	L000301	igsf	True	True	True	0.995	False	True
+TsM_000354200	pathogen_TSM_contig_00027	rest	+	231645	238212	993	8	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000354200	pathogen_TSM_contig_00027	rest	+	231645	238212	993	8	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000358200	pathogen_TSM_contig_00362	rest	-	40736	56008	6960	16	adhesion_gpcr	all	1	L000994	adhesion_gpcr	True	True	True	0.9967	False	False
+TsM_000358200	pathogen_TSM_contig_00362	rest	-	40736	56008	6960	16	adhesion_gpcr	clean	1	L000994	adhesion_gpcr	True	True	True	0.9967	False	False
+TsM_000358200	pathogen_TSM_contig_00362	rest	-	40736	56008	6960	16	adhesion_gpcr	hc_v0	1	L000994	adhesion_gpcr	True	True	True	0.9967	False	False
+TsM_000358200	pathogen_TSM_contig_00362	rest	-	40736	56008	6960	16	adhesion_gpcr	hc_v1	0			False	False	False	0.0	False	False
+TsM_000358200	pathogen_TSM_contig_00362	rest	-	40736	56008	6960	16	adhesion_gpcr	hc_v2	0			False	False	False	0.0	False	False
+TsM_000376800	pathogen_TSM_contig_00542	rest	+	51449	53798	987	6	igsf	all	1	L003628	igsf	True	True	True	0.8014	False	False
+TsM_000376800	pathogen_TSM_contig_00542	rest	+	51449	53798	987	6	igsf	clean	1	L003628	igsf	True	True	True	0.8014	False	False
+TsM_000376800	pathogen_TSM_contig_00542	rest	+	51449	53798	987	6	igsf	hc_v0	1	L003628	igsf	True	True	True	0.8014	False	False
+TsM_000376800	pathogen_TSM_contig_00542	rest	+	51449	53798	987	6	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000376800	pathogen_TSM_contig_00542	rest	+	51449	53798	987	6	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000377700	pathogen_TSM_contig_00549	rest	+	6284	11845	1299	7	igsf	all	1	L004367	igsf	True	True	True	0.9954	False	False
+TsM_000377700	pathogen_TSM_contig_00549	rest	+	6284	11845	1299	7	igsf	clean	1	L004367	igsf	True	True	True	0.9954	False	False
+TsM_000377700	pathogen_TSM_contig_00549	rest	+	6284	11845	1299	7	igsf	hc_v0	1	L004367	igsf	True	True	True	0.9954	False	False
+TsM_000377700	pathogen_TSM_contig_00549	rest	+	6284	11845	1299	7	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000377700	pathogen_TSM_contig_00549	rest	+	6284	11845	1299	7	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000382600	pathogen_TSM_contig_00677	rest	-	78	19566	5355	25	fn3;igsf	all	1	L003351	igsf	True	True	True	0.9871	False	True
+TsM_000382600	pathogen_TSM_contig_00677	rest	-	78	19566	5355	25	fn3;igsf	clean	1	L003351	igsf	True	True	True	0.9871	False	True
+TsM_000382600	pathogen_TSM_contig_00677	rest	-	78	19566	5355	25	fn3;igsf	hc_v0	1	L003351	igsf	True	True	True	0.9871	False	True
+TsM_000382600	pathogen_TSM_contig_00677	rest	-	78	19566	5355	25	fn3;igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000382600	pathogen_TSM_contig_00677	rest	-	78	19566	5355	25	fn3;igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000382700	pathogen_TSM_contig_00310	rest	-	33455	44351	4248	6	integrin	all	1	L002448	integrin	True	True	True	0.9993	False	False
+TsM_000382700	pathogen_TSM_contig_00310	rest	-	33455	44351	4248	6	integrin	clean	1	L002448	integrin	True	True	True	0.9993	False	False
+TsM_000382700	pathogen_TSM_contig_00310	rest	-	33455	44351	4248	6	integrin	hc_v0	1	L002448	integrin	True	True	True	0.9993	False	False
+TsM_000382700	pathogen_TSM_contig_00310	rest	-	33455	44351	4248	6	integrin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000382700	pathogen_TSM_contig_00310	rest	-	33455	44351	4248	6	integrin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000383800	pathogen_TSM_contig_00365	rest	+	48244	49165	388	2	fn3;taeniid_onco_antigen	all	1	L000540	fn3	True	True	True	0.8196	False	False
+TsM_000383800	pathogen_TSM_contig_00365	rest	+	48244	49165	388	2	fn3;taeniid_onco_antigen	clean	1	L000540	fn3	True	True	True	0.8196	False	False
+TsM_000383800	pathogen_TSM_contig_00365	rest	+	48244	49165	388	2	fn3;taeniid_onco_antigen	hc_v0	1	L000540	fn3	True	True	True	0.8196	False	False
+TsM_000383800	pathogen_TSM_contig_00365	rest	+	48244	49165	388	2	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000383800	pathogen_TSM_contig_00365	rest	+	48244	49165	388	2	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000389200	pathogen_TSM_contig_00294	rest	+	34980	50043	4152	12	integrin	all	1	L000398	integrin	True	True	True	0.9865	False	False
+TsM_000389200	pathogen_TSM_contig_00294	rest	+	34980	50043	4152	12	integrin	clean	1	L000398	integrin	True	True	True	0.9865	False	False
+TsM_000389200	pathogen_TSM_contig_00294	rest	+	34980	50043	4152	12	integrin	hc_v0	1	L000398	integrin	True	True	True	0.9865	False	False
+TsM_000389200	pathogen_TSM_contig_00294	rest	+	34980	50043	4152	12	integrin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000389200	pathogen_TSM_contig_00294	rest	+	34980	50043	4152	12	integrin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000390400	pathogen_TSM_contig_01408	pilot	+	1843	3132	456	4	fn3;taeniid_onco_antigen	all	1	L003545	taeniid_onco_antigen	True	True	True	0.7851	False	False
+TsM_000390400	pathogen_TSM_contig_01408	pilot	+	1843	3132	456	4	fn3;taeniid_onco_antigen	clean	1	L003545	taeniid_onco_antigen	True	True	True	0.7851	False	False
+TsM_000390400	pathogen_TSM_contig_01408	pilot	+	1843	3132	456	4	fn3;taeniid_onco_antigen	hc_v0	1	L003545	taeniid_onco_antigen	True	True	True	0.7851	False	False
+TsM_000390400	pathogen_TSM_contig_01408	pilot	+	1843	3132	456	4	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000390400	pathogen_TSM_contig_01408	pilot	+	1843	3132	456	4	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000398500	pathogen_TSM_contig_01117	rest	-	2423	13103	3750	23	fn3	all	1	L001048	fn3	True	True	True	0.9789	False	False
+TsM_000398500	pathogen_TSM_contig_01117	rest	-	2423	13103	3750	23	fn3	clean	1	L001048	fn3	True	True	True	0.9789	False	False
+TsM_000398500	pathogen_TSM_contig_01117	rest	-	2423	13103	3750	23	fn3	hc_v0	1	L001048	fn3	True	True	True	0.9789	False	False
+TsM_000398500	pathogen_TSM_contig_01117	rest	-	2423	13103	3750	23	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000398500	pathogen_TSM_contig_01117	rest	-	2423	13103	3750	23	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000406700	pathogen_TSM_contig_01016	rest	-	9224	11149	450	3	fn3;taeniid_onco_antigen	all	1	L005550	fn3	True	True	True	0.6578	False	False
+TsM_000406700	pathogen_TSM_contig_01016	rest	-	9224	11149	450	3	fn3;taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_000406700	pathogen_TSM_contig_01016	rest	-	9224	11149	450	3	fn3;taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000406700	pathogen_TSM_contig_01016	rest	-	9224	11149	450	3	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000406700	pathogen_TSM_contig_01016	rest	-	9224	11149	450	3	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000415200	pathogen_TSM_contig_00300	rest	-	31761	40484	4236	4	cadherin	all	1	L000429	cadherin	True	True	True	0.9991	False	False
+TsM_000415200	pathogen_TSM_contig_00300	rest	-	31761	40484	4236	4	cadherin	clean	1	L000429	cadherin	True	True	True	0.9991	False	False
+TsM_000415200	pathogen_TSM_contig_00300	rest	-	31761	40484	4236	4	cadherin	hc_v0	1	L000429	cadherin	True	True	True	0.9991	False	False
+TsM_000415200	pathogen_TSM_contig_00300	rest	-	31761	40484	4236	4	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000415200	pathogen_TSM_contig_00300	rest	-	31761	40484	4236	4	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000422100	pathogen_TSM_contig_00202	rest	+	94357	96816	1029	5	claudin	all	1	L001430	claudin	True	True	True	0.9971	False	False
+TsM_000422100	pathogen_TSM_contig_00202	rest	+	94357	96816	1029	5	claudin	clean	1	L001430	claudin	True	True	True	0.9971	False	False
+TsM_000422100	pathogen_TSM_contig_00202	rest	+	94357	96816	1029	5	claudin	hc_v0	1	L001430	claudin	True	True	True	0.9971	False	False
+TsM_000422100	pathogen_TSM_contig_00202	rest	+	94357	96816	1029	5	claudin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000422100	pathogen_TSM_contig_00202	rest	+	94357	96816	1029	5	claudin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000429900	pathogen_TSM_contig_01034	rest	-	4212	4975	612	3	vinculin_talin	all	1	L003193	catenin	True	False	False	0.9951	False	True
+TsM_000429900	pathogen_TSM_contig_01034	rest	-	4212	4975	612	3	vinculin_talin	clean	1	L003193	catenin	True	False	False	0.9951	False	True
+TsM_000429900	pathogen_TSM_contig_01034	rest	-	4212	4975	612	3	vinculin_talin	hc_v0	1	L003193	catenin	True	False	False	0.9951	False	True
+TsM_000429900	pathogen_TSM_contig_01034	rest	-	4212	4975	612	3	vinculin_talin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000429900	pathogen_TSM_contig_01034	rest	-	4212	4975	612	3	vinculin_talin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000430000	pathogen_TSM_contig_01034	rest	-	5849	11730	2244	12	vinculin_talin	all	1	L003193	catenin	True	False	False	0.9947	False	True
+TsM_000430000	pathogen_TSM_contig_01034	rest	-	5849	11730	2244	12	vinculin_talin	clean	1	L003193	catenin	True	False	False	0.9947	False	True
+TsM_000430000	pathogen_TSM_contig_01034	rest	-	5849	11730	2244	12	vinculin_talin	hc_v0	1	L003193	catenin	True	False	False	0.9947	False	True
+TsM_000430000	pathogen_TSM_contig_01034	rest	-	5849	11730	2244	12	vinculin_talin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000430000	pathogen_TSM_contig_01034	rest	-	5849	11730	2244	12	vinculin_talin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000439500	pathogen_TSM_contig_00081	rest	+	102093	116541	3660	14	igsf	all	1	L004260	igsf	True	True	True	0.9855	False	True
+TsM_000439500	pathogen_TSM_contig_00081	rest	+	102093	116541	3660	14	igsf	clean	1	L004260	igsf	True	True	True	0.9855	False	True
+TsM_000439500	pathogen_TSM_contig_00081	rest	+	102093	116541	3660	14	igsf	hc_v0	1	L004260	igsf	True	True	True	0.9855	False	True
+TsM_000439500	pathogen_TSM_contig_00081	rest	+	102093	116541	3660	14	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000439500	pathogen_TSM_contig_00081	rest	+	102093	116541	3660	14	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000441700	pathogen_TSM_contig_00697	rest	+	28498	41560	3462	8	cadherin	all	1	L000671	cadherin	True	True	True	0.9991	False	False
+TsM_000441700	pathogen_TSM_contig_00697	rest	+	28498	41560	3462	8	cadherin	clean	1	L000671	cadherin	True	True	True	0.9991	False	False
+TsM_000441700	pathogen_TSM_contig_00697	rest	+	28498	41560	3462	8	cadherin	hc_v0	1	L000671	cadherin	True	True	True	0.9991	False	False
+TsM_000441700	pathogen_TSM_contig_00697	rest	+	28498	41560	3462	8	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000441700	pathogen_TSM_contig_00697	rest	+	28498	41560	3462	8	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000446500	pathogen_TSM_contig_00426	rest	+	13766	31916	4086	7	cadherin	all	1	L000642	cadherin	True	True	True	0.9821	False	False
+TsM_000446500	pathogen_TSM_contig_00426	rest	+	13766	31916	4086	7	cadherin	clean	1	L000642	cadherin	True	True	True	0.9821	False	False
+TsM_000446500	pathogen_TSM_contig_00426	rest	+	13766	31916	4086	7	cadherin	hc_v0	1	L000642	cadherin	True	True	True	0.9821	False	False
+TsM_000446500	pathogen_TSM_contig_00426	rest	+	13766	31916	4086	7	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000446500	pathogen_TSM_contig_00426	rest	+	13766	31916	4086	7	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000452100	pathogen_TSM_contig_00424	rest	-	40823	45912	1908	10	igsf;ldla	all	1	L000634	ldla	True	True	True	0.9984	False	True
+TsM_000452100	pathogen_TSM_contig_00424	rest	-	40823	45912	1908	10	igsf;ldla	clean	1	L000634	ldla	True	True	True	0.9984	False	True
+TsM_000452100	pathogen_TSM_contig_00424	rest	-	40823	45912	1908	10	igsf;ldla	hc_v0	1	L000634	ldla	True	True	True	0.9984	False	True
+TsM_000452100	pathogen_TSM_contig_00424	rest	-	40823	45912	1908	10	igsf;ldla	hc_v1	0			False	False	False	0.0	False	False
+TsM_000452100	pathogen_TSM_contig_00424	rest	-	40823	45912	1908	10	igsf;ldla	hc_v2	0			False	False	False	0.0	False	False
+TsM_000464700	pathogen_TSM_contig_00068	rest	+	133757	144805	2262	14	fn3	all	1	L004761	fn3	True	True	True	0.9527	False	False
+TsM_000464700	pathogen_TSM_contig_00068	rest	+	133757	144805	2262	14	fn3	clean	1	L004761	fn3	True	True	True	0.9527	False	False
+TsM_000464700	pathogen_TSM_contig_00068	rest	+	133757	144805	2262	14	fn3	hc_v0	1	L004761	fn3	True	True	True	0.9527	False	False
+TsM_000464700	pathogen_TSM_contig_00068	rest	+	133757	144805	2262	14	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000464700	pathogen_TSM_contig_00068	rest	+	133757	144805	2262	14	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000470800	pathogen_TSM_contig_00036	rest	+	189265	198919	2565	9	integrin	all	1	L003893	integrin	True	True	True	0.9988	False	True
+TsM_000470800	pathogen_TSM_contig_00036	rest	+	189265	198919	2565	9	integrin	clean	1	L003893	integrin	True	True	True	0.9988	False	True
+TsM_000470800	pathogen_TSM_contig_00036	rest	+	189265	198919	2565	9	integrin	hc_v0	1	L003893	integrin	True	True	True	0.9988	False	True
+TsM_000470800	pathogen_TSM_contig_00036	rest	+	189265	198919	2565	9	integrin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000470800	pathogen_TSM_contig_00036	rest	+	189265	198919	2565	9	integrin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000478100	pathogen_TSM_contig_00857	rest	+	33492	35219	1728	1	cadherin	all	1	L003515	cadherin	True	True	True	0.9983	False	False
+TsM_000478100	pathogen_TSM_contig_00857	rest	+	33492	35219	1728	1	cadherin	clean	1	L003515	cadherin	True	True	True	0.9983	False	False
+TsM_000478100	pathogen_TSM_contig_00857	rest	+	33492	35219	1728	1	cadherin	hc_v0	1	L003515	cadherin	True	True	True	0.9983	False	False
+TsM_000478100	pathogen_TSM_contig_00857	rest	+	33492	35219	1728	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000478100	pathogen_TSM_contig_00857	rest	+	33492	35219	1728	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000489300	pathogen_TSM_contig_00002	pilot	+	135490	150013	2709	11	fn3	all	1	L000045	igsf	True	False	True	0.9985	False	True
+TsM_000489300	pathogen_TSM_contig_00002	pilot	+	135490	150013	2709	11	fn3	clean	1	L000045	igsf	True	False	True	0.9985	False	True
+TsM_000489300	pathogen_TSM_contig_00002	pilot	+	135490	150013	2709	11	fn3	hc_v0	1	L000045	igsf	True	False	True	0.9985	False	True
+TsM_000489300	pathogen_TSM_contig_00002	pilot	+	135490	150013	2709	11	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000489300	pathogen_TSM_contig_00002	pilot	+	135490	150013	2709	11	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000490100	pathogen_TSM_contig_00002	pilot	+	488938	500976	2367	16	integrin	all	1	L000061	integrin	True	True	True	0.9987	False	True
+TsM_000490100	pathogen_TSM_contig_00002	pilot	+	488938	500976	2367	16	integrin	clean	1	L000061	integrin	True	True	True	0.9987	False	True
+TsM_000490100	pathogen_TSM_contig_00002	pilot	+	488938	500976	2367	16	integrin	hc_v0	1	L000061	integrin	True	True	True	0.9987	False	True
+TsM_000490100	pathogen_TSM_contig_00002	pilot	+	488938	500976	2367	16	integrin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000490100	pathogen_TSM_contig_00002	pilot	+	488938	500976	2367	16	integrin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000495600	pathogen_TSM_contig_01319	rest	-	12676	15132	1500	5	fn3	all	1	L003819	fn3	True	True	True	0.998	False	False
+TsM_000495600	pathogen_TSM_contig_01319	rest	-	12676	15132	1500	5	fn3	clean	1	L003819	fn3	True	True	True	0.998	False	False
+TsM_000495600	pathogen_TSM_contig_01319	rest	-	12676	15132	1500	5	fn3	hc_v0	1	L003819	fn3	True	True	True	0.998	False	False
+TsM_000495600	pathogen_TSM_contig_01319	rest	-	12676	15132	1500	5	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000495600	pathogen_TSM_contig_01319	rest	-	12676	15132	1500	5	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000498400	pathogen_TSM_contig_00117	rest	-	18372	24984	1191	4	cadherin	all	1	L004049	protocadherin	True	False	True	0.9723	False	True
+TsM_000498400	pathogen_TSM_contig_00117	rest	-	18372	24984	1191	4	cadherin	clean	1	L004049	protocadherin	True	False	True	0.9723	False	True
+TsM_000498400	pathogen_TSM_contig_00117	rest	-	18372	24984	1191	4	cadherin	hc_v0	1	L004049	protocadherin	True	False	True	0.9723	False	True
+TsM_000498400	pathogen_TSM_contig_00117	rest	-	18372	24984	1191	4	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000498400	pathogen_TSM_contig_00117	rest	-	18372	24984	1191	4	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000501100	pathogen_TSM_contig_00392	rest	-	74720	75127	234	2	taeniid_onco_antigen	all	1	L001465	taeniid_onco_antigen	True	True	True	0.5812	False	False
+TsM_000501100	pathogen_TSM_contig_00392	rest	-	74720	75127	234	2	taeniid_onco_antigen	clean	1	L001465	taeniid_onco_antigen	True	True	True	0.5812	False	False
+TsM_000501100	pathogen_TSM_contig_00392	rest	-	74720	75127	234	2	taeniid_onco_antigen	hc_v0	1	L001465	taeniid_onco_antigen	True	True	True	0.5812	False	False
+TsM_000501100	pathogen_TSM_contig_00392	rest	-	74720	75127	234	2	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000501100	pathogen_TSM_contig_00392	rest	-	74720	75127	234	2	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000507600	pathogen_TSM_contig_00020	rest	+	62045	77782	2295	10	cadherin	all	1	L005528	protocadherin	True	False	True	0.9926	False	True
+TsM_000507600	pathogen_TSM_contig_00020	rest	+	62045	77782	2295	10	cadherin	clean	1	L005528	protocadherin	True	False	True	0.9926	False	True
+TsM_000507600	pathogen_TSM_contig_00020	rest	+	62045	77782	2295	10	cadherin	hc_v0	1	L005528	protocadherin	True	False	True	0.9926	False	True
+TsM_000507600	pathogen_TSM_contig_00020	rest	+	62045	77782	2295	10	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000507600	pathogen_TSM_contig_00020	rest	+	62045	77782	2295	10	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000554300	pathogen_TSM_contig_00685	rest	+	36776	44559	3927	15	collagen	all	1	L001918	collagen	True	True	True	0.9992	False	False
+TsM_000554300	pathogen_TSM_contig_00685	rest	+	36776	44559	3927	15	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000554300	pathogen_TSM_contig_00685	rest	+	36776	44559	3927	15	collagen	hc_v0	1	L001918	collagen	True	True	True	0.9992	False	False
+TsM_000554300	pathogen_TSM_contig_00685	rest	+	36776	44559	3927	15	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000554300	pathogen_TSM_contig_00685	rest	+	36776	44559	3927	15	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000554400	pathogen_TSM_contig_00685	rest	-	30284	35846	4074	11	collagen	all	1	L001912	collagen	True	True	True	0.9975	False	False
+TsM_000554400	pathogen_TSM_contig_00685	rest	-	30284	35846	4074	11	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000554400	pathogen_TSM_contig_00685	rest	-	30284	35846	4074	11	collagen	hc_v0	1	L001912	collagen	True	True	True	0.9975	False	False
+TsM_000554400	pathogen_TSM_contig_00685	rest	-	30284	35846	4074	11	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000554400	pathogen_TSM_contig_00685	rest	-	30284	35846	4074	11	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000562700	pathogen_TSM_contig_02317	rest	+	2883	7203	1368	4	igsf;tsp1	all	1	L001966	tsp1	True	True	True	0.7705	False	False
+TsM_000562700	pathogen_TSM_contig_02317	rest	+	2883	7203	1368	4	igsf;tsp1	clean	1	L001966	tsp1	True	True	True	0.7705	False	False
+TsM_000562700	pathogen_TSM_contig_02317	rest	+	2883	7203	1368	4	igsf;tsp1	hc_v0	0			False	False	False	0.0	False	False
+TsM_000562700	pathogen_TSM_contig_02317	rest	+	2883	7203	1368	4	igsf;tsp1	hc_v1	0			False	False	False	0.0	False	False
+TsM_000562700	pathogen_TSM_contig_02317	rest	+	2883	7203	1368	4	igsf;tsp1	hc_v2	0			False	False	False	0.0	False	False
+TsM_000580400	pathogen_TSM_contig_00069	rest	-	57230	59389	2160	1	cadherin;protocadherin	all	1	L004778	protocadherin	True	True	True	0.9986	False	True
+TsM_000580400	pathogen_TSM_contig_00069	rest	-	57230	59389	2160	1	cadherin;protocadherin	clean	1	L004778	protocadherin	True	True	True	0.9986	False	True
+TsM_000580400	pathogen_TSM_contig_00069	rest	-	57230	59389	2160	1	cadherin;protocadherin	hc_v0	1	L004778	protocadherin	True	True	True	0.9986	False	True
+TsM_000580400	pathogen_TSM_contig_00069	rest	-	57230	59389	2160	1	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000580400	pathogen_TSM_contig_00069	rest	-	57230	59389	2160	1	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000580500	pathogen_TSM_contig_00069	rest	-	47595	53266	1779	4	cadherin	all	1	L004778	protocadherin	True	False	True	0.982	False	True
+TsM_000580500	pathogen_TSM_contig_00069	rest	-	47595	53266	1779	4	cadherin	clean	1	L004778	protocadherin	True	False	True	0.982	False	True
+TsM_000580500	pathogen_TSM_contig_00069	rest	-	47595	53266	1779	4	cadherin	hc_v0	1	L004778	protocadherin	True	False	True	0.982	False	True
+TsM_000580500	pathogen_TSM_contig_00069	rest	-	47595	53266	1779	4	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000580500	pathogen_TSM_contig_00069	rest	-	47595	53266	1779	4	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000580900	pathogen_TSM_contig_00668	rest	-	23969	38967	5982	27	lectin_ctype	all	1	L001310	lectin_ctype	True	True	True	0.9992	False	False
+TsM_000580900	pathogen_TSM_contig_00668	rest	-	23969	38967	5982	27	lectin_ctype	clean	1	L001310	lectin_ctype	True	True	True	0.9992	False	False
+TsM_000580900	pathogen_TSM_contig_00668	rest	-	23969	38967	5982	27	lectin_ctype	hc_v0	1	L001310	lectin_ctype	True	True	True	0.9992	False	False
+TsM_000580900	pathogen_TSM_contig_00668	rest	-	23969	38967	5982	27	lectin_ctype	hc_v1	0			False	False	False	0.0	False	False
+TsM_000580900	pathogen_TSM_contig_00668	rest	-	23969	38967	5982	27	lectin_ctype	hc_v2	0			False	False	False	0.0	False	False
+TsM_000596200	pathogen_TSM_contig_00145	rest	+	43439	55533	4089	7	galectin	all	1	L001758	galectin	True	True	True	0.9702	False	False
+TsM_000596200	pathogen_TSM_contig_00145	rest	+	43439	55533	4089	7	galectin	clean	1	L001758	galectin	True	True	True	0.9702	False	False
+TsM_000596200	pathogen_TSM_contig_00145	rest	+	43439	55533	4089	7	galectin	hc_v0	1	L001758	galectin	True	True	True	0.9702	False	False
+TsM_000596200	pathogen_TSM_contig_00145	rest	+	43439	55533	4089	7	galectin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000596200	pathogen_TSM_contig_00145	rest	+	43439	55533	4089	7	galectin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000618400	pathogen_TSM_scaffold_00486	rest	-	52237	54105	1869	1	igsf;tsp1	all	1	L005239	tsp1	True	True	True	0.9984	False	False
+TsM_000618400	pathogen_TSM_scaffold_00486	rest	-	52237	54105	1869	1	igsf;tsp1	clean	1	L005239	tsp1	True	True	True	0.9984	False	False
+TsM_000618400	pathogen_TSM_scaffold_00486	rest	-	52237	54105	1869	1	igsf;tsp1	hc_v0	1	L005239	tsp1	True	True	True	0.9984	False	False
+TsM_000618400	pathogen_TSM_scaffold_00486	rest	-	52237	54105	1869	1	igsf;tsp1	hc_v1	0			False	False	False	0.0	False	False
+TsM_000618400	pathogen_TSM_scaffold_00486	rest	-	52237	54105	1869	1	igsf;tsp1	hc_v2	0			False	False	False	0.0	False	False
+TsM_000621200	pathogen_TSM_contig_02100	rest	+	4117	5500	468	3	taeniid_onco_antigen	all	0			False	False	False	0.0	False	False
+TsM_000621200	pathogen_TSM_contig_02100	rest	+	4117	5500	468	3	taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_000621200	pathogen_TSM_contig_02100	rest	+	4117	5500	468	3	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000621200	pathogen_TSM_contig_02100	rest	+	4117	5500	468	3	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000621200	pathogen_TSM_contig_02100	rest	+	4117	5500	468	3	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000622500	pathogen_TSM_contig_01153	rest	+	1116	7305	552	4	cadherin	all	1	L004622	cadherin	True	True	True	0.8569	False	True
+TsM_000622500	pathogen_TSM_contig_01153	rest	+	1116	7305	552	4	cadherin	clean	1	L004622	cadherin	True	True	True	0.8569	False	True
+TsM_000622500	pathogen_TSM_contig_01153	rest	+	1116	7305	552	4	cadherin	hc_v0	1	L004622	cadherin	True	True	True	0.8569	False	True
+TsM_000622500	pathogen_TSM_contig_01153	rest	+	1116	7305	552	4	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000622500	pathogen_TSM_contig_01153	rest	+	1116	7305	552	4	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000625100	pathogen_TSM_contig_00548	rest	+	14994	21962	2052	8	igsf	all	1	L004364	igsf	True	True	True	0.5478	False	False
+TsM_000625100	pathogen_TSM_contig_00548	rest	+	14994	21962	2052	8	igsf	clean	1	L004364	igsf	True	True	True	0.5478	False	False
+TsM_000625100	pathogen_TSM_contig_00548	rest	+	14994	21962	2052	8	igsf	hc_v0	1	L004364	igsf	True	True	True	0.5478	False	False
+TsM_000625100	pathogen_TSM_contig_00548	rest	+	14994	21962	2052	8	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000625100	pathogen_TSM_contig_00548	rest	+	14994	21962	2052	8	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000632700	pathogen_TSM_contig_00078	rest	-	47893	61635	4962	28	collagen	all	1	L003678	collagen	True	True	True	0.9946	False	False
+TsM_000632700	pathogen_TSM_contig_00078	rest	-	47893	61635	4962	28	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000632700	pathogen_TSM_contig_00078	rest	-	47893	61635	4962	28	collagen	hc_v0	1	L003678	collagen	True	True	True	0.9946	False	False
+TsM_000632700	pathogen_TSM_contig_00078	rest	-	47893	61635	4962	28	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000632700	pathogen_TSM_contig_00078	rest	-	47893	61635	4962	28	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000649300	pathogen_TSM_contig_00044	rest	+	201874	215406	4986	23	collagen	all	1	L004171	collagen	True	True	True	0.9832	False	False
+TsM_000649300	pathogen_TSM_contig_00044	rest	+	201874	215406	4986	23	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000649300	pathogen_TSM_contig_00044	rest	+	201874	215406	4986	23	collagen	hc_v0	1	L004171	collagen	True	True	True	0.9832	False	False
+TsM_000649300	pathogen_TSM_contig_00044	rest	+	201874	215406	4986	23	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000649300	pathogen_TSM_contig_00044	rest	+	201874	215406	4986	23	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000655300	pathogen_TSM_contig_01035	pilot	-	24807	26567	735	3	fn3;taeniid_onco_antigen	all	1	L003195	fn3	True	True	True	0.9959	False	False
+TsM_000655300	pathogen_TSM_contig_01035	pilot	-	24807	26567	735	3	fn3;taeniid_onco_antigen	clean	1	L003195	fn3	True	True	True	0.9959	False	False
+TsM_000655300	pathogen_TSM_contig_01035	pilot	-	24807	26567	735	3	fn3;taeniid_onco_antigen	hc_v0	1	L003195	fn3	True	True	True	0.9959	False	False
+TsM_000655300	pathogen_TSM_contig_01035	pilot	-	24807	26567	735	3	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000655300	pathogen_TSM_contig_01035	pilot	-	24807	26567	735	3	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000656300	pathogen_TSM_contig_00278	rest	-	67886	71686	3801	1	cadherin	all	1	L001991	cadherin	True	True	True	0.9992	False	False
+TsM_000656300	pathogen_TSM_contig_00278	rest	-	67886	71686	3801	1	cadherin	clean	1	L001991	cadherin	True	True	True	0.9992	False	False
+TsM_000656300	pathogen_TSM_contig_00278	rest	-	67886	71686	3801	1	cadherin	hc_v0	1	L001991	cadherin	True	True	True	0.9992	False	False
+TsM_000656300	pathogen_TSM_contig_00278	rest	-	67886	71686	3801	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000656300	pathogen_TSM_contig_00278	rest	-	67886	71686	3801	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000659000	pathogen_TSM_contig_00966	rest	-	8010	10518	951	4	lectin_ctype	all	1	L002392	lectin_ctype	True	True	True	0.9968	False	True
+TsM_000659000	pathogen_TSM_contig_00966	rest	-	8010	10518	951	4	lectin_ctype	clean	1	L002392	lectin_ctype	True	True	True	0.9968	False	True
+TsM_000659000	pathogen_TSM_contig_00966	rest	-	8010	10518	951	4	lectin_ctype	hc_v0	1	L002392	lectin_ctype	True	True	True	0.9968	False	True
+TsM_000659000	pathogen_TSM_contig_00966	rest	-	8010	10518	951	4	lectin_ctype	hc_v1	0			False	False	False	0.0	False	False
+TsM_000659000	pathogen_TSM_contig_00966	rest	-	8010	10518	951	4	lectin_ctype	hc_v2	0			False	False	False	0.0	False	False
+TsM_000659500	pathogen_TSM_contig_01271	rest	-	10771	13565	819	4	fn3	all	1	L002398	fn3	True	True	True	0.9951	False	True
+TsM_000659500	pathogen_TSM_contig_01271	rest	-	10771	13565	819	4	fn3	clean	1	L002398	fn3	True	True	True	0.9951	False	True
+TsM_000659500	pathogen_TSM_contig_01271	rest	-	10771	13565	819	4	fn3	hc_v0	1	L002398	fn3	True	True	True	0.9951	False	True
+TsM_000659500	pathogen_TSM_contig_01271	rest	-	10771	13565	819	4	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000659500	pathogen_TSM_contig_01271	rest	-	10771	13565	819	4	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000699800	pathogen_TSM_contig_00223	rest	+	102687	103510	717	2	cadherin	all	1	L005230	cadherin	True	True	True	0.9888	False	True
+TsM_000699800	pathogen_TSM_contig_00223	rest	+	102687	103510	717	2	cadherin	clean	1	L005230	cadherin	True	True	True	0.9888	False	True
+TsM_000699800	pathogen_TSM_contig_00223	rest	+	102687	103510	717	2	cadherin	hc_v0	1	L005230	cadherin	True	True	True	0.9888	False	True
+TsM_000699800	pathogen_TSM_contig_00223	rest	+	102687	103510	717	2	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000699800	pathogen_TSM_contig_00223	rest	+	102687	103510	717	2	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000700300	pathogen_TSM_contig_00054	rest	+	25796	30284	1299	3	galectin	all	1	L002972	galectin	True	True	True	0.9977	False	False
+TsM_000700300	pathogen_TSM_contig_00054	rest	+	25796	30284	1299	3	galectin	clean	1	L002972	galectin	True	True	True	0.9977	False	False
+TsM_000700300	pathogen_TSM_contig_00054	rest	+	25796	30284	1299	3	galectin	hc_v0	1	L002972	galectin	True	True	True	0.9977	False	False
+TsM_000700300	pathogen_TSM_contig_00054	rest	+	25796	30284	1299	3	galectin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000700300	pathogen_TSM_contig_00054	rest	+	25796	30284	1299	3	galectin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000700900	pathogen_TSM_contig_00054	rest	+	122541	124706	2166	1	cadherin;protocadherin	all	1	L002979	protocadherin	True	True	True	0.9986	False	False
+TsM_000700900	pathogen_TSM_contig_00054	rest	+	122541	124706	2166	1	cadherin;protocadherin	clean	1	L002979	protocadherin	True	True	True	0.9986	False	False
+TsM_000700900	pathogen_TSM_contig_00054	rest	+	122541	124706	2166	1	cadherin;protocadherin	hc_v0	1	L002979	protocadherin	True	True	True	0.9986	False	False
+TsM_000700900	pathogen_TSM_contig_00054	rest	+	122541	124706	2166	1	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000700900	pathogen_TSM_contig_00054	rest	+	122541	124706	2166	1	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000704700	pathogen_TSM_contig_02078	rest	-	1937	2803	429	2	taeniid_onco_antigen	all	0			False	False	False	0.0	False	False
+TsM_000704700	pathogen_TSM_contig_02078	rest	-	1937	2803	429	2	taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_000704700	pathogen_TSM_contig_02078	rest	-	1937	2803	429	2	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000704700	pathogen_TSM_contig_02078	rest	-	1937	2803	429	2	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000704700	pathogen_TSM_contig_02078	rest	-	1937	2803	429	2	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000706600	pathogen_TSM_contig_00700	rest	+	18535	20319	756	3	laminin	all	1	L000678	laminin	True	True	True	0.996	False	True
+TsM_000706600	pathogen_TSM_contig_00700	rest	+	18535	20319	756	3	laminin	clean	1	L000678	laminin	True	True	True	0.996	False	True
+TsM_000706600	pathogen_TSM_contig_00700	rest	+	18535	20319	756	3	laminin	hc_v0	1	L000678	laminin	True	True	True	0.996	False	True
+TsM_000706600	pathogen_TSM_contig_00700	rest	+	18535	20319	756	3	laminin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000706600	pathogen_TSM_contig_00700	rest	+	18535	20319	756	3	laminin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000713300	pathogen_TSM_contig_00175	rest	+	45627	57194	5310	30	collagen	all	1	L000744	collagen	True	True	True	0.991	False	True
+TsM_000713300	pathogen_TSM_contig_00175	rest	+	45627	57194	5310	30	collagen	clean	1	L000744	collagen	True	True	True	0.991	False	True
+TsM_000713300	pathogen_TSM_contig_00175	rest	+	45627	57194	5310	30	collagen	hc_v0	1	L000744	collagen	True	True	True	0.991	False	True
+TsM_000713300	pathogen_TSM_contig_00175	rest	+	45627	57194	5310	30	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000713300	pathogen_TSM_contig_00175	rest	+	45627	57194	5310	30	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000755800	pathogen_TSM_contig_00110	rest	-	151930	155241	3312	1	cadherin	all	1	L002824	cadherin	True	True	True	0.9991	False	False
+TsM_000755800	pathogen_TSM_contig_00110	rest	-	151930	155241	3312	1	cadherin	clean	1	L002824	cadherin	True	True	True	0.9991	False	False
+TsM_000755800	pathogen_TSM_contig_00110	rest	-	151930	155241	3312	1	cadherin	hc_v0	1	L002824	cadherin	True	True	True	0.9991	False	False
+TsM_000755800	pathogen_TSM_contig_00110	rest	-	151930	155241	3312	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000755800	pathogen_TSM_contig_00110	rest	-	151930	155241	3312	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000759800	pathogen_TSM_scaffold_00532	rest	+	25174	26205	1032	1	cadherin;protocadherin	all	1	L002568	protocadherin	True	True	True	0.9971	False	True
+TsM_000759800	pathogen_TSM_scaffold_00532	rest	+	25174	26205	1032	1	cadherin;protocadherin	clean	1	L002568	protocadherin	True	True	True	0.9971	False	True
+TsM_000759800	pathogen_TSM_scaffold_00532	rest	+	25174	26205	1032	1	cadherin;protocadherin	hc_v0	1	L002568	protocadherin	True	True	True	0.9971	False	True
+TsM_000759800	pathogen_TSM_scaffold_00532	rest	+	25174	26205	1032	1	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000759800	pathogen_TSM_scaffold_00532	rest	+	25174	26205	1032	1	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000778800	pathogen_TSM_contig_00906	rest	-	21860	22610	399	2	taeniid_onco_antigen	all	1	L002861	fn3	True	False	False	0.7794	False	False
+TsM_000778800	pathogen_TSM_contig_00906	rest	-	21860	22610	399	2	taeniid_onco_antigen	clean	1	L002861	fn3	True	False	False	0.7794	False	False
+TsM_000778800	pathogen_TSM_contig_00906	rest	-	21860	22610	399	2	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000778800	pathogen_TSM_contig_00906	rest	-	21860	22610	399	2	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000778800	pathogen_TSM_contig_00906	rest	-	21860	22610	399	2	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000788500	pathogen_TSM_contig_00358	rest	-	11422	14451	3030	1	cadherin;protocadherin	all	1	L003576	protocadherin	True	True	True	0.999	False	True
+TsM_000788500	pathogen_TSM_contig_00358	rest	-	11422	14451	3030	1	cadherin;protocadherin	clean	1	L003576	protocadherin	True	True	True	0.999	False	True
+TsM_000788500	pathogen_TSM_contig_00358	rest	-	11422	14451	3030	1	cadherin;protocadherin	hc_v0	1	L003576	protocadherin	True	True	True	0.999	False	True
+TsM_000788500	pathogen_TSM_contig_00358	rest	-	11422	14451	3030	1	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000788500	pathogen_TSM_contig_00358	rest	-	11422	14451	3030	1	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000791700	pathogen_TSM_contig_00223	rest	+	99512	102568	2607	2	cadherin	all	1	L005230	cadherin	True	True	True	1.0	False	True
+TsM_000791700	pathogen_TSM_contig_00223	rest	+	99512	102568	2607	2	cadherin	clean	1	L005230	cadherin	True	True	True	1.0	False	True
+TsM_000791700	pathogen_TSM_contig_00223	rest	+	99512	102568	2607	2	cadherin	hc_v0	1	L005230	cadherin	True	True	True	1.0	False	True
+TsM_000791700	pathogen_TSM_contig_00223	rest	+	99512	102568	2607	2	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000791700	pathogen_TSM_contig_00223	rest	+	99512	102568	2607	2	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000794200	pathogen_TSM_contig_00794	rest	+	34966	36640	720	6	fn3;taeniid_onco_antigen	all	1	L002835	taeniid_onco_antigen	True	True	True	0.9458	False	False
+TsM_000794200	pathogen_TSM_contig_00794	rest	+	34966	36640	720	6	fn3;taeniid_onco_antigen	clean	1	L002835	taeniid_onco_antigen	True	True	True	0.9458	False	False
+TsM_000794200	pathogen_TSM_contig_00794	rest	+	34966	36640	720	6	fn3;taeniid_onco_antigen	hc_v0	1	L002835	taeniid_onco_antigen	True	True	True	0.9458	False	False
+TsM_000794200	pathogen_TSM_contig_00794	rest	+	34966	36640	720	6	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000794200	pathogen_TSM_contig_00794	rest	+	34966	36640	720	6	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000804600	pathogen_TSM_contig_01331	rest	-	1128	1661	534	1	cadherin	all	1	L003270	cadherin	True	True	True	0.9944	False	True
+TsM_000804600	pathogen_TSM_contig_01331	rest	-	1128	1661	534	1	cadherin	clean	1	L003270	cadherin	True	True	True	0.9944	False	True
+TsM_000804600	pathogen_TSM_contig_01331	rest	-	1128	1661	534	1	cadherin	hc_v0	1	L003270	cadherin	True	True	True	0.9944	False	True
+TsM_000804600	pathogen_TSM_contig_01331	rest	-	1128	1661	534	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000804600	pathogen_TSM_contig_01331	rest	-	1128	1661	534	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000804700	pathogen_TSM_contig_01331	rest	-	5629	7317	1689	1	cadherin	all	1	L003270	cadherin	True	True	True	0.9982	False	True
+TsM_000804700	pathogen_TSM_contig_01331	rest	-	5629	7317	1689	1	cadherin	clean	1	L003270	cadherin	True	True	True	0.9982	False	True
+TsM_000804700	pathogen_TSM_contig_01331	rest	-	5629	7317	1689	1	cadherin	hc_v0	1	L003270	cadherin	True	True	True	0.9982	False	True
+TsM_000804700	pathogen_TSM_contig_01331	rest	-	5629	7317	1689	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000804700	pathogen_TSM_contig_01331	rest	-	5629	7317	1689	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000807400	pathogen_TSM_contig_00004	pilot	+	195863	203227	3942	12	collagen	all	1	L000090	collagen	True	True	True	0.9992	False	False
+TsM_000807400	pathogen_TSM_contig_00004	pilot	+	195863	203227	3942	12	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000807400	pathogen_TSM_contig_00004	pilot	+	195863	203227	3942	12	collagen	hc_v0	1	L000090	collagen	True	True	True	0.9992	False	False
+TsM_000807400	pathogen_TSM_contig_00004	pilot	+	195863	203227	3942	12	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000807400	pathogen_TSM_contig_00004	pilot	+	195863	203227	3942	12	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000808400	pathogen_TSM_contig_02782	rest	+	301	786	486	1	fn3;taeniid_onco_antigen	all	1	L002702	fn3	True	True	True	0.9938	False	False
+TsM_000808400	pathogen_TSM_contig_02782	rest	+	301	786	486	1	fn3;taeniid_onco_antigen	clean	1	L002702	fn3	True	True	True	0.9938	False	False
+TsM_000808400	pathogen_TSM_contig_02782	rest	+	301	786	486	1	fn3;taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000808400	pathogen_TSM_contig_02782	rest	+	301	786	486	1	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000808400	pathogen_TSM_contig_02782	rest	+	301	786	486	1	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000810500	pathogen_TSM_contig_00005	pilot	-	381969	388838	2991	2	cadherin	all	1	L000135	cadherin	True	True	True	0.999	False	False
+TsM_000810500	pathogen_TSM_contig_00005	pilot	-	381969	388838	2991	2	cadherin	clean	1	L000135	cadherin	True	True	True	0.999	False	False
+TsM_000810500	pathogen_TSM_contig_00005	pilot	-	381969	388838	2991	2	cadherin	hc_v0	1	L000135	cadherin	True	True	True	0.999	False	False
+TsM_000810500	pathogen_TSM_contig_00005	pilot	-	381969	388838	2991	2	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000810500	pathogen_TSM_contig_00005	pilot	-	381969	388838	2991	2	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000819700	pathogen_TSM_contig_03884	rest	+	2282	2937	372	2	fn3;taeniid_onco_antigen	all	1	L000961	taeniid_onco_antigen	True	True	True	0.8118	False	False
+TsM_000819700	pathogen_TSM_contig_03884	rest	+	2282	2937	372	2	fn3;taeniid_onco_antigen	clean	1	L000961	taeniid_onco_antigen	True	True	True	0.8118	False	False
+TsM_000819700	pathogen_TSM_contig_03884	rest	+	2282	2937	372	2	fn3;taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_000819700	pathogen_TSM_contig_03884	rest	+	2282	2937	372	2	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000819700	pathogen_TSM_contig_03884	rest	+	2282	2937	372	2	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000833000	pathogen_TSM_contig_04719	rest	-	1332	1670	339	1	taeniid_onco_antigen	all	1	L004696	fn3	True	False	False	0.9912	False	False
+TsM_000833000	pathogen_TSM_contig_04719	rest	-	1332	1670	339	1	taeniid_onco_antigen	clean	1	L004696	fn3	True	False	False	0.9912	False	False
+TsM_000833000	pathogen_TSM_contig_04719	rest	-	1332	1670	339	1	taeniid_onco_antigen	hc_v0	1	L004696	fn3	True	False	False	0.9912	False	False
+TsM_000833000	pathogen_TSM_contig_04719	rest	-	1332	1670	339	1	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000833000	pathogen_TSM_contig_04719	rest	-	1332	1670	339	1	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000834500	pathogen_TSM_contig_00563	rest	-	5425	33815	8811	46	vinculin_talin	all	1	L002022	vinculin_talin	True	True	True	0.9949	False	False
+TsM_000834500	pathogen_TSM_contig_00563	rest	-	5425	33815	8811	46	vinculin_talin	clean	1	L002022	vinculin_talin	True	True	True	0.9949	False	False
+TsM_000834500	pathogen_TSM_contig_00563	rest	-	5425	33815	8811	46	vinculin_talin	hc_v0	1	L002022	vinculin_talin	True	True	True	0.9949	False	False
+TsM_000834500	pathogen_TSM_contig_00563	rest	-	5425	33815	8811	46	vinculin_talin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000834500	pathogen_TSM_contig_00563	rest	-	5425	33815	8811	46	vinculin_talin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000855200	pathogen_TSM_contig_01698	rest	+	4305	7569	2481	5	fn3	all	1	L005375	fn3	True	True	True	0.9988	False	False
+TsM_000855200	pathogen_TSM_contig_01698	rest	+	4305	7569	2481	5	fn3	clean	1	L005375	fn3	True	True	True	0.9988	False	False
+TsM_000855200	pathogen_TSM_contig_01698	rest	+	4305	7569	2481	5	fn3	hc_v0	1	L005375	fn3	True	True	True	0.9988	False	False
+TsM_000855200	pathogen_TSM_contig_01698	rest	+	4305	7569	2481	5	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000855200	pathogen_TSM_contig_01698	rest	+	4305	7569	2481	5	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000885400	pathogen_TSM_contig_01265	rest	+	2903	4079	540	2	taeniid_onco_antigen	all	1	L005323	fn3	True	False	False	0.8537	False	False
+TsM_000885400	pathogen_TSM_contig_01265	rest	+	2903	4079	540	2	taeniid_onco_antigen	clean	1	L005323	fn3	True	False	False	0.8537	False	False
+TsM_000885400	pathogen_TSM_contig_01265	rest	+	2903	4079	540	2	taeniid_onco_antigen	hc_v0	1	L005323	fn3	True	False	False	0.8537	False	False
+TsM_000885400	pathogen_TSM_contig_01265	rest	+	2903	4079	540	2	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000885400	pathogen_TSM_contig_01265	rest	+	2903	4079	540	2	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000894200	pathogen_TSM_contig_00008	pilot	-	62237	69522	1761	7	cadherin	all	1	L000183	protocadherin	True	False	True	0.9864	False	True
+TsM_000894200	pathogen_TSM_contig_00008	pilot	-	62237	69522	1761	7	cadherin	clean	1	L000183	protocadherin	True	False	True	0.9864	False	True
+TsM_000894200	pathogen_TSM_contig_00008	pilot	-	62237	69522	1761	7	cadherin	hc_v0	1	L000183	protocadherin	True	False	True	0.9864	False	True
+TsM_000894200	pathogen_TSM_contig_00008	pilot	-	62237	69522	1761	7	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000894200	pathogen_TSM_contig_00008	pilot	-	62237	69522	1761	7	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000895600	pathogen_TSM_contig_00382	rest	-	44834	48478	3645	1	cadherin	all	1	L001519	cadherin	True	True	True	0.9992	False	False
+TsM_000895600	pathogen_TSM_contig_00382	rest	-	44834	48478	3645	1	cadherin	clean	1	L001519	cadherin	True	True	True	0.9992	False	False
+TsM_000895600	pathogen_TSM_contig_00382	rest	-	44834	48478	3645	1	cadherin	hc_v0	1	L001519	cadherin	True	True	True	0.9992	False	False
+TsM_000895600	pathogen_TSM_contig_00382	rest	-	44834	48478	3645	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000895600	pathogen_TSM_contig_00382	rest	-	44834	48478	3645	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000902500	pathogen_TSM_contig_00076	rest	-	131491	158814	8829	44	vinculin_talin	all	1	L003666	vinculin_talin	True	True	True	0.9955	False	False
+TsM_000902500	pathogen_TSM_contig_00076	rest	-	131491	158814	8829	44	vinculin_talin	clean	1	L003666	vinculin_talin	True	True	True	0.9955	False	False
+TsM_000902500	pathogen_TSM_contig_00076	rest	-	131491	158814	8829	44	vinculin_talin	hc_v0	1	L003666	vinculin_talin	True	True	True	0.9955	False	False
+TsM_000902500	pathogen_TSM_contig_00076	rest	-	131491	158814	8829	44	vinculin_talin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000902500	pathogen_TSM_contig_00076	rest	-	131491	158814	8829	44	vinculin_talin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000911700	pathogen_TSM_contig_00706	rest	+	29302	29941	519	2	cadherin	all	1	L001220	protocadherin	True	False	True	0.8998	False	False
+TsM_000911700	pathogen_TSM_contig_00706	rest	+	29302	29941	519	2	cadherin	clean	1	L001220	protocadherin	True	False	True	0.8998	False	False
+TsM_000911700	pathogen_TSM_contig_00706	rest	+	29302	29941	519	2	cadherin	hc_v0	1	L001220	protocadherin	True	False	True	0.8998	False	False
+TsM_000911700	pathogen_TSM_contig_00706	rest	+	29302	29941	519	2	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000911700	pathogen_TSM_contig_00706	rest	+	29302	29941	519	2	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000912200	pathogen_TSM_contig_01192	rest	-	6039	8203	549	5	taeniid_onco_antigen	all	2	L001054,L001055	fn3,fn3	True	False	False	0.7268	True	False
+TsM_000912200	pathogen_TSM_contig_01192	rest	-	6039	8203	549	5	taeniid_onco_antigen	clean	2	L001054,L001055	fn3,fn3	True	False	False	0.7268	True	False
+TsM_000912200	pathogen_TSM_contig_01192	rest	-	6039	8203	549	5	taeniid_onco_antigen	hc_v0	2	L001054,L001055	fn3,fn3	True	False	False	0.7268	True	False
+TsM_000912200	pathogen_TSM_contig_01192	rest	-	6039	8203	549	5	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000912200	pathogen_TSM_contig_01192	rest	-	6039	8203	549	5	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000912700	pathogen_TSM_contig_00043	rest	-	82982	85573	2592	1	cadherin	all	1	L004585	cadherin	True	True	True	0.9988	False	True
+TsM_000912700	pathogen_TSM_contig_00043	rest	-	82982	85573	2592	1	cadherin	clean	1	L004585	cadherin	True	True	True	0.9988	False	True
+TsM_000912700	pathogen_TSM_contig_00043	rest	-	82982	85573	2592	1	cadherin	hc_v0	1	L004585	cadherin	True	True	True	0.9988	False	True
+TsM_000912700	pathogen_TSM_contig_00043	rest	-	82982	85573	2592	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000912700	pathogen_TSM_contig_00043	rest	-	82982	85573	2592	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000913700	pathogen_TSM_contig_00010	pilot	-	81957	85790	3834	1	fn3;igsf	all	1	L000216	igsf	True	True	True	0.9992	False	False
+TsM_000913700	pathogen_TSM_contig_00010	pilot	-	81957	85790	3834	1	fn3;igsf	clean	1	L000216	igsf	True	True	True	0.9992	False	False
+TsM_000913700	pathogen_TSM_contig_00010	pilot	-	81957	85790	3834	1	fn3;igsf	hc_v0	1	L000216	igsf	True	True	True	0.9992	False	False
+TsM_000913700	pathogen_TSM_contig_00010	pilot	-	81957	85790	3834	1	fn3;igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000913700	pathogen_TSM_contig_00010	pilot	-	81957	85790	3834	1	fn3;igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000917500	pathogen_TSM_contig_00902	rest	-	30168	32459	552	3	collagen	all	1	L002857	collagen	True	True	True	0.9946	False	False
+TsM_000917500	pathogen_TSM_contig_00902	rest	-	30168	32459	552	3	collagen	clean	1	L002857	collagen	True	True	True	0.9946	False	False
+TsM_000917500	pathogen_TSM_contig_00902	rest	-	30168	32459	552	3	collagen	hc_v0	1	L002857	collagen	True	True	True	0.9946	False	False
+TsM_000917500	pathogen_TSM_contig_00902	rest	-	30168	32459	552	3	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000917500	pathogen_TSM_contig_00902	rest	-	30168	32459	552	3	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000925000	pathogen_TSM_contig_00091	rest	-	118083	131493	6900	34	collagen	all	1	L002230	collagen	True	True	True	0.9738	False	True
+TsM_000925000	pathogen_TSM_contig_00091	rest	-	118083	131493	6900	34	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000925000	pathogen_TSM_contig_00091	rest	-	118083	131493	6900	34	collagen	hc_v0	1	L002230	collagen	True	True	True	0.9738	False	True
+TsM_000925000	pathogen_TSM_contig_00091	rest	-	118083	131493	6900	34	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000925000	pathogen_TSM_contig_00091	rest	-	118083	131493	6900	34	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000925100	pathogen_TSM_contig_00091	rest	-	131727	139855	3507	19	collagen	all	2	L002230,L002236	collagen,collagen	True	True	True	0.9952	True	True
+TsM_000925100	pathogen_TSM_contig_00091	rest	-	131727	139855	3507	19	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000925100	pathogen_TSM_contig_00091	rest	-	131727	139855	3507	19	collagen	hc_v0	2	L002230,L002236	collagen,collagen	True	True	True	0.9952	True	True
+TsM_000925100	pathogen_TSM_contig_00091	rest	-	131727	139855	3507	19	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000925100	pathogen_TSM_contig_00091	rest	-	131727	139855	3507	19	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000925200	pathogen_TSM_contig_00091	rest	+	154063	162235	5322	24	collagen	all	1	L002237	collagen	True	True	True	0.985	False	False
+TsM_000925200	pathogen_TSM_contig_00091	rest	+	154063	162235	5322	24	collagen	clean	0			False	False	False	0.0	False	False
+TsM_000925200	pathogen_TSM_contig_00091	rest	+	154063	162235	5322	24	collagen	hc_v0	1	L002237	collagen	True	True	True	0.985	False	False
+TsM_000925200	pathogen_TSM_contig_00091	rest	+	154063	162235	5322	24	collagen	hc_v1	0			False	False	False	0.0	False	False
+TsM_000925200	pathogen_TSM_contig_00091	rest	+	154063	162235	5322	24	collagen	hc_v2	0			False	False	False	0.0	False	False
+TsM_000934900	pathogen_TSM_contig_00069	rest	+	27188	30211	3024	1	igsf	all	1	L004777	igsf	True	True	True	0.999	False	False
+TsM_000934900	pathogen_TSM_contig_00069	rest	+	27188	30211	3024	1	igsf	clean	1	L004777	igsf	True	True	True	0.999	False	False
+TsM_000934900	pathogen_TSM_contig_00069	rest	+	27188	30211	3024	1	igsf	hc_v0	1	L004777	igsf	True	True	True	0.999	False	False
+TsM_000934900	pathogen_TSM_contig_00069	rest	+	27188	30211	3024	1	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000934900	pathogen_TSM_contig_00069	rest	+	27188	30211	3024	1	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000940600	pathogen_TSM_contig_00039	rest	-	57190	59337	2148	1	igsf	all	1	L003933	igsf	True	True	True	0.9986	False	False
+TsM_000940600	pathogen_TSM_contig_00039	rest	-	57190	59337	2148	1	igsf	clean	1	L003933	igsf	True	True	True	0.9986	False	False
+TsM_000940600	pathogen_TSM_contig_00039	rest	-	57190	59337	2148	1	igsf	hc_v0	1	L003933	igsf	True	True	True	0.9986	False	False
+TsM_000940600	pathogen_TSM_contig_00039	rest	-	57190	59337	2148	1	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_000940600	pathogen_TSM_contig_00039	rest	-	57190	59337	2148	1	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_000946800	pathogen_TSM_contig_00032	rest	+	104228	106566	1470	2	claudin	all	2	L003832,L003833	claudin,claudin	True	True	True	0.998	True	True
+TsM_000946800	pathogen_TSM_contig_00032	rest	+	104228	106566	1470	2	claudin	clean	2	L003832,L003833	claudin,claudin	True	True	True	0.998	True	True
+TsM_000946800	pathogen_TSM_contig_00032	rest	+	104228	106566	1470	2	claudin	hc_v0	1	L003832	claudin	True	True	True	0.9034	False	True
+TsM_000946800	pathogen_TSM_contig_00032	rest	+	104228	106566	1470	2	claudin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000946800	pathogen_TSM_contig_00032	rest	+	104228	106566	1470	2	claudin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000955400	pathogen_TSM_contig_01408	pilot	+	11403	15153	1305	6	fn3	all	1	L003546	fn3	True	True	True	0.9364	False	False
+TsM_000955400	pathogen_TSM_contig_01408	pilot	+	11403	15153	1305	6	fn3	clean	1	L003546	fn3	True	True	True	0.9364	False	False
+TsM_000955400	pathogen_TSM_contig_01408	pilot	+	11403	15153	1305	6	fn3	hc_v0	1	L003546	fn3	True	True	True	0.9364	False	False
+TsM_000955400	pathogen_TSM_contig_01408	pilot	+	11403	15153	1305	6	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_000955400	pathogen_TSM_contig_01408	pilot	+	11403	15153	1305	6	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_000971100	pathogen_TSM_contig_00475	rest	+	15042	18075	1641	3	catenin	all	0			False	False	False	0.0	False	False
+TsM_000971100	pathogen_TSM_contig_00475	rest	+	15042	18075	1641	3	catenin	clean	0			False	False	False	0.0	False	False
+TsM_000971100	pathogen_TSM_contig_00475	rest	+	15042	18075	1641	3	catenin	hc_v0	0			False	False	False	0.0	False	False
+TsM_000971100	pathogen_TSM_contig_00475	rest	+	15042	18075	1641	3	catenin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000971100	pathogen_TSM_contig_00475	rest	+	15042	18075	1641	3	catenin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000983200	pathogen_TSM_contig_00862	rest	+	357	3338	2982	1	cadherin	all	1	L003127	cadherin	True	True	True	0.999	False	False
+TsM_000983200	pathogen_TSM_contig_00862	rest	+	357	3338	2982	1	cadherin	clean	1	L003127	cadherin	True	True	True	0.999	False	False
+TsM_000983200	pathogen_TSM_contig_00862	rest	+	357	3338	2982	1	cadherin	hc_v0	1	L003127	cadherin	True	True	True	0.999	False	False
+TsM_000983200	pathogen_TSM_contig_00862	rest	+	357	3338	2982	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000983200	pathogen_TSM_contig_00862	rest	+	357	3338	2982	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000987700	pathogen_TSM_contig_00182	rest	-	22501	39287	7317	22	lectin_ctype	all	1	L002306	lectin_ctype	True	True	True	0.9932	False	False
+TsM_000987700	pathogen_TSM_contig_00182	rest	-	22501	39287	7317	22	lectin_ctype	clean	1	L002306	lectin_ctype	True	True	True	0.9932	False	False
+TsM_000987700	pathogen_TSM_contig_00182	rest	-	22501	39287	7317	22	lectin_ctype	hc_v0	1	L002306	lectin_ctype	True	True	True	0.9932	False	False
+TsM_000987700	pathogen_TSM_contig_00182	rest	-	22501	39287	7317	22	lectin_ctype	hc_v1	0			False	False	False	0.0	False	False
+TsM_000987700	pathogen_TSM_contig_00182	rest	-	22501	39287	7317	22	lectin_ctype	hc_v2	0			False	False	False	0.0	False	False
+TsM_000988700	pathogen_TSM_contig_00757	rest	+	7882	18058	3957	5	integrin	all	1	L003087	integrin	True	True	True	0.9992	False	False
+TsM_000988700	pathogen_TSM_contig_00757	rest	+	7882	18058	3957	5	integrin	clean	1	L003087	integrin	True	True	True	0.9992	False	False
+TsM_000988700	pathogen_TSM_contig_00757	rest	+	7882	18058	3957	5	integrin	hc_v0	1	L003087	integrin	True	True	True	0.9992	False	False
+TsM_000988700	pathogen_TSM_contig_00757	rest	+	7882	18058	3957	5	integrin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000988700	pathogen_TSM_contig_00757	rest	+	7882	18058	3957	5	integrin	hc_v2	0			False	False	False	0.0	False	False
+TsM_000992900	pathogen_TSM_contig_00020	rest	+	57506	59743	2238	1	cadherin;protocadherin	all	1	L005528	protocadherin	True	True	True	0.9987	False	True
+TsM_000992900	pathogen_TSM_contig_00020	rest	+	57506	59743	2238	1	cadherin;protocadherin	clean	1	L005528	protocadherin	True	True	True	0.9987	False	True
+TsM_000992900	pathogen_TSM_contig_00020	rest	+	57506	59743	2238	1	cadherin;protocadherin	hc_v0	1	L005528	protocadherin	True	True	True	0.9987	False	True
+TsM_000992900	pathogen_TSM_contig_00020	rest	+	57506	59743	2238	1	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_000992900	pathogen_TSM_contig_00020	rest	+	57506	59743	2238	1	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001003000	pathogen_TSM_contig_02900	rest	-	366	1289	450	3	fn3;taeniid_onco_antigen	all	1	L002711	fn3	True	True	True	0.9311	False	False
+TsM_001003000	pathogen_TSM_contig_02900	rest	-	366	1289	450	3	fn3;taeniid_onco_antigen	clean	1	L002711	fn3	True	True	True	0.9311	False	False
+TsM_001003000	pathogen_TSM_contig_02900	rest	-	366	1289	450	3	fn3;taeniid_onco_antigen	hc_v0	1	L002711	fn3	True	True	True	0.9311	False	False
+TsM_001003000	pathogen_TSM_contig_02900	rest	-	366	1289	450	3	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001003000	pathogen_TSM_contig_02900	rest	-	366	1289	450	3	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001015300	pathogen_TSM_contig_01536	rest	-	5925	9206	3282	1	cadherin	all	1	L001071	cadherin	True	True	True	0.9991	False	False
+TsM_001015300	pathogen_TSM_contig_01536	rest	-	5925	9206	3282	1	cadherin	clean	1	L001071	cadherin	True	True	True	0.9991	False	False
+TsM_001015300	pathogen_TSM_contig_01536	rest	-	5925	9206	3282	1	cadherin	hc_v0	1	L001071	cadherin	True	True	True	0.9991	False	False
+TsM_001015300	pathogen_TSM_contig_01536	rest	-	5925	9206	3282	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001015300	pathogen_TSM_contig_01536	rest	-	5925	9206	3282	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001017800	pathogen_TSM_contig_00396	rest	+	2699	5053	1413	2	egf;laminin	all	1	L001480	laminin	True	True	True	0.9979	False	False
+TsM_001017800	pathogen_TSM_contig_00396	rest	+	2699	5053	1413	2	egf;laminin	clean	1	L001480	laminin	True	True	True	0.9979	False	False
+TsM_001017800	pathogen_TSM_contig_00396	rest	+	2699	5053	1413	2	egf;laminin	hc_v0	1	L001480	laminin	True	True	True	0.9979	False	False
+TsM_001017800	pathogen_TSM_contig_00396	rest	+	2699	5053	1413	2	egf;laminin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001017800	pathogen_TSM_contig_00396	rest	+	2699	5053	1413	2	egf;laminin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001029700	pathogen_TSM_contig_00282	rest	-	20805	25512	3081	12	fn3	all	1	L004445	igsf	True	False	True	0.9935	False	True
+TsM_001029700	pathogen_TSM_contig_00282	rest	-	20805	25512	3081	12	fn3	clean	1	L004445	igsf	True	False	True	0.9935	False	True
+TsM_001029700	pathogen_TSM_contig_00282	rest	-	20805	25512	3081	12	fn3	hc_v0	1	L004445	igsf	True	False	True	0.9935	False	True
+TsM_001029700	pathogen_TSM_contig_00282	rest	-	20805	25512	3081	12	fn3	hc_v1	0			False	False	False	0.0	False	False
+TsM_001029700	pathogen_TSM_contig_00282	rest	-	20805	25512	3081	12	fn3	hc_v2	0			False	False	False	0.0	False	False
+TsM_001032100	pathogen_TSM_contig_01153	rest	+	9474	12002	747	4	cadherin	all	1	L004622	cadherin	True	True	True	0.9679	False	True
+TsM_001032100	pathogen_TSM_contig_01153	rest	+	9474	12002	747	4	cadherin	clean	1	L004622	cadherin	True	True	True	0.9679	False	True
+TsM_001032100	pathogen_TSM_contig_01153	rest	+	9474	12002	747	4	cadherin	hc_v0	1	L004622	cadherin	True	True	True	0.9679	False	True
+TsM_001032100	pathogen_TSM_contig_01153	rest	+	9474	12002	747	4	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001032100	pathogen_TSM_contig_01153	rest	+	9474	12002	747	4	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001033500	pathogen_TSM_contig_02359	rest	+	2274	3960	462	3	fn3;taeniid_onco_antigen	all	1	L000930	fn3	True	True	True	0.9935	False	False
+TsM_001033500	pathogen_TSM_contig_02359	rest	+	2274	3960	462	3	fn3;taeniid_onco_antigen	clean	1	L000930	fn3	True	True	True	0.9935	False	False
+TsM_001033500	pathogen_TSM_contig_02359	rest	+	2274	3960	462	3	fn3;taeniid_onco_antigen	hc_v0	1	L000930	fn3	True	True	True	0.9935	False	False
+TsM_001033500	pathogen_TSM_contig_02359	rest	+	2274	3960	462	3	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001033500	pathogen_TSM_contig_02359	rest	+	2274	3960	462	3	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001033600	pathogen_TSM_contig_02359	rest	+	6954	7508	354	2	taeniid_onco_antigen	all	1	L000931	fn3	True	False	False	1.0	False	False
+TsM_001033600	pathogen_TSM_contig_02359	rest	+	6954	7508	354	2	taeniid_onco_antigen	clean	1	L000931	fn3	True	False	False	1.0	False	False
+TsM_001033600	pathogen_TSM_contig_02359	rest	+	6954	7508	354	2	taeniid_onco_antigen	hc_v0	1	L000931	fn3	True	False	False	1.0	False	False
+TsM_001033600	pathogen_TSM_contig_02359	rest	+	6954	7508	354	2	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001033600	pathogen_TSM_contig_02359	rest	+	6954	7508	354	2	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001048700	pathogen_TSM_contig_00316	rest	-	4749	10311	2484	12	igsf;ldla	all	1	L002273	ldla	True	True	True	0.9992	False	False
+TsM_001048700	pathogen_TSM_contig_00316	rest	-	4749	10311	2484	12	igsf;ldla	clean	1	L002273	ldla	True	True	True	0.9992	False	False
+TsM_001048700	pathogen_TSM_contig_00316	rest	-	4749	10311	2484	12	igsf;ldla	hc_v0	1	L002273	ldla	True	True	True	0.9992	False	False
+TsM_001048700	pathogen_TSM_contig_00316	rest	-	4749	10311	2484	12	igsf;ldla	hc_v1	0			False	False	False	0.0	False	False
+TsM_001048700	pathogen_TSM_contig_00316	rest	-	4749	10311	2484	12	igsf;ldla	hc_v2	0			False	False	False	0.0	False	False
+TsM_001055000	pathogen_TSM_contig_00675	rest	+	9255	12338	3084	1	cadherin	all	1	L003349	cadherin	True	True	True	0.999	False	True
+TsM_001055000	pathogen_TSM_contig_00675	rest	+	9255	12338	3084	1	cadherin	clean	1	L003349	cadherin	True	True	True	0.999	False	True
+TsM_001055000	pathogen_TSM_contig_00675	rest	+	9255	12338	3084	1	cadherin	hc_v0	1	L003349	cadherin	True	True	True	0.999	False	True
+TsM_001055000	pathogen_TSM_contig_00675	rest	+	9255	12338	3084	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001055000	pathogen_TSM_contig_00675	rest	+	9255	12338	3084	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001064500	pathogen_TSM_contig_00865	rest	-	4871	7807	330	2	fn3;taeniid_onco_antigen	all	1	L004469	fn3	True	True	True	0.9848	False	False
+TsM_001064500	pathogen_TSM_contig_00865	rest	-	4871	7807	330	2	fn3;taeniid_onco_antigen	clean	1	L004469	fn3	True	True	True	0.9848	False	False
+TsM_001064500	pathogen_TSM_contig_00865	rest	-	4871	7807	330	2	fn3;taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_001064500	pathogen_TSM_contig_00865	rest	-	4871	7807	330	2	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001064500	pathogen_TSM_contig_00865	rest	-	4871	7807	330	2	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001069200	pathogen_TSM_contig_02813	rest	-	4167	5389	750	2	fn3;taeniid_onco_antigen	all	1	L004660	fn3	True	True	True	0.8053	False	False
+TsM_001069200	pathogen_TSM_contig_02813	rest	-	4167	5389	750	2	fn3;taeniid_onco_antigen	clean	1	L004660	fn3	True	True	True	0.8053	False	False
+TsM_001069200	pathogen_TSM_contig_02813	rest	-	4167	5389	750	2	fn3;taeniid_onco_antigen	hc_v0	1	L004660	fn3	True	True	True	0.8053	False	False
+TsM_001069200	pathogen_TSM_contig_02813	rest	-	4167	5389	750	2	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001069200	pathogen_TSM_contig_02813	rest	-	4167	5389	750	2	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001073900	pathogen_TSM_contig_00117	rest	-	30564	34244	2487	3	cadherin;protocadherin	all	1	L004049	protocadherin	True	True	True	0.9988	False	True
+TsM_001073900	pathogen_TSM_contig_00117	rest	-	30564	34244	2487	3	cadherin;protocadherin	clean	1	L004049	protocadherin	True	True	True	0.9988	False	True
+TsM_001073900	pathogen_TSM_contig_00117	rest	-	30564	34244	2487	3	cadherin;protocadherin	hc_v0	1	L004049	protocadherin	True	True	True	0.9988	False	True
+TsM_001073900	pathogen_TSM_contig_00117	rest	-	30564	34244	2487	3	cadherin;protocadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001073900	pathogen_TSM_contig_00117	rest	-	30564	34244	2487	3	cadherin;protocadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001078100	pathogen_TSM_contig_00327	rest	+	65965	84644	5622	23	cadherin;egf	all	1	L002490	cadherin	True	True	True	0.9995	False	True
+TsM_001078100	pathogen_TSM_contig_00327	rest	+	65965	84644	5622	23	cadherin;egf	clean	1	L002490	cadherin	True	True	True	0.9995	False	True
+TsM_001078100	pathogen_TSM_contig_00327	rest	+	65965	84644	5622	23	cadherin;egf	hc_v0	1	L002490	cadherin	True	True	True	0.9995	False	True
+TsM_001078100	pathogen_TSM_contig_00327	rest	+	65965	84644	5622	23	cadherin;egf	hc_v1	0			False	False	False	0.0	False	False
+TsM_001078100	pathogen_TSM_contig_00327	rest	+	65965	84644	5622	23	cadherin;egf	hc_v2	0			False	False	False	0.0	False	False
+TsM_001086300	pathogen_TSM_contig_01152	rest	-	6991	13237	1899	7	igsf	all	1	L004621	igsf	True	True	True	0.9847	False	False
+TsM_001086300	pathogen_TSM_contig_01152	rest	-	6991	13237	1899	7	igsf	clean	1	L004621	igsf	True	True	True	0.9847	False	False
+TsM_001086300	pathogen_TSM_contig_01152	rest	-	6991	13237	1899	7	igsf	hc_v0	1	L004621	igsf	True	True	True	0.9847	False	False
+TsM_001086300	pathogen_TSM_contig_01152	rest	-	6991	13237	1899	7	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_001086300	pathogen_TSM_contig_01152	rest	-	6991	13237	1899	7	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_001087800	pathogen_TSM_contig_00149	rest	-	25927	29027	351	2	catenin	all	1	L001778	catenin	True	True	True	0.9829	False	True
+TsM_001087800	pathogen_TSM_contig_00149	rest	-	25927	29027	351	2	catenin	clean	1	L001778	catenin	True	True	True	0.9829	False	True
+TsM_001087800	pathogen_TSM_contig_00149	rest	-	25927	29027	351	2	catenin	hc_v0	1	L001778	catenin	True	True	True	0.9829	False	True
+TsM_001087800	pathogen_TSM_contig_00149	rest	-	25927	29027	351	2	catenin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001087800	pathogen_TSM_contig_00149	rest	-	25927	29027	351	2	catenin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001089500	pathogen_TSM_contig_00794	rest	-	11	1301	540	3	taeniid_onco_antigen	all	1	L002831	taeniid_onco_antigen	True	True	True	1.0	False	False
+TsM_001089500	pathogen_TSM_contig_00794	rest	-	11	1301	540	3	taeniid_onco_antigen	clean	1	L002831	taeniid_onco_antigen	True	True	True	1.0	False	False
+TsM_001089500	pathogen_TSM_contig_00794	rest	-	11	1301	540	3	taeniid_onco_antigen	hc_v0	1	L002831	taeniid_onco_antigen	True	True	True	1.0	False	False
+TsM_001089500	pathogen_TSM_contig_00794	rest	-	11	1301	540	3	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001089500	pathogen_TSM_contig_00794	rest	-	11	1301	540	3	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001089600	pathogen_TSM_contig_01377	rest	+	3283	5224	762	4	fn3;taeniid_onco_antigen	all	1	L003535	taeniid_onco_antigen	True	True	True	0.9961	False	False
+TsM_001089600	pathogen_TSM_contig_01377	rest	+	3283	5224	762	4	fn3;taeniid_onco_antigen	clean	1	L003535	taeniid_onco_antigen	True	True	True	0.9961	False	False
+TsM_001089600	pathogen_TSM_contig_01377	rest	+	3283	5224	762	4	fn3;taeniid_onco_antigen	hc_v0	1	L003535	taeniid_onco_antigen	True	True	True	0.9961	False	False
+TsM_001089600	pathogen_TSM_contig_01377	rest	+	3283	5224	762	4	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001089600	pathogen_TSM_contig_01377	rest	+	3283	5224	762	4	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001100600	pathogen_TSM_contig_00044	rest	+	10442	13138	2697	1	cadherin	all	1	L004163	cadherin	True	True	True	0.9989	False	False
+TsM_001100600	pathogen_TSM_contig_00044	rest	+	10442	13138	2697	1	cadherin	clean	1	L004163	cadherin	True	True	True	0.9989	False	False
+TsM_001100600	pathogen_TSM_contig_00044	rest	+	10442	13138	2697	1	cadherin	hc_v0	1	L004163	cadherin	True	True	True	0.9989	False	False
+TsM_001100600	pathogen_TSM_contig_00044	rest	+	10442	13138	2697	1	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001100600	pathogen_TSM_contig_00044	rest	+	10442	13138	2697	1	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001100700	pathogen_TSM_contig_00044	rest	+	20989	26254	1092	3	cadherin	all	1	L004164	cadherin	True	True	True	0.9973	False	True
+TsM_001100700	pathogen_TSM_contig_00044	rest	+	20989	26254	1092	3	cadherin	clean	1	L004164	cadherin	True	True	True	0.9973	False	True
+TsM_001100700	pathogen_TSM_contig_00044	rest	+	20989	26254	1092	3	cadherin	hc_v0	1	L004164	cadherin	True	True	True	0.9973	False	True
+TsM_001100700	pathogen_TSM_contig_00044	rest	+	20989	26254	1092	3	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001100700	pathogen_TSM_contig_00044	rest	+	20989	26254	1092	3	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001119500	pathogen_TSM_scaffold_00033	rest	-	85609	91784	3141	11	cadherin	all	1	L003849	cadherin	True	True	True	0.999	False	True
+TsM_001119500	pathogen_TSM_scaffold_00033	rest	-	85609	91784	3141	11	cadherin	clean	1	L003849	cadherin	True	True	True	0.999	False	True
+TsM_001119500	pathogen_TSM_scaffold_00033	rest	-	85609	91784	3141	11	cadherin	hc_v0	1	L003849	cadherin	True	True	True	0.999	False	True
+TsM_001119500	pathogen_TSM_scaffold_00033	rest	-	85609	91784	3141	11	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001119500	pathogen_TSM_scaffold_00033	rest	-	85609	91784	3141	11	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001119600	pathogen_TSM_scaffold_00033	rest	-	98698	101291	744	3	cadherin	all	1	L003849	cadherin	True	True	True	0.9583	False	True
+TsM_001119600	pathogen_TSM_scaffold_00033	rest	-	98698	101291	744	3	cadherin	clean	1	L003849	cadherin	True	True	True	0.9583	False	True
+TsM_001119600	pathogen_TSM_scaffold_00033	rest	-	98698	101291	744	3	cadherin	hc_v0	1	L003849	cadherin	True	True	True	0.9583	False	True
+TsM_001119600	pathogen_TSM_scaffold_00033	rest	-	98698	101291	744	3	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001119600	pathogen_TSM_scaffold_00033	rest	-	98698	101291	744	3	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001131300	pathogen_TSM_contig_01689	rest	+	3740	7198	810	3	igsf;ldla	all	1	L004403	ldla	True	True	True	0.9963	False	True
+TsM_001131300	pathogen_TSM_contig_01689	rest	+	3740	7198	810	3	igsf;ldla	clean	1	L004403	ldla	True	True	True	0.9963	False	True
+TsM_001131300	pathogen_TSM_contig_01689	rest	+	3740	7198	810	3	igsf;ldla	hc_v0	1	L004403	ldla	True	True	True	0.9963	False	True
+TsM_001131300	pathogen_TSM_contig_01689	rest	+	3740	7198	810	3	igsf;ldla	hc_v1	0			False	False	False	0.0	False	False
+TsM_001131300	pathogen_TSM_contig_01689	rest	+	3740	7198	810	3	igsf;ldla	hc_v2	0			False	False	False	0.0	False	False
+TsM_001161800	pathogen_TSM_contig_00054	rest	+	138007	142843	1788	4	cadherin	all	1	L002980	cadherin	True	True	True	0.9983	False	False
+TsM_001161800	pathogen_TSM_contig_00054	rest	+	138007	142843	1788	4	cadherin	clean	1	L002980	cadherin	True	True	True	0.9983	False	False
+TsM_001161800	pathogen_TSM_contig_00054	rest	+	138007	142843	1788	4	cadherin	hc_v0	1	L002980	cadherin	True	True	True	0.9983	False	False
+TsM_001161800	pathogen_TSM_contig_00054	rest	+	138007	142843	1788	4	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001161800	pathogen_TSM_contig_00054	rest	+	138007	142843	1788	4	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001163500	pathogen_TSM_contig_03242	rest	-	3660	3974	315	1	fn3;taeniid_onco_antigen	all	0			False	False	False	0.0	False	False
+TsM_001163500	pathogen_TSM_contig_03242	rest	-	3660	3974	315	1	fn3;taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_001163500	pathogen_TSM_contig_03242	rest	-	3660	3974	315	1	fn3;taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_001163500	pathogen_TSM_contig_03242	rest	-	3660	3974	315	1	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001163500	pathogen_TSM_contig_03242	rest	-	3660	3974	315	1	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001171300	pathogen_TSM_contig_00923	rest	-	28433	29568	441	3	fn3;taeniid_onco_antigen	all	1	L004840	fn3	True	True	True	0.7211	False	False
+TsM_001171300	pathogen_TSM_contig_00923	rest	-	28433	29568	441	3	fn3;taeniid_onco_antigen	clean	1	L004840	fn3	True	True	True	0.7211	False	False
+TsM_001171300	pathogen_TSM_contig_00923	rest	-	28433	29568	441	3	fn3;taeniid_onco_antigen	hc_v0	1	L004840	fn3	True	True	True	0.7211	False	False
+TsM_001171300	pathogen_TSM_contig_00923	rest	-	28433	29568	441	3	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001171300	pathogen_TSM_contig_00923	rest	-	28433	29568	441	3	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001172100	pathogen_TSM_contig_00135	rest	-	141266	144338	942	2	cadherin	all	1	L003437	cadherin	True	True	True	0.9968	False	True
+TsM_001172100	pathogen_TSM_contig_00135	rest	-	141266	144338	942	2	cadherin	clean	1	L003437	cadherin	True	True	True	0.9968	False	True
+TsM_001172100	pathogen_TSM_contig_00135	rest	-	141266	144338	942	2	cadherin	hc_v0	1	L003437	cadherin	True	True	True	0.9968	False	True
+TsM_001172100	pathogen_TSM_contig_00135	rest	-	141266	144338	942	2	cadherin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001172100	pathogen_TSM_contig_00135	rest	-	141266	144338	942	2	cadherin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001191800	pathogen_TSM_contig_00018	rest	+	296751	298766	2016	1	igsf	all	1	L005508	igsf	True	True	True	0.9985	False	False
+TsM_001191800	pathogen_TSM_contig_00018	rest	+	296751	298766	2016	1	igsf	clean	1	L005508	igsf	True	True	True	0.9985	False	False
+TsM_001191800	pathogen_TSM_contig_00018	rest	+	296751	298766	2016	1	igsf	hc_v0	1	L005508	igsf	True	True	True	0.9985	False	False
+TsM_001191800	pathogen_TSM_contig_00018	rest	+	296751	298766	2016	1	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_001191800	pathogen_TSM_contig_00018	rest	+	296751	298766	2016	1	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_001192600	pathogen_TSM_contig_01386	rest	-	15636	17275	801	3	taeniid_onco_antigen	all	1	L002905	fn3	True	False	False	0.784	False	False
+TsM_001192600	pathogen_TSM_contig_01386	rest	-	15636	17275	801	3	taeniid_onco_antigen	clean	1	L002905	fn3	True	False	False	0.784	False	False
+TsM_001192600	pathogen_TSM_contig_01386	rest	-	15636	17275	801	3	taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_001192600	pathogen_TSM_contig_01386	rest	-	15636	17275	801	3	taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001192600	pathogen_TSM_contig_01386	rest	-	15636	17275	801	3	taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001193800	pathogen_TSM_contig_00334	rest	-	37652	43527	1914	12	catenin	all	1	L000505	catenin	True	True	True	0.7727	False	False
+TsM_001193800	pathogen_TSM_contig_00334	rest	-	37652	43527	1914	12	catenin	clean	1	L000505	catenin	True	True	True	0.7727	False	False
+TsM_001193800	pathogen_TSM_contig_00334	rest	-	37652	43527	1914	12	catenin	hc_v0	1	L000505	catenin	True	True	True	0.7727	False	False
+TsM_001193800	pathogen_TSM_contig_00334	rest	-	37652	43527	1914	12	catenin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001193800	pathogen_TSM_contig_00334	rest	-	37652	43527	1914	12	catenin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001197400	pathogen_TSM_contig_00666	rest	-	17899	40242	10710	51	egf;laminin	all	1	L001306	laminin	True	True	True	0.9964	False	False
+TsM_001197400	pathogen_TSM_contig_00666	rest	-	17899	40242	10710	51	egf;laminin	clean	1	L001306	laminin	True	True	True	0.9964	False	False
+TsM_001197400	pathogen_TSM_contig_00666	rest	-	17899	40242	10710	51	egf;laminin	hc_v0	1	L001306	laminin	True	True	True	0.9964	False	False
+TsM_001197400	pathogen_TSM_contig_00666	rest	-	17899	40242	10710	51	egf;laminin	hc_v1	0			False	False	False	0.0	False	False
+TsM_001197400	pathogen_TSM_contig_00666	rest	-	17899	40242	10710	51	egf;laminin	hc_v2	0			False	False	False	0.0	False	False
+TsM_001215100	pathogen_TSM_contig_10131	rest	-	41	469	429	1	fn3;taeniid_onco_antigen	all	1	L005587	fn3	True	True	True	0.993	False	False
+TsM_001215100	pathogen_TSM_contig_10131	rest	-	41	469	429	1	fn3;taeniid_onco_antigen	clean	0			False	False	False	0.0	False	False
+TsM_001215100	pathogen_TSM_contig_10131	rest	-	41	469	429	1	fn3;taeniid_onco_antigen	hc_v0	0			False	False	False	0.0	False	False
+TsM_001215100	pathogen_TSM_contig_10131	rest	-	41	469	429	1	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001215100	pathogen_TSM_contig_10131	rest	-	41	469	429	1	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False
+TsM_001218500	pathogen_TSM_contig_00171	rest	+	45843	48110	2268	1	igsf	all	1	L000712	igsf	True	True	True	0.6667	False	False
+TsM_001218500	pathogen_TSM_contig_00171	rest	+	45843	48110	2268	1	igsf	clean	1	L000712	igsf	True	True	True	0.6667	False	False
+TsM_001218500	pathogen_TSM_contig_00171	rest	+	45843	48110	2268	1	igsf	hc_v0	1	L000712	igsf	True	True	True	0.6667	False	False
+TsM_001218500	pathogen_TSM_contig_00171	rest	+	45843	48110	2268	1	igsf	hc_v1	0			False	False	False	0.0	False	False
+TsM_001218500	pathogen_TSM_contig_00171	rest	+	45843	48110	2268	1	igsf	hc_v2	0			False	False	False	0.0	False	False
+TsM_001221200	pathogen_TSM_contig_01050	pilot	+	878	2255	435	3	fn3;taeniid_onco_antigen	all	1	L002877	fn3	True	True	True	1.0	False	False
+TsM_001221200	pathogen_TSM_contig_01050	pilot	+	878	2255	435	3	fn3;taeniid_onco_antigen	clean	1	L002877	fn3	True	True	True	1.0	False	False
+TsM_001221200	pathogen_TSM_contig_01050	pilot	+	878	2255	435	3	fn3;taeniid_onco_antigen	hc_v0	1	L002877	fn3	True	True	True	1.0	False	False
+TsM_001221200	pathogen_TSM_contig_01050	pilot	+	878	2255	435	3	fn3;taeniid_onco_antigen	hc_v1	0			False	False	False	0.0	False	False
+TsM_001221200	pathogen_TSM_contig_01050	pilot	+	878	2255	435	3	fn3;taeniid_onco_antigen	hc_v2	0			False	False	False	0.0	False	False

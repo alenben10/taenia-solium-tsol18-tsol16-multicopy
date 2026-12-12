@@ -1,0 +1,26 @@
+legacy_keyword	table2_count_2024	verbatim_query	corrected_query	family_id	status	note
+Lectin	181402	protein_name:"Lectin"	protein_name:lectin	lectin_other;lectin_ctype;galectin	split	catch-all; split into C-type lectins and galectins (domain-defined) plus a name-only remainder
+Fibronectin	165900	protein_name:"Fibronectin"	protein_name:fibronectin	fn3	kept	mostly FnIII-domain-containing proteins; fibronectin itself is the new family fibronectin_matrix
+Adhesin	105320	protein_name:"Adhesin"	protein_name:adhesin	prok_adhesin	kept	prokaryotic group
+Cadherin	99370	protein_name:"Cadherin"	protein_name:cadherin	cadherin	kept	
+Collagen	97047	protein_name:"Collagen"	protein_name:collagen	collagen	kept	
+Adhesion	92919	protein_name:"Adhesion"	protein_name:"adhesion molecule" OR protein_name:"cell adhesion"	cam_named	narrowed	2024 catch-all also matched focal adhesion kinase, 'transcription activator of adhesion', etc.
+Immunoglobulin	65949	protein_name:"Immunoglobulin"	protein_name:immunoglobulin	igsf	kept	promiscuous domain
+Cell-cell adhesion	56181	protein_name:"Cell-cell adhesion"	protein_name:"cell adhesion"	cam_named	merged	the quoted phrase matches only ~16 names; the 2024 count implies an unquoted (cell AND adhesion) query
+Integrin	46504	protein_name:"Integrin"	protein_name:integrin	integrin	kept	
+Laminin	30582	protein_name:"Laminin"	protein_name:laminin	laminin	kept	
+Protocadherin	28001	protein_name:"Protocadherin"	protein_name:protocadherin	protocadherin	kept	
+Adhesion GPCr	23972	protein_name:"Adhesion GPCr"	protein_name:"adhesion G protein-coupled receptor"	adhesion_gpcr	fixed	UniProt never abbreviates to 'GPCR' in names; merged with GAIN domain
+Claudin	20730	protein_name:"Claudin"	protein_name:claudin	claudin	kept	
+Catenin	19008	protein_name:"Catenin"	protein_name:catenin	catenin	kept	intracellular (junction_cytoplasmic tier)
+Triple Helix Repeat	11192	protein_name:"Triple Helix Repeat"	protein_name:"triple helix repeat"	collagen	merged	same Gly-X-Y repeat as collagen (PF01391)
+Dystrophin	7023	protein_name:"Dystrophin"	protein_name:dystrophin	dystrophin	retained_not_adhesion	cytoskeletal; kept only to relate 2024 tables
+Invasin	5374	protein_name:"Invasin"	protein_name:invasin OR protein_name:intimin	prok_invasin_intimin	kept	prokaryotic group; intimin added (same family)
+Selectin	3164	protein_name:"Selectin"	protein_name:selectin	selectin	kept	
+Vimentin	1646	protein_name:"Vimentin"	protein_name:vimentin	vimentin	retained_not_adhesion	intermediate filament; kept only to relate 2024 tables
+Alpha catulin	1621	protein_name:"Alpha catulin"	protein_name:"alpha-catulin"	alpha_catulin	fixed	UniProt writes 'Alpha-catulin'
+Intercellular adhesion molecule	1596	protein_name:"Intercellular adhesion molecule"	protein_name:"intercellular adhesion molecule"	icam	kept	
+Aggrecan	1415	protein_name:"Aggrecan"	protein_name:aggrecan	aggrecan_link	kept	domain family broadened to all Link-module proteins
+GAIN domain	110	protein_name:"GAIN domain"	protein_name:"GAIN domain"	adhesion_gpcr	merged	GAIN is the defining domain of adhesion GPCRs; selected by Pfam PF16489/PF01825
+Bacteria adhesin	3	protein_name:"Bacteria adhesin"	protein_name:adhesin	prok_adhesin	retired	not a UniProt name; duplicate of Adhesin
+Plekstrin Homology Domain	1	protein_name:"Plekstrin Homology Domain"	protein_name:"pleckstrin homology"	ph_domain	retained_not_adhesion	misspelt in 2024; intracellular lipid-binding domain, not adhesion

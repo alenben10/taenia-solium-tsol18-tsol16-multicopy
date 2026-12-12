@@ -1,0 +1,9 @@
+dataset	file	original	next_legacy_mode	identical
+pilot	loci.tsv	data/search_validation/pilot/loci_c50_orig/pilot.loci.tsv	data/search_validation/rerun_pilot/loci_legacy/pilot.loci.tsv	yes
+pilot	chains.tsv	data/search_validation/pilot/loci_c50_orig/pilot.chains.tsv	data/search_validation/rerun_pilot/loci_legacy/pilot.chains.tsv	yes
+pilot	loci.bed	data/search_validation/pilot/loci_c50_orig/pilot.loci.bed	data/search_validation/rerun_pilot/loci_legacy/pilot.loci.bed	yes
+pilot	loci.gff3	data/search_validation/pilot/loci_c50_orig/pilot.loci.gff3	data/search_validation/rerun_pilot/loci_legacy/pilot.loci.gff3	yes
+pilot	summary_family.tsv	data/search_validation/pilot/loci_c50_orig/pilot.summary_family.tsv	data/search_validation/rerun_pilot/loci_legacy/pilot.summary_family.tsv	yes
+pilot	summary_taxon.tsv	data/search_validation/pilot/loci_c50_orig/pilot.summary_taxon.tsv	data/search_validation/rerun_pilot/loci_legacy/pilot.summary_taxon.tsv	yes
+pilot	summary_family_taxon.tsv	data/search_validation/pilot/loci_c50_orig/pilot.summary_family_taxon.tsv	data/search_validation/rerun_pilot/loci_legacy/pilot.summary_family_taxon.tsv	yes
+pilot	qc.tsv(without seconds_* timing lines)	data/search_validation/pilot/loci_c50_orig/pilot.qc.tsv	data/search_validation/rerun_pilot/loci_legacy/pilot.qc.tsv	yes

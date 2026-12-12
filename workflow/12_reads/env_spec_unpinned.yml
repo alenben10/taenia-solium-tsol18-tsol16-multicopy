@@ -1,0 +1,35 @@
+name: adhesome-reads
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - bwa-mem2
+  - samtools
+  - bcftools
+  - htslib
+  - mosdepth
+  - fastp
+  - sra-tools>=3.1
+  - seqkit
+  - bedtools
+  - minimap2
+  - freebayes
+  - whatshap
+  - kmer-jellyfish
+  - genomescope2
+  - barrnap
+  - blast
+  - diamond
+  - mafft
+  - numpy
+  - pandas
+  - scipy
+  - statsmodels
+  - matplotlib
+  - pysam
+  - biopython
+  - pyfaidx
+  - entrez-direct
+  - pigz

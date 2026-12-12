@@ -1,3 +1,10 @@
+> [!WARNING]
+> **SUPERSEDED — 2024 pipeline section, kept for provenance.** This file and `data/datasets.json` describe the
+> inputs of the 2024 BLASTX pipeline (`data/raw/`, `data/analysis/`, `data/demo/`). The v2 data layer
+> (`data/genomes`, `data/library`, `data/search`, … ) is produced by `workflow/01_data` … `workflow/14_host_interface`;
+> its checksums and sources are in `manifests/data_manifest.tsv`, and what of `data/` is tracked in git is set
+> in `.gitignore`. See [`../docs/LEGACY.md`](../docs/LEGACY.md).
+
 # Data Directory & Exact Input Provenance Guide
 
 This directory stores:

@@ -1,0 +1,113 @@
+<metalink xmlns="http://www.metalinker.org/" version="3.0">
+  <publisher>
+    <name>UniProt Consortium</name>
+    <url>http://www.uniprot.org/</url>
+  </publisher>
+  <license>
+    <name>Creative Commons Attribution 4.0 International (CC BY 4.0)</name>
+    <url>http://creativecommons.org/licenses/by/4.0/</url>
+  </license>
+  <description>UniProt</description>
+  <version>2026_04</version>
+  <files>
+    <file name="UP000030746_225164_additional.dat.gz">
+      <size>6283</size>
+      <verification>
+        <hash type="md5">655d2574e967a2ce0d99d1258916ba02</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.dat.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.dat.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.dat.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164.idmapping.gz">
+      <size>2859758</size>
+      <verification>
+        <hash type="md5">b095ec04023ca1808afbb83600855e06</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.idmapping.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.idmapping.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.idmapping.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164_DNA.fasta.gz">
+      <size>8387927</size>
+      <verification>
+        <hash type="md5">15db69f292e53b9ed06c089ef672ec59</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_DNA.fasta.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_DNA.fasta.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_DNA.fasta.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164.xml.gz">
+      <size>21034812</size>
+      <verification>
+        <hash type="md5">c6e16dca9aa2e4d6f9d556ce99458558</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.xml.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.xml.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.xml.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164.dat.gz">
+      <size>17767533</size>
+      <verification>
+        <hash type="md5">4d0f948e9aec059c3566aa78338ca335</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.dat.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.dat.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.dat.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164.fasta.gz">
+      <size>6042847</size>
+      <verification>
+        <hash type="md5">67517d4797b9cde8f49efa7a6cb4215b</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.fasta.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.fasta.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.fasta.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164.gene2acc.gz">
+      <size>212824</size>
+      <verification>
+        <hash type="md5">88935e6383d6bf5ae80e210a11894255</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.gene2acc.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.gene2acc.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164.gene2acc.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164_additional.fasta.gz">
+      <size>2023</size>
+      <verification>
+        <hash type="md5">1e6d6ce1d46e02df30ec09813b2913ef</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.fasta.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.fasta.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.fasta.gz</url>
+      </resources>
+    </file>
+  <file name="UP000030746_225164_additional.xml.gz">
+      <size>7569</size>
+      <verification>
+        <hash type="md5">7acc76e48a984572e7eb828bb30e5499</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.xml.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.xml.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000030746/UP000030746_225164_additional.xml.gz</url>
+      </resources>
+    </file>
+  </files>
+</metalink>

@@ -1,0 +1,26 @@
+legacy_keyword	table2_2024	uniprotkb_verbatim_today	uniprotkb_corrected_today	library_2024regex_today	family_id	status
+Lectin	181402	168539	168539	163901	lectin_other;lectin_ctype;galectin	split
+Fibronectin	165900	90373	90373	88851	fn3	kept
+Adhesin	105320	33225	33225	32617	prok_adhesin	kept
+Cadherin	99370	80804	80804	78336	cadherin	kept
+Collagen	97047	84320	84320	79547	collagen	kept
+Adhesion	92919	99564	56379	84735	cam_named	narrowed
+Immunoglobulin	65949	61592	61592	55129	igsf	kept
+Cell-cell adhesion	56181	16	49130	16	cam_named	merged
+Integrin	46504	46966	46966	44615	integrin	kept
+Laminin	30582	27131	27131	25020	laminin	kept
+Protocadherin	28001	35142	35142	33402	protocadherin	kept
+Adhesion GPCr	23972	5	30507	1	adhesion_gpcr	fixed
+Claudin	20730	24071	24071	23410	claudin	kept
+Catenin	19008	20947	20947	20417	catenin	kept
+Triple Helix Repeat	11192	7380	7380	7378	collagen	merged
+Dystrophin	7023	7978	7978	5035	dystrophin	retained_not_adhesion
+Invasin	5374	1232	1750	1147	prok_invasin_intimin	kept
+Selectin	3164	3115	3115	3085	selectin	kept
+Vimentin	1646	1488	1488	1363	vimentin	retained_not_adhesion
+Alpha catulin	1621	1867	1867	0	alpha_catulin	fixed
+Intercellular adhesion molecule	1596	1715	1715	1713	icam	kept
+Aggrecan	1415	1860	1860	1860	aggrecan_link	kept
+GAIN domain	110	36	36	36	adhesion_gpcr	merged
+Bacteria adhesin	3	0	33225	0	prok_adhesin	retired
+Plekstrin Homology Domain	1	1	49124	0	ph_domain	retained_not_adhesion

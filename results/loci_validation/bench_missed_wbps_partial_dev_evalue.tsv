@@ -1,0 +1,10 @@
+gene_id	contig	region	strand	start	end	cds_bp	n_cds_exons	longest_exon	gene_families	level	n_hsp_same_strand	max_bits_same_strand	n_anchor_passing	n_hsp_opposite	reason_primary	reasons
+TsM_000632700	pathogen_TSM_contig_00078	rest	-	47893	61635	4962	28	324	collagen	found_only_by_flagged_loci	48479	217.0	24702	6308	only_flagged_loci(L002168:low_complexity)	only_flagged_loci(L002168:low_complexity)
+TsM_000925100	pathogen_TSM_contig_00091	rest	-	131727	139855	3507	19	483	collagen	found_only_by_flagged_loci	46450	308.0	6857	1601	only_flagged_loci(L001451:low_complexity,L001457:low_complexity)	only_flagged_loci(L001451:low_complexity,L001457:low_complexity)
+TsM_000925200	pathogen_TSM_contig_00091	rest	+	154063	162235	5322	24	1226	collagen	found_only_by_flagged_loci	42209	760.0	21718	2892	only_flagged_loci(L001458:low_complexity)	only_flagged_loci(L001458:low_complexity)
+TsM_000925000	pathogen_TSM_contig_00091	rest	-	118083	131493	6900	34	1007	collagen	found_only_by_flagged_loci	68742	673.0	20213	4105	only_flagged_loci(L001451:low_complexity)	only_flagged_loci(L001451:low_complexity)
+TsM_000807400	pathogen_TSM_contig_00004	pilot	+	195863	203227	3942	12	1047	collagen	found_only_by_flagged_loci	32162	689.0	26256	5887	only_flagged_loci(L000066:low_complexity)	only_flagged_loci(L000066:low_complexity)
+TsM_000554300	pathogen_TSM_contig_00685	rest	+	36776	44559	3927	15	801	collagen	found_only_by_flagged_loci	21634	518.0	20048	5156	only_flagged_loci(L001837:low_complexity)	only_flagged_loci(L001837:low_complexity)
+TsM_000554400	pathogen_TSM_contig_00685	rest	-	30284	35846	4074	11	895	collagen	found_only_by_flagged_loci	20872	681.0	17412	4782	only_flagged_loci(L001831:low_complexity)	only_flagged_loci(L001831:low_complexity)
+TsM_000261500	pathogen_TSM_contig_00260	rest	-	27375	32802	3831	11	1486	collagen	found_only_by_flagged_loci	25522	928.0	22471	4366	only_flagged_loci(L003050:low_complexity)	only_flagged_loci(L003050:low_complexity)
+TsM_000649300	pathogen_TSM_contig_00044	rest	+	201874	215406	4986	23	602	collagen	found_only_by_flagged_loci	37403	375.0	21985	4766	only_flagged_loci(L002871:low_complexity)	only_flagged_loci(L002871:low_complexity)

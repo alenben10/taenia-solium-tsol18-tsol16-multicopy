@@ -1,0 +1,3 @@
+path	accession	label	length_expected_esummary	length_observed	md5	url	date	used_by
+data/xspecies_expression/egra_check/AF297617.1.fa	AF297617.1	egra_mito	13588	13588	32a111486d958050fd3f8363a5ef4906	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=AF297617.1&rettype=fasta&retmode=text	2026-12-12	workflow/13_xspecies_expression/11_egra_library_composition.py
+data/xspecies_expression/egra_check/NC_002008.4.fa	NC_002008.4	dog_mito	16727	16727	dda5b4f477c0f285a1c13b00bd198ba2	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002008.4&rettype=fasta&retmode=text	2026-12-12	workflow/13_xspecies_expression/11_egra_library_composition.py

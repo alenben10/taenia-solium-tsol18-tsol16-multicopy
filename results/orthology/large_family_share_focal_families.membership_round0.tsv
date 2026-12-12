@@ -1,0 +1,603 @@
+membership	focal_family	focal_kind	unit	reference	species	observed_copies	observed_total	observed_share	matched_median_share	matched_q1_share	matched_q3_share	matched_pooled_share	percentile_in_matched	ratio_obs_to_matched_median	ratio_obs_to_matched_pooled	expected_copies_from_pooled	n_matched	matched_total_min	matched_total_max	species_name	unit_n_oaf	unit_n_oncA_like	unit_te_derived
+round0	OAF	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tsol_wbps	34	263	0.12928	0.059263	0.020103	0.12788	0.078746	74	2.1814	1.6417	20.71	50	50	185	T. solium			
+round0	OAF	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tsag	45	263	0.1711	0.27021	0.19675	0.33264	0.26736	18	0.63322	0.63996	70.317	50	50	185	T. saginata			
+round0	OAF	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tasi	51	263	0.19392	0.25	0.19048	0.30468	0.2511	26	0.77567	0.77226	66.04	50	50	185	T. asiatica			
+round0	OAF	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tmul	67	263	0.25475	0.30054	0.19423	0.42736	0.33124	38	0.84766	0.76908	87.117	50	50	185	T. multiceps			
+round0	OAF	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	htae	28	263	0.10646	0.010929	0	0.023353	0.017654	98	9.7412	6.0306	4.643	50	50	185	H. taeniaeformis			
+round0	OAF	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	emul	15	263	0.057034	0.0098544	0	0.018283	0.017886	94	5.7877	3.1887	4.7041	50	50	185	E. multilocularis			
+round0	OAF	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	egra	23	263	0.087452	0.0034014	0	0.019231	0.036005	94	25.711	2.4289	9.4692	50	50	185	E. granulosus			
+round0	OAF	membership_table	whole_family(gene set)	N7_all_excl_focal	tsol_wbps	34	263	0.12928	0.062459	0.020103	0.13331	0.085464	72	2.0698	1.5127	22.477	50	52	185	T. solium			
+round0	OAF	membership_table	whole_family(gene set)	N7_all_excl_focal	tsag	45	263	0.1711	0.26403	0.19675	0.33264	0.26492	18	0.64805	0.64588	69.673	50	52	185	T. saginata			
+round0	OAF	membership_table	whole_family(gene set)	N7_all_excl_focal	tasi	51	263	0.19392	0.24853	0.19048	0.29819	0.24856	26	0.78026	0.78016	65.371	50	52	185	T. asiatica			
+round0	OAF	membership_table	whole_family(gene set)	N7_all_excl_focal	tmul	67	263	0.25475	0.29407	0.18901	0.42736	0.32251	42	0.8663	0.78992	84.819	50	52	185	T. multiceps			
+round0	OAF	membership_table	whole_family(gene set)	N7_all_excl_focal	htae	28	263	0.10646	0.011377	0	0.023353	0.017738	98	9.3579	6.0021	4.6651	50	52	185	H. taeniaeformis			
+round0	OAF	membership_table	whole_family(gene set)	N7_all_excl_focal	emul	15	263	0.057034	0.0098544	0	0.018283	0.029026	92	5.7877	1.965	7.6337	50	52	185	E. multilocularis			
+round0	OAF	membership_table	whole_family(gene set)	N7_all_excl_focal	egra	23	263	0.087452	0	0	0.01914	0.03179	96		2.751	8.3607	50	52	185	E. granulosus			
+round0	OAF	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tsol_wbps	34	263	0.12928	0.13028	0.065849	0.16927	0.1109	50	0.99231	1.1657	29.167	50	73	272	T. solium			
+round0	OAF	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tsag	45	263	0.1711	0.22162	0.16139	0.27801	0.23182	32	0.77206	0.7381	60.968	50	73	272	T. saginata			
+round0	OAF	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tasi	51	263	0.19392	0.19884	0.15555	0.26479	0.21508	48	0.97525	0.90161	56.566	50	73	272	T. asiatica			
+round0	OAF	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tmul	67	263	0.25475	0.21927	0.13963	0.31131	0.26091	62	1.1618	0.9764	68.619	50	73	272	T. multiceps			
+round0	OAF	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	htae	28	263	0.10646	0.049118	0.023256	0.092315	0.055529	80	2.1675	1.9172	14.604	50	73	272	H. taeniaeformis			
+round0	OAF	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	emul	15	263	0.057034	0.063498	0.023567	0.10956	0.066479	42	0.89821	0.85793	17.484	50	73	272	E. multilocularis			
+round0	OAF	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	egra	23	263	0.087452	0.036334	0.013714	0.10399	0.059284	70	2.4069	1.4752	15.592	50	73	272	E. granulosus			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tsol_wbps	18	205	0.087805	0.059263	0.020103	0.12788	0.078746	60	1.4816	1.115	16.143	50	50	185	T. solium			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tsag	49	205	0.23902	0.27021	0.19675	0.33264	0.26736	38	0.88459	0.89401	54.81	50	50	185	T. saginata			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tasi	40	205	0.19512	0.25	0.19048	0.30468	0.2511	26	0.78049	0.77706	51.476	50	50	185	T. asiatica			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tmul	64	205	0.3122	0.30054	0.19423	0.42736	0.33124	52	1.0388	0.9425	67.905	50	50	185	T. multiceps			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	htae	19	205	0.092683	0.010929	0	0.023353	0.017654	96	8.4802	5.25	3.619	50	50	185	H. taeniaeformis			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	emul	2	205	0.0097561	0.0098544	0	0.018283	0.017886	50	0.99003	0.54545	3.6667	50	50	185	E. multilocularis			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	egra	13	205	0.063415	0.0034014	0	0.019231	0.036005	90	18.644	1.7613	7.381	50	50	185	E. granulosus			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tsol_wbps	18	205	0.087805	0.062459	0.020103	0.13331	0.085464	58	1.4058	1.0274	17.52	50	52	185	T. solium			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tsag	49	205	0.23902	0.26403	0.19675	0.33264	0.26492	38	0.9053	0.90227	54.308	50	52	185	T. saginata			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tasi	40	205	0.19512	0.24853	0.19048	0.29819	0.24856	26	0.78511	0.78501	50.955	50	52	185	T. asiatica			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tmul	64	205	0.3122	0.29407	0.18901	0.42736	0.32251	54	1.0616	0.96803	66.114	50	52	185	T. multiceps			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	htae	19	205	0.092683	0.011377	0	0.023353	0.017738	96	8.1466	5.2252	3.6363	50	52	185	H. taeniaeformis			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	emul	2	205	0.0097561	0.0098544	0	0.018283	0.029026	50	0.99003	0.33612	5.9502	50	52	185	E. multilocularis			
+round0	oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	egra	13	205	0.063415	0	0	0.01914	0.03179	92		1.9948	6.5169	50	52	185	E. granulosus			
+round0	oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tsol_wbps	18	205	0.087805	0.13028	0.065849	0.16927	0.1109	32	0.67398	0.79173	22.735	50	73	272	T. solium			
+round0	oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tsag	49	205	0.23902	0.22162	0.16139	0.27801	0.23182	62	1.0785	1.0311	47.522	50	73	272	T. saginata			
+round0	oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tasi	40	205	0.19512	0.19884	0.15555	0.26479	0.21508	48	0.98132	0.90721	44.091	50	73	272	T. asiatica			
+round0	oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tmul	64	205	0.3122	0.21927	0.13963	0.31131	0.26091	74	1.4238	1.1966	53.487	50	73	272	T. multiceps			
+round0	oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	htae	19	205	0.092683	0.049118	0.023256	0.092315	0.055529	74	1.8869	1.6691	11.384	50	73	272	H. taeniaeformis			
+round0	oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	emul	2	205	0.0097561	0.063498	0.023567	0.10956	0.066479	4	0.15364	0.14675	13.628	50	73	272	E. multilocularis			
+round0	oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	egra	13	205	0.063415	0.036334	0.013714	0.10399	0.059284	62	1.7453	1.0697	12.153	50	73	272	E. granulosus			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tsol_wbps	52	468	0.11111	0.059263	0.020103	0.12788	0.078746	70	1.8749	1.411	36.853	50	50	185	T. solium			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tsag	94	468	0.20085	0.27021	0.19675	0.33264	0.26736	26	0.74333	0.75124	125.13	50	50	185	T. saginata			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tasi	91	468	0.19444	0.25	0.19048	0.30468	0.2511	26	0.77778	0.77436	117.52	50	50	185	T. asiatica			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	tmul	131	468	0.27991	0.30054	0.19423	0.42736	0.33124	38	0.93138	0.84504	155.02	50	50	185	T. multiceps			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	htae	47	468	0.10043	0.010929	0	0.023353	0.017654	98	9.1888	5.6887	8.262	50	50	185	H. taeniaeformis			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	emul	17	468	0.036325	0.0098544	0	0.018283	0.017886	84	3.6862	2.0309	8.3707	50	50	185	E. multilocularis			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_excl_TE_excl_focal	egra	36	468	0.076923	0.0034014	0	0.019231	0.036005	93	22.615	2.1365	16.85	50	50	185	E. granulosus			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tsol_wbps	52	468	0.11111	0.062459	0.020103	0.13331	0.085464	68	1.7789	1.3001	39.997	50	52	185	T. solium			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tsag	94	468	0.20085	0.26403	0.19675	0.33264	0.26492	26	0.76074	0.75818	123.98	50	52	185	T. saginata			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tasi	91	468	0.19444	0.24853	0.19048	0.29819	0.24856	26	0.78238	0.78228	116.33	50	52	185	T. asiatica			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	tmul	131	468	0.27991	0.29407	0.18901	0.42736	0.32251	42	0.95187	0.86793	150.93	50	52	185	T. multiceps			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	htae	47	468	0.10043	0.011377	0	0.023353	0.017738	98	8.8273	5.6618	8.3013	50	52	185	H. taeniaeformis			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	emul	17	468	0.036325	0.0098544	0	0.018283	0.029026	84	3.6862	1.2515	13.584	50	52	185	E. multilocularis			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	N7_all_excl_focal	egra	36	468	0.076923	0	0	0.01914	0.03179	95		2.4197	14.878	50	52	185	E. granulosus			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tsol_wbps	52	468	0.11111	0.13028	0.065849	0.16927	0.1109	44	0.85287	1.0019	51.902	50	73	272	T. solium			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tsag	94	468	0.20085	0.22162	0.16139	0.27801	0.23182	40	0.9063	0.86644	108.49	50	73	272	T. saginata			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tasi	91	468	0.19444	0.19884	0.15555	0.26479	0.21508	48	0.97791	0.90406	100.66	50	73	272	T. asiatica			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	tmul	131	468	0.27991	0.21927	0.13963	0.31131	0.26091	64	1.2766	1.0728	122.11	50	73	272	T. multiceps			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	htae	47	468	0.10043	0.049118	0.023256	0.092315	0.055529	78	2.0446	1.8085	25.988	50	73	272	H. taeniaeformis			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	emul	17	468	0.036325	0.063498	0.023567	0.10956	0.066479	36	0.57206	0.54641	31.112	50	73	272	E. multilocularis			
+round0	OAF+oncA_like	membership_table	whole_family(gene set)	rootOG_excl_TE_excl_focal	egra	36	468	0.076923	0.036334	0.013714	0.10399	0.059284	68	2.1171	1.2975	27.745	50	73	272	E. granulosus			
+round0	OAF_unit	N7_unit	N7.HOG0000058	N7_excl_TE_excl_focal	tsol_wbps	10	138	0.072464	0.059263	0.020103	0.12788	0.078746	54	1.2228	0.92023	10.867	50	50	185	T. solium	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000058	N7_excl_TE_excl_focal	tsag	48	138	0.34783	0.27021	0.19675	0.33264	0.26736	82	1.2873	1.3009	36.896	50	50	185	T. saginata	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000058	N7_excl_TE_excl_focal	tasi	40	138	0.28986	0.25	0.19048	0.30468	0.2511	72	1.1594	1.1543	34.652	50	50	185	T. asiatica	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000058	N7_excl_TE_excl_focal	tmul	16	138	0.11594	0.30054	0.19423	0.42736	0.33124	12	0.38578	0.35002	45.711	50	50	185	T. multiceps	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000058	N7_excl_TE_excl_focal	htae	0	138	0	0.010929	0	0.023353	0.017654	19	0	0	2.4362	50	50	185	H. taeniaeformis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000058	N7_excl_TE_excl_focal	emul	23	138	0.16667	0.0098544	0	0.018283	0.017886	98	16.913	9.3182	2.4683	50	50	185	E. multilocularis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000058	N7_excl_TE_excl_focal	egra	1	138	0.0072464	0.0034014	0	0.019231	0.036005	54	2.1304	0.20126	4.9686	50	50	185	E. granulosus	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000127	N7_excl_TE_excl_focal	tsol_wbps	7	68	0.10294	0.072763	0.02186	0.13942	0.091217	64	1.4148	1.1285	6.2028	50	42	103	T. solium	12	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000127	N7_excl_TE_excl_focal	tsag	14	68	0.20588	0.24438	0.18671	0.31593	0.23883	34	0.84247	0.86205	16.24	50	42	103	T. saginata	12	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000127	N7_excl_TE_excl_focal	tasi	17	68	0.25	0.22724	0.15865	0.28853	0.22342	54	1.1002	1.119	15.193	50	42	103	T. asiatica	12	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000127	N7_excl_TE_excl_focal	tmul	20	68	0.29412	0.29407	0.20085	0.42106	0.3433	50	1.0002	0.85674	23.344	50	42	103	T. multiceps	12	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000127	N7_excl_TE_excl_focal	htae	8	68	0.11765	0.01605	0	0.023539	0.020031	98	7.3299	5.8733	1.3621	50	42	103	H. taeniaeformis	12	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000127	N7_excl_TE_excl_focal	emul	1	68	0.014706	0.012293	0	0.022101	0.023421	56	1.1963	0.6279	1.5926	50	42	103	E. multilocularis	12	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000127	N7_excl_TE_excl_focal	egra	1	68	0.014706	0.013553	0	0.023329	0.059784	52	1.0851	0.24598	4.0653	50	42	103	E. granulosus	12	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000128	N7_excl_TE_excl_focal	tsol_wbps	0	1	0	0	0	1	0.3	35		0	0.3	50	1	1	T. solium	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000128	N7_excl_TE_excl_focal	tsag	0	1	0	0	0	0	0.06	47		0	0.06	50	1	1	T. saginata	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000128	N7_excl_TE_excl_focal	tasi	0	1	0	0	0	0	0.02	49		0	0.02	50	1	1	T. asiatica	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000128	N7_excl_TE_excl_focal	tmul	0	1	0	0	0	0	0.08	46		0	0.08	50	1	1	T. multiceps	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000128	N7_excl_TE_excl_focal	htae	1	1	1	0	0	1	0.42	79		2.381	0.42	50	1	1	H. taeniaeformis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000128	N7_excl_TE_excl_focal	emul	0	1	0	0	0	0	0.08	46		0	0.08	50	1	1	E. multilocularis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000128	N7_excl_TE_excl_focal	egra	0	1	0	0	0	0	0.04	48		0	0.04	50	1	1	E. granulosus	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000129	N7_excl_TE_excl_focal	tsol_wbps	5	10	0.5	0.2	0.1	0.2	0.172	100	2.5	2.907	1.72	50	10	10	T. solium	6	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000129	N7_excl_TE_excl_focal	tsag	1	10	0.1	0.1	0.1	0.1	0.12	46	1	0.83333	1.2	50	10	10	T. saginata	6	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000129	N7_excl_TE_excl_focal	tasi	2	10	0.2	0.1	0.1	0.2	0.142	77	2	1.4085	1.42	50	10	10	T. asiatica	6	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000129	N7_excl_TE_excl_focal	tmul	2	10	0.2	0.1	0.1	0.1	0.114	88	2	1.7544	1.14	50	10	10	T. multiceps	6	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000129	N7_excl_TE_excl_focal	htae	0	10	0	0.2	0.1	0.275	0.182	4	0	0	1.82	50	10	10	H. taeniaeformis	6	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000129	N7_excl_TE_excl_focal	emul	0	10	0	0.1	0.1	0.2	0.156	3	0	0	1.56	50	10	10	E. multilocularis	6	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000129	N7_excl_TE_excl_focal	egra	0	10	0	0.1	0.1	0.1	0.114	6	0	0	1.14	50	10	10	E. granulosus	6	0	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000130	N7_excl_TE_excl_focal	tsol_wbps	0	6	0	0.16667	0.16667	0.16667	0.14	8	0	0	0.84	50	6	6	T. solium	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000130	N7_excl_TE_excl_focal	tsag	0	6	0	0.16667	0.16667	0.16667	0.16667	4	0	0	1	50	6	6	T. saginata	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000130	N7_excl_TE_excl_focal	tasi	0	6	0	0.16667	0.16667	0.16667	0.16	5	0	0	0.96	50	6	6	T. asiatica	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000130	N7_excl_TE_excl_focal	tmul	2	6	0.33333	0.16667	0	0.16667	0.12333	93	2	2.7027	0.74	50	6	6	T. multiceps	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000130	N7_excl_TE_excl_focal	htae	3	6	0.5	0.16667	0	0.16667	0.10667	100	3	4.6875	0.64	50	6	6	H. taeniaeformis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000130	N7_excl_TE_excl_focal	emul	0	6	0	0.16667	0.16667	0.16667	0.18667	1	0	0	1.12	50	6	6	E. multilocularis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000130	N7_excl_TE_excl_focal	egra	1	6	0.16667	0.16667	0	0.16667	0.11667	65	1	1.4286	0.7	50	6	6	E. granulosus	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000131	N7_excl_TE_excl_focal	tsol_wbps	0	3	0	0.16667	0	0.33333	0.18	25	0	0	0.54	50	3	3	T. solium	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000131	N7_excl_TE_excl_focal	tsag	1	3	0.33333	0	0	0.25	0.093333	86		3.5714	0.28	50	3	3	T. saginata	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000131	N7_excl_TE_excl_focal	tasi	0	3	0	0	0	0	0.086667	39		0	0.26	50	3	3	T. asiatica	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000131	N7_excl_TE_excl_focal	tmul	0	3	0	0	0	0	0.10667	39		0	0.32	50	3	3	T. multiceps	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000131	N7_excl_TE_excl_focal	htae	1	3	0.33333	0	0	0.33333	0.12	82		2.7778	0.36	50	3	3	H. taeniaeformis	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000131	N7_excl_TE_excl_focal	emul	0	3	0	0.33333	0	0.33333	0.24667	19	0	0	0.74	50	3	3	E. multilocularis	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000131	N7_excl_TE_excl_focal	egra	1	3	0.33333	0	0	0.33333	0.16667	76		2	0.5	50	3	3	E. granulosus	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000132	N7_excl_TE_excl_focal	tsol_wbps	1	5	0.2	0.2	0.2	0.2	0.164	59	1	1.2195	0.82	50	5	5	T. solium	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000132	N7_excl_TE_excl_focal	tsag	1	5	0.2	0.2	0	0.2	0.136	66	1	1.4706	0.68	50	5	5	T. saginata	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000132	N7_excl_TE_excl_focal	tasi	2	5	0.4	0.2	0	0.2	0.132	95	2	3.0303	0.66	50	5	5	T. asiatica	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000132	N7_excl_TE_excl_focal	tmul	0	5	0	0.2	0	0.2	0.124	22	0	0	0.62	50	5	5	T. multiceps	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000132	N7_excl_TE_excl_focal	htae	1	5	0.2	0.2	0	0.2	0.144	69	1	1.3889	0.72	50	5	5	H. taeniaeformis	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000132	N7_excl_TE_excl_focal	emul	0	5	0	0.2	0	0.2	0.156	18	0	0	0.78	50	5	5	E. multilocularis	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000132	N7_excl_TE_excl_focal	egra	0	5	0	0.2	0	0.2	0.144	18	0	0	0.72	50	5	5	E. granulosus	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000133	N7_excl_TE_excl_focal	tsol_wbps	2	8	0.25	0.125	0.125	0.125	0.145	88	2	1.7241	1.16	50	8	8	T. solium	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000133	N7_excl_TE_excl_focal	tsag	2	8	0.25	0.125	0.125	0.125	0.1225	96	2	2.0408	0.98	50	8	8	T. saginata	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000133	N7_excl_TE_excl_focal	tasi	2	8	0.25	0.125	0.125	0.125	0.12	96	2	2.0833	0.96	50	8	8	T. asiatica	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000133	N7_excl_TE_excl_focal	tmul	1	8	0.125	0.125	0.125	0.125	0.13	50	1	0.96154	1.04	50	8	8	T. multiceps	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000133	N7_excl_TE_excl_focal	htae	1	8	0.125	0.125	0.125	0.25	0.1625	35	1	0.76923	1.3	50	8	8	H. taeniaeformis	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000133	N7_excl_TE_excl_focal	emul	0	8	0	0.125	0.125	0.125	0.16	3	0	0	1.28	50	8	8	E. multilocularis	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000133	N7_excl_TE_excl_focal	egra	0	8	0	0.125	0.125	0.125	0.16	4	0	0	1.28	50	8	8	E. granulosus	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000134	N7_excl_TE_excl_focal	tsol_wbps	1	16	0.0625	0.125	0.059743	0.1875	0.12669	33	0.5	0.49333	2.0271	50	16	17	T. solium	0	16	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000134	N7_excl_TE_excl_focal	tsag	2	16	0.125	0.1875	0.125	0.23529	0.17958	30	0.66667	0.69606	2.8733	50	16	17	T. saginata	0	16	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000134	N7_excl_TE_excl_focal	tasi	3	16	0.1875	0.1875	0.125	0.24632	0.18573	58	1	1.0095	2.9717	50	16	17	T. asiatica	0	16	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000134	N7_excl_TE_excl_focal	tmul	2	16	0.125	0.125	0.0625	0.25	0.22263	44	1	0.56146	3.5621	50	16	17	T. multiceps	0	16	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000134	N7_excl_TE_excl_focal	htae	0	16	0	0.090074	0	0.125	0.10086	21	0	0	1.6138	50	16	17	H. taeniaeformis	0	16	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000134	N7_excl_TE_excl_focal	emul	1	16	0.0625	0.0625	0.058824	0.125	0.10578	42	1	0.59084	1.6925	50	16	17	E. multilocularis	0	16	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000134	N7_excl_TE_excl_focal	egra	7	16	0.4375	0.0625	0	0.125	0.078721	100	7	5.5576	1.2595	50	16	17	E. granulosus	0	16	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000135	N7_excl_TE_excl_focal	tsol_wbps	1	7	0.14286	0.14286	0.14286	0.14286	0.15143	50	1	0.9434	1.06	50	7	7	T. solium	0	7	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000135	N7_excl_TE_excl_focal	tsag	2	7	0.28571	0.14286	0.14286	0.14286	0.14	96	2	2.0408	0.98	50	7	7	T. saginata	0	7	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000135	N7_excl_TE_excl_focal	tasi	2	7	0.28571	0.14286	0.14286	0.14286	0.13714	96	2	2.0833	0.96	50	7	7	T. asiatica	0	7	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000135	N7_excl_TE_excl_focal	tmul	1	7	0.14286	0.14286	0.14286	0.14286	0.15429	52	1	0.92593	1.08	50	7	7	T. multiceps	0	7	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000135	N7_excl_TE_excl_focal	htae	0	7	0	0.14286	0.14286	0.14286	0.12571	8	0	0	0.88	50	7	7	H. taeniaeformis	0	7	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000135	N7_excl_TE_excl_focal	emul	0	7	0	0.14286	0.14286	0.14286	0.16571	3	0	0	1.16	50	7	7	E. multilocularis	0	7	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000135	N7_excl_TE_excl_focal	egra	1	7	0.14286	0.14286	0.14286	0.14286	0.12571	57	1	1.1364	0.88	50	7	7	E. granulosus	0	7	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000136	N7_excl_TE_excl_focal	tsol_wbps	1	5	0.2	0.2	0.2	0.2	0.164	59	1	1.2195	0.82	50	5	5	T. solium	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000136	N7_excl_TE_excl_focal	tsag	1	5	0.2	0.2	0	0.2	0.136	66	1	1.4706	0.68	50	5	5	T. saginata	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000136	N7_excl_TE_excl_focal	tasi	1	5	0.2	0.2	0	0.2	0.132	68	1	1.5152	0.66	50	5	5	T. asiatica	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000136	N7_excl_TE_excl_focal	tmul	1	5	0.2	0.2	0	0.2	0.124	69	1	1.6129	0.62	50	5	5	T. multiceps	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000136	N7_excl_TE_excl_focal	htae	1	5	0.2	0.2	0	0.2	0.144	69	1	1.3889	0.72	50	5	5	H. taeniaeformis	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000136	N7_excl_TE_excl_focal	emul	0	5	0	0.2	0	0.2	0.156	18	0	0	0.78	50	5	5	E. multilocularis	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000136	N7_excl_TE_excl_focal	egra	0	5	0	0.2	0	0.2	0.144	18	0	0	0.72	50	5	5	E. granulosus	0	5	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000137	N7_excl_TE_excl_focal	tsol_wbps	1	12	0.083333	0.083333	0.083333	0.16667	0.135	29	1	0.61728	1.62	50	12	12	T. solium	0	12	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000137	N7_excl_TE_excl_focal	tsag	1	12	0.083333	0.083333	0.083333	0.16667	0.12833	34	1	0.64935	1.54	50	12	12	T. saginata	0	12	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000137	N7_excl_TE_excl_focal	tasi	1	12	0.083333	0.083333	0.083333	0.25	0.155	29	1	0.53763	1.86	50	12	12	T. asiatica	0	12	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000137	N7_excl_TE_excl_focal	tmul	2	12	0.16667	0.083333	0.083333	0.16667	0.13667	70	2	1.2195	1.64	50	12	12	T. multiceps	0	12	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000137	N7_excl_TE_excl_focal	htae	7	12	0.58333	0.083333	0.083333	0.16667	0.145	100	7	4.023	1.74	50	12	12	H. taeniaeformis	0	12	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000137	N7_excl_TE_excl_focal	emul	0	12	0	0.083333	0.083333	0.16667	0.155	3	0	0	1.86	50	12	12	E. multilocularis	0	12	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000137	N7_excl_TE_excl_focal	egra	0	12	0	0.083333	0.083333	0.16667	0.145	8	0	0	1.74	50	12	12	E. granulosus	0	12	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000138	N7_excl_TE_excl_focal	tsol_wbps	0	6	0	0.16667	0.16667	0.16667	0.14	8	0	0	0.84	50	6	6	T. solium	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000138	N7_excl_TE_excl_focal	tsag	1	6	0.16667	0.16667	0.16667	0.16667	0.16667	51	1	1	1	50	6	6	T. saginata	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000138	N7_excl_TE_excl_focal	tasi	1	6	0.16667	0.16667	0.16667	0.16667	0.16	52	1	1.0417	0.96	50	6	6	T. asiatica	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000138	N7_excl_TE_excl_focal	tmul	2	6	0.33333	0.16667	0	0.16667	0.12333	93	2	2.7027	0.74	50	6	6	T. multiceps	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000138	N7_excl_TE_excl_focal	htae	0	6	0	0.16667	0	0.16667	0.10667	19	0	0	0.64	50	6	6	H. taeniaeformis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000138	N7_excl_TE_excl_focal	emul	1	6	0.16667	0.16667	0.16667	0.16667	0.18667	48	1	0.89286	1.12	50	6	6	E. multilocularis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000138	N7_excl_TE_excl_focal	egra	1	6	0.16667	0.16667	0	0.16667	0.11667	65	1	1.4286	0.7	50	6	6	E. granulosus	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000139	N7_excl_TE_excl_focal	tsol_wbps	3	19	0.15789	0.15	0.066667	0.20789	0.14958	58	1.0526	1.0556	2.8421	50	18	20	T. solium	0	19	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000139	N7_excl_TE_excl_focal	tsag	8	19	0.42105	0.16667	0.11111	0.24306	0.18724	98	2.5263	2.2488	3.5575	50	18	20	T. saginata	0	19	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000139	N7_excl_TE_excl_focal	tasi	3	19	0.15789	0.15789	0.10526	0.22222	0.17364	49	1	0.90932	3.2992	50	18	20	T. asiatica	0	19	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000139	N7_excl_TE_excl_focal	tmul	3	19	0.15789	0.2	0.10526	0.34583	0.25314	41	0.78947	0.62375	4.8096	50	18	20	T. multiceps	0	19	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000139	N7_excl_TE_excl_focal	htae	0	19	0	0.052632	0	0.10526	0.07113	17	0	0	1.3515	50	18	20	H. taeniaeformis	0	19	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000139	N7_excl_TE_excl_focal	emul	0	19	0	0.054094	0	0.10526	0.07636	15	0	0	1.4508	50	18	20	E. multilocularis	0	19	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000139	N7_excl_TE_excl_focal	egra	2	19	0.10526	0.052632	0	0.055556	0.088912	77	2	1.1839	1.6893	50	18	20	E. granulosus	0	19	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000140	N7_excl_TE_excl_focal	tsol_wbps	9	96	0.09375	0.059263	0.020103	0.12788	0.078746	60	1.5819	1.1905	7.5596	50	50	185	T. solium	0	66	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000140	N7_excl_TE_excl_focal	tsag	29	96	0.30208	0.27021	0.19675	0.33264	0.26736	62	1.118	1.1299	25.667	50	50	185	T. saginata	0	66	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000140	N7_excl_TE_excl_focal	tasi	23	96	0.23958	0.25	0.19048	0.30468	0.2511	48	0.95833	0.95412	24.106	50	50	185	T. asiatica	0	66	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000140	N7_excl_TE_excl_focal	tmul	31	96	0.32292	0.30054	0.19423	0.42736	0.33124	54	1.0745	0.97486	31.799	50	50	185	T. multiceps	0	66	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000140	N7_excl_TE_excl_focal	htae	4	96	0.041667	0.010929	0	0.023353	0.017654	88	3.8124	2.3602	1.6948	50	50	185	H. taeniaeformis	0	66	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000140	N7_excl_TE_excl_focal	emul	0	96	0	0.0098544	0	0.018283	0.017886	20	0	0	1.7171	50	50	185	E. multilocularis	0	66	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000140	N7_excl_TE_excl_focal	egra	0	96	0	0.0034014	0	0.019231	0.036005	25	0	0	3.4564	50	50	185	E. granulosus	0	66	0
+round0	OAF_unit	N7_unit	N7.HOG0000505	N7_excl_TE_excl_focal	tsol_wbps	6	70	0.085714	0.072763	0.02186	0.13942	0.091217	56	1.178	0.93967	6.3852	50	42	103	T. solium	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000505	N7_excl_TE_excl_focal	tsag	14	70	0.2	0.24438	0.18671	0.31593	0.23883	34	0.8184	0.83742	16.718	50	42	103	T. saginata	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000505	N7_excl_TE_excl_focal	tasi	18	70	0.25714	0.22724	0.15865	0.28853	0.22342	56	1.1316	1.1509	15.639	50	42	103	T. asiatica	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000505	N7_excl_TE_excl_focal	tmul	21	70	0.3	0.29407	0.20085	0.42106	0.3433	53	1.0202	0.87388	24.031	50	42	103	T. multiceps	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000505	N7_excl_TE_excl_focal	htae	0	70	0	0.01605	0	0.023539	0.020031	18	0	0	1.4022	50	42	103	H. taeniaeformis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000505	N7_excl_TE_excl_focal	emul	5	70	0.071429	0.012293	0	0.022101	0.023421	92	5.8107	3.0498	1.6394	50	42	103	E. multilocularis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000505	N7_excl_TE_excl_focal	egra	6	70	0.085714	0.013553	0	0.023329	0.059784	88	6.3243	1.4337	4.1849	50	42	103	E. granulosus	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000662	N7_excl_TE_excl_focal	tsol_wbps	11	40	0.275	0.090909	0.028571	0.1504	0.099186	98	3.025	2.7726	3.9674	50	33	49	T. solium	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000662	N7_excl_TE_excl_focal	tsag	6	40	0.15	0.20882	0.12525	0.25	0.19888	30	0.71833	0.75422	7.9552	50	33	49	T. saginata	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000662	N7_excl_TE_excl_focal	tasi	11	40	0.275	0.21739	0.12436	0.28247	0.20346	74	1.265	1.3516	8.1384	50	33	49	T. asiatica	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000662	N7_excl_TE_excl_focal	tmul	9	40	0.225	0.31667	0.15168	0.49342	0.35758	38	0.71053	0.62923	14.303	50	33	49	T. multiceps	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000662	N7_excl_TE_excl_focal	htae	2	40	0.05	0.021981	0	0.04878	0.027976	77	2.2747	1.7873	1.119	50	33	49	H. taeniaeformis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000662	N7_excl_TE_excl_focal	emul	1	40	0.025	0.025016	0	0.081081	0.049339	50	0.99938	0.5067	1.9736	50	33	49	E. multilocularis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000662	N7_excl_TE_excl_focal	egra	0	40	0	0.021981	0	0.041444	0.063581	21	0	0	2.5432	50	33	49	E. granulosus	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000869	N7_excl_TE_excl_focal	tsol_wbps	8	67	0.1194	0.072763	0.02186	0.13942	0.091217	66	1.641	1.309	6.1116	50	42	103	T. solium	67	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000869	N7_excl_TE_excl_focal	tsag	17	67	0.25373	0.24438	0.18671	0.31593	0.23883	56	1.0383	1.0624	16.002	50	42	103	T. saginata	67	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000869	N7_excl_TE_excl_focal	tasi	17	67	0.25373	0.22724	0.15865	0.28853	0.22342	56	1.1166	1.1357	14.969	50	42	103	T. asiatica	67	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000869	N7_excl_TE_excl_focal	tmul	12	67	0.1791	0.29407	0.20085	0.42106	0.3433	18	0.60906	0.52172	23.001	50	42	103	T. multiceps	67	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000869	N7_excl_TE_excl_focal	htae	6	67	0.089552	0.01605	0	0.023539	0.020031	96	5.5795	4.4707	1.3421	50	42	103	H. taeniaeformis	67	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000869	N7_excl_TE_excl_focal	emul	3	67	0.044776	0.012293	0	0.022101	0.023421	82	3.6425	1.9118	1.5692	50	42	103	E. multilocularis	67	0	0
+round0	OAF_unit	N7_unit	N7.HOG0000869	N7_excl_TE_excl_focal	egra	4	67	0.059701	0.013553	0	0.023329	0.059784	84	4.405	0.99862	4.0055	50	42	103	E. granulosus	67	0	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000871	N7_excl_TE_excl_focal	tsol_wbps	1	67	0.014925	0.072763	0.02186	0.13942	0.091217	17	0.20512	0.16362	6.1116	50	42	103	T. solium	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000871	N7_excl_TE_excl_focal	tsag	8	67	0.1194	0.24438	0.18671	0.31593	0.23883	20	0.4886	0.49995	16.002	50	42	103	T. saginata	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000871	N7_excl_TE_excl_focal	tasi	3	67	0.044776	0.22724	0.15865	0.28853	0.22342	8	0.19705	0.20041	14.969	50	42	103	T. asiatica	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000871	N7_excl_TE_excl_focal	tmul	55	67	0.8209	0.29407	0.20085	0.42106	0.3433	92	2.7915	2.3912	23.001	50	42	103	T. multiceps	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000871	N7_excl_TE_excl_focal	htae	0	67	0	0.01605	0	0.023539	0.020031	18	0	0	1.3421	50	42	103	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000871	N7_excl_TE_excl_focal	emul	0	67	0	0.012293	0	0.022101	0.023421	19	0	0	1.5692	50	42	103	E. multilocularis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0000871	N7_excl_TE_excl_focal	egra	0	67	0	0.013553	0	0.023329	0.059784	21	0	0	4.0055	50	42	103	E. granulosus	0	2	0
+round0	OAF_unit	N7_unit	N7.HOG0001060	N7_excl_TE_excl_focal	tsol_wbps	2	34	0.058824	0.11324	0.039751	0.16554	0.11384	28	0.51947	0.51672	3.8706	50	29	39	T. solium	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001060	N7_excl_TE_excl_focal	tsag	6	34	0.17647	0.19722	0.13378	0.25	0.19652	38	0.89478	0.89796	6.6818	50	29	39	T. saginata	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001060	N7_excl_TE_excl_focal	tasi	5	34	0.14706	0.19137	0.1238	0.25605	0.19533	32	0.76846	0.75289	6.6411	50	29	39	T. asiatica	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001060	N7_excl_TE_excl_focal	tmul	16	34	0.47059	0.26696	0.13378	0.42344	0.32295	78	1.7627	1.4572	10.98	50	29	39	T. multiceps	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001060	N7_excl_TE_excl_focal	htae	2	34	0.058824	0.032796	0	0.084556	0.050929	66	1.7936	1.155	1.7316	50	29	39	H. taeniaeformis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001060	N7_excl_TE_excl_focal	emul	2	34	0.058824	0.033333	0	0.084556	0.053325	59	1.7647	1.1031	1.8131	50	29	39	E. multilocularis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001060	N7_excl_TE_excl_focal	egra	1	34	0.029412	0.028992	0	0.096774	0.067106	51	1.0145	0.43829	2.2816	50	29	39	E. granulosus	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001194	N7_excl_TE_excl_focal	tsol_wbps	3	25	0.12	0.12772	0.084239	0.16667	0.13721	42	0.93957	0.87459	3.4302	50	22	28	T. solium	24	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001194	N7_excl_TE_excl_focal	tsag	5	25	0.2	0.21981	0.15385	0.28875	0.23245	45	0.90989	0.86042	5.8111	50	22	28	T. saginata	24	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001194	N7_excl_TE_excl_focal	tasi	4	25	0.16	0.21981	0.18697	0.26714	0.23406	16	0.72791	0.68359	5.8515	50	22	28	T. asiatica	24	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001194	N7_excl_TE_excl_focal	tmul	4	25	0.16	0.16621	0.097028	0.30233	0.24455	50	0.96264	0.65426	6.1138	50	22	28	T. multiceps	24	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001194	N7_excl_TE_excl_focal	htae	2	25	0.08	0.040833	0	0.086957	0.058918	68	1.9592	1.3578	1.473	50	22	28	H. taeniaeformis	24	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001194	N7_excl_TE_excl_focal	emul	2	25	0.08	0.038462	0	0.07337	0.059726	74	2.08	1.3395	1.4931	50	22	28	E. multilocularis	24	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001194	N7_excl_TE_excl_focal	egra	5	25	0.2	0.035714	0	0.043025	0.033091	100	5.6	6.0439	0.82728	50	22	28	E. granulosus	24	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001195	N7_excl_TE_excl_focal	tsol_wbps	3	30	0.1	0.12512	0.08042	0.16129	0.12458	38	0.79922	0.8027	3.7374	50	26	34	T. solium	26	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001195	N7_excl_TE_excl_focal	tsag	2	30	0.066667	0.19052	0.13916	0.28592	0.21886	7	0.34991	0.30462	6.5657	50	26	34	T. saginata	26	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001195	N7_excl_TE_excl_focal	tasi	2	30	0.066667	0.20789	0.14502	0.26923	0.2101	9	0.32069	0.31731	6.303	50	26	34	T. asiatica	26	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001195	N7_excl_TE_excl_focal	tmul	6	30	0.2	0.19231	0.13011	0.36591	0.27744	52	1.04	0.72087	8.3232	50	26	34	T. multiceps	26	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001195	N7_excl_TE_excl_focal	htae	16	30	0.53333	0.034483	0	0.12264	0.061953	100	15.467	8.6087	1.8586	50	26	34	H. taeniaeformis	26	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001195	N7_excl_TE_excl_focal	emul	1	30	0.033333	0.035714	0	0.066129	0.049832	38	0.93333	0.66892	1.4949	50	26	34	E. multilocularis	26	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001195	N7_excl_TE_excl_focal	egra	0	30	0	0.032796	0	0.059615	0.057239	21	0	0	1.7172	50	26	34	E. granulosus	26	0	0
+round0	oncA_like_unit	N7_unit	N7.HOG0001313	N7_excl_TE_excl_focal	tsol_wbps	2	35	0.057143	0.10526	0.051389	0.16194	0.11105	28	0.54286	0.51459	3.8866	50	30	40	T. solium	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0001313	N7_excl_TE_excl_focal	tsag	15	35	0.42857	0.2	0.13333	0.25987	0.20035	100	2.1429	2.1391	7.0123	50	30	40	T. saginata	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0001313	N7_excl_TE_excl_focal	tasi	10	35	0.28571	0.20204	0.13202	0.26452	0.19918	82	1.4142	1.4345	6.9712	50	30	40	T. asiatica	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0001313	N7_excl_TE_excl_focal	tmul	2	35	0.057143	0.25403	0.13011	0.41714	0.31257	10	0.22494	0.18281	10.94	50	30	40	T. multiceps	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0001313	N7_excl_TE_excl_focal	htae	3	35	0.085714	0.030835	0	0.084556	0.051704	75	2.7798	1.6578	1.8096	50	30	40	H. taeniaeformis	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0001313	N7_excl_TE_excl_focal	emul	3	35	0.085714	0.033333	0	0.084556	0.054642	76	2.5714	1.5687	1.9125	50	30	40	E. multilocularis	0	8	0
+round0	oncA_like_unit	N7_unit	N7.HOG0001313	N7_excl_TE_excl_focal	egra	0	35	0	0.027799	0	0.096774	0.070505	19	0	0	2.4677	50	30	40	E. granulosus	0	8	0
+round0	OAF_unit	N7_unit	N7.HOG0001376	N7_excl_TE_excl_focal	tsol_wbps	2	16	0.125	0.125	0.059743	0.1875	0.12669	55	1	0.98665	2.0271	50	16	17	T. solium	16	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001376	N7_excl_TE_excl_focal	tsag	3	16	0.1875	0.1875	0.125	0.23529	0.17958	56	1	1.0441	2.8733	50	16	17	T. saginata	16	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001376	N7_excl_TE_excl_focal	tasi	2	16	0.125	0.1875	0.125	0.24632	0.18573	29	0.66667	0.67301	2.9717	50	16	17	T. asiatica	16	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001376	N7_excl_TE_excl_focal	tmul	5	16	0.3125	0.125	0.0625	0.25	0.22263	77	2.5	1.4037	3.5621	50	16	17	T. multiceps	16	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001376	N7_excl_TE_excl_focal	htae	1	16	0.0625	0.090074	0	0.125	0.10086	49	0.69388	0.61966	1.6138	50	16	17	H. taeniaeformis	16	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001376	N7_excl_TE_excl_focal	emul	1	16	0.0625	0.0625	0.058824	0.125	0.10578	42	1	0.59084	1.6925	50	16	17	E. multilocularis	16	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001376	N7_excl_TE_excl_focal	egra	2	16	0.125	0.0625	0	0.125	0.078721	75	2	1.5879	1.2595	50	16	17	E. granulosus	16	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001377	N7_excl_TE_excl_focal	tsol_wbps	1	34	0.029412	0.11324	0.039751	0.16554	0.11384	16	0.25973	0.25836	3.8706	50	29	39	T. solium	30	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001377	N7_excl_TE_excl_focal	tsag	5	34	0.14706	0.19722	0.13378	0.25	0.19652	32	0.74565	0.7483	6.6818	50	29	39	T. saginata	30	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001377	N7_excl_TE_excl_focal	tasi	8	34	0.23529	0.19137	0.1238	0.25605	0.19533	58	1.2295	1.2046	6.6411	50	29	39	T. asiatica	30	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001377	N7_excl_TE_excl_focal	tmul	10	34	0.29412	0.26696	0.13378	0.42344	0.32295	54	1.1017	0.91073	10.98	50	29	39	T. multiceps	30	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001377	N7_excl_TE_excl_focal	htae	3	34	0.088235	0.032796	0	0.084556	0.050929	76	2.6905	1.7325	1.7316	50	29	39	H. taeniaeformis	30	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001377	N7_excl_TE_excl_focal	emul	7	34	0.20588	0.033333	0	0.084556	0.053325	98	6.1765	3.8609	1.8131	50	29	39	E. multilocularis	30	0	0
+round0	OAF_unit	N7_unit	N7.HOG0001377	N7_excl_TE_excl_focal	egra	0	34	0	0.028992	0	0.096774	0.067106	19	0	0	2.2816	50	29	39	E. granulosus	30	0	0
+round0	OAF_unit	N7_unit	N7.HOG0002133	N7_excl_TE_excl_focal	tsol_wbps	4	37	0.10811	0.09375	0.036694	0.1504	0.098477	56	1.1532	1.0978	3.6436	50	31	44	T. solium	34	0	0
+round0	OAF_unit	N7_unit	N7.HOG0002133	N7_excl_TE_excl_focal	tsag	4	37	0.10811	0.20991	0.13544	0.26432	0.20511	18	0.51501	0.52706	7.5892	50	31	44	T. saginata	34	0	0
+round0	OAF_unit	N7_unit	N7.HOG0002133	N7_excl_TE_excl_focal	tasi	4	37	0.10811	0.23132	0.1214	0.28247	0.20348	22	0.46734	0.53129	7.5288	50	31	44	T. asiatica	34	0	0
+round0	OAF_unit	N7_unit	N7.HOG0002133	N7_excl_TE_excl_focal	tmul	16	37	0.43243	0.27377	0.14652	0.46955	0.33732	72	1.5796	1.282	12.481	50	31	44	T. multiceps	34	0	0
+round0	OAF_unit	N7_unit	N7.HOG0002133	N7_excl_TE_excl_focal	htae	0	37	0	0.024405	0	0.053698	0.0321	23	0	0	1.1877	50	31	44	H. taeniaeformis	34	0	0
+round0	OAF_unit	N7_unit	N7.HOG0002133	N7_excl_TE_excl_focal	emul	1	37	0.027027	0.026671	0	0.084556	0.052231	51	1.0133	0.51745	1.9325	50	31	44	E. multilocularis	34	0	0
+round0	OAF_unit	N7_unit	N7.HOG0002133	N7_excl_TE_excl_focal	egra	8	37	0.21622	0.02439	0	0.042155	0.071273	90	8.8649	3.0336	2.6371	50	31	44	E. granulosus	34	0	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004142	N7_excl_TE_excl_focal	tsol_wbps	2	12	0.16667	0.083333	0.083333	0.16667	0.135	68	2	1.2346	1.62	50	12	12	T. solium	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004142	N7_excl_TE_excl_focal	tsag	2	12	0.16667	0.083333	0.083333	0.16667	0.12833	73	2	1.2987	1.54	50	12	12	T. saginata	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004142	N7_excl_TE_excl_focal	tasi	2	12	0.16667	0.083333	0.083333	0.25	0.155	62	2	1.0753	1.86	50	12	12	T. asiatica	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004142	N7_excl_TE_excl_focal	tmul	2	12	0.16667	0.083333	0.083333	0.16667	0.13667	70	2	1.2195	1.64	50	12	12	T. multiceps	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004142	N7_excl_TE_excl_focal	htae	2	12	0.16667	0.083333	0.083333	0.16667	0.145	66	2	1.1494	1.74	50	12	12	H. taeniaeformis	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004142	N7_excl_TE_excl_focal	emul	1	12	0.083333	0.083333	0.083333	0.16667	0.155	30	1	0.53763	1.86	50	12	12	E. multilocularis	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004142	N7_excl_TE_excl_focal	egra	1	12	0.083333	0.083333	0.083333	0.16667	0.145	34	1	0.57471	1.74	50	12	12	E. granulosus	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004688	N7_excl_TE_excl_focal	tsol_wbps	3	10	0.3	0.2	0.1	0.2	0.172	89	1.5	1.7442	1.72	50	10	10	T. solium	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004688	N7_excl_TE_excl_focal	tsag	2	10	0.2	0.1	0.1	0.1	0.12	90	2	1.6667	1.2	50	10	10	T. saginata	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004688	N7_excl_TE_excl_focal	tasi	1	10	0.1	0.1	0.1	0.2	0.142	39	1	0.70423	1.42	50	10	10	T. asiatica	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004688	N7_excl_TE_excl_focal	tmul	1	10	0.1	0.1	0.1	0.1	0.114	46	1	0.87719	1.14	50	10	10	T. multiceps	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004688	N7_excl_TE_excl_focal	htae	1	10	0.1	0.2	0.1	0.275	0.182	23	0.5	0.54945	1.82	50	10	10	H. taeniaeformis	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004688	N7_excl_TE_excl_focal	emul	1	10	0.1	0.1	0.1	0.2	0.156	37	1	0.64103	1.56	50	10	10	E. multilocularis	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0004688	N7_excl_TE_excl_focal	egra	1	10	0.1	0.1	0.1	0.1	0.114	48	1	0.87719	1.14	50	10	10	E. granulosus	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0005795	N7_excl_TE_excl_focal	tsol_wbps	1	18	0.055556	0.11765	0.058824	0.16667	0.13782	18	0.47222	0.40311	2.4807	50	17	19	T. solium	0	11	0
+round0	oncA_like_unit	N7_unit	N7.HOG0005795	N7_excl_TE_excl_focal	tsag	0	18	0	0.17647	0.10673	0.25619	0.20287	1	0	0	3.6516	50	17	19	T. saginata	0	11	0
+round0	oncA_like_unit	N7_unit	N7.HOG0005795	N7_excl_TE_excl_focal	tasi	0	18	0	0.16667	0.10526	0.22222	0.17861	1	0	0	3.215	50	17	19	T. asiatica	0	11	0
+round0	oncA_like_unit	N7_unit	N7.HOG0005795	N7_excl_TE_excl_focal	tmul	17	18	0.94444	0.13777	0.070433	0.27778	0.22051	98	6.8552	4.2831	3.9691	50	17	19	T. multiceps	0	11	0
+round0	oncA_like_unit	N7_unit	N7.HOG0005795	N7_excl_TE_excl_focal	htae	0	18	0	0.055556	0	0.11601	0.081588	14	0	0	1.4686	50	17	19	H. taeniaeformis	0	11	0
+round0	oncA_like_unit	N7_unit	N7.HOG0005795	N7_excl_TE_excl_focal	emul	0	18	0	0.055556	0	0.11111	0.07828	14	0	0	1.409	50	17	19	E. multilocularis	0	11	0
+round0	oncA_like_unit	N7_unit	N7.HOG0005795	N7_excl_TE_excl_focal	egra	0	18	0	0.052632	0	0.16447	0.10033	16	0	0	1.806	50	17	19	E. granulosus	0	11	0
+round0	oncA_like_unit	N7_unit	N7.HOG0006325	N7_excl_TE_excl_focal	tsol_wbps	0	17	0	0.11765	0.058824	0.17402	0.12269	7	0	0	2.0856	50	16	18	T. solium	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0006325	N7_excl_TE_excl_focal	tsag	6	17	0.35294	0.17647	0.11765	0.25	0.20718	87	2	1.7036	3.522	50	16	18	T. saginata	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0006325	N7_excl_TE_excl_focal	tasi	2	17	0.11765	0.17157	0.11111	0.23203	0.18519	29	0.68571	0.63529	3.1481	50	16	18	T. asiatica	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0006325	N7_excl_TE_excl_focal	tmul	9	17	0.52941	0.16667	0.0625	0.32353	0.2419	88	3.1765	2.1886	4.1123	50	16	18	T. multiceps	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0006325	N7_excl_TE_excl_focal	htae	0	17	0	0.055556	0	0.11765	0.081019	19	0	0	1.3773	50	16	18	H. taeniaeformis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0006325	N7_excl_TE_excl_focal	emul	0	17	0	0.058824	0	0.11601	0.084491	16	0	0	1.4363	50	16	18	E. multilocularis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0006325	N7_excl_TE_excl_focal	egra	0	17	0	0.055556	0	0.12153	0.077546	21	0	0	1.3183	50	16	18	E. granulosus	0	6	0
+round0	OAF_unit	N7_unit	N7.HOG0006983	N7_excl_TE_excl_focal	tsol_wbps	1	16	0.0625	0.125	0.059743	0.1875	0.12669	33	0.5	0.49333	2.0271	50	16	17	T. solium	15	0	0
+round0	OAF_unit	N7_unit	N7.HOG0006983	N7_excl_TE_excl_focal	tsag	1	16	0.0625	0.1875	0.125	0.23529	0.17958	17	0.33333	0.34803	2.8733	50	16	17	T. saginata	15	0	0
+round0	OAF_unit	N7_unit	N7.HOG0006983	N7_excl_TE_excl_focal	tasi	2	16	0.125	0.1875	0.125	0.24632	0.18573	29	0.66667	0.67301	2.9717	50	16	17	T. asiatica	15	0	0
+round0	OAF_unit	N7_unit	N7.HOG0006983	N7_excl_TE_excl_focal	tmul	5	16	0.3125	0.125	0.0625	0.25	0.22263	77	2.5	1.4037	3.5621	50	16	17	T. multiceps	15	0	0
+round0	OAF_unit	N7_unit	N7.HOG0006983	N7_excl_TE_excl_focal	htae	4	16	0.25	0.090074	0	0.125	0.10086	90	2.7755	2.4787	1.6138	50	16	17	H. taeniaeformis	15	0	0
+round0	OAF_unit	N7_unit	N7.HOG0006983	N7_excl_TE_excl_focal	emul	0	16	0	0.0625	0.058824	0.125	0.10578	9	0	0	1.6925	50	16	17	E. multilocularis	15	0	0
+round0	OAF_unit	N7_unit	N7.HOG0006983	N7_excl_TE_excl_focal	egra	3	16	0.1875	0.0625	0	0.125	0.078721	93	3	2.3818	1.2595	50	16	17	E. granulosus	15	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009193	N7_excl_TE_excl_focal	tsol_wbps	1	8	0.125	0.125	0.125	0.125	0.145	43	1	0.86207	1.16	50	8	8	T. solium	8	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009193	N7_excl_TE_excl_focal	tsag	1	8	0.125	0.125	0.125	0.125	0.1225	52	1	1.0204	0.98	50	8	8	T. saginata	8	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009193	N7_excl_TE_excl_focal	tasi	3	8	0.375	0.125	0.125	0.125	0.12	99	3	3.125	0.96	50	8	8	T. asiatica	8	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009193	N7_excl_TE_excl_focal	tmul	3	8	0.375	0.125	0.125	0.125	0.13	98	3	2.8846	1.04	50	8	8	T. multiceps	8	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009193	N7_excl_TE_excl_focal	htae	0	8	0	0.125	0.125	0.25	0.1625	7	0	0	1.3	50	8	8	H. taeniaeformis	8	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009193	N7_excl_TE_excl_focal	emul	0	8	0	0.125	0.125	0.125	0.16	3	0	0	1.28	50	8	8	E. multilocularis	8	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009193	N7_excl_TE_excl_focal	egra	0	8	0	0.125	0.125	0.125	0.16	4	0	0	1.28	50	8	8	E. granulosus	8	0	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009194	N7_excl_TE_excl_focal	tsol_wbps	0	8	0	0.125	0.125	0.125	0.145	4	0	0	1.16	50	8	8	T. solium	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009194	N7_excl_TE_excl_focal	tsag	4	8	0.5	0.125	0.125	0.125	0.1225	100	4	4.0816	0.98	50	8	8	T. saginata	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009194	N7_excl_TE_excl_focal	tasi	3	8	0.375	0.125	0.125	0.125	0.12	99	3	3.125	0.96	50	8	8	T. asiatica	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009194	N7_excl_TE_excl_focal	tmul	1	8	0.125	0.125	0.125	0.125	0.13	50	1	0.96154	1.04	50	8	8	T. multiceps	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009194	N7_excl_TE_excl_focal	htae	0	8	0	0.125	0.125	0.25	0.1625	7	0	0	1.3	50	8	8	H. taeniaeformis	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009194	N7_excl_TE_excl_focal	emul	0	8	0	0.125	0.125	0.125	0.16	3	0	0	1.28	50	8	8	E. multilocularis	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009194	N7_excl_TE_excl_focal	egra	0	8	0	0.125	0.125	0.125	0.16	4	0	0	1.28	50	8	8	E. granulosus	0	3	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009407	N7_excl_TE_excl_focal	tsol_wbps	0	7	0	0.14286	0.14286	0.14286	0.15143	5	0	0	1.06	50	7	7	T. solium	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009407	N7_excl_TE_excl_focal	tsag	1	7	0.14286	0.14286	0.14286	0.14286	0.14	52	1	1.0204	0.98	50	7	7	T. saginata	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009407	N7_excl_TE_excl_focal	tasi	0	7	0	0.14286	0.14286	0.14286	0.13714	6	0	0	0.96	50	7	7	T. asiatica	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009407	N7_excl_TE_excl_focal	tmul	6	7	0.85714	0.14286	0.14286	0.14286	0.15429	100	6	5.5556	1.08	50	7	7	T. multiceps	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009407	N7_excl_TE_excl_focal	htae	0	7	0	0.14286	0.14286	0.14286	0.12571	8	0	0	0.88	50	7	7	H. taeniaeformis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009407	N7_excl_TE_excl_focal	emul	0	7	0	0.14286	0.14286	0.14286	0.16571	3	0	0	1.16	50	7	7	E. multilocularis	0	6	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009407	N7_excl_TE_excl_focal	egra	0	7	0	0.14286	0.14286	0.14286	0.12571	9	0	0	0.88	50	7	7	E. granulosus	0	6	0
+round0	OAF_unit	N7_unit	N7.HOG0009545	N7_excl_TE_excl_focal	tsol_wbps	1	6	0.16667	0.16667	0.16667	0.16667	0.14	58	1	1.1905	0.84	50	6	6	T. solium	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009545	N7_excl_TE_excl_focal	tsag	1	6	0.16667	0.16667	0.16667	0.16667	0.16667	51	1	1	1	50	6	6	T. saginata	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009545	N7_excl_TE_excl_focal	tasi	1	6	0.16667	0.16667	0.16667	0.16667	0.16	52	1	1.0417	0.96	50	6	6	T. asiatica	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009545	N7_excl_TE_excl_focal	tmul	3	6	0.5	0.16667	0	0.16667	0.12333	96	3	4.0541	0.74	50	6	6	T. multiceps	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009545	N7_excl_TE_excl_focal	htae	0	6	0	0.16667	0	0.16667	0.10667	19	0	0	0.64	50	6	6	H. taeniaeformis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009545	N7_excl_TE_excl_focal	emul	0	6	0	0.16667	0.16667	0.16667	0.18667	1	0	0	1.12	50	6	6	E. multilocularis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009545	N7_excl_TE_excl_focal	egra	0	6	0	0.16667	0	0.16667	0.11667	16	0	0	0.7	50	6	6	E. granulosus	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009714	N7_excl_TE_excl_focal	tsol_wbps	0	5	0	0.2	0.2	0.2	0.164	12	0	0	0.82	50	5	5	T. solium	5	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009714	N7_excl_TE_excl_focal	tsag	1	5	0.2	0.2	0	0.2	0.136	66	1	1.4706	0.68	50	5	5	T. saginata	5	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009714	N7_excl_TE_excl_focal	tasi	3	5	0.6	0.2	0	0.2	0.132	99	3	4.5455	0.66	50	5	5	T. asiatica	5	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009714	N7_excl_TE_excl_focal	tmul	1	5	0.2	0.2	0	0.2	0.124	69	1	1.6129	0.62	50	5	5	T. multiceps	5	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009714	N7_excl_TE_excl_focal	htae	0	5	0	0.2	0	0.2	0.144	22	0	0	0.72	50	5	5	H. taeniaeformis	5	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009714	N7_excl_TE_excl_focal	emul	0	5	0	0.2	0	0.2	0.156	18	0	0	0.78	50	5	5	E. multilocularis	5	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009714	N7_excl_TE_excl_focal	egra	0	5	0	0.2	0	0.2	0.144	18	0	0	0.72	50	5	5	E. granulosus	5	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009715	N7_excl_TE_excl_focal	tsol_wbps	2	5	0.4	0.2	0.2	0.2	0.164	97	2	2.439	0.82	50	5	5	T. solium	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009715	N7_excl_TE_excl_focal	tsag	1	5	0.2	0.2	0	0.2	0.136	66	1	1.4706	0.68	50	5	5	T. saginata	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009715	N7_excl_TE_excl_focal	tasi	1	5	0.2	0.2	0	0.2	0.132	68	1	1.5152	0.66	50	5	5	T. asiatica	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009715	N7_excl_TE_excl_focal	tmul	1	5	0.2	0.2	0	0.2	0.124	69	1	1.6129	0.62	50	5	5	T. multiceps	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009715	N7_excl_TE_excl_focal	htae	0	5	0	0.2	0	0.2	0.144	22	0	0	0.72	50	5	5	H. taeniaeformis	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009715	N7_excl_TE_excl_focal	emul	0	5	0	0.2	0	0.2	0.156	18	0	0	0.78	50	5	5	E. multilocularis	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009715	N7_excl_TE_excl_focal	egra	0	5	0	0.2	0	0.2	0.144	18	0	0	0.72	50	5	5	E. granulosus	3	0	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009718	N7_excl_TE_excl_focal	tsol_wbps	0	5	0	0.2	0.2	0.2	0.164	12	0	0	0.82	50	5	5	T. solium	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009718	N7_excl_TE_excl_focal	tsag	2	5	0.4	0.2	0	0.2	0.136	95	2	2.9412	0.68	50	5	5	T. saginata	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009718	N7_excl_TE_excl_focal	tasi	2	5	0.4	0.2	0	0.2	0.132	95	2	3.0303	0.66	50	5	5	T. asiatica	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009718	N7_excl_TE_excl_focal	tmul	1	5	0.2	0.2	0	0.2	0.124	69	1	1.6129	0.62	50	5	5	T. multiceps	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009718	N7_excl_TE_excl_focal	htae	0	5	0	0.2	0	0.2	0.144	22	0	0	0.72	50	5	5	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009718	N7_excl_TE_excl_focal	emul	0	5	0	0.2	0	0.2	0.156	18	0	0	0.78	50	5	5	E. multilocularis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0009718	N7_excl_TE_excl_focal	egra	0	5	0	0.2	0	0.2	0.144	18	0	0	0.72	50	5	5	E. granulosus	0	2	0
+round0	OAF_unit	N7_unit	N7.HOG0009934	N7_excl_TE_excl_focal	tsol_wbps	1	4	0.25	0.25	0	0.25	0.185	63	1	1.3514	0.74	50	4	4	T. solium	4	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009934	N7_excl_TE_excl_focal	tsag	1	4	0.25	0	0	0.25	0.1	80		2.5	0.4	50	4	4	T. saginata	4	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009934	N7_excl_TE_excl_focal	tasi	1	4	0.25	0	0	0.25	0.095	81		2.6316	0.38	50	4	4	T. asiatica	4	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009934	N7_excl_TE_excl_focal	tmul	1	4	0.25	0	0	0.25	0.13	74		1.9231	0.52	50	4	4	T. multiceps	4	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009934	N7_excl_TE_excl_focal	htae	0	4	0	0.125	0	0.25	0.145	25	0	0	0.58	50	4	4	H. taeniaeformis	4	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009934	N7_excl_TE_excl_focal	emul	0	4	0	0.25	0	0.25	0.19	16	0	0	0.76	50	4	4	E. multilocularis	4	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009934	N7_excl_TE_excl_focal	egra	0	4	0	0.125	0	0.25	0.155	25	0	0	0.62	50	4	4	E. granulosus	4	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009952	N7_excl_TE_excl_focal	tsol_wbps	1	4	0.25	0.25	0	0.25	0.185	63	1	1.3514	0.74	50	4	4	T. solium	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009952	N7_excl_TE_excl_focal	tsag	1	4	0.25	0	0	0.25	0.1	80		2.5	0.4	50	4	4	T. saginata	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009952	N7_excl_TE_excl_focal	tasi	1	4	0.25	0	0	0.25	0.095	81		2.6316	0.38	50	4	4	T. asiatica	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009952	N7_excl_TE_excl_focal	tmul	1	4	0.25	0	0	0.25	0.13	74		1.9231	0.52	50	4	4	T. multiceps	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009952	N7_excl_TE_excl_focal	htae	0	4	0	0.125	0	0.25	0.145	25	0	0	0.58	50	4	4	H. taeniaeformis	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009952	N7_excl_TE_excl_focal	emul	0	4	0	0.25	0	0.25	0.19	16	0	0	0.76	50	4	4	E. multilocularis	3	0	0
+round0	OAF_unit	N7_unit	N7.HOG0009952	N7_excl_TE_excl_focal	egra	0	4	0	0.125	0	0.25	0.155	25	0	0	0.62	50	4	4	E. granulosus	3	0	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010082	N7_excl_TE_excl_focal	tsol_wbps	0	4	0	0.25	0	0.25	0.185	18	0	0	0.74	50	4	4	T. solium	0	4	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010082	N7_excl_TE_excl_focal	tsag	1	4	0.25	0	0	0.25	0.1	80		2.5	0.4	50	4	4	T. saginata	0	4	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010082	N7_excl_TE_excl_focal	tasi	0	4	0	0	0	0.25	0.095	33		0	0.38	50	4	4	T. asiatica	0	4	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010082	N7_excl_TE_excl_focal	tmul	3	4	0.75	0	0	0.25	0.13	100		5.7692	0.52	50	4	4	T. multiceps	0	4	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010082	N7_excl_TE_excl_focal	htae	0	4	0	0.125	0	0.25	0.145	25	0	0	0.58	50	4	4	H. taeniaeformis	0	4	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010082	N7_excl_TE_excl_focal	emul	0	4	0	0.25	0	0.25	0.19	16	0	0	0.76	50	4	4	E. multilocularis	0	4	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010082	N7_excl_TE_excl_focal	egra	0	4	0	0.125	0	0.25	0.155	25	0	0	0.62	50	4	4	E. granulosus	0	4	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010241	N7_excl_TE_excl_focal	tsol_wbps	2	3	0.66667	0.16667	0	0.33333	0.18	98	4	3.7037	0.54	50	3	3	T. solium	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010241	N7_excl_TE_excl_focal	tsag	0	3	0	0	0	0.25	0.093333	37		0	0.28	50	3	3	T. saginata	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010241	N7_excl_TE_excl_focal	tasi	1	3	0.33333	0	0	0	0.086667	87		3.8462	0.26	50	3	3	T. asiatica	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010241	N7_excl_TE_excl_focal	tmul	0	3	0	0	0	0	0.10667	39		0	0.32	50	3	3	T. multiceps	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010241	N7_excl_TE_excl_focal	htae	0	3	0	0	0	0.33333	0.12	32		0	0.36	50	3	3	H. taeniaeformis	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010241	N7_excl_TE_excl_focal	emul	0	3	0	0.33333	0	0.33333	0.24667	19	0	0	0.74	50	3	3	E. multilocularis	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010241	N7_excl_TE_excl_focal	egra	0	3	0	0	0	0.33333	0.16667	27		0	0.5	50	3	3	E. granulosus	0	1	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010452	N7_excl_TE_excl_focal	tsol_wbps	0	3	0	0.16667	0	0.33333	0.18	25	0	0	0.54	50	3	3	T. solium	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010452	N7_excl_TE_excl_focal	tsag	2	3	0.66667	0	0	0.25	0.093333	99		7.1429	0.28	50	3	3	T. saginata	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010452	N7_excl_TE_excl_focal	tasi	1	3	0.33333	0	0	0	0.086667	87		3.8462	0.26	50	3	3	T. asiatica	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010452	N7_excl_TE_excl_focal	tmul	0	3	0	0	0	0	0.10667	39		0	0.32	50	3	3	T. multiceps	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010452	N7_excl_TE_excl_focal	htae	0	3	0	0	0	0.33333	0.12	32		0	0.36	50	3	3	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010452	N7_excl_TE_excl_focal	emul	0	3	0	0.33333	0	0.33333	0.24667	19	0	0	0.74	50	3	3	E. multilocularis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010452	N7_excl_TE_excl_focal	egra	0	3	0	0	0	0.33333	0.16667	27		0	0.5	50	3	3	E. granulosus	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010525	N7_excl_TE_excl_focal	tsol_wbps	0	3	0	0.16667	0	0.33333	0.18	25	0	0	0.54	50	3	3	T. solium	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010525	N7_excl_TE_excl_focal	tsag	1	3	0.33333	0	0	0.25	0.093333	86		3.5714	0.28	50	3	3	T. saginata	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010525	N7_excl_TE_excl_focal	tasi	0	3	0	0	0	0	0.086667	39		0	0.26	50	3	3	T. asiatica	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010525	N7_excl_TE_excl_focal	tmul	2	3	0.66667	0	0	0	0.10667	95		6.25	0.32	50	3	3	T. multiceps	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010525	N7_excl_TE_excl_focal	htae	0	3	0	0	0	0.33333	0.12	32		0	0.36	50	3	3	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010525	N7_excl_TE_excl_focal	emul	0	3	0	0.33333	0	0.33333	0.24667	19	0	0	0.74	50	3	3	E. multilocularis	0	2	0
+round0	oncA_like_unit	N7_unit	N7.HOG0010525	N7_excl_TE_excl_focal	egra	0	3	0	0	0	0.33333	0.16667	27		0	0.5	50	3	3	E. granulosus	0	2	0
+round0	OAF_unit	N7_unit	N7.HOG0012173	N7_excl_TE_excl_focal	tsol_wbps	1	2	0.5	0	0	0.5	0.23	77		2.1739	0.46	50	2	2	T. solium	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012173	N7_excl_TE_excl_focal	tsag	0	2	0	0	0	0	0.02	48		0	0.04	50	2	2	T. saginata	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012173	N7_excl_TE_excl_focal	tasi	0	2	0	0	0	0	0.05	45		0	0.1	50	2	2	T. asiatica	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012173	N7_excl_TE_excl_focal	tmul	1	2	0.5	0	0	0	0.14	86		3.5714	0.28	50	2	2	T. multiceps	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012173	N7_excl_TE_excl_focal	htae	0	2	0	0	0	0.5	0.21	35		0	0.42	50	2	2	H. taeniaeformis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012173	N7_excl_TE_excl_focal	emul	0	2	0	0	0	0.5	0.22	30		0	0.44	50	2	2	E. multilocularis	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012173	N7_excl_TE_excl_focal	egra	0	2	0	0	0	0	0.13	38		0	0.26	50	2	2	E. granulosus	1	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012250	N7_excl_TE_excl_focal	tsol_wbps	2	2	1	0	0	0.5	0.23	96		4.3478	0.46	50	2	2	T. solium	2	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012250	N7_excl_TE_excl_focal	tsag	0	2	0	0	0	0	0.02	48		0	0.04	50	2	2	T. saginata	2	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012250	N7_excl_TE_excl_focal	tasi	0	2	0	0	0	0	0.05	45		0	0.1	50	2	2	T. asiatica	2	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012250	N7_excl_TE_excl_focal	tmul	0	2	0	0	0	0	0.14	41		0	0.28	50	2	2	T. multiceps	2	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012250	N7_excl_TE_excl_focal	htae	0	2	0	0	0	0.5	0.21	35		0	0.42	50	2	2	H. taeniaeformis	2	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012250	N7_excl_TE_excl_focal	emul	0	2	0	0	0	0.5	0.22	30		0	0.44	50	2	2	E. multilocularis	2	0	0
+round0	OAF_unit	N7_unit	N7.HOG0012250	N7_excl_TE_excl_focal	egra	0	2	0	0	0	0	0.13	38		0	0.26	50	2	2	E. granulosus	2	0	0
+round0	OAF_unit	root_unit	OG0000002	rootOG_excl_TE_excl_focal	tsol_wbps	50	398	0.12563	0.13028	0.065849	0.16927	0.1109	46	0.9643	1.1328	44.139	50	73	272	T. solium	1	0	0
+round0	OAF_unit	root_unit	OG0000002	rootOG_excl_TE_excl_focal	tsag	135	398	0.3392	0.22162	0.16139	0.27801	0.23182	90	1.5305	1.4632	92.263	50	73	272	T. saginata	1	0	0
+round0	OAF_unit	root_unit	OG0000002	rootOG_excl_TE_excl_focal	tasi	111	398	0.27889	0.19884	0.15555	0.26479	0.21508	84	1.4026	1.2967	85.601	50	73	272	T. asiatica	1	0	0
+round0	OAF_unit	root_unit	OG0000002	rootOG_excl_TE_excl_focal	tmul	50	398	0.12563	0.21927	0.13963	0.31131	0.26091	20	0.57294	0.4815	103.84	50	73	272	T. multiceps	1	0	0
+round0	OAF_unit	root_unit	OG0000002	rootOG_excl_TE_excl_focal	htae	5	398	0.012563	0.049118	0.023256	0.092315	0.055529	18	0.25577	0.22624	22.101	50	73	272	H. taeniaeformis	1	0	0
+round0	OAF_unit	root_unit	OG0000002	rootOG_excl_TE_excl_focal	emul	44	398	0.11055	0.063498	0.023567	0.10956	0.066479	74	1.741	1.663	26.459	50	73	272	E. multilocularis	1	0	0
+round0	OAF_unit	root_unit	OG0000002	rootOG_excl_TE_excl_focal	egra	3	398	0.0075377	0.036334	0.013714	0.10399	0.059284	12	0.20745	0.12715	23.595	50	73	272	E. granulosus	1	0	0
+round0	OAF+oncA_like_unit	root_unit	OG0000011	rootOG_excl_TE_excl_focal	tsol_wbps	31	264	0.11742	0.13028	0.065849	0.16927	0.1109	44	0.90133	1.0588	29.278	50	73	272	T. solium	19	158	0
+round0	OAF+oncA_like_unit	root_unit	OG0000011	rootOG_excl_TE_excl_focal	tsag	63	264	0.23864	0.22162	0.16139	0.27801	0.23182	62	1.0768	1.0294	61.199	50	73	272	T. saginata	19	158	0
+round0	OAF+oncA_like_unit	root_unit	OG0000011	rootOG_excl_TE_excl_focal	tasi	57	264	0.21591	0.19884	0.15555	0.26479	0.21508	62	1.0859	1.0039	56.781	50	73	272	T. asiatica	19	158	0
+round0	OAF+oncA_like_unit	root_unit	OG0000011	rootOG_excl_TE_excl_focal	tmul	67	264	0.25379	0.21927	0.13963	0.31131	0.26091	62	1.1574	0.9727	68.88	50	73	272	T. multiceps	19	158	0
+round0	OAF+oncA_like_unit	root_unit	OG0000011	rootOG_excl_TE_excl_focal	htae	29	264	0.10985	0.049118	0.023256	0.092315	0.055529	80	2.2364	1.9782	14.66	50	73	272	H. taeniaeformis	19	158	0
+round0	OAF+oncA_like_unit	root_unit	OG0000011	rootOG_excl_TE_excl_focal	emul	3	264	0.011364	0.063498	0.023567	0.10956	0.066479	11	0.17896	0.17094	17.55	50	73	272	E. multilocularis	19	158	0
+round0	OAF+oncA_like_unit	root_unit	OG0000011	rootOG_excl_TE_excl_focal	egra	14	264	0.05303	0.036334	0.013714	0.10399	0.059284	56	1.4595	0.89452	15.651	50	73	272	E. granulosus	19	158	0
+round0	OAF_unit	root_unit	OG0000069	rootOG_excl_TE_excl_focal	tsol_wbps	13	108	0.12037	0.13794	0.063547	0.17207	0.12322	42	0.87264	0.97685	13.308	50	67	159	T. solium	1	0	0
+round0	OAF_unit	root_unit	OG0000069	rootOG_excl_TE_excl_focal	tsag	21	108	0.19444	0.21182	0.13855	0.26371	0.21162	46	0.91797	0.91883	22.855	50	67	159	T. saginata	1	0	0
+round0	OAF_unit	root_unit	OG0000069	rootOG_excl_TE_excl_focal	tasi	29	108	0.26852	0.18486	0.13991	0.26001	0.19885	78	1.4526	1.3504	21.475	50	67	159	T. asiatica	1	0	0
+round0	OAF_unit	root_unit	OG0000069	rootOG_excl_TE_excl_focal	tmul	29	108	0.26852	0.22122	0.13817	0.31395	0.24459	62	1.2138	1.0978	26.416	50	67	159	T. multiceps	1	0	0
+round0	OAF_unit	root_unit	OG0000069	rootOG_excl_TE_excl_focal	htae	3	108	0.027778	0.049118	0.017008	0.10183	0.066557	36	0.56553	0.41735	7.1881	50	67	159	H. taeniaeformis	1	0	0
+round0	OAF_unit	root_unit	OG0000069	rootOG_excl_TE_excl_focal	emul	6	108	0.055556	0.074265	0.019253	0.137	0.081393	34	0.74807	0.68256	8.7904	50	67	159	E. multilocularis	1	0	0
+round0	OAF_unit	root_unit	OG0000069	rootOG_excl_TE_excl_focal	egra	7	108	0.064815	0.05253	0.013187	0.11765	0.073769	58	1.2339	0.87862	7.967	50	67	159	E. granulosus	1	0	0
+round0	OAF_unit	root_unit	OG0000117	rootOG_excl_TE_excl_focal	tsol_wbps	13	51	0.2549	0.14416	0.097581	0.18081	0.13389	98	1.7682	1.9038	6.8284	50	42	62	T. solium	1	0	0
+round0	OAF_unit	root_unit	OG0000117	rootOG_excl_TE_excl_focal	tsag	9	51	0.17647	0.17068	0.11595	0.20811	0.17441	50	1.0339	1.0118	8.8951	50	42	62	T. saginata	1	0	0
+round0	OAF_unit	root_unit	OG0000117	rootOG_excl_TE_excl_focal	tasi	13	51	0.2549	0.18393	0.13431	0.22727	0.18673	84	1.3858	1.3651	9.5232	50	42	62	T. asiatica	1	0	0
+round0	OAF_unit	root_unit	OG0000117	rootOG_excl_TE_excl_focal	tmul	9	51	0.17647	0.14401	0.12054	0.25605	0.22884	56	1.2254	0.77114	11.671	50	42	62	T. multiceps	1	0	0
+round0	OAF_unit	root_unit	OG0000117	rootOG_excl_TE_excl_focal	htae	3	51	0.058824	0.076644	0.02186	0.14123	0.086611	40	0.76749	0.67917	4.4172	50	42	62	H. taeniaeformis	1	0	0
+round0	OAF_unit	root_unit	OG0000117	rootOG_excl_TE_excl_focal	emul	3	51	0.058824	0.10081	0.036364	0.13896	0.092968	31	0.58351	0.63273	4.7414	50	42	62	E. multilocularis	1	0	0
+round0	OAF_unit	root_unit	OG0000117	rootOG_excl_TE_excl_focal	egra	1	51	0.019608	0.09434	0.038617	0.14874	0.096544	13	0.20784	0.2031	4.9237	50	42	62	E. granulosus	1	0	0
+round0	OAF_unit	root_unit	OG0000177	rootOG_excl_TE_excl_focal	tsol_wbps	8	67	0.1194	0.13453	0.080948	0.17512	0.12403	42	0.88755	0.9627	8.3099	50	52	86	T. solium	67	0	0
+round0	OAF_unit	root_unit	OG0000177	rootOG_excl_TE_excl_focal	tsag	17	67	0.25373	0.16348	0.12969	0.22581	0.17663	84	1.552	1.4365	11.834	50	52	86	T. saginata	67	0	0
+round0	OAF_unit	root_unit	OG0000177	rootOG_excl_TE_excl_focal	tasi	17	67	0.25373	0.17525	0.13905	0.21635	0.18171	78	1.4478	1.3964	12.175	50	52	86	T. asiatica	67	0	0
+round0	OAF_unit	root_unit	OG0000177	rootOG_excl_TE_excl_focal	tmul	12	67	0.1791	0.21731	0.13378	0.31009	0.24686	40	0.8242	0.72552	16.54	50	52	86	T. multiceps	67	0	0
+round0	OAF_unit	root_unit	OG0000177	rootOG_excl_TE_excl_focal	htae	6	67	0.089552	0.048784	0.016642	0.12061	0.071727	62	1.8357	1.2485	4.8057	50	52	86	H. taeniaeformis	67	0	0
+round0	OAF_unit	root_unit	OG0000177	rootOG_excl_TE_excl_focal	emul	3	67	0.044776	0.10132	0.037526	0.14286	0.094142	26	0.44191	0.47562	6.3075	50	52	86	E. multilocularis	67	0	0
+round0	OAF_unit	root_unit	OG0000177	rootOG_excl_TE_excl_focal	egra	4	67	0.059701	0.091608	0.028612	0.12847	0.1049	36	0.6517	0.56912	7.0284	50	52	86	E. granulosus	67	0	0
+round0	oncA_like_unit	root_unit	OG0000179	rootOG_excl_TE_excl_focal	tsol_wbps	1	67	0.014925	0.13453	0.080948	0.17512	0.12403	10	0.11094	0.12034	8.3099	50	52	86	T. solium	0	2	0
+round0	oncA_like_unit	root_unit	OG0000179	rootOG_excl_TE_excl_focal	tsag	8	67	0.1194	0.16348	0.12969	0.22581	0.17663	20	0.73036	0.67601	11.834	50	52	86	T. saginata	0	2	0
+round0	oncA_like_unit	root_unit	OG0000179	rootOG_excl_TE_excl_focal	tasi	3	67	0.044776	0.17525	0.13905	0.21635	0.18171	2	0.2555	0.24642	12.175	50	52	86	T. asiatica	0	2	0
+round0	oncA_like_unit	root_unit	OG0000179	rootOG_excl_TE_excl_focal	tmul	55	67	0.8209	0.21731	0.13378	0.31009	0.24686	98	3.7776	3.3253	16.54	50	52	86	T. multiceps	0	2	0
+round0	oncA_like_unit	root_unit	OG0000179	rootOG_excl_TE_excl_focal	htae	0	67	0	0.048784	0.016642	0.12061	0.071727	9	0	0	4.8057	50	52	86	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	root_unit	OG0000179	rootOG_excl_TE_excl_focal	emul	0	67	0	0.10132	0.037526	0.14286	0.094142	6	0	0	6.3075	50	52	86	E. multilocularis	0	2	0
+round0	oncA_like_unit	root_unit	OG0000179	rootOG_excl_TE_excl_focal	egra	0	67	0	0.091608	0.028612	0.12847	0.1049	7	0	0	7.0284	50	52	86	E. granulosus	0	2	0
+round0	OAF_unit	root_unit	OG0000238	rootOG_excl_TE_excl_focal	tsol_wbps	3	39	0.076923	0.14643	0.10811	0.18124	0.13664	20	0.52533	0.56295	5.3291	50	34	44	T. solium	1	0	0
+round0	OAF_unit	root_unit	OG0000238	rootOG_excl_TE_excl_focal	tsag	6	39	0.15385	0.16063	0.12821	0.19345	0.16223	45	0.95779	0.94831	6.327	50	34	44	T. saginata	1	0	0
+round0	OAF_unit	root_unit	OG0000238	rootOG_excl_TE_excl_focal	tasi	5	39	0.12821	0.15789	0.11977	0.19015	0.1607	31	0.81197	0.79781	6.2671	50	34	44	T. asiatica	1	0	0
+round0	OAF_unit	root_unit	OG0000238	rootOG_excl_TE_excl_focal	tmul	17	39	0.4359	0.13575	0.083929	0.22451	0.19806	90	3.211	2.2009	7.7242	50	34	44	T. multiceps	1	0	0
+round0	OAF_unit	root_unit	OG0000238	rootOG_excl_TE_excl_focal	htae	3	39	0.076923	0.11496	0.057586	0.16834	0.11361	31	0.66914	0.67706	4.4309	50	34	44	H. taeniaeformis	1	0	0
+round0	OAF_unit	root_unit	OG0000238	rootOG_excl_TE_excl_focal	emul	3	39	0.076923	0.11429	0.056519	0.14706	0.11361	34	0.67308	0.67706	4.4309	50	34	44	E. multilocularis	1	0	0
+round0	OAF_unit	root_unit	OG0000238	rootOG_excl_TE_excl_focal	egra	2	39	0.051282	0.11528	0.051619	0.15288	0.11515	25	0.44484	0.44536	4.4908	50	34	44	E. granulosus	1	0	0
+round0	OAF_unit	root_unit	OG0000282	rootOG_excl_TE_excl_focal	tsol_wbps	6	55	0.10909	0.12987	0.076049	0.17718	0.128	38	0.84002	0.85225	7.0402	50	45	68	T. solium	50	0	0
+round0	OAF_unit	root_unit	OG0000282	rootOG_excl_TE_excl_focal	tsag	7	55	0.12727	0.16209	0.11595	0.21304	0.17246	33	0.7852	0.73797	9.4855	50	45	68	T. saginata	50	0	0
+round0	OAF_unit	root_unit	OG0000282	rootOG_excl_TE_excl_focal	tasi	6	55	0.10909	0.17955	0.13431	0.22622	0.18537	14	0.60757	0.5885	10.195	50	45	68	T. asiatica	50	0	0
+round0	OAF_unit	root_unit	OG0000282	rootOG_excl_TE_excl_focal	tmul	10	55	0.18182	0.19615	0.12876	0.34135	0.24812	46	0.92692	0.73279	13.646	50	45	68	T. multiceps	50	0	0
+round0	OAF_unit	root_unit	OG0000282	rootOG_excl_TE_excl_focal	htae	18	55	0.32727	0.048784	0.015396	0.11268	0.069559	100	6.7086	4.705	3.8257	50	45	68	H. taeniaeformis	50	0	0
+round0	OAF_unit	root_unit	OG0000282	rootOG_excl_TE_excl_focal	emul	3	55	0.054545	0.097636	0.024731	0.13962	0.091431	34	0.55866	0.59658	5.0287	50	45	68	E. multilocularis	50	0	0
+round0	OAF_unit	root_unit	OG0000282	rootOG_excl_TE_excl_focal	egra	5	55	0.090909	0.087121	0.02186	0.13408	0.10506	51	1.0435	0.86534	5.7781	50	45	68	E. granulosus	50	0	0
+round0	oncA_like_unit	root_unit	OG0000324	rootOG_excl_TE_excl_focal	tsol_wbps	3	42	0.071429	0.15278	0.10811	0.18182	0.13859	18	0.46753	0.51538	5.821	50	37	49	T. solium	0	8	0
+round0	oncA_like_unit	root_unit	OG0000324	rootOG_excl_TE_excl_focal	tsag	16	42	0.38095	0.16248	0.1258	0.20826	0.17276	100	2.3447	2.2051	7.256	50	37	49	T. saginata	0	8	0
+round0	oncA_like_unit	root_unit	OG0000324	rootOG_excl_TE_excl_focal	tasi	11	42	0.2619	0.16929	0.1258	0.21739	0.17469	90	1.5471	1.4993	7.3369	50	37	49	T. asiatica	0	8	0
+round0	oncA_like_unit	root_unit	OG0000324	rootOG_excl_TE_excl_focal	tmul	3	42	0.071429	0.13795	0.10217	0.22451	0.19779	14	0.51779	0.36114	8.307	50	37	49	T. multiceps	0	8	0
+round0	oncA_like_unit	root_unit	OG0000324	rootOG_excl_TE_excl_focal	htae	4	42	0.095238	0.088008	0.04878	0.14123	0.096728	55	1.0822	0.9846	4.0626	50	37	49	H. taeniaeformis	0	8	0
+round0	oncA_like_unit	root_unit	OG0000324	rootOG_excl_TE_excl_focal	emul	4	42	0.095238	0.10081	0.047249	0.15197	0.10876	49	0.94472	0.87568	4.5679	50	37	49	E. multilocularis	0	8	0
+round0	oncA_like_unit	root_unit	OG0000324	rootOG_excl_TE_excl_focal	egra	1	42	0.02381	0.10534	0.032237	0.15513	0.11068	20	0.22603	0.21511	4.6487	50	37	49	E. granulosus	0	8	0
+round0	OAF_unit	root_unit	OG0000346	rootOG_excl_TE_excl_focal	tsol_wbps	3	50	0.06	0.14416	0.10042	0.18081	0.13546	14	0.41622	0.44294	6.773	50	41	60	T. solium	46	0	0
+round0	OAF_unit	root_unit	OG0000346	rootOG_excl_TE_excl_focal	tsag	8	50	0.16	0.16676	0.11595	0.19808	0.16819	44	0.95946	0.95133	8.4093	50	41	60	T. saginata	46	0	0
+round0	OAF_unit	root_unit	OG0000346	rootOG_excl_TE_excl_focal	tasi	10	50	0.2	0.18091	0.13056	0.21739	0.17896	63	1.1055	1.1176	8.9478	50	41	60	T. asiatica	46	0	0
+round0	OAF_unit	root_unit	OG0000346	rootOG_excl_TE_excl_focal	tmul	15	50	0.3	0.13977	0.1096	0.26589	0.23281	76	2.1464	1.2886	11.64	50	41	60	T. multiceps	46	0	0
+round0	OAF_unit	root_unit	OG0000346	rootOG_excl_TE_excl_focal	htae	4	50	0.08	0.088008	0.022764	0.14286	0.091964	48	0.90901	0.86991	4.5982	50	41	60	H. taeniaeformis	46	0	0
+round0	OAF_unit	root_unit	OG0000346	rootOG_excl_TE_excl_focal	emul	8	50	0.16	0.10081	0.036364	0.14214	0.09652	82	1.5871	1.6577	4.826	50	41	60	E. multilocularis	46	0	0
+round0	OAF_unit	root_unit	OG0000346	rootOG_excl_TE_excl_focal	egra	2	50	0.04	0.09434	0.022764	0.14874	0.096106	28	0.424	0.41621	4.8053	50	41	60	E. granulosus	46	0	0
+round0	OAF_unit	root_unit	OG0000673	rootOG_excl_TE_excl_focal	tsol_wbps	4	37	0.10811	0.14496	0.10811	0.1761	0.13453	26	0.74579	0.80359	4.9777	50	33	41	T. solium	34	0	0
+round0	OAF_unit	root_unit	OG0000673	rootOG_excl_TE_excl_focal	tsag	4	37	0.10811	0.14929	0.1258	0.19313	0.15959	17	0.72416	0.67743	5.9047	50	33	41	T. saginata	34	0	0
+round0	OAF_unit	root_unit	OG0000673	rootOG_excl_TE_excl_focal	tasi	4	37	0.10811	0.15152	0.12271	0.18361	0.16285	17	0.71351	0.66383	6.0256	50	33	41	T. asiatica	34	0	0
+round0	OAF_unit	root_unit	OG0000673	rootOG_excl_TE_excl_focal	tmul	16	37	0.43243	0.13336	0.081644	0.23587	0.20697	88	3.2427	2.0893	7.658	50	33	41	T. multiceps	34	0	0
+round0	OAF_unit	root_unit	OG0000673	rootOG_excl_TE_excl_focal	htae	0	37	0	0.11111	0.034922	0.16805	0.10566	7	0	0	3.9096	50	33	41	H. taeniaeformis	34	0	0
+round0	OAF_unit	root_unit	OG0000673	rootOG_excl_TE_excl_focal	emul	1	37	0.027027	0.12121	0.05418	0.1504	0.11601	22	0.22297	0.23297	4.2925	50	33	41	E. multilocularis	34	0	0
+round0	OAF_unit	root_unit	OG0000673	rootOG_excl_TE_excl_focal	egra	8	37	0.21622	0.11943	0.034559	0.15152	0.11438	94	1.8104	1.8903	4.232	50	33	41	E. granulosus	34	0	0
+round0	oncA_like_unit	root_unit	OG0001975	rootOG_excl_TE_excl_focal	tsol_wbps	2	12	0.16667	0.16667	0.16667	0.16667	0.16833	50	1	0.9901	2.02	50	12	12	T. solium	0	1	0
+round0	oncA_like_unit	root_unit	OG0001975	rootOG_excl_TE_excl_focal	tsag	2	12	0.16667	0.083333	0.083333	0.16667	0.11667	80	2	1.4286	1.4	50	12	12	T. saginata	0	1	0
+round0	oncA_like_unit	root_unit	OG0001975	rootOG_excl_TE_excl_focal	tasi	2	12	0.16667	0.083333	0.083333	0.16667	0.11333	81	2	1.4706	1.36	50	12	12	T. asiatica	0	1	0
+round0	oncA_like_unit	root_unit	OG0001975	rootOG_excl_TE_excl_focal	tmul	2	12	0.16667	0.16667	0.083333	0.16667	0.12	72	1	1.3889	1.44	50	12	12	T. multiceps	0	1	0
+round0	oncA_like_unit	root_unit	OG0001975	rootOG_excl_TE_excl_focal	htae	2	12	0.16667	0.16667	0.16667	0.16667	0.17833	49	1	0.93458	2.14	50	12	12	H. taeniaeformis	0	1	0
+round0	oncA_like_unit	root_unit	OG0001975	rootOG_excl_TE_excl_focal	emul	1	12	0.083333	0.16667	0.16667	0.16667	0.16	9	0.5	0.52083	1.92	50	12	12	E. multilocularis	0	1	0
+round0	oncA_like_unit	root_unit	OG0001975	rootOG_excl_TE_excl_focal	egra	1	12	0.083333	0.16667	0.083333	0.16667	0.14333	19	0.5	0.5814	1.72	50	12	12	E. granulosus	0	1	0
+round0	oncA_like_unit	root_unit	OG0002428	rootOG_excl_TE_excl_focal	tsol_wbps	3	10	0.3	0.2	0.2	0.2	0.198	89	1.5	1.5152	1.98	50	10	10	T. solium	0	1	0
+round0	oncA_like_unit	root_unit	OG0002428	rootOG_excl_TE_excl_focal	tsag	2	10	0.2	0.1	0.1	0.1	0.106	94	2	1.8868	1.06	50	10	10	T. saginata	0	1	0
+round0	oncA_like_unit	root_unit	OG0002428	rootOG_excl_TE_excl_focal	tasi	1	10	0.1	0.1	0.1	0.1	0.104	49	1	0.96154	1.04	50	10	10	T. asiatica	0	1	0
+round0	oncA_like_unit	root_unit	OG0002428	rootOG_excl_TE_excl_focal	tmul	1	10	0.1	0.1	0.1	0.175	0.12	40	1	0.83333	1.2	50	10	10	T. multiceps	0	1	0
+round0	oncA_like_unit	root_unit	OG0002428	rootOG_excl_TE_excl_focal	htae	1	10	0.1	0.2	0.1	0.2	0.192	15	0.5	0.52083	1.92	50	10	10	H. taeniaeformis	0	1	0
+round0	oncA_like_unit	root_unit	OG0002428	rootOG_excl_TE_excl_focal	emul	1	10	0.1	0.1	0.1	0.2	0.148	27	1	0.67568	1.48	50	10	10	E. multilocularis	0	1	0
+round0	oncA_like_unit	root_unit	OG0002428	rootOG_excl_TE_excl_focal	egra	1	10	0.1	0.1	0.1	0.2	0.132	34	1	0.75758	1.32	50	10	10	E. granulosus	0	1	0
+round0	oncA_like_unit	root_unit	OG0003492	rootOG_excl_TE_excl_focal	tsol_wbps	1	18	0.055556	0.16667	0.16667	0.20833	0.17889	1	0.33333	0.31056	3.22	50	18	18	T. solium	0	11	0
+round0	oncA_like_unit	root_unit	OG0003492	rootOG_excl_TE_excl_focal	tsag	0	18	0	0.11111	0.11111	0.16667	0.12333	0	0	0	2.22	50	18	18	T. saginata	0	11	0
+round0	oncA_like_unit	root_unit	OG0003492	rootOG_excl_TE_excl_focal	tasi	0	18	0	0.11111	0.11111	0.16667	0.13111	0	0	0	2.36	50	18	18	T. asiatica	0	11	0
+round0	oncA_like_unit	root_unit	OG0003492	rootOG_excl_TE_excl_focal	tmul	17	18	0.94444	0.11111	0.069444	0.11111	0.11333	100	8.5	8.3333	2.04	50	18	18	T. multiceps	0	11	0
+round0	oncA_like_unit	root_unit	OG0003492	rootOG_excl_TE_excl_focal	htae	0	18	0	0.16667	0.11111	0.22222	0.16556	0	0	0	2.98	50	18	18	H. taeniaeformis	0	11	0
+round0	oncA_like_unit	root_unit	OG0003492	rootOG_excl_TE_excl_focal	emul	0	18	0	0.16667	0.11111	0.16667	0.14889	0	0	0	2.68	50	18	18	E. multilocularis	0	11	0
+round0	oncA_like_unit	root_unit	OG0003492	rootOG_excl_TE_excl_focal	egra	0	18	0	0.11111	0.11111	0.16667	0.13889	0	0	0	2.5	50	18	18	E. granulosus	0	11	0
+round0	oncA_like_unit	root_unit	OG0004029	rootOG_excl_TE_excl_focal	tsol_wbps	0	17	0	0.17647	0.17647	0.17647	0.17294	0	0	0	2.94	50	17	17	T. solium	0	6	0
+round0	oncA_like_unit	root_unit	OG0004029	rootOG_excl_TE_excl_focal	tsag	6	17	0.35294	0.11765	0.11765	0.11765	0.11294	100	3	3.125	1.92	50	17	17	T. saginata	0	6	0
+round0	oncA_like_unit	root_unit	OG0004029	rootOG_excl_TE_excl_focal	tasi	2	17	0.11765	0.11765	0.11765	0.11765	0.12235	51	1	0.96154	2.08	50	17	17	T. asiatica	0	6	0
+round0	oncA_like_unit	root_unit	OG0004029	rootOG_excl_TE_excl_focal	tmul	9	17	0.52941	0.11765	0.058824	0.11765	0.12235	98	4.5	4.3269	2.08	50	17	17	T. multiceps	0	6	0
+round0	oncA_like_unit	root_unit	OG0004029	rootOG_excl_TE_excl_focal	htae	0	17	0	0.17647	0.11765	0.23529	0.19412	0	0	0	3.3	50	17	17	H. taeniaeformis	0	6	0
+round0	oncA_like_unit	root_unit	OG0004029	rootOG_excl_TE_excl_focal	emul	0	17	0	0.11765	0.11765	0.17647	0.14588	0	0	0	2.48	50	17	17	E. multilocularis	0	6	0
+round0	oncA_like_unit	root_unit	OG0004029	rootOG_excl_TE_excl_focal	egra	0	17	0	0.11765	0.11765	0.17647	0.12941	1	0	0	2.2	50	17	17	E. granulosus	0	6	0
+round0	OAF_unit	root_unit	OG0004675	rootOG_excl_TE_excl_focal	tsol_wbps	1	16	0.0625	0.15625	0.125	0.1875	0.16625	2	0.4	0.37594	2.66	50	16	16	T. solium	15	0	0
+round0	OAF_unit	root_unit	OG0004675	rootOG_excl_TE_excl_focal	tsag	1	16	0.0625	0.125	0.125	0.125	0.12375	11	0.5	0.50505	1.98	50	16	16	T. saginata	15	0	0
+round0	OAF_unit	root_unit	OG0004675	rootOG_excl_TE_excl_focal	tasi	2	16	0.125	0.125	0.125	0.1875	0.14	45	1	0.89286	2.24	50	16	16	T. asiatica	15	0	0
+round0	OAF_unit	root_unit	OG0004675	rootOG_excl_TE_excl_focal	tmul	5	16	0.3125	0.125	0.125	0.125	0.115	100	2.5	2.7174	1.84	50	16	16	T. multiceps	15	0	0
+round0	OAF_unit	root_unit	OG0004675	rootOG_excl_TE_excl_focal	htae	4	16	0.25	0.125	0.125	0.23438	0.17875	81	2	1.3986	2.86	50	16	16	H. taeniaeformis	15	0	0
+round0	OAF_unit	root_unit	OG0004675	rootOG_excl_TE_excl_focal	emul	0	16	0	0.125	0.125	0.17188	0.13625	0	0	0	2.18	50	16	16	E. multilocularis	15	0	0
+round0	OAF_unit	root_unit	OG0004675	rootOG_excl_TE_excl_focal	egra	3	16	0.1875	0.125	0.125	0.1875	0.14	83	1.5	1.3393	2.24	50	16	16	E. granulosus	15	0	0
+round0	OAF_unit	root_unit	OG0007983	rootOG_excl_TE_excl_focal	tsol_wbps	1	8	0.125	0.125	0.125	0.25	0.17	32	1	0.73529	1.36	50	8	8	T. solium	8	0	0
+round0	OAF_unit	root_unit	OG0007983	rootOG_excl_TE_excl_focal	tsag	1	8	0.125	0.125	0.125	0.125	0.1175	53	1	1.0638	0.94	50	8	8	T. saginata	8	0	0
+round0	OAF_unit	root_unit	OG0007983	rootOG_excl_TE_excl_focal	tasi	3	8	0.375	0.125	0.125	0.125	0.125	100	3	3	1	50	8	8	T. asiatica	8	0	0
+round0	OAF_unit	root_unit	OG0007983	rootOG_excl_TE_excl_focal	tmul	3	8	0.375	0.125	0.125	0.125	0.13	100	3	2.8846	1.04	50	8	8	T. multiceps	8	0	0
+round0	OAF_unit	root_unit	OG0007983	rootOG_excl_TE_excl_focal	htae	0	8	0	0.25	0.125	0.25	0.1975	0	0	0	1.58	50	8	8	H. taeniaeformis	8	0	0
+round0	OAF_unit	root_unit	OG0007983	rootOG_excl_TE_excl_focal	emul	0	8	0	0.125	0.125	0.125	0.1325	1	0	0	1.06	50	8	8	E. multilocularis	8	0	0
+round0	OAF_unit	root_unit	OG0007983	rootOG_excl_TE_excl_focal	egra	0	8	0	0.125	0.125	0.125	0.1275	2	0	0	1.02	50	8	8	E. granulosus	8	0	0
+round0	oncA_like_unit	root_unit	OG0007984	rootOG_excl_TE_excl_focal	tsol_wbps	0	8	0	0.125	0.125	0.25	0.17	0	0	0	1.36	50	8	8	T. solium	0	3	0
+round0	oncA_like_unit	root_unit	OG0007984	rootOG_excl_TE_excl_focal	tsag	4	8	0.5	0.125	0.125	0.125	0.1175	100	4	4.2553	0.94	50	8	8	T. saginata	0	3	0
+round0	oncA_like_unit	root_unit	OG0007984	rootOG_excl_TE_excl_focal	tasi	3	8	0.375	0.125	0.125	0.125	0.125	100	3	3	1	50	8	8	T. asiatica	0	3	0
+round0	oncA_like_unit	root_unit	OG0007984	rootOG_excl_TE_excl_focal	tmul	1	8	0.125	0.125	0.125	0.125	0.13	48	1	0.96154	1.04	50	8	8	T. multiceps	0	3	0
+round0	oncA_like_unit	root_unit	OG0007984	rootOG_excl_TE_excl_focal	htae	0	8	0	0.25	0.125	0.25	0.1975	0	0	0	1.58	50	8	8	H. taeniaeformis	0	3	0
+round0	oncA_like_unit	root_unit	OG0007984	rootOG_excl_TE_excl_focal	emul	0	8	0	0.125	0.125	0.125	0.1325	1	0	0	1.06	50	8	8	E. multilocularis	0	3	0
+round0	oncA_like_unit	root_unit	OG0007984	rootOG_excl_TE_excl_focal	egra	0	8	0	0.125	0.125	0.125	0.1275	2	0	0	1.02	50	8	8	E. granulosus	0	3	0
+round0	oncA_like_unit	root_unit	OG0008636	rootOG_excl_TE_excl_focal	tsol_wbps	0	7	0	0.14286	0.14286	0.14286	0.14286	1	0	0	1	50	7	7	T. solium	0	6	0
+round0	oncA_like_unit	root_unit	OG0008636	rootOG_excl_TE_excl_focal	tsag	1	7	0.14286	0.14286	0.14286	0.14286	0.14286	50	1	1	1	50	7	7	T. saginata	0	6	0
+round0	oncA_like_unit	root_unit	OG0008636	rootOG_excl_TE_excl_focal	tasi	0	7	0	0.14286	0.14286	0.14286	0.14286	0	0	0	1	50	7	7	T. asiatica	0	6	0
+round0	oncA_like_unit	root_unit	OG0008636	rootOG_excl_TE_excl_focal	tmul	6	7	0.85714	0.14286	0.14286	0.14286	0.14	100	6	6.1224	0.98	50	7	7	T. multiceps	0	6	0
+round0	oncA_like_unit	root_unit	OG0008636	rootOG_excl_TE_excl_focal	htae	0	7	0	0.14286	0.14286	0.14286	0.14286	0	0	0	1	50	7	7	H. taeniaeformis	0	6	0
+round0	oncA_like_unit	root_unit	OG0008636	rootOG_excl_TE_excl_focal	emul	0	7	0	0.14286	0.14286	0.14286	0.14286	0	0	0	1	50	7	7	E. multilocularis	0	6	0
+round0	oncA_like_unit	root_unit	OG0008636	rootOG_excl_TE_excl_focal	egra	0	7	0	0.14286	0.14286	0.14286	0.14571	0	0	0	1.02	50	7	7	E. granulosus	0	6	0
+round0	OAF_unit	root_unit	OG0009463	rootOG_excl_TE_excl_focal	tsol_wbps	1	6	0.16667	0.16667	0.16667	0.16667	0.15667	54	1	1.0638	0.94	50	6	6	T. solium	1	0	0
+round0	OAF_unit	root_unit	OG0009463	rootOG_excl_TE_excl_focal	tsag	1	6	0.16667	0.16667	0.16667	0.16667	0.16333	51	1	1.0204	0.98	50	6	6	T. saginata	1	0	0
+round0	OAF_unit	root_unit	OG0009463	rootOG_excl_TE_excl_focal	tasi	1	6	0.16667	0.16667	0.16667	0.16667	0.16	52	1	1.0417	0.96	50	6	6	T. asiatica	1	0	0
+round0	OAF_unit	root_unit	OG0009463	rootOG_excl_TE_excl_focal	tmul	3	6	0.5	0.083333	0	0.16667	0.083333	100	6	6	0.5	50	6	6	T. multiceps	1	0	0
+round0	OAF_unit	root_unit	OG0009463	rootOG_excl_TE_excl_focal	htae	0	6	0	0.16667	0.16667	0.16667	0.14	8	0	0	0.84	50	6	6	H. taeniaeformis	1	0	0
+round0	OAF_unit	root_unit	OG0009463	rootOG_excl_TE_excl_focal	emul	0	6	0	0.16667	0.16667	0.16667	0.16333	1	0	0	0.98	50	6	6	E. multilocularis	1	0	0
+round0	OAF_unit	root_unit	OG0009463	rootOG_excl_TE_excl_focal	egra	0	6	0	0.16667	0.16667	0.16667	0.13333	10	0	0	0.8	50	6	6	E. granulosus	1	0	0
+round0	OAF_unit	root_unit	OG0010327	rootOG_excl_TE_excl_focal	tsol_wbps	0	5	0	0.2	0.2	0.2	0.196	3	0	0	0.98	50	5	5	T. solium	5	0	0
+round0	OAF_unit	root_unit	OG0010327	rootOG_excl_TE_excl_focal	tsag	1	5	0.2	0	0	0.2	0.088	78		2.2727	0.44	50	5	5	T. saginata	5	0	0
+round0	OAF_unit	root_unit	OG0010327	rootOG_excl_TE_excl_focal	tasi	3	5	0.6	0	0	0.2	0.08	100		7.5	0.4	50	5	5	T. asiatica	5	0	0
+round0	OAF_unit	root_unit	OG0010327	rootOG_excl_TE_excl_focal	tmul	1	5	0.2	0.2	0	0.2	0.116	71	1	1.7241	0.58	50	5	5	T. multiceps	5	0	0
+round0	OAF_unit	root_unit	OG0010327	rootOG_excl_TE_excl_focal	htae	0	5	0	0.2	0.05	0.2	0.156	13	0	0	0.78	50	5	5	H. taeniaeformis	5	0	0
+round0	OAF_unit	root_unit	OG0010327	rootOG_excl_TE_excl_focal	emul	0	5	0	0.2	0.2	0.2	0.184	4	0	0	0.92	50	5	5	E. multilocularis	5	0	0
+round0	OAF_unit	root_unit	OG0010327	rootOG_excl_TE_excl_focal	egra	0	5	0	0.2	0.2	0.2	0.18	5	0	0	0.9	50	5	5	E. granulosus	5	0	0
+round0	OAF_unit	root_unit	OG0010328	rootOG_excl_TE_excl_focal	tsol_wbps	2	5	0.4	0.2	0.2	0.2	0.196	98	2	2.0408	0.98	50	5	5	T. solium	3	0	0
+round0	OAF_unit	root_unit	OG0010328	rootOG_excl_TE_excl_focal	tsag	1	5	0.2	0	0	0.2	0.088	78		2.2727	0.44	50	5	5	T. saginata	3	0	0
+round0	OAF_unit	root_unit	OG0010328	rootOG_excl_TE_excl_focal	tasi	1	5	0.2	0	0	0.2	0.08	80		2.5	0.4	50	5	5	T. asiatica	3	0	0
+round0	OAF_unit	root_unit	OG0010328	rootOG_excl_TE_excl_focal	tmul	1	5	0.2	0.2	0	0.2	0.116	71	1	1.7241	0.58	50	5	5	T. multiceps	3	0	0
+round0	OAF_unit	root_unit	OG0010328	rootOG_excl_TE_excl_focal	htae	0	5	0	0.2	0.05	0.2	0.156	13	0	0	0.78	50	5	5	H. taeniaeformis	3	0	0
+round0	OAF_unit	root_unit	OG0010328	rootOG_excl_TE_excl_focal	emul	0	5	0	0.2	0.2	0.2	0.184	4	0	0	0.92	50	5	5	E. multilocularis	3	0	0
+round0	OAF_unit	root_unit	OG0010328	rootOG_excl_TE_excl_focal	egra	0	5	0	0.2	0.2	0.2	0.18	5	0	0	0.9	50	5	5	E. granulosus	3	0	0
+round0	oncA_like_unit	root_unit	OG0010331	rootOG_excl_TE_excl_focal	tsol_wbps	0	5	0	0.2	0.2	0.2	0.196	3	0	0	0.98	50	5	5	T. solium	0	2	0
+round0	oncA_like_unit	root_unit	OG0010331	rootOG_excl_TE_excl_focal	tsag	2	5	0.4	0	0	0.2	0.088	99		4.5455	0.44	50	5	5	T. saginata	0	2	0
+round0	oncA_like_unit	root_unit	OG0010331	rootOG_excl_TE_excl_focal	tasi	2	5	0.4	0	0	0.2	0.08	100		5	0.4	50	5	5	T. asiatica	0	2	0
+round0	oncA_like_unit	root_unit	OG0010331	rootOG_excl_TE_excl_focal	tmul	1	5	0.2	0.2	0	0.2	0.116	71	1	1.7241	0.58	50	5	5	T. multiceps	0	2	0
+round0	oncA_like_unit	root_unit	OG0010331	rootOG_excl_TE_excl_focal	htae	0	5	0	0.2	0.05	0.2	0.156	13	0	0	0.78	50	5	5	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	root_unit	OG0010331	rootOG_excl_TE_excl_focal	emul	0	5	0	0.2	0.2	0.2	0.184	4	0	0	0.92	50	5	5	E. multilocularis	0	2	0
+round0	oncA_like_unit	root_unit	OG0010331	rootOG_excl_TE_excl_focal	egra	0	5	0	0.2	0.2	0.2	0.18	5	0	0	0.9	50	5	5	E. granulosus	0	2	0
+round0	OAF_unit	root_unit	OG0011455	rootOG_excl_TE_excl_focal	tsol_wbps	1	4	0.25	0.25	0.25	0.25	0.235	53	1	1.0638	0.94	50	4	4	T. solium	4	0	0
+round0	OAF_unit	root_unit	OG0011455	rootOG_excl_TE_excl_focal	tsag	1	4	0.25	0	0	0	0.035	93		7.1429	0.14	50	4	4	T. saginata	4	0	0
+round0	OAF_unit	root_unit	OG0011455	rootOG_excl_TE_excl_focal	tasi	1	4	0.25	0	0	0	0.03	94		8.3333	0.12	50	4	4	T. asiatica	4	0	0
+round0	OAF_unit	root_unit	OG0011455	rootOG_excl_TE_excl_focal	tmul	1	4	0.25	0	0	0	0.05	90		5	0.2	50	4	4	T. multiceps	4	0	0
+round0	OAF_unit	root_unit	OG0011455	rootOG_excl_TE_excl_focal	htae	0	4	0	0.25	0.25	0.25	0.19	12	0	0	0.76	50	4	4	H. taeniaeformis	4	0	0
+round0	OAF_unit	root_unit	OG0011455	rootOG_excl_TE_excl_focal	emul	0	4	0	0.25	0.25	0.25	0.23	5	0	0	0.92	50	4	4	E. multilocularis	4	0	0
+round0	OAF_unit	root_unit	OG0011455	rootOG_excl_TE_excl_focal	egra	0	4	0	0.25	0.25	0.25	0.23	6	0	0	0.92	50	4	4	E. granulosus	4	0	0
+round0	OAF_unit	root_unit	OG0011473	rootOG_excl_TE_excl_focal	tsol_wbps	1	4	0.25	0.25	0.25	0.25	0.235	53	1	1.0638	0.94	50	4	4	T. solium	3	0	0
+round0	OAF_unit	root_unit	OG0011473	rootOG_excl_TE_excl_focal	tsag	1	4	0.25	0	0	0	0.035	93		7.1429	0.14	50	4	4	T. saginata	3	0	0
+round0	OAF_unit	root_unit	OG0011473	rootOG_excl_TE_excl_focal	tasi	1	4	0.25	0	0	0	0.03	94		8.3333	0.12	50	4	4	T. asiatica	3	0	0
+round0	OAF_unit	root_unit	OG0011473	rootOG_excl_TE_excl_focal	tmul	1	4	0.25	0	0	0	0.05	90		5	0.2	50	4	4	T. multiceps	3	0	0
+round0	OAF_unit	root_unit	OG0011473	rootOG_excl_TE_excl_focal	htae	0	4	0	0.25	0.25	0.25	0.19	12	0	0	0.76	50	4	4	H. taeniaeformis	3	0	0
+round0	OAF_unit	root_unit	OG0011473	rootOG_excl_TE_excl_focal	emul	0	4	0	0.25	0.25	0.25	0.23	5	0	0	0.92	50	4	4	E. multilocularis	3	0	0
+round0	OAF_unit	root_unit	OG0011473	rootOG_excl_TE_excl_focal	egra	0	4	0	0.25	0.25	0.25	0.23	6	0	0	0.92	50	4	4	E. granulosus	3	0	0
+round0	oncA_like_unit	root_unit	OG0011603	rootOG_excl_TE_excl_focal	tsol_wbps	0	4	0	0.25	0.25	0.25	0.235	8	0	0	0.94	50	4	4	T. solium	0	4	0
+round0	oncA_like_unit	root_unit	OG0011603	rootOG_excl_TE_excl_focal	tsag	1	4	0.25	0	0	0	0.035	93		7.1429	0.14	50	4	4	T. saginata	0	4	0
+round0	oncA_like_unit	root_unit	OG0011603	rootOG_excl_TE_excl_focal	tasi	0	4	0	0	0	0	0.03	44		0	0.12	50	4	4	T. asiatica	0	4	0
+round0	oncA_like_unit	root_unit	OG0011603	rootOG_excl_TE_excl_focal	tmul	3	4	0.75	0	0	0	0.05	100		15	0.2	50	4	4	T. multiceps	0	4	0
+round0	oncA_like_unit	root_unit	OG0011603	rootOG_excl_TE_excl_focal	htae	0	4	0	0.25	0.25	0.25	0.19	12	0	0	0.76	50	4	4	H. taeniaeformis	0	4	0
+round0	oncA_like_unit	root_unit	OG0011603	rootOG_excl_TE_excl_focal	emul	0	4	0	0.25	0.25	0.25	0.23	5	0	0	0.92	50	4	4	E. multilocularis	0	4	0
+round0	oncA_like_unit	root_unit	OG0011603	rootOG_excl_TE_excl_focal	egra	0	4	0	0.25	0.25	0.25	0.23	6	0	0	0.92	50	4	4	E. granulosus	0	4	0
+round0	oncA_like_unit	root_unit	OG0014505	rootOG_excl_TE_excl_focal	tsol_wbps	2	3	0.66667	0.16667	0	0.33333	0.16667	100	4	4	0.5	50	3	3	T. solium	0	1	0
+round0	oncA_like_unit	root_unit	OG0014505	rootOG_excl_TE_excl_focal	tsag	0	3	0	0	0	0	0.053333	42		0	0.16	50	3	3	T. saginata	0	1	0
+round0	oncA_like_unit	root_unit	OG0014505	rootOG_excl_TE_excl_focal	tasi	1	3	0.33333	0	0	0	0.04	94		8.3333	0.12	50	3	3	T. asiatica	0	1	0
+round0	oncA_like_unit	root_unit	OG0014505	rootOG_excl_TE_excl_focal	tmul	0	3	0	0	0	0	0.013333	48		0	0.04	50	3	3	T. multiceps	0	1	0
+round0	oncA_like_unit	root_unit	OG0014505	rootOG_excl_TE_excl_focal	htae	0	3	0	0.33333	0	0.33333	0.18667	24	0	0	0.56	50	3	3	H. taeniaeformis	0	1	0
+round0	oncA_like_unit	root_unit	OG0014505	rootOG_excl_TE_excl_focal	emul	0	3	0	0.33333	0.33333	0.33333	0.28	9	0	0	0.84	50	3	3	E. multilocularis	0	1	0
+round0	oncA_like_unit	root_unit	OG0014505	rootOG_excl_TE_excl_focal	egra	0	3	0	0.33333	0.33333	0.33333	0.26	11	0	0	0.78	50	3	3	E. granulosus	0	1	0
+round0	oncA_like_unit	root_unit	OG0014716	rootOG_excl_TE_excl_focal	tsol_wbps	0	3	0	0.16667	0	0.33333	0.16667	25	0	0	0.5	50	3	3	T. solium	0	2	0
+round0	oncA_like_unit	root_unit	OG0014716	rootOG_excl_TE_excl_focal	tsag	2	3	0.66667	0	0	0	0.053333	100		12.5	0.16	50	3	3	T. saginata	0	2	0
+round0	oncA_like_unit	root_unit	OG0014716	rootOG_excl_TE_excl_focal	tasi	1	3	0.33333	0	0	0	0.04	94		8.3333	0.12	50	3	3	T. asiatica	0	2	0
+round0	oncA_like_unit	root_unit	OG0014716	rootOG_excl_TE_excl_focal	tmul	0	3	0	0	0	0	0.013333	48		0	0.04	50	3	3	T. multiceps	0	2	0
+round0	oncA_like_unit	root_unit	OG0014716	rootOG_excl_TE_excl_focal	htae	0	3	0	0.33333	0	0.33333	0.18667	24	0	0	0.56	50	3	3	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	root_unit	OG0014716	rootOG_excl_TE_excl_focal	emul	0	3	0	0.33333	0.33333	0.33333	0.28	9	0	0	0.84	50	3	3	E. multilocularis	0	2	0
+round0	oncA_like_unit	root_unit	OG0014716	rootOG_excl_TE_excl_focal	egra	0	3	0	0.33333	0.33333	0.33333	0.26	11	0	0	0.78	50	3	3	E. granulosus	0	2	0
+round0	oncA_like_unit	root_unit	OG0014789	rootOG_excl_TE_excl_focal	tsol_wbps	0	3	0	0.16667	0	0.33333	0.16667	25	0	0	0.5	50	3	3	T. solium	0	2	0
+round0	oncA_like_unit	root_unit	OG0014789	rootOG_excl_TE_excl_focal	tsag	1	3	0.33333	0	0	0	0.053333	92		6.25	0.16	50	3	3	T. saginata	0	2	0
+round0	oncA_like_unit	root_unit	OG0014789	rootOG_excl_TE_excl_focal	tasi	0	3	0	0	0	0	0.04	44		0	0.12	50	3	3	T. asiatica	0	2	0
+round0	oncA_like_unit	root_unit	OG0014789	rootOG_excl_TE_excl_focal	tmul	2	3	0.66667	0	0	0	0.013333	100		50	0.04	50	3	3	T. multiceps	0	2	0
+round0	oncA_like_unit	root_unit	OG0014789	rootOG_excl_TE_excl_focal	htae	0	3	0	0.33333	0	0.33333	0.18667	24	0	0	0.56	50	3	3	H. taeniaeformis	0	2	0
+round0	oncA_like_unit	root_unit	OG0014789	rootOG_excl_TE_excl_focal	emul	0	3	0	0.33333	0.33333	0.33333	0.28	9	0	0	0.84	50	3	3	E. multilocularis	0	2	0
+round0	oncA_like_unit	root_unit	OG0014789	rootOG_excl_TE_excl_focal	egra	0	3	0	0.33333	0.33333	0.33333	0.26	11	0	0	0.78	50	3	3	E. granulosus	0	2	0
+round0	OAF_unit	root_unit	OG0022561	rootOG_excl_TE_excl_focal	tsol_wbps	1	2	0.5	0	0	0.5	0.17	83		2.9412	0.34	50	2	2	T. solium	1	0	0
+round0	OAF_unit	root_unit	OG0022561	rootOG_excl_TE_excl_focal	tsag	0	2	0	0	0	0	0.04	46		0	0.08	50	2	2	T. saginata	1	0	0
+round0	OAF_unit	root_unit	OG0022561	rootOG_excl_TE_excl_focal	tasi	0	2	0	0	0	0	0.05	45		0	0.1	50	2	2	T. asiatica	1	0	0
+round0	OAF_unit	root_unit	OG0022561	rootOG_excl_TE_excl_focal	tmul	1	2	0.5	0	0	0	0.03	97		16.667	0.06	50	2	2	T. multiceps	1	0	0
+round0	OAF_unit	root_unit	OG0022561	rootOG_excl_TE_excl_focal	htae	0	2	0	0	0	0.5	0.17	33		0	0.34	50	2	2	H. taeniaeformis	1	0	0
+round0	OAF_unit	root_unit	OG0022561	rootOG_excl_TE_excl_focal	emul	0	2	0	0.5	0	0.5	0.29	21	0	0	0.58	50	2	2	E. multilocularis	1	0	0
+round0	OAF_unit	root_unit	OG0022561	rootOG_excl_TE_excl_focal	egra	0	2	0	0.25	0	0.5	0.25	25	0	0	0.5	50	2	2	E. granulosus	1	0	0
+round0	OAF_unit	root_unit	OG0022638	rootOG_excl_TE_excl_focal	tsol_wbps	2	2	1	0	0	0.5	0.17	100		5.8824	0.34	50	2	2	T. solium	2	0	0
+round0	OAF_unit	root_unit	OG0022638	rootOG_excl_TE_excl_focal	tsag	0	2	0	0	0	0	0.04	46		0	0.08	50	2	2	T. saginata	2	0	0
+round0	OAF_unit	root_unit	OG0022638	rootOG_excl_TE_excl_focal	tasi	0	2	0	0	0	0	0.05	45		0	0.1	50	2	2	T. asiatica	2	0	0
+round0	OAF_unit	root_unit	OG0022638	rootOG_excl_TE_excl_focal	tmul	0	2	0	0	0	0	0.03	47		0	0.06	50	2	2	T. multiceps	2	0	0
+round0	OAF_unit	root_unit	OG0022638	rootOG_excl_TE_excl_focal	htae	0	2	0	0	0	0.5	0.17	33		0	0.34	50	2	2	H. taeniaeformis	2	0	0
+round0	OAF_unit	root_unit	OG0022638	rootOG_excl_TE_excl_focal	emul	0	2	0	0.5	0	0.5	0.29	21	0	0	0.58	50	2	2	E. multilocularis	2	0	0
+round0	OAF_unit	root_unit	OG0022638	rootOG_excl_TE_excl_focal	egra	0	2	0	0.25	0	0.5	0.25	25	0	0	0.5	50	2	2	E. granulosus	2	0	0

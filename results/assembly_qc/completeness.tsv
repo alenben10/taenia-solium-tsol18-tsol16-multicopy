@@ -1,0 +1,9 @@
+genome	assembly	n_sequences	total_bp	n50	gc_pct	n_bases_N	max_len	lineage	lineage_creation_date	tool	complete_single_pct	complete_single_n	complete_duplicated_pct	complete_duplicated_n	fragmented_pct	fragmented_n	incomplete_pct	incomplete_n	missing_pct	missing_n	n_markers	complete_pct	wall_seconds
+tsol_wbps	WBPS19 PRJNA170813 (TsM, Tsai et al. 2013)	11237	122393951	68027	42.84	163950	740336	metazoa_odb10	2024-01-08	compleasm 0.2.10 (miniprot 0.18)	71.07	678	0.84	8	3.98	38	0.0	0	24.11	230	954	71.91	777
+tsol_wbps	WBPS19 PRJNA170813 (TsM, Tsai et al. 2013)	11237	122393951	68027	42.84	163950	740336	metazoa_odb12	2026-05-22	compleasm 0.2.10 (miniprot 0.18)	69.64	468	0.15	1	9.67	65	0.0	0	20.54	138	672	69.79	957
+tsol_mex	GCA_001870725.1 Mexico (FCS-cleaned)	12834	129649264	165960	42.98	46678	1802680	metazoa_odb10	2024-01-08	compleasm 0.2.10 (miniprot 0.18)	71.8	685	0.73	7	3.35	32	0.0	0	24.11	230	954	72.53	787
+tsol_mex	GCA_001870725.1 Mexico (FCS-cleaned)	12834	129649264	165960	42.98	46678	1802680	metazoa_odb12	2026-05-22	compleasm 0.2.10 (miniprot 0.18)	70.09	471	0.74	5	8.48	57	0.0	0	20.68	139	672	70.83	871
+tsol_hua	GCA_002082475.1 Huancayo (FCS-cleaned)	17126	114435280	39820	42.83	0	307365	metazoa_odb10	2024-01-08	compleasm 0.2.10 (miniprot 0.18)	71.07	678	0.1	1	4.51	43	0.0	0	24.32	232	954	71.17	754
+tsol_hua	GCA_002082475.1 Huancayo (FCS-cleaned)	17126	114435280	39820	42.83	0	307365	metazoa_odb12	2026-05-22	compleasm 0.2.10 (miniprot 0.18)	68.3	459	0.0	0	10.27	69	0.0	0	21.43	144	672	68.3	730
+tsol_pun	GCA_002221735.1 Puno/Huancayo (FCS-cleaned)	17275	116377769	44046	42.86	0	395362	metazoa_odb10	2024-01-08	compleasm 0.2.10 (miniprot 0.18)	70.34	671	0.31	3	4.82	46	0.0	0	24.53	234	954	70.65	652
+tsol_pun	GCA_002221735.1 Puno/Huancayo (FCS-cleaned)	17275	116377769	44046	42.86	0	395362	metazoa_odb12	2026-05-22	compleasm 0.2.10 (miniprot 0.18)	68.15	458	0.15	1	10.42	70	0.0	0	21.28	143	672	68.3	762

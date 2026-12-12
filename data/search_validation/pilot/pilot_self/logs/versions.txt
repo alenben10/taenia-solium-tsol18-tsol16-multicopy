@@ -1,0 +1,9 @@
+### 2026-12-11T14:40:18-0500 invocation: workflow/03_search/run_translated_search.sh pilot_self /tmp/claude-1000/-media-berg-ba5636bc-c880-4dcb-99bf-7ff8711e8633-taenia-solium-adhesome/90d1919d-1495-4f51-86d0-fc449d5062c5/scratchpad/run/pilot/slice5mb.fna data/search/targetdb/self_set /tmp/claude-1000/-media-berg-ba5636bc-c880-4dcb-99bf-7ff8711e8633-taenia-solium-adhesome/90d1919d-1495-4f51-86d0-fc449d5062c5/scratchpad/run/pilot
+host=berg user=berg threads=12 keep_work=0
+mmseqs=/home/berg/bin/mmseqs version=ae60ef6964f3de689139bcfe290d9fad18f70b06 sha256=6de66f151f92e2bd7daad07fc3f0a35eec0c58b1f82f8cfc0780d0dadd8bf406
+python=/home/berg/anaconda3/envs/adhesome/bin/python3 Python 3.11.18
+bash=5.2.21(1)-release kernel=6.17.0-35-generic
+genome=/tmp/claude-1000/-media-berg-ba5636bc-c880-4dcb-99bf-7ff8711e8633-taenia-solium-adhesome/90d1919d-1495-4f51-86d0-fc449d5062c5/scratchpad/run/pilot/slice5mb.fna sha256=0cfae737a9cbe0735f5247562e64420cf6478e74d56553037ca34608fa702a18
+target_db=/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search/targetdb/self_set n=318
+git_commit=d812e27f08c1eeec95ead7fde11accdcb1710183 dirty_files_in_03_search=1
+script_sha256=7199d7481af5262d895230d88b47885cc4f2027178428e1cdfe5194ab110d85b tools_sha256=6aa0f97166eb73fa103e5c2bfcf648cfbc559f2f9f74b4e9625639b46aab29a9

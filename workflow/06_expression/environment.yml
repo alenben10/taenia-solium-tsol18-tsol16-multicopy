@@ -1,0 +1,42 @@
+# Conda environment for module 06 (stage-resolved expression from public RNA-seq).
+# Create with (libmamba solver):
+#   conda env create -f workflow/06_expression/environment.yml
+# Exact reproduction: environment.lock.yml / environment.explicit.txt (same dir).
+#
+# DE engine choice: R/Bioconductor DESeq2 + tximport + apeglm rather than pydeseq2,
+# because (i) tximport's length-scaled / offset import of salmon output is the
+# reference implementation, (ii) apeglm/ashr LFC shrinkage is the published
+# standard and pydeseq2 only offers a partial reimplementation, (iii) DESeq2's
+# behaviour with n=1 groups (refuses dispersion estimation) is well documented.
+name: adhesome-quant
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - salmon=1.10.3
+  - fastp
+  - seqkit
+  - pigz
+  - aria2
+  - sra-tools          # NCBI fallback (fasterq-dump) when ENA FTP/HTTPS is unreliable
+  - curl
+  - r-base=4.3
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-apeglm
+  - r-ashr
+  - r-jsonlite
+  # round-1 revision (WP-D): splice-aware alignment, junction/EST evidence, comparator transcript sets
+  - hisat2=2.2.3
+  - samtools=1.23
+  - minimap2=2.31
+  - gffread=0.12.9
+  - pysam
+  - bedtools
+  - subread

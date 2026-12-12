@@ -1,0 +1,32 @@
+# run	species_tag	why included
+# T. multiceps (PRJNA307624; Li et al.): 7 stage libraries listed by referee 2
+SRR5032912	tmul	brief
+SRR5032913	tmul	brief
+SRR5032914	tmul	brief
+SRR5032915	tmul	brief
+SRR5032916	tmul	brief
+SRR5032917	tmul	brief
+SRR5032918	tmul	brief
+# E. multilocularis (PRJDB3524 / DRA003058; Huang et al. 2016)
+DRR030365	emul	brief
+DRR030366	emul	brief
+DRR030367	emul	brief
+DRR030368	emul	brief
+DRR030369	emul	brief
+# E. granulosus (PRJNA754835)
+SRR15522578	egra	brief
+SRR15522579	egra	brief
+# H. microstoma (PRJNA637398): 4 oncosphere runs named in the brief + the 8 other runs of the same
+# BioProject (4 cysticercoid, 4 adult; ~13 M pairs each) as comparator stages
+SRR11928941	hmic	brief
+SRR11928942	hmic	brief
+SRR11928949	hmic	brief
+SRR11928950	hmic	brief
+SRR11928943	hmic	comparator_stage_same_bioproject
+SRR11928944	hmic	comparator_stage_same_bioproject
+SRR11928945	hmic	comparator_stage_same_bioproject
+SRR11928946	hmic	comparator_stage_same_bioproject
+SRR11928947	hmic	comparator_stage_same_bioproject
+SRR11928948	hmic	comparator_stage_same_bioproject
+SRR11928951	hmic	comparator_stage_same_bioproject
+SRR11928952	hmic	comparator_stage_same_bioproject

@@ -1,4 +1,12 @@
-# Python artifacts
+# .gitignore - taenia-solium-adhesome (v2 study in workflow/; 2024 pipeline kept for provenance, docs/LEGACY.md)
+# Policy (review points R3-35, R3-01; see docs/COMMIT_PLAN.md and manifests/repo_ignored_notable.tsv):
+#   * code, configs, manifests, docs, small tidy result tables and figures are tracked;
+#   * no file > 10 MB is tracked: large tables go to the data deposit (Zenodo), not to git;
+#   * regenerable intermediates, third-party clones/installs, caches and scratch copies are ignored;
+#   * under data/ everything is ignored except small provenance files (whitelist below).
+# Ignoring a file never moves, deletes or changes it; module scripts keep reading it from the same path.
+
+# --- Python artifacts ---------------------------------------------------------------------------------
 __pycache__/
 *.py[cod]
 *$py.class
@@ -12,25 +20,25 @@ eggs/
 wheels/
 .Python
 
-# Virtual environments
+# --- Virtual environments -----------------------------------------------------------------------------
 .venv/
 venv/
 ENV/
 env/
 myenv/
 
-# Testing & linting caches
+# --- Testing & linting caches -------------------------------------------------------------------------
 .pytest_cache/
 .coverage
 htmlcov/
 .mypy_cache/
 .ruff_cache/
 
-# Jupyter notebooks
+# --- Jupyter ------------------------------------------------------------------------------------------
 .ipynb_checkpoints/
 */.ipynb_checkpoints/*
 
-# Editors & OS metadata
+# --- Editors & OS metadata ----------------------------------------------------------------------------
 .DS_Store
 ._*
 .Spotlight-V100
@@ -41,13 +49,20 @@ htmlcov/
 *.swo
 *~
 
-# Large generated pipeline outputs (data/demo/ remains tracked)
-data/raw/*
-!data/raw/.gitkeep
-data/analysis/*
-!data/analysis/.gitkeep
+# --- download / atomic-write leftovers and tool caches --------------------------------------------------
+*.part
+*.tmp
+.snakemake/
+.cache/
 
-# Temporary BLAST database files outside data/raw
+# --- alignment / search binaries (regenerable; never in git) -------------------------------------------
+*.bam
+*.bai
+*.cram
+*.crai
+*.sam
+*.dmnd
+# legacy BLAST database files outside data/raw (2024 pipeline)
 *.pin
 *.phr
 *.psq
@@ -56,3 +71,112 @@ data/analysis/*
 *.ptf
 *.pto
 *.pjs
+
+# --- legacy 2024 pipeline outputs (data/demo/ stays tracked) --------------------------------------------
+data/raw/*
+!data/raw/.gitkeep
+data/analysis/*
+!data/analysis/.gitkeep
+
+# === data/ ============================================================================================
+# Downloaded and derived data are reproducible from workflow/01_data..14 (checksums in
+# manifests/data_manifest.tsv) or go to the deposit. Track only small provenance records.
+data/**
+!data/**/
+# documentation and manifests
+!data/README.md
+!data/datasets.json
+!data/demo/**
+!data/raw/.gitkeep
+!data/analysis/.gitkeep
+!data/**/README.md
+!data/**/README.txt
+!data/**/*manifest*.tsv
+# publisher checksum files (data/genomes|annotation|outgroups|pfam|proteomes/checksums/)
+!data/**/checksums/*
+# UniProt library: release record, query plan and the accession lists of every query (UniProt 2026_04;
+# cannot be re-fetched after the next release; 77 files, 11 MB in total, each < 1 MB)
+!data/library/uniprot_release.json
+!data/library/plan.json
+!data/library/queries/*.acc.txt.gz
+# run-accession metadata of the public read sets (ENA/SRA/GEO reports, spot checks); not the paper texts
+!data/rnaseq/meta/*
+!data/reads/meta/*
+!data/xspecies_expression/meta/*
+data/*/meta/papers/
+# InterPro entry records used by the config check (R3-26; InterPro API, 63 small JSON) and the md5 of the
+# InterProScan 5.78-109.0 tarball (the 49 GB install itself is third-party and never tracked)
+!data/interpro/api/*.json
+!data/interpro/dist/*.md5
+# production search (03_search via 07_run): run records only, not hits/alignments/DBs
+!data/search/driver.log
+!data/search/*.mito_contigs.tsv
+!data/search/*.mito_contigs.txt
+!data/search/driver_state/*/timing.tsv
+!data/search/*/run.params
+!data/search/*/run.params.sha256
+!data/search/*/run.paths
+!data/search/*/MANIFEST.tsv
+!data/search/*/*.saturation.tsv
+!data/search/*/*.sha256
+!data/search/*/logs/versions.txt
+!data/search/*/logs/timing.tsv
+# locus calls (04_loci via 07_run): parameters, QC and summary tables (loci tables go to the deposit)
+!data/loci/*/*.params.json
+!data/loci/*/*.qc.tsv
+!data/loci/*/*.summary_*.tsv
+# search/locus validation (03_search_next, 04_loci_next): the same small run records and summaries only
+!data/search_validation/**/run.params
+!data/search_validation/**/MANIFEST.tsv
+!data/search_validation/**/*.saturation.tsv
+!data/search_validation/**/logs/versions.txt
+!data/search_validation/**/*.params.json
+!data/search_validation/**/*.qc.tsv
+!data/search_validation/**/*.summary_*.tsv
+!data/search_validation/**/*summary.tsv
+!data/search_validation/**/*_summary.json
+!data/search_validation/**/validation/*_saturation.tsv
+# never track third-party clones/installs or model caches, whatever the whitelist above matches
+# (data/topology/predgpi is a nested git repository: without this rule `git add -A` adds it as a gitlink)
+data/topology/predgpi/
+data/topology/hf_cache/
+data/interpro/interproscan-*/
+data/interpro/compleasm_lib/
+
+# === results/ =========================================================================================
+# regenerable work directories (DIAMOND DBs, SAM files, FASTA copies, recompute tables)
+results/integrated/work/
+# Pfam per-domain tables (~180 MB in total), fully reproducible from workflow/05_domains; summary tables
+# (pfam_family_counts.tsv, *.run.json) stay tracked
+results/domains/*.pfam.raw.tsv
+results/domains/*.pfam.tsv
+results/domains/*.pfam.subGA_adhesion.tsv
+results/domains/*.pfam.clansubset.raw.tsv
+results/domains/*.pfam.clansubset.tsv
+results/adhesome/outgroups/clansubset_validation/*.pfam.clansubset.raw.tsv
+results/adhesome/outgroups/clansubset_validation/*.pfam.clansubset.tsv
+# large gene-level tables (> 10 MB) and the salmon count/TPM matrices: data deposit, not git
+# (module 11 and the figure scripts read them in place; do not move or compress them)
+results/expression/de_results.tsv
+results/expression/host_decoy_gene_effect.tsv
+results/expression/de_racemose_sensitivity_genes.tsv
+results/expression/salmon_gene_counts.tsv
+results/expression/salmon_gene_tpm.tsv
+results/expression/salmon_transcript_counts.tsv
+results/expression/salmon_transcript_tpm.tsv
+results/read_based/targets.tsv
+results/read_based/locus_depth_copy_number.tsv
+results/orthology/taeniid_expansion_screen_units.tsv
+results/antigen_family/blast_presence_bitscore_rethreshold.tsv
+
+# === manifests/ ========================================================================================
+# 22.8 MB per-record EST table (regenerable with workflow/06_expression; goes to the deposit)
+manifests/rnaseq_est_records.tsv
+
+# === reviews/ ==========================================================================================
+# reviewer working copies (reviewer3/scratch/repo is a full copy of the repository) and scratch files
+reviews/**/scratch/
+
+# === config/ (repository-level path convention, config/paths.README.md; added by WP-I part B) ==========
+# machine-specific values; the tracked template is config/paths.local.yml.example
+config/paths.local.yml

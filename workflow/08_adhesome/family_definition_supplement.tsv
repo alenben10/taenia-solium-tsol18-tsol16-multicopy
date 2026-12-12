@@ -1,0 +1,2 @@
+family_id	add_pfam_accessions	add_interpro_accessions	reason
+integrin	PF20805;PF20806	IPR048285;IPR048286	config lists only Integrin_A_Ig_1 (PF08441) and the alpha cytoplasmic GFFKR region (PF00357) for integrin alpha subunits; flatworm integrin alpha chains carry Integrin_A_Ig_2/3 (PF20805/PF20806, InterPro IPR048285/IPR048286) but not PF08441 (e.g. 4 such genes in T. solium, 4 in S. mansoni), so without this supplement every flatworm would appear to have a single (beta) integrin. Both Pfams are integrin-alpha-specific (all 18 human hits are ITGA genes).

@@ -1,0 +1,23 @@
+kind	library	tpm_bin	n_genes	median_numreads	p10_numreads	frac_numreads_lt10	median_protein_length	n_both	jaccard	frac_lib1_calls_seen_in_lib2	frac_lib2_calls_seen_in_lib1	spearman_rho
+numreads_by_tpm_bin	SRR14668032	[0,1)	8882	0	0	0.9999	264.5					
+numreads_by_tpm_bin	SRR14668032	[1,2)	278	2.364	0.9819	0.946	328					
+numreads_by_tpm_bin	SRR14668032	[2,5)	338	3.721	1.042	0.8195	257					
+numreads_by_tpm_bin	SRR14668032	[5,10)	229	5.708	1.817	0.6376	197					
+numreads_by_tpm_bin	SRR14668032	[10,20)	196	25.49	4.001	0.3112	324.5					
+numreads_by_tpm_bin	SRR14668032	[20,50)	359	100.9	15.05	0.06964	508					
+numreads_by_tpm_bin	SRR14668032	[50,inf)	2066	463.6	105.4	0.001452	365					
+numreads_by_tpm_bin	SRR14668033	[0,1)	8830	0	0	0.9994	259.5					
+numreads_by_tpm_bin	SRR14668033	[1,2)	181	2.204	0.9936	0.9392	281					
+numreads_by_tpm_bin	SRR14668033	[2,5)	228	5.634	1.043	0.636	310.5					
+numreads_by_tpm_bin	SRR14668033	[5,10)	173	16.79	2.216	0.3757	369					
+numreads_by_tpm_bin	SRR14668033	[10,20)	249	39.01	6.317	0.1566	398					
+numreads_by_tpm_bin	SRR14668033	[20,50)	448	112.9	22.61	0.03348	525					
+numreads_by_tpm_bin	SRR14668033	[50,inf)	2239	469.2	104.6	0.00134	346					
+replicate_agreement	both	>=1	5278					1706	0.3232	0.4922	0.4849	
+replicate_agreement	both	>=2	5010					1515	0.3024	0.4752	0.454	
+replicate_agreement	both	>=5	4654					1305	0.2804	0.4579	0.4197	
+replicate_agreement	both	>=10	4376					1181	0.2699	0.4506	0.4022	
+replicate_agreement	both	>=20	4101					1011	0.2465	0.4169	0.3763	
+replicate_spearman_all_genes	both	all_genes	12348									0.3503
+replicate_spearman_tpm_ge1_either	both	tpm_ge1_either	5278									-0.2627
+replicate_spearman_tpm_ge1_both	both	tpm_ge1_both	1706									0.364

@@ -1,0 +1,12 @@
+# PROPOSAL, not applied to any live environment (channel `defaults` -> `nodefaults`; packages from defaults must be re-solved from conda-forge)
+--- a/envs/adhesome-deepsig.yml
++++ b/envs/proposed/adhesome-deepsig.yml
+@@ -1,7 +1,7 @@
+ name: adhesome-deepsig
+ channels:
+   - conda-forge
+-  - defaults
++  - nodefaults   # proposed (review minor 12): no Anaconda `defaults` channel
+   - bioconda
+ dependencies:
+   - _openmp_mutex=4.5

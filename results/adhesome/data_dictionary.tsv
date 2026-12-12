@@ -1,0 +1,109 @@
+file	column	description
+tsol_adhesome_genes.tsv	gene_id	WormBase ParaSite 19 T. solium gene (PRJNA170813, TsM_*); join key for results/orthology and results/antigen_family
+tsol_adhesome_genes.tsv	seq_id	protein id in data/proteomes/tsol_wbps.longest_isoform.faa (tag|gene|protein)
+tsol_adhesome_genes.tsv	protein_length	aa length of the longest isoform
+tsol_adhesome_genes.tsv	nterm_complete	'yes' if the protein starts with Met; otherwise the N-terminus is treated as incomplete (2013 gene models)
+tsol_adhesome_genes.tsv	starts_with_met	1/0
+tsol_adhesome_genes.tsv	contains_X	1 if the model contains X (ambiguous residues)
+tsol_adhesome_genes.tsv	completeness_flags	';'-list: no_initiator_Met, contains_X, tsol_gb_model_<status> (GenBank model differs), no_tsol_gb_counterpart_in_crosswalk, adjacent_same_family_neighbour(possible_split_model)
+tsol_adhesome_genes.tsv	contig, gene_start, gene_end, strand	WBPS19 GFF3 gene coordinates
+tsol_adhesome_genes.tsv	adjacent_same_family_genes	neighbouring genes (consecutive on the contig, <= 20 kb apart) sharing >= 1 adhesion family: candidate tandem paralogues OR one gene split into several models
+tsol_adhesome_genes.tsv	positive_control	validated oncosphere antigen label (TSOL18, TSOL16, TSO45 family, Tso31) for the probable WBPS genes
+tsol_adhesome_genes.tsv	in_strict	1 = strict adhesome: >= 1 high-confidence family (Pfam-GA, InterPro non-Pfam member DB, strong antigen homology) AND architecture_class in {taeniid_onco_antigen, adhesion_gpcr, classical_cam, ecm_component, lectin, junction_cytoplasmic}
+tsol_adhesome_genes.tsv	in_permissive	1 for every row (permissive adhesome = >= 1 non-legacy adhesion family at any evidence level)
+tsol_adhesome_genes.tsv	families	multi-label set of adhesion families (config/adhesion_families.tsv family_id), ordered by precedence
+tsol_adhesome_genes.tsv	family_evidence	family:evidence for each family; evidence = pfam_ga | ipr_other | antigen_hom_strong | antigen_hom_weak | pfam_subga
+tsol_adhesome_genes.tsv	primary_family	additive single family: lowest precedence number among high-confidence families (among all families if none is high-confidence)
+tsol_adhesome_genes.tsv	primary_tier	tier of primary_family (core_adhesion / ecm / junction_cytoplasmic)
+tsol_adhesome_genes.tsv	primary_evidence	evidence code of primary_family
+tsol_adhesome_genes.tsv	evidence_level	best evidence for the gene: Pfam-GA > InterPro-other-member-DB > homology-to-validated-antigen only (strong / weak) > Pfam-sub-GA only
+tsol_adhesome_genes.tsv	high_conf_families	families supported by Pfam-GA, InterPro non-Pfam member DB or strong antigen homology
+tsol_adhesome_genes.tsv	legacy_families	legacy_not_adhesion families also present (never count toward the adhesome)
+tsol_adhesome_genes.tsv	onco_best_control, onco_full_evalue, onco_control_cov	best phmmer hit to the FnIII-like oncosphere-antigen controls (results/adhesome/onco_antigen_homology.tsv)
+tsol_adhesome_genes.tsv	architecture	ordered architecture string: SP (signal peptide) or ?N (N-terminus incomplete, SP unknown); Pfam-GA domain names; '*' = InterPro non-Pfam member-DB domain (FN3*, IG*, EGF* ...); '?' (lower case) = Pfam sub-GA hit; '~' = region detected only by antigen homology (OncoAg~); xN = consecutive repeats; TM = transmembrane segment; GPI = predicted GPI anchor
+tsol_adhesome_genes.tsv	architecture_class	rule-based class (rules in workflow/08_adhesome/README.md and 40_topology_classify.py docstring); adhesion_gpcr requires GAIN/GPS plus a 7TM module
+tsol_adhesome_genes.tsv	uncertain_reason	why a gene is 'uncertain' (low_confidence_evidence_only / nterm_incomplete_no_tm / no_sp_no_tm_without_intracellular_evidence / other)
+tsol_adhesome_genes.tsv	catalytic_domains	intracellular catalytic signalling domains (kinase, phosphatase, cyclase) that make an adhesion-type ectodomain protein a receptor enzyme
+tsol_adhesome_genes.tsv	sp_deepsig, sp_deepsig_end	DeepSig 1.2.5 (eukaryote model) signal peptide call and cleavage position
+tsol_adhesome_genes.tsv	sp_tmbed	TMbed 1.0.2 signal-peptide call ('NA' if TMbed not run)
+tsol_adhesome_genes.tsv	n_sp_tools	number of local predictors calling an SP (0-2)
+tsol_adhesome_genes.tsv	sp_call	yes (>= 1 local tool) / no / unknown (no SP call and no initiator Met)
+tsol_adhesome_genes.tsv	n_tm, tm_segments	TM segments outside the SP (TMbed; H = in->out, h = out->in, B/b beta; a C-terminal GPI-signal helix is not counted)
+tsol_adhesome_genes.tsv	tm_source	TMbed / UniProt / KD_hydropathy_fallback
+tsol_adhesome_genes.tsv	predgpi_score, predgpi_omega	PredGPI probability class (1.0 highly probable, 0.70 probable, 0.55 weakly probable) and omega site
+tsol_adhesome_genes.tsv	gpi_call	yes if PredGPI >= 0.70 and sp_call = yes
+tsol_adhesome_genes.tsv	topology_class	gpi_anchored / secreted / type_I_single_pass / other_single_pass / multi_pass / no_sp_no_tm / unknown_nterm_incomplete
+tsol_adhesome_genes.tsv	surface_candidate	yes = >= 1 high-confidence adhesion-type domain predicted on the extracellular side; unknown = N-terminally incomplete without TM; no otherwise
+tsol_adhesome_genes.tsv	tsol_gb_gene, n_tsol_gb_genes, crosswalk_status	GenBank (GCA_001870725.1) counterpart(s) from data/proteomes/tsol_gb__tsol_wbps.crosswalk.tsv and sequence status
+tsol_adhesome_genes.tsv	uniprot_acc	UniProtKB accession of the GenBank counterpart in proteome UP001732900 (release 2026_04)
+tsol_adhesome_genes.tsv	up_sp, up_n_tm, up_gpi, up_secreted	UniProt annotations of that entry: SignalP signal peptide, Phobius TRANSMEM count, 'GPI-anchor' / 'Secreted' in subcellular location (automatic ARBA rules)
+tsol_adhesome_genes.tsv	uniprot_crosscheck	agreement summary local predictions vs UniProt
+tsol_adhesome_genes.tsv	ips_available	1 if InterProScan output existed for the gene set when the table was built
+tsol_adhesome_genes.tsv	ips_candidate_reason	why the protein was sent to InterProScan (smart_prefilter, panther_prefilter, pfam_any, pfam_clan_EGF_CTLD, antigen_phmmer, deepsig_sp)
+tsol_adhesome_genes.tsv	uniform_pipeline	0 if the gene entered only through the T. solium-only secretome route (deepsig_sp) and its family rests on InterPro evidence alone; such genes are excluded from cross-species counts
+tsol_adhesome_genes.tsv	mean_TPM__<stage_group>	mean TPM per non-egg stage group (results/expression/gene_stage_summary.tsv)
+tsol_adhesome_genes.tsv	max_stage_group_CROSS_STUDY, tau_CROSS_STUDY_confounded	cross-study maximum / specificity: confounded by study, descriptive only
+tsol_adhesome_genes.tsv	tau__activation, max_stage_group__activation, tau__cysttypes, max_stage_group__cysttypes	within-study specificity (tau on log2 TPM+1) and stage of maximum
+tsol_adhesome_genes.tsv	egg_mean_TPM_not_evidence	mean salmon TPM of the 2 egg libraries; NOT evidence of egg expression (parasite signal of these libraries is dominated by genomic DNA, results/expression/SUMMARY.md); round-1 replacement of mean_TPM__egg
+tsol_adhesome_genes.tsv	egg_rna_evidence, egg_evidence_class	calibrated egg evidence read from results/expression/egg_evidence_genes.tsv (definitions: egg_rna_evidence_definitions.tsv, egg_evidence_class_definitions.tsv); not_in_egg_evidence_table if absent. The round-0 flag egg_detected (TPM >= 1) was retired in round 1
+tsol_adhesome_genes.tsv	egg_rna_evidence_use, egg_rna_evidence_replicated	recommended_use of egg_rna_evidence (yes = spliced RNA evidence: classes a, b1, b2); replicated = spliced_replicated(_strong) (classes a, b1)
+tsol_adhesome_genes.tsv	egg_spliced_unique_rep1, egg_spliced_unique_rep2	unique spliced fragments on annotated introns per egg library (egg_evidence_genes.tsv spliced_frag_unique_rep1/2)
+tsol_adhesome_genes.tsv	log2FC__scolex_vs_vesicular, padj__scolex_vs_vesicular	DESeq2 ashr-shrunken log2FC and BH padj, scolex vs vesicular bladder wall (unpaired; results/expression/de_results.tsv)
+tsol_adhesome_genes.tsv	activation_responsive, activation_direction, taurocholate_responsive	read from results/expression/activation_response.tsv (one definition: union-BH |LFC| > 1 test over the successive-phase contrasts; activation_response_definition.tsv); not_tested if the gene is not in that table. The round-0 5-contrast rule was retired in round 1
+tsol_adhesome_genes.tsv	activation_up_contrasts, activation_down_contrasts	which activation contrasts are significant up / down (activation_response.tsv)
+tsol_adhesome_genes.tsv	scolex_vs_bladderwall	scolex_up / bladderwall_up / ns (padj < 0.05, |log2FC| >= 1)
+tsol_adhesome_genes.tsv	expression_note	caveats that must accompany any expression statement for this gene
+family_counts_by_species.tsv	family_id, tier	adhesion family; ALL_ADHESOME = whole adhesome
+family_counts_by_species.tsv	species_tag, group	gene set and lineage group
+family_counts_by_species.tsv	definition	strict / permissive
+family_counts_by_species.tsv	count_mode	multilabel (gene counted in each family it carries; strict counts only high-confidence families) / primary (additive) / genes (ALL_ADHESOME)
+family_counts_by_species.tsv	n_genes, proteome_genes, per_10k_genes	count, gene-set size, genes per 10,000 genes
+family_counts_by_species.tsv	per_10k_complete_adj	per_10k_genes divided by the compleasm complete fraction (sensitivity only)
+comparative_stats.tsv	n_<tag>	multi-label gene counts per gene set (tsol_gb shown for the annotation artefact check)
+comparative_stats.tsv	rate_tsol, mean_rate_taeniidae, min_rate_taeniidae, mean_rate_otherflat, max_rate_otherflat, mean_rate_freeliving, mean_rate_hosts	genes per 10k genes; Taeniidae = tsol_wbps tsag tasi tmul htae emul egra; otherflat = hmic mcor sman smed mlig
+comparative_stats.tsv	log2_taeniid_vs_otherflat / _freeliving / _hosts	log2 ratio of mean rates (+0.5 per 10k pseudo-count)
+comparative_stats.tsv	call	LEGACY fixed-threshold rule (expanded_in_taeniids / depleted_vs_freeliving_and_hosts / unremarkable / absent_everywhere; per 10k, M. lignano raw); kept for workflow/11_integration; SUPERSEDED by call_stability.tsv:call_stable. The MWU p/q, z-score, Cliff's delta and tsol_outlier columns were removed in revision round 1 (see withdrawn_statistics.tsv)
+comparative_stats.tsv	mean_rate_other_parasitic_flatworms, depletion_shared_by_other_parasitic_flatworms	mean rate of H. microstoma, M. corti, S. mansoni; whether a depletion is parasitic-flatworm-wide or taeniid-specific
+comparative_stats.tsv	tsol_adjacent_pairs, tsol_possible_split_models	tandem same-family neighbours in T. solium and how many look like split models
+comparative_stats.tsv	(note)	T. solium counts exclude uniform_pipeline = 0 genes (secretome-only InterProScan route)
+artefact_checks.tsv	n_adjacent_same_family_pairs, n_possible_split_models, n_after_collapsing_splits, n_lacking_met	per gene set and family (permissive)
+proteome_completeness.tsv	busco_S, busco_D, busco_F, busco_M, busco_C	compleasm 0.2.10 protein mode, metazoa_odb12 (672 BUSCOs), %
+claims_check.tsv	*	numbers behind the three 2024 abstract claims per gene set (FnIII genes and their secreted/GPI subset, lectins, adhesion GPCRs)
+lectin_domains_by_species.tsv	*	genes with lectin-type Pfam domains (GA) beyond the config families
+onco_antigen_homology.tsv	*	best phmmer hit (E <= 0.01) of every protein to the 30 FnIII-like oncosphere-antigen controls; onco_hom_member = full E <= 1e-5, best-domain E <= 1e-3, >= 40 % of control covered
+positive_controls.tsv	*	status of TSOL18 / TSOL16 / TSO45 / Tso31 genes
+all_species_adhesome_genes.tsv	*	core columns of the master table for all 15 gene sets
+tsol_adhesome_genes.tsv	sp_call_conservative, topology_class_conservative, surface_candidate_conservative	same calls with a conservative SP rule: SP only if DeepSig and TMbed agree, or one of them plus UniProt SignalP
+tsol_adhesome_genes.tsv	in_strict_uniform, architecture_class_uniform, topology_class_uniform	the same rules applied with the UNIFORM comparative topology (DeepSig SP + Kyte-Doolittle hydropathy TM, identical for all 15 gene sets); used for all cross-species counts
+topology_method_concordance.tsv	*	per gene set: agreement of the uniform comparative topology (DeepSig SP + calibrated Kyte-Doolittle TM) with the best available reference (TMbed or UniProt TRANSMEM), SP agreement DeepSig vs TMbed, and agreement of strict membership
+family_counts_by_species_v2.tsv	family_id, tier, species_tag, group, definition, count_mode, n_genes, proteome_genes, per_10k_genes	as family_counts_by_species.tsv, canonical membership (OAF / oncA-like from the membership tables); species_tag mlig_c95 = M. lignano 95 % identity clusters (proteome_genes = 25,598 clusters); fn3_excl_oaf_and_oncA_like = FnIII genes that are neither OAF nor oncA-like; oncA_like_FnIII_group = membership-table count (same for strict and permissive)
+family_counts_by_species_v2.tsv	per_10k_complete_adj, per_1k_busco_complete, per_1k_core_complete, busco_C, n_core_complete	per 10k / BUSCO complete fraction; count per 1,000 complete BUSCOs (C x 672); count per 1,000 complete (S+D) flatworm-core HOGs of the leave-one-out core (NA for hosts and tsol_gb)
+family_counts_by_species_v2.tsv	n_genes_strict_lower, n_genes_strict_upper	R1-37 range of the strict multilabel count: lower = strict; upper = strict + architecture-'uncertain' genes carrying the family as high-confidence
+family_counts_by_species_v2.tsv	count_unit, in_comparisons	genes / clusters_95; 'no (record only)' for tsol_gb and raw mlig
+family_counts_v2_regression.tsv	status	identical / DIFFERENT / new_in_v2 / missing_in_v2 vs results/integrated/family_counts_by_species_canonical.tsv
+comparative_effects.tsv	n_<tag>	absolute counts per gene set (mlig raw and mlig_c95)
+comparative_effects.tsv	<clade>__<measure>__range, <clade>__<measure>__median	min-max and median per clade (Taenia, Taeniidae, other_cestodes, trematode, free_living [smed + mlig_c95], hosts) for n_genes and every denominator
+comparative_effects.tsv	log2_<a>_vs_<b>__<measure>__mlig_<policy>	log2 ratio of clade means (pseudo-count 0.5 per 10k converted into the measure's unit) for Taeniidae/other flatworms, Taeniidae/free-living, Neodermata/free-living under M. lignano collapsed / excluded / raw; log2_taeniidae_vs_hosts__<measure>
+comparative_effects.tsv	tsol_rank_among_taeniidae__*, tsol_rank_among_taenia__*, tsol_value__*, others_range_*	T. solium rank (1 = highest; ties noted), its value and the range of the other Taeniidae / Taenia (replaces all z-scores)
+comparative_effects.tsv	presence_pattern	present in a/7 Taeniidae, b/2 other cestodes, c/1 trematode, d/2 free-living, e/2 hosts
+comparative_effects.tsv	dollo_n_gains, dollo_gain_node, dollo_n_losses, dollo_loss_branches, wagner_total_change, wagner_largest_branch_changes	Dollo and Wagner parsimony on the 14-taxon host-rooted species tree (node labels of results/orthology/species_tree_inferred.nwk; root not polarised)
+tree_count_reconstruction.tsv	*	per family x definition x node: observed count (tips), Dollo state/event, Wagner chosen count, range of states in any most-parsimonious reconstruction, branch change
+call_stability.tsv	call_<measure>, log2_T_vs_<x>__<measure>, call_mlig_<policy>, call_drop_<tag>	legacy rule under each denominator / M. lignano policy / leave-one-out variant (others at the base: per 10k, collapsed, nothing left out)
+call_stability.tsv	n_conditions, n_pass, n_conditions_not_evaluable, candidate_call, call_stable, failing_conditions	decision over all conditions and both definitions: expanded_in_taeniids_stable / depleted_vs_freeliving_and_hosts_stable / call_not_stable / no_call / absent_everywhere
+call_stability.tsv	stable_within_this_definition, n_pass_this_definition, strict_upper_call_stable_record_only, ips_upper_bound_could_change_call	information only (not part of the decision)
+call_stability.tsv	depletion_shared_by_other_parasitic_flatworms, wagner_change_on_neodermata_stem	H. microstoma, M. corti, S. mansoni <= 0.5 x free-living mean (one Neodermata-wide event); Wagner change on node N4
+call_stability_conditions.tsv	*	every evaluated condition (family, definition, measure, mlig_policy, left_out, call, log2 ratios)
+flatworm_core_completeness.tsv	*	per gene set x core definition (loo / all11): n_core, complete, duplicated, fragmented (< 0.6 x median length), missing, complete_SD and fractions, BUSCO columns
+withdrawn_statistics.tsv	*	documents why the MWU p/q, z-scores and Cliff's delta were withdrawn; NOT results
+ips_ascertainment.tsv	*	(a) prefilter recall vs UniProt InterPro truth per species x family x stratum with Clopper-Pearson CI; (b) miss rate of random non-candidates with CI, extrapolation and comparison with permissive counts
+ips_ascertainment_call_check.tsv	*	legacy calls after adding the upper-bound number of missed genes (depletion: to Taeniidae; expansion: to other flatworms)
+outgroup_polarity.tsv	*	per Pfam-only row: polarity (loss_on_neodermatan_stem / gain_in_freeliving_or_vertebrates / ambiguous / not_testable_pfam_only; must agree in all four variants verdict_<adj|raw>_<smed_mligc95|smed_only>), log2 ratios per variant, BUSCO-adjusted group means, neodermatan sets individually low, gsal / fhep rates, chosen Wagner change (MPR range) on key nodes of the main (main_*) and alternative (alt_*) topology, Dollo events, alt_topology_changes_reconstruction
+ips_ascertainment_call_check.tsv	<side>_<point|upper>_rate_<tag>, <side>_<point|upper>_calls_collapsed_excluded, break_even_miss_rate, break_even_genes_per_target_set_median	per-family miss rate (point / exact upper bound) and the legacy calls after adding the missed genes; break-even = smallest per-family miss rate (fraction of non-candidates) that loses the call, and the median number of genes per target gene set it corresponds to
+membership_changes.tsv	*	genes whose OAF / oncA-like status in the membership input differs from the per-gene table, and how they are counted (new_member_in_per_gene_table, new_member_missing_from_per_gene_table, former_member, OAF_oncA_mixed, oncA_like_member_missing_from_per_gene_table)
+membership_round0.*	*	the same outputs as the unprefixed files, computed with the round-0 membership snapshot (baseline; its count regression vs the canonical counts is 1,770/1,770)
+comparative_effects.tsv	tips_used	number of tree tips with data for the Dollo / Wagner reconstruction of this row
+pfam_only_family_counts_mlig_c95.tsv	*	agent A's Pfam-only counts + M. lignano 95 %-cluster rows (species_tag mlig_c95), recomputed from the gene-level domain table
+pfam_only.*	*	the Pfam-only layer through the same stability rules (51 --extra-only; definition pfam_ga only; outgroups enter only the tree)
+tree_count_reconstruction_20taxa.tsv, tree_count_reconstruction_20taxa_alt.tsv	*	Dollo / Wagner per family and node on agent A's 19-tip tree and on the alternative (monogeneans sister to cestodes) topology, Pfam-only counts, M. lignano as clusters
+depletion_statements_decision.tsv	*	one row per depletion statement: stability (all / per definition / strict upper / Pfam-only layer), polarity and its variants, outgroup evidence, Neodermata-wide check, parsimony, alternative-topology effect, Pfam-only-vs-pipeline and InterProScan caveats, statement_status (retained_as_call / retained_as_descriptive_only / dropped) and proposed wording
+host_interface_panel.*	*	intermediates of 57_panel_same_rules.py (panel counts + M. lignano clusters, effects, stability, 19- and 14-tip reconstructions); the result is results/host_interface/panel_calls_same_rules.tsv

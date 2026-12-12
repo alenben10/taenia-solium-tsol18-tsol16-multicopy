@@ -1,0 +1,48 @@
+{
+ "inputs": {
+  "results/adhesome/outgroups/pfam_only_family_counts.tsv": "4abecb3e53a0e58314e22f8172590455",
+  "results/adhesome/outgroups/outgroup_completeness.tsv": "0e3a01f56ed335813457585b163553c0",
+  "results/adhesome/outgroups/species_tree_20taxa.nwk": "f0a5d0fe5146573e3fb41fdc83cfcbd6",
+  "results/adhesome/outgroups/species_tree_20taxa_alt_cercomeromorphae.nwk": "22cdde4e2a81c5760f1babda643605dc",
+  "data/orthology/mlig_clusters/mlig_cluster_map.tsv": "4295d7592e6ebab04ade955f37609e77"
+ },
+ "pseudo_count_per_10k": 0.5,
+ "groups": {
+  "LOPH": [
+   "mgig",
+   "lgig",
+   "ctel"
+  ],
+  "FREE": [
+   "smed",
+   "mlig_c95"
+  ],
+  "NEOD": [
+   "tsol_wbps",
+   "tsag",
+   "tasi",
+   "tmul",
+   "htae",
+   "emul",
+   "egra",
+   "hmic",
+   "mcor",
+   "sman",
+   "gsal",
+   "fhep",
+   "csin"
+  ],
+  "VERT": [
+   "hsap",
+   "sscr"
+  ]
+ },
+ "variants": [
+  "per_10k_complete_adj / free = smed+mlig_c95",
+  "per_10k_complete_adj / free = smed",
+  "per_10k_genes / free = smed+mlig_c95",
+  "per_10k_genes / free = smed"
+ ],
+ "mlig_collapsed_rows": 48,
+ "rule": "polarity = verdict if all four variants agree, else ambiguous"
+}

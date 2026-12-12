@@ -1,0 +1,510 @@
+section	sample_id	set	mode	n	median	mad	sd_robust	p2_5	p97_5	frac_0_75_1_25	frac_gt1_5	frac_lt0_5	frac_call_ge2	frac_outside_null_interval	note
+null_busco	SRR14668031	busco10_single_CDS_union (baseline set)	norm_all	678.0000	1.0000	0.5295	0.7850	0.0000	3.3442	0.2537	0.2891	0.2448			
+null_busco	SRR14668031	busco10_single_CDS_union (baseline set)	norm_all_gc	678.0000	1.0000	0.5461	0.8097	0.0000	3.5494	0.2448	0.2965	0.2448	0.0339	0.0501	
+null_busco	SRR14668031	busco10_single_CDS_union (baseline set)	norm_unique_gc	678.0000	1.0000	0.5476	0.8119	0.0000	3.5725	0.2434	0.2994	0.2434			
+null_busco	SRR14668031	busco10_single_gene_span	norm_all	678.0000	1.0124	0.4683	0.6943	0.0000	3.3642	0.2920	0.2758	0.1991			
+null_busco	SRR14668031	busco10_single_gene_span	norm_all_gc	678.0000	1.0285	0.4657	0.6904	0.0000	3.1252	0.2891	0.2684	0.1947	0.0103	0.0354	
+null_busco	SRR14668031	busco10_single_gene_span	norm_unique_gc	678.0000	1.0306	0.4702	0.6972	0.0000	3.1220	0.2891	0.2699	0.1962			
+null_busco	SRR14668031	busco10_single_CDS_exon	norm_all	3882.0000	0.4077	0.4077	0.6045	0.0000	5.0397	0.0742	0.3395	0.5137			
+null_busco	SRR14668031	busco10_single_CDS_exon	norm_all_gc	3882.0000	0.4136	0.4136	0.6133	0.0000	5.3815	0.0721	0.3323	0.5144	0.0366	0.0368	
+null_busco	SRR14668031	busco10_single_CDS_exon	norm_unique_gc	3882.0000	0.4123	0.4123	0.6112	0.0000	5.4279	0.0706	0.3338	0.5144			
+null_busco	SRR14668031	busco12_single_CDS_union (all)	norm_all	468.0000	0.9694	0.5225	0.7747	0.0000	3.2892	0.2350	0.2885	0.2329			
+null_busco	SRR14668031	busco12_single_CDS_union (all)	norm_all_gc	468.0000	0.9907	0.5046	0.7480	0.0000	3.2081	0.2415	0.2778	0.2286	0.0278	0.0470	
+null_busco	SRR14668031	busco12_single_CDS_union (all)	norm_unique_gc	468.0000	0.9975	0.5059	0.7500	0.0000	3.2317	0.2436	0.2756	0.2265			
+null_busco	SRR14668031	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all	205.0000	0.9097	0.4639	0.6878	0.0000	3.3400	0.2634	0.2780	0.2341			
+null_busco	SRR14668031	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all_gc	205.0000	0.9188	0.4766	0.7066	0.0000	3.4729	0.2585	0.2585	0.2293	0.0390	0.0732	
+null_busco	SRR14668031	busco12_single_CDS_union (not overlapping odb10; independent)	norm_unique_gc	205.0000	0.9256	0.4676	0.6933	0.0000	3.4971	0.2585	0.2537	0.2244			
+null_busco	SRR14668031	busco10_duplicated_CDS_union (assembled twice)	norm_all	16.0000	0.7931	0.4391	0.6509	0.0000	38.3665	0.3125	0.2500	0.3125			
+null_busco	SRR14668031	busco10_duplicated_CDS_union (assembled twice)	norm_all_gc	16.0000	0.7718	0.4400	0.6524	0.0000	35.1583	0.3125	0.2500	0.3125	0.1250	0.1875	
+null_busco	SRR14668031	busco10_duplicated_CDS_union (assembled twice)	norm_unique_gc	16.0000	0.0000	0.0000	0.0000	0.0000	35.3688	0.0000	0.2500	0.7500			
+null_by_length	SRR14668031	busco10 CDS exons 0-100 bp	norm_all_gc	914.0000	0.0000	0.0000	0.0000	0.0000	6.1234	0.0230	0.3501	0.5930			
+null_by_length	SRR14668031	busco10 CDS exons 100-200 bp	norm_all_gc	1495.0000	0.2196	0.2196	0.3256	0.0000	5.4062	0.0595	0.3358	0.5411			
+null_by_length	SRR14668031	busco10 CDS exons 200-300 bp	norm_all_gc	855.0000	0.5798	0.5798	0.8596	0.0000	5.1171	0.1006	0.3181	0.4830			
+null_by_length	SRR14668031	busco10 CDS exons 300-500 bp	norm_all_gc	471.0000	0.8587	0.8587	1.2731	0.0000	4.8227	0.1274	0.3206	0.4119			
+null_by_length	SRR14668031	busco10 CDS exons 500-1000 bp	norm_all_gc	135.0000	0.9748	0.6736	0.9987	0.0000	3.8503	0.1704	0.2963	0.2815			
+null_by_length	SRR14668031	busco10 CDS exons 1000-inf bp	norm_all_gc	12.0000	1.4617	0.7932	1.1759	0.2373	2.8804	0.0833	0.4167	0.0833			
+leave_one_out	SRR14668031	busco10_single_CDS_union	norm_all	678.0000	0.0005				0.0016						max |ratio(LOO baseline) - ratio(full baseline)| = 0.01121; LOO baseline range 0.429-0.429 vs 0.429
+positive_ctrl	SRR14668031	MITO|NC_004022.1	norm_all		193.4102										class=mito; length=13709; depth_all=83.0; norm_all_gc=285.41; norm_unique=149.61; frac_mapq0=0.194; breadth_1x=0.761
+positive_ctrl	SRR14668031	MITOLIKE|pathogen_TSM_contig_02247	norm_all		1475.4294										class=mito_like_wbps; length=8354; depth_all=633.4; norm_all_gc=2177.27; norm_unique=1358.66; frac_mapq0=0.067; breadth_1x=0.997
+positive_ctrl	SRR14668031	MITOLIKE|pathogen_TSM_contig_03534	norm_all		1243.4306										class=mito_like_wbps; length=3433; depth_all=533.8; norm_all_gc=1834.92; norm_unique=1054.83; frac_mapq0=0.128; breadth_1x=1.000
+positive_ctrl	SRR14668031	MITOLIKE|pathogen_TSM_contig_03831	norm_all		635.9831										class=mito_like_wbps; length=2577; depth_all=273.0; norm_all_gc=938.51; norm_unique=576.13; frac_mapq0=0.036; breadth_1x=0.971
+positive_ctrl	SRR14668031	MITOLIKE|pathogen_TSM_scaffold_01048	norm_all		29.8140										class=mito_like_wbps; length=4543; depth_all=12.8; norm_all_gc=44.00; norm_unique=29.29; frac_mapq0=0.013; breadth_1x=1.000
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_contig_00191	norm_all		0.0000										class=rRNA_like_other; length=155; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=nan; breadth_1x=0.000
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_contig_01891	norm_all		1132.2175										class=rRNA_like_other; length=2265; depth_all=486.0; norm_all_gc=652.68; norm_unique=1128.34; frac_mapq0=0.002; breadth_1x=1.000
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_contig_01891|not_host_conserved	norm_all		1127.2837										class=rRNA_like_other; length=1886; depth_all=483.9; norm_all_gc=649.84; norm_unique=1122.63; frac_mapq0=0.002; breadth_1x=1.000
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_contig_02082	norm_all		1.3460										class=rRNA_like_other; length=1748; depth_all=0.6; norm_all_gc=1.37; norm_unique=1.16; frac_mapq0=0.030; breadth_1x=0.365
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_contig_04587	norm_all		5.4663										class=rRNA_like_other; length=1203; depth_all=2.3; norm_all_gc=3.52; norm_unique=0.00; frac_mapq0=1.000; breadth_1x=0.962
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_contig_09737	norm_all		0.0000										class=rRNA_like_other; length=503; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=nan; breadth_1x=0.000
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_scaffold_02185	norm_all		1006.6829										class=rDNA; length=5160; depth_all=432.2; norm_all_gc=580.32; norm_unique=994.15; frac_mapq0=0.008; breadth_1x=0.959
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_scaffold_02374	norm_all		50.4027										class=rRNA_like_other; length=3645; depth_all=21.6; norm_all_gc=33.28; norm_unique=48.46; frac_mapq0=0.025; breadth_1x=0.983
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_scaffold_07162	norm_all		148.4822										class=rRNA_like_other; length=213; depth_all=63.7; norm_all_gc=85.59; norm_unique=76.17; frac_mapq0=0.336; breadth_1x=1.000
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_scaffold_09996	norm_all		381.3925										class=rDNA; length=525; depth_all=163.7; norm_all_gc=219.86; norm_unique=355.27; frac_mapq0=0.064; breadth_1x=0.937
+positive_ctrl	SRR14668031	RDNA|pathogen_TSM_scaffold_10744	norm_all		0.0000										class=rDNA; length=118; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=nan; breadth_1x=0.000
+null_busco	SRR524725	busco10_single_CDS_union (baseline set)	norm_all	678.0000	1.0000	0.1290	0.1912	0.6570	1.5045	0.8186	0.0265	0.0029			
+null_busco	SRR524725	busco10_single_CDS_union (baseline set)	norm_all_gc	678.0000	1.0000	0.1005	0.1490	0.7131	1.4545	0.8791	0.0236	0.0029	0.0206	0.0796	
+null_busco	SRR524725	busco10_single_CDS_union (baseline set)	norm_unique_gc	678.0000	1.0000	0.1007	0.1492	0.7131	1.4545	0.8791	0.0236	0.0029			
+null_busco	SRR524725	busco10_single_gene_span	norm_all	678.0000	0.9577	0.1133	0.1680	0.6613	1.4759	0.8496	0.0236	0.0029			
+null_busco	SRR524725	busco10_single_gene_span	norm_all_gc	678.0000	0.9898	0.0860	0.1274	0.6687	1.3432	0.9130	0.0162	0.0015	0.0162	0.0605	
+null_busco	SRR524725	busco10_single_gene_span	norm_unique_gc	678.0000	0.9894	0.0856	0.1269	0.6681	1.3441	0.9130	0.0162	0.0015			
+null_busco	SRR524725	busco10_single_CDS_exon	norm_all	3882.0000	0.9778	0.1736	0.2575	0.5279	1.6612	0.6551	0.0562	0.0165			
+null_busco	SRR524725	busco10_single_CDS_exon	norm_all_gc	3882.0000	0.9839	0.1551	0.2300	0.5669	1.5860	0.7135	0.0392	0.0108	0.0237	0.0680	
+null_busco	SRR524725	busco10_single_CDS_exon	norm_unique_gc	3882.0000	0.9839	0.1550	0.2298	0.5669	1.5860	0.7135	0.0392	0.0108			
+null_busco	SRR524725	busco12_single_CDS_union (all)	norm_all	468.0000	1.0057	0.1192	0.1767	0.6534	1.4510	0.7991	0.0192	0.0000			
+null_busco	SRR524725	busco12_single_CDS_union (all)	norm_all_gc	468.0000	0.9925	0.0997	0.1477	0.7080	1.3986	0.8953	0.0150	0.0000	0.0128	0.0726	
+null_busco	SRR524725	busco12_single_CDS_union (all)	norm_unique_gc	468.0000	0.9925	0.0997	0.1477	0.7080	1.3986	0.8953	0.0150	0.0000			
+null_busco	SRR524725	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all	205.0000	1.0200	0.1185	0.1757	0.6702	1.4200	0.7805	0.0146	0.0000			
+null_busco	SRR524725	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all_gc	205.0000	0.9967	0.0991	0.1469	0.7179	1.3962	0.9024	0.0098	0.0000	0.0098	0.0634	
+null_busco	SRR524725	busco12_single_CDS_union (not overlapping odb10; independent)	norm_unique_gc	205.0000	0.9967	0.0991	0.1469	0.7179	1.3962	0.9024	0.0098	0.0000			
+null_busco	SRR524725	busco10_duplicated_CDS_union (assembled twice)	norm_all	16.0000	0.5336	0.1121	0.1662	0.3981	6.8055	0.0000	0.1875	0.4375			
+null_busco	SRR524725	busco10_duplicated_CDS_union (assembled twice)	norm_all_gc	16.0000	0.4906	0.0909	0.1348	0.3934	6.1264	0.0000	0.1875	0.5625	0.1875	0.9375	
+null_busco	SRR524725	busco10_duplicated_CDS_union (assembled twice)	norm_unique_gc	16.0000	0.0000	0.0000	0.0000	0.0000	6.0141	0.0000	0.1250	0.7500			
+null_by_length	SRR524725	busco10 CDS exons 0-100 bp	norm_all_gc	914.0000	0.9479	0.1740	0.2580	0.4910	1.6777	0.6466	0.0481	0.0284			
+null_by_length	SRR524725	busco10 CDS exons 100-200 bp	norm_all_gc	1495.0000	0.9819	0.1562	0.2316	0.5908	1.5883	0.7191	0.0408	0.0054			
+null_by_length	SRR524725	busco10 CDS exons 200-300 bp	norm_all_gc	855.0000	0.9829	0.1506	0.2233	0.5865	1.5274	0.7357	0.0304	0.0070			
+null_by_length	SRR524725	busco10 CDS exons 300-500 bp	norm_all_gc	471.0000	1.0225	0.1371	0.2033	0.6608	1.4807	0.7686	0.0255	0.0042			
+null_by_length	SRR524725	busco10 CDS exons 500-1000 bp	norm_all_gc	135.0000	1.0595	0.1396	0.2070	0.7653	1.6840	0.7778	0.0519	0.0000			
+null_by_length	SRR524725	busco10 CDS exons 1000-inf bp	norm_all_gc	12.0000	1.1663	0.1039	0.1541	0.9584	1.6209	0.6667	0.1667	0.0000			
+leave_one_out	SRR524725	busco10_single_CDS_union	norm_all	678.0000	0.0012				0.0018						max |ratio(LOO baseline) - ratio(full baseline)| = 0.00460; LOO baseline range 32.188-32.264 vs 32.226
+positive_ctrl	SRR524725	MITO|NC_004022.1	norm_all		10.1547										class=mito; length=13709; depth_all=327.2; norm_all_gc=15.42; norm_unique=3.98; frac_mapq0=0.476; breadth_1x=0.885
+positive_ctrl	SRR524725	MITOLIKE|pathogen_TSM_contig_02247	norm_all		61.6230										class=mito_like_wbps; length=8354; depth_all=1985.9; norm_all_gc=93.59; norm_unique=51.09; frac_mapq0=0.139; breadth_1x=0.996
+positive_ctrl	SRR524725	MITOLIKE|pathogen_TSM_contig_03534	norm_all		50.7223										class=mito_like_wbps; length=3433; depth_all=1634.6; norm_all_gc=77.04; norm_unique=34.67; frac_mapq0=0.285; breadth_1x=1.000
+positive_ctrl	SRR524725	MITOLIKE|pathogen_TSM_contig_03831	norm_all		45.5165										class=mito_like_wbps; length=2577; depth_all=1466.8; norm_all_gc=69.13; norm_unique=39.36; frac_mapq0=0.106; breadth_1x=0.999
+positive_ctrl	SRR524725	MITOLIKE|pathogen_TSM_scaffold_01048	norm_all		5.3174										class=mito_like_wbps; length=4543; depth_all=171.4; norm_all_gc=8.08; norm_unique=4.46; frac_mapq0=0.056; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_contig_00191	norm_all		0.3227										class=rRNA_like_other; length=155; depth_all=10.4; norm_all_gc=0.26; norm_unique=0.32; frac_mapq0=0.000; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_contig_01891	norm_all		91.8497										class=rRNA_like_other; length=2265; depth_all=2959.9; norm_all_gc=70.51; norm_unique=91.54; frac_mapq0=0.002; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_contig_01891|not_host_conserved	norm_all		96.8368										class=rRNA_like_other; length=1886; depth_all=3120.6; norm_all_gc=74.33; norm_unique=96.47; frac_mapq0=0.003; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_contig_02082	norm_all		0.9041										class=rRNA_like_other; length=1748; depth_all=29.1; norm_all_gc=0.94; norm_unique=0.89; frac_mapq0=0.002; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_contig_04587	norm_all		3.3723										class=rRNA_like_other; length=1203; depth_all=108.7; norm_all_gc=2.72; norm_unique=0.00; frac_mapq0=0.999; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_contig_09737	norm_all		0.0000										class=rRNA_like_other; length=503; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=nan; breadth_1x=0.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_scaffold_02185	norm_all		103.7508										class=rDNA; length=5160; depth_all=3343.5; norm_all_gc=79.64; norm_unique=101.70; frac_mapq0=0.009; breadth_1x=0.960
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_scaffold_02374	norm_all		12.4285										class=rRNA_like_other; length=3645; depth_all=400.5; norm_all_gc=10.15; norm_unique=10.66; frac_mapq0=0.088; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_scaffold_07162	norm_all		58.6135										class=rRNA_like_other; length=213; depth_all=1888.9; norm_all_gc=44.99; norm_unique=44.80; frac_mapq0=0.101; breadth_1x=1.000
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_scaffold_09996	norm_all		50.9329										class=rDNA; length=525; depth_all=1641.4; norm_all_gc=39.10; norm_unique=43.80; frac_mapq0=0.085; breadth_1x=0.874
+positive_ctrl	SRR524725	RDNA|pathogen_TSM_scaffold_10744	norm_all		30.7538										class=rDNA; length=118; depth_all=991.1; norm_all_gc=23.61; norm_unique=26.28; frac_mapq0=0.035; breadth_1x=1.000
+null_busco	SRR646564	busco10_single_CDS_union (baseline set)	norm_all	678.0000	1.0000	0.0648	0.0961	0.7879	1.2539	0.9690	0.0147	0.0000			
+null_busco	SRR646564	busco10_single_CDS_union (baseline set)	norm_all_gc	678.0000	1.0000	0.0629	0.0933	0.7928	1.2503	0.9690	0.0147	0.0000	0.0147	0.0782	
+null_busco	SRR646564	busco10_single_CDS_union (baseline set)	norm_unique_gc	678.0000	1.0000	0.0632	0.0937	0.7930	1.2507	0.9690	0.0147	0.0000			
+null_busco	SRR646564	busco10_single_gene_span	norm_all	678.0000	1.0135	0.0510	0.0755	0.8117	1.3028	0.9646	0.0147	0.0000			
+null_busco	SRR646564	busco10_single_gene_span	norm_all_gc	678.0000	0.9935	0.0493	0.0732	0.7994	1.2779	0.9646	0.0147	0.0000	0.0147	0.0560	
+null_busco	SRR646564	busco10_single_gene_span	norm_unique_gc	678.0000	0.9955	0.0498	0.0738	0.8011	1.2802	0.9646	0.0147	0.0000			
+null_busco	SRR646564	busco10_single_CDS_exon	norm_all	3882.0000	0.9948	0.1219	0.1807	0.6557	1.4359	0.8212	0.0175	0.0013			
+null_busco	SRR646564	busco10_single_CDS_exon	norm_all_gc	3882.0000	1.0025	0.1218	0.1805	0.6654	1.4459	0.8246	0.0170	0.0008	0.0157	0.0732	
+null_busco	SRR646564	busco10_single_CDS_exon	norm_unique_gc	3882.0000	1.0028	0.1218	0.1806	0.6656	1.4451	0.8248	0.0167	0.0008			
+null_busco	SRR646564	busco12_single_CDS_union (all)	norm_all	468.0000	0.9864	0.0630	0.0933	0.7825	1.1993	0.9658	0.0107	0.0000			
+null_busco	SRR646564	busco12_single_CDS_union (all)	norm_all_gc	468.0000	0.9891	0.0626	0.0928	0.7839	1.1974	0.9658	0.0107	0.0000	0.0107	0.0769	
+null_busco	SRR646564	busco12_single_CDS_union (all)	norm_unique_gc	468.0000	0.9894	0.0626	0.0927	0.7841	1.1977	0.9658	0.0107	0.0000			
+null_busco	SRR646564	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all	205.0000	0.9813	0.0560	0.0830	0.7574	1.2232	0.9512	0.0098	0.0000			
+null_busco	SRR646564	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all_gc	205.0000	0.9871	0.0556	0.0824	0.7622	1.2201	0.9512	0.0098	0.0000	0.0098	0.0878	
+null_busco	SRR646564	busco12_single_CDS_union (not overlapping odb10; independent)	norm_unique_gc	205.0000	0.9873	0.0555	0.0823	0.7624	1.2205	0.9512	0.0098	0.0000			
+null_busco	SRR646564	busco10_duplicated_CDS_union (assembled twice)	norm_all	16.0000	0.5421	0.0569	0.0843	0.4544	4.0206	0.1250	0.1250	0.3125			
+null_busco	SRR646564	busco10_duplicated_CDS_union (assembled twice)	norm_all_gc	16.0000	0.5425	0.0570	0.0845	0.4535	4.0290	0.1250	0.1250	0.3125	0.1250	0.9375	
+null_busco	SRR646564	busco10_duplicated_CDS_union (assembled twice)	norm_unique_gc	16.0000	0.0000	0.0000	0.0000	0.0000	3.9148	0.1250	0.1250	0.7500			
+null_by_length	SRR646564	busco10 CDS exons 0-100 bp	norm_all_gc	914.0000	0.9982	0.1478	0.2191	0.6369	1.4953	0.7670	0.0230	0.0011			
+null_by_length	SRR646564	busco10 CDS exons 100-200 bp	norm_all_gc	1495.0000	1.0040	0.1252	0.1856	0.6648	1.4322	0.8107	0.0174	0.0013			
+null_by_length	SRR646564	busco10 CDS exons 200-300 bp	norm_all_gc	855.0000	0.9922	0.1174	0.1741	0.6748	1.3765	0.8573	0.0129	0.0000			
+null_by_length	SRR646564	busco10 CDS exons 300-500 bp	norm_all_gc	471.0000	1.0114	0.1047	0.1552	0.7075	1.3691	0.8854	0.0106	0.0000			
+null_by_length	SRR646564	busco10 CDS exons 500-1000 bp	norm_all_gc	135.0000	0.9998	0.0747	0.1108	0.7870	1.3708	0.9333	0.0222	0.0000			
+null_by_length	SRR646564	busco10 CDS exons 1000-inf bp	norm_all_gc	12.0000	1.0418	0.0572	0.0848	0.9248	1.1335	1.0000	0.0000	0.0000			
+leave_one_out	SRR646564	busco10_single_CDS_union	norm_all	678.0000	0.0007				0.0009						max |ratio(LOO baseline) - ratio(full baseline)| = 0.00157; LOO baseline range 21.418-21.447 vs 21.432
+positive_ctrl	SRR646564	MITO|NC_004022.1	norm_all		24.2722										class=mito; length=13709; depth_all=520.2; norm_all_gc=24.19; norm_unique=14.97; frac_mapq0=0.279; breadth_1x=0.888
+positive_ctrl	SRR646564	MITOLIKE|pathogen_TSM_contig_02247	norm_all		126.9665										class=mito_like_wbps; length=8354; depth_all=2721.2; norm_all_gc=126.54; norm_unique=109.89; frac_mapq0=0.110; breadth_1x=0.998
+positive_ctrl	SRR646564	MITOLIKE|pathogen_TSM_contig_03534	norm_all		112.5958										class=mito_like_wbps; length=3433; depth_all=2413.2; norm_all_gc=112.22; norm_unique=88.03; frac_mapq0=0.189; breadth_1x=1.000
+positive_ctrl	SRR646564	MITOLIKE|pathogen_TSM_contig_03831	norm_all		90.3520										class=mito_like_wbps; length=2577; depth_all=1936.4; norm_all_gc=90.05; norm_unique=73.47; frac_mapq0=0.097; breadth_1x=0.994
+positive_ctrl	SRR646564	MITOLIKE|pathogen_TSM_scaffold_01048	norm_all		10.0582										class=mito_like_wbps; length=4543; depth_all=215.6; norm_all_gc=10.02; norm_unique=9.94; frac_mapq0=0.001; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_contig_00191	norm_all		0.9527										class=rRNA_like_other; length=155; depth_all=20.4; norm_all_gc=0.99; norm_unique=0.95; frac_mapq0=0.000; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_contig_01891	norm_all		105.7029										class=rRNA_like_other; length=2265; depth_all=2265.5; norm_all_gc=111.11; norm_unique=105.56; frac_mapq0=0.001; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_contig_01891|not_host_conserved	norm_all		101.1535										class=rRNA_like_other; length=1886; depth_all=2168.0; norm_all_gc=106.33; norm_unique=100.97; frac_mapq0=0.001; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_contig_02082	norm_all		1.0439										class=rRNA_like_other; length=1748; depth_all=22.4; norm_all_gc=1.02; norm_unique=1.03; frac_mapq0=0.002; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_contig_04587	norm_all		2.4139										class=rRNA_like_other; length=1203; depth_all=51.7; norm_all_gc=2.48; norm_unique=0.00; frac_mapq0=1.000; breadth_1x=0.996
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_contig_09737	norm_all		0.0384										class=rRNA_like_other; length=503; depth_all=0.8; norm_all_gc=0.04; norm_unique=0.04; frac_mapq0=0.000; breadth_1x=0.767
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_scaffold_02185	norm_all		84.1202										class=rDNA; length=5160; depth_all=1802.9; norm_all_gc=88.43; norm_unique=83.14; frac_mapq0=0.007; breadth_1x=0.960
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_scaffold_02374	norm_all		8.2175										class=rRNA_like_other; length=3645; depth_all=176.1; norm_all_gc=8.39; norm_unique=7.16; frac_mapq0=0.109; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_scaffold_07162	norm_all		17.3548										class=rRNA_like_other; length=213; depth_all=372.0; norm_all_gc=18.24; norm_unique=4.86; frac_mapq0=0.503; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_scaffold_09996	norm_all		29.1943										class=rDNA; length=525; depth_all=625.7; norm_all_gc=30.69; norm_unique=27.91; frac_mapq0=0.030; breadth_1x=1.000
+positive_ctrl	SRR646564	RDNA|pathogen_TSM_scaffold_10744	norm_all		0.0917										class=rDNA; length=118; depth_all=2.0; norm_all_gc=0.10; norm_unique=0.00; frac_mapq0=1.000; breadth_1x=0.585
+null_busco	SRR650708	busco10_single_CDS_union (baseline set)	norm_all	678.0000	1.0000	0.0842	0.1248	0.7725	1.3058	0.9440	0.0147	0.0000			
+null_busco	SRR650708	busco10_single_CDS_union (baseline set)	norm_all_gc	678.0000	1.0000	0.0820	0.1216	0.7828	1.3023	0.9513	0.0147	0.0000	0.0147	0.0619	
+null_busco	SRR650708	busco10_single_CDS_union (baseline set)	norm_unique_gc	678.0000	1.0000	0.0817	0.1212	0.7830	1.3027	0.9513	0.0147	0.0000			
+null_busco	SRR650708	busco10_single_gene_span	norm_all	678.0000	0.9829	0.0742	0.1100	0.7939	1.3165	0.9454	0.0162	0.0000			
+null_busco	SRR650708	busco10_single_gene_span	norm_all_gc	678.0000	0.9960	0.0647	0.0960	0.7991	1.2692	0.9572	0.0162	0.0000	0.0147	0.0487	
+null_busco	SRR650708	busco10_single_gene_span	norm_unique_gc	678.0000	0.9964	0.0644	0.0955	0.7975	1.2699	0.9572	0.0162	0.0000			
+null_busco	SRR650708	busco10_single_CDS_exon	norm_all	3882.0000	0.9832	0.1436	0.2130	0.5812	1.5208	0.7424	0.0289	0.0088			
+null_busco	SRR650708	busco10_single_CDS_exon	norm_all_gc	3882.0000	0.9971	0.1418	0.2102	0.6008	1.5550	0.7597	0.0322	0.0059	0.0252	0.0724	
+null_busco	SRR650708	busco10_single_CDS_exon	norm_unique_gc	3882.0000	0.9966	0.1421	0.2108	0.6012	1.5484	0.7591	0.0319	0.0062			
+null_busco	SRR650708	busco12_single_CDS_union (all)	norm_all	468.0000	0.9948	0.0718	0.1065	0.7668	1.2310	0.9573	0.0107	0.0000			
+null_busco	SRR650708	busco12_single_CDS_union (all)	norm_all_gc	468.0000	0.9901	0.0685	0.1016	0.7889	1.2353	0.9615	0.0107	0.0000	0.0107	0.0726	
+null_busco	SRR650708	busco12_single_CDS_union (all)	norm_unique_gc	468.0000	0.9899	0.0690	0.1023	0.7890	1.2355	0.9615	0.0107	0.0000			
+null_busco	SRR650708	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all	205.0000	0.9919	0.0653	0.0968	0.7830	1.2092	0.9659	0.0098	0.0000			
+null_busco	SRR650708	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all_gc	205.0000	0.9911	0.0551	0.0817	0.8013	1.2269	0.9659	0.0098	0.0000	0.0098	0.0585	
+null_busco	SRR650708	busco12_single_CDS_union (not overlapping odb10; independent)	norm_unique_gc	205.0000	0.9914	0.0561	0.0832	0.8013	1.2271	0.9659	0.0098	0.0000			
+null_busco	SRR650708	busco10_duplicated_CDS_union (assembled twice)	norm_all	16.0000	0.5434	0.0909	0.1348	0.3160	5.4140	0.0625	0.1875	0.3750			
+null_busco	SRR650708	busco10_duplicated_CDS_union (assembled twice)	norm_all_gc	16.0000	0.5276	0.0924	0.1370	0.3168	5.2600	0.0625	0.1875	0.3750	0.1875	0.9375	
+null_busco	SRR650708	busco10_duplicated_CDS_union (assembled twice)	norm_unique_gc	16.0000	0.0000	0.0000	0.0000	0.0000	4.8102	0.0625	0.1250	0.7500			
+null_by_length	SRR650708	busco10 CDS exons 0-100 bp	norm_all_gc	914.0000	0.9931	0.1744	0.2585	0.5442	1.6758	0.6740	0.0514	0.0142			
+null_by_length	SRR650708	busco10 CDS exons 100-200 bp	norm_all_gc	1495.0000	0.9920	0.1452	0.2153	0.5872	1.5380	0.7538	0.0314	0.0060			
+null_by_length	SRR650708	busco10 CDS exons 200-300 bp	norm_all_gc	855.0000	0.9946	0.1336	0.1981	0.6569	1.4693	0.7942	0.0211	0.0012			
+null_by_length	SRR650708	busco10 CDS exons 300-500 bp	norm_all_gc	471.0000	1.0210	0.1236	0.1832	0.7256	1.4539	0.8365	0.0212	0.0000			
+null_by_length	SRR650708	busco10 CDS exons 500-1000 bp	norm_all_gc	135.0000	1.0086	0.1044	0.1548	0.8028	1.3843	0.9037	0.0222	0.0000			
+null_by_length	SRR650708	busco10 CDS exons 1000-inf bp	norm_all_gc	12.0000	1.0703	0.0633	0.0938	0.9278	1.2643	0.9167	0.0000	0.0000			
+leave_one_out	SRR650708	busco10_single_CDS_union	norm_all	678.0000	0.0001				0.0001						max |ratio(LOO baseline) - ratio(full baseline)| = 0.00029; LOO baseline range 15.432-15.435 vs 15.434
+positive_ctrl	SRR650708	MITO|NC_004022.1	norm_all		9.3537										class=mito; length=13709; depth_all=144.4; norm_all_gc=11.64; norm_unique=4.95; frac_mapq0=0.343; breadth_1x=0.999
+positive_ctrl	SRR650708	MITOLIKE|pathogen_TSM_contig_02247	norm_all		25.2503										class=mito_like_wbps; length=8354; depth_all=389.7; norm_all_gc=31.42; norm_unique=17.55; frac_mapq0=0.172; breadth_1x=0.997
+positive_ctrl	SRR650708	MITOLIKE|pathogen_TSM_contig_03534	norm_all		19.2110										class=mito_like_wbps; length=3433; depth_all=296.5; norm_all_gc=23.91; norm_unique=9.91; frac_mapq0=0.269; breadth_1x=1.000
+positive_ctrl	SRR650708	MITOLIKE|pathogen_TSM_contig_03831	norm_all		17.4534										class=mito_like_wbps; length=2577; depth_all=269.4; norm_all_gc=21.72; norm_unique=7.70; frac_mapq0=0.272; breadth_1x=1.000
+positive_ctrl	SRR650708	MITOLIKE|pathogen_TSM_scaffold_01048	norm_all		6.3098										class=mito_like_wbps; length=4543; depth_all=97.4; norm_all_gc=7.85; norm_unique=5.82; frac_mapq0=0.024; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_contig_00191	norm_all		1.1596										class=rRNA_like_other; length=155; depth_all=17.9; norm_all_gc=1.08; norm_unique=0.99; frac_mapq0=0.084; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_contig_01891	norm_all		179.2513										class=rRNA_like_other; length=2265; depth_all=2766.5; norm_all_gc=165.58; norm_unique=172.42; frac_mapq0=0.027; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_contig_01891|not_host_conserved	norm_all		178.5801										class=rRNA_like_other; length=1886; depth_all=2756.1; norm_all_gc=164.96; norm_unique=170.76; frac_mapq0=0.031; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_contig_02082	norm_all		1.2901										class=rRNA_like_other; length=1748; depth_all=19.9; norm_all_gc=1.31; norm_unique=1.22; frac_mapq0=0.038; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_contig_04587	norm_all		2.5716										class=rRNA_like_other; length=1203; depth_all=39.7; norm_all_gc=2.41; norm_unique=0.00; frac_mapq0=1.000; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_contig_09737	norm_all		0.0004										class=rRNA_like_other; length=503; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=0.000; breadth_1x=0.006
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_scaffold_02185	norm_all		156.5572										class=rDNA; length=5160; depth_all=2416.2; norm_all_gc=144.62; norm_unique=149.21; frac_mapq0=0.033; breadth_1x=0.962
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_scaffold_02374	norm_all		12.7347										class=rRNA_like_other; length=3645; depth_all=196.5; norm_all_gc=11.95; norm_unique=11.23; frac_mapq0=0.081; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_scaffold_07162	norm_all		44.7425										class=rRNA_like_other; length=213; depth_all=690.5; norm_all_gc=41.33; norm_unique=5.34; frac_mapq0=0.758; breadth_1x=1.000
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_scaffold_09996	norm_all		50.7295										class=rDNA; length=525; depth_all=782.9; norm_all_gc=46.86; norm_unique=39.67; frac_mapq0=0.196; breadth_1x=0.996
+positive_ctrl	SRR650708	RDNA|pathogen_TSM_scaffold_10744	norm_all		4.0233										class=rDNA; length=118; depth_all=62.1; norm_all_gc=3.72; norm_unique=0.00; frac_mapq0=0.990; breadth_1x=0.992
+null_busco	SRR522869	busco10_single_CDS_union (baseline set)	norm_all	678.0000	1.0000	0.1353	0.2007	0.6438	1.4726	0.7994	0.0206	0.0044			
+null_busco	SRR522869	busco10_single_CDS_union (baseline set)	norm_all_gc	678.0000	1.0000	0.1315	0.1950	0.6318	1.4794	0.8024	0.0236	0.0044	0.0177	0.0767	
+null_busco	SRR522869	busco10_single_CDS_union (baseline set)	norm_unique_gc	678.0000	1.0000	0.1314	0.1948	0.6320	1.4795	0.8024	0.0236	0.0044			
+null_busco	SRR522869	busco10_single_gene_span	norm_all	678.0000	1.0107	0.1153	0.1709	0.6706	1.4798	0.8333	0.0251	0.0044			
+null_busco	SRR522869	busco10_single_gene_span	norm_all_gc	678.0000	1.0271	0.1126	0.1670	0.7038	1.4939	0.8230	0.0251	0.0015	0.0177	0.0501	
+null_busco	SRR522869	busco10_single_gene_span	norm_unique_gc	678.0000	1.0275	0.1127	0.1671	0.7039	1.4943	0.8230	0.0251	0.0015			
+null_busco	SRR522869	busco10_single_CDS_exon	norm_all	3882.0000	0.9977	0.2154	0.3194	0.4586	1.7626	0.5665	0.0848	0.0381			
+null_busco	SRR522869	busco10_single_CDS_exon	norm_all_gc	3882.0000	0.9827	0.2105	0.3121	0.4626	1.7456	0.5822	0.0737	0.0397	0.0371	0.0714	
+null_busco	SRR522869	busco10_single_CDS_exon	norm_unique_gc	3882.0000	0.9827	0.2106	0.3122	0.4627	1.7406	0.5814	0.0734	0.0397			
+null_busco	SRR522869	busco12_single_CDS_union (all)	norm_all	468.0000	1.0082	0.1205	0.1787	0.6370	1.4702	0.8312	0.0171	0.0043			
+null_busco	SRR522869	busco12_single_CDS_union (all)	norm_all_gc	468.0000	0.9966	0.1167	0.1731	0.6433	1.4232	0.8355	0.0214	0.0043	0.0150	0.0812	
+null_busco	SRR522869	busco12_single_CDS_union (all)	norm_unique_gc	468.0000	0.9967	0.1170	0.1735	0.6435	1.4232	0.8333	0.0214	0.0043			
+null_busco	SRR522869	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all	205.0000	0.9957	0.1001	0.1484	0.5813	1.4745	0.8244	0.0195	0.0098			
+null_busco	SRR522869	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all_gc	205.0000	0.9890	0.1025	0.1520	0.5872	1.4061	0.8293	0.0244	0.0098	0.0146	0.1024	
+null_busco	SRR522869	busco12_single_CDS_union (not overlapping odb10; independent)	norm_unique_gc	205.0000	0.9889	0.1031	0.1529	0.5873	1.4061	0.8293	0.0244	0.0098			
+null_busco	SRR522869	busco10_duplicated_CDS_union (assembled twice)	norm_all	16.0000	0.6171	0.1060	0.1572	0.4160	3.2652	0.0625	0.1250	0.2500			
+null_busco	SRR522869	busco10_duplicated_CDS_union (assembled twice)	norm_all_gc	16.0000	0.5893	0.0957	0.1419	0.4159	3.3669	0.0625	0.1250	0.3125	0.1250	0.7500	
+null_busco	SRR522869	busco10_duplicated_CDS_union (assembled twice)	norm_unique_gc	16.0000	0.0000	0.0000	0.0000	0.0000	3.3333	0.0625	0.1250	0.7500			
+null_by_length	SRR522869	busco10 CDS exons 0-100 bp	norm_all_gc	914.0000	0.9956	0.2231	0.3308	0.4639	1.7907	0.5635	0.0864	0.0427			
+null_by_length	SRR522869	busco10 CDS exons 100-200 bp	norm_all_gc	1495.0000	0.9855	0.2123	0.3148	0.4487	1.7351	0.5779	0.0776	0.0448			
+null_by_length	SRR522869	busco10 CDS exons 200-300 bp	norm_all_gc	855.0000	0.9810	0.2069	0.3067	0.4654	1.7297	0.5906	0.0667	0.0339			
+null_by_length	SRR522869	busco10 CDS exons 300-500 bp	norm_all_gc	471.0000	0.9560	0.1903	0.2821	0.4849	1.6233	0.6030	0.0573	0.0297			
+null_by_length	SRR522869	busco10 CDS exons 500-1000 bp	norm_all_gc	135.0000	0.9527	0.1778	0.2636	0.4628	1.6764	0.6148	0.0519	0.0370			
+null_by_length	SRR522869	busco10 CDS exons 1000-inf bp	norm_all_gc	12.0000	0.8921	0.1609	0.2386	0.6713	1.2193	0.7500	0.0000	0.0000			
+leave_one_out	SRR522869	busco10_single_CDS_union	norm_all	678.0000	0.0007				0.0010						max |ratio(LOO baseline) - ratio(full baseline)| = 0.00167; LOO baseline range 9.245-9.257 vs 9.251
+positive_ctrl	SRR522869	MITO|NC_004022.1	norm_all		14.0381										class=mito; length=13709; depth_all=129.9; norm_all_gc=12.48; norm_unique=10.15; frac_mapq0=0.055; breadth_1x=0.642
+positive_ctrl	SRR522869	MITOLIKE|pathogen_TSM_contig_02247	norm_all		42.6055										class=mito_like_wbps; length=8354; depth_all=394.1; norm_all_gc=37.87; norm_unique=28.19; frac_mapq0=0.061; breadth_1x=1.000
+positive_ctrl	SRR522869	MITOLIKE|pathogen_TSM_contig_03534	norm_all		28.4427										class=mito_like_wbps; length=3433; depth_all=263.1; norm_all_gc=25.28; norm_unique=19.37; frac_mapq0=0.190; breadth_1x=1.000
+positive_ctrl	SRR522869	MITOLIKE|pathogen_TSM_contig_03831	norm_all		36.6112										class=mito_like_wbps; length=2577; depth_all=338.7; norm_all_gc=32.54; norm_unique=20.56; frac_mapq0=0.041; breadth_1x=1.000
+positive_ctrl	SRR522869	MITOLIKE|pathogen_TSM_scaffold_01048	norm_all		7.5665										class=mito_like_wbps; length=4543; depth_all=70.0; norm_all_gc=6.72; norm_unique=7.57; frac_mapq0=0.000; breadth_1x=1.000
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_contig_00191	norm_all		1.2700										class=rRNA_like_other; length=155; depth_all=11.7; norm_all_gc=1.48; norm_unique=1.27; frac_mapq0=0.000; breadth_1x=1.000
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_contig_01891	norm_all		48.8298										class=rRNA_like_other; length=2265; depth_all=451.7; norm_all_gc=58.13; norm_unique=48.50; frac_mapq0=0.001; breadth_1x=1.000
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_contig_01891|not_host_conserved	norm_all		49.9005										class=rRNA_like_other; length=1886; depth_all=461.6; norm_all_gc=59.40; norm_unique=49.50; frac_mapq0=0.002; breadth_1x=1.000
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_contig_02082	norm_all		0.8571										class=rRNA_like_other; length=1748; depth_all=7.9; norm_all_gc=0.87; norm_unique=0.86; frac_mapq0=0.000; breadth_1x=0.910
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_contig_04587	norm_all		1.8631										class=rRNA_like_other; length=1203; depth_all=17.2; norm_all_gc=2.14; norm_unique=0.00; frac_mapq0=1.000; breadth_1x=0.998
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_contig_09737	norm_all		0.1016										class=rRNA_like_other; length=503; depth_all=0.9; norm_all_gc=0.10; norm_unique=0.10; frac_mapq0=0.000; breadth_1x=0.940
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_scaffold_02185	norm_all		43.0157										class=rDNA; length=5160; depth_all=397.9; norm_all_gc=51.21; norm_unique=42.12; frac_mapq0=0.004; breadth_1x=0.959
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_scaffold_02374	norm_all		7.3397										class=rRNA_like_other; length=3645; depth_all=67.9; norm_all_gc=8.35; norm_unique=5.83; frac_mapq0=0.099; breadth_1x=1.000
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_scaffold_07162	norm_all		11.7942										class=rRNA_like_other; length=213; depth_all=109.1; norm_all_gc=14.04; norm_unique=5.99; frac_mapq0=0.101; breadth_1x=1.000
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_scaffold_09996	norm_all		18.8317										class=rDNA; length=525; depth_all=174.2; norm_all_gc=22.42; norm_unique=16.40; frac_mapq0=0.052; breadth_1x=0.964
+positive_ctrl	SRR522869	RDNA|pathogen_TSM_scaffold_10744	norm_all		0.0000										class=rDNA; length=118; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=nan; breadth_1x=0.000
+null_busco	SRR522868	busco10_single_CDS_union (baseline set)	norm_all	678.0000	1.0000	0.0953	0.1413	0.7166	1.3558	0.8968	0.0177	0.0015			
+null_busco	SRR522868	busco10_single_CDS_union (baseline set)	norm_all_gc	678.0000	1.0000	0.0923	0.1368	0.7303	1.3900	0.9012	0.0162	0.0000	0.0162	0.0693	
+null_busco	SRR522868	busco10_single_CDS_union (baseline set)	norm_unique_gc	678.0000	1.0000	0.0930	0.1379	0.7300	1.3893	0.9012	0.0162	0.0000			
+null_busco	SRR522868	busco10_single_gene_span	norm_all	678.0000	0.9769	0.0732	0.1085	0.7227	1.3375	0.9130	0.0177	0.0015			
+null_busco	SRR522868	busco10_single_gene_span	norm_all_gc	678.0000	0.9964	0.0702	0.1041	0.7473	1.3272	0.9189	0.0177	0.0000	0.0162	0.0501	
+null_busco	SRR522868	busco10_single_gene_span	norm_unique_gc	678.0000	0.9973	0.0696	0.1032	0.7482	1.3300	0.9204	0.0177	0.0000			
+null_busco	SRR522868	busco10_single_CDS_exon	norm_all	3882.0000	0.9873	0.2124	0.3150	0.4025	1.7062	0.5786	0.0701	0.0495			
+null_busco	SRR522868	busco10_single_CDS_exon	norm_all_gc	3882.0000	0.9928	0.2096	0.3108	0.4109	1.7523	0.5809	0.0737	0.0456	0.0314	0.0760	
+null_busco	SRR522868	busco10_single_CDS_exon	norm_unique_gc	3882.0000	0.9920	0.2095	0.3105	0.4108	1.7521	0.5817	0.0737	0.0461			
+null_busco	SRR522868	busco12_single_CDS_union (all)	norm_all	468.0000	0.9919	0.0891	0.1322	0.7088	1.3156	0.9103	0.0085	0.0000			
+null_busco	SRR522868	busco12_single_CDS_union (all)	norm_all_gc	468.0000	0.9922	0.0809	0.1199	0.7356	1.3219	0.9145	0.0085	0.0000	0.0085	0.0940	
+null_busco	SRR522868	busco12_single_CDS_union (all)	norm_unique_gc	468.0000	0.9910	0.0812	0.1204	0.7355	1.3217	0.9145	0.0085	0.0000			
+null_busco	SRR522868	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all	205.0000	0.9733	0.0904	0.1340	0.7358	1.3270	0.9268	0.0049	0.0000			
+null_busco	SRR522868	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all_gc	205.0000	0.9722	0.0875	0.1297	0.7490	1.3223	0.9317	0.0049	0.0000	0.0049	0.1024	
+null_busco	SRR522868	busco12_single_CDS_union (not overlapping odb10; independent)	norm_unique_gc	205.0000	0.9723	0.0859	0.1274	0.7488	1.3221	0.9317	0.0049	0.0000			
+null_busco	SRR522868	busco10_duplicated_CDS_union (assembled twice)	norm_all	16.0000	0.5503	0.1607	0.2382	0.3559	4.7752	0.1250	0.1250	0.2500			
+null_busco	SRR522868	busco10_duplicated_CDS_union (assembled twice)	norm_all_gc	16.0000	0.5572	0.1532	0.2272	0.3595	4.5984	0.1250	0.1250	0.2500	0.1250	0.8750	
+null_busco	SRR522868	busco10_duplicated_CDS_union (assembled twice)	norm_unique_gc	16.0000	0.0000	0.0000	0.0000	0.0000	4.0386	0.0625	0.1250	0.7500			
+null_by_length	SRR522868	busco10 CDS exons 0-100 bp	norm_all_gc	914.0000	0.9835	0.2792	0.4139	0.2643	1.9330	0.4486	0.1247	0.1094			
+null_by_length	SRR522868	busco10 CDS exons 100-200 bp	norm_all_gc	1495.0000	0.9913	0.2246	0.3330	0.4537	1.7258	0.5559	0.0763	0.0375			
+null_by_length	SRR522868	busco10 CDS exons 200-300 bp	norm_all_gc	855.0000	0.9910	0.1903	0.2821	0.5027	1.6090	0.6292	0.0503	0.0222			
+null_by_length	SRR522868	busco10 CDS exons 300-500 bp	norm_all_gc	471.0000	0.9929	0.1535	0.2276	0.6314	1.5261	0.7580	0.0276	0.0042			
+null_by_length	SRR522868	busco10 CDS exons 500-1000 bp	norm_all_gc	135.0000	1.0192	0.1167	0.1730	0.6924	1.4109	0.8000	0.0148	0.0000			
+null_by_length	SRR522868	busco10 CDS exons 1000-inf bp	norm_all_gc	12.0000	1.0489	0.0841	0.1246	0.8039	1.3110	0.9167	0.0000	0.0000			
+leave_one_out	SRR522868	busco10_single_CDS_union	norm_all	678.0000	0.0006				0.0008						max |ratio(LOO baseline) - ratio(full baseline)| = 0.00125; LOO baseline range 5.343-5.349 vs 5.346
+positive_ctrl	SRR522868	MITO|NC_004022.1	norm_all		12.8671										class=mito; length=13709; depth_all=68.8; norm_all_gc=14.65; norm_unique=2.25; frac_mapq0=0.661; breadth_1x=0.908
+positive_ctrl	SRR522868	MITOLIKE|pathogen_TSM_contig_02247	norm_all		35.8863										class=mito_like_wbps; length=8354; depth_all=191.8; norm_all_gc=40.85; norm_unique=12.85; frac_mapq0=0.296; breadth_1x=1.000
+positive_ctrl	SRR522868	MITOLIKE|pathogen_TSM_contig_03534	norm_all		35.9462										class=mito_like_wbps; length=3433; depth_all=192.2; norm_all_gc=40.92; norm_unique=11.70; frac_mapq0=0.367; breadth_1x=1.000
+positive_ctrl	SRR522868	MITOLIKE|pathogen_TSM_contig_03831	norm_all		29.7933										class=mito_like_wbps; length=2577; depth_all=159.3; norm_all_gc=33.92; norm_unique=8.53; frac_mapq0=0.367; breadth_1x=1.000
+positive_ctrl	SRR522868	MITOLIKE|pathogen_TSM_scaffold_01048	norm_all		5.3497										class=mito_like_wbps; length=4543; depth_all=28.6; norm_all_gc=6.09; norm_unique=4.20; frac_mapq0=0.031; breadth_1x=1.000
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_contig_00191	norm_all		0.3053										class=rRNA_like_other; length=155; depth_all=1.6; norm_all_gc=0.29; norm_unique=0.31; frac_mapq0=0.000; breadth_1x=0.671
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_contig_01891	norm_all		26.7302										class=rRNA_like_other; length=2265; depth_all=142.9; norm_all_gc=25.13; norm_unique=25.43; frac_mapq0=0.045; breadth_1x=1.000
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_contig_01891|not_host_conserved	norm_all		28.9821										class=rRNA_like_other; length=1886; depth_all=154.9; norm_all_gc=27.24; norm_unique=27.42; frac_mapq0=0.049; breadth_1x=1.000
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_contig_02082	norm_all		0.8931										class=rRNA_like_other; length=1748; depth_all=4.8; norm_all_gc=0.91; norm_unique=0.88; frac_mapq0=0.000; breadth_1x=0.939
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_contig_04587	norm_all		2.8220										class=rRNA_like_other; length=1203; depth_all=15.1; norm_all_gc=2.70; norm_unique=0.00; frac_mapq0=1.000; breadth_1x=0.999
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_contig_09737	norm_all		0.0179										class=rRNA_like_other; length=503; depth_all=0.1; norm_all_gc=0.02; norm_unique=0.02; frac_mapq0=0.000; breadth_1x=0.095
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_scaffold_02185	norm_all		27.6279										class=rDNA; length=5160; depth_all=147.7; norm_all_gc=25.97; norm_unique=24.13; frac_mapq0=0.085; breadth_1x=0.959
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_scaffold_02374	norm_all		5.9534										class=rRNA_like_other; length=3645; depth_all=31.8; norm_all_gc=5.72; norm_unique=4.74; frac_mapq0=0.181; breadth_1x=1.000
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_scaffold_07162	norm_all		21.6448										class=rRNA_like_other; length=213; depth_all=115.7; norm_all_gc=20.35; norm_unique=0.52; frac_mapq0=0.845; breadth_1x=1.000
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_scaffold_09996	norm_all		22.1719										class=rDNA; length=525; depth_all=118.5; norm_all_gc=20.84; norm_unique=12.83; frac_mapq0=0.399; breadth_1x=0.992
+positive_ctrl	SRR522868	RDNA|pathogen_TSM_scaffold_10744	norm_all		1.8024										class=rDNA; length=118; depth_all=9.6; norm_all_gc=1.69; norm_unique=0.10; frac_mapq0=0.530; breadth_1x=0.983
+null_busco	SRR644531	busco10_single_CDS_union (baseline set)	norm_all	678.0000	1.0000	0.7302	1.0826	0.0357	5.2717	0.1490	0.3835	0.3097			
+null_busco	SRR644531	busco10_single_CDS_union (baseline set)	norm_all_gc	678.0000	1.0000	0.6774	1.0043	0.0384	3.9915	0.1785	0.3643	0.3009	0.0251	0.0560	
+null_busco	SRR644531	busco10_single_CDS_union (baseline set)	norm_unique_gc	678.0000	1.0000	0.6777	1.0048	0.0384	3.9929	0.1799	0.3628	0.3009			
+null_busco	SRR644531	busco10_single_gene_span	norm_all	678.0000	1.0097	0.7444	1.1037	0.0456	4.8293	0.1372	0.3820	0.3083			
+null_busco	SRR644531	busco10_single_gene_span	norm_all_gc	678.0000	0.9311	0.6753	1.0012	0.0440	4.7129	0.1563	0.3746	0.3171	0.0295	0.0560	
+null_busco	SRR644531	busco10_single_gene_span	norm_unique_gc	678.0000	0.9323	0.6748	1.0005	0.0440	4.7263	0.1549	0.3746	0.3171			
+null_busco	SRR644531	busco10_single_CDS_exon	norm_all	3882.0000	0.8671	0.6650	0.9859	0.0000	6.7928	0.1448	0.3411	0.3650			
+null_busco	SRR644531	busco10_single_CDS_exon	norm_all_gc	3882.0000	0.7628	0.5319	0.7885	0.0000	4.4973	0.1875	0.2589	0.3679	0.0162	0.0209	
+null_busco	SRR644531	busco10_single_CDS_exon	norm_unique_gc	3882.0000	0.7622	0.5323	0.7892	0.0000	4.4991	0.1878	0.2586	0.3676			
+null_busco	SRR644531	busco12_single_CDS_union (all)	norm_all	468.0000	1.0415	0.7707	1.1426	0.0535	5.8774	0.1538	0.4081	0.2970			
+null_busco	SRR644531	busco12_single_CDS_union (all)	norm_all_gc	468.0000	1.0378	0.7030	1.0423	0.0584	4.5231	0.1838	0.3697	0.2842	0.0278	0.0662	
+null_busco	SRR644531	busco12_single_CDS_union (all)	norm_unique_gc	468.0000	1.0381	0.7028	1.0420	0.0584	4.5270	0.1838	0.3697	0.2842			
+null_busco	SRR644531	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all	205.0000	1.0623	0.7886	1.1692	0.0574	6.1948	0.1463	0.4244	0.2976			
+null_busco	SRR644531	busco12_single_CDS_union (not overlapping odb10; independent)	norm_all_gc	205.0000	1.0463	0.7099	1.0525	0.0624	4.6735	0.1805	0.3951	0.2878	0.0439	0.0829	
+null_busco	SRR644531	busco12_single_CDS_union (not overlapping odb10; independent)	norm_unique_gc	205.0000	1.0460	0.7114	1.0547	0.0624	4.6733	0.1805	0.3951	0.2878			
+null_busco	SRR644531	busco10_duplicated_CDS_union (assembled twice)	norm_all	16.0000	0.5432	0.3946	0.5850	0.0540	9.4365	0.1250	0.1875	0.5000			
+null_busco	SRR644531	busco10_duplicated_CDS_union (assembled twice)	norm_all_gc	16.0000	0.4136	0.2793	0.4141	0.0610	6.1218	0.1250	0.2500	0.5625	0.0625	0.1875	
+null_busco	SRR644531	busco10_duplicated_CDS_union (assembled twice)	norm_unique_gc	16.0000	0.0000	0.0000	0.0000	0.0000	6.0636	0.0625	0.1250	0.8125			
+null_by_length	SRR644531	busco10 CDS exons 0-100 bp	norm_all_gc	914.0000	0.5890	0.5206	0.7718	0.0000	4.7895	0.1630	0.2451	0.4168			
+null_by_length	SRR644531	busco10 CDS exons 100-200 bp	norm_all_gc	1495.0000	0.6754	0.5023	0.7447	0.0000	4.6340	0.1686	0.2548	0.4094			
+null_by_length	SRR644531	busco10 CDS exons 200-300 bp	norm_all_gc	855.0000	0.8960	0.5733	0.8500	0.0000	4.0432	0.2094	0.2608	0.3228			
+null_by_length	SRR644531	busco10 CDS exons 300-500 bp	norm_all_gc	471.0000	0.9833	0.5368	0.7959	0.0000	4.3374	0.2548	0.2781	0.2611			
+null_by_length	SRR644531	busco10 CDS exons 500-1000 bp	norm_all_gc	135.0000	0.9657	0.5791	0.8586	0.0000	4.0890	0.1926	0.3037	0.2444			
+null_by_length	SRR644531	busco10 CDS exons 1000-inf bp	norm_all_gc	12.0000	1.2621	0.7036	1.0432	0.3574	3.8176	0.1667	0.4167	0.2500			
+leave_one_out	SRR644531	busco10_single_CDS_union	norm_all	678.0000	0.0012				0.0064						max |ratio(LOO baseline) - ratio(full baseline)| = 0.01345; LOO baseline range 4.102-4.112 vs 4.107
+positive_ctrl	SRR644531	MITO|NC_004022.1	norm_all		6.5468										class=mito; length=13709; depth_all=26.9; norm_all_gc=10.63; norm_unique=4.14; frac_mapq0=0.079; breadth_1x=0.534
+positive_ctrl	SRR644531	MITOLIKE|pathogen_TSM_contig_02247	norm_all		27.3319										class=mito_like_wbps; length=8354; depth_all=112.2; norm_all_gc=44.38; norm_unique=21.54; frac_mapq0=0.058; breadth_1x=0.996
+positive_ctrl	SRR644531	MITOLIKE|pathogen_TSM_contig_03534	norm_all		12.9226										class=mito_like_wbps; length=3433; depth_all=53.1; norm_all_gc=20.98; norm_unique=8.32; frac_mapq0=0.196; breadth_1x=0.998
+positive_ctrl	SRR644531	MITOLIKE|pathogen_TSM_contig_03831	norm_all		17.7844										class=mito_like_wbps; length=2577; depth_all=73.0; norm_all_gc=28.88; norm_unique=12.91; frac_mapq0=0.050; breadth_1x=1.000
+positive_ctrl	SRR644531	MITOLIKE|pathogen_TSM_scaffold_01048	norm_all		0.8473										class=mito_like_wbps; length=4543; depth_all=3.5; norm_all_gc=1.38; norm_unique=0.84; frac_mapq0=0.000; breadth_1x=0.988
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_contig_00191	norm_all		0.4870										class=rRNA_like_other; length=155; depth_all=2.0; norm_all_gc=0.15; norm_unique=0.49; frac_mapq0=0.000; breadth_1x=1.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_contig_01891	norm_all		236.2236										class=rRNA_like_other; length=2265; depth_all=970.1; norm_all_gc=61.32; norm_unique=235.65; frac_mapq0=0.001; breadth_1x=1.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_contig_01891|not_host_conserved	norm_all		239.6614										class=rRNA_like_other; length=1886; depth_all=984.2; norm_all_gc=62.22; norm_unique=238.97; frac_mapq0=0.001; breadth_1x=1.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_contig_02082	norm_all		1.1581										class=rRNA_like_other; length=1748; depth_all=4.8; norm_all_gc=1.23; norm_unique=1.16; frac_mapq0=0.000; breadth_1x=1.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_contig_04587	norm_all		4.3778										class=rRNA_like_other; length=1203; depth_all=18.0; norm_all_gc=1.48; norm_unique=0.00; frac_mapq0=1.000; breadth_1x=0.975
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_contig_09737	norm_all		0.0000										class=rRNA_like_other; length=503; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=nan; breadth_1x=0.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_scaffold_02185	norm_all		251.4698										class=rDNA; length=5160; depth_all=1032.7; norm_all_gc=65.28; norm_unique=244.26; frac_mapq0=0.007; breadth_1x=0.975
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_scaffold_02374	norm_all		55.0705										class=rRNA_like_other; length=3645; depth_all=226.2; norm_all_gc=20.06; norm_unique=44.82; frac_mapq0=0.046; breadth_1x=1.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_scaffold_07162	norm_all		56.2469										class=rRNA_like_other; length=213; depth_all=231.0; norm_all_gc=14.60; norm_unique=36.40; frac_mapq0=0.062; breadth_1x=1.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_scaffold_09996	norm_all		115.5100										class=rDNA; length=525; depth_all=474.3; norm_all_gc=29.99; norm_unique=99.23; frac_mapq0=0.035; breadth_1x=1.000
+positive_ctrl	SRR644531	RDNA|pathogen_TSM_scaffold_10744	norm_all		0.0000										class=rDNA; length=118; depth_all=0.0; norm_all_gc=0.00; norm_unique=0.00; frac_mapq0=nan; breadth_1x=0.000
+spikein	SRR14668031	P01 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.9156										identity=0.8615; len_A=8778; before_A=1.51; before_B=1.00; after_A=2.42; control_A=1.51; after/(A+B)=0.97; unique before_A=1.50 after_A=2.42
+spikein	SRR14668031	P02 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8071										identity=0.8717; len_A=7076; before_A=12.43; before_B=1.45; after_A=13.60; control_A=12.44; after/(A+B)=0.98; unique before_A=12.39 after_A=13.58
+spikein	SRR14668031	P03 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8772										identity=0.8722; len_A=5738; before_A=1.06; before_B=0.55; after_A=1.54; control_A=1.05; after/(A+B)=0.96; unique before_A=1.06 after_A=1.54
+spikein	SRR14668031	P04 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.9126										identity=0.8839; len_A=5441; before_A=1.03; before_B=3.78; after_A=4.47; control_A=1.02; after/(A+B)=0.93; unique before_A=1.02 after_A=4.43
+spikein	SRR14668031	P05 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9511										identity=0.9449; len_A=5235; before_A=0.53; before_B=0.98; after_A=1.47; control_A=0.54; after/(A+B)=0.97; unique before_A=0.53 after_A=1.47
+spikein	SRR14668031	P06 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9751										identity=0.9248; len_A=4124; before_A=1.29; before_B=34.63; after_A=35.06; control_A=1.28; after/(A+B)=0.98; unique before_A=1.29 after_A=35.06
+spikein	SRR14668031	P07 segdup_id_0.920-0.950	norm_all (raw, /baseline)		1.1164										identity=0.9346; len_A=3397; before_A=14.65; before_B=0.71; after_A=15.44; control_A=14.77; after/(A+B)=1.01; unique before_A=14.65 after_A=15.44
+spikein	SRR14668031	P08 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9814										identity=0.9452; len_A=3550; before_A=2.94; before_B=0.73; after_A=3.66; control_A=2.91; after/(A+B)=1.00; unique before_A=2.90 after_A=3.63
+spikein	SRR14668031	P09 segdup_id_0.950-0.970	norm_all (raw, /baseline)		1.0187										identity=0.9628; len_A=3832; before_A=0.81; before_B=0.37; after_A=1.19; control_A=0.82; after/(A+B)=1.01; unique before_A=0.75 after_A=1.19
+spikein	SRR14668031	P10 segdup_id_0.950-0.970	norm_all (raw, /baseline)		1.0640										identity=0.9521; len_A=2839; before_A=1.36; before_B=1.48; after_A=2.94; control_A=1.35; after/(A+B)=1.03; unique before_A=1.36 after_A=2.94
+spikein	SRR14668031	P11 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9019										identity=0.9601; len_A=2575; before_A=5.02; before_B=2.39; after_A=7.17; control_A=5.01; after/(A+B)=0.97; unique before_A=5.02 after_A=7.17
+spikein	SRR14668031	P12 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9970										identity=0.9681; len_A=2541; before_A=0.86; before_B=1.71; after_A=2.56; control_A=0.86; after/(A+B)=1.00; unique before_A=0.86 after_A=2.56
+spikein	SRR14668031	P13 segdup_id_0.970-0.985	norm_all (raw, /baseline)		1.0041										identity=0.9731; len_A=2114; before_A=0.94; before_B=1.57; after_A=2.52; control_A=0.93; after/(A+B)=1.00; unique before_A=0.94 after_A=2.52
+spikein	SRR14668031	P14 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9809										identity=0.9725; len_A=1675; before_A=1.48; before_B=5.56; after_A=6.94; control_A=1.63; after/(A+B)=0.98; unique before_A=1.48 after_A=6.94
+spikein	SRR14668031	P15 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9923										identity=0.9834; len_A=1626; before_A=17.77; before_B=10.69; after_A=28.37; control_A=18.36; after/(A+B)=1.00; unique before_A=17.61 after_A=28.37
+spikein	SRR14668031	P16 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9986										identity=0.9746; len_A=1572; before_A=16.74; before_B=9.62; after_A=26.35; control_A=16.75; after/(A+B)=1.00; unique before_A=16.38 after_A=26.35
+spikein	SRR14668031	P17 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9990										identity=0.9854; len_A=1164; before_A=0.60; before_B=3.10; after_A=3.70; control_A=0.61; after/(A+B)=1.00; unique before_A=0.00 after_A=3.70
+spikein	SRR14668031	P18 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9704										identity=0.9929; len_A=1132; before_A=5.06; before_B=5.61; after_A=10.51; control_A=5.38; after/(A+B)=0.98; unique before_A=4.70 after_A=10.51
+spikein	SRR14668031	P19 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9958										identity=0.9870; len_A=1079; before_A=13.36; before_B=0.88; after_A=14.23; control_A=13.21; after/(A+B)=1.00; unique before_A=11.91 after_A=14.23
+spikein	SRR14668031	P20 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0043										identity=1.0000; len_A=190966; before_A=0.27; before_B=0.26; after_A=0.54; control_A=0.30; after/(A+B)=1.00; unique before_A=0.00 after_A=0.54
+spikein	SRR14668031	P21 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0143										identity=1.0000; len_A=61808; before_A=0.61; before_B=0.48; after_A=1.09; control_A=0.49; after/(A+B)=1.01; unique before_A=0.00 after_A=1.09
+spikein	SRR14668031	P22 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0141										identity=1.0000; len_A=30386; before_A=0.81; before_B=0.79; after_A=1.61; control_A=0.79; after/(A+B)=1.01; unique before_A=0.02 after_A=1.58
+spikein	SRR14668031	P23 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0028										identity=1.0000; len_A=22140; before_A=0.68; before_B=0.62; after_A=1.30; control_A=0.61; after/(A+B)=1.00; unique before_A=0.00 after_A=1.30
+spikein	SRR14668031	P24 family_locus_pair	norm_all (raw, /baseline)		0.7125										identity=0.8807; len_A=1007; before_A=3.68; before_B=2.32; after_A=5.33; control_A=3.68; after/(A+B)=0.89; unique before_A=3.68 after_A=5.24
+spikein	SRR14668031	P25 family_locus_pair	norm_all (raw, /baseline)		0.7082										identity=0.8315; len_A=1748; before_A=11.07; before_B=10.02; after_A=18.17; control_A=11.06; after/(A+B)=0.86; unique before_A=10.92 after_A=18.01
+spikein	SRR14668031	P26 family_locus_pair	norm_all (raw, /baseline)												identity=0.8545; len_A=1209; before_A=1.34; before_B=0.00; after_A=1.35; control_A=1.35; after/(A+B)=1.00; unique before_A=1.34 after_A=1.35
+spikein	SRR14668031	P27 family_locus_pair	norm_all (raw, /baseline)		0.9674										identity=0.9333; len_A=1113; before_A=5.63; before_B=116.84; after_A=118.66; control_A=5.64; after/(A+B)=0.97; unique before_A=5.39 after_A=117.94
+spikein	SRR14668031	P28 busco10_duplicated:273040at33208	norm_all (raw, /baseline)		0.0044										identity=nan; len_A=533; before_A=56.69; before_B=2.19; after_A=56.70; control_A=56.70; after/(A+B)=0.96; unique before_A=56.69 after_A=56.70
+spikein	SRR14668031	P29 busco10_duplicated:465933at33208	norm_all (raw, /baseline)		0.9175										identity=1.0000; len_A=3726; before_A=0.34; before_B=0.26; after_A=0.58; control_A=0.35; after/(A+B)=0.96; unique before_A=0.00 after_A=0.58
+spikein	SRR14668031	P30 busco10_duplicated:524148at33208	norm_all (raw, /baseline)		1.0297										identity=1.0000; len_A=7035; before_A=0.73; before_B=0.38; after_A=1.12; control_A=0.47; after/(A+B)=1.01; unique before_A=0.00 after_A=1.12
+spikein	SRR14668031	P31 busco10_duplicated:567650at33208	norm_all (raw, /baseline)		0.8202										identity=0.9395; len_A=2088; before_A=7.63; before_B=2.40; after_A=9.60; control_A=7.55; after/(A+B)=0.96; unique before_A=7.56 after_A=9.60
+spikein	SRR524725	P01 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.7332										identity=0.8615; len_A=8778; before_A=0.90; before_B=0.92; after_A=1.58; control_A=0.90; after/(A+B)=0.87; unique before_A=0.90 after_A=1.57
+spikein	SRR524725	P02 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.7453										identity=0.8717; len_A=7076; before_A=3.40; before_B=1.17; after_A=4.27; control_A=3.40; after/(A+B)=0.93; unique before_A=3.40 after_A=4.26
+spikein	SRR524725	P03 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8357										identity=0.8722; len_A=5738; before_A=1.19; before_B=1.21; after_A=2.21; control_A=1.19; after/(A+B)=0.92; unique before_A=1.19 after_A=2.20
+spikein	SRR524725	P04 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8407										identity=0.8839; len_A=5441; before_A=0.97; before_B=7.78; after_A=7.51; control_A=0.97; after/(A+B)=0.86; unique before_A=0.96 after_A=7.48
+spikein	SRR524725	P05 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9764										identity=0.9449; len_A=5235; before_A=1.01; before_B=0.91; after_A=1.90; control_A=1.01; after/(A+B)=0.99; unique before_A=1.01 after_A=1.90
+spikein	SRR524725	P06 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9470										identity=0.9248; len_A=4124; before_A=1.22; before_B=22.03; after_A=22.08; control_A=1.22; after/(A+B)=0.95; unique before_A=1.21 after_A=22.02
+spikein	SRR524725	P07 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9517										identity=0.9346; len_A=3397; before_A=3.07; before_B=0.72; after_A=3.76; control_A=3.07; after/(A+B)=0.99; unique before_A=3.05 after_A=3.76
+spikein	SRR524725	P08 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9663										identity=0.9452; len_A=3550; before_A=2.48; before_B=0.90; after_A=3.35; control_A=2.47; after/(A+B)=0.99; unique before_A=2.46 after_A=3.34
+spikein	SRR524725	P09 segdup_id_0.950-0.970	norm_all (raw, /baseline)		1.0106										identity=0.9628; len_A=3832; before_A=1.10; before_B=1.14; after_A=2.25; control_A=1.10; after/(A+B)=1.01; unique before_A=0.99 after_A=2.25
+spikein	SRR524725	P10 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9612										identity=0.9521; len_A=2839; before_A=1.43; before_B=1.47; after_A=2.85; control_A=1.43; after/(A+B)=0.98; unique before_A=1.36 after_A=2.84
+spikein	SRR524725	P11 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9862										identity=0.9601; len_A=2575; before_A=2.53; before_B=2.22; after_A=4.72; control_A=2.53; after/(A+B)=0.99; unique before_A=2.49 after_A=4.72
+spikein	SRR524725	P12 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9909										identity=0.9681; len_A=2541; before_A=1.11; before_B=1.06; after_A=2.15; control_A=1.11; after/(A+B)=1.00; unique before_A=1.10 after_A=2.15
+spikein	SRR524725	P13 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9983										identity=0.9731; len_A=2114; before_A=2.44; before_B=1.57; after_A=4.00; control_A=2.44; after/(A+B)=1.00; unique before_A=2.30 after_A=4.00
+spikein	SRR524725	P14 segdup_id_0.970-0.985	norm_all (raw, /baseline)		1.0799										identity=0.9725; len_A=1675; before_A=2.41; before_B=3.29; after_A=5.96; control_A=2.58; after/(A+B)=1.05; unique before_A=1.97 after_A=5.96
+spikein	SRR524725	P15 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9951										identity=0.9834; len_A=1626; before_A=3.27; before_B=1.32; after_A=4.58; control_A=3.28; after/(A+B)=1.00; unique before_A=2.89 after_A=4.58
+spikein	SRR524725	P16 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9907										identity=0.9746; len_A=1572; before_A=6.68; before_B=4.61; after_A=11.25; control_A=6.69; after/(A+B)=1.00; unique before_A=6.25 after_A=11.25
+spikein	SRR524725	P17 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9867										identity=0.9854; len_A=1164; before_A=0.96; before_B=1.05; after_A=1.99; control_A=0.99; after/(A+B)=0.99; unique before_A=0.62 after_A=1.99
+spikein	SRR524725	P18 segdup_id_0.985-0.995	norm_all (raw, /baseline)		1.0308										identity=0.9929; len_A=1132; before_A=3.14; before_B=1.84; after_A=5.04; control_A=3.13; after/(A+B)=1.01; unique before_A=2.00 after_A=5.04
+spikein	SRR524725	P19 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9992										identity=0.9870; len_A=1079; before_A=7.33; before_B=1.67; after_A=9.00; control_A=7.35; after/(A+B)=1.00; unique before_A=6.00 after_A=9.00
+spikein	SRR524725	P20 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9997										identity=1.0000; len_A=190966; before_A=0.39; before_B=0.39; after_A=0.78; control_A=0.39; after/(A+B)=1.00; unique before_A=0.00 after_A=0.78
+spikein	SRR524725	P21 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9995										identity=1.0000; len_A=61808; before_A=0.47; before_B=0.48; after_A=0.95; control_A=0.48; after/(A+B)=1.00; unique before_A=0.01 after_A=0.95
+spikein	SRR524725	P22 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0000										identity=1.0000; len_A=30386; before_A=0.36; before_B=0.36; after_A=0.73; control_A=0.37; after/(A+B)=1.00; unique before_A=0.00 after_A=0.73
+spikein	SRR524725	P23 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0003										identity=1.0000; len_A=22140; before_A=0.52; before_B=0.53; after_A=1.05; control_A=0.52; after/(A+B)=1.00; unique before_A=0.00 after_A=1.05
+spikein	SRR524725	P24 family_locus_pair	norm_all (raw, /baseline)		0.4506										identity=0.8807; len_A=1007; before_A=3.13; before_B=1.60; after_A=3.85; control_A=3.13; after/(A+B)=0.81; unique before_A=3.13 after_A=3.79
+spikein	SRR524725	P25 family_locus_pair	norm_all (raw, /baseline)		0.5033										identity=0.8315; len_A=1748; before_A=5.81; before_B=3.25; after_A=7.45; control_A=5.81; after/(A+B)=0.82; unique before_A=5.81 after_A=7.43
+spikein	SRR524725	P26 family_locus_pair	norm_all (raw, /baseline)		0.8993										identity=0.8545; len_A=1209; before_A=1.24; before_B=0.07; after_A=1.31; control_A=1.24; after/(A+B)=0.99; unique before_A=1.22 after_A=1.31
+spikein	SRR524725	P27 family_locus_pair	norm_all (raw, /baseline)		0.7928										identity=0.9333; len_A=1113; before_A=2.97; before_B=17.54; after_A=16.88; control_A=3.06; after/(A+B)=0.82; unique before_A=2.10 after_A=16.12
+spikein	SRR524725	P28 busco10_duplicated:273040at33208	norm_all (raw, /baseline)		-0.0000										identity=nan; len_A=533; before_A=7.64; before_B=1.37; after_A=7.64; control_A=7.64; after/(A+B)=0.85; unique before_A=7.64 after_A=7.64
+spikein	SRR524725	P29 busco10_duplicated:465933at33208	norm_all (raw, /baseline)		1.0009										identity=1.0000; len_A=3726; before_A=0.47; before_B=0.50; after_A=0.97; control_A=0.50; after/(A+B)=1.00; unique before_A=0.00 after_A=0.97
+spikein	SRR524725	P30 busco10_duplicated:524148at33208	norm_all (raw, /baseline)		0.9995										identity=1.0000; len_A=7035; before_A=0.41; before_B=0.44; after_A=0.85; control_A=0.42; after/(A+B)=1.00; unique before_A=0.00 after_A=0.85
+spikein	SRR524725	P31 busco10_duplicated:567650at33208	norm_all (raw, /baseline)		0.8565										identity=0.9395; len_A=2088; before_A=5.56; before_B=1.60; after_A=6.93; control_A=5.56; after/(A+B)=0.97; unique before_A=5.33 after_A=6.82
+spikein	SRR646564	P01 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8003										identity=0.8615; len_A=8778; before_A=1.01; before_B=1.01; after_A=1.82; control_A=1.01; after/(A+B)=0.90; unique before_A=1.01 after_A=1.81
+spikein	SRR646564	P02 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8109										identity=0.8717; len_A=7076; before_A=3.21; before_B=1.18; after_A=4.16; control_A=3.21; after/(A+B)=0.95; unique before_A=3.21 after_A=4.16
+spikein	SRR646564	P03 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8887										identity=0.8722; len_A=5738; before_A=1.14; before_B=1.14; after_A=2.15; control_A=1.14; after/(A+B)=0.94; unique before_A=1.14 after_A=2.14
+spikein	SRR646564	P04 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8791										identity=0.8839; len_A=5441; before_A=1.08; before_B=7.32; after_A=7.52; control_A=1.08; after/(A+B)=0.89; unique before_A=1.08 after_A=7.51
+spikein	SRR646564	P05 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9889										identity=0.9449; len_A=5235; before_A=1.08; before_B=1.06; after_A=2.13; control_A=1.08; after/(A+B)=0.99; unique before_A=1.08 after_A=2.13
+spikein	SRR646564	P06 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9646										identity=0.9248; len_A=4124; before_A=1.02; before_B=18.26; after_A=18.63; control_A=1.01; after/(A+B)=0.97; unique before_A=1.00 after_A=18.64
+spikein	SRR646564	P07 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9632										identity=0.9346; len_A=3397; before_A=4.25; before_B=1.03; after_A=5.24; control_A=4.25; after/(A+B)=0.99; unique before_A=4.24 after_A=5.25
+spikein	SRR646564	P08 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9700										identity=0.9452; len_A=3550; before_A=2.23; before_B=1.12; after_A=3.31; control_A=2.23; after/(A+B)=0.99; unique before_A=2.22 after_A=3.31
+spikein	SRR646564	P09 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9911										identity=0.9628; len_A=3832; before_A=1.07; before_B=1.16; after_A=2.22; control_A=1.09; after/(A+B)=1.00; unique before_A=1.00 after_A=2.22
+spikein	SRR646564	P10 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9726										identity=0.9521; len_A=2839; before_A=1.16; before_B=1.33; after_A=2.45; control_A=1.16; after/(A+B)=0.99; unique before_A=1.10 after_A=2.45
+spikein	SRR646564	P11 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9969										identity=0.9601; len_A=2575; before_A=2.17; before_B=1.97; after_A=4.14; control_A=2.18; after/(A+B)=1.00; unique before_A=2.15 after_A=4.15
+spikein	SRR646564	P12 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9929										identity=0.9681; len_A=2541; before_A=1.08; before_B=1.08; after_A=2.15; control_A=1.08; after/(A+B)=1.00; unique before_A=1.07 after_A=2.15
+spikein	SRR646564	P13 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9972										identity=0.9731; len_A=2114; before_A=1.25; before_B=2.02; after_A=3.27; control_A=1.24; after/(A+B)=1.00; unique before_A=1.15 after_A=3.27
+spikein	SRR646564	P14 segdup_id_0.970-0.985	norm_all (raw, /baseline)		1.0049										identity=0.9725; len_A=1675; before_A=1.60; before_B=2.74; after_A=4.35; control_A=1.61; after/(A+B)=1.00; unique before_A=1.46 after_A=4.34
+spikein	SRR646564	P15 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9966										identity=0.9834; len_A=1626; before_A=3.36; before_B=1.69; after_A=5.04; control_A=3.37; after/(A+B)=1.00; unique before_A=3.27 after_A=5.05
+spikein	SRR646564	P16 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9947										identity=0.9746; len_A=1572; before_A=5.44; before_B=5.62; after_A=11.03; control_A=5.41; after/(A+B)=1.00; unique before_A=5.34 after_A=11.03
+spikein	SRR646564	P17 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9640										identity=0.9854; len_A=1164; before_A=0.89; before_B=1.01; after_A=1.87; control_A=0.89; after/(A+B)=0.98; unique before_A=0.75 after_A=1.85
+spikein	SRR646564	P18 segdup_id_0.985-0.995	norm_all (raw, /baseline)		1.0098										identity=0.9929; len_A=1132; before_A=2.36; before_B=1.61; after_A=3.98; control_A=2.46; after/(A+B)=1.00; unique before_A=1.86 after_A=3.98
+spikein	SRR646564	P19 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9965										identity=0.9870; len_A=1079; before_A=5.57; before_B=1.52; after_A=7.08; control_A=5.53; after/(A+B)=1.00; unique before_A=4.52 after_A=7.09
+spikein	SRR646564	P20 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9991										identity=1.0000; len_A=190966; before_A=0.54; before_B=0.54; after_A=1.08; control_A=0.55; after/(A+B)=1.00; unique before_A=0.00 after_A=1.08
+spikein	SRR646564	P21 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9995										identity=1.0000; len_A=61808; before_A=0.53; before_B=0.52; after_A=1.05; control_A=0.52; after/(A+B)=1.00; unique before_A=0.01 after_A=1.05
+spikein	SRR646564	P22 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9993										identity=1.0000; len_A=30386; before_A=0.50; before_B=0.51; after_A=1.01; control_A=0.51; after/(A+B)=1.00; unique before_A=0.01 after_A=1.02
+spikein	SRR646564	P23 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0007										identity=1.0000; len_A=22140; before_A=0.57; before_B=0.53; after_A=1.10; control_A=0.54; after/(A+B)=1.00; unique before_A=0.00 after_A=1.10
+spikein	SRR646564	P24 family_locus_pair	norm_all (raw, /baseline)		0.4472										identity=0.8807; len_A=1007; before_A=2.19; before_B=1.31; after_A=2.78; control_A=2.19; after/(A+B)=0.79; unique before_A=2.20 after_A=2.75
+spikein	SRR646564	P25 family_locus_pair	norm_all (raw, /baseline)		0.5927										identity=0.8315; len_A=1748; before_A=4.16; before_B=1.84; after_A=5.25; control_A=4.16; after/(A+B)=0.88; unique before_A=4.16 after_A=5.24
+spikein	SRR646564	P26 family_locus_pair	norm_all (raw, /baseline)		0.8625										identity=0.8545; len_A=1209; before_A=1.06; before_B=0.04; after_A=1.10; control_A=1.06; after/(A+B)=0.99; unique before_A=1.06 after_A=1.10
+spikein	SRR646564	P27 family_locus_pair	norm_all (raw, /baseline)		0.8704										identity=0.9333; len_A=1113; before_A=1.85; before_B=30.61; after_A=28.49; control_A=1.87; after/(A+B)=0.88; unique before_A=1.33 after_A=27.50
+spikein	SRR646564	P28 busco10_duplicated:273040at33208	norm_all (raw, /baseline)		0.0001										identity=nan; len_A=533; before_A=3.88; before_B=0.91; after_A=3.88; control_A=3.88; after/(A+B)=0.81; unique before_A=3.88 after_A=3.88
+spikein	SRR646564	P29 busco10_duplicated:465933at33208	norm_all (raw, /baseline)		0.9998										identity=1.0000; len_A=3726; before_A=0.45; before_B=0.53; after_A=0.98; control_A=0.49; after/(A+B)=1.00; unique before_A=0.00 after_A=0.98
+spikein	SRR646564	P30 busco10_duplicated:524148at33208	norm_all (raw, /baseline)		0.9997										identity=1.0000; len_A=7035; before_A=0.56; before_B=0.61; after_A=1.17; control_A=0.54; after/(A+B)=1.00; unique before_A=0.00 after_A=1.17
+spikein	SRR646564	P31 busco10_duplicated:567650at33208	norm_all (raw, /baseline)		0.8995										identity=0.9395; len_A=2088; before_A=4.05; before_B=1.11; after_A=5.05; control_A=4.06; after/(A+B)=0.98; unique before_A=3.94 after_A=5.01
+spikein	SRR650708	P01 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.7347										identity=0.8615; len_A=8778; before_A=0.90; before_B=1.00; after_A=1.64; control_A=0.91; after/(A+B)=0.86; unique before_A=0.89 after_A=1.63
+spikein	SRR650708	P02 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.7268										identity=0.8717; len_A=7076; before_A=3.49; before_B=1.16; after_A=4.33; control_A=3.50; after/(A+B)=0.93; unique before_A=3.46 after_A=4.32
+spikein	SRR650708	P03 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8098										identity=0.8722; len_A=5738; before_A=1.09; before_B=1.13; after_A=2.01; control_A=1.10; after/(A+B)=0.90; unique before_A=1.07 after_A=2.00
+spikein	SRR650708	P04 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8061										identity=0.8839; len_A=5441; before_A=1.09; before_B=7.88; after_A=7.44; control_A=1.10; after/(A+B)=0.83; unique before_A=1.03 after_A=7.39
+spikein	SRR650708	P05 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9281										identity=0.9449; len_A=5235; before_A=0.94; before_B=0.97; after_A=1.84; control_A=0.94; after/(A+B)=0.96; unique before_A=0.88 after_A=1.83
+spikein	SRR650708	P06 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.8846										identity=0.9248; len_A=4124; before_A=1.30; before_B=19.19; after_A=18.27; control_A=1.31; after/(A+B)=0.89; unique before_A=1.12 after_A=18.25
+spikein	SRR650708	P07 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9482										identity=0.9346; len_A=3397; before_A=4.09; before_B=0.82; after_A=4.87; control_A=4.11; after/(A+B)=0.99; unique before_A=3.87 after_A=4.84
+spikein	SRR650708	P08 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9546										identity=0.9452; len_A=3550; before_A=1.90; before_B=1.05; after_A=2.91; control_A=1.92; after/(A+B)=0.98; unique before_A=1.73 after_A=2.85
+spikein	SRR650708	P09 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9705										identity=0.9628; len_A=3832; before_A=1.12; before_B=1.12; after_A=2.21; control_A=1.14; after/(A+B)=0.99; unique before_A=0.88 after_A=2.20
+spikein	SRR650708	P10 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9568										identity=0.9521; len_A=2839; before_A=1.25; before_B=1.43; after_A=2.62; control_A=1.28; after/(A+B)=0.98; unique before_A=1.05 after_A=2.59
+spikein	SRR650708	P11 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9579										identity=0.9601; len_A=2575; before_A=2.65; before_B=1.92; after_A=4.49; control_A=2.64; after/(A+B)=0.98; unique before_A=2.35 after_A=4.41
+spikein	SRR650708	P12 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9865										identity=0.9681; len_A=2541; before_A=1.22; before_B=1.09; after_A=2.29; control_A=1.22; after/(A+B)=0.99; unique before_A=1.08 after_A=2.28
+spikein	SRR650708	P13 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9800										identity=0.9731; len_A=2114; before_A=1.72; before_B=1.50; after_A=3.19; control_A=1.72; after/(A+B)=0.99; unique before_A=1.35 after_A=3.10
+spikein	SRR650708	P14 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9739										identity=0.9725; len_A=1675; before_A=2.78; before_B=3.08; after_A=5.78; control_A=2.80; after/(A+B)=0.99; unique before_A=1.61 after_A=5.67
+spikein	SRR650708	P15 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9734										identity=0.9834; len_A=1626; before_A=3.91; before_B=1.32; after_A=5.19; control_A=3.89; after/(A+B)=0.99; unique before_A=3.22 after_A=5.14
+spikein	SRR650708	P16 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9747										identity=0.9746; len_A=1572; before_A=6.55; before_B=5.83; after_A=12.24; control_A=6.64; after/(A+B)=0.99; unique before_A=5.46 after_A=11.98
+spikein	SRR650708	P17 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9044										identity=0.9854; len_A=1164; before_A=0.89; before_B=1.01; after_A=1.80; control_A=0.83; after/(A+B)=0.95; unique before_A=0.38 after_A=1.66
+spikein	SRR650708	P18 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9890										identity=0.9929; len_A=1132; before_A=2.86; before_B=2.15; after_A=4.98; control_A=2.89; after/(A+B)=1.00; unique before_A=1.06 after_A=4.95
+spikein	SRR650708	P19 segdup_id_0.985-0.995	norm_all (raw, /baseline)		1.0564										identity=0.9870; len_A=1079; before_A=5.67; before_B=2.18; after_A=7.97; control_A=5.94; after/(A+B)=1.02; unique before_A=3.56 after_A=7.96
+spikein	SRR650708	P20 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9930										identity=1.0000; len_A=190966; before_A=0.41; before_B=0.41; after_A=0.82; control_A=0.42; after/(A+B)=1.00; unique before_A=0.00 after_A=0.82
+spikein	SRR650708	P21 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9955										identity=1.0000; len_A=61808; before_A=0.51; before_B=0.50; after_A=1.01; control_A=0.52; after/(A+B)=1.00; unique before_A=0.01 after_A=1.01
+spikein	SRR650708	P22 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9914										identity=1.0000; len_A=30386; before_A=0.45; before_B=0.45; after_A=0.89; control_A=0.44; after/(A+B)=1.00; unique before_A=0.01 after_A=0.89
+spikein	SRR650708	P23 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9960										identity=1.0000; len_A=22140; before_A=0.51; before_B=0.53; after_A=1.04; control_A=0.53; after/(A+B)=1.00; unique before_A=0.00 after_A=1.04
+spikein	SRR650708	P24 family_locus_pair	norm_all (raw, /baseline)		0.3555										identity=0.8807; len_A=1007; before_A=2.61; before_B=1.48; after_A=3.13; control_A=2.63; after/(A+B)=0.77; unique before_A=2.54 after_A=3.08
+spikein	SRR650708	P25 family_locus_pair	norm_all (raw, /baseline)		0.5478										identity=0.8315; len_A=1748; before_A=5.43; before_B=2.92; after_A=7.03; control_A=5.45; after/(A+B)=0.84; unique before_A=5.32 after_A=6.92
+spikein	SRR650708	P26 family_locus_pair	norm_all (raw, /baseline)		0.8390										identity=0.8545; len_A=1209; before_A=1.27; before_B=0.04; after_A=1.30; control_A=1.28; after/(A+B)=1.00; unique before_A=1.17 after_A=1.29
+spikein	SRR650708	P27 family_locus_pair	norm_all (raw, /baseline)		0.7699										identity=0.9333; len_A=1113; before_A=3.67; before_B=25.46; after_A=23.27; control_A=3.80; after/(A+B)=0.80; unique before_A=1.65 after_A=21.29
+spikein	SRR650708	P28 busco10_duplicated:273040at33208	norm_all (raw, /baseline)		-0.0001										identity=nan; len_A=533; before_A=5.84; before_B=0.86; after_A=5.84; control_A=5.84; after/(A+B)=0.87; unique before_A=5.84 after_A=5.84
+spikein	SRR650708	P29 busco10_duplicated:465933at33208	norm_all (raw, /baseline)		0.9875										identity=1.0000; len_A=3726; before_A=0.54; before_B=0.51; after_A=1.04; control_A=0.50; after/(A+B)=0.99; unique before_A=0.00 after_A=0.99
+spikein	SRR650708	P30 busco10_duplicated:524148at33208	norm_all (raw, /baseline)		0.9903										identity=1.0000; len_A=7035; before_A=0.52; before_B=0.54; after_A=1.06; control_A=0.51; after/(A+B)=1.00; unique before_A=0.00 after_A=1.02
+spikein	SRR650708	P31 busco10_duplicated:567650at33208	norm_all (raw, /baseline)		0.8449										identity=0.9395; len_A=2088; before_A=4.67; before_B=1.83; after_A=6.22; control_A=4.65; after/(A+B)=0.96; unique before_A=3.76 after_A=5.76
+spikein	SRR522869	P01 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8668										identity=0.8615; len_A=8778; before_A=0.96; before_B=0.98; after_A=1.81; control_A=0.96; after/(A+B)=0.93; unique before_A=0.96 after_A=1.81
+spikein	SRR522869	P02 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8305										identity=0.8717; len_A=7076; before_A=2.83; before_B=1.06; after_A=3.71; control_A=2.83; after/(A+B)=0.95; unique before_A=2.83 after_A=3.70
+spikein	SRR522869	P03 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.9003										identity=0.8722; len_A=5738; before_A=0.87; before_B=0.91; after_A=1.69; control_A=0.87; after/(A+B)=0.95; unique before_A=0.87 after_A=1.69
+spikein	SRR522869	P04 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.9162										identity=0.8839; len_A=5441; before_A=0.87; before_B=6.41; after_A=6.74; control_A=0.87; after/(A+B)=0.93; unique before_A=0.87 after_A=6.74
+spikein	SRR522869	P05 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9725										identity=0.9449; len_A=5235; before_A=0.98; before_B=1.17; after_A=2.11; control_A=0.98; after/(A+B)=0.98; unique before_A=0.98 after_A=2.12
+spikein	SRR522869	P06 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9539										identity=0.9248; len_A=4124; before_A=0.99; before_B=10.52; after_A=11.03; control_A=0.99; after/(A+B)=0.96; unique before_A=0.99 after_A=11.03
+spikein	SRR522869	P07 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9658										identity=0.9346; len_A=3397; before_A=5.69; before_B=1.07; after_A=6.72; control_A=5.71; after/(A+B)=0.99; unique before_A=5.66 after_A=6.72
+spikein	SRR522869	P08 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9486										identity=0.9452; len_A=3550; before_A=1.75; before_B=1.19; after_A=2.87; control_A=1.75; after/(A+B)=0.98; unique before_A=1.74 after_A=2.87
+spikein	SRR522869	P09 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9927										identity=0.9628; len_A=3832; before_A=0.91; before_B=1.05; after_A=1.95; control_A=0.91; after/(A+B)=1.00; unique before_A=0.89 after_A=1.95
+spikein	SRR522869	P10 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9755										identity=0.9521; len_A=2839; before_A=0.85; before_B=1.07; after_A=1.89; control_A=0.85; after/(A+B)=0.99; unique before_A=0.82 after_A=1.89
+spikein	SRR522869	P11 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9719										identity=0.9601; len_A=2575; before_A=1.78; before_B=1.61; after_A=3.35; control_A=1.78; after/(A+B)=0.99; unique before_A=1.77 after_A=3.34
+spikein	SRR522869	P12 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9913										identity=0.9681; len_A=2541; before_A=1.04; before_B=1.04; after_A=2.07; control_A=1.04; after/(A+B)=1.00; unique before_A=1.02 after_A=2.07
+spikein	SRR522869	P13 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9933										identity=0.9731; len_A=2114; before_A=1.38; before_B=1.93; after_A=3.29; control_A=1.39; after/(A+B)=1.00; unique before_A=1.33 after_A=3.29
+spikein	SRR522869	P14 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9737										identity=0.9725; len_A=1675; before_A=0.83; before_B=1.54; after_A=2.33; control_A=0.86; after/(A+B)=0.98; unique before_A=0.79 after_A=2.33
+spikein	SRR522869	P15 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9976										identity=0.9834; len_A=1626; before_A=3.31; before_B=1.70; after_A=5.00; control_A=3.31; after/(A+B)=1.00; unique before_A=3.26 after_A=5.01
+spikein	SRR522869	P16 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9908										identity=0.9746; len_A=1572; before_A=4.85; before_B=6.17; after_A=10.97; control_A=4.85; after/(A+B)=0.99; unique before_A=4.78 after_A=10.97
+spikein	SRR522869	P17 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9970										identity=0.9854; len_A=1164; before_A=1.06; before_B=0.99; after_A=2.05; control_A=1.06; after/(A+B)=1.00; unique before_A=1.06 after_A=2.05
+spikein	SRR522869	P18 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9951										identity=0.9929; len_A=1132; before_A=3.09; before_B=2.77; after_A=5.85; control_A=3.00; after/(A+B)=1.00; unique before_A=1.30 after_A=5.84
+spikein	SRR522869	P19 segdup_id_0.985-0.995	norm_all (raw, /baseline)		1.0356										identity=0.9870; len_A=1079; before_A=4.78; before_B=0.58; after_A=5.38; control_A=4.81; after/(A+B)=1.00; unique before_A=3.11 after_A=5.38
+spikein	SRR522869	P20 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9994										identity=1.0000; len_A=190966; before_A=0.61; before_B=0.59; after_A=1.20; control_A=0.60; after/(A+B)=1.00; unique before_A=0.00 after_A=1.20
+spikein	SRR522869	P21 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9994										identity=1.0000; len_A=61808; before_A=0.55; before_B=0.53; after_A=1.08; control_A=0.54; after/(A+B)=1.00; unique before_A=0.00 after_A=1.09
+spikein	SRR522869	P22 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0111										identity=1.0000; len_A=30386; before_A=0.51; before_B=0.58; after_A=1.10; control_A=0.54; after/(A+B)=1.01; unique before_A=0.00 after_A=1.10
+spikein	SRR522869	P23 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0003										identity=1.0000; len_A=22140; before_A=0.47; before_B=0.56; after_A=1.03; control_A=0.51; after/(A+B)=1.00; unique before_A=0.00 after_A=1.04
+spikein	SRR522869	P24 family_locus_pair	norm_all (raw, /baseline)		0.5055										identity=0.8807; len_A=1007; before_A=2.23; before_B=0.84; after_A=2.65; control_A=2.23; after/(A+B)=0.86; unique before_A=2.23 after_A=2.61
+spikein	SRR522869	P25 family_locus_pair	norm_all (raw, /baseline)		0.6334										identity=0.8315; len_A=1748; before_A=3.80; before_B=1.71; after_A=4.89; control_A=3.80; after/(A+B)=0.89; unique before_A=3.81 after_A=4.89
+spikein	SRR522869	P26 family_locus_pair	norm_all (raw, /baseline)		0.8358										identity=0.8545; len_A=1209; before_A=0.76; before_B=1.19; after_A=1.76; control_A=0.76; after/(A+B)=0.90; unique before_A=0.75 after_A=1.76
+spikein	SRR522869	P27 family_locus_pair	norm_all (raw, /baseline)		0.8916										identity=0.9333; len_A=1113; before_A=1.36; before_B=19.75; after_A=18.96; control_A=1.36; after/(A+B)=0.90; unique before_A=1.04 after_A=18.45
+spikein	SRR522869	P28 busco10_duplicated:273040at33208	norm_all (raw, /baseline)		-0.0006										identity=nan; len_A=533; before_A=3.64; before_B=0.68; after_A=3.64; control_A=3.64; after/(A+B)=0.84; unique before_A=3.64 after_A=3.64
+spikein	SRR522869	P29 busco10_duplicated:465933at33208	norm_all (raw, /baseline)		1.0002										identity=1.0000; len_A=3726; before_A=0.52; before_B=0.60; after_A=1.12; control_A=0.58; after/(A+B)=1.00; unique before_A=0.00 after_A=1.12
+spikein	SRR522869	P30 busco10_duplicated:524148at33208	norm_all (raw, /baseline)		0.9999										identity=1.0000; len_A=7035; before_A=0.56; before_B=0.54; after_A=1.10; control_A=0.72; after/(A+B)=1.00; unique before_A=0.00 after_A=1.11
+spikein	SRR522869	P31 busco10_duplicated:567650at33208	norm_all (raw, /baseline)		0.9646										identity=0.9395; len_A=2088; before_A=2.73; before_B=1.05; after_A=3.75; control_A=2.73; after/(A+B)=0.99; unique before_A=2.68 after_A=3.65
+spikein	SRR522868	P01 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.6888										identity=0.8615; len_A=8778; before_A=0.96; before_B=0.99; after_A=1.64; control_A=0.96; after/(A+B)=0.84; unique before_A=0.94 after_A=1.63
+spikein	SRR522868	P02 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.6776										identity=0.8717; len_A=7076; before_A=2.80; before_B=1.02; after_A=3.50; control_A=2.80; after/(A+B)=0.91; unique before_A=2.78 after_A=3.50
+spikein	SRR522868	P03 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.7474										identity=0.8722; len_A=5738; before_A=1.01; before_B=1.03; after_A=1.78; control_A=1.02; after/(A+B)=0.87; unique before_A=1.01 after_A=1.79
+spikein	SRR522868	P04 segdup_id_0.860-0.920	norm_all (raw, /baseline)		0.8095										identity=0.8839; len_A=5441; before_A=1.04; before_B=7.43; after_A=7.06; control_A=1.04; after/(A+B)=0.83; unique before_A=1.03 after_A=7.03
+spikein	SRR522868	P05 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.8932										identity=0.9449; len_A=5235; before_A=0.87; before_B=1.00; after_A=1.77; control_A=0.90; after/(A+B)=0.94; unique before_A=0.78 after_A=1.76
+spikein	SRR522868	P06 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.8977										identity=0.9248; len_A=4124; before_A=0.99; before_B=10.88; after_A=10.75; control_A=0.98; after/(A+B)=0.91; unique before_A=0.93 after_A=10.73
+spikein	SRR522868	P07 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9182										identity=0.9346; len_A=3397; before_A=5.15; before_B=1.06; after_A=6.13; control_A=5.16; after/(A+B)=0.99; unique before_A=4.83 after_A=6.13
+spikein	SRR522868	P08 segdup_id_0.920-0.950	norm_all (raw, /baseline)		0.9699										identity=0.9452; len_A=3550; before_A=1.74; before_B=0.99; after_A=2.70; control_A=1.74; after/(A+B)=0.99; unique before_A=1.39 after_A=2.70
+spikein	SRR522868	P09 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9777										identity=0.9628; len_A=3832; before_A=0.98; before_B=0.98; after_A=1.94; control_A=0.96; after/(A+B)=0.99; unique before_A=0.64 after_A=1.94
+spikein	SRR522868	P10 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9659										identity=0.9521; len_A=2839; before_A=0.99; before_B=1.27; after_A=2.21; control_A=0.98; after/(A+B)=0.98; unique before_A=0.77 after_A=2.20
+spikein	SRR522868	P11 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9433										identity=0.9601; len_A=2575; before_A=1.97; before_B=1.46; after_A=3.34; control_A=1.95; after/(A+B)=0.98; unique before_A=1.57 after_A=3.35
+spikein	SRR522868	P12 segdup_id_0.950-0.970	norm_all (raw, /baseline)		0.9831										identity=0.9681; len_A=2541; before_A=1.01; before_B=1.09; after_A=2.09; control_A=1.00; after/(A+B)=0.99; unique before_A=0.72 after_A=2.09
+spikein	SRR522868	P13 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9942										identity=0.9731; len_A=2114; before_A=1.37; before_B=1.68; after_A=3.04; control_A=1.37; after/(A+B)=1.00; unique before_A=0.92 after_A=3.04
+spikein	SRR522868	P14 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9743										identity=0.9725; len_A=1675; before_A=1.58; before_B=2.20; after_A=3.71; control_A=1.59; after/(A+B)=0.99; unique before_A=0.78 after_A=3.68
+spikein	SRR522868	P15 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9963										identity=0.9834; len_A=1626; before_A=2.26; before_B=1.78; after_A=4.03; control_A=2.16; after/(A+B)=1.00; unique before_A=1.14 after_A=4.04
+spikein	SRR522868	P16 segdup_id_0.970-0.985	norm_all (raw, /baseline)		0.9914										identity=0.9746; len_A=1572; before_A=4.66; before_B=2.86; after_A=7.50; control_A=4.79; after/(A+B)=1.00; unique before_A=3.03 after_A=7.50
+spikein	SRR522868	P17 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.8614										identity=0.9854; len_A=1164; before_A=0.79; before_B=1.12; after_A=1.75; control_A=0.85; after/(A+B)=0.92; unique before_A=0.24 after_A=1.65
+spikein	SRR522868	P18 segdup_id_0.985-0.995	norm_all (raw, /baseline)		0.9845										identity=0.9929; len_A=1132; before_A=3.34; before_B=3.46; after_A=6.75; control_A=3.22; after/(A+B)=0.99; unique before_A=0.55 after_A=6.74
+spikein	SRR522868	P19 segdup_id_0.985-0.995	norm_all (raw, /baseline)		1.0054										identity=0.9870; len_A=1079; before_A=3.49; before_B=2.03; after_A=5.53; control_A=3.42; after/(A+B)=1.00; unique before_A=0.98 after_A=5.52
+spikein	SRR522868	P20 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9992										identity=1.0000; len_A=190966; before_A=0.49; before_B=0.51; after_A=1.00; control_A=0.49; after/(A+B)=1.00; unique before_A=0.00 after_A=1.00
+spikein	SRR522868	P21 segdup_id_0.995-1.000	norm_all (raw, /baseline)		1.0012										identity=1.0000; len_A=61808; before_A=0.51; before_B=0.52; after_A=1.03; control_A=0.51; after/(A+B)=1.00; unique before_A=0.00 after_A=1.03
+spikein	SRR522868	P22 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9982										identity=1.0000; len_A=30386; before_A=0.56; before_B=0.54; after_A=1.10; control_A=0.55; after/(A+B)=1.00; unique before_A=0.00 after_A=1.10
+spikein	SRR522868	P23 segdup_id_0.995-1.000	norm_all (raw, /baseline)		0.9989										identity=1.0000; len_A=22140; before_A=0.50; before_B=0.50; after_A=1.00; control_A=0.48; after/(A+B)=1.00; unique before_A=0.00 after_A=1.00
+spikein	SRR522868	P24 family_locus_pair	norm_all (raw, /baseline)		0.3630										identity=0.8807; len_A=1007; before_A=1.98; before_B=1.14; after_A=2.39; control_A=1.98; after/(A+B)=0.77; unique before_A=1.97 after_A=2.38
+spikein	SRR522868	P25 family_locus_pair	norm_all (raw, /baseline)		0.4698										identity=0.8315; len_A=1748; before_A=4.54; before_B=2.06; after_A=5.50; control_A=4.54; after/(A+B)=0.83; unique before_A=4.53 after_A=5.48
+spikein	SRR522868	P26 family_locus_pair	norm_all (raw, /baseline)		0.6136										identity=0.8545; len_A=1209; before_A=1.07; before_B=0.02; after_A=1.08; control_A=1.07; after/(A+B)=0.99; unique before_A=1.06 after_A=1.08
+spikein	SRR522868	P27 family_locus_pair	norm_all (raw, /baseline)		0.7845										identity=0.9333; len_A=1113; before_A=5.51; before_B=17.01; after_A=18.85; control_A=5.63; after/(A+B)=0.84; unique before_A=3.38 after_A=17.58
+spikein	SRR522868	P28 busco10_duplicated:273040at33208	norm_all (raw, /baseline)		0.0112										identity=nan; len_A=533; before_A=5.62; before_B=1.21; after_A=5.63; control_A=5.62; after/(A+B)=0.82; unique before_A=5.63 after_A=5.63
+spikein	SRR522868	P29 busco10_duplicated:465933at33208	norm_all (raw, /baseline)		1.0000										identity=1.0000; len_A=3726; before_A=0.54; before_B=0.65; after_A=1.18; control_A=0.52; after/(A+B)=1.00; unique before_A=0.00 after_A=1.19
+spikein	SRR522868	P30 busco10_duplicated:524148at33208	norm_all (raw, /baseline)		1.0002										identity=1.0000; len_A=7035; before_A=0.53; before_B=0.48; after_A=1.00; control_A=0.51; after/(A+B)=1.00; unique before_A=0.01 after_A=1.00
+spikein	SRR522868	P31 busco10_duplicated:567650at33208	norm_all (raw, /baseline)		0.8195										identity=0.9395; len_A=2088; before_A=3.37; before_B=1.39; after_A=4.51; control_A=3.35; after/(A+B)=0.95; unique before_A=2.37 after_A=4.14
+spikein_bins	SRR14668031	identity [0.86, 0.92)	recovery	4.0000	0.8949			0.8071	0.9156						median after/(A+B) = 0.96; median control_A/before_A = 1.000
+spikein_bins	SRR14668031	identity [0.92, 0.95)	recovery	4.0000	0.9783			0.9511	1.1164						median after/(A+B) = 0.99; median control_A/before_A = 0.998
+spikein_bins	SRR14668031	identity [0.95, 0.97)	recovery	4.0000	1.0078			0.9019	1.0640						median after/(A+B) = 1.00; median control_A/before_A = 1.002
+spikein_bins	SRR14668031	identity [0.97, 0.985)	recovery	4.0000	0.9955			0.9809	1.0041						median after/(A+B) = 1.00; median control_A/before_A = 1.017
+spikein_bins	SRR14668031	identity [0.985, 0.995)	recovery	3.0000	0.9958			0.9704	0.9990						median after/(A+B) = 1.00; median control_A/before_A = 1.005
+spikein_bins	SRR14668031	identity [0.995, 1.0)	recovery	4.0000	1.0092			1.0028	1.0143						median after/(A+B) = 1.00; median control_A/before_A = 0.935
+spikein_bins	SRR522868	identity [0.86, 0.92)	recovery	4.0000	0.7181			0.6776	0.8095						median after/(A+B) = 0.86; median control_A/before_A = 1.000
+spikein_bins	SRR522868	identity [0.92, 0.95)	recovery	4.0000	0.9079			0.8932	0.9699						median after/(A+B) = 0.96; median control_A/before_A = 1.000
+spikein_bins	SRR522868	identity [0.95, 0.97)	recovery	4.0000	0.9718			0.9433	0.9831						median after/(A+B) = 0.98; median control_A/before_A = 0.987
+spikein_bins	SRR522868	identity [0.97, 0.985)	recovery	4.0000	0.9928			0.9743	0.9963						median after/(A+B) = 1.00; median control_A/before_A = 1.007
+spikein_bins	SRR522868	identity [0.985, 0.995)	recovery	3.0000	0.9845			0.8614	1.0054						median after/(A+B) = 0.99; median control_A/before_A = 0.981
+spikein_bins	SRR522868	identity [0.995, 1.0)	recovery	4.0000	0.9990			0.9982	1.0012						median after/(A+B) = 1.00; median control_A/before_A = 0.987
+spikein_bins	SRR522869	identity [0.86, 0.92)	recovery	4.0000	0.8836			0.8305	0.9162						median after/(A+B) = 0.94; median control_A/before_A = 1.000
+spikein_bins	SRR522869	identity [0.92, 0.95)	recovery	4.0000	0.9598			0.9486	0.9725						median after/(A+B) = 0.98; median control_A/before_A = 1.000
+spikein_bins	SRR522869	identity [0.95, 0.97)	recovery	4.0000	0.9834			0.9719	0.9927						median after/(A+B) = 0.99; median control_A/before_A = 1.000
+spikein_bins	SRR522869	identity [0.97, 0.985)	recovery	4.0000	0.9920			0.9737	0.9976						median after/(A+B) = 1.00; median control_A/before_A = 1.004
+spikein_bins	SRR522869	identity [0.985, 0.995)	recovery	3.0000	0.9970			0.9951	1.0356						median after/(A+B) = 1.00; median control_A/before_A = 1.000
+spikein_bins	SRR522869	identity [0.995, 1.0)	recovery	4.0000	0.9998			0.9994	1.0111						median after/(A+B) = 1.00; median control_A/before_A = 1.021
+spikein_bins	SRR524725	identity [0.86, 0.92)	recovery	4.0000	0.7905			0.7332	0.8407						median after/(A+B) = 0.89; median control_A/before_A = 1.000
+spikein_bins	SRR524725	identity [0.92, 0.95)	recovery	4.0000	0.9590			0.9470	0.9764						median after/(A+B) = 0.99; median control_A/before_A = 1.000
+spikein_bins	SRR524725	identity [0.95, 0.97)	recovery	4.0000	0.9885			0.9612	1.0106						median after/(A+B) = 0.99; median control_A/before_A = 1.001
+spikein_bins	SRR524725	identity [0.97, 0.985)	recovery	4.0000	0.9967			0.9907	1.0799						median after/(A+B) = 1.00; median control_A/before_A = 1.003
+spikein_bins	SRR524725	identity [0.985, 0.995)	recovery	3.0000	0.9992			0.9867	1.0308						median after/(A+B) = 1.00; median control_A/before_A = 1.002
+spikein_bins	SRR524725	identity [0.995, 1.0)	recovery	4.0000	0.9998			0.9995	1.0003						median after/(A+B) = 1.00; median control_A/before_A = 1.008
+spikein_bins	SRR646564	identity [0.86, 0.92)	recovery	4.0000	0.8450			0.8003	0.8887						median after/(A+B) = 0.92; median control_A/before_A = 1.000
+spikein_bins	SRR646564	identity [0.92, 0.95)	recovery	4.0000	0.9673			0.9632	0.9889						median after/(A+B) = 0.99; median control_A/before_A = 0.999
+spikein_bins	SRR646564	identity [0.95, 0.97)	recovery	4.0000	0.9920			0.9726	0.9969						median after/(A+B) = 1.00; median control_A/before_A = 1.002
+spikein_bins	SRR646564	identity [0.97, 0.985)	recovery	4.0000	0.9969			0.9947	1.0049						median after/(A+B) = 1.00; median control_A/before_A = 0.998
+spikein_bins	SRR646564	identity [0.985, 0.995)	recovery	3.0000	0.9965			0.9640	1.0098						median after/(A+B) = 1.00; median control_A/before_A = 1.003
+spikein_bins	SRR646564	identity [0.995, 1.0)	recovery	4.0000	0.9994			0.9991	1.0007						median after/(A+B) = 1.00; median control_A/before_A = 0.985
+spikein_bins	SRR650708	identity [0.86, 0.92)	recovery	4.0000	0.7704			0.7268	0.8098						median after/(A+B) = 0.88; median control_A/before_A = 1.004
+spikein_bins	SRR650708	identity [0.92, 0.95)	recovery	4.0000	0.9382			0.8846	0.9546						median after/(A+B) = 0.97; median control_A/before_A = 1.007
+spikein_bins	SRR650708	identity [0.95, 0.97)	recovery	4.0000	0.9642			0.9568	0.9865						median after/(A+B) = 0.98; median control_A/before_A = 1.010
+spikein_bins	SRR650708	identity [0.97, 0.985)	recovery	4.0000	0.9743			0.9734	0.9800						median after/(A+B) = 0.99; median control_A/before_A = 1.004
+spikein_bins	SRR650708	identity [0.985, 0.995)	recovery	3.0000	0.9890			0.9044	1.0564						median after/(A+B) = 1.00; median control_A/before_A = 1.012
+spikein_bins	SRR650708	identity [0.995, 1.0)	recovery	4.0000	0.9942			0.9914	0.9960						median after/(A+B) = 1.00; median control_A/before_A = 1.017

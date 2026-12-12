@@ -1,0 +1,337 @@
+panel	element	series	x	y	ci95_lo	ci95_hi	n	extra	source
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	<0.5	0.63765			135.0	bp=211715	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	0.5-0.8	0.018022			226.0	bp=12540065	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	0.8-1.2	0.025833			1785.0	bp=69097800	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	1.2-1.5	0.24434			3673.0	bp=15032575	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	1.5-2	2.3768			8421.0	bp=3542985	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	2-3	4.4797			22006.0	bp=4912433	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	3-5	11.022			36215.0	bp=3285656	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_any_AB	>=5	23.074			123635.0	bp=5358199	fig_het_vs_depth_data.tsv
+a	fold_density_ge1.5_vs_single_copy	SRR524725|het_GT_QUAL30_any_AB	ge1.5/0.5-1.5	189.25813803190584				group rows of the source table	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	<0.5	0.35897			76.0	bp=211715	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	0.5-0.8	0.0073365			92.0	bp=12540065	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	0.8-1.2	0.011187			773.0	bp=69097800	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	1.2-1.5	0.13198			1984.0	bp=15032575	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	1.5-2	1.4979			5307.0	bp=3542985	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	2-3	3.1821			15632.0	bp=4912433	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	3-5	7.4375			24437.0	bp=3285656	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	>=5	16.992			91044.0	bp=5358199	fig_het_vs_depth_data.tsv
+a	fold_density_ge1.5_vs_single_copy	SRR524725|het_GT_QUAL30_AB0.2-0.8_both_strands	ge1.5/0.5-1.5	270.7083458472597				derived here: sum(sites)/sum(bp) over bins	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	<0.5	11.395			96.0	bp=8425	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	0.5-0.8	0.059752			170.0	bp=2845083	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	0.8-1.2	0.038407			3472.0	bp=90399108	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	1.2-1.5	0.92934			5382.0	bp=5791204	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	1.5-2	4.5133			11716.0	bp=2595893	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	2-3	5.4625			26220.0	bp=4799971	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	3-5	15.73			41641.0	bp=2647252	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_any_AB	>=5	26.407			130954.0	bp=4959087	fig_het_vs_depth_data.tsv
+a	fold_density_ge1.5_vs_single_copy	SRR646564|het_GT_QUAL30_any_AB	ge1.5/0.5-1.5	154.00739692051053				group rows of the source table	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	<0.5	5.4599			46.0	bp=8425	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	0.5-0.8	0.031634			90.0	bp=2845083	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	0.8-1.2	0.020487			1852.0	bp=90399108	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	1.2-1.5	0.5852			3389.0	bp=5791204	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	1.5-2	3.3118			8597.0	bp=2595893	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	2-3	4.1015			19687.0	bp=4799971	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	3-5	11.189			29619.0	bp=2647252	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	>=5	20.166			100004.0	bp=4959087	fig_het_vs_depth_data.tsv
+a	fold_density_ge1.5_vs_single_copy	SRR646564|het_GT_QUAL30_AB0.2-0.8_both_strands	ge1.5/0.5-1.5	195.53661850157883				derived here: sum(sites)/sum(bp) over bins	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	<0.5	13.879			59.0	bp=4251	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	0.5-0.8	0.023267			92.0	bp=3954096	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	0.8-1.2	0.018958			1485.0	bp=78332270	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	1.2-1.5	0.34629			3763.0	bp=10866564	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	1.5-2	4.0139			8368.0	bp=2084756	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	2-3	4.1181			22656.0	bp=5501542	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	3-5	13.562			38658.0	bp=2850396	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_any_AB	>=5	25.15			137463.0	bp=5465658	fig_het_vs_depth_data.tsv
+a	fold_density_ge1.5_vs_single_copy	SRR650708|het_GT_QUAL30_any_AB	ge1.5/0.5-1.5	227.2307021369385				group rows of the source table	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	<0.5	7.9981			34.0	bp=4251	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	0.5-0.8	0.011634			46.0	bp=3954096	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	0.8-1.2	0.010558			827.0	bp=78332270	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	1.2-1.5	0.22381			2432.0	bp=10866564	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	1.5-2	2.9054			6057.0	bp=2084756	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	2-3	3.1897			17548.0	bp=5501542	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	3-5	9.472			26999.0	bp=2850396	fig_het_vs_depth_data.tsv
+a	het_per_kb_by_window_ratio_bin	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	>=5	18.077			98804.0	bp=5465658	fig_het_vs_depth_data.tsv
+a	fold_density_ge1.5_vs_single_copy	SRR650708|het_GT_QUAL30_AB0.2-0.8_both_strands	ge1.5/0.5-1.5	264.8119294566083				derived here: sum(sites)/sum(bp) over bins	fig_het_vs_depth_data.tsv
+b	per_Mb_95CI	within one library: heterozygous-looking SNVs|Mex Illumina (SRR524725)	SRR524725	2.08901	1.47305	2.82651	178.0	callable_bp=85207800	diversity_genomewide.tsv
+b	per_Mb_95CI	within one library: heterozygous-looking SNVs|Peru PE (SRR646564)	SRR646564	2.88809	2.12674	3.8828500000000004	264.0	callable_bp=91410000	diversity_genomewide.tsv
+b	per_Mb_95CI	within one library: heterozygous-looking SNVs|Peru MP (SRR650708)	SRR650708	3.58653	2.70031	4.6619399999999995	307.0	callable_bp=85598100	diversity_genomewide.tsv
+b	per_Mb_95CI	fixed differences (opposite homozygotes), joint callable|Mex Illumina vs Peru PE	SRR524725|SRR646564	34.461	27.019399999999997	42.7238	2789.0	callable_bp=80932200	diversity_genomewide.tsv
+b	per_Mb_95CI	fixed differences (opposite homozygotes), joint callable|Mex Illumina vs Peru MP	SRR524725|SRR650708	33.397200000000005	26.1611	41.3946	2552.0	callable_bp=76413600	diversity_genomewide.tsv
+b	per_Mb_95CI	fixed differences (opposite homozygotes), joint callable|Peru PE vs Peru MP	SRR646564|SRR650708	0.0	0.0	0.0	0.0	callable_bp=81380000	diversity_genomewide.tsv
+b	per_Mb_95CI	homozygous differences from the WBPS19 reference genotype|Mex Illumina vs WBPS19	SRR524725	20.937	17.6094	24.7227	1784.0	callable_bp=85207800	diversity_genomewide.tsv
+b	per_Mb_95CI	homozygous differences from the WBPS19 reference genotype|Peru PE vs WBPS19	SRR646564	27.1524	20.995199999999997	33.7869	2482.0	callable_bp=91410000	diversity_genomewide.tsv
+b	per_Mb_95CI	homozygous differences from the WBPS19 reference genotype|Peru MP vs WBPS19	SRR650708	25.6665	19.7592	31.855700000000002	2197.0	callable_bp=85598100	diversity_genomewide.tsv
+b	genotype_membership	WBPS19	TsM ref.	1.0				assembly consensus	sample_identity.tsv
+b	genotype_membership	SRR522869	TsM ref.	1.0				REF-only at 91 % of 1,744 Mex-Ill. hom-alt	sample_identity.tsv
+b	genotype_membership	SRR524725	TsM Illumina	1.0				hom. differences from WBPS19 (above)	sample_identity.tsv
+b	genotype_membership	SRR522868	TsM ref.;TsM Illumina	1.0				pool: both alleles at 22–31 % of sites	sample_identity.tsv
+b	genotype_membership	SRR646564	Peru Illumina	1.0				PE vs MP: 0 fixed diff. in 81.4 Mb	sample_identity.tsv
+b	genotype_membership	SRR650708	Peru Illumina	1.0				and identical mitogenomes	sample_identity.tsv
+b	genotype_membership	SRR644531	Peru 454	1.0				REF-only at 45 % of 1,002 Peru-Ill. hom-alt	sample_identity.tsv
+c	protein_region	L050	1-18					SP	family_loci.tsv
+c	protein_region	L050	19-22					linker	family_loci.tsv
+c	protein_region	L050	23-118					FnIII	family_loci.tsv
+c	protein_region	L050	119-130					C-term	family_loci.tsv
+c	locus_CDS_depth_ratio	L050|SRR524725	SRR524725	7.9522	5.3063	11.3745			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L050|SRR646564	SRR646564	4.2034	3.0926	5.6312			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L050|SRR650708	SRR650708	5.7778	4.1278	7.8201			locus_depth_copy_number.tsv
+c	allele_fraction	L050|H69Y|pathogen_TSM_contig_01408:2240C>T	SRR524725	0.2227			238.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L050|H69Y|pathogen_TSM_contig_01408:2240C>T	SRR646564	0.2821			78.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L050|H69Y|pathogen_TSM_contig_01408:2240C>T	SRR650708	0.2439			82.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L050|H69Y	69					pathogen_TSM_contig_01408:2240 C>T;nonsynonymous;FnIII1;class=shared;published=AF017788;slot_x=69.0	named_antigen_site_matrix.tsv
+c	protein_region	L079	1-18					SP	family_loci.tsv
+c	protein_region	L079	19-27					linker	family_loci.tsv
+c	protein_region	L079	28-124					FnIII	family_loci.tsv
+c	protein_region	L079	125-133					C-term	family_loci.tsv
+c	locus_CDS_depth_ratio	L079|SRR524725	SRR524725	5.2252	3.3597	7.1952			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L079|SRR646564	SRR646564	4.062	3.0303	5.1811			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L079|SRR650708	SRR650708	4.6912	3.3187	6.1898			locus_depth_copy_number.tsv
+c	allele_fraction	L079|T37M|pathogen_TSM_contig_02541:4602C>T	SRR524725	0.283			159.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L079|T37M|pathogen_TSM_contig_02541:4602C>T	SRR646564	0.2019			104.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L079|T37M|pathogen_TSM_contig_02541:4602C>T	SRR650708	0.2794			68.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L079|T37M	37					pathogen_TSM_contig_02541:4602 C>T;nonsynonymous;FnIII1;class=shared;published=TSOL16B;slot_x=32.7	named_antigen_site_matrix.tsv
+c	allele_fraction	L079|Y38H|pathogen_TSM_contig_02541:4604T>C	SRR524725	0.2683			164.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L079|Y38H|pathogen_TSM_contig_02541:4604T>C	SRR646564	0.1981			106.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L079|Y38H|pathogen_TSM_contig_02541:4604T>C	SRR650708	0.2836			67.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L079|Y38H	38					pathogen_TSM_contig_02541:4604 T>C;nonsynonymous;FnIII1;class=shared;published=TSOL16B;slot_x=42.3	named_antigen_site_matrix.tsv
+c	protein_region	L012	1-21					SP	family_loci.tsv
+c	protein_region	L012	22-26					linker	family_loci.tsv
+c	protein_region	L012	27-123					FnIII1	family_loci.tsv
+c	protein_region	L012	124-220					FnIII2	family_loci.tsv
+c	protein_region	L012	221-253					C-term	family_loci.tsv
+c	locus_CDS_depth_ratio	L012|SRR524725	SRR524725	1.0517	0.7588	1.4062			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L012|SRR646564	SRR646564	1.038	0.868	1.2306			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L012|SRR650708	SRR650708	1.2155	0.963	1.5646			locus_depth_copy_number.tsv
+c	coding_site	L012	none	0.0			0.0	no variable site	named_antigen_site_matrix.tsv
+c	protein_region	L011	1-16					SP	family_loci.tsv
+c	protein_region	L011	17-26					linker	family_loci.tsv
+c	protein_region	L011	27-122					FnIII1	family_loci.tsv
+c	protein_region	L011	123-183					FnIII2	family_loci.tsv
+c	locus_CDS_depth_ratio	L011|SRR524725	SRR524725	2.8393	1.9218	3.898			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L011|SRR646564	SRR646564	1.9638	1.5858	2.538			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L011|SRR650708	SRR650708	2.3407	1.7858	3.0619			locus_depth_copy_number.tsv
+c	allele_fraction	L011|Y133Y|pathogen_TSM_contig_00794:152A>G	SRR524725	0.3896			77.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|Y133Y|pathogen_TSM_contig_00794:152A>G	SRR646564	0.2759			29.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|Y133Y|pathogen_TSM_contig_00794:152A>G	SRR650708	0.1481			27.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|Y133Y	133					pathogen_TSM_contig_00794:152 A>G;synonymous;FnIII2;class=shared;published=;slot_x=42.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|Y133H|pathogen_TSM_contig_00794:154A>G	SRR524725	0.2812			64.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|Y133H|pathogen_TSM_contig_00794:154A>G	SRR646564	0.12			25.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|Y133H|pathogen_TSM_contig_00794:154A>G	SRR650708	0.125			24.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|Y133H	133					pathogen_TSM_contig_00794:154 A>G;nonsynonymous;FnIII2;class=shared;published=;slot_x=52.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|P136P|pathogen_TSM_contig_00794:143A>G	SRR524725	0.6468			269.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|P136P|pathogen_TSM_contig_00794:143A>G	SRR646564	0.6111			90.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|P136P|pathogen_TSM_contig_00794:143A>G	SRR650708	0.5488			82.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|P136P	136					pathogen_TSM_contig_00794:143 A>G;synonymous;FnIII2;class=shared;published=;slot_x=62.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|D150D|pathogen_TSM_contig_00794:101A>G	SRR524725	0.5655			145.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|D150D|pathogen_TSM_contig_00794:101A>G	SRR646564	0.66			50.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|D150D|pathogen_TSM_contig_00794:101A>G	SRR650708	0.6042			48.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|D150D	150					pathogen_TSM_contig_00794:101 A>G;synonymous;FnIII2;class=shared;published=;slot_x=71.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|E152V|pathogen_TSM_contig_00794:96T>A	SRR524725	0.0426			141.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|E152V|pathogen_TSM_contig_00794:96T>A	SRR646564	0.1111			54.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|E152V|pathogen_TSM_contig_00794:96T>A	SRR650708	0.0256			39.0	class_SRR650708=low_frequency	named_antigen_site_matrix.tsv
+c	coding_site	L011|E152V	152					pathogen_TSM_contig_00794:96 T>A;nonsynonymous;FnIII2;class=libdisc;published=;slot_x=81.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|E153D|pathogen_TSM_contig_00794:92T>G	SRR524725	0.1139			79.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|E153D|pathogen_TSM_contig_00794:92T>G	SRR646564	0.2857			35.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|E153D|pathogen_TSM_contig_00794:92T>G	SRR650708	0.28			25.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|E153D	153					pathogen_TSM_contig_00794:92 T>G;nonsynonymous;FnIII2;class=shared;published=;slot_x=90.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|T154A|pathogen_TSM_contig_00794:91T>C	SRR524725	0.1154			78.0	class_SRR524725=multimap_only	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|T154A|pathogen_TSM_contig_00794:91T>C	SRR646564	0.4571			35.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|T154A|pathogen_TSM_contig_00794:91T>C	SRR650708	0.32			25.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|T154A	154					pathogen_TSM_contig_00794:91 T>C;nonsynonymous;FnIII2;class=shared;published=;slot_x=100.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|ins2bp@aa155|pathogen_TSM_contig_00794:86G>GAA	SRR524725	0.0909			77.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|ins2bp@aa155|pathogen_TSM_contig_00794:86G>GAA	SRR646564	0.2857			35.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|ins2bp@aa155|pathogen_TSM_contig_00794:86G>GAA	SRR650708	0.3182			22.0	class_SRR650708=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	coding_site	L011|ins2bp@aa155	155					pathogen_TSM_contig_00794:86 G>GAA;frameshift;FnIII2;class=libdisc;published=;slot_x=110.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|R155S|pathogen_TSM_contig_00794:88G>T	SRR524725	0.0132			76.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|R155S|pathogen_TSM_contig_00794:88G>T	SRR646564	0.1471			34.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|R155S|pathogen_TSM_contig_00794:88G>T	SRR650708	0.0455			22.0	class_SRR650708=low_frequency	named_antigen_site_matrix.tsv
+c	coding_site	L011|R155S	155					pathogen_TSM_contig_00794:88 G>T;nonsynonymous;FnIII2;class=libdisc;published=;slot_x=119.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156S|pathogen_TSM_contig_00794:84T>C	SRR524725	0.0125			80.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156S|pathogen_TSM_contig_00794:84T>C	SRR646564	0.1471			34.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156S|pathogen_TSM_contig_00794:84T>C	SRR650708	0.0			23.0	class_SRR650708=ref	named_antigen_site_matrix.tsv
+c	coding_site	L011|N156S	156					pathogen_TSM_contig_00794:84 T>C;nonsynonymous;FnIII2;class=libdisc;published=;slot_x=129.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156Y|pathogen_TSM_contig_00794:85T>A	SRR524725	0.0897			78.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156Y|pathogen_TSM_contig_00794:85T>A	SRR646564	0.2941			34.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156Y|pathogen_TSM_contig_00794:85T>A	SRR650708	0.3182			22.0	class_SRR650708=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	coding_site	L011|N156Y	156					pathogen_TSM_contig_00794:85 T>A;nonsynonymous;FnIII2;class=libdisc;published=;slot_x=138.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156D|pathogen_TSM_contig_00794:85T>C	SRR524725	0.0128			78.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156D|pathogen_TSM_contig_00794:85T>C	SRR646564	0.1471			34.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N156D|pathogen_TSM_contig_00794:85T>C	SRR650708	0.0			22.0	class_SRR650708=ref	named_antigen_site_matrix.tsv
+c	coding_site	L011|N156D	156					pathogen_TSM_contig_00794:85 T>C;nonsynonymous;FnIII2;class=libdisc;published=;slot_x=148.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|del2bp@aa157|pathogen_TSM_contig_00794:79TCG>T	SRR524725	0.0909			77.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|del2bp@aa157|pathogen_TSM_contig_00794:79TCG>T	SRR646564	0.2941			34.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|del2bp@aa157|pathogen_TSM_contig_00794:79TCG>T	SRR650708	0.3182			22.0	class_SRR650708=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	coding_site	L011|del2bp@aa157	157					pathogen_TSM_contig_00794:79 TCG>T;frameshift;FnIII2;class=libdisc;published=;slot_x=158.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A157G|pathogen_TSM_contig_00794:81G>C	SRR524725	0.0123			81.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A157G|pathogen_TSM_contig_00794:81G>C	SRR646564	0.1471			34.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A157G|pathogen_TSM_contig_00794:81G>C	SRR650708	0.0			23.0	class_SRR650708=ref	named_antigen_site_matrix.tsv
+c	coding_site	L011|A157G	157					pathogen_TSM_contig_00794:81 G>C;nonsynonymous;FnIII2;class=libdisc;published=;slot_x=167.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A157T|pathogen_TSM_contig_00794:82C>T	SRR524725	0.0128			78.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A157T|pathogen_TSM_contig_00794:82C>T	SRR646564	0.1471			34.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A157T|pathogen_TSM_contig_00794:82C>T	SRR650708	0.0			22.0	class_SRR650708=ref	named_antigen_site_matrix.tsv
+c	coding_site	L011|A157T	157					pathogen_TSM_contig_00794:82 C>T;nonsynonymous;FnIII2;class=libdisc;published=;slot_x=177.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|I159V|pathogen_TSM_contig_00794:76T>C	SRR524725	0.4107			112.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|I159V|pathogen_TSM_contig_00794:76T>C	SRR646564	0.4865			37.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|I159V|pathogen_TSM_contig_00794:76T>C	SRR650708	0.4839			31.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|I159V	159					pathogen_TSM_contig_00794:76 T>C;nonsynonymous;FnIII2;class=shared;published=;slot_x=186.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|L161L|pathogen_TSM_contig_00794:70G>A	SRR524725	0.7652			264.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|L161L|pathogen_TSM_contig_00794:70G>A	SRR646564	0.8218			101.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|L161L|pathogen_TSM_contig_00794:70G>A	SRR650708	0.7746			71.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|L161L	161					pathogen_TSM_contig_00794:70 G>A;synonymous;FnIII2;class=shared;published=;slot_x=196.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A166V|pathogen_TSM_contig_00794:54G>A	SRR524725	0.2086			302.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A166V|pathogen_TSM_contig_00794:54G>A	SRR646564	0.2308			117.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A166V|pathogen_TSM_contig_00794:54G>A	SRR650708	0.1744			86.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|A166V	166					pathogen_TSM_contig_00794:54 G>A;nonsynonymous;FnIII2;class=shared;published=;slot_x=206.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|S167S|pathogen_TSM_contig_00794:50T>A	SRR524725	0.4805			308.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|S167S|pathogen_TSM_contig_00794:50T>A	SRR646564	0.4333			120.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|S167S|pathogen_TSM_contig_00794:50T>A	SRR650708	0.5349			86.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|S167S	167					pathogen_TSM_contig_00794:50 T>A;synonymous;FnIII2;class=shared;published=;slot_x=215.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|S167S|pathogen_TSM_contig_00794:50T>G	SRR524725	0.3149			308.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|S167S|pathogen_TSM_contig_00794:50T>G	SRR646564	0.3833			120.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|S167S|pathogen_TSM_contig_00794:50T>G	SRR650708	0.2558			86.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|S167S	167					pathogen_TSM_contig_00794:50 T>G;synonymous;FnIII2;class=shared;published=;slot_x=225.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N168K|pathogen_TSM_contig_00794:47G>C	SRR524725	0.3123			301.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N168K|pathogen_TSM_contig_00794:47G>C	SRR646564	0.3898			118.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|N168K|pathogen_TSM_contig_00794:47G>C	SRR650708	0.2697			89.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L011|N168K	168					pathogen_TSM_contig_00794:47 G>C;nonsynonymous;FnIII2;class=shared;published=;slot_x=234.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A177A|pathogen_TSM_contig_00794:20C>T	SRR524725	0.2698			63.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A177A|pathogen_TSM_contig_00794:20C>T	SRR646564	0.4286			28.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|A177A|pathogen_TSM_contig_00794:20C>T	SRR650708	0.1111			18.0	class_SRR650708=low_frequency	named_antigen_site_matrix.tsv
+c	coding_site	L011|A177A	177					pathogen_TSM_contig_00794:20 C>T;synonymous;FnIII2;class=shared;published=;slot_x=244.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|V179F|pathogen_TSM_contig_00794:16C>A	SRR524725	0.1042			48.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|V179F|pathogen_TSM_contig_00794:16C>A	SRR646564	0.2381			21.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L011|V179F|pathogen_TSM_contig_00794:16C>A	SRR650708	0.0588			17.0	class_SRR650708=low_frequency	named_antigen_site_matrix.tsv
+c	coding_site	L011|V179F	179					pathogen_TSM_contig_00794:16 C>A;nonsynonymous;FnIII2;class=shared;published=;slot_x=254.0	named_antigen_site_matrix.tsv
+c	protein_region	L014	1-2					linker	family_loci.tsv
+c	protein_region	L014	3-98					FnIII1	family_loci.tsv
+c	protein_region	L014	99-157					FnIII2	family_loci.tsv
+c	protein_region	L014	158-216					C-term	family_loci.tsv
+c	locus_CDS_depth_ratio	L014|SRR524725	SRR524725	2.3893	1.5057	3.2476			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L014|SRR646564	SRR646564	1.5519	1.2209	1.928			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L014|SRR650708	SRR650708	1.6447	1.2223	2.1671			locus_depth_copy_number.tsv
+c	allele_fraction	L014|T184I|pathogen_TSM_contig_00794:36317C>T	SRR524725	0.4274			117.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L014|T184I|pathogen_TSM_contig_00794:36317C>T	SRR646564	0.5306			49.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L014|T184I|pathogen_TSM_contig_00794:36317C>T	SRR650708	0.3333			33.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L014|T184I	184					pathogen_TSM_contig_00794:36317 C>T;nonsynonymous;C_terminal;class=shared;published=;slot_x=184.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L014|P210L|pathogen_TSM_contig_00794:36611C>T	SRR524725	0.2609			115.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L014|P210L|pathogen_TSM_contig_00794:36611C>T	SRR646564	0.4048			42.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L014|P210L|pathogen_TSM_contig_00794:36611C>T	SRR650708	0.1379			29.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L014|P210L	210					pathogen_TSM_contig_00794:36611 C>T;nonsynonymous;C_terminal;class=shared;published=;slot_x=210.0	named_antigen_site_matrix.tsv
+c	protein_region	L047	1-16					SP	family_loci.tsv
+c	protein_region	L047	17-27					linker	family_loci.tsv
+c	protein_region	L047	28-123					FnIII1	family_loci.tsv
+c	protein_region	L047	124-124					linker	family_loci.tsv
+c	protein_region	L047	125-220					FnIII2	family_loci.tsv
+c	protein_region	L047	221-253					C-term	family_loci.tsv
+c	locus_CDS_depth_ratio	L047|SRR524725	SRR524725	2.0757	1.4975	2.7753			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L047|SRR646564	SRR646564	1.188	0.9933	1.4084			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L047|SRR650708	SRR650708	1.1644	0.9225	1.4987			locus_depth_copy_number.tsv
+c	allele_fraction	L047|V68G|pathogen_TSM_contig_01377:3693T>G	SRR524725	0.1071			28.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L047|V68G|pathogen_TSM_contig_01377:3693T>G	SRR646564	0.0			10.0	class_SRR646564=ref	named_antigen_site_matrix.tsv
+c	allele_fraction	L047|V68G|pathogen_TSM_contig_01377:3693T>G	SRR650708	0.1111			9.0	class_SRR650708=low_depth	named_antigen_site_matrix.tsv
+c	coding_site	L047|V68G	68					pathogen_TSM_contig_01377:3693 T>G;nonsynonymous;FnIII1;class=specific;published=;slot_x=68.0	named_antigen_site_matrix.tsv
+c	protein_region	L119	1-21					SP	family_loci.tsv
+c	protein_region	L119	22-26					linker	family_loci.tsv
+c	protein_region	L119	27-123					FnIII	family_loci.tsv
+c	protein_region	L119	124-139					C-term	family_loci.tsv
+c	locus_CDS_depth_ratio	L119|SRR524725	SRR524725	5.8799	4.1221	8.6721			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L119|SRR646564	SRR646564	4.3684	3.4494	5.6524			locus_depth_copy_number.tsv
+c	locus_CDS_depth_ratio	L119|SRR650708	SRR650708	4.8747	3.5326	6.8262			locus_depth_copy_number.tsv
+c	allele_fraction	L119|E20K|pathogen_TSM_contig_04413:1046C>T	SRR524725	0.4634			205.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E20K|pathogen_TSM_contig_04413:1046C>T	SRR646564	0.3981			108.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E20K|pathogen_TSM_contig_04413:1046C>T	SRR650708	0.3956			91.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|E20K	20					pathogen_TSM_contig_04413:1046 C>T;nonsynonymous;signal_peptide;class=shared;published=TSO45-1A;slot_x=4.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R24W|pathogen_TSM_contig_04413:1034G>A	SRR524725	0.2201			209.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R24W|pathogen_TSM_contig_04413:1034G>A	SRR646564	0.1885			122.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R24W|pathogen_TSM_contig_04413:1034G>A	SRR650708	0.165			103.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|R24W	24					pathogen_TSM_contig_04413:1034 G>A;nonsynonymous;linker;class=shared;published=;slot_x=13.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E25K|pathogen_TSM_contig_04413:850C>T	SRR524725	0.596			151.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E25K|pathogen_TSM_contig_04413:850C>T	SRR646564	0.6216			74.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E25K|pathogen_TSM_contig_04413:850C>T	SRR650708	0.6667			69.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|E25K	25					pathogen_TSM_contig_04413:850 C>T;nonsynonymous;linker;class=shared;published=;slot_x=23.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L35F|pathogen_TSM_contig_04413:820G>A	SRR524725	0.253			166.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L35F|pathogen_TSM_contig_04413:820G>A	SRR646564	0.2755			98.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L35F|pathogen_TSM_contig_04413:820G>A	SRR650708	0.2222			81.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|L35F	35					pathogen_TSM_contig_04413:820 G>A;nonsynonymous;FnIII1;class=shared;published=;slot_x=32.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L37H|pathogen_TSM_contig_04413:813A>T	SRR524725	0.2471			170.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L37H|pathogen_TSM_contig_04413:813A>T	SRR646564	0.2745			102.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L37H|pathogen_TSM_contig_04413:813A>T	SRR650708	0.2169			83.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|L37H	37					pathogen_TSM_contig_04413:813 A>T;nonsynonymous;FnIII1;class=shared;published=;slot_x=42.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|G39V|pathogen_TSM_contig_04413:807C>A	SRR524725	0.2373			177.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|G39V|pathogen_TSM_contig_04413:807C>A	SRR646564	0.2685			108.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|G39V|pathogen_TSM_contig_04413:807C>A	SRR650708	0.1899			79.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|G39V	39					pathogen_TSM_contig_04413:807 C>A;nonsynonymous;FnIII1;class=shared;published=;slot_x=52.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|P41A|pathogen_TSM_contig_04413:802G>C	SRR524725	0.375			176.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|P41A|pathogen_TSM_contig_04413:802G>C	SRR646564	0.3761			109.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|P41A|pathogen_TSM_contig_04413:802G>C	SRR650708	0.4474			76.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|P41A	41					pathogen_TSM_contig_04413:802 G>C;nonsynonymous;FnIII1;class=shared;published=;slot_x=61.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K45T|pathogen_TSM_contig_04413:789T>G	SRR524725	0.2147			177.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K45T|pathogen_TSM_contig_04413:789T>G	SRR646564	0.2727			110.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K45T|pathogen_TSM_contig_04413:789T>G	SRR650708	0.1452			62.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|K45T	45					pathogen_TSM_contig_04413:789 T>G;nonsynonymous;FnIII1;class=shared;published=;slot_x=71.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K45E|pathogen_TSM_contig_04413:790T>C	SRR524725	0.625			176.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K45E|pathogen_TSM_contig_04413:790T>C	SRR646564	0.6396			111.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K45E|pathogen_TSM_contig_04413:790T>C	SRR650708	0.6			65.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|K45E	45					pathogen_TSM_contig_04413:790 T>C;nonsynonymous;FnIII1;class=shared;published=;slot_x=80.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|D51Y|pathogen_TSM_contig_04413:772C>A	SRR524725	0.5885			192.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|D51Y|pathogen_TSM_contig_04413:772C>A	SRR646564	0.5			120.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|D51Y|pathogen_TSM_contig_04413:772C>A	SRR650708	0.5493			71.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|D51Y	51					pathogen_TSM_contig_04413:772 C>A;nonsynonymous;FnIII1;class=shared;published=;slot_x=90.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K61N|pathogen_TSM_contig_04413:740T>G	SRR524725	0.2108			204.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K61N|pathogen_TSM_contig_04413:740T>G	SRR646564	0.1754			114.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|K61N|pathogen_TSM_contig_04413:740T>G	SRR650708	0.2283			92.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|K61N	61					pathogen_TSM_contig_04413:740 T>G;nonsynonymous;FnIII1;class=shared;published=;slot_x=100.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|S71S|pathogen_TSM_contig_04413:710A>G	SRR524725	0.1097			237.0	class_SRR524725=sample_specific_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|S71S|pathogen_TSM_contig_04413:710A>G	SRR646564	0.0826			121.0	class_SRR646564=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|S71S|pathogen_TSM_contig_04413:710A>G	SRR650708	0.0636			110.0	class_SRR650708=low_frequency	named_antigen_site_matrix.tsv
+c	coding_site	L119|S71S	71					pathogen_TSM_contig_04413:710 A>G;synonymous;FnIII1;class=specific;published=;slot_x=109.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|T78A|pathogen_TSM_contig_04413:691T>C	SRR524725	0.1696			224.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|T78A|pathogen_TSM_contig_04413:691T>C	SRR646564	0.3495			103.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|T78A|pathogen_TSM_contig_04413:691T>C	SRR650708	0.283			106.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|T78A	78					pathogen_TSM_contig_04413:691 T>C;nonsynonymous;FnIII1;class=shared;published=;slot_x=119.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|ins11bp@aa81|pathogen_TSM_contig_04413:682G>GCTCAATTTCGC	SRR524725	0.0			118.0	class_SRR524725=ref	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|ins11bp@aa81|pathogen_TSM_contig_04413:682G>GCTCAATTTCGC	SRR646564	0.194			67.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|ins11bp@aa81|pathogen_TSM_contig_04413:682G>GCTCAATTTCGC	SRR650708	0.1273			55.0	class_SRR650708=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	coding_site	L119|ins11bp@aa81	81					pathogen_TSM_contig_04413:682 G>GCTCAATTTCGC;frameshift;FnIII1;class=libdisc;published=;slot_x=128.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L83H|pathogen_TSM_contig_04413:675A>T	SRR524725	0.3604			111.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L83H|pathogen_TSM_contig_04413:675A>T	SRR646564	0.1613			62.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|L83H|pathogen_TSM_contig_04413:675A>T	SRR650708	0.2037			54.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|L83H	83					pathogen_TSM_contig_04413:675 A>T;nonsynonymous;FnIII1;class=shared;published=;slot_x=138.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|del11bp@aa85|pathogen_TSM_contig_04413:667CATAGCCAAGAA>C	SRR524725	0.0			95.0	class_SRR524725=ref	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|del11bp@aa85|pathogen_TSM_contig_04413:667CATAGCCAAGAA>C	SRR646564	0.2241			58.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|del11bp@aa85|pathogen_TSM_contig_04413:667CATAGCCAAGAA>C	SRR650708	0.1429			49.0	class_SRR650708=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	coding_site	L119|del11bp@aa85	85					pathogen_TSM_contig_04413:667 CATAGCCAAGAA>C;frameshift;FnIII1;class=libdisc;published=;slot_x=148.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|Y85H|pathogen_TSM_contig_04413:670A>G	SRR524725	0.3667			120.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|Y85H|pathogen_TSM_contig_04413:670A>G	SRR646564	0.1695			59.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|Y85H|pathogen_TSM_contig_04413:670A>G	SRR650708	0.2075			53.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|Y85H	85					pathogen_TSM_contig_04413:670 A>G;nonsynonymous;FnIII1;class=shared;published=;slot_x=157.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R87S|pathogen_TSM_contig_04413:664G>T	SRR524725	0.0248			121.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R87S|pathogen_TSM_contig_04413:664G>T	SRR646564	0.2188			64.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R87S|pathogen_TSM_contig_04413:664G>T	SRR650708	0.1636			55.0	class_SRR650708=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	coding_site	L119|R87S	87					pathogen_TSM_contig_04413:664 G>T;nonsynonymous;FnIII1;class=libdisc;published=;slot_x=167.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|A88V|pathogen_TSM_contig_04413:660G>A	SRR524725	0.0543			129.0	class_SRR524725=low_frequency	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|A88V|pathogen_TSM_contig_04413:660G>A	SRR646564	0.2419			62.0	class_SRR646564=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|A88V|pathogen_TSM_contig_04413:660G>A	SRR650708	0.1633			49.0	class_SRR650708=library_discordant_in_collapsed	named_antigen_site_matrix.tsv
+c	coding_site	L119|A88V	88					pathogen_TSM_contig_04413:660 G>A;nonsynonymous;FnIII1;class=libdisc;published=;slot_x=176.8	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E91K|pathogen_TSM_contig_04413:652C>T	SRR524725	0.2935			184.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E91K|pathogen_TSM_contig_04413:652C>T	SRR646564	0.3373			83.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|E91K|pathogen_TSM_contig_04413:652C>T	SRR650708	0.3175			63.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|E91K	91					pathogen_TSM_contig_04413:652 C>T;nonsynonymous;FnIII1;class=shared;published=TSO45-1A;slot_x=186.4	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|H120Q|pathogen_TSM_contig_04413:563A>T	SRR524725	0.1589			107.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|H120Q|pathogen_TSM_contig_04413:563A>T	SRR646564	0.1765			68.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|H120Q|pathogen_TSM_contig_04413:563A>T	SRR650708	0.1111			36.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|H120Q	120					pathogen_TSM_contig_04413:563 A>T;nonsynonymous;FnIII1;class=shared;published=;slot_x=196.0	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|P122S|pathogen_TSM_contig_04413:559G>A	SRR524725	0.4018			112.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|P122S|pathogen_TSM_contig_04413:559G>A	SRR646564	0.4925			67.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|P122S|pathogen_TSM_contig_04413:559G>A	SRR650708	0.2353			34.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|P122S	122					pathogen_TSM_contig_04413:559 G>A;nonsynonymous;FnIII1;class=shared;published=;slot_x=205.6	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R133Q|pathogen_TSM_contig_04413:525C>T	SRR524725	0.4393			107.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R133Q|pathogen_TSM_contig_04413:525C>T	SRR646564	0.4559			68.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|R133Q|pathogen_TSM_contig_04413:525C>T	SRR650708	0.2381			42.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|R133Q	133					pathogen_TSM_contig_04413:525 C>T;nonsynonymous;C_terminal;class=shared;published=;slot_x=215.2	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|H139D|pathogen_TSM_contig_04413:508G>C	SRR524725	0.4505			111.0	class_SRR524725=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|H139D|pathogen_TSM_contig_04413:508G>C	SRR646564	0.5152			66.0	class_SRR646564=PSV_candidate	named_antigen_site_matrix.tsv
+c	allele_fraction	L119|H139D|pathogen_TSM_contig_04413:508G>C	SRR650708	0.2619			42.0	class_SRR650708=PSV_candidate	named_antigen_site_matrix.tsv
+c	coding_site	L119|H139D	139					pathogen_TSM_contig_04413:508 G>C;nonsynonymous;C_terminal;class=shared;published=;slot_x=224.8	named_antigen_site_matrix.tsv
+c	fixed_mex_vs_peru_coding_sites	7 loci	count	0.0			53.0		named_antigen_site_matrix.tsv

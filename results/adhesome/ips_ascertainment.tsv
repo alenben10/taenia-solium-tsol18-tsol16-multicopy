@@ -1,0 +1,255 @@
+layer	species_tag	family_id	stratum	signature_dbs_available	n_truth	n_in_candidates	recall	recall_ci95_lo	recall_ci95_hi	missed_examples	n_proteins_mapped_to_uniprot	n_proteins	n_sampled_done	n_missed_in_sample	miss_rate	miss_rate_ci95_lo	miss_rate_ci95_hi	n_noncandidates	extrapolated_missed_genes	extrapolated_missed_genes_upper95	permissive_count_current	upper_bound_as_fraction_of_current	signatures
+a_uniprot_interpro_truth	hsap	protocadherin	pfam_ga_hit		65.0	65.0	1.0	0.9448	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	protocadherin	all		65.0	65.0	1.0	0.9448	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cadherin	pfam_ga_hit		112.0	112.0	1.0	0.9676	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cadherin	non_pfam_only		3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cadherin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cadherin	all		115.0	115.0	1.0	0.9684	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	integrin	pfam_ga_hit		26.0	26.0	1.0	0.8677	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	integrin	non_pfam_only		1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	integrin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	integrin	all		27.0	27.0	1.0	0.8723	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	selectin	non_pfam_only		3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	selectin	all		3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	adhesion_gpcr	pfam_ga_hit		33.0	33.0	1.0	0.8942	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	adhesion_gpcr	non_pfam_only		3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	adhesion_gpcr	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	adhesion_gpcr	all		36.0	36.0	1.0	0.9026	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	icam	pfam_ga_hit		5.0	5.0	1.0	0.4782	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	icam	all		5.0	5.0	1.0	0.4782	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	claudin	pfam_ga_hit		45.0	45.0	1.0	0.9213	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	claudin	non_pfam_only		1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	claudin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	claudin	all		46.0	46.0	1.0	0.9229	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	laminin	pfam_ga_hit		19.0	19.0	1.0	0.8235	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	laminin	all		19.0	19.0	1.0	0.8235	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fibronectin_matrix	pfam_ga_hit		3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fibronectin_matrix	non_pfam_only		1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fibronectin_matrix	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fibronectin_matrix	all		4.0	4.0	1.0	0.3976	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	aggrecan_link	pfam_ga_hit		14.0	14.0	1.0	0.7684	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	aggrecan_link	all		14.0	14.0	1.0	0.7684	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	galectin	pfam_ga_hit		16.0	16.0	1.0	0.7941	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	galectin	all		16.0	16.0	1.0	0.7941	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	lectin_ctype	pfam_ga_hit		83.0	83.0	1.0	0.9565	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	lectin_ctype	non_pfam_only		3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	lectin_ctype	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	3.0	3.0	1.0	0.2924	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	lectin_ctype	all		86.0	86.0	1.0	0.958	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	collagen	pfam_ga_hit		79.0	79.0	1.0	0.9544	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	collagen	all		79.0	79.0	1.0	0.9544	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	alpha_catulin	non_pfam_only		1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	alpha_catulin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	alpha_catulin	all		1.0	1.0	1.0	0.025	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	catenin	non_pfam_only		13.0	13.0	1.0	0.7529	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	catenin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	9.0	9.0	1.0	0.6637	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	catenin	all		13.0	13.0	1.0	0.7529	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	vinculin_talin	pfam_ga_hit		7.0	7.0	1.0	0.5904	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	vinculin_talin	all		7.0	7.0	1.0	0.5904	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	tsp1	pfam_ga_hit		52.0	52.0	1.0	0.9315	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	tsp1	non_pfam_only		14.0	13.0	0.9286	0.6613	0.9982	HGNC:53785	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	tsp1	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	14.0	13.0	0.9286	0.6613	0.9982	HGNC:53785	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	tsp1	all		66.0	65.0	0.9848	0.9184	0.9996	HGNC:53785	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cub	pfam_ga_hit		49.0	49.0	1.0	0.9275	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cub	non_pfam_only		2.0	2.0	1.0	0.1581	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cub	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	2.0	2.0	1.0	0.1581	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	cub	all		51.0	51.0	1.0	0.9302	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ldla	pfam_ga_hit		43.0	43.0	1.0	0.9178	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ldla	non_pfam_only		4.0	4.0	1.0	0.3976	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ldla	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	4.0	4.0	1.0	0.3976	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ldla	all		47.0	47.0	1.0	0.9245	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	vwa	pfam_ga_hit		46.0	46.0	1.0	0.9229	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	vwa	non_pfam_only		29.0	26.0	0.8966	0.7265	0.9781	HGNC:18302,HGNC:25144,HGNC:25372	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	vwa	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	27.0	26.0	0.963	0.8103	0.9991	HGNC:18302	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	vwa	all		75.0	72.0	0.96	0.8875	0.9917	HGNC:18302,HGNC:25144,HGNC:25372	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	igsf	pfam_ga_hit		684.0	684.0	1.0	0.9946	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	igsf	non_pfam_only		106.0	45.0	0.4245	0.3291	0.5243	HGNC:10723,HGNC:10903,HGNC:11566,HGNC:12156,HGNC:12157,HGNC:12275,HGNC:12276,HGNC:1634,HGNC:1635,HGNC:1636	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	igsf	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	103.0	43.0	0.4175	0.321	0.5188	HGNC:10723,HGNC:10903,HGNC:11566,HGNC:12156,HGNC:12157,HGNC:12275,HGNC:12276,HGNC:1634,HGNC:1635,HGNC:1636	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	igsf	all		790.0	729.0	0.9228	0.9019	0.9404	HGNC:10723,HGNC:10903,HGNC:11566,HGNC:12156,HGNC:12157,HGNC:12275,HGNC:12276,HGNC:1634,HGNC:1635,HGNC:1636	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fn3	pfam_ga_hit		140.0	140.0	1.0	0.974	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fn3	non_pfam_only		64.0	36.0	0.5625	0.4328	0.6863	HGNC:13700,HGNC:14281,HGNC:14901,HGNC:18584,HGNC:19100,HGNC:20092,HGNC:20397,HGNC:21580,HGNC:22200,HGNC:2435	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fn3	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	59.0	36.0	0.6102	0.4744	0.7345	HGNC:13700,HGNC:14281,HGNC:18584,HGNC:19100,HGNC:20092,HGNC:20397,HGNC:21580,HGNC:22200,HGNC:2435,HGNC:25902	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	fn3	all		204.0	176.0	0.8627	0.8078	0.9068	HGNC:13700,HGNC:14281,HGNC:14901,HGNC:18584,HGNC:19100,HGNC:20092,HGNC:20397,HGNC:21580,HGNC:22200,HGNC:2435	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	egf	pfam_ga_hit		148.0	148.0	1.0	0.9754	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	egf	non_pfam_only		89.0	61.0	0.6854	0.5783	0.7797	HGNC:11866,HGNC:11867,HGNC:12857,HGNC:13384,HGNC:13830,HGNC:15478,HGNC:16800,HGNC:17205,HGNC:17378,HGNC:190	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	egf	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	80.0	56.0	0.7	0.5872	0.7974	HGNC:11866,HGNC:11867,HGNC:12857,HGNC:13384,HGNC:13830,HGNC:15478,HGNC:16800,HGNC:17205,HGNC:17378,HGNC:190	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	egf	all		237.0	209.0	0.8819	0.8338	0.92	HGNC:11866,HGNC:11867,HGNC:12857,HGNC:13384,HGNC:13830,HGNC:15478,HGNC:16800,HGNC:17205,HGNC:17378,HGNC:190	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ANY_FAMILY	pfam_ga_hit		1392.0	1392.0	1.0	0.9974	1.0		20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ANY_FAMILY	non_pfam_only		330.0	209.0	0.6333	0.5788	0.6854	HGNC:10723,HGNC:10903,HGNC:11566,HGNC:11866,HGNC:11867,HGNC:12156,HGNC:12157,HGNC:12275,HGNC:12276,HGNC:12857	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ANY_FAMILY	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	306.0	197.0	0.6438	0.5873	0.6975	HGNC:10723,HGNC:10903,HGNC:11566,HGNC:11866,HGNC:11867,HGNC:12156,HGNC:12157,HGNC:12275,HGNC:12276,HGNC:12857	20647.0	20647.0											
+a_uniprot_interpro_truth	hsap	ANY_FAMILY	all		1665.0	1544.0	0.9273	0.9138	0.9393	HGNC:10723,HGNC:10903,HGNC:11566,HGNC:11866,HGNC:11867,HGNC:12156,HGNC:12157,HGNC:12275,HGNC:12276,HGNC:12857	20647.0	20647.0											
+a_uniprot_interpro_truth	sscr	protocadherin	pfam_ga_hit		28.0	28.0	1.0	0.8766	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	protocadherin	all		28.0	28.0	1.0	0.8766	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cadherin	pfam_ga_hit		83.0	83.0	1.0	0.9565	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cadherin	non_pfam_only		1.0	1.0	1.0	0.025	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cadherin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	1.0	1.0	1.0	0.025	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cadherin	all		84.0	84.0	1.0	0.957	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	integrin	pfam_ga_hit		29.0	29.0	1.0	0.8806	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	integrin	non_pfam_only		1.0	1.0	1.0	0.025	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	integrin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	1.0	1.0	1.0	0.025	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	integrin	all		30.0	30.0	1.0	0.8843	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	selectin	non_pfam_only		4.0	4.0	1.0	0.3976	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	selectin	all		4.0	4.0	1.0	0.3976	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	adhesion_gpcr	pfam_ga_hit		34.0	34.0	1.0	0.8972	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	adhesion_gpcr	non_pfam_only		2.0	2.0	1.0	0.1581	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	adhesion_gpcr	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	2.0	2.0	1.0	0.1581	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	adhesion_gpcr	all		36.0	36.0	1.0	0.9026	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	icam	pfam_ga_hit		6.0	6.0	1.0	0.5407	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	icam	all		6.0	6.0	1.0	0.5407	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	claudin	pfam_ga_hit		45.0	45.0	1.0	0.9213	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	claudin	non_pfam_only		8.0	8.0	1.0	0.6306	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	claudin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	8.0	8.0	1.0	0.6306	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	claudin	all		53.0	53.0	1.0	0.9328	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	laminin	pfam_ga_hit		20.0	20.0	1.0	0.8316	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	laminin	all		20.0	20.0	1.0	0.8316	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	fibronectin_matrix	pfam_ga_hit		6.0	6.0	1.0	0.5407	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	fibronectin_matrix	all		6.0	6.0	1.0	0.5407	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	aggrecan_link	pfam_ga_hit		15.0	15.0	1.0	0.782	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	aggrecan_link	all		15.0	15.0	1.0	0.782	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	galectin	pfam_ga_hit		15.0	15.0	1.0	0.782	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	galectin	all		15.0	15.0	1.0	0.782	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	lectin_ctype	pfam_ga_hit		90.0	90.0	1.0	0.9598	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	lectin_ctype	non_pfam_only		3.0	1.0	0.3333	0.0084	0.9057	ENSSSCG00000023760,ENSSSCG00000051375	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	lectin_ctype	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	3.0	1.0	0.3333	0.0084	0.9057	ENSSSCG00000023760,ENSSSCG00000051375	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	lectin_ctype	all		93.0	91.0	0.9785	0.9245	0.9974	ENSSSCG00000023760,ENSSSCG00000051375	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	collagen	pfam_ga_hit		77.0	77.0	1.0	0.9532	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	collagen	all		77.0	77.0	1.0	0.9532	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	catenin	non_pfam_only		14.0	14.0	1.0	0.7684	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	catenin	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	10.0	10.0	1.0	0.6915	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	catenin	all		14.0	14.0	1.0	0.7684	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	vinculin_talin	pfam_ga_hit		8.0	8.0	1.0	0.6306	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	vinculin_talin	all		8.0	8.0	1.0	0.6306	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	tsp1	pfam_ga_hit		50.0	50.0	1.0	0.9289	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	tsp1	non_pfam_only		16.0	16.0	1.0	0.7941	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	tsp1	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	16.0	16.0	1.0	0.7941	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	tsp1	all		66.0	66.0	1.0	0.9456	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cub	pfam_ga_hit		62.0	62.0	1.0	0.9422	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cub	non_pfam_only		1.0	1.0	1.0	0.025	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cub	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	1.0	1.0	1.0	0.025	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	cub	all		63.0	63.0	1.0	0.9431	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ldla	pfam_ga_hit		46.0	46.0	1.0	0.9229	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ldla	non_pfam_only		4.0	4.0	1.0	0.3976	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ldla	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	4.0	4.0	1.0	0.3976	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ldla	all		50.0	50.0	1.0	0.9289	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	vwa	pfam_ga_hit		48.0	48.0	1.0	0.926	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	vwa	non_pfam_only		27.0	24.0	0.8889	0.7084	0.9765	ENSSSCG00000004328,ENSSSCG00000004936,ENSSSCG00000026185	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	vwa	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	25.0	24.0	0.96	0.7965	0.999	ENSSSCG00000004328	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	vwa	all		75.0	72.0	0.96	0.8875	0.9917	ENSSSCG00000004328,ENSSSCG00000004936,ENSSSCG00000026185	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	igsf	pfam_ga_hit		524.0	524.0	1.0	0.993	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	igsf	non_pfam_only		98.0	39.0	0.398	0.3004	0.5018	CD1A,CD3E,ENSSSCG00000001229,ENSSSCG00000001341,ENSSSCG00000001394,ENSSSCG00000001395,ENSSSCG00000001396,ENSSSCG00000001398,ENSSSCG00000001453,ENSSSCG00000001455	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	igsf	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	96.0	38.0	0.3958	0.2975	0.5008	CD1A,CD3E,ENSSSCG00000001229,ENSSSCG00000001341,ENSSSCG00000001394,ENSSSCG00000001395,ENSSSCG00000001396,ENSSSCG00000001398,ENSSSCG00000001453,ENSSSCG00000001455	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	igsf	all		622.0	563.0	0.9051	0.8794	0.927	CD1A,CD3E,ENSSSCG00000001229,ENSSSCG00000001341,ENSSSCG00000001394,ENSSSCG00000001395,ENSSSCG00000001396,ENSSSCG00000001398,ENSSSCG00000001453,ENSSSCG00000001455	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	fn3	pfam_ga_hit		142.0	142.0	1.0	0.9744	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	fn3	non_pfam_only		60.0	34.0	0.5667	0.4324	0.6941	ENSSSCG00000000612,ENSSSCG00000001091,ENSSSCG00000003801,ENSSSCG00000004156,ENSSSCG00000004157,ENSSSCG00000004158,ENSSSCG00000005502,ENSSSCG00000007816,ENSSSCG00000007973,ENSSSCG00000010089	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	fn3	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	55.0	34.0	0.6182	0.4773	0.7459	ENSSSCG00000000612,ENSSSCG00000001091,ENSSSCG00000003801,ENSSSCG00000004157,ENSSSCG00000005502,ENSSSCG00000007816,ENSSSCG00000007973,ENSSSCG00000010089,ENSSSCG00000011293,ENSSSCG00000012594	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	fn3	all		202.0	176.0	0.8713	0.8171	0.9142	ENSSSCG00000000612,ENSSSCG00000001091,ENSSSCG00000003801,ENSSSCG00000004156,ENSSSCG00000004157,ENSSSCG00000004158,ENSSSCG00000005502,ENSSSCG00000007816,ENSSSCG00000007973,ENSSSCG00000010089	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	egf	pfam_ga_hit		158.0	158.0	1.0	0.9769	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	egf	non_pfam_only		103.0	64.0	0.6214	0.5204	0.7151	ENSSSCG00000002322,ENSSSCG00000003732,ENSSSCG00000004477,ENSSSCG00000005325,ENSSSCG00000005391,ENSSSCG00000006533,ENSSSCG00000006713,ENSSSCG00000007008,ENSSSCG00000007009,ENSSSCG00000007145	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	egf	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	93.0	57.0	0.6129	0.5062	0.7122	ENSSSCG00000002322,ENSSSCG00000003732,ENSSSCG00000004477,ENSSSCG00000005391,ENSSSCG00000006533,ENSSSCG00000006713,ENSSSCG00000007008,ENSSSCG00000007009,ENSSSCG00000007145,ENSSSCG00000008963	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	egf	all		261.0	222.0	0.8506	0.8014	0.8915	ENSSSCG00000002322,ENSSSCG00000003732,ENSSSCG00000004477,ENSSSCG00000005325,ENSSSCG00000005391,ENSSSCG00000006533,ENSSSCG00000006713,ENSSSCG00000007008,ENSSSCG00000007009,ENSSSCG00000007145	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ANY_FAMILY	pfam_ga_hit		1243.0	1243.0	1.0	0.997	1.0		22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ANY_FAMILY	non_pfam_only		336.0	207.0	0.6161	0.5617	0.6683	CD1A,CD3E,ENSSSCG00000000612,ENSSSCG00000001091,ENSSSCG00000001229,ENSSSCG00000001341,ENSSSCG00000001394,ENSSSCG00000001395,ENSSSCG00000001396,ENSSSCG00000001398	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ANY_FAMILY	non_pfam_attainable	SMART+PROSITE+CDD+PANTHER+Gene3D	312.0	194.0	0.6218	0.5654	0.6758	CD1A,CD3E,ENSSSCG00000000612,ENSSSCG00000001091,ENSSSCG00000001229,ENSSSCG00000001341,ENSSSCG00000001394,ENSSSCG00000001395,ENSSSCG00000001396,ENSSSCG00000001398	22800.0	22800.0											
+a_uniprot_interpro_truth	sscr	ANY_FAMILY	all		1517.0	1388.0	0.915	0.8998	0.9285	CD1A,CD3E,ENSSSCG00000000612,ENSSSCG00000001091,ENSSSCG00000001229,ENSSSCG00000001341,ENSSSCG00000001394,ENSSSCG00000001395,ENSSSCG00000001396,ENSSSCG00000001398	22800.0	22800.0											
+a_uniprot_interpro_truth	tsol_gb	protocadherin	pfam_ga_hit		11.0	11.0	1.0	0.7151	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	protocadherin	all		11.0	11.0	1.0	0.7151	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cadherin	pfam_ga_hit		46.0	46.0	1.0	0.9229	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cadherin	non_pfam_only		7.0	7.0	1.0	0.5904	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cadherin	non_pfam_attainable	SMART+PROSITE+Gene3D	7.0	7.0	1.0	0.5904	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cadherin	all		53.0	53.0	1.0	0.9328	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	integrin	pfam_ga_hit		5.0	1.0	0.2	0.0051	0.7164	TSMEX_000254,TSMEX_001626,TSMEX_005328,TSMEX_010234	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	integrin	all		5.0	1.0	0.2	0.0051	0.7164	TSMEX_000254,TSMEX_001626,TSMEX_005328,TSMEX_010234	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	adhesion_gpcr	pfam_ga_hit		3.0	3.0	1.0	0.2924	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	adhesion_gpcr	all		3.0	3.0	1.0	0.2924	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	claudin	pfam_ga_hit		2.0	2.0	1.0	0.1581	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	claudin	all		2.0	2.0	1.0	0.1581	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	laminin	pfam_ga_hit		4.0	4.0	1.0	0.3976	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	laminin	all		4.0	4.0	1.0	0.3976	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	aggrecan_link	non_pfam_only		1.0	0.0	0.0	0.0	0.975	TSMEX_000877	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	aggrecan_link	non_pfam_attainable	SMART+PROSITE+Gene3D	1.0	0.0	0.0	0.0	0.975	TSMEX_000877	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	aggrecan_link	all		1.0	0.0	0.0	0.0	0.975	TSMEX_000877	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	galectin	pfam_ga_hit		1.0	1.0	1.0	0.025	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	galectin	non_pfam_only		1.0	1.0	1.0	0.025	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	galectin	non_pfam_attainable	SMART+PROSITE+Gene3D	1.0	1.0	1.0	0.025	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	galectin	all		2.0	2.0	1.0	0.1581	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	lectin_ctype	pfam_ga_hit		3.0	3.0	1.0	0.2924	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	lectin_ctype	non_pfam_only		1.0	1.0	1.0	0.025	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	lectin_ctype	non_pfam_attainable	SMART+PROSITE+Gene3D	1.0	1.0	1.0	0.025	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	lectin_ctype	all		4.0	4.0	1.0	0.3976	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	collagen	pfam_ga_hit		11.0	11.0	1.0	0.7151	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	collagen	all		11.0	11.0	1.0	0.7151	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	catenin	non_pfam_only		5.0	5.0	1.0	0.4782	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	catenin	all		5.0	5.0	1.0	0.4782	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	vinculin_talin	pfam_ga_hit		5.0	5.0	1.0	0.4782	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	vinculin_talin	all		5.0	5.0	1.0	0.4782	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	tsp1	pfam_ga_hit		6.0	6.0	1.0	0.5407	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	tsp1	non_pfam_only		10.0	7.0	0.7	0.3475	0.9333	TSMEX_000924,TSMEX_003279,TSMEX_006619	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	tsp1	non_pfam_attainable	SMART+PROSITE+Gene3D	10.0	7.0	0.7	0.3475	0.9333	TSMEX_000924,TSMEX_003279,TSMEX_006619	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	tsp1	all		16.0	13.0	0.8125	0.5435	0.9595	TSMEX_000924,TSMEX_003279,TSMEX_006619	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cub	pfam_ga_hit		5.0	5.0	1.0	0.4782	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cub	non_pfam_only		1.0	1.0	1.0	0.025	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cub	non_pfam_attainable	SMART+PROSITE+Gene3D	1.0	1.0	1.0	0.025	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	cub	all		6.0	6.0	1.0	0.5407	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ldla	pfam_ga_hit		10.0	10.0	1.0	0.6915	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ldla	non_pfam_only		8.0	7.0	0.875	0.4735	0.9968	TSMEX_004452	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ldla	non_pfam_attainable	SMART+PROSITE+Gene3D	6.0	6.0	1.0	0.5407	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ldla	all		18.0	17.0	0.9444	0.7271	0.9986	TSMEX_004452	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	vwa	pfam_ga_hit		2.0	2.0	1.0	0.1581	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	vwa	non_pfam_only		5.0	3.0	0.6	0.1466	0.9473	TSMEX_005129,TSMEX_008243	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	vwa	non_pfam_attainable	SMART+PROSITE+Gene3D	4.0	2.0	0.5	0.0676	0.9324	TSMEX_005129,TSMEX_008243	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	vwa	all		7.0	5.0	0.7143	0.2904	0.9633	TSMEX_005129,TSMEX_008243	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	igsf	pfam_ga_hit		63.0	63.0	1.0	0.9431	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	igsf	non_pfam_only		32.0	21.0	0.6562	0.4681	0.8143	TSMEX_000107,TSMEX_001331,TSMEX_005004,TSMEX_005207,TSMEX_006219,TSMEX_006439,TSMEX_007468,TSMEX_007702,TSMEX_008276,TSMEX_009972	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	igsf	non_pfam_attainable	SMART+PROSITE+Gene3D	32.0	21.0	0.6562	0.4681	0.8143	TSMEX_000107,TSMEX_001331,TSMEX_005004,TSMEX_005207,TSMEX_006219,TSMEX_006439,TSMEX_007468,TSMEX_007702,TSMEX_008276,TSMEX_009972	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	igsf	all		95.0	84.0	0.8842	0.8023	0.9408	TSMEX_000107,TSMEX_001331,TSMEX_005004,TSMEX_005207,TSMEX_006219,TSMEX_006439,TSMEX_007468,TSMEX_007702,TSMEX_008276,TSMEX_009972	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	fn3	pfam_ga_hit		64.0	64.0	1.0	0.944	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	fn3	non_pfam_only		31.0	28.0	0.9032	0.7425	0.9796	TSMEX_001451,TSMEX_004977,TSMEX_006436	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	fn3	non_pfam_attainable	SMART+PROSITE+Gene3D	19.0	18.0	0.9474	0.7397	0.9987	TSMEX_004977	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	fn3	all		95.0	92.0	0.9684	0.9105	0.9934	TSMEX_001451,TSMEX_004977,TSMEX_006436	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	egf	pfam_ga_hit		33.0	33.0	1.0	0.8942	1.0		11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	egf	non_pfam_only		28.0	17.0	0.6071	0.4058	0.785	TSMEX_002131,TSMEX_002132,TSMEX_003461,TSMEX_003462,TSMEX_004029,TSMEX_004354,TSMEX_005077,TSMEX_005804,TSMEX_006767,TSMEX_006770	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	egf	non_pfam_attainable	SMART+PROSITE+Gene3D	18.0	15.0	0.8333	0.5858	0.9642	TSMEX_005077,TSMEX_005804,TSMEX_008344	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	egf	all		61.0	50.0	0.8197	0.7002	0.9064	TSMEX_002131,TSMEX_002132,TSMEX_003461,TSMEX_003462,TSMEX_004029,TSMEX_004354,TSMEX_005077,TSMEX_005804,TSMEX_006767,TSMEX_006770	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ANY_FAMILY	pfam_ga_hit		243.0	239.0	0.9835	0.9584	0.9955	TSMEX_000254,TSMEX_001626,TSMEX_005328,TSMEX_010234	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ANY_FAMILY	non_pfam_only		124.0	92.0	0.7419	0.6557	0.8163	TSMEX_000107,TSMEX_000877,TSMEX_000924,TSMEX_001331,TSMEX_001451,TSMEX_002131,TSMEX_002132,TSMEX_003279,TSMEX_003461,TSMEX_003462	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ANY_FAMILY	non_pfam_attainable	SMART+PROSITE+Gene3D	94.0	73.0	0.7766	0.679	0.8561	TSMEX_000107,TSMEX_000877,TSMEX_000924,TSMEX_001331,TSMEX_003279,TSMEX_004977,TSMEX_005004,TSMEX_005077,TSMEX_005129,TSMEX_005207	11854.0	11854.0											
+a_uniprot_interpro_truth	tsol_gb	ANY_FAMILY	all		359.0	323.0	0.8997	0.8639	0.9288	TSMEX_000107,TSMEX_000254,TSMEX_000877,TSMEX_000924,TSMEX_001331,TSMEX_001451,TSMEX_001626,TSMEX_002131,TSMEX_002132,TSMEX_003279	11854.0	11854.0											
+b_random_noncandidate_interproscan	smed	protocadherin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	20.0	6.159	
+b_random_noncandidate_interproscan	smed	cadherin	non_candidates							h1SMcG0001978			500.0	1.0	0.002	5e-05	0.01109	16757.0	33.5	185.9	90.0	2.065	ProSiteProfiles:PS50268
+b_random_noncandidate_interproscan	smed	integrin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	5.0	24.635	
+b_random_noncandidate_interproscan	smed	adhesion_gpcr	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	5.0	24.635	
+b_random_noncandidate_interproscan	smed	claudin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	14.0	8.798	
+b_random_noncandidate_interproscan	smed	laminin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	11.0	11.198	
+b_random_noncandidate_interproscan	smed	galectin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	2.0	61.587	
+b_random_noncandidate_interproscan	smed	lectin_ctype	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	49.0	2.514	
+b_random_noncandidate_interproscan	smed	collagen	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	21.0	5.865	
+b_random_noncandidate_interproscan	smed	alpha_catulin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	1.0	123.174	
+b_random_noncandidate_interproscan	smed	catenin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	5.0	24.635	
+b_random_noncandidate_interproscan	smed	vinculin_talin	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	5.0	24.635	
+b_random_noncandidate_interproscan	smed	tsp1	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	33.0	3.733	
+b_random_noncandidate_interproscan	smed	cub	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	13.0	9.475	
+b_random_noncandidate_interproscan	smed	ldla	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	34.0	3.623	
+b_random_noncandidate_interproscan	smed	vwa	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	30.0	4.106	
+b_random_noncandidate_interproscan	smed	igsf	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	142.0	0.867	
+b_random_noncandidate_interproscan	smed	fn3	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	64.0	1.925	
+b_random_noncandidate_interproscan	smed	egf	non_candidates										500.0	0.0	0.0	0.0	0.00735	16757.0	0.0	123.2	77.0	1.6	
+b_random_noncandidate_interproscan	smed	ANY_FAMILY	non_candidates							h1SMcG0001978			500.0	1.0	0.002	5e-05	0.01109	16757.0	33.5	185.9	502.0	0.37	ProSiteProfiles:PS50268
+b_random_noncandidate_interproscan	tsag	taeniid_onco_antigen	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	59.0	1.589	
+b_random_noncandidate_interproscan	tsag	protocadherin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	10.0	9.374	
+b_random_noncandidate_interproscan	tsag	cadherin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	40.0	2.344	
+b_random_noncandidate_interproscan	tsag	integrin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	5.0	18.748	
+b_random_noncandidate_interproscan	tsag	adhesion_gpcr	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	10.0	9.374	
+b_random_noncandidate_interproscan	tsag	claudin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	4.0	23.436	
+b_random_noncandidate_interproscan	tsag	laminin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	5.0	18.748	
+b_random_noncandidate_interproscan	tsag	galectin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	2.0	46.871	
+b_random_noncandidate_interproscan	tsag	lectin_ctype	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	5.0	18.748	
+b_random_noncandidate_interproscan	tsag	collagen	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	11.0	8.522	
+b_random_noncandidate_interproscan	tsag	catenin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	4.0	23.436	
+b_random_noncandidate_interproscan	tsag	vinculin_talin	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	4.0	23.436	
+b_random_noncandidate_interproscan	tsag	tsp1	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	13.0	7.211	
+b_random_noncandidate_interproscan	tsag	cub	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	6.0	15.624	
+b_random_noncandidate_interproscan	tsag	ldla	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	13.0	7.211	
+b_random_noncandidate_interproscan	tsag	vwa	non_candidates							TSAs00005g01437			500.0	1.0	0.002	5e-05	0.01109	12753.0	25.5	141.5	8.0	17.683	ProSiteProfiles:PS50234;SMART:SM00327
+b_random_noncandidate_interproscan	tsag	igsf	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	68.0	1.379	
+b_random_noncandidate_interproscan	tsag	fn3	non_candidates										500.0	0.0	0.0	0.0	0.00735	12753.0	0.0	93.7	174.0	0.539	
+b_random_noncandidate_interproscan	tsag	egf	non_candidates							TSAs01436g12795			500.0	1.0	0.002	5e-05	0.01109	12753.0	25.5	141.5	45.0	3.144	SMART:SM00181
+b_random_noncandidate_interproscan	tsag	ANY_FAMILY	non_candidates							TSAs00005g01437,TSAs01436g12795			500.0	2.0	0.004	0.00048	0.01437	12753.0	51.0	183.3	391.0	0.469	ProSiteProfiles:PS50234;SMART:SM00181;SMART:SM00327

@@ -1,0 +1,108 @@
+{
+  "canonical_counts_md5": "f207fd1b40d58a62c72d595b1c0f1af1",
+  "config_md5": "36470da06351e8036278ceb7b3efa4f6",
+  "inputs": {
+    "ctel": {
+      "domain_table": "results/domains/ctel.pfam.clansubset.tsv",
+      "md5": "6433a7e91d9b2307f5770408ced09185",
+      "proteome": "data/outgroups/ctel.longest_isoform.faa"
+    },
+    "egra": {
+      "domain_table": "results/domains/egra.pfam.tsv",
+      "md5": "090b2fd445991cbd900f9e9d15de1864",
+      "proteome": "data/proteomes/egra.longest_isoform.faa"
+    },
+    "emul": {
+      "domain_table": "results/domains/emul.pfam.tsv",
+      "md5": "590609473abfd4014f79f1c7ad1451cf",
+      "proteome": "data/proteomes/emul.longest_isoform.faa"
+    },
+    "fhep": {
+      "domain_table": "results/domains/fhep.pfam.clansubset.tsv",
+      "md5": "caa66fe9c9c08f5cde44078efa8c4491",
+      "proteome": "data/outgroups/fhep.longest_isoform.faa"
+    },
+    "gsal": {
+      "domain_table": "results/domains/gsal.pfam.clansubset.tsv",
+      "md5": "ee15312faa8d7513e04c575c08bb1a16",
+      "proteome": "data/outgroups/gsal.longest_isoform.faa"
+    },
+    "hmic": {
+      "domain_table": "results/domains/hmic.pfam.tsv",
+      "md5": "f1d609f3ad01331d99810f57c7be8b84",
+      "proteome": "data/proteomes/hmic.longest_isoform.faa"
+    },
+    "hsap": {
+      "domain_table": "results/domains/hsap.pfam.tsv",
+      "md5": "e03577fccef927fe3ff1924a6050a5f3",
+      "proteome": "data/proteomes/hsap.longest_isoform.faa"
+    },
+    "htae": {
+      "domain_table": "results/domains/htae.pfam.tsv",
+      "md5": "2eaa84d13f3a3bde1570430a234175e1",
+      "proteome": "data/proteomes/htae.longest_isoform.faa"
+    },
+    "lgig": {
+      "domain_table": "results/domains/lgig.pfam.clansubset.tsv",
+      "md5": "7cb60896df13b045ad5f82254e20e0f7",
+      "proteome": "data/outgroups/lgig.longest_isoform.faa"
+    },
+    "mcor": {
+      "domain_table": "results/domains/mcor.pfam.tsv",
+      "md5": "1feab0a60918ee969ce9bc4c40b5de2a",
+      "proteome": "data/proteomes/mcor.longest_isoform.faa"
+    },
+    "mgig": {
+      "domain_table": "results/domains/mgig.pfam.clansubset.tsv",
+      "md5": "6f51d8f018e2194c16821ac0d59b1a44",
+      "proteome": "data/outgroups/mgig.longest_isoform.faa"
+    },
+    "mlig": {
+      "domain_table": "results/domains/mlig.pfam.tsv",
+      "md5": "ec777811ce88ad00716e85f994aa9443",
+      "proteome": "data/proteomes/mlig.longest_isoform.faa"
+    },
+    "sman": {
+      "domain_table": "results/domains/sman.pfam.tsv",
+      "md5": "2b2fd5cef26cc8c17f8eda4967c0e8d1",
+      "proteome": "data/proteomes/sman.longest_isoform.faa"
+    },
+    "smed": {
+      "domain_table": "results/domains/smed.pfam.tsv",
+      "md5": "4acf818c43c3b2bd55e5dd506e59c0ac",
+      "proteome": "data/proteomes/smed.longest_isoform.faa"
+    },
+    "sscr": {
+      "domain_table": "results/domains/sscr.pfam.tsv",
+      "md5": "a4607e0ba537d8018d0019f7cf2be3e5",
+      "proteome": "data/proteomes/sscr.longest_isoform.faa"
+    },
+    "tasi": {
+      "domain_table": "results/domains/tasi.pfam.tsv",
+      "md5": "91425fc1e18faf013d133c1a3b4b0477",
+      "proteome": "data/proteomes/tasi.longest_isoform.faa"
+    },
+    "tmul": {
+      "domain_table": "results/domains/tmul.pfam.tsv",
+      "md5": "8d696b9e004b8bf33347f0a13d50c468",
+      "proteome": "data/proteomes/tmul.longest_isoform.faa"
+    },
+    "tsag": {
+      "domain_table": "results/domains/tsag.pfam.tsv",
+      "md5": "4a67ad4f5aea6a2eacee765973bd45bf",
+      "proteome": "data/proteomes/tsag.longest_isoform.faa"
+    },
+    "tsol_gb": {
+      "domain_table": "results/domains/tsol_gb.pfam.tsv",
+      "md5": "36218c8094e0d71eb99517e794aaaa44",
+      "proteome": "data/proteomes/tsol_gb.longest_isoform.faa"
+    },
+    "tsol_wbps": {
+      "domain_table": "results/domains/tsol_wbps.pfam.tsv",
+      "md5": "539f20b1af9485c7fdedfa7054343de0",
+      "proteome": "data/proteomes/tsol_wbps.longest_isoform.faa"
+    }
+  },
+  "panel_md5": "e4787c91ed29e34b98beddea77f675aa",
+  "script": "workflow/08_adhesome/outgroups/20_pfam_only_counts.py"
+}

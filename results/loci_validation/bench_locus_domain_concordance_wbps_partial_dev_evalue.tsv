@@ -1,0 +1,28 @@
+scope	locus_set	annotation_status	region	n_scanned	n_with_any_pfam	confirmed	not_confirmed	no_pfam_signature	frac_confirmed_of_pfam_defined
+all	all_scanned	any	all	3379	2818	186	3062	131	0.0573
+all	all_scanned	any	pilot	189	160	15	169	5	0.0815
+all	all_scanned	any	rest	3190	2658	171	2893	126	0.0558
+all	all_scanned	annotated	all	2937	2664	171	2643	123	0.0608
+all	all_scanned	annotated	pilot	167	151	12	151	4	0.0736
+all	all_scanned	annotated	rest	2770	2513	159	2492	119	0.06
+all	all_scanned	novel	all	318	65	7	305	6	0.0224
+all	all_scanned	novel	pilot	15	2	0	14	1	0.0
+all	all_scanned	novel	rest	303	63	7	291	5	0.0235
+all	clean	any	all	3149	2775	177	2843	129	0.0586
+all	clean	any	pilot	178	159	14	159	5	0.0809
+all	clean	any	rest	2971	2616	163	2684	124	0.0573
+all	clean	annotated	all	2898	2644	162	2613	123	0.0584
+all	clean	annotated	pilot	166	150	11	151	4	0.0679
+all	clean	annotated	rest	2732	2494	151	2462	119	0.0578
+all	clean	novel	all	151	51	7	140	4	0.0476
+all	clean	novel	pilot	5	2	0	4	1	0.0
+all	clean	novel	rest	146	49	7	136	3	0.049
+all	hc_v1	any	all	896	793	157	698	41	0.1836
+all	hc_v1	any	pilot	52	44	14	38	0	0.2692
+all	hc_v1	any	rest	844	749	143	660	41	0.1781
+all	hc_v1	annotated	all	861	767	150	671	40	0.1827
+all	hc_v1	annotated	pilot	48	40	11	37	0	0.2292
+all	hc_v1	annotated	rest	813	727	139	634	40	0.1798
+all	hc_v1	novel	all	0	0	0	0	0	
+all	hc_v1	novel	pilot	0	0	0	0	0	
+all	hc_v1	novel	rest	0	0	0	0	0	

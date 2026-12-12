@@ -1,0 +1,19 @@
+metric	value
+dataset	tsol_wbps_self
+n_target_sequences	318
+n_orfs_searched	2488792
+n_orfs_with_hit	13446
+n_alignments	27461
+pass1_max_seqs	4000
+pass1_n_orfs_prefilter_full	0
+pass1_max_hits_per_orf	50
+saturation_rule	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)
+pass1_n_orfs_saturated	0
+pass2_n_orfs_researched	0
+pass2_max_seqs	318
+pass2_uncapped	yes
+pass2_alignments_gained	0
+max_hits_per_orf_final	50
+n_orfs_full_prefilter_with_hits_not_researched	0
+max_hits_among_not_researched	0
+deepest_accepted_rank_among_not_researched	0

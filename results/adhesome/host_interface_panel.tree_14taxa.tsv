@@ -1,0 +1,919 @@
+family_id	definition	node	node_type	parent	tips_below	observed_count	dollo_state	dollo_event	wagner_count	wagner_mpr_min	wagner_mpr_max	wagner_branch_change
+tetraspanin	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	35	35	59	
+tetraspanin	signature	N1	internal	root	hsap,sscr		1		35	35	35	0.0
+tetraspanin	signature	sscr	tip	N1	sscr	35.0	1		35	35	35	0.0
+tetraspanin	signature	hsap	tip	N1	hsap	33.0	1		33	33	33	-2.0
+tetraspanin	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		52	52	59	17.0
+tetraspanin	signature	mlig	tip	N2	mlig	76.0	1		76	76	76	24.0
+tetraspanin	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		52	52	59	0.0
+tetraspanin	signature	smed	tip	N3	smed	59.0	1		59	59	59	7.0
+tetraspanin	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		52	52	52	0.0
+tetraspanin	signature	sman	tip	N4	sman	52.0	1		52	52	52	0.0
+tetraspanin	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		47	38	47	-5.0
+tetraspanin	signature	mcor	tip	N5	mcor	38.0	1		38	38	38	-9.0
+tetraspanin	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		47	38	47	0.0
+tetraspanin	signature	hmic	tip	N6	hmic	47.0	1		47	47	47	0.0
+tetraspanin	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		41	35	41	-6.0
+tetraspanin	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		38	31	38	-3.0
+tetraspanin	signature	htae	tip	N9	htae	24.0	1		24	24	24	-14.0
+tetraspanin	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		38	31	38	0.0
+tetraspanin	signature	tsol_wbps	tip	N10	tsol_wbps	38.0	1		38	38	38	0.0
+tetraspanin	signature	N11	internal	N10	tasi,tmul,tsag		1		31	31	31	-7.0
+tetraspanin	signature	tmul	tip	N11	tmul	29.0	1		29	29	29	-2.0
+tetraspanin	signature	N12	internal	N11	tasi,tsag		1		31	31	31	0.0
+tetraspanin	signature	tsag	tip	N12	tsag	31.0	1		31	31	31	0.0
+tetraspanin	signature	tasi	tip	N12	tasi	31.0	1		31	31	31	0.0
+tetraspanin	signature	N8	internal	N7	egra,emul		1		41	35	41	0.0
+tetraspanin	signature	emul	tip	N8	emul	41.0	1		41	41	41	0.0
+tetraspanin	signature	egra	tip	N8	egra	35.0	1		35	35	35	-6.0
+tetraspanin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	31	31	58	
+tetraspanin	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		31	31	31	0.0
+tetraspanin	signature_secreted_or_membrane	sscr	tip	N1	sscr	31.0	1		31	31	31	0.0
+tetraspanin	signature_secreted_or_membrane	hsap	tip	N1	hsap	28.0	1		28	28	28	-3.0
+tetraspanin	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		49	49	58	18.0
+tetraspanin	signature_secreted_or_membrane	mlig	tip	N2	mlig	69.0	1		69	69	69	20.0
+tetraspanin	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		49	49	58	0.0
+tetraspanin	signature_secreted_or_membrane	smed	tip	N3	smed	58.0	1		58	58	58	9.0
+tetraspanin	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		49	49	49	0.0
+tetraspanin	signature_secreted_or_membrane	sman	tip	N4	sman	49.0	1		49	49	49	0.0
+tetraspanin	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		45	37	45	-4.0
+tetraspanin	signature_secreted_or_membrane	mcor	tip	N5	mcor	37.0	1		37	37	37	-8.0
+tetraspanin	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		45	37	45	0.0
+tetraspanin	signature_secreted_or_membrane	hmic	tip	N6	hmic	45.0	1		45	45	45	0.0
+tetraspanin	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		40	33	40	-5.0
+tetraspanin	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		36	30	36	-4.0
+tetraspanin	signature_secreted_or_membrane	htae	tip	N9	htae	21.0	1		21	21	21	-15.0
+tetraspanin	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		36	30	36	0.0
+tetraspanin	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	36.0	1		36	36	36	0.0
+tetraspanin	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		30	30	30	-6.0
+tetraspanin	signature_secreted_or_membrane	tmul	tip	N11	tmul	28.0	1		28	28	28	-2.0
+tetraspanin	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		30	30	30	0.0
+tetraspanin	signature_secreted_or_membrane	tsag	tip	N12	tsag	30.0	1		30	30	30	0.0
+tetraspanin	signature_secreted_or_membrane	tasi	tip	N12	tasi	30.0	1		30	30	30	0.0
+tetraspanin	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		40	33	40	0.0
+tetraspanin	signature_secreted_or_membrane	emul	tip	N8	emul	40.0	1		40	40	40	0.0
+tetraspanin	signature_secreted_or_membrane	egra	tip	N8	egra	33.0	1		33	33	33	-7.0
+gp50	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+gp50	signature	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+gp50	signature	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+gp50	signature	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+gp50	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+gp50	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+gp50	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+gp50	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+gp50	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1	gain	9	9	24	9.0
+gp50	signature	hmic	tip	N6	hmic	41.0	1		41	41	41	32.0
+gp50	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		9	9	24	0.0
+gp50	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		9	9	24	0.0
+gp50	signature	htae	tip	N9	htae	9.0	1		9	9	9	0.0
+gp50	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		25	25	25	16.0
+gp50	signature	tsol_wbps	tip	N10	tsol_wbps	25.0	1		25	25	25	0.0
+gp50	signature	N11	internal	N10	tasi,tmul,tsag		1		56	56	56	31.0
+gp50	signature	tmul	tip	N11	tmul	56.0	1		56	56	56	0.0
+gp50	signature	N12	internal	N11	tasi,tsag		1		75	75	75	19.0
+gp50	signature	tsag	tip	N12	tsag	83.0	1		83	83	83	8.0
+gp50	signature	tasi	tip	N12	tasi	75.0	1		75	75	75	0.0
+gp50	signature	N8	internal	N7	egra,emul		1		9	9	24	0.0
+gp50	signature	emul	tip	N8	emul	24.0	1		24	24	24	15.0
+gp50	signature	egra	tip	N8	egra	7.0	1		7	7	7	-2.0
+gp50	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+gp50	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1	gain	6	6	9	6.0
+gp50	signature_secreted_or_membrane	hmic	tip	N6	hmic	21.0	1		21	21	21	15.0
+gp50	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	9	0.0
+gp50	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		6	6	9	0.0
+gp50	signature_secreted_or_membrane	htae	tip	N9	htae	1.0	1		1	1	1	-5.0
+gp50	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		9	9	9	3.0
+gp50	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	9.0	1		9	9	9	0.0
+gp50	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		9	9	9	0.0
+gp50	signature_secreted_or_membrane	tmul	tip	N11	tmul	9.0	1		9	9	9	0.0
+gp50	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		40	40	40	31.0
+gp50	signature_secreted_or_membrane	tsag	tip	N12	tsag	48.0	1		48	48	48	8.0
+gp50	signature_secreted_or_membrane	tasi	tip	N12	tasi	40.0	1		40	40	40	0.0
+gp50	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		6	6	9	0.0
+gp50	signature_secreted_or_membrane	emul	tip	N8	emul	20.0	1		20	20	20	14.0
+gp50	signature_secreted_or_membrane	egra	tip	N8	egra	6.0	1		6	6	6	0.0
+taeniidae_antigen_8kDa	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+taeniidae_antigen_8kDa	signature	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	1	1	1	1.0
+taeniidae_antigen_8kDa	signature	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+taeniidae_antigen_8kDa	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	7	6.0
+taeniidae_antigen_8kDa	signature	hmic	tip	N6	hmic	7.0	1		7	7	7	0.0
+taeniidae_antigen_8kDa	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	9	0.0
+taeniidae_antigen_8kDa	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		7	7	9	0.0
+taeniidae_antigen_8kDa	signature	htae	tip	N9	htae	4.0	1		4	4	4	-3.0
+taeniidae_antigen_8kDa	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		11	11	11	4.0
+taeniidae_antigen_8kDa	signature	tsol_wbps	tip	N10	tsol_wbps	11.0	1		11	11	11	0.0
+taeniidae_antigen_8kDa	signature	N11	internal	N10	tasi,tmul,tsag		1		14	14	28	3.0
+taeniidae_antigen_8kDa	signature	tmul	tip	N11	tmul	37.0	1		37	37	37	23.0
+taeniidae_antigen_8kDa	signature	N12	internal	N11	tasi,tsag		1		14	14	28	0.0
+taeniidae_antigen_8kDa	signature	tsag	tip	N12	tsag	28.0	1		28	28	28	14.0
+taeniidae_antigen_8kDa	signature	tasi	tip	N12	tasi	14.0	1		14	14	14	0.0
+taeniidae_antigen_8kDa	signature	N8	internal	N7	egra,emul		1		9	9	9	2.0
+taeniidae_antigen_8kDa	signature	emul	tip	N8	emul	10.0	1		10	10	10	1.0
+taeniidae_antigen_8kDa	signature	egra	tip	N8	egra	9.0	1		9	9	9	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	1	1	1	1.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	5.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	hmic	tip	N6	hmic	6.0	1		6	6	6	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	htae	tip	N9	htae	3.0	1		3	3	3	-3.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		8	8	8	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	8.0	1		8	8	8	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		10	10	22	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tmul	tip	N11	tmul	31.0	1		31	31	31	21.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		10	10	22	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tsag	tip	N12	tsag	22.0	1		22	22	22	12.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tasi	tip	N12	tasi	10.0	1		10	10	10	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		8	8	8	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	emul	tip	N8	emul	10.0	1		10	10	10	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	egra	tip	N8	egra	8.0	1		8	8	8	0.0
+kunitz	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	7	7	17	
+kunitz	signature	N1	internal	root	hsap,sscr		1		17	17	17	10.0
+kunitz	signature	sscr	tip	N1	sscr	26.0	1		26	26	26	9.0
+kunitz	signature	hsap	tip	N1	hsap	17.0	1		17	17	17	0.0
+kunitz	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		7	7	17	0.0
+kunitz	signature	mlig	tip	N2	mlig	7.0	1		7	7	7	0.0
+kunitz	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		7	7	17	0.0
+kunitz	signature	smed	tip	N3	smed	5.0	1		5	5	5	-2.0
+kunitz	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		18	18	18	11.0
+kunitz	signature	sman	tip	N4	sman	18.0	1		18	18	18	0.0
+kunitz	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		21	21	21	3.0
+kunitz	signature	mcor	tip	N5	mcor	27.0	1		27	27	27	6.0
+kunitz	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		21	21	21	0.0
+kunitz	signature	hmic	tip	N6	hmic	21.0	1		21	21	21	0.0
+kunitz	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		21	21	21	0.0
+kunitz	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		21	21	21	0.0
+kunitz	signature	htae	tip	N9	htae	20.0	1		20	20	20	-1.0
+kunitz	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		22	22	22	1.0
+kunitz	signature	tsol_wbps	tip	N10	tsol_wbps	26.0	1		26	26	26	4.0
+kunitz	signature	N11	internal	N10	tasi,tmul,tsag		1		22	22	22	0.0
+kunitz	signature	tmul	tip	N11	tmul	22.0	1		22	22	22	0.0
+kunitz	signature	N12	internal	N11	tasi,tsag		1		22	22	22	0.0
+kunitz	signature	tsag	tip	N12	tsag	22.0	1		22	22	22	0.0
+kunitz	signature	tasi	tip	N12	tasi	20.0	1		20	20	20	-2.0
+kunitz	signature	N8	internal	N7	egra,emul		1		21	21	21	0.0
+kunitz	signature	emul	tip	N8	emul	22.0	1		22	22	22	1.0
+kunitz	signature	egra	tip	N8	egra	15.0	1		15	15	15	-6.0
+kunitz	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	5	5	16	
+kunitz	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		16	16	16	11.0
+kunitz	signature_secreted_or_membrane	sscr	tip	N1	sscr	20.0	1		20	20	20	4.0
+kunitz	signature_secreted_or_membrane	hsap	tip	N1	hsap	16.0	1		16	16	16	0.0
+kunitz	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	14	0.0
+kunitz	signature_secreted_or_membrane	mlig	tip	N2	mlig	4.0	1		4	4	4	-1.0
+kunitz	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	14	0.0
+kunitz	signature_secreted_or_membrane	smed	tip	N3	smed	5.0	1		5	5	5	0.0
+kunitz	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		14	14	14	9.0
+kunitz	signature_secreted_or_membrane	sman	tip	N4	sman	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	mcor	tip	N5	mcor	16.0	1		16	16	16	2.0
+kunitz	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	hmic	tip	N6	hmic	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	htae	tip	N9	htae	5.0	1		5	5	5	-9.0
+kunitz	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	tmul	tip	N11	tmul	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	tsag	tip	N12	tsag	12.0	1		12	12	12	-2.0
+kunitz	signature_secreted_or_membrane	tasi	tip	N12	tasi	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	emul	tip	N8	emul	20.0	1		20	20	20	6.0
+kunitz	signature_secreted_or_membrane	egra	tip	N8	egra	11.0	1		11	11	11	-3.0
+papain_c1	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	13	13	13	
+papain_c1	signature	N1	internal	root	hsap,sscr		1		13	13	13	0.0
+papain_c1	signature	sscr	tip	N1	sscr	13.0	1		13	13	13	0.0
+papain_c1	signature	hsap	tip	N1	hsap	13.0	1		13	13	13	0.0
+papain_c1	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+papain_c1	signature	mlig	tip	N2	mlig	13.0	1		13	13	13	0.0
+papain_c1	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	13	14	0.0
+papain_c1	signature	smed	tip	N3	smed	20.0	1		20	20	20	7.0
+papain_c1	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		13	13	14	0.0
+papain_c1	signature	sman	tip	N4	sman	14.0	1		14	14	14	1.0
+papain_c1	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		10	8	10	-3.0
+papain_c1	signature	mcor	tip	N5	mcor	8.0	1		8	8	8	-2.0
+papain_c1	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		10	8	10	0.0
+papain_c1	signature	hmic	tip	N6	hmic	7.0	1		7	7	7	-3.0
+papain_c1	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		10	8	10	0.0
+papain_c1	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		10	8	10	0.0
+papain_c1	signature	htae	tip	N9	htae	6.0	1		6	6	6	-4.0
+papain_c1	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+papain_c1	signature	tsol_wbps	tip	N10	tsol_wbps	10.0	1		10	10	10	0.0
+papain_c1	signature	N11	internal	N10	tasi,tmul,tsag		1		12	12	12	2.0
+papain_c1	signature	tmul	tip	N11	tmul	13.0	1		13	13	13	1.0
+papain_c1	signature	N12	internal	N11	tasi,tsag		1		12	12	12	0.0
+papain_c1	signature	tsag	tip	N12	tsag	12.0	1		12	12	12	0.0
+papain_c1	signature	tasi	tip	N12	tasi	12.0	1		12	12	12	0.0
+papain_c1	signature	N8	internal	N7	egra,emul		1		10	10	10	0.0
+papain_c1	signature	emul	tip	N8	emul	10.0	1		10	10	10	0.0
+papain_c1	signature	egra	tip	N8	egra	16.0	1		16	16	16	6.0
+papain_c1	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	11	11	13	
+papain_c1	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		13	13	13	2.0
+papain_c1	signature_secreted_or_membrane	sscr	tip	N1	sscr	13.0	1		13	13	13	0.0
+papain_c1	signature_secreted_or_membrane	hsap	tip	N1	hsap	13.0	1		13	13	13	0.0
+papain_c1	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	13	0.0
+papain_c1	signature_secreted_or_membrane	mlig	tip	N2	mlig	9.0	1		9	9	9	-2.0
+papain_c1	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	13	0.0
+papain_c1	signature_secreted_or_membrane	smed	tip	N3	smed	18.0	1		18	18	18	7.0
+papain_c1	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		11	11	11	0.0
+papain_c1	signature_secreted_or_membrane	sman	tip	N4	sman	11.0	1		11	11	11	0.0
+papain_c1	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-6.0
+papain_c1	signature_secreted_or_membrane	mcor	tip	N5	mcor	5.0	1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+papain_c1	signature_secreted_or_membrane	htae	tip	N9	htae	4.0	1		4	4	4	-1.0
+papain_c1	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+papain_c1	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	3.0	1		3	3	3	-2.0
+papain_c1	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		7	7	7	2.0
+papain_c1	signature_secreted_or_membrane	tmul	tip	N11	tmul	9.0	1		9	9	9	2.0
+papain_c1	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		7	7	7	0.0
+papain_c1	signature_secreted_or_membrane	tsag	tip	N12	tsag	7.0	1		7	7	7	0.0
+papain_c1	signature_secreted_or_membrane	tasi	tip	N12	tasi	7.0	1		7	7	7	0.0
+papain_c1	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		8	8	8	3.0
+papain_c1	signature_secreted_or_membrane	emul	tip	N8	emul	9.0	1		9	9	9	1.0
+papain_c1	signature_secreted_or_membrane	egra	tip	N8	egra	8.0	1		8	8	8	0.0
+trypsin_s1	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	27	27	119	
+trypsin_s1	signature	N1	internal	root	hsap,sscr		1		119	119	119	92.0
+trypsin_s1	signature	sscr	tip	N1	sscr	136.0	1		136	136	136	17.0
+trypsin_s1	signature	hsap	tip	N1	hsap	119.0	1		119	119	119	0.0
+trypsin_s1	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		27	27	27	0.0
+trypsin_s1	signature	mlig	tip	N2	mlig	21.0	1		21	21	21	-6.0
+trypsin_s1	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		27	27	27	0.0
+trypsin_s1	signature	smed	tip	N3	smed	27.0	1		27	27	27	0.0
+trypsin_s1	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		27	27	27	0.0
+trypsin_s1	signature	sman	tip	N4	sman	33.0	1		33	33	33	6.0
+trypsin_s1	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		10	6	10	-17.0
+trypsin_s1	signature	mcor	tip	N5	mcor	6.0	1		6	6	6	-4.0
+trypsin_s1	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		10	6	10	0.0
+trypsin_s1	signature	hmic	tip	N6	hmic	10.0	1		10	10	10	0.0
+trypsin_s1	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-4.0
+trypsin_s1	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-1.0
+trypsin_s1	signature	htae	tip	N9	htae	5.0	1		5	5	5	0.0
+trypsin_s1	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+trypsin_s1	signature	N11	internal	N10	tasi,tmul,tsag		1		5	5	5	0.0
+trypsin_s1	signature	tmul	tip	N11	tmul	5.0	1		5	5	5	0.0
+trypsin_s1	signature	N12	internal	N11	tasi,tsag		1		5	5	5	0.0
+trypsin_s1	signature	tsag	tip	N12	tsag	5.0	1		5	5	5	0.0
+trypsin_s1	signature	tasi	tip	N12	tasi	6.0	1		6	6	6	1.0
+trypsin_s1	signature	N8	internal	N7	egra,emul		1		6	6	6	0.0
+trypsin_s1	signature	emul	tip	N8	emul	6.0	1		6	6	6	0.0
+trypsin_s1	signature	egra	tip	N8	egra	6.0	1		6	6	6	0.0
+trypsin_s1	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	12	12	93	
+trypsin_s1	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		93	93	93	81.0
+trypsin_s1	signature_secreted_or_membrane	sscr	tip	N1	sscr	94.0	1		94	94	94	1.0
+trypsin_s1	signature_secreted_or_membrane	hsap	tip	N1	hsap	93.0	1		93	93	93	0.0
+trypsin_s1	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	16	0.0
+trypsin_s1	signature_secreted_or_membrane	mlig	tip	N2	mlig	12.0	1		12	12	12	0.0
+trypsin_s1	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	16	0.0
+trypsin_s1	signature_secreted_or_membrane	smed	tip	N3	smed	16.0	1		16	16	16	4.0
+trypsin_s1	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-7.0
+trypsin_s1	signature_secreted_or_membrane	sman	tip	N4	sman	4.0	1		4	4	4	-1.0
+trypsin_s1	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	mcor	tip	N5	mcor	5.0	1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	hmic	tip	N6	hmic	7.0	1		7	7	7	2.0
+trypsin_s1	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	-2.0
+trypsin_s1	signature_secreted_or_membrane	htae	tip	N9	htae	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tmul	tip	N11	tmul	4.0	1		4	4	4	1.0
+trypsin_s1	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tsag	tip	N12	tsag	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tasi	tip	N12	tasi	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	emul	tip	N8	emul	5.0	1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	egra	tip	N8	egra	5.0	1		5	5	5	0.0
+fasciclin	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	4	
+fasciclin	signature	N1	internal	root	hsap,sscr		1		4	4	4	0.0
+fasciclin	signature	sscr	tip	N1	sscr	6.0	1		6	6	6	2.0
+fasciclin	signature	hsap	tip	N1	hsap	4.0	1		4	4	4	0.0
+fasciclin	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+fasciclin	signature	mlig	tip	N2	mlig	4.0	1		4	4	4	0.0
+fasciclin	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	-1.0
+fasciclin	signature	smed	tip	N3	smed	3.0	1		3	3	3	0.0
+fasciclin	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	sman	tip	N4	sman	3.0	1		3	3	3	0.0
+fasciclin	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	mcor	tip	N5	mcor	3.0	1		3	3	3	0.0
+fasciclin	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	hmic	tip	N6	hmic	3.0	1		3	3	3	0.0
+fasciclin	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		3	2	3	0.0
+fasciclin	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		3	2	3	0.0
+fasciclin	signature	htae	tip	N9	htae	2.0	1		2	2	2	-1.0
+fasciclin	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	tsol_wbps	tip	N10	tsol_wbps	3.0	1		3	3	3	0.0
+fasciclin	signature	N11	internal	N10	tasi,tmul,tsag		1		3	3	3	0.0
+fasciclin	signature	tmul	tip	N11	tmul	3.0	1		3	3	3	0.0
+fasciclin	signature	N12	internal	N11	tasi,tsag		1		3	3	3	0.0
+fasciclin	signature	tsag	tip	N12	tsag	3.0	1		3	3	3	0.0
+fasciclin	signature	tasi	tip	N12	tasi	3.0	1		3	3	3	0.0
+fasciclin	signature	N8	internal	N7	egra,emul		1		2	2	2	-1.0
+fasciclin	signature	emul	tip	N8	emul	2.0	1		2	2	2	0.0
+fasciclin	signature	egra	tip	N8	egra	2.0	1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	4	
+fasciclin	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		4	4	4	1.0
+fasciclin	signature_secreted_or_membrane	sscr	tip	N1	sscr	5.0	1		5	5	5	1.0
+fasciclin	signature_secreted_or_membrane	hsap	tip	N1	hsap	4.0	1		4	4	4	0.0
+fasciclin	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	mlig	tip	N2	mlig	3.0	1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	smed	tip	N3	smed	3.0	1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-1.0
+fasciclin	signature_secreted_or_membrane	sman	tip	N4	sman	2.0	1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	mcor	tip	N5	mcor	2.0	1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+fasciclin	signature_secreted_or_membrane	hmic	tip	N6	hmic	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	htae	tip	N9	htae	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tmul	tip	N11	tmul	2.0	1		2	2	2	1.0
+fasciclin	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tsag	tip	N12	tsag	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	emul	tip	N8	emul	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+glypican	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	6	
+glypican	signature	N1	internal	root	hsap,sscr		1		6	6	6	2.0
+glypican	signature	sscr	tip	N1	sscr	6.0	1		6	6	6	0.0
+glypican	signature	hsap	tip	N1	hsap	6.0	1		6	6	6	0.0
+glypican	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+glypican	signature	mlig	tip	N2	mlig	4.0	1		4	4	4	0.0
+glypican	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+glypican	signature	smed	tip	N3	smed	3.0	1		3	3	3	-1.0
+glypican	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+glypican	signature	sman	tip	N4	sman	4.0	1		4	4	4	0.0
+glypican	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+glypican	signature	mcor	tip	N5	mcor	4.0	1		4	4	4	0.0
+glypican	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	-1.0
+glypican	signature	hmic	tip	N6	hmic	3.0	1		3	3	3	0.0
+glypican	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature	htae	tip	N9	htae	3.0	1		3	3	3	0.0
+glypican	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature	tsol_wbps	tip	N10	tsol_wbps	3.0	1		3	3	3	0.0
+glypican	signature	N11	internal	N10	tasi,tmul,tsag		1		3	3	3	0.0
+glypican	signature	tmul	tip	N11	tmul	3.0	1		3	3	3	0.0
+glypican	signature	N12	internal	N11	tasi,tsag		1		3	3	3	0.0
+glypican	signature	tsag	tip	N12	tsag	3.0	1		3	3	3	0.0
+glypican	signature	tasi	tip	N12	tasi	3.0	1		3	3	3	0.0
+glypican	signature	N8	internal	N7	egra,emul		1		3	3	3	0.0
+glypican	signature	emul	tip	N8	emul	4.0	1		4	4	4	1.0
+glypican	signature	egra	tip	N8	egra	3.0	1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	6	
+glypican	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		6	6	6	3.0
+glypican	signature_secreted_or_membrane	sscr	tip	N1	sscr	6.0	1		6	6	6	0.0
+glypican	signature_secreted_or_membrane	hsap	tip	N1	hsap	6.0	1		6	6	6	0.0
+glypican	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	mlig	tip	N2	mlig	3.0	1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	smed	tip	N3	smed	3.0	1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-1.0
+glypican	signature_secreted_or_membrane	sman	tip	N4	sman	2.0	1		2	2	2	0.0
+glypican	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+glypican	signature_secreted_or_membrane	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	hmic	tip	N6	hmic	1.0	1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	htae	tip	N9	htae	0.0	0	loss	0	0	0	-1.0
+glypican	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	1.0	1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	tmul	tip	N11	tmul	0.0	0	loss	0	0	0	-1.0
+glypican	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		2	2	2	1.0
+glypican	signature_secreted_or_membrane	tsag	tip	N12	tsag	2.0	1		2	2	2	0.0
+glypican	signature_secreted_or_membrane	tasi	tip	N12	tasi	2.0	1		2	2	2	0.0
+glypican	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	emul	tip	N8	emul	3.0	1		3	3	3	2.0
+glypican	signature_secreted_or_membrane	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+syndecan	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	5	
+syndecan	signature	N1	internal	root	hsap,sscr		1		4	4	5	0.0
+syndecan	signature	sscr	tip	N1	sscr	7.0	1		7	7	7	3.0
+syndecan	signature	hsap	tip	N1	hsap	4.0	1		4	4	4	0.0
+syndecan	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+syndecan	signature	mlig	tip	N2	mlig	5.0	1		5	5	5	1.0
+syndecan	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-2.0
+syndecan	signature	smed	tip	N3	smed	2.0	1		2	2	2	0.0
+syndecan	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+syndecan	signature	sman	tip	N4	sman	1.0	1		1	1	1	0.0
+syndecan	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+syndecan	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	hmic	tip	N6	hmic	1.0	1		1	1	1	0.0
+syndecan	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	htae	tip	N9	htae	1.0	1		1	1	1	0.0
+syndecan	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	tsol_wbps	tip	N10	tsol_wbps	2.0	1		2	2	2	1.0
+syndecan	signature	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+syndecan	signature	tmul	tip	N11	tmul	1.0	1		1	1	1	0.0
+syndecan	signature	N12	internal	N11	tasi,tsag		1		1	1	1	0.0
+syndecan	signature	tsag	tip	N12	tsag	1.0	1		1	1	1	0.0
+syndecan	signature	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+syndecan	signature	N8	internal	N7	egra,emul		1		1	1	1	0.0
+syndecan	signature	emul	tip	N8	emul	1.0	1		1	1	1	0.0
+syndecan	signature	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	5	
+syndecan	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		4	4	5	0.0
+syndecan	signature_secreted_or_membrane	sscr	tip	N1	sscr	7.0	1		7	7	7	3.0
+syndecan	signature_secreted_or_membrane	hsap	tip	N1	hsap	4.0	1		4	4	4	0.0
+syndecan	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+syndecan	signature_secreted_or_membrane	mlig	tip	N2	mlig	5.0	1		5	5	5	1.0
+syndecan	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-2.0
+syndecan	signature_secreted_or_membrane	smed	tip	N3	smed	2.0	1		2	2	2	0.0
+syndecan	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+syndecan	signature_secreted_or_membrane	sman	tip	N4	sman	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	hmic	tip	N6	hmic	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	htae	tip	N9	htae	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	2.0	1		2	2	2	1.0
+syndecan	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tmul	tip	N11	tmul	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tsag	tip	N12	tsag	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	emul	tip	N8	emul	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+cd36	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	6	
+cd36	signature	N1	internal	root	hsap,sscr		1		4	4	6	0.0
+cd36	signature	sscr	tip	N1	sscr	6.0	1		6	6	6	2.0
+cd36	signature	hsap	tip	N1	hsap	3.0	1		3	3	3	-1.0
+cd36	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	6	0.0
+cd36	signature	mlig	tip	N2	mlig	6.0	1		6	6	6	2.0
+cd36	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+cd36	signature	smed	tip	N3	smed	2.0	1		2	2	2	-2.0
+cd36	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+cd36	signature	sman	tip	N4	sman	4.0	1		4	4	4	0.0
+cd36	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	1.0
+cd36	signature	mcor	tip	N5	mcor	9.0	1		9	9	9	4.0
+cd36	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+cd36	signature	hmic	tip	N6	hmic	5.0	1		5	5	5	0.0
+cd36	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+cd36	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+cd36	signature	htae	tip	N9	htae	4.0	1		4	4	4	-1.0
+cd36	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+cd36	signature	tsol_wbps	tip	N10	tsol_wbps	5.0	1		5	5	5	0.0
+cd36	signature	N11	internal	N10	tasi,tmul,tsag		1		4	4	4	-1.0
+cd36	signature	tmul	tip	N11	tmul	4.0	1		4	4	4	0.0
+cd36	signature	N12	internal	N11	tasi,tsag		1		4	4	4	0.0
+cd36	signature	tsag	tip	N12	tsag	4.0	1		4	4	4	0.0
+cd36	signature	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+cd36	signature	N8	internal	N7	egra,emul		1		6	6	6	1.0
+cd36	signature	emul	tip	N8	emul	6.0	1		6	6	6	0.0
+cd36	signature	egra	tip	N8	egra	6.0	1		6	6	6	0.0
+cd36	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	5	
+cd36	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		3	3	5	0.0
+cd36	signature_secreted_or_membrane	sscr	tip	N1	sscr	5.0	1		5	5	5	2.0
+cd36	signature_secreted_or_membrane	hsap	tip	N1	hsap	2.0	1		2	2	2	-1.0
+cd36	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	5	0.0
+cd36	signature_secreted_or_membrane	mlig	tip	N2	mlig	5.0	1		5	5	5	2.0
+cd36	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	smed	tip	N3	smed	2.0	1		2	2	2	-1.0
+cd36	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	sman	tip	N4	sman	4.0	1		4	4	4	1.0
+cd36	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	mcor	tip	N5	mcor	3.0	1		3	3	3	0.0
+cd36	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	hmic	tip	N6	hmic	3.0	1		3	3	3	0.0
+cd36	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	1.0
+cd36	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	htae	tip	N9	htae	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tmul	tip	N11	tmul	3.0	1		3	3	3	-1.0
+cd36	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tsag	tip	N12	tsag	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tasi	tip	N12	tasi	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		6	6	6	2.0
+cd36	signature_secreted_or_membrane	emul	tip	N8	emul	6.0	1		6	6	6	0.0
+cd36	signature_secreted_or_membrane	egra	tip	N8	egra	6.0	1		6	6	6	0.0
+innexin	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	50	
+innexin	signature	N1	internal	root	hsap,sscr		1		3	3	3	0.0
+innexin	signature	sscr	tip	N1	sscr	2.0	1		2	2	2	-1.0
+innexin	signature	hsap	tip	N1	hsap	3.0	1		3	3	3	0.0
+innexin	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		16	16	50	13.0
+innexin	signature	mlig	tip	N2	mlig	50.0	1		50	50	50	34.0
+innexin	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		16	16	50	0.0
+innexin	signature	smed	tip	N3	smed	67.0	1		67	67	67	51.0
+innexin	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		16	16	20	0.0
+innexin	signature	sman	tip	N4	sman	15.0	1		15	15	15	-1.0
+innexin	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		16	16	20	0.0
+innexin	signature	mcor	tip	N5	mcor	16.0	1		16	16	16	0.0
+innexin	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		20	20	20	4.0
+innexin	signature	hmic	tip	N6	hmic	21.0	1		21	21	21	1.0
+innexin	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		20	20	20	0.0
+innexin	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		20	20	20	0.0
+innexin	signature	htae	tip	N9	htae	20.0	1		20	20	20	0.0
+innexin	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		20	20	20	0.0
+innexin	signature	tsol_wbps	tip	N10	tsol_wbps	22.0	1		22	22	22	2.0
+innexin	signature	N11	internal	N10	tasi,tmul,tsag		1		19	19	19	-1.0
+innexin	signature	tmul	tip	N11	tmul	17.0	1		17	17	17	-2.0
+innexin	signature	N12	internal	N11	tasi,tsag		1		19	19	19	0.0
+innexin	signature	tsag	tip	N12	tsag	19.0	1		19	19	19	0.0
+innexin	signature	tasi	tip	N12	tasi	19.0	1		19	19	19	0.0
+innexin	signature	N8	internal	N7	egra,emul		1		20	20	20	0.0
+innexin	signature	emul	tip	N8	emul	20.0	1		20	20	20	0.0
+innexin	signature	egra	tip	N8	egra	18.0	1		18	18	18	-2.0
+innexin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	2	2	30	
+innexin	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		2	2	2	0.0
+innexin	signature_secreted_or_membrane	sscr	tip	N1	sscr	2.0	1		2	2	2	0.0
+innexin	signature_secreted_or_membrane	hsap	tip	N1	hsap	2.0	1		2	2	2	0.0
+innexin	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		6	6	30	4.0
+innexin	signature_secreted_or_membrane	mlig	tip	N2	mlig	30.0	1		30	30	30	24.0
+innexin	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		6	6	30	0.0
+innexin	signature_secreted_or_membrane	smed	tip	N3	smed	41.0	1		41	41	41	35.0
+innexin	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+innexin	signature_secreted_or_membrane	sman	tip	N4	sman	6.0	1		6	6	6	0.0
+innexin	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+innexin	signature_secreted_or_membrane	mcor	tip	N5	mcor	6.0	1		6	6	6	0.0
+innexin	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	8	1.0
+innexin	signature_secreted_or_membrane	hmic	tip	N6	hmic	11.0	1		11	11	11	4.0
+innexin	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	8	0.0
+innexin	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		7	7	8	0.0
+innexin	signature_secreted_or_membrane	htae	tip	N9	htae	6.0	1		6	6	6	-1.0
+innexin	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		8	8	8	1.0
+innexin	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	8.0	1		8	8	8	0.0
+innexin	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		8	8	8	0.0
+innexin	signature_secreted_or_membrane	tmul	tip	N11	tmul	8.0	1		8	8	8	0.0
+innexin	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		9	9	9	1.0
+innexin	signature_secreted_or_membrane	tsag	tip	N12	tsag	9.0	1		9	9	9	0.0
+innexin	signature_secreted_or_membrane	tasi	tip	N12	tasi	10.0	1		10	10	10	1.0
+innexin	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		7	7	8	0.0
+innexin	signature_secreted_or_membrane	emul	tip	N8	emul	8.0	1		8	8	8	1.0
+innexin	signature_secreted_or_membrane	egra	tip	N8	egra	7.0	1		7	7	7	0.0
+neurexin_iv_caspr	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	2	2	5	
+neurexin_iv_caspr	signature	N1	internal	root	hsap,sscr		1		5	5	5	3.0
+neurexin_iv_caspr	signature	sscr	tip	N1	sscr	5.0	1		5	5	5	0.0
+neurexin_iv_caspr	signature	hsap	tip	N1	hsap	7.0	1		7	7	7	2.0
+neurexin_iv_caspr	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+neurexin_iv_caspr	signature	mlig	tip	N2	mlig	2.0	1		2	2	2	0.0
+neurexin_iv_caspr	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+neurexin_iv_caspr	signature	smed	tip	N3	smed	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	sman	tip	N4	sman	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	hmic	tip	N6	hmic	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	htae	tip	N9	htae	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	tsol_wbps	tip	N10	tsol_wbps	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	N11	internal	N10	tasi,tmul,tsag		1		1	1	1	0.0
+neurexin_iv_caspr	signature	tmul	tip	N11	tmul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature	N12	internal	N11	tasi,tsag		1		1	1	1	0.0
+neurexin_iv_caspr	signature	tsag	tip	N12	tsag	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	N8	internal	N7	egra,emul		1		1	1	1	0.0
+neurexin_iv_caspr	signature	emul	tip	N8	emul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	2	2	4	
+neurexin_iv_caspr	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		1		4	4	4	2.0
+neurexin_iv_caspr	signature_secreted_or_membrane	sscr	tip	N1	sscr	4.0	1		4	4	4	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	hsap	tip	N1	hsap	7.0	1		7	7	7	3.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	mlig	tip	N2	mlig	2.0	1		2	2	2	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	smed	tip	N3	smed	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	sman	tip	N4	sman	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	mcor	tip	N5	mcor	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	hmic	tip	N6	hmic	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	htae	tip	N9	htae	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		1	0	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tmul	tip	N11	tmul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		1	0	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tsag	tip	N12	tsag	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tasi	tip	N12	tasi	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	emul	tip	N8	emul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	egra	tip	N8	egra	1.0	1		1	1	1	0.0
+enolase	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	4	
+enolase	signature	N1	internal	root	hsap,sscr		1		4	4	4	1.0
+enolase	signature	sscr	tip	N1	sscr	5.0	1		5	5	5	1.0
+enolase	signature	hsap	tip	N1	hsap	4.0	1		4	4	4	0.0
+enolase	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+enolase	signature	mlig	tip	N2	mlig	3.0	1		3	3	3	0.0
+enolase	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+enolase	signature	smed	tip	N3	smed	4.0	1		4	4	4	1.0
+enolase	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	2	3	0.0
+enolase	signature	sman	tip	N4	sman	2.0	1		2	2	2	-1.0
+enolase	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	2	3	0.0
+enolase	signature	mcor	tip	N5	mcor	2.0	1		2	2	2	-1.0
+enolase	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+enolase	signature	hmic	tip	N6	hmic	3.0	1		3	3	3	0.0
+enolase	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+enolase	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+enolase	signature	htae	tip	N9	htae	4.0	1		4	4	4	1.0
+enolase	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+enolase	signature	tsol_wbps	tip	N10	tsol_wbps	4.0	1		4	4	4	1.0
+enolase	signature	N11	internal	N10	tasi,tmul,tsag		1		3	3	3	0.0
+enolase	signature	tmul	tip	N11	tmul	2.0	1		2	2	2	-1.0
+enolase	signature	N12	internal	N11	tasi,tsag		1		3	3	3	0.0
+enolase	signature	tsag	tip	N12	tsag	3.0	1		3	3	3	0.0
+enolase	signature	tasi	tip	N12	tasi	3.0	1		3	3	3	0.0
+enolase	signature	N8	internal	N7	egra,emul		1		3	3	3	0.0
+enolase	signature	emul	tip	N8	emul	3.0	1		3	3	3	0.0
+enolase	signature	egra	tip	N8	egra	3.0	1		3	3	3	0.0
+enolase	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+enolase	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	N8	internal	N7	egra,emul		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+annexin	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	8	8	14	
+annexin	signature	N1	internal	root	hsap,sscr		1		14	14	14	6.0
+annexin	signature	sscr	tip	N1	sscr	14.0	1		14	14	14	0.0
+annexin	signature	hsap	tip	N1	hsap	14.0	1		14	14	14	0.0
+annexin	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		8	8	13	0.0
+annexin	signature	mlig	tip	N2	mlig	8.0	1		8	8	8	0.0
+annexin	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		8	8	13	0.0
+annexin	signature	smed	tip	N3	smed	3.0	1		3	3	3	-5.0
+annexin	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		13	13	13	5.0
+annexin	signature	sman	tip	N4	sman	14.0	1		14	14	14	1.0
+annexin	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	mcor	tip	N5	mcor	13.0	1		13	13	13	0.0
+annexin	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	hmic	tip	N6	hmic	24.0	1		24	24	24	11.0
+annexin	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	htae	tip	N9	htae	12.0	1		12	12	12	-1.0
+annexin	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	tsol_wbps	tip	N10	tsol_wbps	13.0	1		13	13	13	0.0
+annexin	signature	N11	internal	N10	tasi,tmul,tsag		1		13	13	13	0.0
+annexin	signature	tmul	tip	N11	tmul	13.0	1		13	13	13	0.0
+annexin	signature	N12	internal	N11	tasi,tsag		1		11	11	11	-2.0
+annexin	signature	tsag	tip	N12	tsag	11.0	1		11	11	11	0.0
+annexin	signature	tasi	tip	N12	tasi	10.0	1		10	10	10	-1.0
+annexin	signature	N8	internal	N7	egra,emul		1		13	13	13	0.0
+annexin	signature	emul	tip	N8	emul	13.0	1		13	13	13	0.0
+annexin	signature	egra	tip	N8	egra	13.0	1		13	13	13	0.0
+annexin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+annexin	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1	gain	1	1	1	1.0
+annexin	signature_secreted_or_membrane	tmul	tip	N11	tmul	1.0	1		1	1	1	0.0
+annexin	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		2	2	2	1.0
+annexin	signature_secreted_or_membrane	tsag	tip	N12	tsag	2.0	1		2	2	2	0.0
+annexin	signature_secreted_or_membrane	tasi	tip	N12	tasi	2.0	1		2	2	2	0.0
+annexin	signature_secreted_or_membrane	N8	internal	N7	egra,emul		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+protein_14_3_3	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	10	10	10	
+protein_14_3_3	signature	N1	internal	root	hsap,sscr		1		10	10	10	0.0
+protein_14_3_3	signature	sscr	tip	N1	sscr	10.0	1		10	10	10	0.0
+protein_14_3_3	signature	hsap	tip	N1	hsap	7.0	1		7	7	7	-3.0
+protein_14_3_3	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+protein_14_3_3	signature	mlig	tip	N2	mlig	11.0	1		11	11	11	1.0
+protein_14_3_3	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+protein_14_3_3	signature	smed	tip	N3	smed	10.0	1		10	10	10	0.0
+protein_14_3_3	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		7	6	7	-3.0
+protein_14_3_3	signature	sman	tip	N4	sman	5.0	1		5	5	5	-2.0
+protein_14_3_3	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		7	6	7	0.0
+protein_14_3_3	signature	mcor	tip	N5	mcor	7.0	1		7	7	7	0.0
+protein_14_3_3	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-1.0
+protein_14_3_3	signature	hmic	tip	N6	hmic	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+protein_14_3_3	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+protein_14_3_3	signature	htae	tip	N9	htae	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+protein_14_3_3	signature	tsol_wbps	tip	N10	tsol_wbps	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	N11	internal	N10	tasi,tmul,tsag		1		6	6	6	0.0
+protein_14_3_3	signature	tmul	tip	N11	tmul	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	N12	internal	N11	tasi,tsag		1		6	6	6	0.0
+protein_14_3_3	signature	tsag	tip	N12	tsag	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	tasi	tip	N12	tasi	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	N8	internal	N7	egra,emul		1		6	6	6	0.0
+protein_14_3_3	signature	emul	tip	N8	emul	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	egra	tip	N8	egra	6.0	1		6	6	6	0.0
+protein_14_3_3	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+protein_14_3_3	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	htae	tip	N9	htae	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tmul	tip	N11	tmul	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tsag	tip	N12	tsag	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tasi	tip	N12	tasi	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	N8	internal	N7	egra,emul		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	emul	tip	N8	emul	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	egra	tip	N8	egra	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncosphere_antigen_family_OAF	signature	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1	gain	16	16	23	16.0
+oncosphere_antigen_family_OAF	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		36	36	36	20.0
+oncosphere_antigen_family_OAF	signature	htae	tip	N9	htae	36.0	1		36	36	36	0.0
+oncosphere_antigen_family_OAF	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		42	42	42	6.0
+oncosphere_antigen_family_OAF	signature	tsol_wbps	tip	N10	tsol_wbps	42.0	1		42	42	42	0.0
+oncosphere_antigen_family_OAF	signature	N11	internal	N10	tasi,tmul,tsag		1		59	59	71	17.0
+oncosphere_antigen_family_OAF	signature	tmul	tip	N11	tmul	86.0	1		86	86	86	27.0
+oncosphere_antigen_family_OAF	signature	N12	internal	N11	tasi,tsag		1		59	59	71	0.0
+oncosphere_antigen_family_OAF	signature	tsag	tip	N12	tsag	59.0	1		59	59	59	0.0
+oncosphere_antigen_family_OAF	signature	tasi	tip	N12	tasi	71.0	1		71	71	71	12.0
+oncosphere_antigen_family_OAF	signature	N8	internal	N7	egra,emul		1		16	16	23	0.0
+oncosphere_antigen_family_OAF	signature	emul	tip	N8	emul	16.0	1		16	16	16	0.0
+oncosphere_antigen_family_OAF	signature	egra	tip	N8	egra	23.0	1		23	23	23	7.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	mcor	tip	N5	mcor	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	hmic	tip	N6	hmic	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1	gain	10	10	14	10.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		10	10	14	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	htae	tip	N9	htae	10.0	1		10	10	10	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		23	23	23	13.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	23.0	1		23	23	23	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		30	30	30	7.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tmul	tip	N11	tmul	49.0	1		49	49	49	19.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		30	30	30	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tsag	tip	N12	tsag	30.0	1		30	30	30	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tasi	tip	N12	tasi	30.0	1		30	30	30	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		14	14	14	4.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	emul	tip	N8	emul	14.0	1		14	14	14	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	egra	tip	N8	egra	14.0	1		14	14	14	0.0
+oncA_like_FnIII_group	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncA_like_FnIII_group	signature	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	0	0	5	0.0
+oncA_like_FnIII_group	signature	mcor	tip	N5	mcor	5.0	1		5	5	5	5.0
+oncA_like_FnIII_group	signature	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	5	0.0
+oncA_like_FnIII_group	signature	hmic	tip	N6	hmic	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	signature	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	13	2.0
+oncA_like_FnIII_group	signature	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		18	18	19	16.0
+oncA_like_FnIII_group	signature	htae	tip	N9	htae	19.0	1		19	19	19	1.0
+oncA_like_FnIII_group	signature	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		18	18	19	0.0
+oncA_like_FnIII_group	signature	tsol_wbps	tip	N10	tsol_wbps	18.0	1		18	18	18	0.0
+oncA_like_FnIII_group	signature	N11	internal	N10	tasi,tmul,tsag		1		47	47	70	29.0
+oncA_like_FnIII_group	signature	tmul	tip	N11	tmul	89.0	1		89	89	89	42.0
+oncA_like_FnIII_group	signature	N12	internal	N11	tasi,tsag		1		47	47	70	0.0
+oncA_like_FnIII_group	signature	tsag	tip	N12	tsag	70.0	1		70	70	70	23.0
+oncA_like_FnIII_group	signature	tasi	tip	N12	tasi	47.0	1		47	47	47	0.0
+oncA_like_FnIII_group	signature	N8	internal	N7	egra,emul		1		2	2	13	0.0
+oncA_like_FnIII_group	signature	emul	tip	N8	emul	2.0	1		2	2	2	0.0
+oncA_like_FnIII_group	signature	egra	tip	N8	egra	13.0	1		13	13	13	11.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncA_like_FnIII_group	signature_secreted_or_membrane	N1	internal	root	hsap,sscr		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	sscr	tip	N1	sscr	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	hsap	tip	N1	hsap	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N2	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	mlig	tip	N2	mlig	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N3	internal	N2	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	smed	tip	N3	smed	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N4	internal	N3	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	sman	tip	N4	sman	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N5	internal	N4	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	0	0	2	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	mcor	tip	N5	mcor	2.0	1		2	2	2	2.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	2	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	hmic	tip	N6	hmic	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	3	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	4.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	htae	tip	N9	htae	4.0	1		4	4	4	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tsol_wbps	tip	N10	tsol_wbps	4.0	1		4	4	4	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N11	internal	N10	tasi,tmul,tsag		1		19	19	27	15.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tmul	tip	N11	tmul	39.0	1		39	39	39	20.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N12	internal	N11	tasi,tsag		1		19	19	27	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tsag	tip	N12	tsag	27.0	1		27	27	27	8.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tasi	tip	N12	tasi	19.0	1		19	19	19	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	N8	internal	N7	egra,emul		1		0	0	3	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	emul	tip	N8	emul	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	egra	tip	N8	egra	3.0	1		3	3	3	3.0

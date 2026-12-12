@@ -1,0 +1,620 @@
+family_id	tier	species_tag	group	definition	count_mode	n_genes	proteome_genes	per_10k_genes	row_type	busco_C	per_10k_complete_adj	note
+tetraspanin	host_interface	tsol_wbps	Taeniidae	signature	multilabel	38.0	12356	30.754	panel	69.05	44.539	
+tetraspanin	host_interface	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	36.0	12356	29.136	panel	69.05	42.195	
+gp50	host_interface	tsol_wbps	Taeniidae	signature	multilabel	25.0	12356	20.233	panel	69.05	29.302	
+gp50	host_interface	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	9.0	12356	7.284	panel	69.05	10.549	
+taeniidae_antigen_8kDa	host_interface	tsol_wbps	Taeniidae	signature	multilabel	11.0	12356	8.903	panel	69.05	12.893	
+taeniidae_antigen_8kDa	host_interface	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	8.0	12356	6.475	panel	69.05	9.377	
+kunitz	host_interface	tsol_wbps	Taeniidae	signature	multilabel	26.0	12356	21.042	panel	69.05	30.474	
+kunitz	host_interface	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	14.0	12356	11.331	panel	69.05	16.409	
+papain_c1	host_interface	tsol_wbps	Taeniidae	signature	multilabel	10.0	12356	8.093	panel	69.05	11.721	
+papain_c1	host_interface	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	12356	2.428	panel	69.05	3.516	
+trypsin_s1	host_interface	tsol_wbps	Taeniidae	signature	multilabel	5.0	12356	4.047	panel	69.05	5.86	
+trypsin_s1	host_interface	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	12356	2.428	panel	69.05	3.516	
+fasciclin	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature	multilabel	3.0	12356	2.428	panel	69.05	3.516	
+fasciclin	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	12356	0.809	panel	69.05	1.172	
+glypican	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature	multilabel	3.0	12356	2.428	panel	69.05	3.516	
+glypican	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	12356	0.809	panel	69.05	1.172	
+syndecan	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature	multilabel	2.0	12356	1.619	panel	69.05	2.344	
+syndecan	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	2.0	12356	1.619	panel	69.05	2.344	
+cd36	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature	multilabel	5.0	12356	4.047	panel	69.05	5.86	
+cd36	adhesion_candidate_not_in_config	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	12356	3.237	panel	69.05	4.688	
+innexin	junction_context	tsol_wbps	Taeniidae	signature	multilabel	22.0	12356	17.805	panel	69.05	25.786	
+innexin	junction_context	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	8.0	12356	6.475	panel	69.05	9.377	
+neurexin_iv_caspr	junction_context	tsol_wbps	Taeniidae	signature	multilabel	1.0	12356	0.809	panel	69.05	1.172	
+neurexin_iv_caspr	junction_context	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	12356	0.809	panel	69.05	1.172	
+enolase	moonlighting_context	tsol_wbps	Taeniidae	signature	multilabel	4.0	12356	3.237	panel	69.05	4.688	
+enolase	moonlighting_context	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	12356	0.0	panel	69.05	0.0	
+annexin	moonlighting_context	tsol_wbps	Taeniidae	signature	multilabel	13.0	12356	10.521	panel	69.05	15.237	
+annexin	moonlighting_context	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	12356	0.0	panel	69.05	0.0	
+protein_14_3_3	moonlighting_context	tsol_wbps	Taeniidae	signature	multilabel	6.0	12356	4.856	panel	69.05	7.032	
+protein_14_3_3	moonlighting_context	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	12356	0.0	panel	69.05	0.0	
+oncosphere_antigen_family_OAF	reference	tsol_wbps	Taeniidae	signature	multilabel	42.0	12356	33.992	reference_from_antigen_team	69.05	49.227	
+oncosphere_antigen_family_OAF	reference	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	23.0	12356	18.614	reference_from_antigen_team	69.05	26.958	
+oncA_like_FnIII_group	reference	tsol_wbps	Taeniidae	signature	multilabel	18.0	12356	14.568	reference_from_antigen_team	69.05	21.097	
+oncA_like_FnIII_group	reference	tsol_wbps	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	12356	3.237	reference_from_antigen_team	69.05	4.688	
+tetraspanin	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	36.0	11854	30.369	panel	65.18	46.593	
+tetraspanin	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	34.0	11854	28.682	panel	65.18	44.005	
+gp50	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	24.0	11854	20.246	panel	65.18	31.062	
+gp50	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	6.0	11854	5.062	panel	65.18	7.766	
+taeniidae_antigen_8kDa	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	8.0	11854	6.749	panel	65.18	10.354	
+taeniidae_antigen_8kDa	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	5.0	11854	4.218	panel	65.18	6.471	
+kunitz	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	26.0	11854	21.934	panel	65.18	33.651	
+kunitz	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	14.0	11854	11.81	panel	65.18	18.12	
+papain_c1	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	9.0	11854	7.592	panel	65.18	11.648	
+papain_c1	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	3.0	11854	2.531	panel	65.18	3.883	
+trypsin_s1	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	5.0	11854	4.218	panel	65.18	6.471	
+trypsin_s1	host_interface	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	3.0	11854	2.531	panel	65.18	3.883	
+fasciclin	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	3.0	11854	2.531	panel	65.18	3.883	
+fasciclin	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	1.0	11854	0.844	panel	65.18	1.294	
+glypican	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	3.0	11854	2.531	panel	65.18	3.883	
+glypican	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	2.0	11854	1.687	panel	65.18	2.589	
+syndecan	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	2.0	11854	1.687	panel	65.18	2.589	
+syndecan	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	2.0	11854	1.687	panel	65.18	2.589	
+cd36	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	5.0	11854	4.218	panel	65.18	6.471	
+cd36	adhesion_candidate_not_in_config	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	4.0	11854	3.374	panel	65.18	5.177	
+innexin	junction_context	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	22.0	11854	18.559	panel	65.18	28.474	
+innexin	junction_context	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	8.0	11854	6.749	panel	65.18	10.354	
+neurexin_iv_caspr	junction_context	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	1.0	11854	0.844	panel	65.18	1.294	
+neurexin_iv_caspr	junction_context	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	1.0	11854	0.844	panel	65.18	1.294	
+enolase	moonlighting_context	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	4.0	11854	3.374	panel	65.18	5.177	
+enolase	moonlighting_context	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	0.0	11854	0.0	panel	65.18	0.0	
+annexin	moonlighting_context	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	12.0	11854	10.123	panel	65.18	15.531	
+annexin	moonlighting_context	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	0.0	11854	0.0	panel	65.18	0.0	
+protein_14_3_3	moonlighting_context	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	6.0	11854	5.062	panel	65.18	7.766	
+protein_14_3_3	moonlighting_context	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	0.0	11854	0.0	panel	65.18	0.0	
+oncosphere_antigen_family_OAF	reference	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	38.0	11854	32.057	reference_from_antigen_team	65.18	49.182	
+oncosphere_antigen_family_OAF	reference	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	17.0	11854	14.341	reference_from_antigen_team	65.18	22.002	
+oncA_like_FnIII_group	reference	tsol_gb	Taeniidae (GenBank annot.)	signature	multilabel	17.0	11854	14.341	reference_from_antigen_team	65.18	22.002	
+oncA_like_FnIII_group	reference	tsol_gb	Taeniidae (GenBank annot.)	signature_secreted_or_membrane	multilabel	4.0	11854	3.374	reference_from_antigen_team	65.18	5.177	
+tetraspanin	host_interface	tsag	Taeniidae	signature	multilabel	31.0	13160	23.556	panel	66.81	35.259	
+tetraspanin	host_interface	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	30.0	13160	22.796	panel	66.81	34.121	
+gp50	host_interface	tsag	Taeniidae	signature	multilabel	83.0	13160	63.07	panel	66.81	94.402	
+gp50	host_interface	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	48.0	13160	36.474	panel	66.81	54.594	
+taeniidae_antigen_8kDa	host_interface	tsag	Taeniidae	signature	multilabel	28.0	13160	21.277	panel	66.81	31.846	
+taeniidae_antigen_8kDa	host_interface	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	22.0	13160	16.717	panel	66.81	25.022	
+kunitz	host_interface	tsag	Taeniidae	signature	multilabel	22.0	13160	16.717	panel	66.81	25.022	
+kunitz	host_interface	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	12.0	13160	9.119	panel	66.81	13.648	
+papain_c1	host_interface	tsag	Taeniidae	signature	multilabel	12.0	13160	9.119	panel	66.81	13.648	
+papain_c1	host_interface	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	7.0	13160	5.319	panel	66.81	7.962	
+trypsin_s1	host_interface	tsag	Taeniidae	signature	multilabel	5.0	13160	3.799	panel	66.81	5.687	
+trypsin_s1	host_interface	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	13160	2.28	panel	66.81	3.412	
+fasciclin	adhesion_candidate_not_in_config	tsag	Taeniidae	signature	multilabel	3.0	13160	2.28	panel	66.81	3.412	
+fasciclin	adhesion_candidate_not_in_config	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	13160	0.76	panel	66.81	1.137	
+glypican	adhesion_candidate_not_in_config	tsag	Taeniidae	signature	multilabel	3.0	13160	2.28	panel	66.81	3.412	
+glypican	adhesion_candidate_not_in_config	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	2.0	13160	1.52	panel	66.81	2.275	
+syndecan	adhesion_candidate_not_in_config	tsag	Taeniidae	signature	multilabel	1.0	13160	0.76	panel	66.81	1.137	
+syndecan	adhesion_candidate_not_in_config	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	13160	0.76	panel	66.81	1.137	
+cd36	adhesion_candidate_not_in_config	tsag	Taeniidae	signature	multilabel	4.0	13160	3.04	panel	66.81	4.549	
+cd36	adhesion_candidate_not_in_config	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	13160	3.04	panel	66.81	4.549	
+innexin	junction_context	tsag	Taeniidae	signature	multilabel	19.0	13160	14.438	panel	66.81	21.61	
+innexin	junction_context	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	9.0	13160	6.839	panel	66.81	10.236	
+neurexin_iv_caspr	junction_context	tsag	Taeniidae	signature	multilabel	1.0	13160	0.76	panel	66.81	1.137	
+neurexin_iv_caspr	junction_context	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	13160	0.0	panel	66.81	0.0	
+enolase	moonlighting_context	tsag	Taeniidae	signature	multilabel	3.0	13160	2.28	panel	66.81	3.412	
+enolase	moonlighting_context	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	13160	0.0	panel	66.81	0.0	
+annexin	moonlighting_context	tsag	Taeniidae	signature	multilabel	11.0	13160	8.359	panel	66.81	12.511	
+annexin	moonlighting_context	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	2.0	13160	1.52	panel	66.81	2.275	
+protein_14_3_3	moonlighting_context	tsag	Taeniidae	signature	multilabel	6.0	13160	4.559	panel	66.81	6.824	
+protein_14_3_3	moonlighting_context	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	13160	0.0	panel	66.81	0.0	
+oncosphere_antigen_family_OAF	reference	tsag	Taeniidae	signature	multilabel	59.0	13160	44.833	reference_from_antigen_team	66.81	67.105	
+oncosphere_antigen_family_OAF	reference	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	30.0	13160	22.796	reference_from_antigen_team	66.81	34.121	
+oncA_like_FnIII_group	reference	tsag	Taeniidae	signature	multilabel	70.0	13160	53.191	reference_from_antigen_team	66.81	79.616	
+oncA_like_FnIII_group	reference	tsag	Taeniidae	signature_secreted_or_membrane	multilabel	27.0	13160	20.517	reference_from_antigen_team	66.81	30.709	
+tetraspanin	host_interface	tasi	Taeniidae	signature	multilabel	31.0	13322	23.27	panel	66.52	34.982	
+tetraspanin	host_interface	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	30.0	13322	22.519	panel	66.52	33.853	
+gp50	host_interface	tasi	Taeniidae	signature	multilabel	75.0	13322	56.298	panel	66.52	84.633	
+gp50	host_interface	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	40.0	13322	30.026	panel	66.52	45.138	
+taeniidae_antigen_8kDa	host_interface	tasi	Taeniidae	signature	multilabel	14.0	13322	10.509	panel	66.52	15.798	
+taeniidae_antigen_8kDa	host_interface	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	10.0	13322	7.506	panel	66.52	11.284	
+kunitz	host_interface	tasi	Taeniidae	signature	multilabel	20.0	13322	15.013	panel	66.52	22.569	
+kunitz	host_interface	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	14.0	13322	10.509	panel	66.52	15.798	
+papain_c1	host_interface	tasi	Taeniidae	signature	multilabel	12.0	13322	9.008	panel	66.52	13.541	
+papain_c1	host_interface	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	7.0	13322	5.254	panel	66.52	7.899	
+trypsin_s1	host_interface	tasi	Taeniidae	signature	multilabel	6.0	13322	4.504	panel	66.52	6.771	
+trypsin_s1	host_interface	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	13322	2.252	panel	66.52	3.385	
+fasciclin	adhesion_candidate_not_in_config	tasi	Taeniidae	signature	multilabel	3.0	13322	2.252	panel	66.52	3.385	
+fasciclin	adhesion_candidate_not_in_config	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	13322	0.751	panel	66.52	1.128	
+glypican	adhesion_candidate_not_in_config	tasi	Taeniidae	signature	multilabel	3.0	13322	2.252	panel	66.52	3.385	
+glypican	adhesion_candidate_not_in_config	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	2.0	13322	1.501	panel	66.52	2.257	
+syndecan	adhesion_candidate_not_in_config	tasi	Taeniidae	signature	multilabel	1.0	13322	0.751	panel	66.52	1.128	
+syndecan	adhesion_candidate_not_in_config	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	13322	0.751	panel	66.52	1.128	
+cd36	adhesion_candidate_not_in_config	tasi	Taeniidae	signature	multilabel	4.0	13322	3.003	panel	66.52	4.514	
+cd36	adhesion_candidate_not_in_config	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	13322	3.003	panel	66.52	4.514	
+innexin	junction_context	tasi	Taeniidae	signature	multilabel	19.0	13322	14.262	panel	66.52	21.44	
+innexin	junction_context	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	10.0	13322	7.506	panel	66.52	11.284	
+neurexin_iv_caspr	junction_context	tasi	Taeniidae	signature	multilabel	1.0	13322	0.751	panel	66.52	1.128	
+neurexin_iv_caspr	junction_context	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	13322	0.751	panel	66.52	1.128	
+enolase	moonlighting_context	tasi	Taeniidae	signature	multilabel	3.0	13322	2.252	panel	66.52	3.385	
+enolase	moonlighting_context	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	13322	0.0	panel	66.52	0.0	
+annexin	moonlighting_context	tasi	Taeniidae	signature	multilabel	10.0	13322	7.506	panel	66.52	11.284	
+annexin	moonlighting_context	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	2.0	13322	1.501	panel	66.52	2.257	
+protein_14_3_3	moonlighting_context	tasi	Taeniidae	signature	multilabel	6.0	13322	4.504	panel	66.52	6.771	
+protein_14_3_3	moonlighting_context	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	13322	0.0	panel	66.52	0.0	
+oncosphere_antigen_family_OAF	reference	tasi	Taeniidae	signature	multilabel	71.0	13322	53.295	reference_from_antigen_team	66.52	80.119	
+oncosphere_antigen_family_OAF	reference	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	30.0	13322	22.519	reference_from_antigen_team	66.52	33.853	
+oncA_like_FnIII_group	reference	tasi	Taeniidae	signature	multilabel	47.0	13322	35.28	reference_from_antigen_team	66.52	53.037	
+oncA_like_FnIII_group	reference	tasi	Taeniidae	signature_secreted_or_membrane	multilabel	19.0	13322	14.262	reference_from_antigen_team	66.52	21.44	
+tetraspanin	host_interface	tmul	Taeniidae	signature	multilabel	29.0	12502	23.196	panel	56.55	41.019	
+tetraspanin	host_interface	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	28.0	12502	22.396	panel	56.55	39.605	
+gp50	host_interface	tmul	Taeniidae	signature	multilabel	56.0	12502	44.793	panel	56.55	79.209	
+gp50	host_interface	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	9.0	12502	7.199	panel	56.55	12.73	
+taeniidae_antigen_8kDa	host_interface	tmul	Taeniidae	signature	multilabel	37.0	12502	29.595	panel	56.55	52.335	
+taeniidae_antigen_8kDa	host_interface	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	31.0	12502	24.796	panel	56.55	43.848	
+kunitz	host_interface	tmul	Taeniidae	signature	multilabel	22.0	12502	17.597	panel	56.55	31.118	
+kunitz	host_interface	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	14.0	12502	11.198	panel	56.55	19.802	
+papain_c1	host_interface	tmul	Taeniidae	signature	multilabel	13.0	12502	10.398	panel	56.55	18.388	
+papain_c1	host_interface	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	9.0	12502	7.199	panel	56.55	12.73	
+trypsin_s1	host_interface	tmul	Taeniidae	signature	multilabel	5.0	12502	3.999	panel	56.55	7.072	
+trypsin_s1	host_interface	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	12502	3.199	panel	56.55	5.658	
+fasciclin	adhesion_candidate_not_in_config	tmul	Taeniidae	signature	multilabel	3.0	12502	2.4	panel	56.55	4.243	
+fasciclin	adhesion_candidate_not_in_config	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	2.0	12502	1.6	panel	56.55	2.829	
+glypican	adhesion_candidate_not_in_config	tmul	Taeniidae	signature	multilabel	3.0	12502	2.4	panel	56.55	4.243	
+glypican	adhesion_candidate_not_in_config	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	12502	0.0	panel	56.55	0.0	
+syndecan	adhesion_candidate_not_in_config	tmul	Taeniidae	signature	multilabel	1.0	12502	0.8	panel	56.55	1.414	
+syndecan	adhesion_candidate_not_in_config	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	12502	0.8	panel	56.55	1.414	
+cd36	adhesion_candidate_not_in_config	tmul	Taeniidae	signature	multilabel	4.0	12502	3.199	panel	56.55	5.658	
+cd36	adhesion_candidate_not_in_config	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	12502	2.4	panel	56.55	4.243	
+innexin	junction_context	tmul	Taeniidae	signature	multilabel	17.0	12502	13.598	panel	56.55	24.046	
+innexin	junction_context	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	8.0	12502	6.399	panel	56.55	11.316	
+neurexin_iv_caspr	junction_context	tmul	Taeniidae	signature	multilabel	0.0	12502	0.0	panel	56.55	0.0	
+neurexin_iv_caspr	junction_context	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	12502	0.0	panel	56.55	0.0	
+enolase	moonlighting_context	tmul	Taeniidae	signature	multilabel	2.0	12502	1.6	panel	56.55	2.829	
+enolase	moonlighting_context	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	12502	0.0	panel	56.55	0.0	
+annexin	moonlighting_context	tmul	Taeniidae	signature	multilabel	13.0	12502	10.398	panel	56.55	18.388	
+annexin	moonlighting_context	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	12502	0.8	panel	56.55	1.414	
+protein_14_3_3	moonlighting_context	tmul	Taeniidae	signature	multilabel	6.0	12502	4.799	panel	56.55	8.487	
+protein_14_3_3	moonlighting_context	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	12502	0.0	panel	56.55	0.0	
+oncosphere_antigen_family_OAF	reference	tmul	Taeniidae	signature	multilabel	86.0	12502	68.789	reference_from_antigen_team	56.55	121.643	
+oncosphere_antigen_family_OAF	reference	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	49.0	12502	39.194	reference_from_antigen_team	56.55	69.308	
+oncA_like_FnIII_group	reference	tmul	Taeniidae	signature	multilabel	89.0	12502	71.189	reference_from_antigen_team	56.55	125.886	
+oncA_like_FnIII_group	reference	tmul	Taeniidae	signature_secreted_or_membrane	multilabel	39.0	12502	31.195	reference_from_antigen_team	56.55	55.164	
+tetraspanin	host_interface	htae	Taeniidae	signature	multilabel	24.0	11649	20.603	panel	56.1	36.725	
+tetraspanin	host_interface	htae	Taeniidae	signature_secreted_or_membrane	multilabel	21.0	11649	18.027	panel	56.1	32.134	
+gp50	host_interface	htae	Taeniidae	signature	multilabel	9.0	11649	7.726	panel	56.1	13.772	
+gp50	host_interface	htae	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	11649	0.858	panel	56.1	1.53	
+taeniidae_antigen_8kDa	host_interface	htae	Taeniidae	signature	multilabel	4.0	11649	3.434	panel	56.1	6.121	
+taeniidae_antigen_8kDa	host_interface	htae	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	11649	2.575	panel	56.1	4.591	
+kunitz	host_interface	htae	Taeniidae	signature	multilabel	20.0	11649	17.169	panel	56.1	30.604	
+kunitz	host_interface	htae	Taeniidae	signature_secreted_or_membrane	multilabel	5.0	11649	4.292	panel	56.1	7.651	
+papain_c1	host_interface	htae	Taeniidae	signature	multilabel	6.0	11649	5.151	panel	56.1	9.181	
+papain_c1	host_interface	htae	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	11649	3.434	panel	56.1	6.121	
+trypsin_s1	host_interface	htae	Taeniidae	signature	multilabel	5.0	11649	4.292	panel	56.1	7.651	
+trypsin_s1	host_interface	htae	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	11649	2.575	panel	56.1	4.591	
+fasciclin	adhesion_candidate_not_in_config	htae	Taeniidae	signature	multilabel	2.0	11649	1.717	panel	56.1	3.06	
+fasciclin	adhesion_candidate_not_in_config	htae	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	11649	0.858	panel	56.1	1.53	
+glypican	adhesion_candidate_not_in_config	htae	Taeniidae	signature	multilabel	3.0	11649	2.575	panel	56.1	4.591	
+glypican	adhesion_candidate_not_in_config	htae	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	11649	0.0	panel	56.1	0.0	
+syndecan	adhesion_candidate_not_in_config	htae	Taeniidae	signature	multilabel	1.0	11649	0.858	panel	56.1	1.53	
+syndecan	adhesion_candidate_not_in_config	htae	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	11649	0.858	panel	56.1	1.53	
+cd36	adhesion_candidate_not_in_config	htae	Taeniidae	signature	multilabel	4.0	11649	3.434	panel	56.1	6.121	
+cd36	adhesion_candidate_not_in_config	htae	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	11649	3.434	panel	56.1	6.121	
+innexin	junction_context	htae	Taeniidae	signature	multilabel	20.0	11649	17.169	panel	56.1	30.604	
+innexin	junction_context	htae	Taeniidae	signature_secreted_or_membrane	multilabel	6.0	11649	5.151	panel	56.1	9.181	
+neurexin_iv_caspr	junction_context	htae	Taeniidae	signature	multilabel	1.0	11649	0.858	panel	56.1	1.53	
+neurexin_iv_caspr	junction_context	htae	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	11649	0.858	panel	56.1	1.53	
+enolase	moonlighting_context	htae	Taeniidae	signature	multilabel	4.0	11649	3.434	panel	56.1	6.121	
+enolase	moonlighting_context	htae	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	11649	0.0	panel	56.1	0.0	
+annexin	moonlighting_context	htae	Taeniidae	signature	multilabel	12.0	11649	10.301	panel	56.1	18.362	
+annexin	moonlighting_context	htae	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	11649	0.0	panel	56.1	0.0	
+protein_14_3_3	moonlighting_context	htae	Taeniidae	signature	multilabel	6.0	11649	5.151	panel	56.1	9.181	
+protein_14_3_3	moonlighting_context	htae	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	11649	0.0	panel	56.1	0.0	
+oncosphere_antigen_family_OAF	reference	htae	Taeniidae	signature	multilabel	36.0	11649	30.904	reference_from_antigen_team	56.1	55.087	
+oncosphere_antigen_family_OAF	reference	htae	Taeniidae	signature_secreted_or_membrane	multilabel	10.0	11649	8.584	reference_from_antigen_team	56.1	15.302	
+oncA_like_FnIII_group	reference	htae	Taeniidae	signature	multilabel	19.0	11649	16.31	reference_from_antigen_team	56.1	29.074	
+oncA_like_FnIII_group	reference	htae	Taeniidae	signature_secreted_or_membrane	multilabel	4.0	11649	3.434	reference_from_antigen_team	56.1	6.121	
+tetraspanin	host_interface	emul	Taeniidae	signature	multilabel	41.0	10663	38.451	panel	75.44	50.969	
+tetraspanin	host_interface	emul	Taeniidae	signature_secreted_or_membrane	multilabel	40.0	10663	37.513	panel	75.44	49.725	
+gp50	host_interface	emul	Taeniidae	signature	multilabel	24.0	10663	22.508	panel	75.44	29.835	
+gp50	host_interface	emul	Taeniidae	signature_secreted_or_membrane	multilabel	20.0	10663	18.756	panel	75.44	24.863	
+taeniidae_antigen_8kDa	host_interface	emul	Taeniidae	signature	multilabel	10.0	10663	9.378	panel	75.44	12.431	
+taeniidae_antigen_8kDa	host_interface	emul	Taeniidae	signature_secreted_or_membrane	multilabel	10.0	10663	9.378	panel	75.44	12.431	
+kunitz	host_interface	emul	Taeniidae	signature	multilabel	22.0	10663	20.632	panel	75.44	27.349	
+kunitz	host_interface	emul	Taeniidae	signature_secreted_or_membrane	multilabel	20.0	10663	18.756	panel	75.44	24.863	
+papain_c1	host_interface	emul	Taeniidae	signature	multilabel	10.0	10663	9.378	panel	75.44	12.431	
+papain_c1	host_interface	emul	Taeniidae	signature_secreted_or_membrane	multilabel	9.0	10663	8.44	panel	75.44	11.188	
+trypsin_s1	host_interface	emul	Taeniidae	signature	multilabel	6.0	10663	5.627	panel	75.44	7.459	
+trypsin_s1	host_interface	emul	Taeniidae	signature_secreted_or_membrane	multilabel	5.0	10663	4.689	panel	75.44	6.216	
+fasciclin	adhesion_candidate_not_in_config	emul	Taeniidae	signature	multilabel	2.0	10663	1.876	panel	75.44	2.486	
+fasciclin	adhesion_candidate_not_in_config	emul	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	10663	0.938	panel	75.44	1.243	
+glypican	adhesion_candidate_not_in_config	emul	Taeniidae	signature	multilabel	4.0	10663	3.751	panel	75.44	4.973	
+glypican	adhesion_candidate_not_in_config	emul	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	10663	2.813	panel	75.44	3.729	
+syndecan	adhesion_candidate_not_in_config	emul	Taeniidae	signature	multilabel	1.0	10663	0.938	panel	75.44	1.243	
+syndecan	adhesion_candidate_not_in_config	emul	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	10663	0.938	panel	75.44	1.243	
+cd36	adhesion_candidate_not_in_config	emul	Taeniidae	signature	multilabel	6.0	10663	5.627	panel	75.44	7.459	
+cd36	adhesion_candidate_not_in_config	emul	Taeniidae	signature_secreted_or_membrane	multilabel	6.0	10663	5.627	panel	75.44	7.459	
+innexin	junction_context	emul	Taeniidae	signature	multilabel	20.0	10663	18.756	panel	75.44	24.863	
+innexin	junction_context	emul	Taeniidae	signature_secreted_or_membrane	multilabel	8.0	10663	7.503	panel	75.44	9.945	
+neurexin_iv_caspr	junction_context	emul	Taeniidae	signature	multilabel	0.0	10663	0.0	panel	75.44	0.0	
+neurexin_iv_caspr	junction_context	emul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	10663	0.0	panel	75.44	0.0	
+enolase	moonlighting_context	emul	Taeniidae	signature	multilabel	3.0	10663	2.813	panel	75.44	3.729	
+enolase	moonlighting_context	emul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	10663	0.0	panel	75.44	0.0	
+annexin	moonlighting_context	emul	Taeniidae	signature	multilabel	13.0	10663	12.192	panel	75.44	16.161	
+annexin	moonlighting_context	emul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	10663	0.0	panel	75.44	0.0	
+protein_14_3_3	moonlighting_context	emul	Taeniidae	signature	multilabel	6.0	10663	5.627	panel	75.44	7.459	
+protein_14_3_3	moonlighting_context	emul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	10663	0.0	panel	75.44	0.0	
+oncosphere_antigen_family_OAF	reference	emul	Taeniidae	signature	multilabel	16.0	10663	15.005	reference_from_antigen_team	75.44	19.89	
+oncosphere_antigen_family_OAF	reference	emul	Taeniidae	signature_secreted_or_membrane	multilabel	14.0	10663	13.13	reference_from_antigen_team	75.44	17.404	
+oncA_like_FnIII_group	reference	emul	Taeniidae	signature	multilabel	2.0	10663	1.876	reference_from_antigen_team	75.44	2.486	
+oncA_like_FnIII_group	reference	emul	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	10663	0.0	reference_from_antigen_team	75.44	0.0	
+tetraspanin	host_interface	egra	Taeniidae	signature	multilabel	35.0	9985	35.053	panel	76.34	45.916	
+tetraspanin	host_interface	egra	Taeniidae	signature_secreted_or_membrane	multilabel	33.0	9985	33.05	panel	76.34	43.293	
+gp50	host_interface	egra	Taeniidae	signature	multilabel	7.0	9985	7.011	panel	76.34	9.183	
+gp50	host_interface	egra	Taeniidae	signature_secreted_or_membrane	multilabel	6.0	9985	6.009	panel	76.34	7.871	
+taeniidae_antigen_8kDa	host_interface	egra	Taeniidae	signature	multilabel	9.0	9985	9.014	panel	76.34	11.807	
+taeniidae_antigen_8kDa	host_interface	egra	Taeniidae	signature_secreted_or_membrane	multilabel	8.0	9985	8.012	panel	76.34	10.495	
+kunitz	host_interface	egra	Taeniidae	signature	multilabel	15.0	9985	15.023	panel	76.34	19.678	
+kunitz	host_interface	egra	Taeniidae	signature_secreted_or_membrane	multilabel	11.0	9985	11.017	panel	76.34	14.431	
+papain_c1	host_interface	egra	Taeniidae	signature	multilabel	16.0	9985	16.024	panel	76.34	20.99	
+papain_c1	host_interface	egra	Taeniidae	signature_secreted_or_membrane	multilabel	8.0	9985	8.012	panel	76.34	10.495	
+trypsin_s1	host_interface	egra	Taeniidae	signature	multilabel	6.0	9985	6.009	panel	76.34	7.871	
+trypsin_s1	host_interface	egra	Taeniidae	signature_secreted_or_membrane	multilabel	5.0	9985	5.008	panel	76.34	6.559	
+fasciclin	adhesion_candidate_not_in_config	egra	Taeniidae	signature	multilabel	2.0	9985	2.003	panel	76.34	2.624	
+fasciclin	adhesion_candidate_not_in_config	egra	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	9985	1.002	panel	76.34	1.312	
+glypican	adhesion_candidate_not_in_config	egra	Taeniidae	signature	multilabel	3.0	9985	3.005	panel	76.34	3.936	
+glypican	adhesion_candidate_not_in_config	egra	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	9985	1.002	panel	76.34	1.312	
+syndecan	adhesion_candidate_not_in_config	egra	Taeniidae	signature	multilabel	1.0	9985	1.002	panel	76.34	1.312	
+syndecan	adhesion_candidate_not_in_config	egra	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	9985	1.002	panel	76.34	1.312	
+cd36	adhesion_candidate_not_in_config	egra	Taeniidae	signature	multilabel	6.0	9985	6.009	panel	76.34	7.871	
+cd36	adhesion_candidate_not_in_config	egra	Taeniidae	signature_secreted_or_membrane	multilabel	6.0	9985	6.009	panel	76.34	7.871	
+innexin	junction_context	egra	Taeniidae	signature	multilabel	18.0	9985	18.027	panel	76.34	23.614	
+innexin	junction_context	egra	Taeniidae	signature_secreted_or_membrane	multilabel	7.0	9985	7.011	panel	76.34	9.183	
+neurexin_iv_caspr	junction_context	egra	Taeniidae	signature	multilabel	1.0	9985	1.002	panel	76.34	1.312	
+neurexin_iv_caspr	junction_context	egra	Taeniidae	signature_secreted_or_membrane	multilabel	1.0	9985	1.002	panel	76.34	1.312	
+enolase	moonlighting_context	egra	Taeniidae	signature	multilabel	3.0	9985	3.005	panel	76.34	3.936	
+enolase	moonlighting_context	egra	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	9985	0.0	panel	76.34	0.0	
+annexin	moonlighting_context	egra	Taeniidae	signature	multilabel	13.0	9985	13.02	panel	76.34	17.055	
+annexin	moonlighting_context	egra	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	9985	0.0	panel	76.34	0.0	
+protein_14_3_3	moonlighting_context	egra	Taeniidae	signature	multilabel	6.0	9985	6.009	panel	76.34	7.871	
+protein_14_3_3	moonlighting_context	egra	Taeniidae	signature_secreted_or_membrane	multilabel	0.0	9985	0.0	panel	76.34	0.0	
+oncosphere_antigen_family_OAF	reference	egra	Taeniidae	signature	multilabel	23.0	9985	23.035	reference_from_antigen_team	76.34	30.174	
+oncosphere_antigen_family_OAF	reference	egra	Taeniidae	signature_secreted_or_membrane	multilabel	14.0	9985	14.021	reference_from_antigen_team	76.34	18.367	
+oncA_like_FnIII_group	reference	egra	Taeniidae	signature	multilabel	13.0	9985	13.02	reference_from_antigen_team	76.34	17.055	
+oncA_like_FnIII_group	reference	egra	Taeniidae	signature_secreted_or_membrane	multilabel	3.0	9985	3.005	reference_from_antigen_team	76.34	3.936	
+tetraspanin	host_interface	hmic	other cestode	signature	multilabel	47.0	10139	46.356	panel	72.02	64.365	
+tetraspanin	host_interface	hmic	other cestode	signature_secreted_or_membrane	multilabel	45.0	10139	44.383	panel	72.02	61.626	
+gp50	host_interface	hmic	other cestode	signature	multilabel	41.0	10139	40.438	panel	72.02	56.148	
+gp50	host_interface	hmic	other cestode	signature_secreted_or_membrane	multilabel	21.0	10139	20.712	panel	72.02	28.759	
+taeniidae_antigen_8kDa	host_interface	hmic	other cestode	signature	multilabel	7.0	10139	6.904	panel	72.02	9.586	
+taeniidae_antigen_8kDa	host_interface	hmic	other cestode	signature_secreted_or_membrane	multilabel	6.0	10139	5.918	panel	72.02	8.217	
+kunitz	host_interface	hmic	other cestode	signature	multilabel	21.0	10139	20.712	panel	72.02	28.759	
+kunitz	host_interface	hmic	other cestode	signature_secreted_or_membrane	multilabel	14.0	10139	13.808	panel	72.02	19.173	
+papain_c1	host_interface	hmic	other cestode	signature	multilabel	7.0	10139	6.904	panel	72.02	9.586	
+papain_c1	host_interface	hmic	other cestode	signature_secreted_or_membrane	multilabel	5.0	10139	4.931	panel	72.02	6.847	
+trypsin_s1	host_interface	hmic	other cestode	signature	multilabel	10.0	10139	9.863	panel	72.02	13.695	
+trypsin_s1	host_interface	hmic	other cestode	signature_secreted_or_membrane	multilabel	7.0	10139	6.904	panel	72.02	9.586	
+fasciclin	adhesion_candidate_not_in_config	hmic	other cestode	signature	multilabel	3.0	10139	2.959	panel	72.02	4.108	
+fasciclin	adhesion_candidate_not_in_config	hmic	other cestode	signature_secreted_or_membrane	multilabel	1.0	10139	0.986	panel	72.02	1.369	
+glypican	adhesion_candidate_not_in_config	hmic	other cestode	signature	multilabel	3.0	10139	2.959	panel	72.02	4.108	
+glypican	adhesion_candidate_not_in_config	hmic	other cestode	signature_secreted_or_membrane	multilabel	1.0	10139	0.986	panel	72.02	1.369	
+syndecan	adhesion_candidate_not_in_config	hmic	other cestode	signature	multilabel	1.0	10139	0.986	panel	72.02	1.369	
+syndecan	adhesion_candidate_not_in_config	hmic	other cestode	signature_secreted_or_membrane	multilabel	1.0	10139	0.986	panel	72.02	1.369	
+cd36	adhesion_candidate_not_in_config	hmic	other cestode	signature	multilabel	5.0	10139	4.931	panel	72.02	6.847	
+cd36	adhesion_candidate_not_in_config	hmic	other cestode	signature_secreted_or_membrane	multilabel	3.0	10139	2.959	panel	72.02	4.108	
+innexin	junction_context	hmic	other cestode	signature	multilabel	21.0	10139	20.712	panel	72.02	28.759	
+innexin	junction_context	hmic	other cestode	signature_secreted_or_membrane	multilabel	11.0	10139	10.849	panel	72.02	15.064	
+neurexin_iv_caspr	junction_context	hmic	other cestode	signature	multilabel	1.0	10139	0.986	panel	72.02	1.369	
+neurexin_iv_caspr	junction_context	hmic	other cestode	signature_secreted_or_membrane	multilabel	1.0	10139	0.986	panel	72.02	1.369	
+enolase	moonlighting_context	hmic	other cestode	signature	multilabel	3.0	10139	2.959	panel	72.02	4.108	
+enolase	moonlighting_context	hmic	other cestode	signature_secreted_or_membrane	multilabel	0.0	10139	0.0	panel	72.02	0.0	
+annexin	moonlighting_context	hmic	other cestode	signature	multilabel	24.0	10139	23.671	panel	72.02	32.867	
+annexin	moonlighting_context	hmic	other cestode	signature_secreted_or_membrane	multilabel	0.0	10139	0.0	panel	72.02	0.0	
+protein_14_3_3	moonlighting_context	hmic	other cestode	signature	multilabel	6.0	10139	5.918	panel	72.02	8.217	
+protein_14_3_3	moonlighting_context	hmic	other cestode	signature_secreted_or_membrane	multilabel	0.0	10139	0.0	panel	72.02	0.0	
+oncosphere_antigen_family_OAF	reference	hmic	other cestode	signature	multilabel	0.0	10139	0.0	reference_from_antigen_team	72.02	0.0	
+oncosphere_antigen_family_OAF	reference	hmic	other cestode	signature_secreted_or_membrane	multilabel	0.0	10139	0.0	reference_from_antigen_team	72.02	0.0	
+oncA_like_FnIII_group	reference	hmic	other cestode	signature	multilabel	0.0	10139	0.0	reference_from_antigen_team	72.02	0.0	
+oncA_like_FnIII_group	reference	hmic	other cestode	signature_secreted_or_membrane	multilabel	0.0	10139	0.0	reference_from_antigen_team	72.02	0.0	
+tetraspanin	host_interface	mcor	other cestode	signature	multilabel	38.0	14704	25.843	panel	67.12	38.503	
+tetraspanin	host_interface	mcor	other cestode	signature_secreted_or_membrane	multilabel	37.0	14704	25.163	panel	67.12	37.49	
+gp50	host_interface	mcor	other cestode	signature	multilabel	0.0	14704	0.0	panel	67.12	0.0	
+gp50	host_interface	mcor	other cestode	signature_secreted_or_membrane	multilabel	0.0	14704	0.0	panel	67.12	0.0	
+taeniidae_antigen_8kDa	host_interface	mcor	other cestode	signature	multilabel	1.0	14704	0.68	panel	67.12	1.013	
+taeniidae_antigen_8kDa	host_interface	mcor	other cestode	signature_secreted_or_membrane	multilabel	1.0	14704	0.68	panel	67.12	1.013	
+kunitz	host_interface	mcor	other cestode	signature	multilabel	27.0	14704	18.362	panel	67.12	27.357	
+kunitz	host_interface	mcor	other cestode	signature_secreted_or_membrane	multilabel	16.0	14704	10.881	panel	67.12	16.212	
+papain_c1	host_interface	mcor	other cestode	signature	multilabel	8.0	14704	5.441	panel	67.12	8.106	
+papain_c1	host_interface	mcor	other cestode	signature_secreted_or_membrane	multilabel	5.0	14704	3.4	panel	67.12	5.066	
+trypsin_s1	host_interface	mcor	other cestode	signature	multilabel	6.0	14704	4.081	panel	67.12	6.079	
+trypsin_s1	host_interface	mcor	other cestode	signature_secreted_or_membrane	multilabel	5.0	14704	3.4	panel	67.12	5.066	
+fasciclin	adhesion_candidate_not_in_config	mcor	other cestode	signature	multilabel	3.0	14704	2.04	panel	67.12	3.04	
+fasciclin	adhesion_candidate_not_in_config	mcor	other cestode	signature_secreted_or_membrane	multilabel	2.0	14704	1.36	panel	67.12	2.026	
+glypican	adhesion_candidate_not_in_config	mcor	other cestode	signature	multilabel	4.0	14704	2.72	panel	67.12	4.053	
+glypican	adhesion_candidate_not_in_config	mcor	other cestode	signature_secreted_or_membrane	multilabel	1.0	14704	0.68	panel	67.12	1.013	
+syndecan	adhesion_candidate_not_in_config	mcor	other cestode	signature	multilabel	1.0	14704	0.68	panel	67.12	1.013	
+syndecan	adhesion_candidate_not_in_config	mcor	other cestode	signature_secreted_or_membrane	multilabel	1.0	14704	0.68	panel	67.12	1.013	
+cd36	adhesion_candidate_not_in_config	mcor	other cestode	signature	multilabel	9.0	14704	6.121	panel	67.12	9.119	
+cd36	adhesion_candidate_not_in_config	mcor	other cestode	signature_secreted_or_membrane	multilabel	3.0	14704	2.04	panel	67.12	3.04	
+innexin	junction_context	mcor	other cestode	signature	multilabel	16.0	14704	10.881	panel	67.12	16.212	
+innexin	junction_context	mcor	other cestode	signature_secreted_or_membrane	multilabel	6.0	14704	4.081	panel	67.12	6.079	
+neurexin_iv_caspr	junction_context	mcor	other cestode	signature	multilabel	1.0	14704	0.68	panel	67.12	1.013	
+neurexin_iv_caspr	junction_context	mcor	other cestode	signature_secreted_or_membrane	multilabel	1.0	14704	0.68	panel	67.12	1.013	
+enolase	moonlighting_context	mcor	other cestode	signature	multilabel	2.0	14704	1.36	panel	67.12	2.026	
+enolase	moonlighting_context	mcor	other cestode	signature_secreted_or_membrane	multilabel	0.0	14704	0.0	panel	67.12	0.0	
+annexin	moonlighting_context	mcor	other cestode	signature	multilabel	13.0	14704	8.841	panel	67.12	13.172	
+annexin	moonlighting_context	mcor	other cestode	signature_secreted_or_membrane	multilabel	0.0	14704	0.0	panel	67.12	0.0	
+protein_14_3_3	moonlighting_context	mcor	other cestode	signature	multilabel	7.0	14704	4.761	panel	67.12	7.093	
+protein_14_3_3	moonlighting_context	mcor	other cestode	signature_secreted_or_membrane	multilabel	0.0	14704	0.0	panel	67.12	0.0	
+oncosphere_antigen_family_OAF	reference	mcor	other cestode	signature	multilabel	0.0	14704	0.0	reference_from_antigen_team	67.12	0.0	
+oncosphere_antigen_family_OAF	reference	mcor	other cestode	signature_secreted_or_membrane	multilabel	0.0	14704	0.0	reference_from_antigen_team	67.12	0.0	
+oncA_like_FnIII_group	reference	mcor	other cestode	signature	multilabel	5.0	14704	3.4	reference_from_antigen_team	67.12	5.066	
+oncA_like_FnIII_group	reference	mcor	other cestode	signature_secreted_or_membrane	multilabel	2.0	14704	1.36	reference_from_antigen_team	67.12	2.026	
+tetraspanin	host_interface	sman	trematode	signature	multilabel	52.0	9896	52.546	panel	83.49	62.937	
+tetraspanin	host_interface	sman	trematode	signature_secreted_or_membrane	multilabel	49.0	9896	49.515	panel	83.49	59.306	
+gp50	host_interface	sman	trematode	signature	multilabel	0.0	9896	0.0	panel	83.49	0.0	
+gp50	host_interface	sman	trematode	signature_secreted_or_membrane	multilabel	0.0	9896	0.0	panel	83.49	0.0	
+taeniidae_antigen_8kDa	host_interface	sman	trematode	signature	multilabel	0.0	9896	0.0	panel	83.49	0.0	
+taeniidae_antigen_8kDa	host_interface	sman	trematode	signature_secreted_or_membrane	multilabel	0.0	9896	0.0	panel	83.49	0.0	
+kunitz	host_interface	sman	trematode	signature	multilabel	18.0	9896	18.189	panel	83.49	21.786	
+kunitz	host_interface	sman	trematode	signature_secreted_or_membrane	multilabel	14.0	9896	14.147	panel	83.49	16.945	
+papain_c1	host_interface	sman	trematode	signature	multilabel	14.0	9896	14.147	panel	83.49	16.945	
+papain_c1	host_interface	sman	trematode	signature_secreted_or_membrane	multilabel	11.0	9896	11.116	panel	83.49	13.314	
+trypsin_s1	host_interface	sman	trematode	signature	multilabel	33.0	9896	33.347	panel	83.49	39.941	
+trypsin_s1	host_interface	sman	trematode	signature_secreted_or_membrane	multilabel	4.0	9896	4.042	panel	83.49	4.841	
+fasciclin	adhesion_candidate_not_in_config	sman	trematode	signature	multilabel	3.0	9896	3.032	panel	83.49	3.631	
+fasciclin	adhesion_candidate_not_in_config	sman	trematode	signature_secreted_or_membrane	multilabel	2.0	9896	2.021	panel	83.49	2.421	
+glypican	adhesion_candidate_not_in_config	sman	trematode	signature	multilabel	4.0	9896	4.042	panel	83.49	4.841	
+glypican	adhesion_candidate_not_in_config	sman	trematode	signature_secreted_or_membrane	multilabel	2.0	9896	2.021	panel	83.49	2.421	
+syndecan	adhesion_candidate_not_in_config	sman	trematode	signature	multilabel	1.0	9896	1.011	panel	83.49	1.21	
+syndecan	adhesion_candidate_not_in_config	sman	trematode	signature_secreted_or_membrane	multilabel	1.0	9896	1.011	panel	83.49	1.21	
+cd36	adhesion_candidate_not_in_config	sman	trematode	signature	multilabel	4.0	9896	4.042	panel	83.49	4.841	
+cd36	adhesion_candidate_not_in_config	sman	trematode	signature_secreted_or_membrane	multilabel	4.0	9896	4.042	panel	83.49	4.841	
+innexin	junction_context	sman	trematode	signature	multilabel	15.0	9896	15.158	panel	83.49	18.155	
+innexin	junction_context	sman	trematode	signature_secreted_or_membrane	multilabel	6.0	9896	6.063	panel	83.49	7.262	
+neurexin_iv_caspr	junction_context	sman	trematode	signature	multilabel	1.0	9896	1.011	panel	83.49	1.21	
+neurexin_iv_caspr	junction_context	sman	trematode	signature_secreted_or_membrane	multilabel	1.0	9896	1.011	panel	83.49	1.21	
+enolase	moonlighting_context	sman	trematode	signature	multilabel	2.0	9896	2.021	panel	83.49	2.421	
+enolase	moonlighting_context	sman	trematode	signature_secreted_or_membrane	multilabel	0.0	9896	0.0	panel	83.49	0.0	
+annexin	moonlighting_context	sman	trematode	signature	multilabel	14.0	9896	14.147	panel	83.49	16.945	
+annexin	moonlighting_context	sman	trematode	signature_secreted_or_membrane	multilabel	0.0	9896	0.0	panel	83.49	0.0	
+protein_14_3_3	moonlighting_context	sman	trematode	signature	multilabel	5.0	9896	5.053	panel	83.49	6.052	
+protein_14_3_3	moonlighting_context	sman	trematode	signature_secreted_or_membrane	multilabel	0.0	9896	0.0	panel	83.49	0.0	
+oncosphere_antigen_family_OAF	reference	sman	trematode	signature	multilabel	0.0	9896	0.0	reference_from_antigen_team	83.49	0.0	
+oncosphere_antigen_family_OAF	reference	sman	trematode	signature_secreted_or_membrane	multilabel	0.0	9896	0.0	reference_from_antigen_team	83.49	0.0	
+oncA_like_FnIII_group	reference	sman	trematode	signature	multilabel	0.0	9896	0.0	reference_from_antigen_team	83.49	0.0	
+oncA_like_FnIII_group	reference	sman	trematode	signature_secreted_or_membrane	multilabel	0.0	9896	0.0	reference_from_antigen_team	83.49	0.0	
+tetraspanin	host_interface	smed	free-living	signature	multilabel	59.0	17294	34.116	panel	86.16	39.596	
+tetraspanin	host_interface	smed	free-living	signature_secreted_or_membrane	multilabel	58.0	17294	33.538	panel	86.16	38.925	
+gp50	host_interface	smed	free-living	signature	multilabel	0.0	17294	0.0	panel	86.16	0.0	
+gp50	host_interface	smed	free-living	signature_secreted_or_membrane	multilabel	0.0	17294	0.0	panel	86.16	0.0	
+taeniidae_antigen_8kDa	host_interface	smed	free-living	signature	multilabel	0.0	17294	0.0	panel	86.16	0.0	
+taeniidae_antigen_8kDa	host_interface	smed	free-living	signature_secreted_or_membrane	multilabel	0.0	17294	0.0	panel	86.16	0.0	
+kunitz	host_interface	smed	free-living	signature	multilabel	5.0	17294	2.891	panel	86.16	3.356	
+kunitz	host_interface	smed	free-living	signature_secreted_or_membrane	multilabel	5.0	17294	2.891	panel	86.16	3.356	
+papain_c1	host_interface	smed	free-living	signature	multilabel	20.0	17294	11.565	panel	86.16	13.422	
+papain_c1	host_interface	smed	free-living	signature_secreted_or_membrane	multilabel	18.0	17294	10.408	panel	86.16	12.08	
+trypsin_s1	host_interface	smed	free-living	signature	multilabel	27.0	17294	15.612	panel	86.16	18.12	
+trypsin_s1	host_interface	smed	free-living	signature_secreted_or_membrane	multilabel	16.0	17294	9.252	panel	86.16	10.738	
+fasciclin	adhesion_candidate_not_in_config	smed	free-living	signature	multilabel	3.0	17294	1.735	panel	86.16	2.013	
+fasciclin	adhesion_candidate_not_in_config	smed	free-living	signature_secreted_or_membrane	multilabel	3.0	17294	1.735	panel	86.16	2.013	
+glypican	adhesion_candidate_not_in_config	smed	free-living	signature	multilabel	3.0	17294	1.735	panel	86.16	2.013	
+glypican	adhesion_candidate_not_in_config	smed	free-living	signature_secreted_or_membrane	multilabel	3.0	17294	1.735	panel	86.16	2.013	
+syndecan	adhesion_candidate_not_in_config	smed	free-living	signature	multilabel	2.0	17294	1.156	panel	86.16	1.342	
+syndecan	adhesion_candidate_not_in_config	smed	free-living	signature_secreted_or_membrane	multilabel	2.0	17294	1.156	panel	86.16	1.342	
+cd36	adhesion_candidate_not_in_config	smed	free-living	signature	multilabel	2.0	17294	1.156	panel	86.16	1.342	
+cd36	adhesion_candidate_not_in_config	smed	free-living	signature_secreted_or_membrane	multilabel	2.0	17294	1.156	panel	86.16	1.342	
+innexin	junction_context	smed	free-living	signature	multilabel	67.0	17294	38.742	panel	86.16	44.965	
+innexin	junction_context	smed	free-living	signature_secreted_or_membrane	multilabel	41.0	17294	23.708	panel	86.16	27.516	
+neurexin_iv_caspr	junction_context	smed	free-living	signature	multilabel	1.0	17294	0.578	panel	86.16	0.671	
+neurexin_iv_caspr	junction_context	smed	free-living	signature_secreted_or_membrane	multilabel	1.0	17294	0.578	panel	86.16	0.671	
+enolase	moonlighting_context	smed	free-living	signature	multilabel	4.0	17294	2.313	panel	86.16	2.684	
+enolase	moonlighting_context	smed	free-living	signature_secreted_or_membrane	multilabel	0.0	17294	0.0	panel	86.16	0.0	
+annexin	moonlighting_context	smed	free-living	signature	multilabel	3.0	17294	1.735	panel	86.16	2.013	
+annexin	moonlighting_context	smed	free-living	signature_secreted_or_membrane	multilabel	0.0	17294	0.0	panel	86.16	0.0	
+protein_14_3_3	moonlighting_context	smed	free-living	signature	multilabel	10.0	17294	5.782	panel	86.16	6.711	
+protein_14_3_3	moonlighting_context	smed	free-living	signature_secreted_or_membrane	multilabel	0.0	17294	0.0	panel	86.16	0.0	
+oncosphere_antigen_family_OAF	reference	smed	free-living	signature	multilabel	0.0	17294	0.0	reference_from_antigen_team	86.16	0.0	
+oncosphere_antigen_family_OAF	reference	smed	free-living	signature_secreted_or_membrane	multilabel	0.0	17294	0.0	reference_from_antigen_team	86.16	0.0	
+oncA_like_FnIII_group	reference	smed	free-living	signature	multilabel	0.0	17294	0.0	reference_from_antigen_team	86.16	0.0	
+oncA_like_FnIII_group	reference	smed	free-living	signature_secreted_or_membrane	multilabel	0.0	17294	0.0	reference_from_antigen_team	86.16	0.0	
+tetraspanin	host_interface	mlig	free-living	signature	multilabel	170.0	49013	34.685	panel	85.86	40.397	
+tetraspanin	host_interface	mlig	free-living	signature_secreted_or_membrane	multilabel	158.0	49013	32.236	panel	85.86	37.545	
+gp50	host_interface	mlig	free-living	signature	multilabel	0.0	49013	0.0	panel	85.86	0.0	
+gp50	host_interface	mlig	free-living	signature_secreted_or_membrane	multilabel	0.0	49013	0.0	panel	85.86	0.0	
+taeniidae_antigen_8kDa	host_interface	mlig	free-living	signature	multilabel	0.0	49013	0.0	panel	85.86	0.0	
+taeniidae_antigen_8kDa	host_interface	mlig	free-living	signature_secreted_or_membrane	multilabel	0.0	49013	0.0	panel	85.86	0.0	
+kunitz	host_interface	mlig	free-living	signature	multilabel	13.0	49013	2.652	panel	85.86	3.089	
+kunitz	host_interface	mlig	free-living	signature_secreted_or_membrane	multilabel	7.0	49013	1.428	panel	85.86	1.663	
+papain_c1	host_interface	mlig	free-living	signature	multilabel	28.0	49013	5.713	panel	85.86	6.654	
+papain_c1	host_interface	mlig	free-living	signature_secreted_or_membrane	multilabel	19.0	49013	3.877	panel	85.86	4.515	
+trypsin_s1	host_interface	mlig	free-living	signature	multilabel	44.0	49013	8.977	panel	85.86	10.456	
+trypsin_s1	host_interface	mlig	free-living	signature_secreted_or_membrane	multilabel	25.0	49013	5.101	panel	85.86	5.941	
+fasciclin	adhesion_candidate_not_in_config	mlig	free-living	signature	multilabel	8.0	49013	1.632	panel	85.86	1.901	
+fasciclin	adhesion_candidate_not_in_config	mlig	free-living	signature_secreted_or_membrane	multilabel	4.0	49013	0.816	panel	85.86	0.951	
+glypican	adhesion_candidate_not_in_config	mlig	free-living	signature	multilabel	6.0	49013	1.224	panel	85.86	1.426	
+glypican	adhesion_candidate_not_in_config	mlig	free-living	signature_secreted_or_membrane	multilabel	5.0	49013	1.02	panel	85.86	1.188	
+syndecan	adhesion_candidate_not_in_config	mlig	free-living	signature	multilabel	8.0	49013	1.632	panel	85.86	1.901	
+syndecan	adhesion_candidate_not_in_config	mlig	free-living	signature_secreted_or_membrane	multilabel	8.0	49013	1.632	panel	85.86	1.901	
+cd36	adhesion_candidate_not_in_config	mlig	free-living	signature	multilabel	16.0	49013	3.264	panel	85.86	3.802	
+cd36	adhesion_candidate_not_in_config	mlig	free-living	signature_secreted_or_membrane	multilabel	13.0	49013	2.652	panel	85.86	3.089	
+innexin	junction_context	mlig	free-living	signature	multilabel	112.0	49013	22.851	panel	85.86	26.614	
+innexin	junction_context	mlig	free-living	signature_secreted_or_membrane	multilabel	69.0	49013	14.078	panel	85.86	16.396	
+neurexin_iv_caspr	junction_context	mlig	free-living	signature	multilabel	4.0	49013	0.816	panel	85.86	0.951	
+neurexin_iv_caspr	junction_context	mlig	free-living	signature_secreted_or_membrane	multilabel	4.0	49013	0.816	panel	85.86	0.951	
+enolase	moonlighting_context	mlig	free-living	signature	multilabel	6.0	49013	1.224	panel	85.86	1.426	
+enolase	moonlighting_context	mlig	free-living	signature_secreted_or_membrane	multilabel	0.0	49013	0.0	panel	85.86	0.0	
+annexin	moonlighting_context	mlig	free-living	signature	multilabel	20.0	49013	4.081	panel	85.86	4.753	
+annexin	moonlighting_context	mlig	free-living	signature_secreted_or_membrane	multilabel	0.0	49013	0.0	panel	85.86	0.0	
+protein_14_3_3	moonlighting_context	mlig	free-living	signature	multilabel	28.0	49013	5.713	panel	85.86	6.654	
+protein_14_3_3	moonlighting_context	mlig	free-living	signature_secreted_or_membrane	multilabel	0.0	49013	0.0	panel	85.86	0.0	
+oncosphere_antigen_family_OAF	reference	mlig	free-living	signature	multilabel	0.0	49013	0.0	reference_from_antigen_team	85.86	0.0	
+oncosphere_antigen_family_OAF	reference	mlig	free-living	signature_secreted_or_membrane	multilabel	0.0	49013	0.0	reference_from_antigen_team	85.86	0.0	
+oncA_like_FnIII_group	reference	mlig	free-living	signature	multilabel	0.0	49013	0.0	reference_from_antigen_team	85.86	0.0	
+oncA_like_FnIII_group	reference	mlig	free-living	signature_secreted_or_membrane	multilabel	0.0	49013	0.0	reference_from_antigen_team	85.86	0.0	
+tetraspanin	host_interface	hsap	host	signature	multilabel	33.0	20647	15.983	panel	100.0	15.983	
+tetraspanin	host_interface	hsap	host	signature_secreted_or_membrane	multilabel	28.0	20647	13.561	panel	100.0	13.561	
+gp50	host_interface	hsap	host	signature	multilabel	0.0	20647	0.0	panel	100.0	0.0	
+gp50	host_interface	hsap	host	signature_secreted_or_membrane	multilabel	0.0	20647	0.0	panel	100.0	0.0	
+taeniidae_antigen_8kDa	host_interface	hsap	host	signature	multilabel	0.0	20647	0.0	panel	100.0	0.0	
+taeniidae_antigen_8kDa	host_interface	hsap	host	signature_secreted_or_membrane	multilabel	0.0	20647	0.0	panel	100.0	0.0	
+kunitz	host_interface	hsap	host	signature	multilabel	17.0	20647	8.234	panel	100.0	8.234	
+kunitz	host_interface	hsap	host	signature_secreted_or_membrane	multilabel	16.0	20647	7.749	panel	100.0	7.749	
+papain_c1	host_interface	hsap	host	signature	multilabel	13.0	20647	6.296	panel	100.0	6.296	
+papain_c1	host_interface	hsap	host	signature_secreted_or_membrane	multilabel	13.0	20647	6.296	panel	100.0	6.296	
+trypsin_s1	host_interface	hsap	host	signature	multilabel	119.0	20647	57.635	panel	100.0	57.635	
+trypsin_s1	host_interface	hsap	host	signature_secreted_or_membrane	multilabel	93.0	20647	45.043	panel	100.0	45.043	
+fasciclin	adhesion_candidate_not_in_config	hsap	host	signature	multilabel	4.0	20647	1.937	panel	100.0	1.937	
+fasciclin	adhesion_candidate_not_in_config	hsap	host	signature_secreted_or_membrane	multilabel	4.0	20647	1.937	panel	100.0	1.937	
+glypican	adhesion_candidate_not_in_config	hsap	host	signature	multilabel	6.0	20647	2.906	panel	100.0	2.906	
+glypican	adhesion_candidate_not_in_config	hsap	host	signature_secreted_or_membrane	multilabel	6.0	20647	2.906	panel	100.0	2.906	
+syndecan	adhesion_candidate_not_in_config	hsap	host	signature	multilabel	4.0	20647	1.937	panel	100.0	1.937	
+syndecan	adhesion_candidate_not_in_config	hsap	host	signature_secreted_or_membrane	multilabel	4.0	20647	1.937	panel	100.0	1.937	
+cd36	adhesion_candidate_not_in_config	hsap	host	signature	multilabel	3.0	20647	1.453	panel	100.0	1.453	
+cd36	adhesion_candidate_not_in_config	hsap	host	signature_secreted_or_membrane	multilabel	2.0	20647	0.969	panel	100.0	0.969	
+innexin	junction_context	hsap	host	signature	multilabel	3.0	20647	1.453	panel	100.0	1.453	
+innexin	junction_context	hsap	host	signature_secreted_or_membrane	multilabel	2.0	20647	0.969	panel	100.0	0.969	
+neurexin_iv_caspr	junction_context	hsap	host	signature	multilabel	7.0	20647	3.39	panel	100.0	3.39	
+neurexin_iv_caspr	junction_context	hsap	host	signature_secreted_or_membrane	multilabel	7.0	20647	3.39	panel	100.0	3.39	
+enolase	moonlighting_context	hsap	host	signature	multilabel	4.0	20647	1.937	panel	100.0	1.937	
+enolase	moonlighting_context	hsap	host	signature_secreted_or_membrane	multilabel	0.0	20647	0.0	panel	100.0	0.0	
+annexin	moonlighting_context	hsap	host	signature	multilabel	14.0	20647	6.781	panel	100.0	6.781	
+annexin	moonlighting_context	hsap	host	signature_secreted_or_membrane	multilabel	0.0	20647	0.0	panel	100.0	0.0	
+protein_14_3_3	moonlighting_context	hsap	host	signature	multilabel	7.0	20647	3.39	panel	100.0	3.39	
+protein_14_3_3	moonlighting_context	hsap	host	signature_secreted_or_membrane	multilabel	0.0	20647	0.0	panel	100.0	0.0	
+oncosphere_antigen_family_OAF	reference	hsap	host	signature	multilabel	0.0	20647	0.0	reference_from_antigen_team	100.0	0.0	
+oncosphere_antigen_family_OAF	reference	hsap	host	signature_secreted_or_membrane	multilabel	0.0	20647	0.0	reference_from_antigen_team	100.0	0.0	
+oncA_like_FnIII_group	reference	hsap	host	signature	multilabel	0.0	20647	0.0	reference_from_antigen_team	100.0	0.0	
+oncA_like_FnIII_group	reference	hsap	host	signature_secreted_or_membrane	multilabel	0.0	20647	0.0	reference_from_antigen_team	100.0	0.0	
+tetraspanin	host_interface	sscr	host	signature	multilabel	35.0	22800	15.351	panel	97.62	15.725	
+tetraspanin	host_interface	sscr	host	signature_secreted_or_membrane	multilabel	31.0	22800	13.596	panel	97.62	13.928	
+gp50	host_interface	sscr	host	signature	multilabel	0.0	22800	0.0	panel	97.62	0.0	
+gp50	host_interface	sscr	host	signature_secreted_or_membrane	multilabel	0.0	22800	0.0	panel	97.62	0.0	
+taeniidae_antigen_8kDa	host_interface	sscr	host	signature	multilabel	0.0	22800	0.0	panel	97.62	0.0	
+taeniidae_antigen_8kDa	host_interface	sscr	host	signature_secreted_or_membrane	multilabel	0.0	22800	0.0	panel	97.62	0.0	
+kunitz	host_interface	sscr	host	signature	multilabel	26.0	22800	11.404	panel	97.62	11.682	
+kunitz	host_interface	sscr	host	signature_secreted_or_membrane	multilabel	20.0	22800	8.772	panel	97.62	8.986	
+papain_c1	host_interface	sscr	host	signature	multilabel	13.0	22800	5.702	panel	97.62	5.841	
+papain_c1	host_interface	sscr	host	signature_secreted_or_membrane	multilabel	13.0	22800	5.702	panel	97.62	5.841	
+trypsin_s1	host_interface	sscr	host	signature	multilabel	136.0	22800	59.649	panel	97.62	61.103	
+trypsin_s1	host_interface	sscr	host	signature_secreted_or_membrane	multilabel	94.0	22800	41.228	panel	97.62	42.233	
+fasciclin	adhesion_candidate_not_in_config	sscr	host	signature	multilabel	6.0	22800	2.632	panel	97.62	2.696	
+fasciclin	adhesion_candidate_not_in_config	sscr	host	signature_secreted_or_membrane	multilabel	5.0	22800	2.193	panel	97.62	2.246	
+glypican	adhesion_candidate_not_in_config	sscr	host	signature	multilabel	6.0	22800	2.632	panel	97.62	2.696	
+glypican	adhesion_candidate_not_in_config	sscr	host	signature_secreted_or_membrane	multilabel	6.0	22800	2.632	panel	97.62	2.696	
+syndecan	adhesion_candidate_not_in_config	sscr	host	signature	multilabel	7.0	22800	3.07	panel	97.62	3.145	
+syndecan	adhesion_candidate_not_in_config	sscr	host	signature_secreted_or_membrane	multilabel	7.0	22800	3.07	panel	97.62	3.145	
+cd36	adhesion_candidate_not_in_config	sscr	host	signature	multilabel	6.0	22800	2.632	panel	97.62	2.696	
+cd36	adhesion_candidate_not_in_config	sscr	host	signature_secreted_or_membrane	multilabel	5.0	22800	2.193	panel	97.62	2.246	
+innexin	junction_context	sscr	host	signature	multilabel	2.0	22800	0.877	panel	97.62	0.899	
+innexin	junction_context	sscr	host	signature_secreted_or_membrane	multilabel	2.0	22800	0.877	panel	97.62	0.899	
+neurexin_iv_caspr	junction_context	sscr	host	signature	multilabel	5.0	22800	2.193	panel	97.62	2.246	
+neurexin_iv_caspr	junction_context	sscr	host	signature_secreted_or_membrane	multilabel	4.0	22800	1.754	panel	97.62	1.797	
+enolase	moonlighting_context	sscr	host	signature	multilabel	5.0	22800	2.193	panel	97.62	2.246	
+enolase	moonlighting_context	sscr	host	signature_secreted_or_membrane	multilabel	0.0	22800	0.0	panel	97.62	0.0	
+annexin	moonlighting_context	sscr	host	signature	multilabel	14.0	22800	6.14	panel	97.62	6.29	
+annexin	moonlighting_context	sscr	host	signature_secreted_or_membrane	multilabel	0.0	22800	0.0	panel	97.62	0.0	
+protein_14_3_3	moonlighting_context	sscr	host	signature	multilabel	10.0	22800	4.386	panel	97.62	4.493	
+protein_14_3_3	moonlighting_context	sscr	host	signature_secreted_or_membrane	multilabel	0.0	22800	0.0	panel	97.62	0.0	
+oncosphere_antigen_family_OAF	reference	sscr	host	signature	multilabel	0.0	22800	0.0	reference_from_antigen_team	97.62	0.0	
+oncosphere_antigen_family_OAF	reference	sscr	host	signature_secreted_or_membrane	multilabel	0.0	22800	0.0	reference_from_antigen_team	97.62	0.0	
+oncA_like_FnIII_group	reference	sscr	host	signature	multilabel	0.0	22800	0.0	reference_from_antigen_team	97.62	0.0	
+oncA_like_FnIII_group	reference	sscr	host	signature_secreted_or_membrane	multilabel	0.0	22800	0.0	reference_from_antigen_team	97.62	0.0	
+tetraspanin	host_interface	gsal	monogenean	signature	multilabel	19.0	15411	12.329	panel	48.66	25.337	
+gp50	host_interface	gsal	monogenean	signature	multilabel	0.0	15411	0.0	panel	48.66	0.0	
+taeniidae_antigen_8kDa	host_interface	gsal	monogenean	signature	multilabel	0.0	15411	0.0	panel	48.66	0.0	
+kunitz	host_interface	gsal	monogenean	signature	multilabel	15.0	15411	9.733	panel	48.66	20.003	
+papain_c1	host_interface	gsal	monogenean	signature	multilabel	13.0	15411	8.436	panel	48.66	17.336	
+trypsin_s1	host_interface	gsal	monogenean	signature	multilabel	40.0	15411	25.955	panel	48.66	53.34	
+fasciclin	adhesion_candidate_not_in_config	gsal	monogenean	signature	multilabel	2.0	15411	1.298	panel	48.66	2.667	
+glypican	adhesion_candidate_not_in_config	gsal	monogenean	signature	multilabel	2.0	15411	1.298	panel	48.66	2.667	
+syndecan	adhesion_candidate_not_in_config	gsal	monogenean	signature	multilabel	1.0	15411	0.649	panel	48.66	1.334	
+cd36	adhesion_candidate_not_in_config	gsal	monogenean	signature	multilabel	1.0	15411	0.649	panel	48.66	1.334	
+innexin	junction_context	gsal	monogenean	signature	multilabel	25.0	15411	16.222	panel	48.66	33.338	
+neurexin_iv_caspr	junction_context	gsal	monogenean	signature	multilabel	0.0	15411	0.0	panel	48.66	0.0	
+enolase	moonlighting_context	gsal	monogenean	signature	multilabel	2.0	15411	1.298	panel	48.66	2.667	
+annexin	moonlighting_context	gsal	monogenean	signature	multilabel	13.0	15411	8.436	panel	48.66	17.336	
+protein_14_3_3	moonlighting_context	gsal	monogenean	signature	multilabel	7.0	15411	4.542	panel	48.66	9.335	
+tetraspanin	host_interface	fhep	trematode	signature	multilabel	44.0	15986	27.524	panel	73.21	37.596	
+gp50	host_interface	fhep	trematode	signature	multilabel	0.0	15986	0.0	panel	73.21	0.0	
+taeniidae_antigen_8kDa	host_interface	fhep	trematode	signature	multilabel	0.0	15986	0.0	panel	73.21	0.0	
+kunitz	host_interface	fhep	trematode	signature	multilabel	18.0	15986	11.26	panel	73.21	15.38	
+papain_c1	host_interface	fhep	trematode	signature	multilabel	81.0	15986	50.669	panel	73.21	69.211	
+trypsin_s1	host_interface	fhep	trematode	signature	multilabel	9.0	15986	5.63	panel	73.21	7.69	
+fasciclin	adhesion_candidate_not_in_config	fhep	trematode	signature	multilabel	3.0	15986	1.877	panel	73.21	2.563	
+glypican	adhesion_candidate_not_in_config	fhep	trematode	signature	multilabel	4.0	15986	2.502	panel	73.21	3.418	
+syndecan	adhesion_candidate_not_in_config	fhep	trematode	signature	multilabel	2.0	15986	1.251	panel	73.21	1.709	
+cd36	adhesion_candidate_not_in_config	fhep	trematode	signature	multilabel	3.0	15986	1.877	panel	73.21	2.563	
+innexin	junction_context	fhep	trematode	signature	multilabel	23.0	15986	14.388	panel	73.21	19.652	
+neurexin_iv_caspr	junction_context	fhep	trematode	signature	multilabel	1.0	15986	0.626	panel	73.21	0.854	
+enolase	moonlighting_context	fhep	trematode	signature	multilabel	2.0	15986	1.251	panel	73.21	1.709	
+annexin	moonlighting_context	fhep	trematode	signature	multilabel	6.0	15986	3.753	panel	73.21	5.127	
+protein_14_3_3	moonlighting_context	fhep	trematode	signature	multilabel	12.0	15986	7.507	panel	73.21	10.253	
+tetraspanin	host_interface	mgig	lophotrochozoan outgroup	signature	multilabel	68.0	30270	22.464	panel	95.39	23.55	
+gp50	host_interface	mgig	lophotrochozoan outgroup	signature	multilabel	0.0	30270	0.0	panel	95.39	0.0	
+taeniidae_antigen_8kDa	host_interface	mgig	lophotrochozoan outgroup	signature	multilabel	0.0	30270	0.0	panel	95.39	0.0	
+kunitz	host_interface	mgig	lophotrochozoan outgroup	signature	multilabel	50.0	30270	16.518	panel	95.39	17.316	
+papain_c1	host_interface	mgig	lophotrochozoan outgroup	signature	multilabel	18.0	30270	5.946	panel	95.39	6.234	
+trypsin_s1	host_interface	mgig	lophotrochozoan outgroup	signature	multilabel	37.0	30270	12.223	panel	95.39	12.814	
+fasciclin	adhesion_candidate_not_in_config	mgig	lophotrochozoan outgroup	signature	multilabel	27.0	30270	8.92	panel	95.39	9.351	
+glypican	adhesion_candidate_not_in_config	mgig	lophotrochozoan outgroup	signature	multilabel	2.0	30270	0.661	panel	95.39	0.693	
+syndecan	adhesion_candidate_not_in_config	mgig	lophotrochozoan outgroup	signature	multilabel	1.0	30270	0.33	panel	95.39	0.346	
+cd36	adhesion_candidate_not_in_config	mgig	lophotrochozoan outgroup	signature	multilabel	2.0	30270	0.661	panel	95.39	0.693	
+innexin	junction_context	mgig	lophotrochozoan outgroup	signature	multilabel	17.0	30270	5.616	panel	95.39	5.888	
+neurexin_iv_caspr	junction_context	mgig	lophotrochozoan outgroup	signature	multilabel	1.0	30270	0.33	panel	95.39	0.346	
+enolase	moonlighting_context	mgig	lophotrochozoan outgroup	signature	multilabel	2.0	30270	0.661	panel	95.39	0.693	
+annexin	moonlighting_context	mgig	lophotrochozoan outgroup	signature	multilabel	11.0	30270	3.634	panel	95.39	3.81	
+protein_14_3_3	moonlighting_context	mgig	lophotrochozoan outgroup	signature	multilabel	4.0	30270	1.321	panel	95.39	1.385	
+tetraspanin	host_interface	lgig	lophotrochozoan outgroup	signature	multilabel	39.0	23656	16.486	panel	88.24	18.683	
+gp50	host_interface	lgig	lophotrochozoan outgroup	signature	multilabel	0.0	23656	0.0	panel	88.24	0.0	
+taeniidae_antigen_8kDa	host_interface	lgig	lophotrochozoan outgroup	signature	multilabel	0.0	23656	0.0	panel	88.24	0.0	
+kunitz	host_interface	lgig	lophotrochozoan outgroup	signature	multilabel	27.0	23656	11.414	panel	88.24	12.935	
+papain_c1	host_interface	lgig	lophotrochozoan outgroup	signature	multilabel	22.0	23656	9.3	panel	88.24	10.539	
+trypsin_s1	host_interface	lgig	lophotrochozoan outgroup	signature	multilabel	57.0	23656	24.095	panel	88.24	27.307	
+fasciclin	adhesion_candidate_not_in_config	lgig	lophotrochozoan outgroup	signature	multilabel	9.0	23656	3.805	panel	88.24	4.312	
+glypican	adhesion_candidate_not_in_config	lgig	lophotrochozoan outgroup	signature	multilabel	4.0	23656	1.691	panel	88.24	1.916	
+syndecan	adhesion_candidate_not_in_config	lgig	lophotrochozoan outgroup	signature	multilabel	2.0	23656	0.845	panel	88.24	0.958	
+cd36	adhesion_candidate_not_in_config	lgig	lophotrochozoan outgroup	signature	multilabel	2.0	23656	0.845	panel	88.24	0.958	
+innexin	junction_context	lgig	lophotrochozoan outgroup	signature	multilabel	12.0	23656	5.073	panel	88.24	5.749	
+neurexin_iv_caspr	junction_context	lgig	lophotrochozoan outgroup	signature	multilabel	1.0	23656	0.423	panel	88.24	0.479	
+enolase	moonlighting_context	lgig	lophotrochozoan outgroup	signature	multilabel	2.0	23656	0.845	panel	88.24	0.958	
+annexin	moonlighting_context	lgig	lophotrochozoan outgroup	signature	multilabel	16.0	23656	6.764	panel	88.24	7.665	
+protein_14_3_3	moonlighting_context	lgig	lophotrochozoan outgroup	signature	multilabel	4.0	23656	1.691	panel	88.24	1.916	
+tetraspanin	host_interface	ctel	lophotrochozoan outgroup	signature	multilabel	50.0	31824	15.711	panel	89.88	17.48	
+gp50	host_interface	ctel	lophotrochozoan outgroup	signature	multilabel	0.0	31824	0.0	panel	89.88	0.0	
+taeniidae_antigen_8kDa	host_interface	ctel	lophotrochozoan outgroup	signature	multilabel	0.0	31824	0.0	panel	89.88	0.0	
+kunitz	host_interface	ctel	lophotrochozoan outgroup	signature	multilabel	36.0	31824	11.312	panel	89.88	12.586	
+papain_c1	host_interface	ctel	lophotrochozoan outgroup	signature	multilabel	17.0	31824	5.342	panel	89.88	5.943	
+trypsin_s1	host_interface	ctel	lophotrochozoan outgroup	signature	multilabel	41.0	31824	12.883	panel	89.88	14.334	
+fasciclin	adhesion_candidate_not_in_config	ctel	lophotrochozoan outgroup	signature	multilabel	2.0	31824	0.628	panel	89.88	0.699	
+glypican	adhesion_candidate_not_in_config	ctel	lophotrochozoan outgroup	signature	multilabel	3.0	31824	0.943	panel	89.88	1.049	
+syndecan	adhesion_candidate_not_in_config	ctel	lophotrochozoan outgroup	signature	multilabel	1.0	31824	0.314	panel	89.88	0.35	
+cd36	adhesion_candidate_not_in_config	ctel	lophotrochozoan outgroup	signature	multilabel	4.0	31824	1.257	panel	89.88	1.398	
+innexin	junction_context	ctel	lophotrochozoan outgroup	signature	multilabel	29.0	31824	9.113	panel	89.88	10.139	
+neurexin_iv_caspr	junction_context	ctel	lophotrochozoan outgroup	signature	multilabel	0.0	31824	0.0	panel	89.88	0.0	
+enolase	moonlighting_context	ctel	lophotrochozoan outgroup	signature	multilabel	3.0	31824	0.943	panel	89.88	1.049	
+annexin	moonlighting_context	ctel	lophotrochozoan outgroup	signature	multilabel	13.0	31824	4.085	panel	89.88	4.545	
+protein_14_3_3	moonlighting_context	ctel	lophotrochozoan outgroup	signature	multilabel	2.0	31824	0.628	panel	89.88	0.699	
+tetraspanin	host_interface	mlig_c95	free-living	signature	multilabel	76.0	25598	29.69	panel	85.86	34.579	
+tetraspanin	host_interface	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	69.0	25598	26.955	panel	85.86	31.394	
+gp50	host_interface	mlig_c95	free-living	signature	multilabel	0.0	25598	0.0	panel	85.86	0.0	
+gp50	host_interface	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	0.0	25598	0.0	panel	85.86	0.0	
+taeniidae_antigen_8kDa	host_interface	mlig_c95	free-living	signature	multilabel	0.0	25598	0.0	panel	85.86	0.0	
+taeniidae_antigen_8kDa	host_interface	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	0.0	25598	0.0	panel	85.86	0.0	
+kunitz	host_interface	mlig_c95	free-living	signature	multilabel	7.0	25598	2.735	panel	85.86	3.185	
+kunitz	host_interface	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	4.0	25598	1.563	panel	85.86	1.82	
+papain_c1	host_interface	mlig_c95	free-living	signature	multilabel	13.0	25598	5.079	panel	85.86	5.915	
+papain_c1	host_interface	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	9.0	25598	3.516	panel	85.86	4.095	
+trypsin_s1	host_interface	mlig_c95	free-living	signature	multilabel	21.0	25598	8.204	panel	85.86	9.555	
+trypsin_s1	host_interface	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	12.0	25598	4.688	panel	85.86	5.46	
+fasciclin	adhesion_candidate_not_in_config	mlig_c95	free-living	signature	multilabel	4.0	25598	1.563	panel	85.86	1.82	
+fasciclin	adhesion_candidate_not_in_config	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	3.0	25598	1.172	panel	85.86	1.365	
+glypican	adhesion_candidate_not_in_config	mlig_c95	free-living	signature	multilabel	4.0	25598	1.563	panel	85.86	1.82	
+glypican	adhesion_candidate_not_in_config	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	3.0	25598	1.172	panel	85.86	1.365	
+syndecan	adhesion_candidate_not_in_config	mlig_c95	free-living	signature	multilabel	5.0	25598	1.953	panel	85.86	2.275	
+syndecan	adhesion_candidate_not_in_config	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	5.0	25598	1.953	panel	85.86	2.275	
+cd36	adhesion_candidate_not_in_config	mlig_c95	free-living	signature	multilabel	6.0	25598	2.344	panel	85.86	2.73	
+cd36	adhesion_candidate_not_in_config	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	5.0	25598	1.953	panel	85.86	2.275	
+innexin	junction_context	mlig_c95	free-living	signature	multilabel	50.0	25598	19.533	panel	85.86	22.75	
+innexin	junction_context	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	30.0	25598	11.72	panel	85.86	13.65	
+neurexin_iv_caspr	junction_context	mlig_c95	free-living	signature	multilabel	2.0	25598	0.781	panel	85.86	0.91	
+neurexin_iv_caspr	junction_context	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	2.0	25598	0.781	panel	85.86	0.91	
+enolase	moonlighting_context	mlig_c95	free-living	signature	multilabel	3.0	25598	1.172	panel	85.86	1.365	
+enolase	moonlighting_context	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	0.0	25598	0.0	panel	85.86	0.0	
+annexin	moonlighting_context	mlig_c95	free-living	signature	multilabel	8.0	25598	3.125	panel	85.86	3.64	
+annexin	moonlighting_context	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	0.0	25598	0.0	panel	85.86	0.0	
+protein_14_3_3	moonlighting_context	mlig_c95	free-living	signature	multilabel	11.0	25598	4.297	panel	85.86	5.005	
+protein_14_3_3	moonlighting_context	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	0.0	25598	0.0	panel	85.86	0.0	
+oncosphere_antigen_family_OAF	reference	mlig_c95	free-living	signature	multilabel	0.0	25598	0.0	reference_from_antigen_team	85.86	0.0	
+oncosphere_antigen_family_OAF	reference	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	0.0	25598	0.0	reference_from_antigen_team	85.86	0.0	
+oncA_like_FnIII_group	reference	mlig_c95	free-living	signature	multilabel	0.0	25598	0.0	reference_from_antigen_team	85.86	0.0	
+oncA_like_FnIII_group	reference	mlig_c95	free-living	signature_secreted_or_membrane	multilabel	0.0	25598	0.0	reference_from_antigen_team	85.86	0.0	

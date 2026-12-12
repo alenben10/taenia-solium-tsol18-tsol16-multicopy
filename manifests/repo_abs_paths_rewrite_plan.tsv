@@ -1,0 +1,17 @@
+file	n_lines_changed	n_occurrences	n_keep_as_record	import_os_added	owner	group
+workflow/00_env/VERSIONS.txt	0	1	1	no	module, read by other teams (00/01/02/05)	nothing to rewrite (records only)
+workflow/03_search/README.md	1	1	0	no	driver-protected (03/04/07)	apply-after-driver
+workflow/03_search/lib/common.sh	1	2	0	no	driver-protected (03/04/07)	apply-after-driver
+workflow/06_expression/environment.lock.yml	0	1	1	no	other team	nothing to rewrite (records only)
+workflow/07_run/README.md	2	2	0	no	driver-protected (03/04/07)	apply-after-driver
+workflow/07_run/postprocess_domains.sh	1	1	0	no	driver-protected (03/04/07)	apply-after-driver
+workflow/07_run/run_all_genomes.sh	2	2	0	no	driver-protected (03/04/07)	apply-after-driver
+workflow/07_run/run_completeness.sh	1	1	0	no	driver-protected (03/04/07)	apply-after-driver
+workflow/12_reads/environment.lock.yml	0	1	1	no	other team	nothing to rewrite (records only)
+workflow/repo_tools/rewrite_abs_paths.py	0	13	13	yes	mine	nothing to rewrite (records only)
+config/paths.local.yml	0	10	10	no	mine	nothing to rewrite (records only)
+config/paths.local.yml.example	0	10	10	no	mine	nothing to rewrite (records only)
+tests/v2/test_repo_rewriter.py	0	21	21	yes	mine	nothing to rewrite (records only)
+envs/EXTERNAL_TOOLS.md	0	2	2	no	mine	nothing to rewrite (records only)
+envs/adhesome-quant.lock.yml	0	1	1	no	mine	nothing to rewrite (records only)
+envs/adhesome-reads.lock.yml	0	1	1	no	mine	nothing to rewrite (records only)

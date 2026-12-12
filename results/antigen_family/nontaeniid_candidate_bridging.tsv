@@ -1,0 +1,520 @@
+group	analysis	target_class	metric	value	detail
+MCOR_FAM	a_group_hmm_search	mcor:oncA_like	best_domain_bits	96.8	mcor|MCU_014176|MCU_014176-RA
+MCOR_FAM	a_group_hmm_search	mcor:generic_FnIII_PfamGA	best_domain_bits	88.5	mcor|MCU_006833|MCU_006833-RA
+MCOR_FAM	a_group_hmm_search	tsol_wbps:generic_FnIII_PfamGA	best_domain_bits	55.1	tsol_wbps|TsM_000955400|TsM_000955400
+MCOR_FAM	a_group_hmm_search	egra:OAF_member	best_domain_bits	51.4	egra|ECG_08219|ECG_08219
+MCOR_FAM	a_group_hmm_search	htae:generic_FnIII_PfamGA	best_domain_bits	50.5	htae|TTAC_0000463801|TTAC_0000463801-mRNA-1
+MCOR_FAM	a_group_hmm_search	tasi:generic_FnIII_PfamGA	best_domain_bits	48.5	tasi|TASs00195g09016|TASs00195g09016m00001
+MCOR_FAM	a_group_hmm_search	emul:OAF_member	best_domain_bits	48.3	emul|EmuJ_000554200|EmuJ_000554200.1
+MCOR_FAM	a_group_hmm_search	tsag:generic_FnIII_PfamGA	best_domain_bits	47.9	tsag|TSAs00136g09226|TSAs00136g09226m00001
+MCOR_FAM	a_group_hmm_search	tmul:OAF_member	best_domain_bits	47.9	tmul|Tm1G005208|Tm1G005208
+MCOR_FAM	a_group_hmm_search	tmul:generic_FnIII_PfamGA	best_domain_bits	45.4	tmul|Tm5G011521|Tm5G011521
+MCOR_FAM	a_group_hmm_search	tsag:OAF_member	best_domain_bits	44.3	tsag|TSAs00309g10634|TSAs00309g10634m00001
+MCOR_FAM	a_group_hmm_search	tasi:OAF_member	best_domain_bits	43.4	tasi|TASs01834g12526|TASs01834g12526m00001
+MCOR_FAM	a_group_hmm_search	noncestode_generic_unit	best_domain_bits	43.1	BGU|hsap|HGNC:2172|Q02246/809-911
+MCOR_FAM	a_group_hmm_search	tsag:oncA_like	best_domain_bits	41.7	tsag|TSAs00068g07499|TSAs00068g07499m00001
+MCOR_FAM	a_group_hmm_search	tasi:oncA_like	best_domain_bits	40.8	tasi|TASs00209g09141|TASs00209g09141m00001
+MCOR_FAM	a_group_hmm_search	tsol_wbps:OAF_member	best_domain_bits	39.9	tsol_wbps|TsM_000655300|TsM_000655300
+MCOR_FAM	a_group_hmm_search	tasi:other	best_domain_bits	38.3	tasi|TASs01180g11984|TASs01180g11984m00001
+MCOR_FAM	a_group_hmm_search	tsag:other	best_domain_bits	37.0	tsag|TSAs00256g10278|TSAs00256g10278m00001
+MCOR_FAM	a_group_hmm_search	htae:OAF_member	best_domain_bits	36.9	htae|TTAC_0001147201|TTAC_0001147201-mRNA-1
+MCOR_FAM	a_group_hmm_search	tsol_wbps:oncA_like	best_domain_bits	36.8	tsol_wbps|TsM_000855200|TsM_000855200
+MCOR_FAM	a_group_hmm_search	tmul:oncA_like	best_domain_bits	36.6	tmul|Tm4G010477|Tm4G010477
+MCOR_FAM	a_group_hmm_search	tcra:protein	best_domain_bits	35.6	tcra|KAL5105806.1
+MCOR_FAM	a_group_hmm_search	tmul:other	best_domain_bits	34.8	tmul|Tm2G006349|Tm2G006349
+MCOR_FAM	a_group_hmm_search	egra:generic_FnIII_PfamGA	best_domain_bits	29.9	egra|ECG_09388|ECG_09388
+MCOR_FAM	a_group_hmm_search	htae:oncA_like	best_domain_bits	29.8	htae|TTAC_0001150301|TTAC_0001150301-mRNA-1
+MCOR_FAM	a_group_hmm_search	OAF_seed_unit	best_domain_bits	27.4	FAMU|OAF18|E3VWN2/24-121
+MCOR_FAM	a_group_hmm_search	mcor:other	best_domain_bits	27.2	mcor|MCU_013282|MCU_013282-RA
+MCOR_FAM	a_group_hmm_search	mexp:orf	best_domain_bits	26.5	mexp|orf2146899|36-128
+MCOR_FAM	a_group_hmm_search	dcan:orf	best_domain_bits	25.8	dcan|orf581849|4-102
+MCOR_FAM	a_group_hmm_search	hdim:orf	best_domain_bits	25.7	hdim|orf4861861|2-87
+MCOR_FAM	a_group_hmm_search	emul:generic_FnIII_PfamGA	best_domain_bits	23.4	emul|EmuJ_001082700|EmuJ_001082700.1
+MCOR_FAM	a_group_hmm_search	hnan:orf	best_domain_bits	22.7	hnan|orf1674452|5-98
+MCOR_FAM	a_group_hmm_search	egra:oncA_like	best_domain_bits	22.5	egra|ECG_08139|ECG_08139
+MCOR_FAM	a_group_hmm_search	hdim:protein	best_domain_bits	21.8	hdim|KAN1747899.1
+MCOR_FAM	a_group_hmm_search	hdim_wbps:protein	best_domain_bits	20.7	hdim_wbps|WMSIL1_LOCUS3421
+MCOR_FAM	a_group_hmm_search	hnan:protein	best_domain_bits	20.7	hnan|HNAJ_0000139701-mRNA-1
+MCOR_FAM	a_group_hmm_search	oncA_seed_unit	best_domain_bits	18.2	FAMU|OAFhtA|P22080/1-92
+MCOR_FAM	a_group_hmm_search	hmic:generic_FnIII_PfamGA	best_domain_bits	17.3	hmic|HmN_000272900|HmN_000272900
+MCOR_FAM	a_group_hmm_search	emul:oncA_like	best_domain_bits	15.9	emul|EmuJ_000411000|EmuJ_000411000.1
+MCOR_FAM	a_group_hmm_search	egra:other	best_domain_bits	12.6	egra|ECG_04775|ECG_04775
+MCOR_FAM	a_group_hmm_search	emul:other	best_domain_bits	12.6	emul|EmuJ_000962900|EmuJ_000962900.1
+MCOR_FAM	a_group_hmm_search	hmic:other	best_domain_bits	11.8	hmic|HmN_000218500|HmN_000218500
+MCOR_FAM	a_group_hmm_search	htae:other	best_domain_bits	9.7	htae|TTAC_0000104601|TTAC_0000104601-mRNA-1
+MCOR_FAM	a_group_hmm_search	tsol_wbps:other	best_domain_bits	8.2	tsol_wbps|TsM_000615000|TsM_000615000
+null_hmic_OG0005527	a_group_hmm_search	hnan:protein	best_domain_bits	127.9	hnan|HNAJ_0001078901-mRNA-1
+null_hmic_OG0005527	a_group_hmm_search	hnan:orf	best_domain_bits	113.9	hnan|orf1915846|10-106
+null_hmic_OG0005527	a_group_hmm_search	hdim_wbps:protein	best_domain_bits	106.0	hdim_wbps|WMSIL1_LOCUS400.6
+null_hmic_OG0005527	a_group_hmm_search	hdim:protein	best_domain_bits	105.4	hdim|KAN1751869.1
+null_hmic_OG0005527	a_group_hmm_search	hdim:orf	best_domain_bits	91.0	hdim|orf3058221|4-100
+null_hmic_OG0005527	a_group_hmm_search	tasi:generic_FnIII_PfamGA	best_domain_bits	38.1	tasi|TASs00088g07053|TASs00088g07053m00001
+null_hmic_OG0005527	a_group_hmm_search	tsag:generic_FnIII_PfamGA	best_domain_bits	38.1	tsag|TSAs00051g06468|TSAs00051g06468m00001
+null_hmic_OG0005527	a_group_hmm_search	egra:generic_FnIII_PfamGA	best_domain_bits	38.0	egra|ECG_09388|ECG_09388
+null_hmic_OG0005527	a_group_hmm_search	tsol_wbps:generic_FnIII_PfamGA	best_domain_bits	37.2	tsol_wbps|TsM_001007400|TsM_001007400
+null_hmic_OG0005527	a_group_hmm_search	mcor:generic_FnIII_PfamGA	best_domain_bits	36.7	mcor|MCU_009971|MCU_009971-RA
+null_hmic_OG0005527	a_group_hmm_search	tmul:generic_FnIII_PfamGA	best_domain_bits	35.2	tmul|Tm1G003530|Tm1G003530
+null_hmic_OG0005527	a_group_hmm_search	tcra:protein	best_domain_bits	34.6	tcra|KAL5107083.1
+null_hmic_OG0005527	a_group_hmm_search	htae:generic_FnIII_PfamGA	best_domain_bits	33.9	htae|TTAC_0000673201|TTAC_0000673201-mRNA-1
+null_hmic_OG0005527	a_group_hmm_search	dcan:orf	best_domain_bits	33.5	dcan|orf2162153|21-115
+null_hmic_OG0005527	a_group_hmm_search	mexp:orf	best_domain_bits	33.2	mexp|orf3722667|8-101
+null_hmic_OG0005527	a_group_hmm_search	tmul:other	best_domain_bits	32.9	tmul|Tm5G010729|Tm5G010729
+null_hmic_OG0005527	a_group_hmm_search	emul:generic_FnIII_PfamGA	best_domain_bits	30.8	emul|EmuJ_001082700|EmuJ_001082700.1
+null_hmic_OG0005527	a_group_hmm_search	noncestode_generic_unit	best_domain_bits	30.1	BGU|hsap|HGNC:9668|P23468/708-822
+null_hmic_OG0005527	a_group_hmm_search	egra:other	best_domain_bits	29.1	egra|ECG_09389|ECG_09389
+null_hmic_OG0005527	a_group_hmm_search	tsag:other	best_domain_bits	25.9	tsag|TSAs00010g02423|TSAs00010g02423m00001
+null_hmic_OG0005527	a_group_hmm_search	emul:other	best_domain_bits	24.8	emul|EmuJ_001149700|EmuJ_001149700.1
+null_hmic_OG0005527	a_group_hmm_search	htae:OAF_member	best_domain_bits	24.6	htae|TTAC_0000155701|TTAC_0000155701-mRNA-1
+null_hmic_OG0005527	a_group_hmm_search	tsag:oncA_like	best_domain_bits	24.6	tsag|TSAs00181g09722|TSAs00181g09722m00001
+null_hmic_OG0005527	a_group_hmm_search	OAF_seed_unit	best_domain_bits	24.0	FAMU|OAF45W|Q8MUG8/128-220
+null_hmic_OG0005527	a_group_hmm_search	tasi:other	best_domain_bits	24.0	tasi|TASs00005g01502|TASs00005g01502m00001
+null_hmic_OG0005527	a_group_hmm_search	mcor:other	best_domain_bits	22.9	mcor|MCU_011998|MCU_011998-RA
+null_hmic_OG0005527	a_group_hmm_search	egra:OAF_member	best_domain_bits	21.7	egra|ECG_06026|ECG_06026
+null_hmic_OG0005527	a_group_hmm_search	htae:other	best_domain_bits	20.7	htae|TTAC_0000939401|TTAC_0000939401-mRNA-1
+null_hmic_OG0005527	a_group_hmm_search	tsol_wbps:oncA_like	best_domain_bits	19.0	tsol_wbps|TsM_000855200|TsM_000855200
+null_hmic_OG0005527	a_group_hmm_search	tmul:OAF_member	best_domain_bits	18.9	tmul|Tm1G005082|Tm1G005082
+null_hmic_OG0005527	a_group_hmm_search	emul:OAF_member	best_domain_bits	18.8	emul|EmuJ_000554200|EmuJ_000554200.1
+null_hmic_OG0005527	a_group_hmm_search	tsol_wbps:OAF_member	best_domain_bits	18.4	tsol_wbps|TsM_001003000|TsM_001003000
+null_hmic_OG0005527	a_group_hmm_search	mcor:oncA_like	best_domain_bits	17.6	mcor|MCU_013284|MCU_013284-RA
+null_hmic_OG0005527	a_group_hmm_search	tsag:OAF_member	best_domain_bits	17.1	tsag|TSAs00073g07694|TSAs00073g07694m00001
+null_hmic_OG0005527	a_group_hmm_search	tasi:OAF_member	best_domain_bits	16.9	tasi|TASs00247g09428|TASs00247g09428m00001
+null_hmic_OG0005527	a_group_hmm_search	tasi:oncA_like	best_domain_bits	16.1	tasi|TASs00584g10925|TASs00584g10925m00001
+null_hmic_OG0005527	a_group_hmm_search	tmul:oncA_like	best_domain_bits	14.6	tmul|Tm4G010477|Tm4G010477
+null_hmic_OG0005527	a_group_hmm_search	tsol_wbps:other	best_domain_bits	12.9	tsol_wbps|TsM_001055800|TsM_001055800
+null_hmic_OG0005527	a_group_hmm_search	htae:oncA_like	best_domain_bits	10.9	htae|TTAC_0000556401|TTAC_0000556401-mRNA-1
+null_hmic_OG0005527	a_group_hmm_search	emul:oncA_like	best_domain_bits	9.6	emul|EmuJ_000411000|EmuJ_000411000.1
+null_hmic_OG0010616	a_group_hmm_search	hnan:orf	best_domain_bits	72.1	hnan|orf2794986|11-81
+null_hmic_OG0010616	a_group_hmm_search	hnan:protein	best_domain_bits	70.2	hnan|HNAJ_0000702501-mRNA-1
+null_hmic_OG0010616	a_group_hmm_search	hdim_wbps:protein	best_domain_bits	48.3	hdim_wbps|WMSIL1_LOCUS8600
+null_hmic_OG0010616	a_group_hmm_search	hdim:orf	best_domain_bits	47.3	hdim|orf4280878|39-106
+null_hmic_OG0010616	a_group_hmm_search	hdim:protein	best_domain_bits	47.2	hdim|KAN1748717.1
+null_hmic_OG0010616	a_group_hmm_search	mexp:orf	best_domain_bits	43.3	mexp|orf2467848|6-72
+null_hmic_OG0010616	a_group_hmm_search	dcan:orf	best_domain_bits	33.7	dcan|orf1361062|69-138
+null_hmic_OG0010616	a_group_hmm_search	noncestode_generic_unit	best_domain_bits	28.0	BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_group_hmm_search	tsag:oncA_like	best_domain_bits	27.3	tsag|TSAs01534g12840|TSAs01534g12840m00001
+null_hmic_OG0010616	a_group_hmm_search	egra:oncA_like	best_domain_bits	27.2	egra|ECG_08383|ECG_08383
+null_hmic_OG0010616	a_group_hmm_search	tasi:oncA_like	best_domain_bits	24.9	tasi|TASs00445g10511|TASs00445g10511m00001
+null_hmic_OG0010616	a_group_hmm_search	tcra:protein	best_domain_bits	24.8	tcra|KAL5103113.1
+null_hmic_OG0010616	a_group_hmm_search	htae:oncA_like	best_domain_bits	24.7	htae|TTAC_0001120401|TTAC_0001120401-mRNA-1
+null_hmic_OG0010616	a_group_hmm_search	tmul:oncA_like	best_domain_bits	24.6	tmul|Tm4G010480|Tm4G010480
+null_hmic_OG0010616	a_group_hmm_search	tmul:other	best_domain_bits	24.4	tmul|Tm3G008322|Tm3G008322
+null_hmic_OG0010616	a_group_hmm_search	emul:oncA_like	best_domain_bits	23.6	emul|EmuJ_000411000|EmuJ_000411000.1
+null_hmic_OG0010616	a_group_hmm_search	mcor:generic_FnIII_PfamGA	best_domain_bits	23.1	mcor|MCU_010314|MCU_010314-RC
+null_hmic_OG0010616	a_group_hmm_search	oncA_seed_unit	best_domain_bits	22.2	FAMU|OAFhtA|P22080/1-92
+null_hmic_OG0010616	a_group_hmm_search	tsol_wbps:oncA_like	best_domain_bits	22.1	tsol_wbps|TsM_000905300|TsM_000905300
+null_hmic_OG0010616	a_group_hmm_search	htae:generic_FnIII_PfamGA	best_domain_bits	21.7	htae|TTAC_0000245601|TTAC_0000245601-mRNA-1
+null_hmic_OG0010616	a_group_hmm_search	tsag:other	best_domain_bits	21.6	tsag|TSAs00047g06204|TSAs00047g06204m00001
+null_hmic_OG0010616	a_group_hmm_search	tsol_wbps:other	best_domain_bits	21.6	tsol_wbps|TsM_000256600|TsM_000256600
+null_hmic_OG0010616	a_group_hmm_search	tasi:other	best_domain_bits	21.6	tasi|TASs00031g04353|TASs00031g04353m00001
+null_hmic_OG0010616	a_group_hmm_search	tmul:generic_FnIII_PfamGA	best_domain_bits	20.4	tmul|Tm7G012547|Tm7G012547
+null_hmic_OG0010616	a_group_hmm_search	emul:generic_FnIII_PfamGA	best_domain_bits	20.0	emul|EmuJ_000981300|EmuJ_000981300.1
+null_hmic_OG0010616	a_group_hmm_search	egra:generic_FnIII_PfamGA	best_domain_bits	20.0	egra|ECG_04623|ECG_04623
+null_hmic_OG0010616	a_group_hmm_search	tsag:generic_FnIII_PfamGA	best_domain_bits	17.4	tsag|TSAs00595g11746|TSAs00595g11746m00001
+null_hmic_OG0010616	a_group_hmm_search	tasi:generic_FnIII_PfamGA	best_domain_bits	16.8	tasi|TASs00049g05455|TASs00049g05455m00001
+null_hmic_OG0010616	a_group_hmm_search	tsol_wbps:generic_FnIII_PfamGA	best_domain_bits	16.7	tsol_wbps|TsM_000312700|TsM_000312700
+null_hmic_OG0010616	a_group_hmm_search	egra:other	best_domain_bits	15.5	egra|ECG_09686|ECG_09686
+null_hmic_OG0010616	a_group_hmm_search	mcor:oncA_like	best_domain_bits	15.0	mcor|MCU_014176|MCU_014176-RA
+null_hmic_OG0010616	a_group_hmm_search	htae:other	best_domain_bits	12.9	htae|TTAC_0000589601|TTAC_0000589601-mRNA-1
+null_hmic_OG0010616	a_group_hmm_search	emul:other	best_domain_bits	11.4	emul|EmuJ_000835300|EmuJ_000835300.1
+null_hmic_OG0010616	a_group_hmm_search	mcor:other	best_domain_bits	11.0	mcor|MCU_013022|MCU_013022-RA
+null_hmic_OG0010616	a_group_hmm_search	tmul:OAF_member	best_domain_bits	3.8	tmul|Tm7G012758|Tm7G012758
+null_MCOR_reversed	a_group_hmm_search	mexp:orf	best_domain_bits	19.1	mexp|orf2912812|3-93
+null_MCOR_reversed	a_group_hmm_search	dcan:orf	best_domain_bits	17.8	dcan|orf3588900|2-53
+null_MCOR_reversed	a_group_hmm_search	hnan:orf	best_domain_bits	15.3	hnan|orf2340943|3-70
+null_MCOR_reversed	a_group_hmm_search	hdim:orf	best_domain_bits	14.2	hdim|orf4184370|1-24
+null_MCOR_shuffled	a_group_hmm_search	hdim:orf	best_domain_bits	14.5	hdim|orf2239676|15-91
+null_MCOR_shuffled	a_group_hmm_search	dcan:orf	best_domain_bits	14.0	dcan|orf2156326|1-78
+null_MCOR_shuffled	a_group_hmm_search	mexp:orf	best_domain_bits	13.7	mexp|orf3123306|4-42
+null_MCOR_shuffled	a_group_hmm_search	mcor:other	best_domain_bits	12.1	mcor|MCU_002486|MCU_002486-RC
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-82.0	mcor|MCU_006833|MCU_006833-RA/1-89; OAF 0.0 ; oncA 0.0 ; generic 82.0 CGU|mcor|MCU_013683|MCU_013683-RA/17-70
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-135.1	mcor|MCU_006833|MCU_006833-RA/102-199; OAF 15.3 FAMU|OAF18|B3FEB8/23-121; oncA 44.6 FAMU|OAFhtA|P22080/123-208; generic 150.4 CGU|mcor|MCU_005642|MCU_005642-RA/1-92
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-36.4	mcor|MCU_006833|MCU_006833-RA/209-303; OAF 0.0 ; oncA 29.6 FAMU|OAFhtA|P22080/1-92; generic 36.4 CGU|tsol_wbps|TsM_000497000|TsM_000497000/86-183
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-157.4	mcor|MCU_014176|MCU_014176-RA/1-94; OAF 0.0 ; oncA 40.0 FAMU|OAFhtA|P22080/123-208; generic 157.4 CGU|mcor|MCU_006833|MCU_006833-RA/109-205
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-129.3	mcor|MCU_014176|MCU_014176-RA/104-184; OAF 0.0 ; oncA 22.7 FAMU|OAFhtA|P22080/1-92; generic 129.3 CGU|mcor|MCU_006833|MCU_006833-RA/212-307
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-134.0	mcor|MCU_005642|MCU_005642-RA/1-84; OAF 17.7 FAMU|OAF18|B3FEB8/23-121; oncA 26.7 FAMU|OAFhtA|P22080/123-208; generic 151.7 CGU|mcor|MCU_006833|MCU_006833-RA/109-205
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-188.7	mcor|MCU_005516|MCU_005516-RA/360-454; OAF 0.0 ; oncA 0.0 ; generic 188.7 CGU|tsol_wbps|TsM_000213800|TsM_000213800/433-539
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-82.3	mcor|MCU_008457|MCU_008457-RB/407-502; OAF 12.2 FAMU|OAF45W|Q94808/126-223; oncA 0.0 ; generic 94.5 CGU|mcor|MCU_009971|MCU_009971-RA/297-392
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-149.2	mcor|MCU_013793|MCU_013793-RA/1-88; OAF 0.0 ; oncA 0.0 ; generic 149.2 CGU|mcor|MCU_013527|MCU_013527-RA/1-93
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-143.1	mcor|MCU_013793|MCU_013793-RA/95-178; OAF 0.0 ; oncA 0.0 ; generic 143.1 CGU|mcor|MCU_013527|MCU_013527-RA/95-188
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-81.7	mcor|MCU_010282|MCU_010282-RD/713-802; OAF 15.1 FAMU|OAF45W|Q8MUH2/22-120; oncA 0.0 ; generic 96.8 CGU|mcor|MCU_009584|MCU_009584-RB/611-703
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-148.9	mcor|MCU_013527|MCU_013527-RA/1-85; OAF 0.0 ; oncA 0.0 ; generic 148.9 CGU|mcor|MCU_013793|MCU_013793-RA/3-95
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-149.0	mcor|MCU_013527|MCU_013527-RA/96-179; OAF 0.0 ; oncA 13.1 FAMU|OAFhtA|P22080/1-92; generic 149.0 CGU|mcor|MCU_013793|MCU_013793-RA/97-190
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-95.9	mcor|MCU_009584|MCU_009584-RB/608-694; OAF 0.0 ; oncA 0.0 ; generic 95.9 CGU|mcor|MCU_010282|MCU_010282-RD/716-807
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-89.7	mcor|MCU_009971|MCU_009971-RA/295-390; OAF 14.3 FAMU|OAF45W|Q708D9/27-119; oncA 0.0 ; generic 104.0 CGU|mcor|MCU_010888|MCU_010888-RB/857-953
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-81.4	mcor|MCU_013683|MCU_013683-RA/15-70; OAF 0.0 ; oncA 0.0 ; generic 81.4 CGU|mcor|MCU_006833|MCU_006833-RA/1-98
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-128.5	mcor|MCU_013643|MCU_013643-RA/12-99; OAF 0.0 ; oncA 0.0 ; generic 128.5 CGU|mcor|MCU_013040|MCU_013040-RA/15-107
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-47.2	mcor|MCU_013282|MCU_013282-RA/1-68; OAF 0.0 ; oncA 0.0 ; generic 47.2 CGU|mcor|MCU_006833|MCU_006833-RA/109-205
+MCOR_FAM	a_bridging_homologue	hnan	OAF_minus_generic_bits	-205.0	hnan|HNAJ_0000139701-mRNA-1/14-105; OAF 0.0 ; oncA 0.0 ; generic 205.0 CGU|hmic|HmN_003044200|HmN_003044200/658-766
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-124.9	hdim|KAN1747899.1/136-226; OAF 0.0 ; oncA 0.0 ; generic 124.9 CGU|hmic|HmN_000144500|HmN_000144500/219-308
+MCOR_FAM	a_bridging_homologue	mcor	OAF_minus_generic_bits	-75.3	mcor|MCU_001730|MCU_001730-RA/61-160; OAF 12.8 FAMU|OAF95|B2LY47/1-102; oncA 0.0 ; generic 88.1 CGU|tsol_wbps|TsM_001007400|TsM_001007400/264-371
+MCOR_FAM	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-129.5	hdim_wbps|WMSIL1_LOCUS3421/162-252; OAF 0.0 ; oncA 12.9 FAMU|OAFhtA|P22080/1-92; generic 129.5 CGU|hmic|HmN_000144500|HmN_000144500/219-308
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-42.6	hdim|KAN1755178.1/117-200; OAF 0.0 ; oncA 0.0 ; generic 42.6 CGU|tsol_wbps|TsM_001066600|TsM_001066600/119-221
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-42.6	hdim|KAN1755177.1/117-200; OAF 0.0 ; oncA 0.0 ; generic 42.6 CGU|tsol_wbps|TsM_001066600|TsM_001066600/119-221
+MCOR_FAM	a_bridging_homologue	dcan	OAF_minus_generic_bits	-188.2	dcan|orf581849|4-102; OAF 0.0 ; oncA 0.0 ; generic 188.2 CGU|emul|EmuJ_000655700|EmuJ_000655700.1/652-760
+MCOR_FAM	a_bridging_homologue	dcan	OAF_minus_generic_bits	-109.4	dcan|orf3259128|3-96; OAF 0.0 ; oncA 0.0 ; generic 109.4 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/567-673
+MCOR_FAM	a_bridging_homologue	dcan	OAF_minus_generic_bits	-178.1	dcan|orf2988074|39-123; OAF 0.0 ; oncA 0.0 ; generic 178.1 CGU|tsol_wbps|TsM_000521200|TsM_000521200/101-202
+MCOR_FAM	a_bridging_homologue	dcan	OAF_minus_generic_bits	-72.7	dcan|orf2162143|24-114; OAF 0.0 ; oncA 0.0 ; generic 72.7 CGU|tsol_wbps|TsM_000929600|TsM_000929600/367-463
+MCOR_FAM	a_bridging_homologue	dcan	OAF_minus_generic_bits	-190.1	dcan|orf1492869|6-110; OAF 0.0 ; oncA 0.0 ; generic 190.1 CGU|emul|EmuJ_001133800|EmuJ_001133800.1/628-734
+MCOR_FAM	a_bridging_homologue	dcan	OAF_minus_generic_bits	-69.2	dcan|orf790052|24-117; OAF 0.0 ; oncA 0.0 ; generic 69.2 CGU|tsol_wbps|TsM_000929600|TsM_000929600/367-463
+MCOR_FAM	a_bridging_homologue	mexp	OAF_minus_generic_bits	-182.7	mexp|orf2045106|12-92; OAF 0.0 ; oncA 0.0 ; generic 182.7 CGU|hmic|HmN_003043920|HmN_003043920/2424-2524
+MCOR_FAM	a_bridging_homologue	mexp	OAF_minus_generic_bits	-177.4	mexp|orf2146899|36-128; OAF 0.0 ; oncA 13.6 FAMU|OAFhtA|P22080/1-92; generic 177.4 CGU|hmic|HmN_003044200|HmN_003044200/658-766
+MCOR_FAM	a_bridging_homologue	mexp	OAF_minus_generic_bits	-58.3	mexp|orf3722307|12-95; OAF 0.0 ; oncA 0.0 ; generic 58.3 CGU|hmic|HmN_003001540|HmN_003001540/47-139
+MCOR_FAM	a_bridging_homologue	mexp	OAF_minus_generic_bits	-190.6	mexp|orf1467592|7-106; OAF 0.0 ; oncA 0.0 ; generic 190.6 CGU|emul|EmuJ_001133800|EmuJ_001133800.1/628-734
+MCOR_FAM	a_bridging_homologue	mexp	OAF_minus_generic_bits	-178.7	mexp|orf2325339|6-97; OAF 0.0 ; oncA 0.0 ; generic 178.7 CGU|hmic|HmN_003016060|HmN_003016060/537-646
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-119.6	hdim|orf4861861|2-87; OAF 0.0 ; oncA 0.0 ; generic 119.6 CGU|hmic|HmN_000144500|HmN_000144500/219-308
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-165.5	hdim|orf3863615|8-96; OAF 0.0 ; oncA 0.0 ; generic 165.5 CGU|hmic|HmN_000618400|HmN_000618400/3069-3170
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-42.3	hdim|orf47881|20-103; OAF 0.0 ; oncA 0.0 ; generic 42.3 CGU|tsol_wbps|TsM_001066600|TsM_001066600/119-221
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-194.8	hdim|orf1344986|21-115; OAF 0.0 ; oncA 0.0 ; generic 194.8 CGU|hmic|HmN_000530400|HmN_000530400/593-699
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-73.8	hdim|orf3407653|4-97; OAF 0.0 ; oncA 0.0 ; generic 73.8 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-44.4	hdim|orf3407546|38-123; OAF 0.0 ; oncA 0.0 ; generic 44.4 CGU|tsol_wbps|TsM_000214600|TsM_000214600/201-295
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-195.2	hdim|orf4790046|18-114; OAF 0.0 ; oncA 12.7 FAMU|OAFhtA|P22080/1-92; generic 195.2 CGU|hmic|HmN_003044200|HmN_003044200/658-766
+MCOR_FAM	a_bridging_homologue	hdim	OAF_minus_generic_bits	-155.7	hdim|orf2384353|31-117; OAF 0.0 ; oncA 0.0 ; generic 155.7 CGU|hmic|HmN_000272900|HmN_000272900/163-251
+MCOR_FAM	a_bridging_homologue	hnan	OAF_minus_generic_bits	-204.1	hnan|orf847394|12-93; OAF 0.0 ; oncA 0.0 ; generic 204.1 CGU|hmic|HmN_003043920|HmN_003043920/2424-2524
+MCOR_FAM	a_bridging_homologue	hnan	OAF_minus_generic_bits	-199.0	hnan|orf1674452|5-98; OAF 0.0 ; oncA 0.0 ; generic 199.0 CGU|hmic|HmN_000530400|HmN_000530400/593-699
+MCOR_FAM	a_bridging_homologue	hnan	OAF_minus_generic_bits	-203.6	hnan|orf2256231|12-101; OAF 0.0 ; oncA 0.0 ; generic 203.6 CGU|hmic|HmN_003044200|HmN_003044200/658-766
+MCOR_FAM	a_bridging_homologue	hnan	OAF_minus_generic_bits	-30.8	hnan|orf1216462|11-96; OAF 0.0 ; oncA 0.0 ; generic 30.8 CGU|tsol_wbps|TsM_001066600|TsM_001066600/119-221
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-17.0	hnan|HNAJ_0001078901-mRNA-1/10-98; OAF 0.0 ; oncA 0.0 ; generic 17.0 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-36.5	hnan|HNAJ_0001078901-mRNA-1/119-212; OAF 0.0 ; oncA 0.0 ; generic 36.5 CGU|mcor|MCU_013643|MCU_013643-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-36.5	hnan|HNAJ_0001078901-mRNA-1/208-308; OAF 0.0 ; oncA 0.0 ; generic 36.5 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-19.0	hnan|HNAJ_0001078901-mRNA-1/310-412; OAF 22.2 FAMU|OAF45W|Q708D7/28-123; oncA 0.0 ; generic 41.2 CGU|mcor|MCU_013040|MCU_013040-RA/15-107
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-21.8	hdim_wbps|WMSIL1_LOCUS400.6/5-94; OAF 0.0 ; oncA 0.0 ; generic 21.8 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-20.8	hdim_wbps|WMSIL1_LOCUS400.6/93-190; OAF 13.5 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.3 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-33.1	hdim_wbps|WMSIL1_LOCUS400.6/185-284; OAF 0.0 ; oncA 0.0 ; generic 33.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-14.3	hdim_wbps|WMSIL1_LOCUS400.6/287-389; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.4 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-21.7	hdim_wbps|WMSIL1_LOCUS400.5/39-133; OAF 0.0 ; oncA 0.0 ; generic 21.7 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-20.8	hdim_wbps|WMSIL1_LOCUS400.5/132-229; OAF 13.5 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.3 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-33.1	hdim_wbps|WMSIL1_LOCUS400.5/224-323; OAF 0.0 ; oncA 0.0 ; generic 33.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-14.3	hdim_wbps|WMSIL1_LOCUS400.5/326-428; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.4 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-21.7	hdim_wbps|WMSIL1_LOCUS400.2/39-133; OAF 0.0 ; oncA 0.0 ; generic 21.7 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-20.8	hdim_wbps|WMSIL1_LOCUS400.2/132-229; OAF 13.5 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.3 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-33.1	hdim_wbps|WMSIL1_LOCUS400.2/224-323; OAF 0.0 ; oncA 0.0 ; generic 33.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-14.2	hdim_wbps|WMSIL1_LOCUS400.2/326-428; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.3 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-21.7	hdim|KAN1751868.1/39-133; OAF 0.0 ; oncA 0.0 ; generic 21.7 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-20.8	hdim|KAN1751868.1/132-227; OAF 13.6 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.4 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-33.1	hdim|KAN1751868.1/224-323; OAF 0.0 ; oncA 0.0 ; generic 33.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-14.2	hdim|KAN1751868.1/326-428; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.3 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-21.7	hdim_wbps|WMSIL1_LOCUS400.1/39-133; OAF 0.0 ; oncA 0.0 ; generic 21.7 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-20.8	hdim_wbps|WMSIL1_LOCUS400.1/132-227; OAF 13.6 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.4 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-33.1	hdim_wbps|WMSIL1_LOCUS400.1/224-323; OAF 0.0 ; oncA 0.0 ; generic 33.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-14.2	hdim_wbps|WMSIL1_LOCUS400.1/326-428; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.3 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-21.8	hdim|KAN1751869.1/5-94; OAF 0.0 ; oncA 0.0 ; generic 21.8 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-20.8	hdim|KAN1751869.1/93-190; OAF 13.5 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.3 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-33.1	hdim|KAN1751869.1/185-284; OAF 0.0 ; oncA 0.0 ; generic 33.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-14.2	hdim|KAN1751869.1/287-389; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.3 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-21.8	hdim_wbps|WMSIL1_LOCUS400.3/5-94; OAF 0.0 ; oncA 0.0 ; generic 21.8 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-20.8	hdim_wbps|WMSIL1_LOCUS400.3/93-190; OAF 13.5 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.3 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-33.1	hdim_wbps|WMSIL1_LOCUS400.3/185-284; OAF 0.0 ; oncA 0.0 ; generic 33.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-14.2	hdim_wbps|WMSIL1_LOCUS400.3/287-389; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.3 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-20.8	hdim_wbps|WMSIL1_LOCUS400.4/9-105; OAF 13.6 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 34.4 CGU|mcor|MCU_013527|MCU_013527-RA/95-188
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-33.0	hdim_wbps|WMSIL1_LOCUS400.4/100-198; OAF 0.0 ; oncA 0.0 ; generic 33.0 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-14.2	hdim_wbps|WMSIL1_LOCUS400.4/202-304; OAF 16.1 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.3 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-82.0	mcor|MCU_010282|MCU_010282-RD/713-803; OAF 15.1 FAMU|OAF45W|Q8MUH2/22-120; oncA 0.0 ; generic 97.1 CGU|mcor|MCU_009584|MCU_009584-RB/611-703
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-163.4	mcor|MCU_010282|MCU_010282-RD/997-1097; OAF 0.0 ; oncA 0.0 ; generic 163.4 CGU|mcor|MCU_009584|MCU_009584-RB/896-988
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-77.5	hdim_wbps|WMSIL1_LOCUS1910.3/865-963; OAF 0.0 ; oncA 0.0 ; generic 77.5 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-145.7	hdim_wbps|WMSIL1_LOCUS1910.3/964-1077; OAF 0.0 ; oncA 0.0 ; generic 145.7 CGU|hmic|HmN_000267100|HmN_000267100/783-895
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-77.5	hdim|KAN1748355.1/865-963; OAF 0.0 ; oncA 0.0 ; generic 77.5 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-145.7	hdim|KAN1748355.1/964-1077; OAF 0.0 ; oncA 0.0 ; generic 145.7 CGU|hmic|HmN_000267100|HmN_000267100/783-895
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-77.5	hdim_wbps|WMSIL1_LOCUS1910.2/865-963; OAF 0.0 ; oncA 0.0 ; generic 77.5 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-145.7	hdim_wbps|WMSIL1_LOCUS1910.2/964-1077; OAF 0.0 ; oncA 0.0 ; generic 145.7 CGU|hmic|HmN_000267100|HmN_000267100/783-895
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-77.5	hdim|KAN1748356.1/865-963; OAF 0.0 ; oncA 0.0 ; generic 77.5 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-145.7	hdim|KAN1748356.1/964-1077; OAF 0.0 ; oncA 0.0 ; generic 145.7 CGU|hmic|HmN_000267100|HmN_000267100/783-895
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-101.6	mcor|MCU_010888|MCU_010888-RB/852-956; OAF 0.0 ; oncA 0.0 ; generic 101.6 CGU|mcor|MCU_009971|MCU_009971-RA/297-392
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-77.0	hnan|HNAJ_0001143501-mRNA-1/305-404; OAF 0.0 ; oncA 0.0 ; generic 77.0 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-188.4	hnan|HNAJ_0001143501-mRNA-1/405-518; OAF 16.2 FAMU|OAF95|B2LY38/1-102; oncA 0.0 ; generic 204.6 CGU|hmic|HmN_000267100|HmN_000267100/783-895
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-149.8	mcor|MCU_007501|MCU_007501-RA/235-328; OAF 0.0 ; oncA 0.0 ; generic 149.8 CGU|mcor|MCU_011768|MCU_011768-RA/206-295
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-92.8	mcor|MCU_007501|MCU_007501-RA/611-712; OAF 0.0 ; oncA 0.0 ; generic 92.8 CGU|mcor|MCU_010888|MCU_010888-RB/857-953
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-133.6	mcor|MCU_013040|MCU_013040-RA/13-107; OAF 0.0 ; oncA 0.0 ; generic 133.6 CGU|mcor|MCU_013643|MCU_013643-RA/15-107
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-164.6	mcor|MCU_013040|MCU_013040-RA/106-201; OAF 0.0 ; oncA 0.0 ; generic 164.6 CGU|mcor|MCU_013643|MCU_013643-RA/108-194
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-195.1	mcor|MCU_013040|MCU_013040-RA/198-295; OAF 0.0 ; oncA 0.0 ; generic 195.1 CGU|mcor|MCU_013643|MCU_013643-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-134.1	mcor|MCU_013643|MCU_013643-RA/12-105; OAF 0.0 ; oncA 0.0 ; generic 134.1 CGU|mcor|MCU_013040|MCU_013040-RA/15-107
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-164.6	mcor|MCU_013643|MCU_013643-RA/102-197; OAF 0.0 ; oncA 0.0 ; generic 164.6 CGU|mcor|MCU_013040|MCU_013040-RA/108-194
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-195.1	mcor|MCU_013643|MCU_013643-RA/198-295; OAF 0.0 ; oncA 14.4 FAMU|OAFhtA|P22080/205-299; generic 195.1 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-89.8	mcor|MCU_009971|MCU_009971-RA/296-398; OAF 14.1 FAMU|OAF45W|Q708D9/27-119; oncA 0.0 ; generic 103.9 CGU|mcor|MCU_010888|MCU_010888-RB/857-953
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-55.2	hdim_wbps|WMSIL1_LOCUS1910.1/311-405; OAF 0.0 ; oncA 0.0 ; generic 55.2 CGU|hmic|HmN_000267100|HmN_000267100/317-409
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-150.0	mcor|MCU_006833|MCU_006833-RA/1-91; OAF 0.0 ; oncA 0.0 ; generic 150.0 CGU|mcor|MCU_000941|MCU_000941-RD/260-360
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-129.1	mcor|MCU_006833|MCU_006833-RA/97-196; OAF 15.2 FAMU|OAF18|B3FEB8/23-121; oncA 44.5 FAMU|OAFhtA|P22080/123-208; generic 144.3 CGU|mcor|MCU_005642|MCU_005642-RA/1-92
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-95.3	mcor|MCU_007498|MCU_007498-RA/421-521; OAF 0.0 ; oncA 0.0 ; generic 95.3 CGU|mcor|MCU_010888|MCU_010888-RB/857-953
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-43.5	mcor|MCU_012368|MCU_012368-RA/411-492; OAF 0.0 ; oncA 0.0 ; generic 43.5 CGU|mcor|MCU_007501|MCU_007501-RA/237-327
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-135.4	mcor|MCU_000941|MCU_000941-RD/258-353; OAF 14.3 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 149.7 CGU|mcor|MCU_006833|MCU_006833-RA/1-98
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-82.4	mcor|MCU_008457|MCU_008457-RB/406-505; OAF 12.0 FAMU|OAF45W|Q94808/126-223; oncA 0.0 ; generic 94.4 CGU|mcor|MCU_009971|MCU_009971-RA/297-392
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-154.1	mcor|MCU_013793|MCU_013793-RA/3-100; OAF 0.0 ; oncA 0.0 ; generic 154.1 CGU|mcor|MCU_013527|MCU_013527-RA/1-93
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-159.4	mcor|MCU_013793|MCU_013793-RA/95-185; OAF 0.0 ; oncA 0.0 ; generic 159.4 CGU|mcor|MCU_013527|MCU_013527-RA/95-188
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-155.7	mcor|MCU_013527|MCU_013527-RA/1-98; OAF 0.0 ; oncA 0.0 ; generic 155.7 CGU|mcor|MCU_013793|MCU_013793-RA/3-95
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-160.0	mcor|MCU_013527|MCU_013527-RA/92-184; OAF 0.0 ; oncA 12.9 FAMU|OAFhtA|P22080/1-92; generic 160.0 CGU|mcor|MCU_013793|MCU_013793-RA/97-190
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-75.7	mcor|MCU_001730|MCU_001730-RA/60-169; OAF 13.1 FAMU|OAF95|B2LY47/1-102; oncA 0.0 ; generic 88.8 CGU|tsol_wbps|TsM_001007400|TsM_001007400/264-371
+null_hmic_OG0005527	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-34.1	hdim_wbps|WMSIL1_LOCUS2280/186-286; OAF 0.0 ; oncA 0.0 ; generic 34.1 CGU|mcor|MCU_010888|MCU_010888-RB/857-953
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-113.1	mcor|MCU_012929|MCU_012929-RA/80-175; OAF 0.0 ; oncA 0.0 ; generic 113.1 CGU|mcor|MCU_009971|MCU_009971-RA/109-200
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-102.8	mcor|MCU_011770|MCU_011770-RA/89-179; OAF 0.0 ; oncA 0.0 ; generic 102.8 CGU|mcor|MCU_010888|MCU_010888-RB/670-759
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-153.0	mcor|MCU_014808|MCU_014808-RA/16-112; OAF 11.9 FAMU|OAF95|Q8MV05/1-98; oncA 0.0 ; generic 164.9 CGU|mcor|MCU_010888|MCU_010888-RB/763-850
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-168.2	mcor|MCU_014360|MCU_014360-RA/2-94; OAF 0.0 ; oncA 0.0 ; generic 168.2 CGU|mcor|MCU_012134|MCU_012134-RA/92-181
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-121.8	mcor|MCU_011998|MCU_011998-RA/1-69; OAF 0.0 ; oncA 0.0 ; generic 121.8 CGU|mcor|MCU_009971|MCU_009971-RA/297-392
+null_hmic_OG0005527	a_bridging_homologue	mcor	OAF_minus_generic_bits	-82.3	mcor|MCU_010887|MCU_010887-RA/1-79; OAF 0.0 ; oncA 0.0 ; generic 82.3 CGU|mcor|MCU_007501|MCU_007501-RA/332-420
+null_hmic_OG0005527	a_bridging_homologue	dcan	OAF_minus_generic_bits	-14.9	dcan|orf2162153|21-115; OAF 16.3 FAMU|OAF45W|Q708D7/28-123; oncA 0.0 ; generic 31.2 BGU|hsap|HGNC:2172|Q02246/809-911
+null_hmic_OG0005527	a_bridging_homologue	dcan	OAF_minus_generic_bits	-90.5	dcan|orf3259099|21-118; OAF 13.6 FAMU|OAF45W|Q708D7/125-223; oncA 0.0 ; generic 104.1 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	dcan	OAF_minus_generic_bits	-115.1	dcan|orf3259128|7-110; OAF 0.0 ; oncA 0.0 ; generic 115.1 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/567-673
+null_hmic_OG0005527	a_bridging_homologue	dcan	OAF_minus_generic_bits	-31.2	dcan|orf2162175|2-99; OAF 0.0 ; oncA 0.0 ; generic 31.2 CGU|mcor|MCU_010888|MCU_010888-RB/857-953
+null_hmic_OG0005527	a_bridging_homologue	dcan	OAF_minus_generic_bits	-119.7	dcan|orf3259084|2-97; OAF 0.0 ; oncA 0.0 ; generic 119.7 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/374-472
+null_hmic_OG0005527	a_bridging_homologue	dcan	OAF_minus_generic_bits	-185.9	dcan|orf2988074|35-135; OAF 0.0 ; oncA 0.0 ; generic 185.9 CGU|tsol_wbps|TsM_000521200|TsM_000521200/101-202
+null_hmic_OG0005527	a_bridging_homologue	dcan	OAF_minus_generic_bits	-55.8	dcan|orf3259052|11-96; OAF 0.0 ; oncA 0.0 ; generic 55.8 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/97-191
+null_hmic_OG0005527	a_bridging_homologue	mexp	OAF_minus_generic_bits	-42.8	mexp|orf3722711|173-268; OAF 0.0 ; oncA 0.0 ; generic 42.8 CGU|mcor|MCU_010888|MCU_010888-RB/857-953
+null_hmic_OG0005527	a_bridging_homologue	mexp	OAF_minus_generic_bits	-68.8	mexp|orf3722667|8-101; OAF 0.0 ; oncA 0.0 ; generic 68.8 CGU|tsol_wbps|TsM_000929600|TsM_000929600/367-463
+null_hmic_OG0005527	a_bridging_homologue	mexp	OAF_minus_generic_bits	-58.2	mexp|orf3722307|12-98; OAF 0.0 ; oncA 0.0 ; generic 58.2 CGU|hmic|HmN_003001540|HmN_003001540/47-139
+null_hmic_OG0005527	a_bridging_homologue	mexp	OAF_minus_generic_bits	-29.4	mexp|orf3722678|4-97; OAF 0.0 ; oncA 0.0 ; generic 29.4 BGU|hsap|HGNC:18024|A1L4K1/366-469
+null_hmic_OG0005527	a_bridging_homologue	mexp	OAF_minus_generic_bits	-159.5	mexp|orf4327392|13-110; OAF 0.0 ; oncA 12.8 FAMU|OAFhtA|P22080/1-92; generic 159.5 CGU|emul|EmuJ_000952200|EmuJ_000952200.1/3070-3171
+null_hmic_OG0005527	a_bridging_homologue	mexp	OAF_minus_generic_bits	-159.5	mexp|orf4327444|13-110; OAF 0.0 ; oncA 12.8 FAMU|OAFhtA|P22080/1-92; generic 159.5 CGU|emul|EmuJ_000952200|EmuJ_000952200.1/3070-3171
+null_hmic_OG0005527	a_bridging_homologue	mexp	OAF_minus_generic_bits	-23.8	mexp|orf3722663|9-108; OAF 0.0 ; oncA 0.0 ; generic 23.8 CGU|mcor|MCU_013040|MCU_013040-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-13.5	hdim|orf3058221|4-100; OAF 16.6 FAMU|OAF18|E3VWN3/25-118; oncA 0.0 ; generic 30.1 BGU|hsap|HGNC:2214|Q02388/228-330
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-30.4	hdim|orf3058216|20-115; OAF 0.0 ; oncA 0.0 ; generic 30.4 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/469-565
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-19.8	hdim|orf3058195|23-127; OAF 13.4 FAMU|OAF45W|Q94809/35-120; oncA 0.0 ; generic 33.2 CGU|tsol_wbps|TsM_000142500|TsM_000142500/24-118
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-21.7	hdim|orf3058189|7-96; OAF 0.0 ; oncA 0.0 ; generic 21.7 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-73.7	hdim|orf3407653|2-102; OAF 0.0 ; oncA 0.0 ; generic 73.7 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-130.9	hdim|orf3407657|3-110; OAF 0.0 ; oncA 0.0 ; generic 130.9 CGU|hmic|HmN_000267100|HmN_000267100/783-895
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-171.0	hdim|orf3863615|5-105; OAF 0.0 ; oncA 0.0 ; generic 171.0 CGU|hmic|HmN_000618400|HmN_000618400/3069-3170
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-27.3	hdim|orf141301|32-125; OAF 0.0 ; oncA 0.0 ; generic 27.3 CGU|mcor|MCU_013527|MCU_013527-RA/95-188
+null_hmic_OG0005527	a_bridging_homologue	hdim	OAF_minus_generic_bits	-28.8	hdim|orf3407576|22-116; OAF 0.0 ; oncA 0.0 ; generic 28.8 CGU|mcor|MCU_011768|MCU_011768-RA/206-295
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-15.6	hnan|orf1915846|10-106; OAF 22.5 FAMU|OAF45W|Q708D7/28-123; oncA 0.0 ; generic 38.1 CGU|mcor|MCU_013040|MCU_013040-RA/15-107
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-32.6	hnan|orf1915841|1-93; OAF 0.0 ; oncA 0.0 ; generic 32.6 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-36.4	hnan|orf1915775|11-107; OAF 0.0 ; oncA 0.0 ; generic 36.4 CGU|mcor|MCU_013643|MCU_013643-RA/202-298
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-17.0	hnan|orf1915772|20-109; OAF 0.0 ; oncA 0.0 ; generic 17.0 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-174.8	hnan|orf2318242|19-125; OAF 14.9 FAMU|OAF95|B2LY47/1-102; oncA 0.0 ; generic 189.7 CGU|hmic|HmN_000267100|HmN_000267100/783-895
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-70.5	hnan|orf2318236|15-116; OAF 0.0 ; oncA 0.0 ; generic 70.5 CGU|tsol_wbps|TsM_001007400|TsM_001007400/166-266
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-192.9	hnan|orf2406556|5-108; OAF 0.0 ; oncA 0.0 ; generic 192.9 CGU|hmic|HmN_000618400|HmN_000618400/3069-3170
+null_hmic_OG0005527	a_bridging_homologue	hnan	OAF_minus_generic_bits	-213.8	hnan|orf1674452|5-105; OAF 0.0 ; oncA 0.0 ; generic 213.8 CGU|hmic|HmN_000530400|HmN_000530400/593-699
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-33.0	hnan|HNAJ_0001006801-mRNA-1/44-112; OAF 0.0 ; oncA 0.0 ; generic 33.0 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-21.7	hnan|HNAJ_0001006801-mRNA-1/180-225; OAF 0.0 ; oncA 15.0 FAMU|OAFhtA|P22080/1-92; generic 21.7 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/845-943
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-16.6	hnan|HNAJ_0001006801-mRNA-1/229-296; OAF 0.0 ; oncA 16.5 FAMU|OAFhtA|P22080/1-92; generic 16.6 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-19.9	hdim|KAN1748717.1/22-90; OAF 0.0 ; oncA 0.0 ; generic 19.9 BGU|hsap|HGNC:13770|Q8TDY8/844-943
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-18.0	hdim|KAN1748717.1/135-204; OAF 0.0 ; oncA 0.0 ; generic 18.0 CGU|emul|EmuJ_000655700|EmuJ_000655700.1/455-554
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-22.8	hdim|KAN1748717.1/233-301; OAF 0.0 ; oncA 0.0 ; generic 22.8 BGU|sscr|ENSSSCG00000003471|F1SUT8/432-530
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-21.6	hnan|HNAJ_0001112101-mRNA-1/21-89; OAF 0.0 ; oncA 0.0 ; generic 21.6 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-19.4	hnan|HNAJ_0001112101-mRNA-1/138-205; OAF 0.0 ; oncA 0.0 ; generic 19.4 BGU|sman|Smp_157620|Smp_157620.1/460-561
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-21.4	hdim|KAN1748715.1/23-90; OAF 0.0 ; oncA 0.0 ; generic 21.4 BGU|hsap|HGNC:13770|Q8TDY8/844-943
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-16.3	hdim|KAN1748715.1/137-204; OAF 0.0 ; oncA 0.0 ; generic 16.3 CGU|mcor|MCU_000538|MCU_000538-RA/101-173
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-18.2	hdim|KAN1748715.1/233-301; OAF 0.0 ; oncA 0.0 ; generic 18.2 CGU|hmic|HmN_000795000|HmN_000795000/117-211
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-24.3	hnan|HNAJ_0000702501-mRNA-1/6-73; OAF 0.0 ; oncA 0.0 ; generic 24.3 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-24.4	hnan|HNAJ_0000201001-mRNA-1/59-127; OAF 0.0 ; oncA 12.3 FAMU|OAFhtA|P22080/1-92; generic 24.4 CGU|emul|EmuJ_000655700|EmuJ_000655700.1/901-1007
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-26.6	hdim|KAN1748556.1/246-315; OAF 0.0 ; oncA 20.5 FAMU|OAFhtA|P22080/1-92; generic 26.6 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-26.6	hdim|KAN1748555.1/246-315; OAF 0.0 ; oncA 20.5 FAMU|OAFhtA|P22080/1-92; generic 26.6 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-20.9	hnan|HNAJ_0000656101-mRNA-1/6-73; OAF 0.0 ; oncA 0.0 ; generic 20.9 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-20.5	hdim_wbps|WMSIL1_LOCUS5274/31-102; OAF 0.0 ; oncA 0.0 ; generic 20.5 CGU|hmic|HmN_000618400|HmN_000618400/2970-3069
+null_hmic_OG0010616	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-26.6	hdim_wbps|WMSIL1_LOCUS5274/161-230; OAF 0.0 ; oncA 20.5 FAMU|OAFhtA|P22080/1-92; generic 26.6 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-20.4	hnan|HNAJ_0000072401-mRNA-1/20-79; OAF 0.0 ; oncA 0.0 ; generic 20.4 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-16.4	hnan|HNAJ_0000487301-mRNA-1/41-99; OAF 0.0 ; oncA 0.0 ; generic 16.4 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-23.0	hdim_wbps|WMSIL1_LOCUS10028/3-70; OAF 0.0 ; oncA 0.0 ; generic 23.0 BGU|sscr|ENSSSCG00000003471|F1SUT8/432-530
+null_hmic_OG0010616	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-23.0	hdim_wbps|WMSIL1_LOCUS8600/3-70; OAF 0.0 ; oncA 0.0 ; generic 23.0 BGU|sscr|ENSSSCG00000003471|F1SUT8/432-530
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-30.7	hnan|HNAJ_0000404701-mRNA-1/174-241; OAF 0.0 ; oncA 23.3 FAMU|OAFhtA|P22080/1-92; generic 30.7 BGU|smed|h1SMcG0013355|h1SMcT0013355.2/441-540
+null_hmic_OG0010616	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-18.2	hdim_wbps|WMSIL1_LOCUS8490.1/32-83; OAF 0.0 ; oncA 0.0 ; generic 18.2 BGU|sscr|ENSSSCG00000003471|F1SUT8/432-530
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	0.0	hnan|HNAJ_0000571701-mRNA-1/1-46; OAF 0.0 ; oncA 0.0 ; generic 0.0 
+null_hmic_OG0010616	a_bridging_homologue	mcor	OAF_minus_generic_bits	-117.4	mcor|MCU_010314|MCU_010314-RC/690-751; OAF 0.0 ; oncA 17.2 FAMU|OAFhtA|P22080/1-92; generic 117.4 CGU|emul|EmuJ_000981300|EmuJ_000981300.1/687-767
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-27.2	hnan|HNAJ_0000958201-mRNA-1/49-112; OAF 0.0 ; oncA 0.0 ; generic 27.2 BGU|hsap|HGNC:19308|Q58EX2/1720-1823
+null_hmic_OG0010616	a_bridging_homologue	hdim_wbps	OAF_minus_generic_bits	-139.2	hdim_wbps|WMSIL1_LOCUS14064/612-676; OAF 0.0 ; oncA 22.8 FAMU|OAFhtA|P22080/1-92; generic 139.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-139.2	hdim|KAN1749306.1/689-753; OAF 0.0 ; oncA 22.8 FAMU|OAFhtA|P22080/1-92; generic 139.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-139.2	hdim|KAN1749310.1/689-753; OAF 0.0 ; oncA 22.8 FAMU|OAFhtA|P22080/1-92; generic 139.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-139.2	hdim|KAN1749309.1/689-753; OAF 0.0 ; oncA 22.8 FAMU|OAFhtA|P22080/1-92; generic 139.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-139.2	hdim|KAN1749305.1/719-783; OAF 0.0 ; oncA 22.8 FAMU|OAFhtA|P22080/1-92; generic 139.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-139.2	hdim|KAN1749308.1/689-753; OAF 0.0 ; oncA 22.8 FAMU|OAFhtA|P22080/1-92; generic 139.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-139.2	hdim|KAN1749307.1/689-753; OAF 0.0 ; oncA 22.8 FAMU|OAFhtA|P22080/1-92; generic 139.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	dcan	OAF_minus_generic_bits	-37.9	dcan|orf1361062|69-138; OAF 0.0 ; oncA 25.9 FAMU|OAFhtA|P22080/1-92; generic 37.9 BGU|hsap|HGNC:12403|Q8WZ42/20710-20810
+null_hmic_OG0010616	a_bridging_homologue	dcan	OAF_minus_generic_bits	-36.9	dcan|orf1355871|99-168; OAF 0.0 ; oncA 25.7 FAMU|OAFhtA|P22080/1-92; generic 36.9 BGU|hsap|HGNC:12403|Q8WZ42/20710-20810
+null_hmic_OG0010616	a_bridging_homologue	dcan	OAF_minus_generic_bits	-36.5	dcan|orf283742|80-147; OAF 0.0 ; oncA 25.9 FAMU|OAFhtA|P22080/1-92; generic 36.5 BGU|hsap|HGNC:12403|Q8WZ42/20710-20810
+null_hmic_OG0010616	a_bridging_homologue	dcan	OAF_minus_generic_bits	-95.1	dcan|orf3384451|13-57; OAF 0.0 ; oncA 14.6 FAMU|OAFhtA|P22080/1-92; generic 95.1 CGU|emul|EmuJ_000981300|EmuJ_000981300.1/687-767
+null_hmic_OG0010616	a_bridging_homologue	mexp	OAF_minus_generic_bits	-25.1	mexp|orf2467848|6-72; OAF 0.0 ; oncA 15.7 FAMU|OAFhtA|P22080/1-92; generic 25.1 BGU|mlig|BOX15_Mlig021984g4|BOX15_Mlig021984g4/1481-1583
+null_hmic_OG0010616	a_bridging_homologue	mexp	OAF_minus_generic_bits	-21.7	mexp|orf2467814|23-96; OAF 0.0 ; oncA 19.7 FAMU|OAFhtA|P22080/1-92; generic 21.7 BGU|hsap|HGNC:2175|O94779/971-1068
+null_hmic_OG0010616	a_bridging_homologue	mexp	OAF_minus_generic_bits	-94.5	mexp|orf2750577|58-106; OAF 0.0 ; oncA 15.0 FAMU|OAFhtA|P22080/1-92; generic 94.5 CGU|emul|EmuJ_000981300|EmuJ_000981300.1/687-767
+null_hmic_OG0010616	a_bridging_homologue	mexp	OAF_minus_generic_bits	-22.0	mexp|orf2467856|1-65; OAF 0.0 ; oncA 17.4 FAMU|OAFhtA|P22080/1-92; generic 22.0 BGU|sscr|ENSSSCG00000031716|A0A5G2QWE7/699-795
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-23.0	hdim|orf4280878|39-106; OAF 0.0 ; oncA 0.0 ; generic 23.0 BGU|sscr|ENSSSCG00000003471|F1SUT8/432-530
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-20.0	hdim|orf4280829|21-87; OAF 0.0 ; oncA 0.0 ; generic 20.0 BGU|hsap|HGNC:13770|Q8TDY8/844-943
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-21.4	hdim|orf3487522|21-87; OAF 0.0 ; oncA 0.0 ; generic 21.4 BGU|hsap|HGNC:13770|Q8TDY8/844-943
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-32.2	hdim|orf1318521|121-188; OAF 0.0 ; oncA 36.6 FAMU|OAFhtA|P22080/1-92; generic 32.2 CGU|mcor|MCU_006833|MCU_006833-RA/212-307
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-18.1	hdim|orf3487571|12-79; OAF 0.0 ; oncA 0.0 ; generic 18.1 CGU|hmic|HmN_000795000|HmN_000795000/117-211
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-18.0	hdim|orf4280854|12-80; OAF 0.0 ; oncA 0.0 ; generic 18.0 CGU|emul|EmuJ_000655700|EmuJ_000655700.1/455-554
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-27.0	hdim|orf3461384|7-75; OAF 0.0 ; oncA 20.4 FAMU|OAFhtA|P22080/1-92; generic 27.0 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-16.5	hdim|orf3487547|14-80; OAF 0.0 ; oncA 0.0 ; generic 16.5 CGU|mcor|MCU_000538|MCU_000538-RA/101-173
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-101.6	hdim|orf4147775|32-79; OAF 0.0 ; oncA 22.5 FAMU|OAFhtA|P22080/1-92; generic 101.6 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hdim	OAF_minus_generic_bits	-20.7	hdim|orf3461339|14-82; OAF 0.0 ; oncA 0.0 ; generic 20.7 CGU|hmic|HmN_000618400|HmN_000618400/2970-3069
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-29.3	hnan|orf2794986|11-81; OAF 0.0 ; oncA 0.0 ; generic 29.3 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/425-526
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-24.3	hnan|orf5092483|8-75; OAF 0.0 ; oncA 0.0 ; generic 24.3 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-27.6	hnan|orf2095551|23-92; OAF 0.0 ; oncA 0.0 ; generic 27.6 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-18.0	hnan|orf4355064|16-86; OAF 0.0 ; oncA 0.0 ; generic 18.0 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/425-526
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-18.0	hnan|orf4630668|16-86; OAF 0.0 ; oncA 0.0 ; generic 18.0 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/425-526
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-22.4	hnan|orf2795153|8-77; OAF 0.0 ; oncA 0.0 ; generic 22.4 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-23.0	hnan|orf1532097|8-74; OAF 0.0 ; oncA 0.0 ; generic 23.0 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-24.2	hnan|orf2794960|8-75; OAF 0.0 ; oncA 12.3 FAMU|OAFhtA|P22080/1-92; generic 24.2 CGU|emul|EmuJ_000655700|EmuJ_000655700.1/901-1007
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-32.9	hnan|orf1474873|31-98; OAF 0.0 ; oncA 0.0 ; generic 32.9 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-18.5	hnan|orf2095740|2-69; OAF 0.0 ; oncA 14.5 FAMU|OAFhtA|P22080/1-92; generic 18.5 BGU|sscr|ENSSSCG00000007574|F1RI55/1200-1301
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-18.0	hnan|orf4355040|7-75; OAF 0.0 ; oncA 0.0 ; generic 18.0 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-25.4	hnan|orf4930250|34-104; OAF 0.0 ; oncA 0.0 ; generic 25.4 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/425-526
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-19.3	hnan|orf5129038|10-76; OAF 0.0 ; oncA 0.0 ; generic 19.3 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-25.5	hnan|orf5132302|34-104; OAF 0.0 ; oncA 0.0 ; generic 25.5 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/425-526
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-16.6	hnan|orf1474940|7-74; OAF 0.0 ; oncA 16.5 FAMU|OAFhtA|P22080/1-92; generic 16.6 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-19.2	hnan|orf4662615|10-76; OAF 0.0 ; oncA 0.0 ; generic 19.2 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-21.6	hnan|orf2095719|13-80; OAF 0.0 ; oncA 0.0 ; generic 21.6 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-24.4	hnan|orf3631935|8-75; OAF 0.0 ; oncA 0.0 ; generic 24.4 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-18.9	hnan|orf1532120|33-103; OAF 0.0 ; oncA 0.0 ; generic 18.9 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/425-526
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-20.9	hnan|orf4930235|8-75; OAF 0.0 ; oncA 0.0 ; generic 20.9 BGU|smed|h1SMcG0018921|h1SMcT0018921.1/437-545
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-16.6	hnan|orf4532148|33-103; OAF 0.0 ; oncA 0.0 ; generic 16.6 CGU|emul|EmuJ_000655700|EmuJ_000655700.1/552-655
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-20.4	hnan|orf4137559|7-74; OAF 0.0 ; oncA 19.7 FAMU|OAFhtA|P22080/1-92; generic 20.4 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-19.1	hnan|orf4772830|10-76; OAF 0.0 ; oncA 0.0 ; generic 19.1 CGU|hmic|HmN_000784600|HmN_000784600.1/618-688
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-28.9	hnan|orf4489947|16-83; OAF 0.0 ; oncA 0.0 ; generic 28.9 BGU|sscr|ENSSSCG00000040836|A0A8W4FD29/941-1045
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-19.4	hnan|orf2095781|6-73; OAF 0.0 ; oncA 0.0 ; generic 19.4 BGU|sman|Smp_157620|Smp_157620.1/460-561
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-22.4	hnan|orf1474907|13-62; OAF 0.0 ; oncA 14.2 FAMU|OAFhtA|P22080/1-92; generic 22.4 BGU|sscr|ENSSSCG00000004931|A0A286ZP75/845-943
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-20.5	hnan|orf4532185|7-73; OAF 0.0 ; oncA 0.0 ; generic 20.5 BGU|hsap|HGNC:21184|Q4ZHG4/36-131
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-20.5	hnan|orf5077271|7-73; OAF 0.0 ; oncA 0.0 ; generic 20.5 BGU|hsap|HGNC:21184|Q4ZHG4/36-131
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-20.5	hnan|orf5168952|7-64; OAF 0.0 ; oncA 14.5 FAMU|OAFhtA|P22080/1-92; generic 20.5 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-15.8	hnan|orf4630696|6-73; OAF 0.0 ; oncA 0.0 ; generic 15.8 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-30.3	hnan|orf3979134|12-76; OAF 0.0 ; oncA 22.6 FAMU|OAFhtA|P22080/1-92; generic 30.3 BGU|smed|h1SMcG0013355|h1SMcT0013355.2/441-540
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-23.1	hnan|orf3631959|9-44; OAF 0.0 ; oncA 0.0 ; generic 23.1 BGU|hsap|HGNC:11724|Q02763/539-637
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-14.3	hnan|orf2095576|65-127; OAF 0.0 ; oncA 0.0 ; generic 14.3 BGU|sman|Smp_244080|Smp_244080.1/457-556
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-16.3	hnan|orf2095106|14-83; OAF 0.0 ; oncA 0.0 ; generic 16.3 BGU|hsap|HGNC:10250|Q9HCK4/636-736
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-16.3	hnan|orf4354963|14-83; OAF 0.0 ; oncA 0.0 ; generic 16.3 BGU|hsap|HGNC:10250|Q9HCK4/636-736
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-18.7	hnan|orf4895820|34-69; OAF 0.0 ; oncA 0.0 ; generic 18.7 BGU|sscr|ENSSSCG00000005122|K7GQ34/539-617
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-26.6	hnan|orf1204212|2-68; OAF 0.0 ; oncA 0.0 ; generic 26.6 BGU|hsap|HGNC:19308|Q58EX2/1720-1823
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	0.0	hnan|orf2795198|4-40; OAF 0.0 ; oncA 0.0 ; generic 0.0 
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-64.0	hnan|orf2318187|1-52; OAF 0.0 ; oncA 0.0 ; generic 64.0 CGU|hmic|HmN_000267100|HmN_000267100/317-409
+null_hmic_OG0010616	a_bridging_homologue	hnan	OAF_minus_generic_bits	-14.9	hnan|orf4443075|6-42; OAF 0.0 ; oncA 0.0 ; generic 14.9 CGU|emul|EmuJ_001082700|EmuJ_001082700.1/97-191
+MCOR_FAM	b_reciprocal_rank	mcor:core_per_type_HMM_seq_bits	rank_in_proteome	3808	mcor|MCU_013284|MCU_013284-RA: 0.0 bits; best generic FnIII mcor|MCU_008457|MCU_008457-RB 17.2; gap -17.2; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:core_per_type_HMM_seq_bits	rank_in_proteome	3	mcor|MCU_000941|MCU_000941-RD: 16.0 bits; best generic FnIII mcor|MCU_008457|MCU_008457-RB 17.2; gap -1.2; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:core_per_type_HMM_seq_bits	rank_in_proteome	3807	mcor|MCU_013283|MCU_013283-RA: 0.0 bits; best generic FnIII mcor|MCU_008457|MCU_008457-RB 17.2; gap -17.2; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:core_per_type_HMM_seq_bits	rank_in_proteome	12636	mcor|MCU_005641|MCU_005641-RA: 0.0 bits; best generic FnIII mcor|MCU_008457|MCU_008457-RB 17.2; gap -17.2; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:core_per_type_HMM_seq_bits	rank_in_proteome	4679	mcor|MCU_014664|MCU_014664-RA: 0.0 bits; best generic FnIII mcor|MCU_008457|MCU_008457-RB 17.2; gap -17.2; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:core_per_type_HMM_seq_bits	rank_in_proteome	4451	mcor|MCU_013220|MCU_013220-RB: 0.0 bits; best generic FnIII mcor|MCU_008457|MCU_008457-RB 17.2; gap -17.2; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:core_per_type_HMM_seq_bits	rank_in_proteome	7	mcor|MCU_005639|MCU_005639-RA: 14.0 bits; best generic FnIII mcor|MCU_008457|MCU_008457-RB 17.2; gap -3.2; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:oncA_HMM_seq_bits	rank_in_proteome	4	mcor|MCU_013284|MCU_013284-RA: 31.4 bits; best generic FnIII mcor|MCU_006833|MCU_006833-RA 72.5; gap -41.1; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:oncA_HMM_seq_bits	rank_in_proteome	3	mcor|MCU_000941|MCU_000941-RD: 35.6 bits; best generic FnIII mcor|MCU_006833|MCU_006833-RA 72.5; gap -36.9; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:oncA_HMM_seq_bits	rank_in_proteome	3810	mcor|MCU_013283|MCU_013283-RA: 0.0 bits; best generic FnIII mcor|MCU_006833|MCU_006833-RA 72.5; gap -72.5; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:oncA_HMM_seq_bits	rank_in_proteome	12579	mcor|MCU_005641|MCU_005641-RA: 0.0 bits; best generic FnIII mcor|MCU_006833|MCU_006833-RA 72.5; gap -72.5; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:oncA_HMM_seq_bits	rank_in_proteome	4678	mcor|MCU_014664|MCU_014664-RA: 0.0 bits; best generic FnIII mcor|MCU_006833|MCU_006833-RA 72.5; gap -72.5; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:oncA_HMM_seq_bits	rank_in_proteome	5	mcor|MCU_013220|MCU_013220-RB: 28.8 bits; best generic FnIII mcor|MCU_006833|MCU_006833-RA 72.5; gap -43.7; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:oncA_HMM_seq_bits	rank_in_proteome	12635	mcor|MCU_005639|MCU_005639-RA: 0.0 bits; best generic FnIII mcor|MCU_006833|MCU_006833-RA 72.5; gap -72.5; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:OAF_FN3_unit_bits	rank_in_proteome	5	mcor|MCU_013284|MCU_013284-RA: 21.3 bits; best generic FnIII mcor|MCU_010282|MCU_010282-RD 23.9; gap -2.6; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:OAF_FN3_unit_bits	rank_in_proteome	10	mcor|MCU_000941|MCU_000941-RD: 20.4 bits; best generic FnIII mcor|MCU_010282|MCU_010282-RD 23.9; gap -3.5; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:OAF_FN3_unit_bits	rank_in_proteome	2	mcor|MCU_013283|MCU_013283-RA: 23.3 bits; best generic FnIII mcor|MCU_010282|MCU_010282-RD 23.9; gap -0.6; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:OAF_FN3_unit_bits	rank_in_proteome	12633	mcor|MCU_005641|MCU_005641-RA: 0.0 bits; best generic FnIII mcor|MCU_010282|MCU_010282-RD 23.9; gap -23.9; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:OAF_FN3_unit_bits	rank_in_proteome	12	mcor|MCU_014664|MCU_014664-RA: 18.0 bits; best generic FnIII mcor|MCU_010282|MCU_010282-RD 23.9; gap -5.9; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:OAF_FN3_unit_bits	rank_in_proteome	4	mcor|MCU_013220|MCU_013220-RB: 21.4 bits; best generic FnIII mcor|MCU_010282|MCU_010282-RD 23.9; gap -2.5; n=14704
+MCOR_FAM	b_reciprocal_rank	mcor:OAF_FN3_unit_bits	rank_in_proteome	19	mcor|MCU_005639|MCU_005639-RA: 15.0 bits; best generic FnIII mcor|MCU_010282|MCU_010282-RD 23.9; gap -8.9; n=14704
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2922	hmic|HmN_003030350|HmN_003030350: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2931	hmic|HmN_003030330|HmN_003030330: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	4	hmic|HmN_003030300|HmN_003030300: 18.6 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -1.5; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2930	hmic|HmN_003030320|HmN_003030320: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2895	hmic|HmN_003030390|HmN_003030390: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2896	hmic|HmN_003030400|HmN_003030400: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	3	hmic|HmN_003030360|HmN_003030360: 18.6 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -1.5; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	606	hmic|HmN_000901200|HmN_000901200: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2929	hmic|HmN_003030310|HmN_003030310: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2894	hmic|HmN_003030380|HmN_003030380: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2898	hmic|HmN_003030420|HmN_003030420: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2893	hmic|HmN_003030370|HmN_003030370: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	1	hmic|HmN_003030280|HmN_003030280.1: 20.8 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap +0.7; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2897	hmic|HmN_003030410|HmN_003030410: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2862	hmic|HmN_003034170|HmN_003034170: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	2636	hmic|HmN_003034180|HmN_003034180: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	3067	hmic|HmN_003034140|HmN_003034140: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:core_per_type_HMM_seq_bits	rank_in_proteome	3068	hmic|HmN_003034150|HmN_003034150: 0.0 bits; best generic FnIII hmic|HmN_000267100|HmN_000267100 20.1; gap -20.1; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2899	hmic|HmN_003030350|HmN_003030350: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2898	hmic|HmN_003030330|HmN_003030330: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2895	hmic|HmN_003030300|HmN_003030300: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2897	hmic|HmN_003030320|HmN_003030320: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2903	hmic|HmN_003030390|HmN_003030390: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2914	hmic|HmN_003030400|HmN_003030400: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2900	hmic|HmN_003030360|HmN_003030360: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	578	hmic|HmN_000901200|HmN_000901200: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2896	hmic|HmN_003030310|HmN_003030310: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2902	hmic|HmN_003030380|HmN_003030380: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2906	hmic|HmN_003030420|HmN_003030420: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2901	hmic|HmN_003030370|HmN_003030370: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2924	hmic|HmN_003030280|HmN_003030280.1: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2905	hmic|HmN_003030410|HmN_003030410: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2642	hmic|HmN_003034170|HmN_003034170: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	2643	hmic|HmN_003034180|HmN_003034180: 0.0 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -19.0; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	7	hmic|HmN_003034140|HmN_003034140: 14.6 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -4.4; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:oncA_HMM_seq_bits	rank_in_proteome	8	hmic|HmN_003034150|HmN_003034150: 14.2 bits; best generic FnIII hmic|HmN_003016060|HmN_003016060 19.0; gap -4.8; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2903	hmic|HmN_003030350|HmN_003030350: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2902	hmic|HmN_003030330|HmN_003030330: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	4	hmic|HmN_003030300|HmN_003030300: 20.8 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -2.8; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2901	hmic|HmN_003030320|HmN_003030320: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2906	hmic|HmN_003030390|HmN_003030390: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2907	hmic|HmN_003030400|HmN_003030400: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	3	hmic|HmN_003030360|HmN_003030360: 20.8 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -2.8; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	580	hmic|HmN_000901200|HmN_000901200: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2930	hmic|HmN_003030310|HmN_003030310: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2905	hmic|HmN_003030380|HmN_003030380: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2909	hmic|HmN_003030420|HmN_003030420: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2904	hmic|HmN_003030370|HmN_003030370: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2	hmic|HmN_003030280|HmN_003030280.1: 21.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -2.6; n=10139
+null_hmic_OG0005527	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2908	hmic|HmN_003030410|HmN_003030410: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2647	hmic|HmN_003034170|HmN_003034170: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2648	hmic|HmN_003034180|HmN_003034180: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2644	hmic|HmN_003034140|HmN_003034140: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+null_hmic_OG0010616	b_reciprocal_rank	hmic:OAF_FN3_unit_bits	rank_in_proteome	2645	hmic|HmN_003034150|HmN_003034150: 0.0 bits; best generic FnIII hmic|HmN_000795000|HmN_000795000 23.6; gap -23.6; n=10139
+MCOR_FAM	b_unit_scores_production_models	OAF_FN3	median_max_bits_per_unit	20.3/25.2	n_units=9
+MCOR_FAM	b_unit_scores_production_models	oncA_HMM	median_max_bits_per_unit	0.0/35.8	n_units=9
+null_MCOR_reversed	b_unit_scores_production_models	OAF_FN3	median_max_bits_per_unit	0.0/0.0	n_units=9
+null_MCOR_reversed	b_unit_scores_production_models	oncA_HMM	median_max_bits_per_unit	0.0/0.0	n_units=9
+null_MCOR_shuffled	b_unit_scores_production_models	OAF_FN3	median_max_bits_per_unit	0.0/0.0	n_units=27
+null_MCOR_shuffled	b_unit_scores_production_models	oncA_HMM	median_max_bits_per_unit	0.0/0.0	n_units=27
+MCOR_FAM	c_hhalign	OAF_FN3_all_units	probability	95.9	E=5.3e-09; score=53.3
+MCOR_FAM	c_hhalign	OAF_units_18K	probability	91.3	E=9.7e-07; score=40.1
+MCOR_FAM	c_hhalign	OAF_units_16K	probability	56.9	E=0.00011; score=28.9
+MCOR_FAM	c_hhalign	OAF_units_45W_Tso31	probability	86.4	E=4.6e-06; score=37.1
+MCOR_FAM	c_hhalign	OAF_units_EG95	probability	86.1	E=5e-06; score=37.1
+MCOR_FAM	c_hhalign	OAF_units_oncB	probability	60.2	E=8.6e-05; score=29.8
+MCOR_FAM	c_hhalign	OAF_units_oncA	probability	90.2	E=1.5e-06; score=39.9
+MCOR_FAM	c_hhalign	generic_noncestode_fn3	probability	98.2	E=4.7e-14; score=65.4
+MCOR_FAM	c_hhalign	generic_cestode_fn3	probability	98.3	E=2.5e-14; score=68.4
+MCOR_FAM	c_hhalign	group_null_hmic_OG0005527	probability	95.7	E=9.6e-09; score=51.6
+MCOR_FAM	c_hhalign	group_null_hmic_OG0010616	probability	17.5	E=0.0014; score=23.6
+MCOR_FAM	c_hhalign	group_null_MCOR_reversed	probability	0.8	E=0.068; score=15.4
+MCOR_FAM	c_hhalign	group_null_MCOR_shuffled	probability	0.1	E=0.79; score=9.2
+null_hmic_OG0005527	c_hhalign	OAF_FN3_all_units	probability	94.4	E=9.2e-08; score=46.8
+null_hmic_OG0005527	c_hhalign	OAF_units_18K	probability	24.5	E=0.0008; score=25.1
+null_hmic_OG0005527	c_hhalign	OAF_units_16K	probability	1.0	E=0.052; score=15.2
+null_hmic_OG0005527	c_hhalign	OAF_units_45W_Tso31	probability	90.1	E=1.6e-06; score=39.7
+null_hmic_OG0005527	c_hhalign	OAF_units_EG95	probability	86.7	E=4.4e-06; score=37.5
+null_hmic_OG0005527	c_hhalign	OAF_units_oncB	probability	89.3	E=2.1e-06; score=38.2
+null_hmic_OG0005527	c_hhalign	OAF_units_oncA	probability	3.6	E=0.012; score=19.5
+null_hmic_OG0005527	c_hhalign	generic_noncestode_fn3	probability	97.5	E=6.6e-12; score=55.9
+null_hmic_OG0005527	c_hhalign	generic_cestode_fn3	probability	98.1	E=9.4e-14; score=65.8
+null_hmic_OG0005527	c_hhalign	group_MCOR_FAM	probability	96.1	E=3.1e-09; score=54.2
+null_hmic_OG0005527	c_hhalign	group_null_hmic_OG0010616	probability	0.9	E=0.064; score=15.1
+null_hmic_OG0005527	c_hhalign	group_null_MCOR_reversed	probability	0.1	E=0.62; score=9.4
+null_hmic_OG0005527	c_hhalign	group_null_MCOR_shuffled	probability	0.0	E=0.91; score=8.0
+null_hmic_OG0010616	c_hhalign	OAF_FN3_all_units	probability	19.7	E=0.0012; score=23.9
+null_hmic_OG0010616	c_hhalign	OAF_units_18K	probability	1.2	E=0.043; score=15.5
+null_hmic_OG0010616	c_hhalign	OAF_units_16K	probability	0.3	E=0.17; score=12.0
+null_hmic_OG0010616	c_hhalign	OAF_units_45W_Tso31	probability	1.8	E=0.028; score=16.6
+null_hmic_OG0010616	c_hhalign	OAF_units_EG95	probability	1.3	E=0.04; score=15.9
+null_hmic_OG0010616	c_hhalign	OAF_units_oncB	probability	0.2	E=0.26; score=11.2
+null_hmic_OG0010616	c_hhalign	OAF_units_oncA	probability	44.5	E=0.00023; score=27.6
+null_hmic_OG0010616	c_hhalign	generic_noncestode_fn3	probability	96.4	E=1.4e-09; score=43.5
+null_hmic_OG0010616	c_hhalign	generic_cestode_fn3	probability	96.6	E=5.5e-10; score=46.5
+null_hmic_OG0010616	c_hhalign	group_MCOR_FAM	probability	56.8	E=0.00011; score=29.2
+null_hmic_OG0010616	c_hhalign	group_null_hmic_OG0005527	probability	3.0	E=0.015; score=18.3
+null_hmic_OG0010616	c_hhalign	group_null_MCOR_reversed	probability	0.2	E=0.25; score=11.7
+null_hmic_OG0010616	c_hhalign	group_null_MCOR_shuffled	probability	0.0	E=0.85; score=8.3
+null_MCOR_reversed	c_hhalign	OAF_FN3_all_units	probability	0.4	E=0.16; score=13.3
+null_MCOR_reversed	c_hhalign	OAF_units_18K	probability	1.3	E=0.039; score=16.3
+null_MCOR_reversed	c_hhalign	OAF_units_16K	probability	0.2	E=0.27; score=11.2
+null_MCOR_reversed	c_hhalign	OAF_units_45W_Tso31	probability	0.1	E=0.41; score=10.6
+null_MCOR_reversed	c_hhalign	OAF_units_EG95	probability	0.1	E=0.69; score=8.9
+null_MCOR_reversed	c_hhalign	OAF_units_oncB	probability	0.1	E=0.45; score=10.0
+null_MCOR_reversed	c_hhalign	OAF_units_oncA	probability	0.1	E=0.61; score=9.4
+null_MCOR_reversed	c_hhalign	generic_noncestode_fn3	probability	0.2	E=0.24; score=8.8
+null_MCOR_reversed	c_hhalign	generic_cestode_fn3	probability	0.3	E=0.19; score=9.7
+null_MCOR_reversed	c_hhalign	group_MCOR_FAM	probability	1.0	E=0.056; score=15.8
+null_MCOR_reversed	c_hhalign	group_null_hmic_OG0005527	probability	0.1	E=0.54; score=9.9
+null_MCOR_reversed	c_hhalign	group_null_hmic_OG0010616	probability	0.6	E=0.097; score=14.0
+null_MCOR_reversed	c_hhalign	group_null_MCOR_shuffled	probability	0.1	E=0.72; score=9.6
+null_MCOR_shuffled	c_hhalign	OAF_FN3_all_units	probability	0.0	E=0.93; score=8.2
+null_MCOR_shuffled	c_hhalign	OAF_units_18K	probability	0.0	E=0.84; score=9.0
+null_MCOR_shuffled	c_hhalign	OAF_units_16K	probability	0.0	E=0.93; score=7.7
+null_MCOR_shuffled	c_hhalign	OAF_units_45W_Tso31	probability	0.1	E=0.76; score=9.7
+null_MCOR_shuffled	c_hhalign	OAF_units_EG95	probability	0.0	E=0.85; score=9.1
+null_MCOR_shuffled	c_hhalign	OAF_units_oncB	probability	0.1	E=0.82; score=8.9
+null_MCOR_shuffled	c_hhalign	OAF_units_oncA	probability	0.1	E=0.76; score=9.8
+null_MCOR_shuffled	c_hhalign	generic_noncestode_fn3	probability	0.1	E=0.77; score=6.8
+null_MCOR_shuffled	c_hhalign	generic_cestode_fn3	probability	0.0	E=0.87; score=6.4
+null_MCOR_shuffled	c_hhalign	group_MCOR_FAM	probability	0.0	E=0.88; score=8.9
+null_MCOR_shuffled	c_hhalign	group_null_hmic_OG0005527	probability	0.0	E=0.93; score=8.4
+null_MCOR_shuffled	c_hhalign	group_null_hmic_OG0010616	probability	0.0	E=0.97; score=7.4
+null_MCOR_shuffled	c_hhalign	group_null_MCOR_reversed	probability	0.1	E=0.46; score=12.0

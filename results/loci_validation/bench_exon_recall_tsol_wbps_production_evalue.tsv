@@ -1,0 +1,331 @@
+locus_set	region	position	len_class	n_exons	recovered_any	recall_any	recall_half	n_exons_found_genes	recall_any_found_genes	recall_half_found_genes
+all	all	all	all	2438	2315	0.9495	0.9479	2438	0.9495	0.9479
+all	all	all	<90	344	223	0.6483	0.6483	344	0.6483	0.6483
+all	all	all	90-150	534	532	0.9963	0.9925	534	0.9963	0.9925
+all	all	all	>150	1560	1560	1.0	0.9987	1560	1.0	0.9987
+all	all	first	all	218	176	0.8073	0.8028	218	0.8073	0.8028
+all	all	first	<90	87	45	0.5172	0.5172	87	0.5172	0.5172
+all	all	first	90-150	27	27	1.0	0.963	27	1.0	0.963
+all	all	first	>150	104	104	1.0	1.0	104	1.0	1.0
+all	all	last	all	218	190	0.8716	0.8624	218	0.8716	0.8624
+all	all	last	<90	43	15	0.3488	0.3488	43	0.3488	0.3488
+all	all	last	90-150	38	38	1.0	1.0	38	1.0	1.0
+all	all	last	>150	137	137	1.0	0.9854	137	1.0	0.9854
+all	all	internal	all	1971	1918	0.9731	0.9726	1971	0.9731	0.9726
+all	all	internal	<90	214	163	0.7617	0.7617	214	0.7617	0.7617
+all	all	internal	90-150	469	467	0.9957	0.9936	469	0.9957	0.9936
+all	all	internal	>150	1288	1288	1.0	1.0	1288	1.0	1.0
+all	all	single	all	31	31	1.0	1.0	31	1.0	1.0
+all	all	single	>150	31	31	1.0	1.0	31	1.0	1.0
+all	all	first_or_last	all	436	366	0.8394	0.8326	436	0.8394	0.8326
+all	all	first_or_last	<90	130	60	0.4615	0.4615	130	0.4615	0.4615
+all	all	first_or_last	90-150	65	65	1.0	0.9846	65	1.0	0.9846
+all	all	first_or_last	>150	241	241	1.0	0.9917	241	1.0	0.9917
+all	pilot	all	all	184	176	0.9565	0.9565	184	0.9565	0.9565
+all	pilot	all	<90	32	24	0.75	0.75	32	0.75	0.75
+all	pilot	all	90-150	34	34	1.0	1.0	34	1.0	1.0
+all	pilot	all	>150	118	118	1.0	1.0	118	1.0	1.0
+all	pilot	first	all	17	15	0.8824	0.8824	17	0.8824	0.8824
+all	pilot	first	<90	5	3	0.6	0.6	5	0.6	0.6
+all	pilot	first	90-150	2	2	1.0	1.0	2	1.0	1.0
+all	pilot	first	>150	10	10	1.0	1.0	10	1.0	1.0
+all	pilot	last	all	17	13	0.7647	0.7647	17	0.7647	0.7647
+all	pilot	last	<90	8	4	0.5	0.5	8	0.5	0.5
+all	pilot	last	90-150	2	2	1.0	1.0	2	1.0	1.0
+all	pilot	last	>150	7	7	1.0	1.0	7	1.0	1.0
+all	pilot	internal	all	146	144	0.9863	0.9863	146	0.9863	0.9863
+all	pilot	internal	<90	19	17	0.8947	0.8947	19	0.8947	0.8947
+all	pilot	internal	90-150	30	30	1.0	1.0	30	1.0	1.0
+all	pilot	internal	>150	97	97	1.0	1.0	97	1.0	1.0
+all	pilot	single	all	4	4	1.0	1.0	4	1.0	1.0
+all	pilot	single	>150	4	4	1.0	1.0	4	1.0	1.0
+all	pilot	first_or_last	all	34	28	0.8235	0.8235	34	0.8235	0.8235
+all	pilot	first_or_last	<90	13	7	0.5385	0.5385	13	0.5385	0.5385
+all	pilot	first_or_last	90-150	4	4	1.0	1.0	4	1.0	1.0
+all	pilot	first_or_last	>150	17	17	1.0	1.0	17	1.0	1.0
+all	rest	all	all	2254	2139	0.949	0.9472	2254	0.949	0.9472
+all	rest	all	<90	312	199	0.6378	0.6378	312	0.6378	0.6378
+all	rest	all	90-150	500	498	0.996	0.992	500	0.996	0.992
+all	rest	all	>150	1442	1442	1.0	0.9986	1442	1.0	0.9986
+all	rest	first	all	201	161	0.801	0.796	201	0.801	0.796
+all	rest	first	<90	82	42	0.5122	0.5122	82	0.5122	0.5122
+all	rest	first	90-150	25	25	1.0	0.96	25	1.0	0.96
+all	rest	first	>150	94	94	1.0	1.0	94	1.0	1.0
+all	rest	last	all	201	177	0.8806	0.8706	201	0.8806	0.8706
+all	rest	last	<90	35	11	0.3143	0.3143	35	0.3143	0.3143
+all	rest	last	90-150	36	36	1.0	1.0	36	1.0	1.0
+all	rest	last	>150	130	130	1.0	0.9846	130	1.0	0.9846
+all	rest	internal	all	1825	1774	0.9721	0.9715	1825	0.9721	0.9715
+all	rest	internal	<90	195	146	0.7487	0.7487	195	0.7487	0.7487
+all	rest	internal	90-150	439	437	0.9954	0.9932	439	0.9954	0.9932
+all	rest	internal	>150	1191	1191	1.0	1.0	1191	1.0	1.0
+all	rest	single	all	27	27	1.0	1.0	27	1.0	1.0
+all	rest	single	>150	27	27	1.0	1.0	27	1.0	1.0
+all	rest	first_or_last	all	402	338	0.8408	0.8333	402	0.8408	0.8333
+all	rest	first_or_last	<90	117	53	0.453	0.453	117	0.453	0.453
+all	rest	first_or_last	90-150	61	61	1.0	0.9836	61	1.0	0.9836
+all	rest	first_or_last	>150	224	224	1.0	0.9911	224	1.0	0.9911
+clean	all	all	all	2438	2145	0.8798	0.8782	2261	0.9487	0.9469
+clean	all	all	<90	344	195	0.5669	0.5669	309	0.6311	0.6311
+clean	all	all	90-150	534	485	0.9082	0.9045	487	0.9959	0.9918
+clean	all	all	>150	1560	1465	0.9391	0.9378	1465	1.0	0.9986
+clean	all	first	all	218	167	0.7661	0.7615	209	0.799	0.7943
+clean	all	first	<90	87	42	0.4828	0.4828	84	0.5	0.5
+clean	all	first	90-150	27	23	0.8519	0.8148	23	1.0	0.9565
+clean	all	first	>150	104	102	0.9808	0.9808	102	1.0	1.0
+clean	all	last	all	218	181	0.8303	0.8211	209	0.866	0.8565
+clean	all	last	<90	43	15	0.3488	0.3488	43	0.3488	0.3488
+clean	all	last	90-150	38	32	0.8421	0.8421	32	1.0	1.0
+clean	all	last	>150	137	134	0.9781	0.9635	134	1.0	0.9851
+clean	all	internal	all	1971	1766	0.896	0.8955	1812	0.9746	0.9741
+clean	all	internal	<90	214	138	0.6449	0.6449	182	0.7582	0.7582
+clean	all	internal	90-150	469	430	0.9168	0.9147	432	0.9954	0.9931
+clean	all	internal	>150	1288	1198	0.9301	0.9301	1198	1.0	1.0
+clean	all	single	all	31	31	1.0	1.0	31	1.0	1.0
+clean	all	single	>150	31	31	1.0	1.0	31	1.0	1.0
+clean	all	first_or_last	all	436	348	0.7982	0.7913	418	0.8325	0.8254
+clean	all	first_or_last	<90	130	57	0.4385	0.4385	127	0.4488	0.4488
+clean	all	first_or_last	90-150	65	55	0.8462	0.8308	55	1.0	0.9818
+clean	all	first_or_last	>150	241	236	0.9793	0.971	236	1.0	0.9915
+clean	pilot	all	all	184	164	0.8913	0.8913	172	0.9535	0.9535
+clean	pilot	all	<90	32	23	0.7188	0.7188	31	0.7419	0.7419
+clean	pilot	all	90-150	34	32	0.9412	0.9412	32	1.0	1.0
+clean	pilot	all	>150	118	109	0.9237	0.9237	109	1.0	1.0
+clean	pilot	first	all	17	14	0.8235	0.8235	16	0.875	0.875
+clean	pilot	first	<90	5	2	0.4	0.4	4	0.5	0.5
+clean	pilot	first	90-150	2	2	1.0	1.0	2	1.0	1.0
+clean	pilot	first	>150	10	10	1.0	1.0	10	1.0	1.0
+clean	pilot	last	all	17	12	0.7059	0.7059	16	0.75	0.75
+clean	pilot	last	<90	8	4	0.5	0.5	8	0.5	0.5
+clean	pilot	last	90-150	2	1	0.5	0.5	1	1.0	1.0
+clean	pilot	last	>150	7	7	1.0	1.0	7	1.0	1.0
+clean	pilot	internal	all	146	134	0.9178	0.9178	136	0.9853	0.9853
+clean	pilot	internal	<90	19	17	0.8947	0.8947	19	0.8947	0.8947
+clean	pilot	internal	90-150	30	29	0.9667	0.9667	29	1.0	1.0
+clean	pilot	internal	>150	97	88	0.9072	0.9072	88	1.0	1.0
+clean	pilot	single	all	4	4	1.0	1.0	4	1.0	1.0
+clean	pilot	single	>150	4	4	1.0	1.0	4	1.0	1.0
+clean	pilot	first_or_last	all	34	26	0.7647	0.7647	32	0.8125	0.8125
+clean	pilot	first_or_last	<90	13	6	0.4615	0.4615	12	0.5	0.5
+clean	pilot	first_or_last	90-150	4	3	0.75	0.75	3	1.0	1.0
+clean	pilot	first_or_last	>150	17	17	1.0	1.0	17	1.0	1.0
+clean	rest	all	all	2254	1981	0.8789	0.8771	2089	0.9483	0.9464
+clean	rest	all	<90	312	172	0.5513	0.5513	278	0.6187	0.6187
+clean	rest	all	90-150	500	453	0.906	0.902	455	0.9956	0.9912
+clean	rest	all	>150	1442	1356	0.9404	0.939	1356	1.0	0.9985
+clean	rest	first	all	201	153	0.7612	0.7562	193	0.7927	0.7876
+clean	rest	first	<90	82	40	0.4878	0.4878	80	0.5	0.5
+clean	rest	first	90-150	25	21	0.84	0.8	21	1.0	0.9524
+clean	rest	first	>150	94	92	0.9787	0.9787	92	1.0	1.0
+clean	rest	last	all	201	169	0.8408	0.8308	193	0.8756	0.8653
+clean	rest	last	<90	35	11	0.3143	0.3143	35	0.3143	0.3143
+clean	rest	last	90-150	36	31	0.8611	0.8611	31	1.0	1.0
+clean	rest	last	>150	130	127	0.9769	0.9615	127	1.0	0.9843
+clean	rest	internal	all	1825	1632	0.8942	0.8937	1676	0.9737	0.9732
+clean	rest	internal	<90	195	121	0.6205	0.6205	163	0.7423	0.7423
+clean	rest	internal	90-150	439	401	0.9134	0.9112	403	0.995	0.9926
+clean	rest	internal	>150	1191	1110	0.932	0.932	1110	1.0	1.0
+clean	rest	single	all	27	27	1.0	1.0	27	1.0	1.0
+clean	rest	single	>150	27	27	1.0	1.0	27	1.0	1.0
+clean	rest	first_or_last	all	402	322	0.801	0.7935	386	0.8342	0.8264
+clean	rest	first_or_last	<90	117	51	0.4359	0.4359	115	0.4435	0.4435
+clean	rest	first_or_last	90-150	61	52	0.8525	0.8361	52	1.0	0.9808
+clean	rest	first_or_last	>150	224	219	0.9777	0.9688	219	1.0	0.9909
+hc_v0	all	all	all	2438	2307	0.9463	0.9446	2430	0.9494	0.9477
+hc_v0	all	all	<90	344	221	0.6424	0.6424	341	0.6481	0.6481
+hc_v0	all	all	90-150	534	530	0.9925	0.9888	533	0.9944	0.9906
+hc_v0	all	all	>150	1560	1556	0.9974	0.9962	1556	1.0	0.9987
+hc_v0	all	first	all	218	174	0.7982	0.7936	215	0.8093	0.8047
+hc_v0	all	first	<90	87	44	0.5057	0.5057	84	0.5238	0.5238
+hc_v0	all	first	90-150	27	26	0.963	0.9259	27	0.963	0.9259
+hc_v0	all	first	>150	104	104	1.0	1.0	104	1.0	1.0
+hc_v0	all	last	all	218	187	0.8578	0.8486	215	0.8698	0.8605
+hc_v0	all	last	<90	43	15	0.3488	0.3488	43	0.3488	0.3488
+hc_v0	all	last	90-150	38	38	1.0	1.0	38	1.0	1.0
+hc_v0	all	last	>150	137	134	0.9781	0.9635	134	1.0	0.9851
+hc_v0	all	internal	all	1971	1915	0.9716	0.9711	1969	0.9726	0.9721
+hc_v0	all	internal	<90	214	162	0.757	0.757	214	0.757	0.757
+hc_v0	all	internal	90-150	469	466	0.9936	0.9915	468	0.9957	0.9936
+hc_v0	all	internal	>150	1288	1287	0.9992	0.9992	1287	1.0	1.0
+hc_v0	all	single	all	31	31	1.0	1.0	31	1.0	1.0
+hc_v0	all	single	>150	31	31	1.0	1.0	31	1.0	1.0
+hc_v0	all	first_or_last	all	436	361	0.828	0.8211	430	0.8395	0.8326
+hc_v0	all	first_or_last	<90	130	59	0.4538	0.4538	127	0.4646	0.4646
+hc_v0	all	first_or_last	90-150	65	64	0.9846	0.9692	65	0.9846	0.9692
+hc_v0	all	first_or_last	>150	241	238	0.9876	0.9793	238	1.0	0.9916
+hc_v0	pilot	all	all	184	176	0.9565	0.9565	184	0.9565	0.9565
+hc_v0	pilot	all	<90	32	24	0.75	0.75	32	0.75	0.75
+hc_v0	pilot	all	90-150	34	34	1.0	1.0	34	1.0	1.0
+hc_v0	pilot	all	>150	118	118	1.0	1.0	118	1.0	1.0
+hc_v0	pilot	first	all	17	15	0.8824	0.8824	17	0.8824	0.8824
+hc_v0	pilot	first	<90	5	3	0.6	0.6	5	0.6	0.6
+hc_v0	pilot	first	90-150	2	2	1.0	1.0	2	1.0	1.0
+hc_v0	pilot	first	>150	10	10	1.0	1.0	10	1.0	1.0
+hc_v0	pilot	last	all	17	13	0.7647	0.7647	17	0.7647	0.7647
+hc_v0	pilot	last	<90	8	4	0.5	0.5	8	0.5	0.5
+hc_v0	pilot	last	90-150	2	2	1.0	1.0	2	1.0	1.0
+hc_v0	pilot	last	>150	7	7	1.0	1.0	7	1.0	1.0
+hc_v0	pilot	internal	all	146	144	0.9863	0.9863	146	0.9863	0.9863
+hc_v0	pilot	internal	<90	19	17	0.8947	0.8947	19	0.8947	0.8947
+hc_v0	pilot	internal	90-150	30	30	1.0	1.0	30	1.0	1.0
+hc_v0	pilot	internal	>150	97	97	1.0	1.0	97	1.0	1.0
+hc_v0	pilot	single	all	4	4	1.0	1.0	4	1.0	1.0
+hc_v0	pilot	single	>150	4	4	1.0	1.0	4	1.0	1.0
+hc_v0	pilot	first_or_last	all	34	28	0.8235	0.8235	34	0.8235	0.8235
+hc_v0	pilot	first_or_last	<90	13	7	0.5385	0.5385	13	0.5385	0.5385
+hc_v0	pilot	first_or_last	90-150	4	4	1.0	1.0	4	1.0	1.0
+hc_v0	pilot	first_or_last	>150	17	17	1.0	1.0	17	1.0	1.0
+hc_v0	rest	all	all	2254	2131	0.9454	0.9437	2246	0.9488	0.947
+hc_v0	rest	all	<90	312	197	0.6314	0.6314	309	0.6375	0.6375
+hc_v0	rest	all	90-150	500	496	0.992	0.988	499	0.994	0.99
+hc_v0	rest	all	>150	1442	1438	0.9972	0.9958	1438	1.0	0.9986
+hc_v0	rest	first	all	201	159	0.791	0.7861	198	0.803	0.798
+hc_v0	rest	first	<90	82	41	0.5	0.5	79	0.519	0.519
+hc_v0	rest	first	90-150	25	24	0.96	0.92	25	0.96	0.92
+hc_v0	rest	first	>150	94	94	1.0	1.0	94	1.0	1.0
+hc_v0	rest	last	all	201	174	0.8657	0.8557	198	0.8788	0.8687
+hc_v0	rest	last	<90	35	11	0.3143	0.3143	35	0.3143	0.3143
+hc_v0	rest	last	90-150	36	36	1.0	1.0	36	1.0	1.0
+hc_v0	rest	last	>150	130	127	0.9769	0.9615	127	1.0	0.9843
+hc_v0	rest	internal	all	1825	1771	0.9704	0.9699	1823	0.9715	0.9709
+hc_v0	rest	internal	<90	195	145	0.7436	0.7436	195	0.7436	0.7436
+hc_v0	rest	internal	90-150	439	436	0.9932	0.9909	438	0.9954	0.9932
+hc_v0	rest	internal	>150	1191	1190	0.9992	0.9992	1190	1.0	1.0
+hc_v0	rest	single	all	27	27	1.0	1.0	27	1.0	1.0
+hc_v0	rest	single	>150	27	27	1.0	1.0	27	1.0	1.0
+hc_v0	rest	first_or_last	all	402	333	0.8284	0.8209	396	0.8409	0.8333
+hc_v0	rest	first_or_last	<90	117	52	0.4444	0.4444	114	0.4561	0.4561
+hc_v0	rest	first_or_last	90-150	61	60	0.9836	0.9672	61	0.9836	0.9672
+hc_v0	rest	first_or_last	>150	224	221	0.9866	0.9777	221	1.0	0.991
+hc_v1	all	all	all	2438	0	0.0	0.0	0		
+hc_v1	all	all	<90	344	0	0.0	0.0	0		
+hc_v1	all	all	90-150	534	0	0.0	0.0	0		
+hc_v1	all	all	>150	1560	0	0.0	0.0	0		
+hc_v1	all	first	all	218	0	0.0	0.0	0		
+hc_v1	all	first	<90	87	0	0.0	0.0	0		
+hc_v1	all	first	90-150	27	0	0.0	0.0	0		
+hc_v1	all	first	>150	104	0	0.0	0.0	0		
+hc_v1	all	last	all	218	0	0.0	0.0	0		
+hc_v1	all	last	<90	43	0	0.0	0.0	0		
+hc_v1	all	last	90-150	38	0	0.0	0.0	0		
+hc_v1	all	last	>150	137	0	0.0	0.0	0		
+hc_v1	all	internal	all	1971	0	0.0	0.0	0		
+hc_v1	all	internal	<90	214	0	0.0	0.0	0		
+hc_v1	all	internal	90-150	469	0	0.0	0.0	0		
+hc_v1	all	internal	>150	1288	0	0.0	0.0	0		
+hc_v1	all	single	all	31	0	0.0	0.0	0		
+hc_v1	all	single	>150	31	0	0.0	0.0	0		
+hc_v1	all	first_or_last	all	436	0	0.0	0.0	0		
+hc_v1	all	first_or_last	<90	130	0	0.0	0.0	0		
+hc_v1	all	first_or_last	90-150	65	0	0.0	0.0	0		
+hc_v1	all	first_or_last	>150	241	0	0.0	0.0	0		
+hc_v1	pilot	all	all	184	0	0.0	0.0	0		
+hc_v1	pilot	all	<90	32	0	0.0	0.0	0		
+hc_v1	pilot	all	90-150	34	0	0.0	0.0	0		
+hc_v1	pilot	all	>150	118	0	0.0	0.0	0		
+hc_v1	pilot	first	all	17	0	0.0	0.0	0		
+hc_v1	pilot	first	<90	5	0	0.0	0.0	0		
+hc_v1	pilot	first	90-150	2	0	0.0	0.0	0		
+hc_v1	pilot	first	>150	10	0	0.0	0.0	0		
+hc_v1	pilot	last	all	17	0	0.0	0.0	0		
+hc_v1	pilot	last	<90	8	0	0.0	0.0	0		
+hc_v1	pilot	last	90-150	2	0	0.0	0.0	0		
+hc_v1	pilot	last	>150	7	0	0.0	0.0	0		
+hc_v1	pilot	internal	all	146	0	0.0	0.0	0		
+hc_v1	pilot	internal	<90	19	0	0.0	0.0	0		
+hc_v1	pilot	internal	90-150	30	0	0.0	0.0	0		
+hc_v1	pilot	internal	>150	97	0	0.0	0.0	0		
+hc_v1	pilot	single	all	4	0	0.0	0.0	0		
+hc_v1	pilot	single	>150	4	0	0.0	0.0	0		
+hc_v1	pilot	first_or_last	all	34	0	0.0	0.0	0		
+hc_v1	pilot	first_or_last	<90	13	0	0.0	0.0	0		
+hc_v1	pilot	first_or_last	90-150	4	0	0.0	0.0	0		
+hc_v1	pilot	first_or_last	>150	17	0	0.0	0.0	0		
+hc_v1	rest	all	all	2254	0	0.0	0.0	0		
+hc_v1	rest	all	<90	312	0	0.0	0.0	0		
+hc_v1	rest	all	90-150	500	0	0.0	0.0	0		
+hc_v1	rest	all	>150	1442	0	0.0	0.0	0		
+hc_v1	rest	first	all	201	0	0.0	0.0	0		
+hc_v1	rest	first	<90	82	0	0.0	0.0	0		
+hc_v1	rest	first	90-150	25	0	0.0	0.0	0		
+hc_v1	rest	first	>150	94	0	0.0	0.0	0		
+hc_v1	rest	last	all	201	0	0.0	0.0	0		
+hc_v1	rest	last	<90	35	0	0.0	0.0	0		
+hc_v1	rest	last	90-150	36	0	0.0	0.0	0		
+hc_v1	rest	last	>150	130	0	0.0	0.0	0		
+hc_v1	rest	internal	all	1825	0	0.0	0.0	0		
+hc_v1	rest	internal	<90	195	0	0.0	0.0	0		
+hc_v1	rest	internal	90-150	439	0	0.0	0.0	0		
+hc_v1	rest	internal	>150	1191	0	0.0	0.0	0		
+hc_v1	rest	single	all	27	0	0.0	0.0	0		
+hc_v1	rest	single	>150	27	0	0.0	0.0	0		
+hc_v1	rest	first_or_last	all	402	0	0.0	0.0	0		
+hc_v1	rest	first_or_last	<90	117	0	0.0	0.0	0		
+hc_v1	rest	first_or_last	90-150	61	0	0.0	0.0	0		
+hc_v1	rest	first_or_last	>150	224	0	0.0	0.0	0		
+hc_v2	all	all	all	2438	0	0.0	0.0	0		
+hc_v2	all	all	<90	344	0	0.0	0.0	0		
+hc_v2	all	all	90-150	534	0	0.0	0.0	0		
+hc_v2	all	all	>150	1560	0	0.0	0.0	0		
+hc_v2	all	first	all	218	0	0.0	0.0	0		
+hc_v2	all	first	<90	87	0	0.0	0.0	0		
+hc_v2	all	first	90-150	27	0	0.0	0.0	0		
+hc_v2	all	first	>150	104	0	0.0	0.0	0		
+hc_v2	all	last	all	218	0	0.0	0.0	0		
+hc_v2	all	last	<90	43	0	0.0	0.0	0		
+hc_v2	all	last	90-150	38	0	0.0	0.0	0		
+hc_v2	all	last	>150	137	0	0.0	0.0	0		
+hc_v2	all	internal	all	1971	0	0.0	0.0	0		
+hc_v2	all	internal	<90	214	0	0.0	0.0	0		
+hc_v2	all	internal	90-150	469	0	0.0	0.0	0		
+hc_v2	all	internal	>150	1288	0	0.0	0.0	0		
+hc_v2	all	single	all	31	0	0.0	0.0	0		
+hc_v2	all	single	>150	31	0	0.0	0.0	0		
+hc_v2	all	first_or_last	all	436	0	0.0	0.0	0		
+hc_v2	all	first_or_last	<90	130	0	0.0	0.0	0		
+hc_v2	all	first_or_last	90-150	65	0	0.0	0.0	0		
+hc_v2	all	first_or_last	>150	241	0	0.0	0.0	0		
+hc_v2	pilot	all	all	184	0	0.0	0.0	0		
+hc_v2	pilot	all	<90	32	0	0.0	0.0	0		
+hc_v2	pilot	all	90-150	34	0	0.0	0.0	0		
+hc_v2	pilot	all	>150	118	0	0.0	0.0	0		
+hc_v2	pilot	first	all	17	0	0.0	0.0	0		
+hc_v2	pilot	first	<90	5	0	0.0	0.0	0		
+hc_v2	pilot	first	90-150	2	0	0.0	0.0	0		
+hc_v2	pilot	first	>150	10	0	0.0	0.0	0		
+hc_v2	pilot	last	all	17	0	0.0	0.0	0		
+hc_v2	pilot	last	<90	8	0	0.0	0.0	0		
+hc_v2	pilot	last	90-150	2	0	0.0	0.0	0		
+hc_v2	pilot	last	>150	7	0	0.0	0.0	0		
+hc_v2	pilot	internal	all	146	0	0.0	0.0	0		
+hc_v2	pilot	internal	<90	19	0	0.0	0.0	0		
+hc_v2	pilot	internal	90-150	30	0	0.0	0.0	0		
+hc_v2	pilot	internal	>150	97	0	0.0	0.0	0		
+hc_v2	pilot	single	all	4	0	0.0	0.0	0		
+hc_v2	pilot	single	>150	4	0	0.0	0.0	0		
+hc_v2	pilot	first_or_last	all	34	0	0.0	0.0	0		
+hc_v2	pilot	first_or_last	<90	13	0	0.0	0.0	0		
+hc_v2	pilot	first_or_last	90-150	4	0	0.0	0.0	0		
+hc_v2	pilot	first_or_last	>150	17	0	0.0	0.0	0		
+hc_v2	rest	all	all	2254	0	0.0	0.0	0		
+hc_v2	rest	all	<90	312	0	0.0	0.0	0		
+hc_v2	rest	all	90-150	500	0	0.0	0.0	0		
+hc_v2	rest	all	>150	1442	0	0.0	0.0	0		
+hc_v2	rest	first	all	201	0	0.0	0.0	0		
+hc_v2	rest	first	<90	82	0	0.0	0.0	0		
+hc_v2	rest	first	90-150	25	0	0.0	0.0	0		
+hc_v2	rest	first	>150	94	0	0.0	0.0	0		
+hc_v2	rest	last	all	201	0	0.0	0.0	0		
+hc_v2	rest	last	<90	35	0	0.0	0.0	0		
+hc_v2	rest	last	90-150	36	0	0.0	0.0	0		
+hc_v2	rest	last	>150	130	0	0.0	0.0	0		
+hc_v2	rest	internal	all	1825	0	0.0	0.0	0		
+hc_v2	rest	internal	<90	195	0	0.0	0.0	0		
+hc_v2	rest	internal	90-150	439	0	0.0	0.0	0		
+hc_v2	rest	internal	>150	1191	0	0.0	0.0	0		
+hc_v2	rest	single	all	27	0	0.0	0.0	0		
+hc_v2	rest	single	>150	27	0	0.0	0.0	0		
+hc_v2	rest	first_or_last	all	402	0	0.0	0.0	0		
+hc_v2	rest	first_or_last	<90	117	0	0.0	0.0	0		
+hc_v2	rest	first_or_last	90-150	61	0	0.0	0.0	0		
+hc_v2	rest	first_or_last	>150	224	0	0.0	0.0	0		

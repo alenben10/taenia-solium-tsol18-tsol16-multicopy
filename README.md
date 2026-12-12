@@ -1,3 +1,13 @@
+> [!WARNING]
+> **SUPERSEDED — 2024 pipeline, kept for provenance.** This README, `environment.yml`, `requirements.txt`,
+> `pyproject.toml`, `CITATION.cff`, and `src/`, `analysis/`, `scripts/`, `notebooks/`, `tests/test_*.py`
+> describe the 2024 BLASTX pipeline (v1.0.0). The study now under revision is the **v2 workflow in
+> [`workflow/`](workflow/)** (stages `00_env` … `14_host_interface`, most with their own `README.md`; results in
+> [`results/`](results/), checksums and versions in [`manifests/`](manifests/), tests in `tests/v2` and
+> `workflow/*/tests`, see [`tests/README.md`](tests/README.md)). What is legacy, why it is kept and how it will be
+> moved to `legacy/2024/`: [`docs/LEGACY.md`](docs/LEGACY.md). A v2 README, CITATION.cff and packaging follow in
+> revision round 2 (review point R3-34).
+
 # Genome- and Transcriptome-Scale Mapping of the *Taenia solium* Adhesome
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

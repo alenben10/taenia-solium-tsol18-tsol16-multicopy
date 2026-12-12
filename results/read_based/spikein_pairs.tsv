@@ -1,0 +1,32 @@
+pair_id	a_contig	a_start0	a_end	b_contig	b_start0	b_end	strand	identity	aln_block	a_repeat_frac	b_repeat_frac	family_a	family_b	category
+P01	pathogen_TSM_contig_00178	6354	15132	pathogen_TSM_contig_00263	89429	98137	-	0.8615	8676	0.0432	0.0220			segdup_id_0.860-0.920
+P02	pathogen_TSM_contig_00721	5526	12602	pathogen_TSM_contig_00899	0	7093	+	0.8717	7059	0.0187	0.0011			segdup_id_0.860-0.920
+P03	pathogen_TSM_contig_00515	17452	23190	pathogen_TSM_contig_00931	16360	22124	+	0.8722	5750	0.0227	0.0064			segdup_id_0.860-0.920
+P04	pathogen_TSM_contig_01236	15096	20537	pathogen_TSM_scaffold_01231	6729	12120	-	0.8839	5135	0.0425	0.0551			segdup_id_0.860-0.920
+P05	pathogen_TSM_contig_01002	16504	21739	pathogen_TSM_scaffold_00564	11698	16950	-	0.9449	5132	0.0178	0.0069			segdup_id_0.920-0.950
+P06	pathogen_TSM_contig_00864	23491	27615	pathogen_TSM_scaffold_00915	21332	25433	+	0.9248	3975	0.0044	0.0349			segdup_id_0.920-0.950
+P07	pathogen_TSM_contig_02285	2193	5590	pathogen_TSM_contig_03550	0	3394	+	0.9346	3378	0.0021	0.0115			segdup_id_0.920-0.950
+P08	pathogen_TSM_contig_01001	21394	24944	pathogen_TSM_contig_01233	10656	14148	-	0.9452	3355	0.0020	0.0573			segdup_id_0.920-0.950
+P09	pathogen_TSM_contig_02039	5852	9684	pathogen_TSM_contig_03034	892	4744	+	0.9628	3842	0.0018	0.0018			segdup_id_0.950-0.970
+P10	pathogen_TSM_contig_01424	12814	15653	pathogen_TSM_contig_03957	1	2847	+	0.9521	2754	0.0331	0.0309			segdup_id_0.950-0.970
+P11	pathogen_TSM_contig_01778	2302	4877	pathogen_TSM_contig_04132	18	2605	-	0.9601	2455	0.0388	0.0518			segdup_id_0.950-0.970
+P12	pathogen_TSM_contig_01500	2285	4826	pathogen_TSM_contig_02467	2287	4827	+	0.9681	2444	0.0000	0.0386			segdup_id_0.950-0.970
+P13	pathogen_TSM_contig_01829	3225	5339	pathogen_TSM_contig_04646	0	2115	-	0.9731	2116	0.0000	0.0000			segdup_id_0.970-0.985
+P14	pathogen_TSM_contig_04281	768	2443	pathogen_TSM_contig_04323	726	2401	+	0.9725	1675	0.0000	0.0000			segdup_id_0.970-0.985
+P15	pathogen_TSM_contig_02013	2499	4125	pathogen_TSM_contig_05372	0	1624	-	0.9834	1626	0.0000	0.0000			segdup_id_0.970-0.985
+P16	pathogen_TSM_contig_01942	6273	7845	pathogen_TSM_contig_02810	1727	3298	+	0.9746	1572	0.0000	0.0000			segdup_id_0.970-0.985
+P17	pathogen_TSM_contig_06416	1	1165	pathogen_TSM_contig_06424	1	1164	+	0.9854	1164	0.0000	0.0000	TsM_000348000		segdup_id_0.985-0.995
+P18	pathogen_TSM_contig_03776	278	1410	pathogen_TSM_contig_06389	0	1132	+	0.9929	1132	0.0000	0.0000			segdup_id_0.985-0.995
+P19	pathogen_TSM_contig_02551	4471	5550	pathogen_TSM_contig_06761	0	1078	+	0.9870	1079	0.0000	0.0000			segdup_id_0.985-0.995
+P20	pathogen_TSM_contig_00046	1232	192198	pathogen_TSM_contig_00047	49453	240419	-	1.0000	187961	0.0153	0.0157			segdup_id_0.995-1.000
+P21	pathogen_TSM_contig_00395	12542	74350	pathogen_TSM_contig_00493	595	62402	-	1.0000	60426	0.0215	0.0223			segdup_id_0.995-1.000
+P22	pathogen_TSM_contig_00736	11352	41738	pathogen_TSM_scaffold_00753	2591	32977	+	1.0000	29189	0.0393	0.0394			segdup_id_0.995-1.000
+P23	pathogen_TSM_contig_00307	49265	71405	pathogen_TSM_contig_00308	18985	41125	-	1.0000	21709	0.0195	0.0195			segdup_id_0.995-1.000
+P24	pathogen_TSM_contig_01352	15204	16211	pathogen_TSM_contig_02701	652	1683	+	0.8807	1031	0.0000	0.0000	tsol_wbps:L046	tsol_wbps:L083	family_locus_pair
+P25	pathogen_TSM_contig_02230	1784	3532	pathogen_TSM_contig_03884	542	2391	+	0.8315	1656	0.0000	0.1071		tsol_wbps:L111	family_locus_pair
+P26	pathogen_TSM_contig_05008	0	1209	pathogen_TSM_contig_05300	198	1365	+	0.8545	1223	0.0000	0.0000	tsol_wbps:L124	tsol_wbps:L126	family_locus_pair
+P27	pathogen_TSM_contig_06540	19	1132	pathogen_TSM_scaffold_03105	1655	2771	+	0.9333	960	0.1402	0.0000		tsol_wbps:O188	family_locus_pair
+P28	pathogen_TSM_contig_01261	18361	18894	pathogen_TSM_contig_00688	23876	24353			0					busco10_duplicated:273040at33208
+P29	pathogen_TSM_contig_00819	17582	21308	pathogen_TSM_contig_00504	29002	32728		1.0000	21524					busco10_duplicated:465933at33208
+P30	pathogen_TSM_contig_00224	43979	51014	pathogen_TSM_contig_00057	176419	183456		1.0000	20564					busco10_duplicated:524148at33208
+P31	pathogen_TSM_contig_02854	215	2303	pathogen_TSM_contig_02276	1785	3870		0.9395	860					busco10_duplicated:567650at33208

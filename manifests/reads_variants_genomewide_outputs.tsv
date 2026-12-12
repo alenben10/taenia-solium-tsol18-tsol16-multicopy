@@ -1,0 +1,163 @@
+path	md5	bytes	description
+workflow/12_reads/20_call_genomewide.sh	2c70d0ebeaac892f3475b47e1294ce5e	4616	script / documentation (agent C1)
+workflow/12_reads/21_extract_callset.py	2b778a69cc4916c4636c45c710fd1254	4920	script / documentation (agent C1)
+workflow/12_reads/22_masks.py	427955a3af9760099ec87535fdf9c31b	9130	script / documentation (agent C1)
+workflow/12_reads/23_diversity.py	306d9a791588a8edd2cf60871c233aeb	37068	script / documentation (agent C1)
+workflow/12_reads/24_align_assemblies.sh	ad1ff486d6273d131cb903fbcbfab5e0	1749	script / documentation (agent C1)
+workflow/12_reads/24_identity.py	b30e0b30357311d0cfc23b5cd041949d	18953	script / documentation (agent C1)
+workflow/12_reads/25_mito_analysis.py	acf5b4d50b930972809915ac043654dc	13404	script / documentation (agent C1)
+workflow/12_reads/25_mito.sh	7ab81259053b7310541f9f443c437abe	3757	script / documentation (agent C1)
+workflow/12_reads/26_call_454.sh	3ff80f9612f6dc14eac3d6285d20f542	2063	script / documentation (agent C1)
+workflow/12_reads/27_manifest.sh	dbf9af9fc6838f2facda47fe405fa126	4145	script / documentation (agent C1)
+workflow/12_reads/README_variants_genomewide.md	8d87e67aa5f96a3685a5b61ea120e44a	14473	script / documentation (agent C1)
+results/read_based/variant_filter_cascade.tsv	34a7ddc82c5b0504807adc27602e286e	3531	result table / note (see README_variants_genomewide.md)
+results/read_based/callable_genome.tsv	0585230f6580180a93a08d0555f6e81f	582	result table / note (see README_variants_genomewide.md)
+results/read_based/diversity_genomewide.tsv	171786efbe2d79d741f5e919e85135dc	13398	result table / note (see README_variants_genomewide.md)
+results/read_based/fig_allele_balance_data.tsv	16d98eece50738f685fb5e38377885b6	25234	result table / note (see README_variants_genomewide.md)
+results/read_based/fig_het_vs_depth_data.tsv	e19418d87cd793f178d57b1259f3bc8e	10434	result table / note (see README_variants_genomewide.md)
+results/read_based/allele_fraction_replication.tsv	38cfba0c87b73fb05c3370519676f6f2	1634	result table / note (see README_variants_genomewide.md)
+results/read_based/sample_identity.tsv	52fe7ea4e4399db106027833498c1f2e	57473	result table / note (see README_variants_genomewide.md)
+results/read_based/mito_variants.tsv	9e6c9f97039129365427d895bc29dfe1	82312	result table / note (see README_variants_genomewide.md)
+results/read_based/mito_pairwise.tsv	d76a8aac9e97e68ccb33fd68c94338c8	17691	result table / note (see README_variants_genomewide.md)
+results/read_based/mito_summary.tsv	f5870a14b8da8d055f7820dbf0fc13b9	2784	result table / note (see README_variants_genomewide.md)
+results/read_based/sample_identity_notes.md	9ca44b2127e8086b9c2d31d99912fb47	10421	result table / note (see README_variants_genomewide.md)
+results/read_based/variants_genomewide_headlines.md	3b558c0aca33e09b6644c0f0f8012771	13175	result table / note (see README_variants_genomewide.md)
+data/reads/variants/genomewide/cs1/chunk_00.allsites.bcf	3f219fd4916b9fdb5435281792f4a13a	154249307	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_00.bed	857b7c2964edc519227f4e1245e0bda9	700	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_00.rawalt.bcf	7cefef799ff7ff8c05a98134355c699c	588852	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_01.allsites.bcf	c803fa1de7a186462eb927d7d55a5b05	146863600	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_01.bed	6512a558211bfc49f06765f7a2849a69	1052	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_01.rawalt.bcf	7f05683b2cab9b67e1ec2e07fd228b2a	642653	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_02.allsites.bcf	a8a5f84cecb0a4bba9b1956764013c84	154242965	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_02.bed	0e5f94c0ccff9d9c2073f74d192b9e8f	1400	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_02.rawalt.bcf	f9dc2e67011460ebc17f261f7e5a2399	734786	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_03.allsites.bcf	618c1d4d6c3338e692a24be74a7231c5	153838147	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_03.bed	ac2789577ef0b2a8af1ba1aa4843f154	1787	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_03.rawalt.bcf	067afbedea422760e2f97f090d767e6f	732014	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_04.allsites.bcf	1bd1ec74a9f01a40b66e1a1ed6d179fe	156458677	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_04.bed	1c3075b3a89fadae170dc64a070692e1	2207	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_04.rawalt.bcf	48150c8ce69d76f2c784fef2b0c8b5d5	855344	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_05.allsites.bcf	57c8b45c6a87fb9e2f4bec539481dd2c	155293540	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_05.bed	db68ae631acc0acb5c52b1155a890bf1	2682	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_05.rawalt.bcf	ca50471cb373f45341585e2b42cef675	1132291	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_06.allsites.bcf	6f89a068f511b320ee442d1b92c7a560	152505992	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_06.bed	3885931d79c431e2d4ee62cec47f521f	3200	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_06.rawalt.bcf	a686f2a81258418425f56f9670a4ad81	672085	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_07.allsites.bcf	4e5f7b910ac1eb3675b872ff917194e6	156971792	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_07.bed	bb8fd60d7c063073e04aec57cf3dcf41	3956	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_07.rawalt.bcf	d14bb5c776f5b57354f37336e9996774	1208567	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_08.allsites.bcf	b8eacdabe4c8aab081be839fda465cca	156753249	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_08.bed	e60b6e541f38c21b5427f2c21b43b78d	5012	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_08.rawalt.bcf	da8fbf9b346d6b67543d4ec37d3fa11d	1957063	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_09.allsites.bcf	d2713ecdd345f66fc85456406f54538d	163510026	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_09.bed	df8059ce5659229a13eea925d001d7f5	6484	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_09.rawalt.bcf	8478513ab9898ffc606ec43cf3bfc07d	3303760	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_10.allsites.bcf	ef0491fc70ed273666e9ff98f7d55467	168488787	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_10.bed	70ca4d2cf247ef9637193941751b33d9	8752	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_10.rawalt.bcf	73988ab380122824a70c968fc801ee8f	4169626	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_11.allsites.bcf	0a5be800b0e95fddb26d14ed588d118a	177811173	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_11.bed	32ce23f35da597b78e864ab96e29b86c	12778	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_11.rawalt.bcf	d6e4bb6fb4ccbbd0bba753b7bffac969	7083668	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_12.allsites.bcf	dbb924e96e4bdc69c86490553d90fc6d	191807094	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_12.bed	ccf8317230d4e467fb0c8f67a1f3830c	21760	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_12.rawalt.bcf	d688074983cf7e2b90163812c2a8f96d	13732731	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_13.allsites.bcf	e1b1bf53c3d050384ac42cc0fc70a25c	222444978	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_13.bed	3452311719b6af7b540464cb1c47dab8	44982	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_13.rawalt.bcf	097554a0bb40c017c001c65c9fbe921f	30770826	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_14.allsites.bcf	7475dbcca041743cbfd0ef428c8d45b6	263410749	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_14.bed	c9c791be35150fd7b62d22d6cdac267a	164913	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_14.rawalt.bcf	4fc4a99693b906dfadd8833438522dc5	65361405	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs1/chunk_15.allsites.bcf	dc41ac701d572c9b91e6d2577509b03a	55979971	CS1 all-sites joint call (SRR524725, SRR646564, SRR650708), one contig chunk; bcftools mpileup|call -m
+data/reads/variants/genomewide/cs1/chunk_15.bed	8c9f9420bb17e7abb7dad4881c03ac57	88980	contig chunk definition (BED) used by 20_call_genomewide.sh
+data/reads/variants/genomewide/cs1/chunk_15.rawalt.bcf	aedd5e7ec2b9903244384d91faa6bafa	17109624	CS1 raw mpileup records with >=2 non-reference reads (allele counts), one chunk
+data/reads/variants/genomewide/cs2/cs2.bcf	54c8b76d8f6eafea42d4acbc638f58b0	1166454	CS2: 3 Illumina + 3 454 runs genotyped at 11,057 CS1 SNV sites (allele counts; -C alleles)
+data/reads/variants/genomewide/cs2/sites.tsv.gz	974352210eddb18bd5e161ccc1622246	50171	CS2 site list (CS1 SNVs QUAL>=20 in static mask)
+data/reads/variants/genomewide/callable_joint_all3.bed.gz	0d165d73c5dfeb8b0dd008aed53b5434	11597249	callable mask (BED, 0-based) used for denominators
+data/reads/variants/genomewide/callable_SRR524725.bed.gz	c9dfed297317e5164544bb8a2e781d00	4444996	callable mask (BED, 0-based) used for denominators
+data/reads/variants/genomewide/callable_SRR646564.bed.gz	56abe09086ff6da9622f4f931b19f512	3501704	callable mask (BED, 0-based) used for denominators
+data/reads/variants/genomewide/callable_SRR650708.bed.gz	ef032acc186747f089585eba12612b14	7081761	callable mask (BED, 0-based) used for denominators
+data/reads/variants/genomewide/callable_static_mask.bed.gz	f20c998be59b4ffd609b08d60700598c	70969	callable mask (BED, 0-based) used for denominators
+data/reads/variants/genomewide/masks/fourfold.npy	b226a75494c493ed478a456542f12381	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/host_like.npy	75bf85aa8377de62336c04ed55c72444	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/mapp74_100.npy	ee2b9c68d732a17dbd4d7fb9a85a4178	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/mask_bp.tsv	939228f77e1a5faf615ea5962379d9de	428	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/nuclear_acgt.npy	d7346b9eca20e9e6accad1ca1392b94d	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/numt.npy	b3f69b55be3bbcc47af73e70a59aefc1	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/siteclass.npy	d62e6760fc1ca56b9105e03603be7186	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/static_callable.npy	7c92a56dd05e0eef5ed8ccc99fa6b036	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/window_single.npy	c881aafb7e4533421941f452663538d8	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/winratio_SRR524725.npy	22be098123ff86c446a84c15508fb9f4	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/winratio_SRR646564.npy	406a3078772a2f063bfde4fcd852d083	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/masks/winratio_SRR650708.npy	08ff73377e0b5ac19a13afd6e9e4cbb9	122419026	per-base mask / class array (numpy, concatenated coordinates of data/reads/targets/genome_offsets.tsv); 22_masks.py
+data/reads/variants/genomewide/tables/chunk_00.rawalt.tsv.gz	b4388cdfbdf046dd08f12c79c1b40bca	144746	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_00.variants.tsv.gz	fbf9f3a2a659179bc399d4a5f9433599	39883	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_01.rawalt.tsv.gz	da0e422151a3f2d35726d7ebf46030e6	159982	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_01.variants.tsv.gz	caf5fd46b9f155eb77fadf846fa81f76	38671	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_02.rawalt.tsv.gz	45c44eafc9aa7abcab7cc87a53584e67	187800	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_02.variants.tsv.gz	979cfc3811a437dee0e3482723466d8b	66971	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_03.rawalt.tsv.gz	b72409b69a58ae958df63364fddf427c	189316	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_03.variants.tsv.gz	8fb8e117cb9eeaea143fe0abd504b511	60631	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_04.rawalt.tsv.gz	fad6c71886045906842aa47e4e7e16fe	225976	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_04.variants.tsv.gz	b108161097c775d5df8fb109346bde52	77873	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_05.rawalt.tsv.gz	1ba331f05a16641514a7b1960a0ff5b6	310686	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_05.variants.tsv.gz	4940b48db026e52656ea3ec64e79ff2d	148856	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_06.rawalt.tsv.gz	f0ee9036926a2a1a313a822842abf316	166616	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_06.variants.tsv.gz	feea20c657bdd27bdbed6aff0ed3df27	58403	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_07.rawalt.tsv.gz	6a1c99a17e004f74a30308bfb4e04d3b	330085	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_07.variants.tsv.gz	e9f5508c3ee4bc69587fe5559fe8381d	177017	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_08.rawalt.tsv.gz	01492e225124281cf9ae4493f0c07b10	578298	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_08.variants.tsv.gz	0d1536141b35bcd8ff17171807db934f	269209	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_09.rawalt.tsv.gz	1db50336b7754b27fceb2a662c60aea3	1021377	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_09.variants.tsv.gz	06ab5b9a01335fb1f10c442e3d806915	440957	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_10.rawalt.tsv.gz	73a72dc984950f0ee302c73231daceea	1303449	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_10.variants.tsv.gz	3202272d8ac74b6c0bb77c0d5ce9b9a1	633206	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_11.rawalt.tsv.gz	f3acd5068c0e5ca030103cb4c29e3758	2253612	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_11.variants.tsv.gz	ebec8801553dd64acd9676a00ddbba3c	1053094	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_12.rawalt.tsv.gz	c119f51c326eae35aae5a514c7eec1c2	4360407	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_12.variants.tsv.gz	ded64cab31db329c07b17503414ac7e4	2294169	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_13.rawalt.tsv.gz	5e1ad54ce17a87cdfc481c9dc4c114bf	9890723	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_13.variants.tsv.gz	37f755b3a9b20ff55ffe2f5af91839e2	5092785	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_14.rawalt.tsv.gz	c575a002a346d55dfa37578295cb3189	20804064	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_14.variants.tsv.gz	68ed51be7e3f8177a83ff94e84e311aa	11252265	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_15.rawalt.tsv.gz	d1f504cb274d3c7facae1905387e26f5	5376552	raw allele counts of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/chunk_15.variants.tsv.gz	27c1dfe731e56e504384edbed13e71e7	3014628	CS1 variant records of one chunk (bcftools query)
+data/reads/variants/genomewide/tables/dp_cs1.npy	c7061c0b77747b33220e4cb1ded81963	734513516	per-sample mpileup FORMAT/DP at every position (uint16, 3 x G)
+data/reads/variants/genomewide/tables/error_rate_estimate.tsv	60322001ee2928239b2e69ae98367497	454	per-run high-quality mismatch rate (3 contigs)
+data/reads/variants/genomewide/tables/genotypes_snv_all.tsv.gz	02a3f4cb9cc1c6a26477053fcd0217ac	17635783	all CS1 SNV records with per-sample class and flags
+data/reads/variants/genomewide/tables/genotypes_snv_callable.tsv.gz	ba954472751b282e97515af6925743ff	160819	CS1 SNV records passing site filters with >=1 callable sample
+data/reads/variants/genomewide/tables/indels_callable.tsv.gz	36f9d53a559f8ac51d07fc360d84ea32	104017	CS1 indels QUAL>=30 with per-sample class
+data/reads/variants/identity/tsol_hua.vs_wbps.paf.gz	eb40538b9a4ec15b9c07a56c19d68072	1105589	minimap2 asm5 alignment of an assembly to WBPS19 (cs tags)
+data/reads/variants/identity/tsol_mex.vs_wbps.paf.gz	fc74dca0b9dda78189691f1470774593	1781750	minimap2 asm5 alignment of an assembly to WBPS19 (cs tags)
+data/reads/variants/identity/tsol_pun.vs_wbps.paf.gz	bc5eeab19fe0208ecba693cb36052fa8	1176260	minimap2 asm5 alignment of an assembly to WBPS19 (cs tags)
+data/reads/variants/identity/identity_sites.tsv.gz	76aca25b6cc0c72f513b533234f1e284	143348	identity-test sites: run alleles, 454 counts, assembly bases
+data/reads/variants/mito/bam/SRR14668031.bam	2a167d2aad35fa2074a68ab4ab68eeb7	6933275	mito reads re-mapped to NC_004022.1 alone
+data/reads/variants/mito/bam/SRR522868.bam	14c4cd635bbe10e3790c1b8d9c1c59ea	3290078	mito reads re-mapped to NC_004022.1 alone
+data/reads/variants/mito/bam/SRR522869.bam	a62f60e54b6289d61eddb4c0d67aad1d	4368945	mito reads re-mapped to NC_004022.1 alone
+data/reads/variants/mito/bam/SRR524725.bam	7fd7664d04b574daae63e3e8e03e4fc2	15573949	mito reads re-mapped to NC_004022.1 alone
+data/reads/variants/mito/bam/SRR644531.bam	6a3603c6e0152f1e8a6ec7273c5810a5	1190095	mito reads re-mapped to NC_004022.1 alone
+data/reads/variants/mito/bam/SRR646564.bam	2885db1af2be3b01e13f00388ae581b7	22127585	mito reads re-mapped to NC_004022.1 alone
+data/reads/variants/mito/bam/SRR650708.bam	795bc835b6f468720c3785ee694158b1	7011453	mito reads re-mapped to NC_004022.1 alone
+data/reads/variants/mito/pileup/SRR14668031.raw.bcf	e48637cb4c4a83ff7fc09810743ab51d	815231	raw mpileup allele counts vs NC_004022.1
+data/reads/variants/mito/pileup/SRR522868.raw.bcf	a59d4930a3da50d422dada04224e4f8b	626406	raw mpileup allele counts vs NC_004022.1
+data/reads/variants/mito/pileup/SRR522869.raw.bcf	e6649656ff5b1e1c9bd373cb3721260b	627597	raw mpileup allele counts vs NC_004022.1
+data/reads/variants/mito/pileup/SRR524725.raw.bcf	f77a5206f51ce418fedeaca99f952145	836621	raw mpileup allele counts vs NC_004022.1
+data/reads/variants/mito/pileup/SRR644531.raw.bcf	813723d959a0b96fa6333713478df9ba	511700	raw mpileup allele counts vs NC_004022.1
+data/reads/variants/mito/pileup/SRR646564.raw.bcf	aa74d686c8e17012ed857b6dd0e25cd9	896086	raw mpileup allele counts vs NC_004022.1
+data/reads/variants/mito/pileup/SRR650708.raw.bcf	cf081a95d30c111b28c80c57210db350	625443	raw mpileup allele counts vs NC_004022.1
+data/reads/variants/mito/consensus_SRR14668031.fa	9c83516985b9b5ceeff2d0e88e14a5e1	13982	SNV-only mito consensus in NC_004022.1 coordinates
+data/reads/variants/mito/consensus_SRR522868.fa	ca45be6e8c388c859044568a5c8e8756	13980	SNV-only mito consensus in NC_004022.1 coordinates
+data/reads/variants/mito/consensus_SRR522869.fa	2b42a2f55806ccb878fb9bc6993749d7	13980	SNV-only mito consensus in NC_004022.1 coordinates
+data/reads/variants/mito/consensus_SRR524725.fa	ff230589982f022ac7941a90e5b57b10	13980	SNV-only mito consensus in NC_004022.1 coordinates
+data/reads/variants/mito/consensus_SRR644531.fa	917e944cd4dc53207f3e8145c4d1f302	13980	SNV-only mito consensus in NC_004022.1 coordinates
+data/reads/variants/mito/consensus_SRR646564.fa	d0357f7633069b32ba1edfa28767169f	13980	SNV-only mito consensus in NC_004022.1 coordinates
+data/reads/variants/mito/consensus_SRR650708.fa	2e0b95a821c7ad3d39582257aeaf510d	13980	SNV-only mito consensus in NC_004022.1 coordinates
+data/reads/variants/mito/published/esearch_mitogenomes.xml	baf16a00ad8638ffb36d5a5065d7bc1f	1429	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/esearch_nakao.xml	fb84853d5b40d095337de6e5ed586520	2112	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/esummary_mitogenomes.xml	d5794d8df6dc1914a77590107a697a6e	10520	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/esummary_nakao.xml	0a4fb883e3f1c626431866672f995788	56856	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/ids.txt	bd827b12bd78d425ec20c286fe348e9d	139	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/nakao2002_cox1_cytb.fa	db969e659fca7296071455f684f42981	27750	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/nakao2002_cox1_cytb.gb	267eccdda1d126a23ee02003333fd9de	79362	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/pubmed_nakao2002_hayashi2025.txt	9897d0fddeca163b3ac3086751c94c28	5861	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/tsol_mitogenomes.fa	7275ce5331efabb004bf161cdeb14456	181838	published T. solium mito sequences / records (NCBI E-utilities via curl)
+data/reads/variants/mito/published/tsol_mitogenomes.gb	b7cebe754fa4591f895014eeae33a82d	403537	published T. solium mito sequences / records (NCBI E-utilities via curl)

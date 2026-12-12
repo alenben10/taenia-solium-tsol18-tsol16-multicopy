@@ -1,0 +1,10 @@
+# workflow/11_integration/response_allowlist.tsv - reviewed number-like literals of response_summary_template.md that are NOT
+# results (numbers_lint.py format: id, class, pattern, reason; every row must match the template; no `result` class).
+id	class	pattern	reason
+S01	identifier	\b[Rr]ound[- ][012]\b	name of a revision round (round 0 = pre-revision state)
+S02	date	\b2024 draft\b	year of the 2024 draft (fixed historical fact)
+S03	software_version	\bSignalP 6\b	name and major version of the tool the referee asked for (R2-43)
+S04	section_ref	\bCandidate Tier 1\b	name of the withdrawn candidate tier, not a count
+S05	identifier	\bTSA-18\b	published name of the T. saginata 18-kDa antigen
+S06	section_ref	\bsection 5 of `results/integrated/SYNTHESIS\.md`	cross-reference to the claims-withdrawn section of the synthesis
+S07	section_ref	\b[Mm]odules?[- ]\d{2}\b	module number = directory name workflow/NN_*

@@ -1,0 +1,81 @@
+# config/paths.yml — the ONE file with every machine-specific location and external tool of the v2 study
+# (review point R3-02). Documentation: config/paths.README.md. Helpers: workflow/lib/adhesome_paths.py (Python)
+# and workflow/lib/paths.sh (bash).
+#
+# Rules
+#   * Flat `key: value` pairs only (the helper has a stdlib fallback parser; no nesting, no lists).
+#   * Values are either a path RELATIVE TO THE REPOSITORY ROOT (things that live inside the repository tree,
+#     e.g. data/ and results/) or `null` (= machine-specific; must be provided, or for tool_* keys looked up on
+#     PATH). No absolute path and no machine default is allowed in this file (tests/v2/test_repo_paths.py checks).
+#   * Resolution order for every key KEY:
+#       1. environment variable ADHESOME_<KEY in upper case>   (e.g. ADHESOME_TOOL_MMSEQS=/opt/mmseqs-gpu/bin/mmseqs)
+#       2. config/paths.local.yml  (git-ignored, optional; copy config/paths.local.yml.example)
+#       3. this file
+#       4. tool_* keys only: PATH lookup of the executable named in the comment (shutil.which / command -v)
+#     A key that is still null after these steps is "missing"; scripts that need it stop with an error that
+#     names the key and the environment variable.
+
+# --- repository data roots (repo-relative) -------------------------------------------------------------
+data_root: data
+results_root: results
+manifests_root: manifests
+# scratch for large temporary files (sorting, DIAMOND/minimap2 work); machine-specific
+scratch_dir: null
+
+# --- conda -------------------------------------------------------------------------------------------
+# conda installation prefix (the directory that contains etc/profile.d/conda.sh). null = `conda info --base`
+# of the conda found on PATH.
+conda_base: null
+# conda environment NAMES per logical environment (envs/environments.tsv). Override only if you created the
+# environments under other names.
+env_adhesome: adhesome
+env_adhesome_quant: adhesome-quant
+env_adhesome_ipr: adhesome-ipr
+env_adhesome_deepsig: adhesome-deepsig
+env_adhesome_tmbed: adhesome-tmbed
+env_adhesome_ortho: adhesome-ortho
+env_adhesome_antigen: adhesome-antigen
+env_adhesome_reads: adhesome-reads
+
+# --- tools (null = PATH lookup of the executable named after "exe:") ---------------------------------
+# MMseqs2 GPU build, commit ae60ef6964f3de689139bcfe290d9fad18f70b06 (envs/EXTERNAL_TOOLS.md). The conda
+# `mmseqs` in env adhesome is a CPU build of the same release and is used only for the CPU tests. exe: mmseqs
+tool_mmseqs: null
+# exe: minimap2 (cross-assembly placement, module 10/11; declared in adhesome-antigen, adhesome-quant)
+tool_minimap2: null
+# exe: samtools
+tool_samtools: null
+# exe: cafe5 (CAFE 5.1.0, env adhesome-ortho)
+tool_cafe5: null
+# exe: aria2c (downloads, modules 06/08)
+tool_aria2c: null
+# exe: blastp / makeblastdb (BLAST+ 2.17; in env adhesome only as an OrthoFinder dependency, envs/README.md)
+tool_blastp: null
+tool_makeblastdb: null
+
+# --- third-party installations outside conda (envs/EXTERNAL_TOOLS.md; never redistributed) -------------
+# InterProScan 5.78-109.0 install directory (contains interproscan.sh); 49 GB
+interproscan_dir: data/interpro/interproscan-5.78-109.0
+# PredGPI clone (GPL-3, BolognaBiocomp/predgpi commit 35ac13788771...)
+predgpi_dir: data/topology/predgpi
+# HuggingFace cache with the ProtT5 encoder used by TMbed (Rostlab/prot_t5_xl_half_uniref50-enc)
+prott5_cache: data/topology/hf_cache
+# TMbed model directory passed with -m (workflow/08_adhesome/13_run_tmbed.py)
+tmbed_model_dir: data/topology/prott5
+
+# --- production search (workflow/07_run/run_all_genomes.sh; per-dataset inputs) ------------------------
+search_root: data/search
+loci_root: data/loci
+driver_lock: data/search/driver.lock
+driver_pid: data/search/driver.pid
+library_metadata: data/library/library_metadata.tsv.gz
+self_set_metadata: data/library/self_set_metadata.tsv
+mito_ref: data/search/ref/NC_004022.1.fasta
+targetdb_main: data/search/targetdb/library_c50
+targetdb_self: data/search/targetdb/self_set
+genome_tsol_wbps: data/genomes/raw/wbps/taenia_solium.PRJNA170813.WBPS19.genomic.fa.gz
+genome_tsol_mex: data/genomes/tsol_mex.GCA_001870725.1.fcs_clean.fna.gz
+genome_tsol_hua: data/genomes/tsol_hua.GCA_002082475.1.fcs_clean.fna.gz
+genome_tsol_pun: data/genomes/tsol_pun.GCA_002221735.1.fcs_clean.fna.gz
+gff_tsol_wbps: data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz
+gff_tsol_mex: data/annotation/raw/ncbi/GCA_001870725.1/GCA_001870725.1_MEX_genome_complete.1-6-13_genomic.gff.gz

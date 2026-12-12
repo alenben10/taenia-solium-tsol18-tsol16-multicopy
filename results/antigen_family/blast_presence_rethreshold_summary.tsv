@@ -1,0 +1,14 @@
+target_species	db_residues	db_over_ref	evalue_model_offset_c_log2	n_genes	n_present_original	n_present_fixed	n_present_to_absent	n_absent_to_present	union_family_genes_present_to_absent	union_family_genes_absent_to_present
+egra	5155436	0.937	-4.207	12356	10624	10622	2	0	none	none
+emul	5236665	0.952	-4.878	12356	11036	11035	1	0	none	none
+hmic	5512046	1.002	-4.227	12356	10179	10179	0	0	none	none
+hsap	11453412	2.082	-2.652	12356	7281	7357	0	76	none	TsM_000794200
+htae	4644270	0.844	-4.692	12356	10433	10431	2	0	none	none
+mcor	5239246	0.953	-4.287	12356	10224	10223	1	0	none	none
+mlig	25275742	4.596	-3.03	12356	7543	7691	0	148	none	TsM_000742100
+sman	5887165	1.07	-3.151	12356	8504	8504	0	0	none	none
+smed	8933024	1.624	-3.219	12356	7822	7852	0	30	none	none
+sscr	11678053	2.123	-2.632	12356	7229	7304	0	75	none	TsM_000085200;TsM_000551900
+tasi	6225882	1.132	-5.452	12356	11381	11384	0	3	none	none
+tmul	5868885	1.067	-4.084	12356	10475	10477	0	2	none	none
+tsag	6096626	1.108	-5.288	12356	11397	11399	0	2	none	none

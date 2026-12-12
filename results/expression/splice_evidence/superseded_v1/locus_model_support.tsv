@@ -1,0 +1,91 @@
+locus_id	locus_key	oaf_loci	wbps_models	wbps_status	wbps_introns_contradicted	curated_status	curated_introns_contradicted	category	wbps_introns	wbps_introns_with_est	curated_introns	curated_introns_with_est	novel_junctions	novel_junctions_ge10_unique_pooled	spliced_unique_pooled_all_models	max_exon_rpm_10M	est_overlapping
+SE001	pathogen_TSM_contig_00083:189112-189411	tsol_wbps:O156		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	3.374	0
+SE002	pathogen_TSM_contig_00365:48244-49165		TsM_000383800	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.106	0
+SE003	pathogen_TSM_contig_00379:12872-13579		TsM_000058400	no_intron_supported	0	absent	0	neither_supported_other_junctions_observed	1	0	0	0	0	0	1	0.242	0
+SE004	pathogen_TSM_contig_00392:73555-75157	tsol_wbps:L004	TsM_000501100	no_intron_supported	1	no_intron_supported	0	neither_supported_other_junctions_observed	1	0	1	0	1	1	0	39.916	3
+SE005	pathogen_TSM_contig_00405:9893-13855		TsM_000381700	partially_supported	1	absent	0	partial_support_only	4	2	0	0	3	2	360	29.272	16
+SE006	pathogen_TSM_contig_00664:6-564	tsol_wbps:L007		absent	0	no_intron_supported	0	neither_supported_other_junctions_observed	0	0	1	0	1	0	2	2.933	1
+SE007	pathogen_TSM_contig_00694:17651-19242		TsM_001204400	no_intron_supported	0	absent	0	neither_supported_other_junctions_observed	2	0	0	0	1	0	0	0.241	0
+SE008	pathogen_TSM_contig_00794:2-1301	tsol_wbps:L011	TsM_001089500	no_intron_supported	0	no_intron_supported	0	neither_supported_no_spliced_reads	2	1	2	1	1	0	0	0.0	4
+SE009	pathogen_TSM_contig_00794:4729-6317	tsol_wbps:O158		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	0.0	0
+SE010	pathogen_TSM_contig_00794:15174-17366	tsol_wbps:L012	TsM_000203200	no_intron_supported	0	no_intron_supported	0	neither_supported_no_spliced_reads	3	1	3	1	0	0	0	0.0	1
+SE011	pathogen_TSM_contig_00794:21807-23111	tsol_wbps:L013	TsM_000203100	no_intron_supported	0	single_exon	0	neither_supported_no_spliced_reads	2	0	0	0	0	0	0	0.0	0
+SE012	pathogen_TSM_contig_00794:34966-36640	tsol_wbps:L014	TsM_000794200	partially_supported	0	partially_supported	0	partial_support_only	5	0	2	0	0	0	8	25.81	0
+SE013	pathogen_TSM_contig_00797:2940-3272	tsol_wbps:O159		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	8	4	0	4.212	0
+SE014	pathogen_TSM_contig_00831:1575-3320		TsM_000905300	partially_supported	0	absent	0	partial_support_only	3	0	0	0	1	1	11	2.171	0
+SE015	pathogen_TSM_contig_00865:3069-7807	tsol_wbps:L019	TsM_001064500	no_intron_supported	1	partially_supported	0	partial_support_only	1	0	2	0	0	0	6	0.746	0
+SE016	pathogen_TSM_contig_00906:21860-22610	tsol_wbps:L021	TsM_000778800	all_introns_supported	0	no_intron_supported	0	WBPS_supported_only	1	1	1	0	4	3	90	102.717	3
+SE017	pathogen_TSM_contig_00923:20544-21796	tsol_wbps:L022	TsM_000742100	partially_supported	1	all_introns_supported	0	curated_supported_only	2	0	1	0	2	2	15	6.386	0
+SE018	pathogen_TSM_contig_00923:28433-29577	tsol_wbps:L023	TsM_001171300	no_intron_supported	0	no_intron_supported	0	neither_supported_other_junctions_observed	2	0	2	0	0	0	4	0.591	0
+SE019	pathogen_TSM_contig_01016:9224-11149	tsol_wbps:O162	TsM_000406700	all_introns_supported	0	absent	0	WBPS_supported_only	2	2	0	0	1	1	1410	196.919	11
+SE020	pathogen_TSM_contig_01035:24807-26567		TsM_000655300	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	2	0	0	0	0	0	0	0.0	0
+SE021	pathogen_TSM_contig_01050:878-2255		TsM_001221200	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	2	1	0	0	2	0	0	0.0	34
+SE022	pathogen_TSM_contig_01050:23285-23656	tsol_wbps:O164		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	8	3	0	80.982	0
+SE023	pathogen_TSM_contig_01105:5013-6229	tsol_wbps:L029	TsM_000195700	partially_supported	1	no_intron_supported	0	partial_support_only	3	2	1	0	1	1	85	8.562	3
+SE024	pathogen_TSM_contig_01105:20699-21827	tsol_wbps:L030	TsM_001083500	no_intron_supported	0	no_intron_supported	0	neither_supported_other_junctions_observed	2	0	2	0	0	0	2	0.106	0
+SE025	pathogen_TSM_contig_01192:2061-8203	tsol_wbps:L033,tsol_wbps:L034	TsM_000912100,TsM_000912200	partially_supported	3	no_intron_supported	5	partial_support_only	12	2	7	0	10	7	17098	309.205	29
+SE026	pathogen_TSM_contig_01265:2903-4079	tsol_wbps:L038	TsM_000885400	no_intron_supported	0	no_intron_supported	0	neither_supported_no_spliced_reads	1	0	1	0	0	0	0	26.397	1
+SE027	pathogen_TSM_contig_01265:18682-19160	tsol_wbps:L039		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	247.544	0
+SE028	pathogen_TSM_contig_01319:28-1455		TsM_000574100	no_intron_supported	0	absent	0	neither_supported_other_junctions_observed	2	0	0	0	0	0	1	124.358	0
+SE029	pathogen_TSM_contig_01319:12676-15132		TsM_000495600	partially_supported	0	absent	0	partial_support_only	4	1	0	0	1	0	20	1.797	2
+SE030	pathogen_TSM_contig_01352:14818-15375	tsol_wbps:L046		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.587	0
+SE031	pathogen_TSM_contig_01377:3283-5224	tsol_wbps:L047	TsM_001089600	no_intron_supported	0	no_intron_supported	0	neither_supported_other_junctions_observed	3	0	3	0	0	0	2	36.19	0
+SE032	pathogen_TSM_contig_01386:15636-17302	tsol_wbps:L048	TsM_001192600	no_intron_supported	0	no_intron_supported	0	neither_supported_no_spliced_reads	2	0	2	0	0	0	0	0.0	0
+SE033	pathogen_TSM_contig_01394:11070-13022		TsM_000408700	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	2	0	0	0	0	0	0	0.12	0
+SE034	pathogen_TSM_contig_01408:1843-3132	tsol_wbps:L050	TsM_000390400	partially_supported	1	all_introns_supported	0	curated_supported_only	3	2	2	2	1	1	7817	235.77	19
+SE035	pathogen_TSM_contig_01604:3773-4114	tsol_wbps:O170	TsM_001066600	no_intron_supported	1	absent	0	neither_supported_other_junctions_observed	3	0	0	0	0	0	3	0.236	0
+SE036	pathogen_TSM_contig_01698:4296-7569	tsol_wbps:O172	TsM_000855200	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	4	0	0	0	0	0	0	0.87	0
+SE037	pathogen_TSM_contig_01699:9012-9425	tsol_wbps:O173		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	2	0	0	0.737	0
+SE038	pathogen_TSM_contig_01766:3823-4452	tsol_wbps:L056		absent	0	all_introns_supported	0	curated_supported_only	0	0	1	0	0	0	8	0.744	0
+SE039	pathogen_TSM_contig_01878:5158-7922	tsol_wbps:L060	TsM_000334200	partially_supported	0	no_intron_supported	1	partial_support_only	2	1	2	1	1	0	280	34.062	3
+SE040	pathogen_TSM_contig_01894:4-3094	tsol_wbps:L062	TsM_000121200	single_exon	0	no_intron_supported	1	neither_supported_other_junctions_observed	0	0	3	0	2	1	0	2.129	1
+SE041	pathogen_TSM_contig_01936:3127-3924		TsM_001183600	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.148	0
+SE042	pathogen_TSM_contig_01944:36-1747	tsol_wbps:L064		absent	0	all_introns_supported	0	curated_supported_only	0	0	1	1	0	0	370	40.367	6
+SE043	pathogen_TSM_contig_02078:876-2803	tsol_wbps:L066	TsM_000704700	no_intron_supported	0	no_intron_supported	0	neither_supported_no_spliced_reads	1	0	1	0	0	0	0	0.0	0
+SE044	pathogen_TSM_contig_02100:4117-5500	tsol_wbps:O175	TsM_000621200	partially_supported	0	absent	0	partial_support_only	2	2	0	0	1	1	3	6.919	13
+SE045	pathogen_TSM_contig_02189:2310-5878	tsol_wbps:L069		absent	0	no_intron_supported	0	neither_supported_no_spliced_reads	0	0	3	0	0	0	0	0.106	0
+SE046	pathogen_TSM_contig_02230:3414-4212	tsol_wbps:O176	TsM_000308000	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.0	6
+SE047	pathogen_TSM_contig_02309:954-3894	tsol_wbps:L072	TsM_000552000	no_intron_supported	0	no_intron_supported	0	neither_supported_other_junctions_observed	3	0	1	0	2	1	0	0.359	0
+SE048	pathogen_TSM_contig_02321:89-3349		TsM_000551300	no_intron_supported	1	absent	0	neither_supported_other_junctions_observed	4	0	0	0	4	2	5	125.532	0
+SE049	pathogen_TSM_contig_02359:2274-5472	tsol_wbps:L076	TsM_001033500	partially_supported	1	no_intron_supported	2	partial_support_only	2	0	2	0	15	11	20	6.026	0
+SE050	pathogen_TSM_contig_02359:6930-7526	tsol_wbps:L077	TsM_001033600	all_introns_supported	0	all_introns_supported	0	both_supported	1	1	1	1	10	5	3138	140.22	8
+SE051	pathogen_TSM_contig_02479:5129-5398	tsol_wbps:O178		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	0.0	0
+SE052	pathogen_TSM_contig_02541:3245-5749	tsol_wbps:L079	TsM_000130200	all_introns_supported	0	all_introns_supported	0	both_supported	2	2	2	2	1	1	60	61.204	2
+SE053	pathogen_TSM_contig_02542:4402-6006	tsol_wbps:L080		absent	0	no_intron_supported	0	neither_supported_no_spliced_reads	0	0	1	0	0	0	0	0.118	0
+SE054	pathogen_TSM_contig_02701:266-820	tsol_wbps:L083		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.105	0
+SE055	pathogen_TSM_contig_02710:1712-4264	tsol_wbps:L084	TsM_000120000	partially_supported	0	no_intron_supported	1	partial_support_only	2	1	2	0	1	1	365	70.978	3
+SE056	pathogen_TSM_contig_02714:4781-5146	tsol_wbps:L085		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.0	0
+SE057	pathogen_TSM_contig_02782:301-786	tsol_wbps:L086	TsM_000808400	single_exon	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.0	0
+SE058	pathogen_TSM_contig_02808:1712-2565		TsM_000580600	partially_supported	0	absent	0	partial_support_only	2	2	0	0	1	0	4	214.108	3
+SE059	pathogen_TSM_contig_02813:4167-5389		TsM_001069200	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.0	0
+SE060	pathogen_TSM_contig_02868:3989-4612		TsM_000881300	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.106	0
+SE061	pathogen_TSM_contig_02900:366-1346	tsol_wbps:L093	TsM_001003000	no_intron_supported	1	no_intron_supported	1	neither_supported_no_spliced_reads	2	0	1	0	0	0	0	0.526	0
+SE062	pathogen_TSM_contig_03094:146-262	tsol_wbps:O180		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	16.425	0
+SE063	pathogen_TSM_contig_03149:738-3417		TsM_001105300	partially_supported	0	absent	0	partial_support_only	5	0	0	0	1	0	15	5.95	0
+SE064	pathogen_TSM_contig_03159:3-888	tsol_wbps:L098		absent	0	no_intron_supported	0	neither_supported_no_spliced_reads	0	0	1	0	0	0	0	0.12	0
+SE065	pathogen_TSM_contig_03242:3660-3974	tsol_wbps:O181	TsM_001163500	single_exon	0	absent	0	no_intron_to_test	0	0	0	0	0	0	0	0.0	0
+SE066	pathogen_TSM_contig_03267:14-2363	tsol_wbps:L100		absent	0	no_intron_supported	0	neither_supported_no_spliced_reads	0	0	2	0	0	0	0	43.641	0
+SE067	pathogen_TSM_contig_03512:132-799		TsM_000551900	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.0	0
+SE068	pathogen_TSM_contig_03689:2345-2950	tsol_wbps:L105		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	1	0	0	105.587	0
+SE069	pathogen_TSM_contig_03697:937-1287	tsol_wbps:L106		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	3	2	0	24.639	0
+SE070	pathogen_TSM_contig_03879:966-1355	tsol_wbps:L108		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.0	0
+SE071	pathogen_TSM_contig_03884:1977-2940	tsol_wbps:L111	TsM_000819700,TsM_000819800	no_intron_supported	0	no_intron_supported	0	neither_supported_no_spliced_reads	2	1	1	0	1	0	0	1.173	25
+SE072	pathogen_TSM_contig_03886:2096-2652	tsol_wbps:L112		absent	0	no_intron_supported	0	neither_supported_no_spliced_reads	0	0	1	0	0	0	0	0.0	0
+SE073	pathogen_TSM_contig_03909:1284-1758		TsM_000385700	no_intron_supported	1	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.12	0
+SE074	pathogen_TSM_contig_03923:945-1343	tsol_wbps:L114		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.0	0
+SE075	pathogen_TSM_contig_04413:503-1103	tsol_wbps:L119		absent	0	no_intron_supported	0	neither_supported_other_junctions_observed	0	0	1	1	0	0	2	0.113	8
+SE076	pathogen_TSM_contig_04687:835-1227	tsol_wbps:O184		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	0.0	0
+SE077	pathogen_TSM_contig_04719:1108-1736	tsol_wbps:L122	TsM_000833000	single_exon	0	no_intron_supported	1	neither_supported_other_junctions_observed	0	0	1	0	3	2	0	146.032	0
+SE078	pathogen_TSM_contig_05008:1-408	tsol_wbps:L124		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	45.754	0
+SE079	pathogen_TSM_contig_05300:190-606	tsol_wbps:L126		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	8.212	0
+SE080	pathogen_TSM_contig_05755:1123-1420	tsol_wbps:L130		absent	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.0	0
+SE081	pathogen_TSM_contig_06416:32-396		TsM_000348000	no_intron_supported	0	absent	0	neither_supported_no_spliced_reads	1	0	0	0	0	0	0	0.121	0
+SE082	pathogen_TSM_contig_06687:8-933	tsol_wbps:L134		absent	0	no_intron_supported	0	neither_supported_no_spliced_reads	0	0	1	0	0	0	0	0.118	0
+SE083	pathogen_TSM_contig_09015:3-170	tsol_wbps:O185		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	0.0	0
+SE084	pathogen_TSM_contig_09345:1-141	tsol_wbps:O186		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	0.0	0
+SE085	pathogen_TSM_contig_09799:241-429	tsol_wbps:O187		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	0.148	0
+SE086	pathogen_TSM_contig_10131:41-469	tsol_wbps:L141	TsM_001215100	single_exon	0	single_exon	0	no_intron_to_test	0	0	0	0	0	0	0	0.211	0
+SE087	pathogen_TSM_scaffold_01048:24357-25912	tsol_wbps:L147		absent	0	no_intron_supported	1	neither_supported_no_spliced_reads	0	0	3	0	0	0	0	2.346	0
+SE088	pathogen_TSM_scaffold_03105:2660-2872	tsol_wbps:O188		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	0	0	0	20.531	0
+SE089	pathogen_TSM_scaffold_03533:863-1282		TsM_000958000	single_exon	0	absent	0	no_intron_to_test	0	0	0	0	0	0	0	0.514	0
+SE090	pathogen_TSM_scaffold_03979:2602-2718	tsol_wbps:O190		absent	0	absent	0	no_gene_model_ORF_fragment_only	0	0	0	0	2	0	0	11.732	0

@@ -1,0 +1,37 @@
+scope	locus_set	annotation_status	region	n_scanned	n_with_any_pfam	confirmed	not_confirmed	no_pfam_signature	frac_confirmed_of_pfam_defined
+novel+sample	all_scanned	any	all	775	404	39	713	23	0.0519
+novel+sample	all_scanned	any	pilot	17	11	2	14	1	0.125
+novel+sample	all_scanned	any	rest	758	393	37	699	22	0.0503
+novel+sample	all_scanned	annotated	all	327	291	18	296	13	0.0573
+novel+sample	all_scanned	annotated	pilot	7	7	1	6	0	0.1429
+novel+sample	all_scanned	annotated	rest	320	284	17	290	13	0.0554
+novel+sample	all_scanned	novel	all	430	103	20	400	10	0.0476
+novel+sample	all_scanned	novel	pilot	9	3	0	8	1	0.0
+novel+sample	all_scanned	novel	rest	421	100	20	392	9	0.0485
+novel+sample	clean	any	all	594	387	37	537	20	0.0645
+novel+sample	clean	any	pilot	13	10	2	10	1	0.1667
+novel+sample	clean	any	rest	581	377	35	527	19	0.0623
+novel+sample	clean	annotated	all	308	279	16	282	10	0.0537
+novel+sample	clean	annotated	pilot	7	7	1	6	0	0.1429
+novel+sample	clean	annotated	rest	301	272	15	276	10	0.0515
+novel+sample	clean	novel	all	275	100	20	245	10	0.0755
+novel+sample	clean	novel	pilot	5	2	0	4	1	0.0
+novel+sample	clean	novel	rest	270	98	20	241	9	0.0766
+novel+sample	hc_v0	any	all	177	145	30	140	7	0.1765
+novel+sample	hc_v0	any	pilot	4	4	2	2	0	0.5
+novel+sample	hc_v0	any	rest	173	141	28	138	7	0.1687
+novel+sample	hc_v0	annotated	all	123	117	17	101	5	0.1441
+novel+sample	hc_v0	annotated	pilot	3	3	1	2	0	0.3333
+novel+sample	hc_v0	annotated	rest	120	114	16	99	5	0.1391
+novel+sample	hc_v0	novel	all	50	25	12	36	2	0.25
+novel+sample	hc_v0	novel	pilot	0	0	0	0	0	
+novel+sample	hc_v0	novel	rest	50	25	12	36	2	0.25
+novel+sample	hc_v1	any	all	174	145	30	138	6	0.1786
+novel+sample	hc_v1	any	pilot	4	4	2	2	0	0.5
+novel+sample	hc_v1	any	rest	170	141	28	136	6	0.1707
+novel+sample	hc_v1	annotated	all	123	117	17	101	5	0.1441
+novel+sample	hc_v1	annotated	pilot	3	3	1	2	0	0.3333
+novel+sample	hc_v1	annotated	rest	120	114	16	99	5	0.1391
+novel+sample	hc_v1	novel	all	47	25	12	34	1	0.2609
+novel+sample	hc_v1	novel	pilot	0	0	0	0	0	
+novel+sample	hc_v1	novel	rest	47	25	12	34	1	0.2609

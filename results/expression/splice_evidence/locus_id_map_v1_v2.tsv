@@ -1,0 +1,111 @@
+locus_id_v1	locus_key_v1	locus_id_v2	locus_key_v2	same_interval	relation	oaf_loci_v1	oaf_loci_v2	r1_addition_loci_v2	prerevision_only_v2
+SE001	pathogen_TSM_contig_00083:189112-189411	SE002	pathogen_TSM_contig_00083:189112-189411	True	identical_interval	tsol_wbps:O156	tsol_wbps:O156		False
+SE002	pathogen_TSM_contig_00365:48244-49165	SE003	pathogen_TSM_contig_00365:48244-58827	False	v2_contains_v1			tsol_wbps:L001	False
+SE003	pathogen_TSM_contig_00379:12872-13579	SE004	pathogen_TSM_contig_00379:12872-13579	True	identical_interval				False
+SE004	pathogen_TSM_contig_00392:73555-75157	SE005	pathogen_TSM_contig_00392:73555-75157	True	identical_interval	tsol_wbps:L004	tsol_wbps:L004		False
+SE005	pathogen_TSM_contig_00405:9893-13855	SE006	pathogen_TSM_contig_00405:9893-13855	True	identical_interval				True
+SE006	pathogen_TSM_contig_00664:6-564	SE008	pathogen_TSM_contig_00664:6-564	True	identical_interval	tsol_wbps:L007	tsol_wbps:L007		False
+SE007	pathogen_TSM_contig_00694:17651-19242	SE009	pathogen_TSM_contig_00694:17651-19242	True	identical_interval				False
+SE008	pathogen_TSM_contig_00794:2-1301	SE010	pathogen_TSM_contig_00794:2-1301	True	identical_interval	tsol_wbps:L011	tsol_wbps:L011		False
+SE009	pathogen_TSM_contig_00794:4729-6317	SE011	pathogen_TSM_contig_00794:4729-6317	True	identical_interval	tsol_wbps:O158	tsol_wbps:O158		False
+SE010	pathogen_TSM_contig_00794:15174-17366	SE012	pathogen_TSM_contig_00794:15174-17366	True	identical_interval	tsol_wbps:L012	tsol_wbps:L012		False
+SE011	pathogen_TSM_contig_00794:21807-23111	SE013	pathogen_TSM_contig_00794:21807-23111	True	identical_interval	tsol_wbps:L013	tsol_wbps:L013		False
+SE012	pathogen_TSM_contig_00794:34966-36640	SE014	pathogen_TSM_contig_00794:34966-36640	True	identical_interval	tsol_wbps:L014	tsol_wbps:L014		False
+SE013	pathogen_TSM_contig_00797:2940-3272	SE015	pathogen_TSM_contig_00797:2940-3272	True	identical_interval	tsol_wbps:O159	tsol_wbps:O159		False
+SE014	pathogen_TSM_contig_00831:1575-3320	SE016	pathogen_TSM_contig_00831:1575-3320	True	identical_interval				False
+SE015	pathogen_TSM_contig_00865:3069-7807	SE019	pathogen_TSM_contig_00865:3069-7807	True	identical_interval	tsol_wbps:L019	tsol_wbps:L019		False
+SE016	pathogen_TSM_contig_00906:21860-22610	SE021	pathogen_TSM_contig_00906:21860-22610	True	identical_interval	tsol_wbps:L021	tsol_wbps:L021		False
+SE017	pathogen_TSM_contig_00923:20544-21796	SE022	pathogen_TSM_contig_00923:20544-22426	False	v2_contains_v1	tsol_wbps:L022	tsol_wbps:L022		False
+SE018	pathogen_TSM_contig_00923:28433-29577	SE023	pathogen_TSM_contig_00923:28433-29577	True	identical_interval	tsol_wbps:L023	tsol_wbps:L023		False
+SE019	pathogen_TSM_contig_01016:9224-11149	SE025	pathogen_TSM_contig_01016:9224-11149	True	identical_interval	tsol_wbps:O162	tsol_wbps:O162		False
+SE020	pathogen_TSM_contig_01035:24807-26567	SE026	pathogen_TSM_contig_01035:24807-26736	False	v2_contains_v1			tsol_wbps:L027	False
+SE021	pathogen_TSM_contig_01050:878-2255	SE027	pathogen_TSM_contig_01050:878-2255	True	identical_interval			tsol_wbps:O163	False
+SE022	pathogen_TSM_contig_01050:23285-23656	SE028	pathogen_TSM_contig_01050:23285-23656	True	identical_interval	tsol_wbps:O164	tsol_wbps:O164		False
+SE023	pathogen_TSM_contig_01105:5013-6229	SE030	pathogen_TSM_contig_01105:5013-6229	True	identical_interval	tsol_wbps:L029	tsol_wbps:L029		False
+SE024	pathogen_TSM_contig_01105:20699-21827	SE031	pathogen_TSM_contig_01105:20699-22293	False	v2_contains_v1	tsol_wbps:L030	tsol_wbps:L030		False
+SE025	pathogen_TSM_contig_01192:2061-8203	SE032	pathogen_TSM_contig_01192:2061-8203	True	identical_interval	tsol_wbps:L033,tsol_wbps:L034	tsol_wbps:L033,tsol_wbps:L034		False
+SE026	pathogen_TSM_contig_01265:2903-4079	SE033	pathogen_TSM_contig_01265:2903-4079	True	identical_interval	tsol_wbps:L038	tsol_wbps:L038		False
+SE027	pathogen_TSM_contig_01265:18682-19160	SE034	pathogen_TSM_contig_01265:18682-19160	True	identical_interval	tsol_wbps:L039	tsol_wbps:L039		False
+SE028	pathogen_TSM_contig_01319:28-1455	SE035	pathogen_TSM_contig_01319:28-1455	True	identical_interval				False
+SE029	pathogen_TSM_contig_01319:12676-15132	SE036	pathogen_TSM_contig_01319:12676-15132	True	identical_interval				False
+SE030	pathogen_TSM_contig_01352:14818-15375	SE037	pathogen_TSM_contig_01352:14818-15375	True	identical_interval	tsol_wbps:L046	tsol_wbps:L046		False
+SE031	pathogen_TSM_contig_01377:3283-5224	SE038	pathogen_TSM_contig_01377:3283-5224	True	identical_interval	tsol_wbps:L047	tsol_wbps:L047		False
+SE032	pathogen_TSM_contig_01386:15636-17302	SE039	pathogen_TSM_contig_01386:15636-17302	True	identical_interval	tsol_wbps:L048	tsol_wbps:L048		False
+SE033	pathogen_TSM_contig_01394:11070-13022	SE040	pathogen_TSM_contig_01394:11070-13022	True	identical_interval				False
+SE034	pathogen_TSM_contig_01408:1843-3132	SE041	pathogen_TSM_contig_01408:1843-3132	True	identical_interval	tsol_wbps:L050	tsol_wbps:L050		False
+SE035	pathogen_TSM_contig_01604:3773-4114	SE043	pathogen_TSM_contig_01604:2523-4315	False	v2_contains_v1	tsol_wbps:O170	tsol_wbps:O170		False
+SE036	pathogen_TSM_contig_01698:4296-7569	SE045	pathogen_TSM_contig_01698:4296-7569	True	identical_interval	tsol_wbps:O172	tsol_wbps:O172		False
+SE037	pathogen_TSM_contig_01699:9012-9425	SE046	pathogen_TSM_contig_01699:9012-9425	True	identical_interval	tsol_wbps:O173	tsol_wbps:O173		False
+SE038	pathogen_TSM_contig_01766:3823-4452	SE047	pathogen_TSM_contig_01766:3823-4452	True	identical_interval	tsol_wbps:L056	tsol_wbps:L056		False
+SE039	pathogen_TSM_contig_01878:5158-7922	SE048	pathogen_TSM_contig_01878:5158-7922	True	identical_interval	tsol_wbps:L060	tsol_wbps:L060		False
+SE040	pathogen_TSM_contig_01894:4-3094	SE049	pathogen_TSM_contig_01894:4-3094	True	identical_interval	tsol_wbps:L062	tsol_wbps:L062		False
+SE041	pathogen_TSM_contig_01936:3127-3924	SE050	pathogen_TSM_contig_01936:3127-3924	True	identical_interval				False
+SE042	pathogen_TSM_contig_01944:36-1747	SE051	pathogen_TSM_contig_01944:36-1747	True	identical_interval	tsol_wbps:L064	tsol_wbps:L064		False
+SE043	pathogen_TSM_contig_02078:876-2803	SE054	pathogen_TSM_contig_02078:876-2803	True	identical_interval	tsol_wbps:L066	tsol_wbps:L066		False
+SE044	pathogen_TSM_contig_02100:4117-5500	SE055	pathogen_TSM_contig_02100:4117-5500	True	identical_interval	tsol_wbps:O175	tsol_wbps:O175		False
+SE045	pathogen_TSM_contig_02189:2310-5878	SE056	pathogen_TSM_contig_02189:2310-5878	True	identical_interval	tsol_wbps:L069	tsol_wbps:L069		False
+SE046	pathogen_TSM_contig_02230:3414-4212	SE057	pathogen_TSM_contig_02230:3190-4212	False	v2_contains_v1	tsol_wbps:O176	tsol_wbps:O176	tsol_wbps:L071	False
+SE047	pathogen_TSM_contig_02309:954-3894	SE058	pathogen_TSM_contig_02309:954-3894	True	identical_interval	tsol_wbps:L072	tsol_wbps:L072		False
+SE048	pathogen_TSM_contig_02321:89-3349	SE059	pathogen_TSM_contig_02321:89-3349	True	identical_interval				False
+SE049	pathogen_TSM_contig_02359:2274-5472	SE060	pathogen_TSM_contig_02359:2274-5472	True	identical_interval	tsol_wbps:L076	tsol_wbps:L076		False
+SE050	pathogen_TSM_contig_02359:6930-7526	SE061	pathogen_TSM_contig_02359:6930-7526	True	identical_interval	tsol_wbps:L077	tsol_wbps:L077		False
+SE051	pathogen_TSM_contig_02479:5129-5398	SE063	pathogen_TSM_contig_02479:5129-5398	True	identical_interval	tsol_wbps:O178	tsol_wbps:O178		False
+SE052	pathogen_TSM_contig_02541:3245-5749	SE064	pathogen_TSM_contig_02541:3245-5749	True	identical_interval	tsol_wbps:L079	tsol_wbps:L079		False
+SE053	pathogen_TSM_contig_02542:4402-6006	SE065	pathogen_TSM_contig_02542:4402-6006	True	identical_interval	tsol_wbps:L080	tsol_wbps:L080		False
+SE054	pathogen_TSM_contig_02701:266-820	SE066	pathogen_TSM_contig_02701:266-820	True	identical_interval	tsol_wbps:L083	tsol_wbps:L083		False
+SE055	pathogen_TSM_contig_02710:1712-4264	SE067	pathogen_TSM_contig_02710:1712-4264	True	identical_interval	tsol_wbps:L084	tsol_wbps:L084		False
+SE056	pathogen_TSM_contig_02714:4781-5146	SE068	pathogen_TSM_contig_02714:4781-5146	True	identical_interval	tsol_wbps:L085	tsol_wbps:L085		False
+SE057	pathogen_TSM_contig_02782:301-786	SE069	pathogen_TSM_contig_02782:301-786	True	identical_interval	tsol_wbps:L086	tsol_wbps:L086		False
+SE058	pathogen_TSM_contig_02808:1712-2565	SE070	pathogen_TSM_contig_02808:1712-2565	True	identical_interval				False
+SE059	pathogen_TSM_contig_02813:4167-5389	SE071	pathogen_TSM_contig_02813:4167-5395	False	v2_contains_v1			tsol_wbps:L088	False
+SE060	pathogen_TSM_contig_02868:3989-4612	SE072	pathogen_TSM_contig_02868:3989-4612	True	identical_interval				False
+SE061	pathogen_TSM_contig_02900:366-1346	SE074	pathogen_TSM_contig_02900:366-1346	True	identical_interval	tsol_wbps:L093	tsol_wbps:L093		False
+SE062	pathogen_TSM_contig_03094:146-262	SE075	pathogen_TSM_contig_03094:146-262	True	identical_interval	tsol_wbps:O180	tsol_wbps:O180		False
+SE063	pathogen_TSM_contig_03149:738-3417	SE076	pathogen_TSM_contig_03149:642-3417	False	v2_contains_v1			tsol_wbps:L096	False
+SE064	pathogen_TSM_contig_03159:3-888	SE077	pathogen_TSM_contig_03159:3-888	True	identical_interval	tsol_wbps:L098	tsol_wbps:L098		False
+SE065	pathogen_TSM_contig_03242:3660-3974	SE079	pathogen_TSM_contig_03242:3660-3974	True	identical_interval	tsol_wbps:O181	tsol_wbps:O181		False
+SE066	pathogen_TSM_contig_03267:14-2363	SE080	pathogen_TSM_contig_03267:14-2363	True	identical_interval	tsol_wbps:L100	tsol_wbps:L100		False
+SE067	pathogen_TSM_contig_03512:132-799	SE081	pathogen_TSM_contig_03512:132-799	True	identical_interval				False
+SE068	pathogen_TSM_contig_03689:2345-2950	SE083	pathogen_TSM_contig_03689:2345-2950	True	identical_interval	tsol_wbps:L105	tsol_wbps:L105		False
+SE069	pathogen_TSM_contig_03697:937-1287	SE084	pathogen_TSM_contig_03697:937-1287	True	identical_interval	tsol_wbps:L106	tsol_wbps:L106		False
+SE070	pathogen_TSM_contig_03879:966-1355	SE086	pathogen_TSM_contig_03879:966-1355	True	identical_interval	tsol_wbps:L108	tsol_wbps:L108		False
+SE071	pathogen_TSM_contig_03884:1977-2940	SE087	pathogen_TSM_contig_03884:1977-2940	True	identical_interval	tsol_wbps:L111	tsol_wbps:L111		False
+SE072	pathogen_TSM_contig_03886:2096-2652	SE088	pathogen_TSM_contig_03886:2096-2652	True	identical_interval	tsol_wbps:L112	tsol_wbps:L112		False
+SE073	pathogen_TSM_contig_03909:1284-1758	SE089	pathogen_TSM_contig_03909:1284-1758	True	identical_interval				False
+SE074	pathogen_TSM_contig_03923:945-1343	SE090	pathogen_TSM_contig_03923:945-1343	True	identical_interval	tsol_wbps:L114	tsol_wbps:L114		False
+SE075	pathogen_TSM_contig_04413:503-1103	SE092	pathogen_TSM_contig_04413:503-1103	True	identical_interval	tsol_wbps:L119	tsol_wbps:L119		False
+SE076	pathogen_TSM_contig_04687:835-1227	SE093	pathogen_TSM_contig_04687:835-1227	True	identical_interval	tsol_wbps:O184	tsol_wbps:O184		False
+SE077	pathogen_TSM_contig_04719:1108-1736	SE094	pathogen_TSM_contig_04719:1108-1736	True	identical_interval	tsol_wbps:L122	tsol_wbps:L122		False
+SE078	pathogen_TSM_contig_05008:1-408	SE095	pathogen_TSM_contig_05008:1-408	True	identical_interval	tsol_wbps:L124	tsol_wbps:L124		False
+SE079	pathogen_TSM_contig_05300:190-606	SE096	pathogen_TSM_contig_05300:190-606	True	identical_interval	tsol_wbps:L126	tsol_wbps:L126		False
+SE080	pathogen_TSM_contig_05755:1123-1420	SE098	pathogen_TSM_contig_05755:1123-1420	True	identical_interval	tsol_wbps:L130	tsol_wbps:L130		False
+SE081	pathogen_TSM_contig_06416:32-396	SE100	pathogen_TSM_contig_06416:32-396	True	identical_interval				True
+SE082	pathogen_TSM_contig_06687:8-933	SE101	pathogen_TSM_contig_06687:8-933	True	identical_interval	tsol_wbps:L134	tsol_wbps:L134		False
+SE083	pathogen_TSM_contig_09015:3-170	SE102	pathogen_TSM_contig_09015:3-170	True	identical_interval	tsol_wbps:O185	tsol_wbps:O185		False
+SE084	pathogen_TSM_contig_09345:1-141	SE103	pathogen_TSM_contig_09345:1-141	True	identical_interval	tsol_wbps:O186	tsol_wbps:O186		False
+SE085	pathogen_TSM_contig_09799:241-429	SE104	pathogen_TSM_contig_09799:241-429	True	identical_interval	tsol_wbps:O187	tsol_wbps:O187		False
+SE086	pathogen_TSM_contig_10131:41-469	SE105	pathogen_TSM_contig_10131:41-469	True	identical_interval	tsol_wbps:L141	tsol_wbps:L141		False
+SE087	pathogen_TSM_scaffold_01048:24357-25912	SE106	pathogen_TSM_scaffold_01048:24357-25912	True	identical_interval	tsol_wbps:L147	tsol_wbps:L147		False
+SE088	pathogen_TSM_scaffold_03105:2660-2872	SE108	pathogen_TSM_scaffold_03105:2660-2872	True	identical_interval	tsol_wbps:O188	tsol_wbps:O188		False
+SE089	pathogen_TSM_scaffold_03533:863-1282	SE109	pathogen_TSM_scaffold_03533:863-1282	True	identical_interval				False
+SE090	pathogen_TSM_scaffold_03979:2602-2718	SE110	pathogen_TSM_scaffold_03979:2602-2718	True	identical_interval	tsol_wbps:O190	tsol_wbps:O190		False
+		SE001	pathogen_TSM_contig_00083:182303-182518	False	new_in_v2			tsol_wbps:O155	False
+		SE007	pathogen_TSM_contig_00514:52851-54656	False	new_in_v2				False
+		SE017	pathogen_TSM_contig_00831:14475-15968	False	new_in_v2				False
+		SE018	pathogen_TSM_contig_00838:30371-31044	False	new_in_v2			tsol_wbps:L018	False
+		SE020	pathogen_TSM_contig_00868:4814-5487	False	new_in_v2			tsol_wbps:L020	False
+		SE024	pathogen_TSM_contig_00950:27340-28842	False	new_in_v2				False
+		SE029	pathogen_TSM_contig_01079:23756-25938	False	new_in_v2			tsol_wbps:L028	False
+		SE042	pathogen_TSM_contig_01408:11403-15153	False	new_in_v2			tsol_wbps:O167	False
+		SE044	pathogen_TSM_contig_01665:10691-11797	False	new_in_v2			tsol_wbps:L052	False
+		SE052	pathogen_TSM_contig_01954:1422-2000	False	new_in_v2				False
+		SE053	pathogen_TSM_contig_02024:1329-9763	False	new_in_v2			tsol_wbps:L065	False
+		SE062	pathogen_TSM_contig_02362:5424-7152	False	new_in_v2			tsol_wbps:L078	False
+		SE073	pathogen_TSM_contig_02871:824-1417	False	new_in_v2			tsol_wbps:L092	False
+		SE078	pathogen_TSM_contig_03204:1303-1896	False	new_in_v2			tsol_wbps:L099	False
+		SE082	pathogen_TSM_contig_03666:106-811	False	new_in_v2			tsol_wbps:L104	False
+		SE085	pathogen_TSM_contig_03699:2-2205	False	new_in_v2			tsol_wbps:L107	False
+		SE091	pathogen_TSM_contig_04235:1949-2475	False	new_in_v2			tsol_wbps:L118	False
+		SE097	pathogen_TSM_contig_05354:992-1585	False	new_in_v2			tsol_wbps:L127	False
+		SE099	pathogen_TSM_contig_05896:1162-1364	False	new_in_v2			tsol_wbps:L131	False
+		SE107	pathogen_TSM_scaffold_01161:19022-23891	False	new_in_v2			tsol_wbps:L148	False

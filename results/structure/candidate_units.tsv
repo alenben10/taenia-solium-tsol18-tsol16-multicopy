@@ -1,0 +1,10 @@
+model_id	set	protein	env_start	env_end	seg_len	mean_plddt_envelope	confident	S_OAF	S_GEN	Delta	best_hit_model	best_hit_class	best_TM	foldseek_best_bits_OAF	foldseek_best_bits_GEN	secondary_SL_cluster	outcome
+mcor__MCU_005641__33-103	candidate_primary	mcor|MCU_005641|MCU_005641-RA	33	103	81	42.33	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	undecided (no confident model)
+mcor__MCU_013220__110-201	candidate_primary	mcor|MCU_013220|MCU_013220-RB	110	201	103	80.2	True	0.6783	0.6556	0.0227	tsag__TSAs00073g07700__27-123	OAF	0.719	137.0	116.0	with_generic	undecided
+mcor__MCU_000941__169-256	candidate_primary	mcor|MCU_000941|MCU_000941-RD	169	256	108	80.0	True	0.7171	0.7458	-0.0287	mlig__BOX15_Mlig026250g1__522-618	generic_FnIII	0.7635	189.0	170.0	with_generic	undecided
+mcor__MCU_014664__8-98	candidate_primary	mcor|MCU_014664|MCU_014664-RA	8	98	108	77.19	True	0.6865	0.6988	-0.0123	hsap__HGNC_14670__558-645	generic_FnIII	0.7139	191.0	184.0	with_generic	undecided
+mcor__MCU_005639__75-167	candidate_primary	mcor|MCU_005639|MCU_005639-RA	75	167	111	76.22	True	0.6906	0.702	-0.0114	hsap__HGNC_14670__558-645	generic_FnIII	0.714	183.0	169.0	with_generic	undecided
+mcor__MCU_013283__39-130	candidate_primary	mcor|MCU_013283|MCU_013283-RA	39	130	111	79.87	True	0.6876	0.6855	0.0022	ref_uniprot__Q08EV8__27-123	OAF	0.7241	179.0	172.0	with_generic	undecided
+mcor__MCU_013220__1-90	context_candidate_gene_units	mcor|MCU_013220|MCU_013220-RB	1	90	100	84.21	True	0.6902	0.7667	-0.0765	hmic__HmN_000326600__1490-1582	generic_FnIII	0.7856	161.0	180.0	with_generic	generic-like
+mcor__MCU_000941__265-355	context_candidate_gene_units	mcor|MCU_000941|MCU_000941-RD	265	355	111	87.8	True	0.6162	0.7807	-0.1645	mlig__BOX15_Mlig000129g2__656-750	generic_FnIII	0.796	156.0	269.0	with_generic	generic-like
+mcor__MCU_000941__52-144	context_candidate_gene_units	mcor|MCU_000941|MCU_000941-RD	52	144	113	87.08	True	0.6633	0.7724	-0.1092	hsap__HGNC_12601__3866-3959	generic_FnIII	0.7796	165.0	216.0	with_generic	generic-like

@@ -1,0 +1,22 @@
+SRR646564 BUSCO kmers n=135116 median count=16.0 mean=16.5; per-gene median: median 16.0, 2.5-97.5% 0.75-1.32 (ratio to base)
+   TSOL18 unit 1-5363           n= 5288  median ratio 4.50  mean 4.70  IQR 4.12-5.06
+     unit 1000-3000 (CDS region) n= 2000  median ratio 4.62  mean 4.73  IQR 4.25-5.12
+     unit 0-500                 n=  500  median ratio 4.31  mean 4.40  IQR 4.00-4.69
+     unit 4600-5338             n=  703  median ratio 6.19  mean 6.08  IQR 5.56-6.69
+   flank 5364-9200              n= 3811  median ratio 2.19  mean 2.16  IQR 1.88-2.44
+   flank 9230-18098             n= 8819  median ratio 2.31  mean 2.39  IQR 2.06-2.69
+          0- 1000 n=1000 ratio 4.28;       1000- 2000 n=1000 ratio 4.75;       2000- 3000 n=1000 ratio 4.56;       3000- 4000 n=1000 ratio 4.25;       4000- 5000 n= 975 ratio 4.81;       5000- 6000 n= 950 ratio 2.38;       6000- 7000 n=1000 ratio 1.88;       7000- 8000 n=1000 ratio 2.38;       8000- 9000 n=1000 ratio 2.12;       9000-10000 n=1000 ratio 2.38;      10000-11000 n=1000 ratio 2.88;      11000-12000 n=1000 ratio 2.25;      12000-13000 n=1000 ratio 2.12;      13000-14000 n=1000 ratio 2.38;      14000-15000 n=1000 ratio 2.31;      15000-16000 n=1000 ratio 2.12;      16000-17000 n=1000 ratio 2.12;      17000-18000 n= 975 ratio 2.50;
+   TSOL16 contig                n= 6154  median ratio 4.19  mean 4.19  IQR 3.75-4.75
+   Tso31 L012 span              n= 2161  median ratio 1.00  mean 1.01  IQR 0.81-1.19
+   site 2240: alt(Y69) kmers median 18; ref(H69) kmers median 44; alt frac 0.29; alt ratio 1.12 ref ratio 2.75
+SRR524725 BUSCO kmers n=135116 median count=22.0 mean=23.4; per-gene median: median 22.0, 2.5-97.5% 0.66-1.45 (ratio to base)
+   TSOL18 unit 1-5363           n= 5288  median ratio 7.32  mean 7.34  IQR 5.82-8.64
+     unit 1000-3000 (CDS region) n= 2000  median ratio 8.36  mean 8.57  IQR 7.50-9.45
+     unit 0-500                 n=  500  median ratio 4.55  mean 4.54  IQR 4.09-4.91
+     unit 4600-5338             n=  703  median ratio 8.64  mean 8.36  IQR 7.68-9.14
+   flank 5364-9200              n= 3811  median ratio 2.23  mean 2.38  IQR 1.91-2.77
+   flank 9230-18098             n= 8819  median ratio 3.45  mean 3.48  IQR 2.95-3.95
+          0- 1000 n=1000 ratio 4.95;       1000- 2000 n=1000 ratio 7.91;       2000- 3000 n=1000 ratio 8.82;       3000- 4000 n=1000 ratio 6.77;       4000- 5000 n= 975 ratio 6.77;       5000- 6000 n= 950 ratio 3.77;       6000- 7000 n=1000 ratio 1.91;       7000- 8000 n=1000 ratio 2.05;       8000- 9000 n=1000 ratio 2.50;       9000-10000 n=1000 ratio 3.27;      10000-11000 n=1000 ratio 4.02;      11000-12000 n=1000 ratio 3.18;      12000-13000 n=1000 ratio 3.95;      13000-14000 n=1000 ratio 3.23;      14000-15000 n=1000 ratio 3.05;      15000-16000 n=1000 ratio 2.91;      16000-17000 n=1000 ratio 3.18;      17000-18000 n= 975 ratio 3.95;
+   TSOL16 contig                n= 6154  median ratio 5.41  mean 5.41  IQR 4.68-6.18
+   Tso31 L012 span              n= 2161  median ratio 0.86  mean 0.91  IQR 0.73-1.09
+   site 2240: alt(Y69) kmers median 40; ref(H69) kmers median 116; alt frac 0.26; alt ratio 1.82 ref ratio 5.27

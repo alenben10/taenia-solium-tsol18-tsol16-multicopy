@@ -1,0 +1,351 @@
+dataset	section	item	from	to	region	n
+tsol_wbps	redundancy	all_loci:n_loci			all	5715.0
+tsol_wbps	redundancy	all_loci:n_loci_with_nonself_support			all	4176.0
+tsol_wbps	redundancy	all_loci:sum_nonself_targets			all	416395.0
+tsol_wbps	redundancy	all_loci:sum_nonself_support_clusters			all	399011.0
+tsol_wbps	redundancy	all_loci:sum_nonself_platy_targets			all	35694.0
+tsol_wbps	redundancy	all_loci:median_nonself_targets			all	3.0
+tsol_wbps	redundancy	all_loci:median_nonself_support_clusters			all	3.0
+tsol_wbps	redundancy	all_loci:loci_nonself_support_platy_only			all	530.0
+tsol_wbps	redundancy	all_loci:loci_taxon_group_best_platyhelminthes			all	808.0
+tsol_wbps	redundancy	all_loci:loci_>=3_targets_but_<3_clusters			all	39.0
+tsol_wbps	redundancy	all_loci:loci_>=3_targets_all_platy			all	272.0
+tsol_wbps	redundancy	clean_loci:n_loci			all	3771.0
+tsol_wbps	redundancy	clean_loci:n_loci_with_nonself_support			all	3771.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_targets			all	307602.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_support_clusters			all	293203.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_platy_targets			all	30542.0
+tsol_wbps	redundancy	clean_loci:median_nonself_targets			all	3.0
+tsol_wbps	redundancy	clean_loci:median_nonself_support_clusters			all	3.0
+tsol_wbps	redundancy	clean_loci:loci_nonself_support_platy_only			all	451.0
+tsol_wbps	redundancy	clean_loci:loci_taxon_group_best_platyhelminthes			all	719.0
+tsol_wbps	redundancy	clean_loci:loci_>=3_targets_but_<3_clusters			all	38.0
+tsol_wbps	redundancy	clean_loci:loci_>=3_targets_all_platy			all	263.0
+tsol_wbps	redundancy	novel_loci:n_loci			all	1957.0
+tsol_wbps	redundancy	novel_loci:n_loci_with_nonself_support			all	536.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_targets			all	11165.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_support_clusters			all	10724.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_platy_targets			all	1252.0
+tsol_wbps	redundancy	novel_loci:median_nonself_targets			all	3.0
+tsol_wbps	redundancy	novel_loci:median_nonself_support_clusters			all	3.0
+tsol_wbps	redundancy	novel_loci:loci_nonself_support_platy_only			all	169.0
+tsol_wbps	redundancy	novel_loci:loci_taxon_group_best_platyhelminthes			all	178.0
+tsol_wbps	redundancy	novel_loci:loci_>=3_targets_but_<3_clusters			all	10.0
+tsol_wbps	redundancy	novel_loci:loci_>=3_targets_all_platy			all	76.0
+tsol_wbps	redundancy	clean_novel_loci:n_loci			all	275.0
+tsol_wbps	redundancy	clean_novel_loci:n_loci_with_nonself_support			all	275.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_targets			all	5987.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_support_clusters			all	5617.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_platy_targets			all	1076.0
+tsol_wbps	redundancy	clean_novel_loci:median_nonself_targets			all	3.0
+tsol_wbps	redundancy	clean_novel_loci:median_nonself_support_clusters			all	3.0
+tsol_wbps	redundancy	clean_novel_loci:loci_nonself_support_platy_only			all	115.0
+tsol_wbps	redundancy	clean_novel_loci:loci_taxon_group_best_platyhelminthes			all	124.0
+tsol_wbps	redundancy	clean_novel_loci:loci_>=3_targets_but_<3_clusters			all	10.0
+tsol_wbps	redundancy	clean_novel_loci:loci_>=3_targets_all_platy			all	70.0
+tsol_wbps	novel_support	clean_novel_with_support_v0			all	159.0
+tsol_wbps	adhesome_set	adhesome_set_v0			all	278.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v0			all	14.0
+tsol_wbps	high_confidence	high_confidence_v0			all	1453.0
+tsol_wbps	high_confidence	high_confidence_novel_v0			all	50.0
+tsol_wbps	novel_support	clean_novel_with_support_v1			all	149.0
+tsol_wbps	adhesome_set	adhesome_set_v1			all	277.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v1			all	13.0
+tsol_wbps	high_confidence	high_confidence_v1			all	1450.0
+tsol_wbps	high_confidence	high_confidence_novel_v1			all	47.0
+tsol_wbps	novel_support	clean_novel_with_support_v2			all	160.0
+tsol_wbps	adhesome_set	adhesome_set_v2			all	268.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v2			all	4.0
+tsol_wbps	high_confidence	high_confidence_v2			all	1427.0
+tsol_wbps	high_confidence	high_confidence_novel_v2			all	24.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=False	all	116.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=True	all	0.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=False	all	10.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=True	all	149.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=False	all	45.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=True	all	71.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=False	all	70.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=True	all	89.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=False	all	55.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=True	all	71.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=False	all	60.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=True	all	89.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	flagged	all	1935.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	clean_not_hc	all	0.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	high_confidence	all	0.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	flagged	all	0.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	clean_not_hc	all	2327.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	high_confidence	all	0.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	flagged	all	0.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	clean_not_hc	all	3.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	high_confidence	all	1450.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	flagged	all	1682.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	clean_not_hc	all	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	high_confidence	all	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	flagged	all	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	clean_not_hc	all	225.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	high_confidence	all	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	flagged	all	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	clean_not_hc	all	3.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	high_confidence	all	47.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	flagged	all	1935.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	clean_not_hc	all	0.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	high_confidence	all	0.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	flagged	all	0.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	clean_not_hc	all	2326.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	high_confidence	all	1.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	flagged	all	0.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	clean_not_hc	all	27.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	high_confidence	all	1426.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	flagged	all	1682.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	clean_not_hc	all	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	high_confidence	all	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	flagged	all	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	clean_not_hc	all	224.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	high_confidence	all	1.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	flagged	all	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	clean_not_hc	all	27.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	high_confidence	all	23.0
+tsol_wbps	family_vote	loci_family_changed_cluster_vote			all	17.0
+tsol_wbps	family_vote	clean_loci_family_changed_cluster_vote			all	17.0
+tsol_wbps	family_vote	median_family_vote_frac_target			all	1.0
+tsol_wbps	family_vote	median_family_vote_frac_cluster			all	1.0
+tsol_wbps	family_vote	family->family_cluster	cadherin	egf	all	3.0
+tsol_wbps	family_vote	family->family_cluster	collagen	igsf	all	1.0
+tsol_wbps	family_vote	family->family_cluster	fn3	igsf	all	2.0
+tsol_wbps	family_vote	family->family_cluster	igsf	adhesion_gpcr	all	1.0
+tsol_wbps	family_vote	family->family_cluster	igsf	fn3	all	1.0
+tsol_wbps	family_vote	family->family_cluster	ldla	igsf	all	1.0
+tsol_wbps	family_vote	family->family_cluster	protocadherin	cadherin	all	4.0
+tsol_wbps	family_vote	family->family_cluster	taeniid_onco_antigen	fn3	all	4.0
+tsol_wbps	redundancy	all_loci:n_loci			pilot	254.0
+tsol_wbps	redundancy	all_loci:n_loci_with_nonself_support			pilot	194.0
+tsol_wbps	redundancy	all_loci:sum_nonself_targets			pilot	32536.0
+tsol_wbps	redundancy	all_loci:sum_nonself_support_clusters			pilot	31267.0
+tsol_wbps	redundancy	all_loci:sum_nonself_platy_targets			pilot	2719.0
+tsol_wbps	redundancy	all_loci:median_nonself_targets			pilot	3.0
+tsol_wbps	redundancy	all_loci:median_nonself_support_clusters			pilot	2.0
+tsol_wbps	redundancy	all_loci:loci_nonself_support_platy_only			pilot	25.0
+tsol_wbps	redundancy	all_loci:loci_taxon_group_best_platyhelminthes			pilot	42.0
+tsol_wbps	redundancy	all_loci:loci_>=3_targets_but_<3_clusters			pilot	3.0
+tsol_wbps	redundancy	all_loci:loci_>=3_targets_all_platy			pilot	11.0
+tsol_wbps	redundancy	clean_loci:n_loci			pilot	183.0
+tsol_wbps	redundancy	clean_loci:n_loci_with_nonself_support			pilot	183.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_targets			pilot	19172.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_support_clusters			pilot	18257.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_platy_targets			pilot	2115.0
+tsol_wbps	redundancy	clean_loci:median_nonself_targets			pilot	3.0
+tsol_wbps	redundancy	clean_loci:median_nonself_support_clusters			pilot	2.0
+tsol_wbps	redundancy	clean_loci:loci_nonself_support_platy_only			pilot	23.0
+tsol_wbps	redundancy	clean_loci:loci_taxon_group_best_platyhelminthes			pilot	39.0
+tsol_wbps	redundancy	clean_loci:loci_>=3_targets_but_<3_clusters			pilot	3.0
+tsol_wbps	redundancy	clean_loci:loci_>=3_targets_all_platy			pilot	11.0
+tsol_wbps	redundancy	novel_loci:n_loci			pilot	67.0
+tsol_wbps	redundancy	novel_loci:n_loci_with_nonself_support			pilot	14.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_targets			pilot	957.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_support_clusters			pilot	956.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_platy_targets			pilot	11.0
+tsol_wbps	redundancy	novel_loci:median_nonself_targets			pilot	4.5
+tsol_wbps	redundancy	novel_loci:median_nonself_support_clusters			pilot	4.5
+tsol_wbps	redundancy	novel_loci:loci_nonself_support_platy_only			pilot	4.0
+tsol_wbps	redundancy	novel_loci:loci_taxon_group_best_platyhelminthes			pilot	4.0
+tsol_wbps	redundancy	novel_loci:loci_>=3_targets_but_<3_clusters			pilot	1.0
+tsol_wbps	redundancy	novel_loci:loci_>=3_targets_all_platy			pilot	1.0
+tsol_wbps	redundancy	clean_novel_loci:n_loci			pilot	5.0
+tsol_wbps	redundancy	clean_novel_loci:n_loci_with_nonself_support			pilot	5.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_targets			pilot	151.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_support_clusters			pilot	150.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_platy_targets			pilot	4.0
+tsol_wbps	redundancy	clean_novel_loci:median_nonself_targets			pilot	5.0
+tsol_wbps	redundancy	clean_novel_loci:median_nonself_support_clusters			pilot	5.0
+tsol_wbps	redundancy	clean_novel_loci:loci_nonself_support_platy_only			pilot	2.0
+tsol_wbps	redundancy	clean_novel_loci:loci_taxon_group_best_platyhelminthes			pilot	2.0
+tsol_wbps	redundancy	clean_novel_loci:loci_>=3_targets_but_<3_clusters			pilot	1.0
+tsol_wbps	redundancy	clean_novel_loci:loci_>=3_targets_all_platy			pilot	1.0
+tsol_wbps	novel_support	clean_novel_with_support_v0			pilot	4.0
+tsol_wbps	adhesome_set	adhesome_set_v0			pilot	19.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v0			pilot	0.0
+tsol_wbps	high_confidence	high_confidence_v0			pilot	76.0
+tsol_wbps	high_confidence	high_confidence_novel_v0			pilot	0.0
+tsol_wbps	novel_support	clean_novel_with_support_v1			pilot	3.0
+tsol_wbps	adhesome_set	adhesome_set_v1			pilot	19.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v1			pilot	0.0
+tsol_wbps	high_confidence	high_confidence_v1			pilot	76.0
+tsol_wbps	high_confidence	high_confidence_novel_v1			pilot	0.0
+tsol_wbps	novel_support	clean_novel_with_support_v2			pilot	3.0
+tsol_wbps	adhesome_set	adhesome_set_v2			pilot	19.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v2			pilot	0.0
+tsol_wbps	high_confidence	high_confidence_v2			pilot	76.0
+tsol_wbps	high_confidence	high_confidence_novel_v2			pilot	0.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=False	pilot	1.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=True	pilot	0.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=False	pilot	1.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=True	pilot	3.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=False	pilot	1.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=True	pilot	0.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=False	pilot	1.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=True	pilot	3.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=False	pilot	2.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=True	pilot	0.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=False	pilot	0.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=True	pilot	3.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	flagged	pilot	70.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	clean_not_hc	pilot	108.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	high_confidence	pilot	76.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	flagged	pilot	62.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	clean_not_hc	pilot	5.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	flagged	pilot	70.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	clean_not_hc	pilot	108.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	high_confidence	pilot	76.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	flagged	pilot	62.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	clean_not_hc	pilot	5.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	high_confidence	pilot	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	flagged	pilot	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	clean_not_hc	pilot	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	high_confidence	pilot	0.0
+tsol_wbps	family_vote	loci_family_changed_cluster_vote			pilot	2.0
+tsol_wbps	family_vote	clean_loci_family_changed_cluster_vote			pilot	2.0
+tsol_wbps	family_vote	median_family_vote_frac_target			pilot	1.0
+tsol_wbps	family_vote	median_family_vote_frac_cluster			pilot	1.0
+tsol_wbps	family_vote	family->family_cluster	ldla	igsf	pilot	1.0
+tsol_wbps	family_vote	family->family_cluster	taeniid_onco_antigen	fn3	pilot	1.0
+tsol_wbps	redundancy	all_loci:n_loci			rest	5461.0
+tsol_wbps	redundancy	all_loci:n_loci_with_nonself_support			rest	3982.0
+tsol_wbps	redundancy	all_loci:sum_nonself_targets			rest	383859.0
+tsol_wbps	redundancy	all_loci:sum_nonself_support_clusters			rest	367744.0
+tsol_wbps	redundancy	all_loci:sum_nonself_platy_targets			rest	32975.0
+tsol_wbps	redundancy	all_loci:median_nonself_targets			rest	3.0
+tsol_wbps	redundancy	all_loci:median_nonself_support_clusters			rest	3.0
+tsol_wbps	redundancy	all_loci:loci_nonself_support_platy_only			rest	505.0
+tsol_wbps	redundancy	all_loci:loci_taxon_group_best_platyhelminthes			rest	766.0
+tsol_wbps	redundancy	all_loci:loci_>=3_targets_but_<3_clusters			rest	36.0
+tsol_wbps	redundancy	all_loci:loci_>=3_targets_all_platy			rest	261.0
+tsol_wbps	redundancy	clean_loci:n_loci			rest	3588.0
+tsol_wbps	redundancy	clean_loci:n_loci_with_nonself_support			rest	3588.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_targets			rest	288430.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_support_clusters			rest	274946.0
+tsol_wbps	redundancy	clean_loci:sum_nonself_platy_targets			rest	28427.0
+tsol_wbps	redundancy	clean_loci:median_nonself_targets			rest	3.0
+tsol_wbps	redundancy	clean_loci:median_nonself_support_clusters			rest	3.0
+tsol_wbps	redundancy	clean_loci:loci_nonself_support_platy_only			rest	428.0
+tsol_wbps	redundancy	clean_loci:loci_taxon_group_best_platyhelminthes			rest	680.0
+tsol_wbps	redundancy	clean_loci:loci_>=3_targets_but_<3_clusters			rest	35.0
+tsol_wbps	redundancy	clean_loci:loci_>=3_targets_all_platy			rest	252.0
+tsol_wbps	redundancy	novel_loci:n_loci			rest	1890.0
+tsol_wbps	redundancy	novel_loci:n_loci_with_nonself_support			rest	522.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_targets			rest	10208.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_support_clusters			rest	9768.0
+tsol_wbps	redundancy	novel_loci:sum_nonself_platy_targets			rest	1241.0
+tsol_wbps	redundancy	novel_loci:median_nonself_targets			rest	3.0
+tsol_wbps	redundancy	novel_loci:median_nonself_support_clusters			rest	3.0
+tsol_wbps	redundancy	novel_loci:loci_nonself_support_platy_only			rest	165.0
+tsol_wbps	redundancy	novel_loci:loci_taxon_group_best_platyhelminthes			rest	174.0
+tsol_wbps	redundancy	novel_loci:loci_>=3_targets_but_<3_clusters			rest	9.0
+tsol_wbps	redundancy	novel_loci:loci_>=3_targets_all_platy			rest	75.0
+tsol_wbps	redundancy	clean_novel_loci:n_loci			rest	270.0
+tsol_wbps	redundancy	clean_novel_loci:n_loci_with_nonself_support			rest	270.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_targets			rest	5836.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_support_clusters			rest	5467.0
+tsol_wbps	redundancy	clean_novel_loci:sum_nonself_platy_targets			rest	1072.0
+tsol_wbps	redundancy	clean_novel_loci:median_nonself_targets			rest	3.0
+tsol_wbps	redundancy	clean_novel_loci:median_nonself_support_clusters			rest	3.0
+tsol_wbps	redundancy	clean_novel_loci:loci_nonself_support_platy_only			rest	113.0
+tsol_wbps	redundancy	clean_novel_loci:loci_taxon_group_best_platyhelminthes			rest	122.0
+tsol_wbps	redundancy	clean_novel_loci:loci_>=3_targets_but_<3_clusters			rest	9.0
+tsol_wbps	redundancy	clean_novel_loci:loci_>=3_targets_all_platy			rest	69.0
+tsol_wbps	novel_support	clean_novel_with_support_v0			rest	155.0
+tsol_wbps	adhesome_set	adhesome_set_v0			rest	259.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v0			rest	14.0
+tsol_wbps	high_confidence	high_confidence_v0			rest	1377.0
+tsol_wbps	high_confidence	high_confidence_novel_v0			rest	50.0
+tsol_wbps	novel_support	clean_novel_with_support_v1			rest	146.0
+tsol_wbps	adhesome_set	adhesome_set_v1			rest	258.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v1			rest	13.0
+tsol_wbps	high_confidence	high_confidence_v1			rest	1374.0
+tsol_wbps	high_confidence	high_confidence_novel_v1			rest	47.0
+tsol_wbps	novel_support	clean_novel_with_support_v2			rest	157.0
+tsol_wbps	adhesome_set	adhesome_set_v2			rest	249.0
+tsol_wbps	adhesome_set	adhesome_set_novel_v2			rest	4.0
+tsol_wbps	high_confidence	high_confidence_v2			rest	1351.0
+tsol_wbps	high_confidence	high_confidence_novel_v2			rest	24.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=False	rest	115.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=False	v1=True	rest	0.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=False	rest	9.0
+tsol_wbps	novel_support	support_v0_vs_v1(clean novel)	v0=True	v1=True	rest	146.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=False	rest	44.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=False	v2=True	rest	71.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=False	rest	69.0
+tsol_wbps	novel_support	support_v0_vs_v2(clean novel)	v0=True	v2=True	rest	86.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=False	rest	53.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=False	v2=True	rest	71.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=False	rest	60.0
+tsol_wbps	novel_support	support_v1_vs_v2(clean novel)	v1=True	v2=True	rest	86.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	flagged	rest	1865.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	clean_not_hc	rest	0.0
+tsol_wbps	confidence_v0_v1	all_loci	flagged	high_confidence	rest	0.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	flagged	rest	0.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	clean_not_hc	rest	2219.0
+tsol_wbps	confidence_v0_v1	all_loci	clean_not_hc	high_confidence	rest	0.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	flagged	rest	0.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	clean_not_hc	rest	3.0
+tsol_wbps	confidence_v0_v1	all_loci	high_confidence	high_confidence	rest	1374.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	flagged	rest	1620.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	clean_not_hc	rest	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	flagged	high_confidence	rest	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	flagged	rest	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	clean_not_hc	rest	220.0
+tsol_wbps	confidence_v0_v1	novel_loci	clean_not_hc	high_confidence	rest	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	flagged	rest	0.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	clean_not_hc	rest	3.0
+tsol_wbps	confidence_v0_v1	novel_loci	high_confidence	high_confidence	rest	47.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	flagged	rest	1865.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	clean_not_hc	rest	0.0
+tsol_wbps	confidence_v0_v2	all_loci	flagged	high_confidence	rest	0.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	flagged	rest	0.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	clean_not_hc	rest	2218.0
+tsol_wbps	confidence_v0_v2	all_loci	clean_not_hc	high_confidence	rest	1.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	flagged	rest	0.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	clean_not_hc	rest	27.0
+tsol_wbps	confidence_v0_v2	all_loci	high_confidence	high_confidence	rest	1350.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	flagged	rest	1620.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	clean_not_hc	rest	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	flagged	high_confidence	rest	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	flagged	rest	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	clean_not_hc	rest	219.0
+tsol_wbps	confidence_v0_v2	novel_loci	clean_not_hc	high_confidence	rest	1.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	flagged	rest	0.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	clean_not_hc	rest	27.0
+tsol_wbps	confidence_v0_v2	novel_loci	high_confidence	high_confidence	rest	23.0
+tsol_wbps	family_vote	loci_family_changed_cluster_vote			rest	15.0
+tsol_wbps	family_vote	clean_loci_family_changed_cluster_vote			rest	15.0
+tsol_wbps	family_vote	median_family_vote_frac_target			rest	1.0
+tsol_wbps	family_vote	median_family_vote_frac_cluster			rest	1.0
+tsol_wbps	family_vote	family->family_cluster	cadherin	egf	rest	3.0
+tsol_wbps	family_vote	family->family_cluster	collagen	igsf	rest	1.0
+tsol_wbps	family_vote	family->family_cluster	fn3	igsf	rest	2.0
+tsol_wbps	family_vote	family->family_cluster	igsf	adhesion_gpcr	rest	1.0
+tsol_wbps	family_vote	family->family_cluster	igsf	fn3	rest	1.0
+tsol_wbps	family_vote	family->family_cluster	protocadherin	cadherin	rest	4.0
+tsol_wbps	family_vote	family->family_cluster	taeniid_onco_antigen	fn3	rest	3.0

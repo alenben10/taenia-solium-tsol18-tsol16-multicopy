@@ -1,0 +1,218 @@
+panel	series	x	y	n
+A	LOTO_18K:all	0.9655	8.0	29
+A	LOTO_16K:all	1.0	7.0	12
+A	LOTO_45W_d1:all	1.0	6.0	46
+A	LOTO_45W_d2+Tso31:all	0.936	5.0	125
+A	LOTO_EG95+oncB:all	0.8724	4.0	243
+A	LOTO_oncA_like:all	0.0	3.0	388
+A	LOGO_Taenia:all	0.8183	2.0	666
+A	LOGO_Echinococcus:all	0.9714	1.0	105
+A	LOGO_Hydatigera:all	0.9667	0.0	90
+B	18K frozen rule	0.0	1.0	10
+B	18K frozen rule	0.1	1.0	40
+B	18K frozen rule	0.25	1.0	40
+B	18K frozen rule	0.5	1.0	40
+B	18K frozen rule	0.75	1.0	40
+B	18K frozen rule	1.0	0.975	40
+B	18K frozen rule	1.25	0.95	40
+B	18K frozen rule	1.5	0.85	40
+B	18K frozen rule	1.75	0.725	40
+B	18K frozen rule	2.0	0.6	40
+B	18K frozen rule	2.5	0.35	40
+B	18K frozen rule	3.0	0.125	40
+B	18K frozen rule	3.5	0.1	40
+B	18K frozen rule	4.0	0.0	40
+B	18K frozen rule	5.0	0.0	40
+B	16K frozen rule	0.0	1.0	10
+B	16K frozen rule	0.1	1.0	40
+B	16K frozen rule	0.25	1.0	40
+B	16K frozen rule	0.5	1.0	40
+B	16K frozen rule	0.75	1.0	40
+B	16K frozen rule	1.0	1.0	40
+B	16K frozen rule	1.25	1.0	40
+B	16K frozen rule	1.5	0.95	40
+B	16K frozen rule	1.75	0.85	40
+B	16K frozen rule	2.0	0.75	40
+B	16K frozen rule	2.5	0.3	40
+B	16K frozen rule	3.0	0.1	40
+B	16K frozen rule	3.5	0.025	40
+B	16K frozen rule	4.0	0.0	40
+B	16K frozen rule	5.0	0.0	40
+B	45W_d1 frozen rule	0.0	1.0	10
+B	45W_d1 frozen rule	0.1	1.0	40
+B	45W_d1 frozen rule	0.25	1.0	40
+B	45W_d1 frozen rule	0.5	1.0	40
+B	45W_d1 frozen rule	0.75	1.0	40
+B	45W_d1 frozen rule	1.0	0.95	40
+B	45W_d1 frozen rule	1.25	0.925	40
+B	45W_d1 frozen rule	1.5	0.9	40
+B	45W_d1 frozen rule	1.75	0.85	40
+B	45W_d1 frozen rule	2.0	0.5	40
+B	45W_d1 frozen rule	2.5	0.325	40
+B	45W_d1 frozen rule	3.0	0.1	40
+B	45W_d1 frozen rule	3.5	0.025	40
+B	45W_d1 frozen rule	4.0	0.0	40
+B	45W_d1 frozen rule	5.0	0.025	40
+B	45W_d2+Tso31 frozen rule	0.0	1.0	10
+B	45W_d2+Tso31 frozen rule	0.1	1.0	40
+B	45W_d2+Tso31 frozen rule	0.25	1.0	40
+B	45W_d2+Tso31 frozen rule	0.5	1.0	40
+B	45W_d2+Tso31 frozen rule	0.75	1.0	40
+B	45W_d2+Tso31 frozen rule	1.0	1.0	40
+B	45W_d2+Tso31 frozen rule	1.25	0.975	40
+B	45W_d2+Tso31 frozen rule	1.5	0.975	40
+B	45W_d2+Tso31 frozen rule	1.75	0.9	40
+B	45W_d2+Tso31 frozen rule	2.0	0.725	40
+B	45W_d2+Tso31 frozen rule	2.5	0.3	40
+B	45W_d2+Tso31 frozen rule	3.0	0.125	40
+B	45W_d2+Tso31 frozen rule	3.5	0.0	40
+B	45W_d2+Tso31 frozen rule	4.0	0.0	40
+B	45W_d2+Tso31 frozen rule	5.0	0.0	40
+B	EG95+oncB frozen rule	0.0	1.0	10
+B	EG95+oncB frozen rule	0.1	1.0	40
+B	EG95+oncB frozen rule	0.25	1.0	40
+B	EG95+oncB frozen rule	0.5	1.0	40
+B	EG95+oncB frozen rule	0.75	0.95	40
+B	EG95+oncB frozen rule	1.0	0.9	40
+B	EG95+oncB frozen rule	1.25	0.825	40
+B	EG95+oncB frozen rule	1.5	0.825	40
+B	EG95+oncB frozen rule	1.75	0.625	40
+B	EG95+oncB frozen rule	2.0	0.5	40
+B	EG95+oncB frozen rule	2.5	0.325	40
+B	EG95+oncB frozen rule	3.0	0.075	40
+B	EG95+oncB frozen rule	3.5	0.0	40
+B	EG95+oncB frozen rule	4.0	0.0	40
+B	EG95+oncB frozen rule	5.0	0.0	40
+B	oncA_like frozen rule	0.0	1.0	10
+B	oncA_like frozen rule	0.1	1.0	40
+B	oncA_like frozen rule	0.25	0.975	40
+B	oncA_like frozen rule	0.5	0.875	40
+B	oncA_like frozen rule	0.75	0.875	40
+B	oncA_like frozen rule	1.0	0.8	40
+B	oncA_like frozen rule	1.25	0.7	40
+B	oncA_like frozen rule	1.5	0.525	40
+B	oncA_like frozen rule	1.75	0.375	40
+B	oncA_like frozen rule	2.0	0.05	40
+B	oncA_like frozen rule	2.5	0.05	40
+B	oncA_like frozen rule	3.0	0.0	40
+B	oncA_like frozen rule	3.5	0.0	40
+B	oncA_like frozen rule	4.0	0.0	40
+B	oncA_like frozen rule	5.0	0.0	40
+B	raw HMM any >=30 bits, all core types	0.0	1.0	135
+B	raw HMM any >=30 bits, all core types	0.1	1.0	675
+B	raw HMM any >=30 bits, all core types	0.25	1.0	675
+B	raw HMM any >=30 bits, all core types	0.5	1.0	675
+B	raw HMM any >=30 bits, all core types	0.75	0.9956	675
+B	raw HMM any >=30 bits, all core types	1.0	0.9793	675
+B	raw HMM any >=30 bits, all core types	1.25	0.9037	675
+B	raw HMM any >=30 bits, all core types	1.5	0.7852	675
+B	raw HMM any >=30 bits, all core types	1.75	0.6444	675
+B	raw HMM any >=30 bits, all core types	2.0	0.4237	675
+B	raw HMM any >=30 bits, all core types	2.5	0.157	675
+B	raw HMM any >=30 bits, all core types	3.0	0.037	675
+B	raw HMM any >=30 bits, all core types	3.5	0.0119	675
+B	raw HMM any >=30 bits, all core types	4.0	0.003	675
+B	raw HMM any >=30 bits, all core types	5.0	0.0	675
+B	expected Tae-Hym orthologue distance (median)	3.361	NA	20
+B	expected IQR low	2.576	NA	20
+B	expected IQR high	4.809	NA	20
+C	generic_units_bestOAF_bits	3.0	0.09465208143421452	2194
+C	generic_units_bestOAF_bits	9.0	0.00022789425706472196	2194
+C	generic_units_bestOAF_bits	15.0	0.05233971437253114	2194
+C	generic_units_bestOAF_bits	21.0	0.01694013977514433	2194
+C	generic_units_bestOAF_bits	27.0	0.002430872075357034	2194
+C	generic_units_bestOAF_bits	33.0	7.596475235490732e-05	2194
+C	generic_units_bestOAF_bits	39.0	0.0	2194
+C	generic_units_bestOAF_bits	45.0	0.0	2194
+C	generic_units_bestOAF_bits	51.0	0.0	2194
+C	generic_units_bestOAF_bits	57.0	0.0	2194
+C	generic_units_bestOAF_bits	63.0	0.0	2194
+C	generic_units_bestOAF_bits	69.0	0.0	2194
+C	generic_units_bestOAF_bits	75.0	0.0	2194
+C	generic_units_bestOAF_bits	81.0	0.0	2194
+C	generic_units_bestOAF_bits	87.0	0.0	2194
+C	generic_units_bestOAF_bits	93.0	0.0	2194
+C	generic_units_bestOAF_bits	99.0	0.0	2194
+C	generic_units_bestOAF_bits	105.0	0.0	2194
+C	generic_units_bestOAF_bits	111.0	0.0	2194
+C	generic_units_bestOAF_bits	117.0	0.0	2194
+C	generic_units_bestOAF_bits	123.0	0.0	2194
+C	generic_units_bestOAF_bits	129.0	0.0	2194
+C	generic_units_bestOAF_bits	135.0	0.0	2194
+C	generic_units_bestOAF_bits	141.0	0.0	2194
+C	generic_units_bestOAF_bits	147.0	0.0	2194
+C	generic_units_bestOAF_bits	153.0	0.0	2194
+C	generic_units_bestOAF_bits	159.0	0.0	2194
+C	generic_units_bestOAF_bits	165.0	0.0	2194
+C	generic_units_bestOAF_bits	171.0	0.0	2194
+C	generic_units_bestOAF_bits	177.0	0.0	2194
+C	generic_units_bestOAF_bits	183.0	0.0	2194
+C	generic_units_bestOAF_bits	189.0	0.0	2194
+C	generic_units_bestOAF_bits	195.0	0.0	2194
+C	generic_units_bestOAF_bits	201.0	0.0	2194
+C	generic_units_bestOAF_bits	207.0	0.0	2194
+C	generic_units_bestOAF_bits	213.0	0.0	2194
+C	generic_units_bestOAF_bits	219.0	0.0	2194
+C	generic_units_bestOAF_bits	225.0	0.0	2194
+C	generic_units_bestOAF_bits	231.0	0.0	2194
+C	generic_units_bestOAF_bits	237.0	0.0	2194
+C	generic_units_bestOAF_bits	243.0	0.0	2194
+C	generic_units_bestOAF_bits	249.0	0.0	2194
+C	generic_units_bestOAF_bits	255.0	0.0	2194
+C	generic_units_bestOAF_bits	261.0	0.0	2194
+C	generic_units_bestOAF_bits	267.0	0.0	2194
+C	generic_units_bestOAF_bits	273.0	0.0	2194
+C	generic_units_bestOAF_bits	279.0	0.0	2194
+C	generic_units_bestOAF_bits	285.0	0.0	2194
+C	generic_units_bestOAF_bits	291.0	0.0	2194
+C	generic_units_bestOAF_bits	297.0	0.0	2194
+C	heldout_LOTO_units_bestOAF_bits	3.0	0.0003663003663003663	455
+C	heldout_LOTO_units_bestOAF_bits	9.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	15.0	0.0018315018315018315	455
+C	heldout_LOTO_units_bestOAF_bits	21.0	0.004395604395604396	455
+C	heldout_LOTO_units_bestOAF_bits	27.0	0.002564102564102564	455
+C	heldout_LOTO_units_bestOAF_bits	33.0	0.01098901098901099	455
+C	heldout_LOTO_units_bestOAF_bits	39.0	0.020146520146520144	455
+C	heldout_LOTO_units_bestOAF_bits	45.0	0.03076923076923077	455
+C	heldout_LOTO_units_bestOAF_bits	51.0	0.03663003663003663	455
+C	heldout_LOTO_units_bestOAF_bits	57.0	0.016117216117216115	455
+C	heldout_LOTO_units_bestOAF_bits	63.0	0.01282051282051282	455
+C	heldout_LOTO_units_bestOAF_bits	69.0	0.006959706959706959	455
+C	heldout_LOTO_units_bestOAF_bits	75.0	0.0062271062271062275	455
+C	heldout_LOTO_units_bestOAF_bits	81.0	0.004029304029304029	455
+C	heldout_LOTO_units_bestOAF_bits	87.0	0.001098901098901099	455
+C	heldout_LOTO_units_bestOAF_bits	93.0	0.0007326007326007326	455
+C	heldout_LOTO_units_bestOAF_bits	99.0	0.001098901098901099	455
+C	heldout_LOTO_units_bestOAF_bits	105.0	0.002564102564102564	455
+C	heldout_LOTO_units_bestOAF_bits	111.0	0.0007326007326007326	455
+C	heldout_LOTO_units_bestOAF_bits	117.0	0.0007326007326007326	455
+C	heldout_LOTO_units_bestOAF_bits	123.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	129.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	135.0	0.0003663003663003663	455
+C	heldout_LOTO_units_bestOAF_bits	141.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	147.0	0.0014652014652014652	455
+C	heldout_LOTO_units_bestOAF_bits	153.0	0.001098901098901099	455
+C	heldout_LOTO_units_bestOAF_bits	159.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	165.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	171.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	177.0	0.001098901098901099	455
+C	heldout_LOTO_units_bestOAF_bits	183.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	189.0	0.0003663003663003663	455
+C	heldout_LOTO_units_bestOAF_bits	195.0	0.0014652014652014652	455
+C	heldout_LOTO_units_bestOAF_bits	201.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	207.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	213.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	219.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	225.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	231.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	237.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	243.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	249.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	255.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	261.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	267.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	273.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	279.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	285.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	291.0	0.0	455
+C	heldout_LOTO_units_bestOAF_bits	297.0	0.0	455

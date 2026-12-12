@@ -1,0 +1,60 @@
+warning	item	definition	family_id	value	detail	membership
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	min_exact_two_sided_p			0.002525	2 / C(12, 7) = 2/792	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	taeniid_onco_antigen	0.0042	scipy auto -> asymptotic(tie-corrected); old BH q = 0.0505	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	protocadherin	0.431818	scipy auto -> exact; old BH q = 0.5080	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	cadherin	0.20202	scipy auto -> exact; old BH q = 0.3367	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	integrin	0.034439	scipy auto -> asymptotic(tie-corrected); old BH q = 0.1378	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	adhesion_gpcr	0.267677	scipy auto -> exact; old BH q = 0.3569	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	claudin	0.010101	scipy auto -> exact; old BH q = 0.0505	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	laminin	0.14899	scipy auto -> exact; old BH q = 0.2980	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	galectin	0.267677	scipy auto -> exact; old BH q = 0.3569	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	lectin_ctype	0.010101	scipy auto -> exact; old BH q = 0.0505	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	collagen	0.431818	scipy auto -> exact; old BH q = 0.5080	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	alpha_catulin	0.104613	scipy auto -> asymptotic(tie-corrected); old BH q = 0.2615	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	catenin	0.876263	scipy auto -> exact; old BH q = 0.8763	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	vinculin_talin	0.638889	scipy auto -> exact; old BH q = 0.7099	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	tsp1	0.073232	scipy auto -> exact; old BH q = 0.2092	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	cub	0.14899	scipy auto -> exact; old BH q = 0.2980	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	ldla	0.755051	scipy auto -> exact; old BH q = 0.7948	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	vwa	0.04798	scipy auto -> exact; old BH q = 0.1599	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	igsf	0.267677	scipy auto -> exact; old BH q = 0.3569	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	fn3	0.010101	scipy auto -> exact; old BH q = 0.0505	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	permissive	egf	0.20202	scipy auto -> exact; old BH q = 0.3367	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	n_families_in_bh_family	permissive		20	families with >= 1 gene in a flatworm set (derived rows and ALL_ADHESOME excluded, as before)	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	min_bh_q_single_separated	permissive		0.0505	20 x 0.00253: q < 0.05 is unattainable for a single separated family	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	min_bh_q_all_separated	permissive		0.002525	floor if every tested family were completely separated	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_11_other_flatworms	permissive	taeniid_onco_antigen	0.5	old key number oaf_z_tsol = 0.55; reference set = 11 other flatworm sets, 5 of them zero	r1 (primary)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_6_other_taeniidae	permissive	taeniid_onco_antigen	-0.26	same z against the six other Taeniidae only (what the old text claimed)	r1 (primary)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_tsol_rank	permissive	taeniid_onco_antigen	4/7; 4/4	T. solium 34.0 per 10k; other Taeniidae 15.0-68.8; other Taenia 44.8-68.8 (1 = highest)	r1 (primary)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_11_other_flatworms	permissive	taeniid_onco_antigen	0.55	old key number oaf_z_tsol = 0.55; reference set = 11 other flatworm sets, 5 of them zero	round0 (the membership the old statistics used)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_6_other_taeniidae	permissive	taeniid_onco_antigen	-0.26	same z against the six other Taeniidae only (what the old text claimed)	round0 (the membership the old statistics used)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_tsol_rank	permissive	taeniid_onco_antigen	4/7; 4/4	T. solium 27.5 per 10k; other Taeniidae 14.1-53.6; other Taenia 34.2-53.6 (1 = highest)	round0 (the membership the old statistics used)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	taeniid_onco_antigen	0.0042	scipy auto -> asymptotic(tie-corrected); old BH q = 0.0673	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	protocadherin	0.431818	scipy auto -> exact; old BH q = 0.5080	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	cadherin	0.20202	scipy auto -> exact; old BH q = 0.3108	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	integrin	0.034439	scipy auto -> asymptotic(tie-corrected); old BH q = 0.1378	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	adhesion_gpcr	0.072015	scipy auto -> asymptotic(tie-corrected); old BH q = 0.2357	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	claudin	0.010101	scipy auto -> exact; old BH q = 0.0673	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	laminin	0.14899	scipy auto -> exact; old BH q = 0.2483	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	galectin	0.267677	scipy auto -> exact; old BH q = 0.3824	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	lectin_ctype	0.010101	scipy auto -> exact; old BH q = 0.0673	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	collagen	0.638889	scipy auto -> exact; old BH q = 0.6725	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	alpha_catulin	0.104613	scipy auto -> asymptotic(tie-corrected); old BH q = 0.2357	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	catenin	0.876263	scipy auto -> exact; old BH q = 0.8763	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	vinculin_talin	0.638889	scipy auto -> exact; old BH q = 0.6725	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	tsp1	0.106061	scipy auto -> exact; old BH q = 0.2357	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	cub	0.326453	scipy auto -> asymptotic(tie-corrected); old BH q = 0.4081	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	ldla	0.14899	scipy auto -> exact; old BH q = 0.2483	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	vwa	0.310494	scipy auto -> asymptotic(tie-corrected); old BH q = 0.4081	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	igsf	0.14899	scipy auto -> exact; old BH q = 0.2483	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	fn3	0.017677	scipy auto -> exact; old BH q = 0.1378	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	mwu_method_used	strict	egf	0.106061	scipy auto -> exact; old BH q = 0.2357	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	n_families_in_bh_family	strict		20	families with >= 1 gene in a flatworm set (derived rows and ALL_ADHESOME excluded, as before)	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	min_bh_q_single_separated	strict		0.0505	20 x 0.00253: q < 0.05 is unattainable for a single separated family	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	min_bh_q_all_separated	strict		0.002525	floor if every tested family were completely separated	
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_11_other_flatworms	strict	taeniid_onco_antigen	0.5	old key number oaf_z_tsol = 0.55; reference set = 11 other flatworm sets, 5 of them zero	r1 (primary)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_6_other_taeniidae	strict	taeniid_onco_antigen	-0.26	same z against the six other Taeniidae only (what the old text claimed)	r1 (primary)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_tsol_rank	strict	taeniid_onco_antigen	4/7; 4/4	T. solium 34.0 per 10k; other Taeniidae 15.0-68.8; other Taenia 44.8-68.8 (1 = highest)	r1 (primary)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_11_other_flatworms	strict	taeniid_onco_antigen	0.55	old key number oaf_z_tsol = 0.55; reference set = 11 other flatworm sets, 5 of them zero	round0 (the membership the old statistics used)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_z_vs_6_other_taeniidae	strict	taeniid_onco_antigen	-0.26	same z against the six other Taeniidae only (what the old text claimed)	round0 (the membership the old statistics used)
+DOCUMENTS A WITHDRAWN ANALYSIS - NOT A RESULT	oaf_tsol_rank	strict	taeniid_onco_antigen	4/7; 4/4	T. solium 27.5 per 10k; other Taeniidae 14.1-53.6; other Taenia 34.2-53.6 (1 = highest)	round0 (the membership the old statistics used)

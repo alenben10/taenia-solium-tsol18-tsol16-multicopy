@@ -1,0 +1,144 @@
+<?xml version="1.0" ?>
+<RecordSet><DocumentSummary uid="170813">
+    <Project>
+        <ProjectID>
+            <ArchiveID accession="PRJNA170813" archive="NCBI" id="170813"/>
+        </ProjectID>
+        <ProjectDescr>
+            <Name>Taenia solium isolate:TsM</Name>
+            <Title>Taenia solium isolate:TsM Genome sequencing and assembly</Title>
+            <Description>Taenia solium is a cestode (tape worm) whose life cycle involves being a parasite of both humans and pigs. It has a genome 120Mb long. This project aims to obtain and annotate the genome sequence of Taenia solium.</Description>
+            <Publication date="2023-10-06T00:00:00Z" id="37803424">
+                <Reference/>
+                <StructuredCitation>
+                    <Title>Assembly and phylogeographical analysis of novel Taenia solium mitochondrial genomes suggest stratification within the African-American genotype.</Title>
+                    <Journal>
+                        <JournalTitle>Parasites &amp; vectors</JournalTitle>
+                        <Year>2023</Year>
+                        <Volume>16</Volume>
+                        <Issue>1</Issue>
+                        <PagesFrom>349</PagesFrom>
+                    </Journal>
+                    <AuthorSet>
+                        <Author>
+                            <Name>
+                                <First>Gabriel</First>
+                                <Last>Jiménez-Avalos</Last>
+                            </Name>
+                            <Consortium>Laboratorio de Bioinformática, Biología Molecular y Desarrollos Tecnológicos. Laboratorios de Investigación y Desarrollo, Facultad de Ciencias e Ingeniería. Universidad Peruana Cayetano Heredia, Lima, Perú.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Alina</First>
+                                <Last>Soto-Obando</Last>
+                            </Name>
+                            <Consortium>Laboratorio de Bioinformática, Biología Molecular y Desarrollos Tecnológicos. Laboratorios de Investigación y Desarrollo, Facultad de Ciencias e Ingeniería. Universidad Peruana Cayetano Heredia, Lima, Perú.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Maria</First>
+                                <Last>Solis</Last>
+                            </Name>
+                            <Consortium>Laboratorio de Bioinformática, Biología Molecular y Desarrollos Tecnológicos. Laboratorios de Investigación y Desarrollo, Facultad de Ciencias e Ingeniería. Universidad Peruana Cayetano Heredia, Lima, Perú.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Robert H</First>
+                                <Last>Gilman</Last>
+                            </Name>
+                            <Consortium>Department of International Health, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, USA.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Vitaliano</First>
+                                <Last>Cama</Last>
+                            </Name>
+                            <Consortium>Division of Parasitic Diseases and Malaria, Center for Global Health, Centers for Disease Control and Prevention, Atlanta, USA.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Armando E</First>
+                                <Last>Gonzalez</Last>
+                            </Name>
+                            <Consortium>Facultad de Medicina Veterinaria, Universidad Nacional Mayor de San Marcos, Lima, Perú.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Hector H</First>
+                                <Last>García</Last>
+                            </Name>
+                            <Consortium>Departamento de Microbiología, Universidad Peruana Cayetano Heredia, Lima, Perú.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Patricia</First>
+                                <Last>Sheen</Last>
+                            </Name>
+                            <Consortium>Laboratorio de Bioinformática, Biología Molecular y Desarrollos Tecnológicos. Laboratorios de Investigación y Desarrollo, Facultad de Ciencias e Ingeniería. Universidad Peruana Cayetano Heredia, Lima, Perú.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>David</First>
+                                <Last>Requena</Last>
+                            </Name>
+                            <Consortium>Laboratorio de Bioinformática, Biología Molecular y Desarrollos Tecnológicos. Laboratorios de Investigación y Desarrollo, Facultad de Ciencias e Ingeniería. Universidad Peruana Cayetano Heredia, Lima, Perú. drequenaan@rockefeller.edu.</Consortium>
+                        </Author>
+                        <Author>
+                            <Name>
+                                <First>Mirko</First>
+                                <Last>Zimic</Last>
+                            </Name>
+                            <Consortium>Laboratorio de Bioinformática, Biología Molecular y Desarrollos Tecnológicos. Laboratorios de Investigación y Desarrollo, Facultad de Ciencias e Ingeniería. Universidad Peruana Cayetano Heredia, Lima, Perú. mirko.zimic@upch.pe.</Consortium>
+                        </Author>
+                    </AuthorSet>
+                </StructuredCitation>
+                <DbType>ePubmed</DbType>
+            </Publication>
+            <ProjectReleaseDate>2016-11-07T00:00:00Z</ProjectReleaseDate>
+            <Relevance>
+                <ModelOrganism>yes</ModelOrganism>
+            </Relevance>
+            <LocusTagPrefix biosample_id="SAMN01090682">TSMEX</LocusTagPrefix>
+        </ProjectDescr>
+        <ProjectType>
+            <ProjectTypeSubmission>
+                <Target capture="eWhole" material="eGenome" sample_scope="eMonoisolate">
+                    <Organism species="6204" taxID="6204">
+                        <OrganismName>Taenia solium</OrganismName>
+                        <IsolateName>TsM</IsolateName>
+                        <Supergroup>eEukaryotes</Supergroup>
+                    </Organism>
+                </Target>
+                <Method method_type="eSequencing"/>
+                <Objectives>
+                    <Data data_type="eRawSequenceReads"/>
+                    <Data data_type="eSequence"/>
+                    <Data data_type="eAssembly"/>
+                    <Data data_type="eAnnotation"/>
+                </Objectives>
+                <IntendedDataTypeSet>
+                    <DataType>genome sequencing</DataType>
+                </IntendedDataTypeSet>
+                <ProjectDataTypeSet>
+                    <DataType>Genome sequencing and assembly</DataType>
+                </ProjectDataTypeSet>
+            </ProjectTypeSubmission>
+        </ProjectType>
+    </Project>
+    <Submission last_update="2012-07-16" submission_id="SUB113572" submitted="2012-07-16">
+        <Description>
+            <!-- Submitter information has been removed -->
+            <Organization role="owner" type="institute" url="http://www.ibt.unam.mx/">
+                <Name>National Universisty of Mexico (UNAM)</Name>
+                <!-- Contact information has been removed -->
+            </Organization>
+            <Organization role="participant" type="consortium">
+                <Name abbr="Taenia solium Genome Consortium">Taenia solium Genome Consortium</Name>
+            </Organization>
+            <Access>public</Access>
+        </Description>
+        <Action action_id="SUB113572-1"/>
+    </Submission>
+</DocumentSummary>
+
+</RecordSet>

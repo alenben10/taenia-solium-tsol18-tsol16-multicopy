@@ -1,0 +1,666 @@
+sample_id	set	n	median_ratio	frac_ge1_5	frac_ge2	frac_lt0_5	fisher_p_ge1_5_vs_all_genes	mannwhitney_p_vs_all_genes	median_percentile_in_all_genes	locus	cls	named_antigen	percentile_in_all_genes	percentile_in_all_genes_map08
+SRR14668031	OAF (all loci)	71	3.226	0.662	0.5915	0.1831	6.938e-07	1.186e-07	87.61					
+SRR14668031	OAF_modelled	52	2.918	0.6731	0.5769	0.1731	8.882e-06	1.336e-05	85.5					
+SRR14668031	OAF_orf_fragment	19	4.19	0.6316	0.6316	0.2105	0.02881	0.002321	90.88					
+SRR14668031	oncA_like	18	2.003	0.6111	0.5	0.1111	0.04711	0.02648	75.47					
+SRR14668031	all_WBPS_genes	12356	1.138	0.3665	0.2443	0.2192								
+SRR14668031	all_WBPS_genes_map>=0.8	12068	1.134	0.3622	0.2387	0.218								
+SRR14668031	locus	1	14.05							tsol_wbps:L004	OAF_modelled		96.38	96.64
+SRR14668031	locus	1	8.25							tsol_wbps:L007	OAF_modelled		94.79	95.2
+SRR14668031	locus	1	6.197							tsol_wbps:L011	OAF_modelled	TSO45-type	93.65	94.15
+SRR14668031	locus	1	0.6179							tsol_wbps:L012	OAF_modelled	Tso31	26.29	26.18
+SRR14668031	locus	1	3.86							tsol_wbps:L013	OAF_modelled	Tso31-like	90.06	90.64
+SRR14668031	locus	1	0.8203							tsol_wbps:L014	OAF_modelled	TSO45-type	35.31	35.32
+SRR14668031	locus	1	0.6863							tsol_wbps:L019	OAF_modelled		29.31	29.25
+SRR14668031	locus	1	0.4203							tsol_wbps:L021	OAF_modelled		19.12	18.99
+SRR14668031	locus	1	9.023							tsol_wbps:L022	OAF_modelled		95.1	95.48
+SRR14668031	locus	1	0.4542							tsol_wbps:L023	OAF_modelled		20.39	20.25
+SRR14668031	locus	1	7.845							tsol_wbps:L029	OAF_modelled		94.6	95.03
+SRR14668031	locus	1	13.64							tsol_wbps:L030	OAF_modelled		96.28	96.54
+SRR14668031	locus	1	3.71							tsol_wbps:L033	OAF_modelled		89.56	90.17
+SRR14668031	locus	1	3.226							tsol_wbps:L034	OAF_modelled		87.61	88.24
+SRR14668031	locus	1	8.924							tsol_wbps:L038	OAF_modelled		95.09	95.47
+SRR14668031	locus	1	0							tsol_wbps:L039	OAF_modelled		0	0
+SRR14668031	locus	1	3.697							tsol_wbps:L046	OAF_modelled		89.53	90.14
+SRR14668031	locus	1	2.301							tsol_wbps:L047	OAF_modelled	TSO45-type	80.01	80.64
+SRR14668031	locus	1	1.818							tsol_wbps:L048	OAF_modelled		72.04	72.55
+SRR14668031	locus	1	30.51							tsol_wbps:L050	OAF_modelled	TSOL18	98.07	98.23
+SRR14668031	locus	1	0.7075							tsol_wbps:L056	OAF_modelled		30.24	30.19
+SRR14668031	locus	1	0.8822							tsol_wbps:L060	OAF_modelled		38.39	38.42
+SRR14668031	locus	1	0.1579							tsol_wbps:L062	OAF_modelled		11.72	11.55
+SRR14668031	locus	1	2.632							tsol_wbps:L064	OAF_modelled		83.54	84.21
+SRR14668031	locus	1	3.203							tsol_wbps:L066	OAF_modelled		87.46	88.1
+SRR14668031	locus	1	1.797							tsol_wbps:L069	OAF_modelled		71.63	72.12
+SRR14668031	locus	1	1.514							tsol_wbps:L072	OAF_modelled		63.77	64.19
+SRR14668031	locus	1	0.07831							tsol_wbps:L076	OAF_modelled		10.06	9.919
+SRR14668031	locus	1	1.312							tsol_wbps:L077	OAF_modelled		57.04	57.35
+SRR14668031	locus	1	8.454							tsol_wbps:L079	OAF_modelled	TSOL16	94.86	95.27
+SRR14668031	locus	1	22.46							tsol_wbps:L080	OAF_modelled		97.51	97.68
+SRR14668031	locus	1	0							tsol_wbps:L083	OAF_modelled		0	0
+SRR14668031	locus	1	1.591							tsol_wbps:L084	OAF_modelled		66.03	66.47
+SRR14668031	locus	1	0							tsol_wbps:L085	OAF_modelled		0	0
+SRR14668031	locus	1	2.333							tsol_wbps:L086	OAF_modelled		80.45	81.09
+SRR14668031	locus	1	0							tsol_wbps:L093	OAF_modelled		0	0
+SRR14668031	locus	1	47.3							tsol_wbps:L098	OAF_modelled		98.66	98.77
+SRR14668031	locus	1	6.082							tsol_wbps:L100	OAF_modelled		93.53	94.03
+SRR14668031	locus	1	24.07							tsol_wbps:L105	OAF_modelled		97.68	97.85
+SRR14668031	locus	1	14.12							tsol_wbps:L106	OAF_modelled		96.41	96.66
+SRR14668031	locus	1	9.359							tsol_wbps:L108	OAF_modelled		95.21	95.58
+SRR14668031	locus	1	7.594							tsol_wbps:L111	OAF_modelled	Tso31-like	94.53	94.95
+SRR14668031	locus	1	2.378							tsol_wbps:L112	OAF_modelled		81.09	81.74
+SRR14668031	locus	1	3.76							tsol_wbps:L114	OAF_modelled		89.74	90.35
+SRR14668031	locus	1	9.865							tsol_wbps:L119	OAF_modelled	TSO45-type	95.4	95.75
+SRR14668031	locus	1	1.249							tsol_wbps:L122	OAF_modelled		54.62	54.89
+SRR14668031	locus	1	0.9946							tsol_wbps:L124	OAF_modelled		43.58	43.69
+SRR14668031	locus	1	0							tsol_wbps:L126	OAF_modelled		0	0
+SRR14668031	locus	1	1.75							tsol_wbps:L130	OAF_modelled		70.61	71.11
+SRR14668031	locus	1	3.853							tsol_wbps:L134	OAF_modelled		90.01	90.59
+SRR14668031	locus	1	4.819							tsol_wbps:L141	OAF_modelled		92.15	92.69
+SRR14668031	locus	1	24							tsol_wbps:L147	OAF_modelled		97.67	97.84
+SRR14668031	locus	1	1.43							tsol_wbps:O156	OAF_orf_fragment		61.1	61.48
+SRR14668031	locus	1	0.3684							tsol_wbps:O158	OAF_orf_fragment		17.27	17.14
+SRR14668031	locus	1	7.734							tsol_wbps:O159	OAF_orf_fragment		94.57	95
+SRR14668031	locus	1	1.393							tsol_wbps:O162	OAF_orf_fragment		59.92	60.29
+SRR14668031	locus	1	1.198							tsol_wbps:O164	OAF_orf_fragment		52.67	52.92
+SRR14668031	locus	1	0.1518							tsol_wbps:O170	OAF_orf_fragment		11.59	11.42
+SRR14668031	locus	1	6.361							tsol_wbps:O172	OAF_orf_fragment		93.78	94.28
+SRR14668031	locus	1	2.425							tsol_wbps:O173	OAF_orf_fragment		81.54	82.18
+SRR14668031	locus	1	7.298							tsol_wbps:O175	OAF_orf_fragment		94.41	94.86
+SRR14668031	locus	1	9.203							tsol_wbps:O176	OAF_orf_fragment		95.14	95.52
+SRR14668031	locus	1	0							tsol_wbps:O178	OAF_orf_fragment		0	0
+SRR14668031	locus	1	10.46							tsol_wbps:O180	OAF_orf_fragment		95.58	95.91
+SRR14668031	locus	1	11.42							tsol_wbps:O181	OAF_orf_fragment		95.81	96.11
+SRR14668031	locus	1	6.323							tsol_wbps:O184	OAF_orf_fragment		93.77	94.27
+SRR14668031	locus	1	0							tsol_wbps:O185	OAF_orf_fragment	TSO45-type	0	0
+SRR14668031	locus	1	4.19							tsol_wbps:O186	OAF_orf_fragment		90.88	91.44
+SRR14668031	locus	1	73.28							tsol_wbps:O187	OAF_orf_fragment		99.13	99.2
+SRR14668031	locus	1	125							tsol_wbps:O188	OAF_orf_fragment		99.47	99.54
+SRR14668031	locus	1	3.382							tsol_wbps:O190	OAF_orf_fragment		88.31	88.94
+SRR14668031	locus	1	1.059							TsM_001105300	oncA_like		46.32	46.45
+SRR14668031	locus	1	16.25							TsM_000905300	oncA_like		96.84	97.04
+SRR14668031	locus	1	2.629							TsM_000552000	oncA_like		83.49	84.16
+SRR14668031	locus	1	1.699							TsM_000551300	oncA_like		69.24	69.71
+SRR14668031	locus	1	0.5843							TsM_000495600	oncA_like		25.02	24.91
+SRR14668031	locus	1	2.108							TsM_000574100	oncA_like		77.31	77.88
+SRR14668031	locus	1	8.176							TsM_000855200	oncA_like		94.76	95.18
+SRR14668031	locus	1	1.039							TsM_001204400	oncA_like		45.38	45.49
+SRR14668031	locus	1	2.311							TsM_000058400	oncA_like		80.21	80.84
+SRR14668031	locus	1	0.6797							TsM_000408700	oncA_like		29.03	28.96
+SRR14668031	locus	1	9.218							TsM_000551900	oncA_like		95.14	95.53
+SRR14668031	locus	1	21.46							TsM_000958000	oncA_like		97.41	97.59
+SRR14668031	locus	1	18.05							TsM_000580600	oncA_like		97.11	97.3
+SRR14668031	locus	1	0.4498							TsM_000385700	oncA_like		20.21	20.07
+SRR14668031	locus	1	8.758							TsM_000881300	oncA_like		95.01	95.4
+SRR14668031	locus	1	1.898							TsM_001183600	oncA_like		73.64	74.19
+SRR14668031	locus	1	0.9526							TsM_000381700	oncA_like		41.48	41.56
+SRR14668031	locus	1	0							TsM_000348000	oncA_like		0	0
+SRR524725	OAF (all loci)	71	2.389	0.7324	0.6056	0.01408	7.137e-30	3.497e-26	91.32					
+SRR524725	OAF_modelled	52	2.341	0.7115	0.5962	0.01923	5.259e-21	1.381e-18	91.17					
+SRR524725	OAF_orf_fragment	19	2.505	0.7895	0.6316	0	2.21e-10	3.05e-09	91.69					
+SRR524725	oncA_like	18	1.415	0.4444	0.3889	0	0.001393	8.915e-05	84.49					
+SRR524725	all_WBPS_genes	12356	1.031	0.1352	0.1023	0.01004								
+SRR524725	all_WBPS_genes_map>=0.8	11987	1.029	0.1246	0.09277	0.005756								
+SRR524725	locus	1	8.046							tsol_wbps:L004	OAF_modelled		97.84	98.07
+SRR524725	locus	1	2.207							tsol_wbps:L007	OAF_modelled		90.59	91.47
+SRR524725	locus	1	2.839							tsol_wbps:L011	OAF_modelled	TSO45-type	92.83	93.6
+SRR524725	locus	1	1.052							tsol_wbps:L012	OAF_modelled	Tso31	53.7	54.24
+SRR524725	locus	1	1.717							tsol_wbps:L013	OAF_modelled	Tso31-like	88.5	89.46
+SRR524725	locus	1	2.389							tsol_wbps:L014	OAF_modelled	TSO45-type	91.32	92.17
+SRR524725	locus	1	1.261							tsol_wbps:L019	OAF_modelled		78.37	79.38
+SRR524725	locus	1	1.569							tsol_wbps:L021	OAF_modelled		87.45	88.51
+SRR524725	locus	1	11.84							tsol_wbps:L022	OAF_modelled		98.58	98.74
+SRR524725	locus	1	6.342							tsol_wbps:L023	OAF_modelled		97.02	97.36
+SRR524725	locus	1	3.04							tsol_wbps:L029	OAF_modelled		93.45	94.19
+SRR524725	locus	1	1.968							tsol_wbps:L030	OAF_modelled		89.67	90.63
+SRR524725	locus	1	2.747							tsol_wbps:L033	OAF_modelled		92.55	93.33
+SRR524725	locus	1	3.258							tsol_wbps:L034	OAF_modelled		94.05	94.74
+SRR524725	locus	1	7.026							tsol_wbps:L038	OAF_modelled		97.31	97.61
+SRR524725	locus	1	1.743							tsol_wbps:L039	OAF_modelled		88.62	89.58
+SRR524725	locus	1	2.293							tsol_wbps:L046	OAF_modelled		91.02	91.87
+SRR524725	locus	1	2.076							tsol_wbps:L047	OAF_modelled	TSO45-type	90.13	91.05
+SRR524725	locus	1	1.181							tsol_wbps:L048	OAF_modelled		71.92	72.8
+SRR524725	locus	1	7.952							tsol_wbps:L050	OAF_modelled	TSOL18	97.8	98.04
+SRR524725	locus	1	2.848							tsol_wbps:L056	OAF_modelled		92.85	93.63
+SRR524725	locus	1	1.283							tsol_wbps:L060	OAF_modelled		79.74	80.78
+SRR524725	locus	1	2.985							tsol_wbps:L062	OAF_modelled		93.27	94.01
+SRR524725	locus	1	2.252							tsol_wbps:L064	OAF_modelled		90.84	91.69
+SRR524725	locus	1	1.57							tsol_wbps:L066	OAF_modelled		87.45	88.51
+SRR524725	locus	1	4.466							tsol_wbps:L069	OAF_modelled		95.85	96.34
+SRR524725	locus	1	1.226							tsol_wbps:L072	OAF_modelled		75.91	76.88
+SRR524725	locus	1	1.09							tsol_wbps:L076	OAF_modelled		60.3	61
+SRR524725	locus	1	1.288							tsol_wbps:L077	OAF_modelled		79.89	80.93
+SRR524725	locus	1	5.225							tsol_wbps:L079	OAF_modelled	TSOL16	96.46	96.9
+SRR524725	locus	1	7.051							tsol_wbps:L080	OAF_modelled		97.33	97.62
+SRR524725	locus	1	1.029							tsol_wbps:L083	OAF_modelled		49.55	49.99
+SRR524725	locus	1	2.752							tsol_wbps:L084	OAF_modelled		92.57	93.34
+SRR524725	locus	1	1.015							tsol_wbps:L085	OAF_modelled		46.87	47.23
+SRR524725	locus	1	1.719							tsol_wbps:L086	OAF_modelled		88.52	89.48
+SRR524725	locus	1	1.418							tsol_wbps:L093	OAF_modelled		84.71	85.75
+SRR524725	locus	1	9.37							tsol_wbps:L098	OAF_modelled		98.11	98.31
+SRR524725	locus	1	5.032							tsol_wbps:L100	OAF_modelled		96.28	96.74
+SRR524725	locus	1	12.81							tsol_wbps:L105	OAF_modelled		98.75	98.89
+SRR524725	locus	1	9.214							tsol_wbps:L106	OAF_modelled		98.08	98.29
+SRR524725	locus	1	1.436							tsol_wbps:L108	OAF_modelled		85.1	86.13
+SRR524725	locus	1	3.404							tsol_wbps:L111	OAF_modelled	Tso31-like	94.4	95.06
+SRR524725	locus	1	1.415							tsol_wbps:L112	OAF_modelled		84.63	85.67
+SRR524725	locus	1	2.528							tsol_wbps:L114	OAF_modelled		91.79	92.62
+SRR524725	locus	1	5.88							tsol_wbps:L119	OAF_modelled	TSO45-type	96.84	97.22
+SRR524725	locus	1	1.088							tsol_wbps:L122	OAF_modelled		59.95	60.63
+SRR524725	locus	1	1.114							tsol_wbps:L124	OAF_modelled		63.94	64.7
+SRR524725	locus	1	0.2122							tsol_wbps:L126	OAF_modelled		0.4047	0.4004
+SRR524725	locus	1	2.699							tsol_wbps:L130	OAF_modelled		92.38	93.16
+SRR524725	locus	1	2.252							tsol_wbps:L134	OAF_modelled		90.84	91.69
+SRR524725	locus	1	2.621							tsol_wbps:L141	OAF_modelled		92.13	92.91
+SRR524725	locus	1	6.521							tsol_wbps:L147	OAF_modelled		97.1	97.45
+SRR524725	locus	1	1.256							tsol_wbps:O156	OAF_orf_fragment		77.91	78.91
+SRR524725	locus	1	1.388							tsol_wbps:O158	OAF_orf_fragment		83.89	84.92
+SRR524725	locus	1	5.562							tsol_wbps:O159	OAF_orf_fragment		96.68	97.1
+SRR524725	locus	1	1.063							tsol_wbps:O162	OAF_orf_fragment		55.71	56.3
+SRR524725	locus	1	1.303							tsol_wbps:O164	OAF_orf_fragment		80.63	81.67
+SRR524725	locus	1	1.505							tsol_wbps:O170	OAF_orf_fragment		86.5	87.56
+SRR524725	locus	1	2.505							tsol_wbps:O172	OAF_orf_fragment		91.69	92.52
+SRR524725	locus	1	1.877							tsol_wbps:O173	OAF_orf_fragment		89.28	90.25
+SRR524725	locus	1	2.042							tsol_wbps:O175	OAF_orf_fragment		89.95	90.88
+SRR524725	locus	1	10.45							tsol_wbps:O176	OAF_orf_fragment		98.33	98.52
+SRR524725	locus	1	3.119							tsol_wbps:O178	OAF_orf_fragment		93.72	94.44
+SRR524725	locus	1	3.232							tsol_wbps:O180	OAF_orf_fragment		94.02	94.7
+SRR524725	locus	1	4.367							tsol_wbps:O181	OAF_orf_fragment		95.78	96.27
+SRR524725	locus	1	2.278							tsol_wbps:O184	OAF_orf_fragment		90.98	91.82
+SRR524725	locus	1	1.728							tsol_wbps:O185	OAF_orf_fragment	TSO45-type	88.59	89.56
+SRR524725	locus	1	3.31							tsol_wbps:O186	OAF_orf_fragment		94.23	94.9
+SRR524725	locus	1	4.411							tsol_wbps:O187	OAF_orf_fragment		95.81	96.3
+SRR524725	locus	1	23.54							tsol_wbps:O188	OAF_orf_fragment		99.45	99.51
+SRR524725	locus	1	3.05							tsol_wbps:O190	OAF_orf_fragment		93.49	94.23
+SRR524725	locus	1	1.365							TsM_001105300	oncA_like		83.1	84.14
+SRR524725	locus	1	19.8							TsM_000905300	oncA_like		99.28	99.35
+SRR524725	locus	1	1.331							TsM_000552000	oncA_like		81.84	82.89
+SRR524725	locus	1	1.465							TsM_000551300	oncA_like		85.87	86.92
+SRR524725	locus	1	1.129							TsM_000495600	oncA_like		66.11	66.9
+SRR524725	locus	1	1.02							TsM_000574100	oncA_like		47.9	48.29
+SRR524725	locus	1	2.484							TsM_000855200	oncA_like		91.63	92.47
+SRR524725	locus	1	1.346							TsM_001204400	oncA_like		82.37	83.42
+SRR524725	locus	1	1.513							TsM_000058400	oncA_like		86.62	87.69
+SRR524725	locus	1	3.044							TsM_000408700	oncA_like		93.48	94.21
+SRR524725	locus	1	5.046							TsM_000551900	oncA_like		96.29	96.75
+SRR524725	locus	1	16.54							TsM_000958000	oncA_like		99.11	99.21
+SRR524725	locus	1	7.435							TsM_000580600	oncA_like		97.59	97.86
+SRR524725	locus	1	0.9672							TsM_000385700	oncA_like		37.17	37.26
+SRR524725	locus	1	2.961							TsM_000881300	oncA_like		93.19	93.94
+SRR524725	locus	1	1.123							TsM_001183600	oncA_like		65.24	66
+SRR524725	locus	1	1.113							TsM_000381700	oncA_like		63.83	64.59
+SRR524725	locus	1	0.7825							TsM_000348000	oncA_like		9.566	8.976
+SRR646564	OAF (all loci)	71	1.964	0.5915	0.493	0.02817	3.625e-22	4.978e-16	90.98					
+SRR646564	OAF_modelled	52	1.892	0.5962	0.4615	0.03846	6.436e-17	4.23e-11	90.49					
+SRR646564	OAF_orf_fragment	19	2.232	0.5789	0.5789	0	1.084e-06	1.685e-06	93.21					
+SRR646564	oncA_like	18	1.309	0.4444	0.4444	0	0.000374	0.0005223	85.32					
+SRR646564	all_WBPS_genes	12356	1.017	0.1114	0.08668	0.006879								
+SRR646564	all_WBPS_genes_map>=0.8	12068	1.017	0.1046	0.08054	0.004143								
+SRR646564	locus	1	5.528							tsol_wbps:L004	OAF_modelled		97.25	97.48
+SRR646564	locus	1	1.828							tsol_wbps:L007	OAF_modelled		90	90.64
+SRR646564	locus	1	1.964							tsol_wbps:L011	OAF_modelled	TSO45-type	90.98	91.59
+SRR646564	locus	1	1.038							tsol_wbps:L012	OAF_modelled	Tso31	57.33	57.63
+SRR646564	locus	1	0.1726							tsol_wbps:L013	OAF_modelled	Tso31-like	0.3561	0.3646
+SRR646564	locus	1	1.552							tsol_wbps:L014	OAF_modelled	TSO45-type	89.03	89.71
+SRR646564	locus	1	1.181							tsol_wbps:L019	OAF_modelled		83.21	83.92
+SRR646564	locus	1	1.232							tsol_wbps:L021	OAF_modelled		85.93	86.66
+SRR646564	locus	1	9.363							tsol_wbps:L022	OAF_modelled		98.31	98.44
+SRR646564	locus	1	4.975							tsol_wbps:L023	OAF_modelled		96.94	97.2
+SRR646564	locus	1	2.374							tsol_wbps:L029	OAF_modelled		93.88	94.41
+SRR646564	locus	1	2.039							tsol_wbps:L030	OAF_modelled		91.59	92.19
+SRR646564	locus	1	2.108							tsol_wbps:L033	OAF_modelled		92.17	92.77
+SRR646564	locus	1	2.306							tsol_wbps:L034	OAF_modelled		93.66	94.21
+SRR646564	locus	1	4.654							tsol_wbps:L038	OAF_modelled		96.71	97
+SRR646564	locus	1	0.967							tsol_wbps:L039	OAF_modelled		32.2	31.94
+SRR646564	locus	1	2.009							tsol_wbps:L046	OAF_modelled		91.38	92
+SRR646564	locus	1	1.188							tsol_wbps:L047	OAF_modelled	TSO45-type	83.76	84.47
+SRR646564	locus	1	0.8698							tsol_wbps:L048	OAF_modelled		9.429	8.709
+SRR646564	locus	1	4.203							tsol_wbps:L050	OAF_modelled	TSOL18	96.32	96.65
+SRR646564	locus	1	2.096							tsol_wbps:L056	OAF_modelled		92.05	92.64
+SRR646564	locus	1	1.09							tsol_wbps:L060	OAF_modelled		71.69	72.23
+SRR646564	locus	1	2.248							tsol_wbps:L062	OAF_modelled		93.26	93.8
+SRR646564	locus	1	2.864							tsol_wbps:L064	OAF_modelled		94.76	95.2
+SRR646564	locus	1	0.8936							tsol_wbps:L066	OAF_modelled		13.21	12.55
+SRR646564	locus	1	2.264							tsol_wbps:L069	OAF_modelled		93.33	93.88
+SRR646564	locus	1	1.137							tsol_wbps:L072	OAF_modelled		79.18	79.83
+SRR646564	locus	1	1.228							tsol_wbps:L076	OAF_modelled		85.74	86.48
+SRR646564	locus	1	1.212							tsol_wbps:L077	OAF_modelled		85.06	85.78
+SRR646564	locus	1	4.062							tsol_wbps:L079	OAF_modelled	TSOL16	96.21	96.56
+SRR646564	locus	1	8.107							tsol_wbps:L080	OAF_modelled		98.07	98.24
+SRR646564	locus	1	1.001							tsol_wbps:L083	OAF_modelled		44.17	44.17
+SRR646564	locus	1	1.882							tsol_wbps:L084	OAF_modelled		90.41	91.03
+SRR646564	locus	1	1							tsol_wbps:L085	OAF_modelled		44	44
+SRR646564	locus	1	1.261							tsol_wbps:L086	OAF_modelled		86.7	87.42
+SRR646564	locus	1	1.039							tsol_wbps:L093	OAF_modelled		57.58	57.88
+SRR646564	locus	1	8.721							tsol_wbps:L098	OAF_modelled		98.19	98.34
+SRR646564	locus	1	5.334							tsol_wbps:L100	OAF_modelled		97.13	97.37
+SRR646564	locus	1	9.18							tsol_wbps:L105	OAF_modelled		98.29	98.43
+SRR646564	locus	1	8.898							tsol_wbps:L106	OAF_modelled		98.2	98.35
+SRR646564	locus	1	1.019							tsol_wbps:L108	OAF_modelled		50.58	50.73
+SRR646564	locus	1	1.693							tsol_wbps:L111	OAF_modelled	Tso31-like	89.51	90.16
+SRR646564	locus	1	0.6506							tsol_wbps:L112	OAF_modelled		1.263	0.5635
+SRR646564	locus	1	2.18							tsol_wbps:L114	OAF_modelled		92.84	93.4
+SRR646564	locus	1	4.368							tsol_wbps:L119	OAF_modelled	TSO45-type	96.54	96.85
+SRR646564	locus	1	0.9917							tsol_wbps:L122	OAF_modelled		40.94	40.87
+SRR646564	locus	1	0.9968							tsol_wbps:L124	OAF_modelled		42.85	42.82
+SRR646564	locus	1	0.1412							tsol_wbps:L126	OAF_modelled		0.3561	0.3646
+SRR646564	locus	1	2.413							tsol_wbps:L130	OAF_modelled		93.99	94.51
+SRR646564	locus	1	1.901							tsol_wbps:L134	OAF_modelled		90.56	91.17
+SRR646564	locus	1	1.883							tsol_wbps:L141	OAF_modelled		90.42	91.03
+SRR646564	locus	1	9.248							tsol_wbps:L147	OAF_modelled		98.29	98.43
+SRR646564	locus	1	1.033							tsol_wbps:O156	OAF_orf_fragment		55.49	55.74
+SRR646564	locus	1	1.016							tsol_wbps:O158	OAF_orf_fragment		49.79	49.92
+SRR646564	locus	1	5.905							tsol_wbps:O159	OAF_orf_fragment		97.39	97.62
+SRR646564	locus	1	0.9559							tsol_wbps:O162	OAF_orf_fragment		28.29	27.96
+SRR646564	locus	1	1.295							tsol_wbps:O164	OAF_orf_fragment		87.41	88.12
+SRR646564	locus	1	1.298							tsol_wbps:O170	OAF_orf_fragment		87.46	88.17
+SRR646564	locus	1	2.07							tsol_wbps:O172	OAF_orf_fragment		91.84	92.45
+SRR646564	locus	1	1.458							tsol_wbps:O173	OAF_orf_fragment		88.73	89.43
+SRR646564	locus	1	2.479							tsol_wbps:O175	OAF_orf_fragment		94.14	94.67
+SRR646564	locus	1	6.124							tsol_wbps:O176	OAF_orf_fragment		97.47	97.68
+SRR646564	locus	1	3.032							tsol_wbps:O178	OAF_orf_fragment		95.03	95.48
+SRR646564	locus	1	6.78							tsol_wbps:O180	OAF_orf_fragment		97.73	97.9
+SRR646564	locus	1	4.37							tsol_wbps:O181	OAF_orf_fragment		96.54	96.85
+SRR646564	locus	1	2.232							tsol_wbps:O184	OAF_orf_fragment		93.21	93.75
+SRR646564	locus	1	0.8707							tsol_wbps:O185	OAF_orf_fragment	TSO45-type	9.534	8.817
+SRR646564	locus	1	1.389							tsol_wbps:O186	OAF_orf_fragment		88.39	89.09
+SRR646564	locus	1	12.46							tsol_wbps:O187	OAF_orf_fragment		98.71	98.81
+SRR646564	locus	1	31.04							tsol_wbps:O188	OAF_orf_fragment		99.58	99.61
+SRR646564	locus	1	4.048							tsol_wbps:O190	OAF_orf_fragment		96.19	96.54
+SRR646564	locus	1	1.099							TsM_001105300	oncA_like		73.15	73.73
+SRR646564	locus	1	15.08							TsM_000905300	oncA_like		98.92	99
+SRR646564	locus	1	0.9095							TsM_000552000	oncA_like		16.08	15.49
+SRR646564	locus	1	1.165							TsM_000551300	oncA_like		81.92	82.62
+SRR646564	locus	1	0.9484							TsM_000495600	oncA_like		25.97	25.58
+SRR646564	locus	1	1.105							TsM_000574100	oncA_like		74.22	74.8
+SRR646564	locus	1	2.084							TsM_000855200	oncA_like		91.95	92.54
+SRR646564	locus	1	1.452							TsM_001204400	oncA_like		88.73	89.42
+SRR646564	locus	1	1.126							TsM_000058400	oncA_like		77.83	78.48
+SRR646564	locus	1	2.047							TsM_000408700	oncA_like		91.67	92.28
+SRR646564	locus	1	2.483							TsM_000551900	oncA_like		94.15	94.67
+SRR646564	locus	1	4.931							TsM_000958000	oncA_like		96.89	97.15
+SRR646564	locus	1	4.486							TsM_000580600	oncA_like		96.58	96.88
+SRR646564	locus	1	2.153							TsM_000385700	oncA_like		92.68	93.25
+SRR646564	locus	1	2.029							TsM_000881300	oncA_like		91.53	92.14
+SRR646564	locus	1	1.114							TsM_001183600	oncA_like		75.91	76.52
+SRR646564	locus	1	1.027							TsM_000381700	oncA_like		53.36	53.57
+SRR646564	locus	1	0.793							TsM_000348000	oncA_like		3.472	2.718
+SRR650708	OAF (all loci)	71	2.105	0.6338	0.5634	0.02817	1.26e-23	7.153e-20	89.97					
+SRR650708	OAF_modelled	52	2.025	0.5962	0.5192	0.03846	1.102e-15	1.528e-14	89.69					
+SRR650708	OAF_orf_fragment	19	2.161	0.7368	0.6842	0	1.247e-09	7.566e-07	90.27					
+SRR650708	oncA_like	18	1.492	0.5	0.4444	0	0.0001137	2.96e-06	87.62					
+SRR650708	all_WBPS_genes	12356	1.025	0.1233	0.1046	0.008174								
+SRR650708	all_WBPS_genes_map>=0.8	12068	1.024	0.1155	0.09803	0.004143								
+SRR650708	locus	1	6.379							tsol_wbps:L004	OAF_modelled		97.06	97.32
+SRR650708	locus	1	1.83							tsol_wbps:L007	OAF_modelled		88.97	89.66
+SRR650708	locus	1	2.341							tsol_wbps:L011	OAF_modelled	TSO45-type	91.4	92.01
+SRR650708	locus	1	1.216							tsol_wbps:L012	OAF_modelled	Tso31	80.62	81.47
+SRR650708	locus	1	0.1955							tsol_wbps:L013	OAF_modelled	Tso31-like	0.3399	0.348
+SRR650708	locus	1	1.645							tsol_wbps:L014	OAF_modelled	TSO45-type	88.47	89.19
+SRR650708	locus	1	0.8278							tsol_wbps:L019	OAF_modelled		7.567	6.911
+SRR650708	locus	1	1.212							tsol_wbps:L021	OAF_modelled		80.32	81.17
+SRR650708	locus	1	10.98							tsol_wbps:L022	OAF_modelled		98.37	98.49
+SRR650708	locus	1	6.169							tsol_wbps:L023	OAF_modelled		97	97.27
+SRR650708	locus	1	2.51							tsol_wbps:L029	OAF_modelled		92.26	92.84
+SRR650708	locus	1	2.27							tsol_wbps:L030	OAF_modelled		90.9	91.53
+SRR650708	locus	1	2.643							tsol_wbps:L033	OAF_modelled		92.84	93.4
+SRR650708	locus	1	2.685							tsol_wbps:L034	OAF_modelled		93	93.56
+SRR650708	locus	1	5.788							tsol_wbps:L038	OAF_modelled		96.87	97.13
+SRR650708	locus	1	1.367							tsol_wbps:L039	OAF_modelled		86.15	86.97
+SRR650708	locus	1	2.24							tsol_wbps:L046	OAF_modelled		90.75	91.37
+SRR650708	locus	1	1.164							tsol_wbps:L047	OAF_modelled	TSO45-type	76	76.76
+SRR650708	locus	1	1.098							tsol_wbps:L048	OAF_modelled		66.64	67.24
+SRR650708	locus	1	5.778							tsol_wbps:L050	OAF_modelled	TSOL18	96.85	97.12
+SRR650708	locus	1	2.027							tsol_wbps:L056	OAF_modelled		89.7	90.35
+SRR650708	locus	1	1.09							tsol_wbps:L060	OAF_modelled		65.31	65.88
+SRR650708	locus	1	2.164							tsol_wbps:L062	OAF_modelled		90.27	90.92
+SRR650708	locus	1	2.47							tsol_wbps:L064	OAF_modelled		92.09	92.69
+SRR650708	locus	1	1.285							tsol_wbps:L066	OAF_modelled		84.04	84.9
+SRR650708	locus	1	2.596							tsol_wbps:L069	OAF_modelled		92.55	93.12
+SRR650708	locus	1	1.13							tsol_wbps:L072	OAF_modelled		71.71	72.41
+SRR650708	locus	1	0.9206							tsol_wbps:L076	OAF_modelled		22.69	22.37
+SRR650708	locus	1	1.253							tsol_wbps:L077	OAF_modelled		82.67	83.53
+SRR650708	locus	1	4.691							tsol_wbps:L079	OAF_modelled	TSOL16	96.12	96.49
+SRR650708	locus	1	7.298							tsol_wbps:L080	OAF_modelled		97.4	97.61
+SRR650708	locus	1	1.395							tsol_wbps:L083	OAF_modelled		86.65	87.47
+SRR650708	locus	1	2.023							tsol_wbps:L084	OAF_modelled		89.69	90.34
+SRR650708	locus	1	0.9946							tsol_wbps:L085	OAF_modelled		41.47	41.56
+SRR650708	locus	1	1.248							tsol_wbps:L086	OAF_modelled		82.44	83.29
+SRR650708	locus	1	1.383							tsol_wbps:L093	OAF_modelled		86.44	87.27
+SRR650708	locus	1	8.805							tsol_wbps:L098	OAF_modelled		97.92	98.11
+SRR650708	locus	1	5.469							tsol_wbps:L100	OAF_modelled		96.71	97.01
+SRR650708	locus	1	9.486							tsol_wbps:L105	OAF_modelled		98.11	98.27
+SRR650708	locus	1	10.02							tsol_wbps:L106	OAF_modelled		98.21	98.34
+SRR650708	locus	1	1.352							tsol_wbps:L108	OAF_modelled		85.89	86.71
+SRR650708	locus	1	2.965							tsol_wbps:L111	OAF_modelled	Tso31-like	93.89	94.4
+SRR650708	locus	1	1.149							tsol_wbps:L112	OAF_modelled		74.04	74.79
+SRR650708	locus	1	2.105							tsol_wbps:L114	OAF_modelled		89.97	90.62
+SRR650708	locus	1	4.875							tsol_wbps:L119	OAF_modelled	TSO45-type	96.31	96.66
+SRR650708	locus	1	0.9821							tsol_wbps:L122	OAF_modelled		38.19	38.22
+SRR650708	locus	1	1.243							tsol_wbps:L124	OAF_modelled		82.23	83.09
+SRR650708	locus	1	0.113							tsol_wbps:L126	OAF_modelled		0.2833	0.29
+SRR650708	locus	1	1.934							tsol_wbps:L130	OAF_modelled		89.28	89.97
+SRR650708	locus	1	1.917							tsol_wbps:L134	OAF_modelled		89.25	89.93
+SRR650708	locus	1	2.297							tsol_wbps:L141	OAF_modelled		91.12	91.73
+SRR650708	locus	1	9.224							tsol_wbps:L147	OAF_modelled		98.06	98.22
+SRR650708	locus	1	2.101							tsol_wbps:O156	OAF_orf_fragment		89.97	90.62
+SRR650708	locus	1	1.457							tsol_wbps:O158	OAF_orf_fragment		87.41	88.19
+SRR650708	locus	1	5.252							tsol_wbps:O159	OAF_orf_fragment		96.58	96.9
+SRR650708	locus	1	0.7436							tsol_wbps:O162	OAF_orf_fragment		2.986	2.254
+SRR650708	locus	1	0.9383							tsol_wbps:O164	OAF_orf_fragment		26.71	26.47
+SRR650708	locus	1	1.03							tsol_wbps:O170	OAF_orf_fragment		51.25	51.55
+SRR650708	locus	1	2.161							tsol_wbps:O172	OAF_orf_fragment		90.27	90.92
+SRR650708	locus	1	1.257							tsol_wbps:O173	OAF_orf_fragment		82.9	83.77
+SRR650708	locus	1	2.158							tsol_wbps:O175	OAF_orf_fragment		90.26	90.91
+SRR650708	locus	1	9.549							tsol_wbps:O176	OAF_orf_fragment		98.15	98.28
+SRR650708	locus	1	4.042							tsol_wbps:O178	OAF_orf_fragment		95.57	95.95
+SRR650708	locus	1	6.938							tsol_wbps:O180	OAF_orf_fragment		97.28	97.5
+SRR650708	locus	1	3.849							tsol_wbps:O181	OAF_orf_fragment		95.38	95.77
+SRR650708	locus	1	2.011							tsol_wbps:O184	OAF_orf_fragment		89.6	90.25
+SRR650708	locus	1	1.916							tsol_wbps:O185	OAF_orf_fragment	TSO45-type	89.25	89.93
+SRR650708	locus	1	3.718							tsol_wbps:O186	OAF_orf_fragment		95.21	95.61
+SRR650708	locus	1	12.47							tsol_wbps:O187	OAF_orf_fragment		98.58	98.71
+SRR650708	locus	1	27.04							tsol_wbps:O188	OAF_orf_fragment		99.42	99.47
+SRR650708	locus	1	4.63							tsol_wbps:O190	OAF_orf_fragment		96.09	96.46
+SRR650708	locus	1	1.252							TsM_001105300	oncA_like		82.65	83.51
+SRR650708	locus	1	18.52							TsM_000905300	oncA_like		99.1	99.16
+SRR650708	locus	1	1.093							TsM_000552000	oncA_like		65.7	66.28
+SRR650708	locus	1	1.469							TsM_000551300	oncA_like		87.48	88.26
+SRR650708	locus	1	1.061							TsM_000495600	oncA_like		59.02	59.46
+SRR650708	locus	1	1.17							TsM_000574100	oncA_like		76.58	77.35
+SRR650708	locus	1	2.313							TsM_000855200	oncA_like		91.19	91.8
+SRR650708	locus	1	1.352							TsM_001204400	oncA_like		85.9	86.72
+SRR650708	locus	1	1.515							TsM_000058400	oncA_like		87.76	88.53
+SRR650708	locus	1	2.755							TsM_000408700	oncA_like		93.24	93.81
+SRR650708	locus	1	4.02							TsM_000551900	oncA_like		95.54	95.91
+SRR650708	locus	1	8.429							TsM_000958000	oncA_like		97.78	97.98
+SRR650708	locus	1	5.893							TsM_000580600	oncA_like		96.92	97.19
+SRR650708	locus	1	2.483							TsM_000385700	oncA_like		92.12	92.72
+SRR650708	locus	1	3.066							TsM_000881300	oncA_like		94.16	94.67
+SRR650708	locus	1	1.234							TsM_001183600	oncA_like		81.77	82.62
+SRR650708	locus	1	1.234							TsM_000381700	oncA_like		81.71	82.57
+SRR650708	locus	1	0.7748							TsM_000348000	oncA_like		4.103	3.397
+SRR522869	OAF (all loci)	71	1.577	0.5211	0.4225	0.02817	1.16e-17	2.961e-13	90.07					
+SRR522869	OAF_modelled	52	1.596	0.5385	0.4231	0.01923	3.183e-14	5.674e-11	90.24					
+SRR522869	OAF_orf_fragment	19	1.441	0.4737	0.4211	0.05263	6.777e-05	0.001039	88.44					
+SRR522869	oncA_like	18	1.021	0.3333	0.2222	0	0.009358	0.2527	53.4					
+SRR522869	all_WBPS_genes	12356	1.003	0.1079	0.06693	0.01513								
+SRR522869	all_WBPS_genes_map>=0.8	12068	1.004	0.102	0.0614	0.01168								
+SRR522869	locus	1	5.19							tsol_wbps:L004	OAF_modelled		97.32	97.52
+SRR522869	locus	1	1.746							tsol_wbps:L007	OAF_modelled		91.5	92.07
+SRR522869	locus	1	2.25							tsol_wbps:L011	OAF_modelled	TSO45-type	94.36	94.86
+SRR522869	locus	1	1.087							tsol_wbps:L012	OAF_modelled	Tso31	65.54	65.75
+SRR522869	locus	1	1.299							tsol_wbps:L013	OAF_modelled	Tso31-like	84.57	85.1
+SRR522869	locus	1	1.158							tsol_wbps:L014	OAF_modelled	TSO45-type	75.09	75.5
+SRR522869	locus	1	1.069							tsol_wbps:L019	OAF_modelled		62.47	62.65
+SRR522869	locus	1	0.5954							tsol_wbps:L021	OAF_modelled		3.14	2.552
+SRR522869	locus	1	8.344							tsol_wbps:L022	OAF_modelled		98.32	98.43
+SRR522869	locus	1	4.162							tsol_wbps:L023	OAF_modelled		96.7	96.97
+SRR522869	locus	1	3.723							tsol_wbps:L029	OAF_modelled		96.37	96.68
+SRR522869	locus	1	4.064							tsol_wbps:L030	OAF_modelled		96.63	96.91
+SRR522869	locus	1	1.458							tsol_wbps:L033	OAF_modelled		88.67	89.25
+SRR522869	locus	1	1.473							tsol_wbps:L034	OAF_modelled		88.81	89.39
+SRR522869	locus	1	3.195							tsol_wbps:L038	OAF_modelled		96.01	96.37
+SRR522869	locus	1	1.154							tsol_wbps:L039	OAF_modelled		74.68	75.08
+SRR522869	locus	1	2.536							tsol_wbps:L046	OAF_modelled		95.06	95.53
+SRR522869	locus	1	0.8219							tsol_wbps:L047	OAF_modelled	TSO45-type	17.92	17.35
+SRR522869	locus	1	0.8228							tsol_wbps:L048	OAF_modelled		18.02	17.46
+SRR522869	locus	1	3.812							tsol_wbps:L050	OAF_modelled	TSOL18	96.44	96.74
+SRR522869	locus	1	0.8386							tsol_wbps:L056	OAF_modelled		20.27	19.75
+SRR522869	locus	1	1.039							tsol_wbps:L060	OAF_modelled		57.07	57.14
+SRR522869	locus	1	2.109							tsol_wbps:L062	OAF_modelled		93.9	94.43
+SRR522869	locus	1	2.078							tsol_wbps:L064	OAF_modelled		93.77	94.3
+SRR522869	locus	1	0.9819							tsol_wbps:L066	OAF_modelled		45.74	45.62
+SRR522869	locus	1	1.58							tsol_wbps:L069	OAF_modelled		90.11	90.69
+SRR522869	locus	1	1.041							tsol_wbps:L072	OAF_modelled		57.55	57.63
+SRR522869	locus	1	1.035							tsol_wbps:L076	OAF_modelled		56.4	56.46
+SRR522869	locus	1	1.625							tsol_wbps:L077	OAF_modelled		90.45	91.03
+SRR522869	locus	1	3.739							tsol_wbps:L079	OAF_modelled	TSOL16	96.39	96.69
+SRR522869	locus	1	8.25							tsol_wbps:L080	OAF_modelled		98.31	98.43
+SRR522869	locus	1	1.433							tsol_wbps:L083	OAF_modelled		88.29	88.87
+SRR522869	locus	1	1.612							tsol_wbps:L084	OAF_modelled		90.38	90.96
+SRR522869	locus	1	1.487							tsol_wbps:L085	OAF_modelled		89.07	89.65
+SRR522869	locus	1	0.9694							tsol_wbps:L086	OAF_modelled		43.29	43.12
+SRR522869	locus	1	1.194							tsol_wbps:L093	OAF_modelled		78.33	78.78
+SRR522869	locus	1	13.94							tsol_wbps:L098	OAF_modelled		99.04	99.1
+SRR522869	locus	1	5.385							tsol_wbps:L100	OAF_modelled		97.43	97.63
+SRR522869	locus	1	9.342							tsol_wbps:L105	OAF_modelled		98.54	98.64
+SRR522869	locus	1	7.785							tsol_wbps:L106	OAF_modelled		98.17	98.3
+SRR522869	locus	1	0.7118							tsol_wbps:L108	OAF_modelled		7.826	7.168
+SRR522869	locus	1	2.085							tsol_wbps:L111	OAF_modelled	Tso31-like	93.81	94.34
+SRR522869	locus	1	1.093							tsol_wbps:L112	OAF_modelled		66.36	66.58
+SRR522869	locus	1	1.87							tsol_wbps:L114	OAF_modelled		92.48	93.01
+SRR522869	locus	1	4.333							tsol_wbps:L119	OAF_modelled	TSO45-type	96.85	97.09
+SRR522869	locus	1	0.8495							tsol_wbps:L122	OAF_modelled		22.02	21.52
+SRR522869	locus	1	0.3218							tsol_wbps:L124	OAF_modelled		0.5099	0.4558
+SRR522869	locus	1	1.336							tsol_wbps:L126	OAF_modelled		85.93	86.49
+SRR522869	locus	1	3.628							tsol_wbps:L130	OAF_modelled		96.33	96.64
+SRR522869	locus	1	3.202							tsol_wbps:L134	OAF_modelled		96.03	96.39
+SRR522869	locus	1	1.577							tsol_wbps:L141	OAF_modelled		90.07	90.64
+SRR522869	locus	1	8.773							tsol_wbps:L147	OAF_modelled		98.43	98.55
+SRR522869	locus	1	1.217							tsol_wbps:O156	OAF_orf_fragment		80.07	80.55
+SRR522869	locus	1	0.8709							tsol_wbps:O158	OAF_orf_fragment		25.24	24.8
+SRR522869	locus	1	5.072							tsol_wbps:O159	OAF_orf_fragment		97.26	97.47
+SRR522869	locus	1	0.9023							tsol_wbps:O162	OAF_orf_fragment		30.41	30.03
+SRR522869	locus	1	1.441							tsol_wbps:O164	OAF_orf_fragment		88.44	89.02
+SRR522869	locus	1	0.8998							tsol_wbps:O170	OAF_orf_fragment		29.86	29.47
+SRR522869	locus	1	2.056							tsol_wbps:O172	OAF_orf_fragment		93.64	94.17
+SRR522869	locus	1	1.062							tsol_wbps:O173	OAF_orf_fragment		61.37	61.53
+SRR522869	locus	1	1.419							tsol_wbps:O175	OAF_orf_fragment		87.97	88.56
+SRR522869	locus	1	5.664							tsol_wbps:O176	OAF_orf_fragment		97.54	97.72
+SRR522869	locus	1	2.818							tsol_wbps:O178	OAF_orf_fragment		95.51	95.94
+SRR522869	locus	1	9.251							tsol_wbps:O180	OAF_orf_fragment		98.5	98.61
+SRR522869	locus	1	3.443							tsol_wbps:O181	OAF_orf_fragment		96.23	96.55
+SRR522869	locus	1	1.554							tsol_wbps:O184	OAF_orf_fragment		89.87	90.44
+SRR522869	locus	1	0.1413							tsol_wbps:O185	OAF_orf_fragment	TSO45-type	0.3966	0.3977
+SRR522869	locus	1	0.7304							tsol_wbps:O186	OAF_orf_fragment		8.975	8.303
+SRR522869	locus	1	19.06							tsol_wbps:O187	OAF_orf_fragment		99.37	99.42
+SRR522869	locus	1	20.38							tsol_wbps:O188	OAF_orf_fragment		99.44	99.49
+SRR522869	locus	1	1.26							tsol_wbps:O190	OAF_orf_fragment		82.91	83.42
+SRR522869	locus	1	0.9873							TsM_001105300	oncA_like		46.71	46.6
+SRR522869	locus	1	12.34							TsM_000905300	oncA_like		98.9	98.98
+SRR522869	locus	1	0.8114							TsM_000552000	oncA_like		16.57	15.98
+SRR522869	locus	1	0.9356							TsM_000551300	oncA_like		36.44	36.16
+SRR522869	locus	1	0.9256							TsM_000495600	oncA_like		34.48	34.16
+SRR522869	locus	1	0.6122							TsM_000574100	oncA_like		3.553	2.933
+SRR522869	locus	1	1.69							TsM_000855200	oncA_like		91.02	91.61
+SRR522869	locus	1	1.04							TsM_001204400	oncA_like		57.27	57.34
+SRR522869	locus	1	0.8924							TsM_000058400	oncA_like		28.59	28.22
+SRR522869	locus	1	1.725							TsM_000408700	oncA_like		91.36	91.94
+SRR522869	locus	1	2.906							TsM_000551900	oncA_like		95.58	96.01
+SRR522869	locus	1	5.587							TsM_000958000	oncA_like		97.52	97.7
+SRR522869	locus	1	5.952							TsM_000580600	oncA_like		97.63	97.8
+SRR522869	locus	1	1.249							TsM_000385700	oncA_like		82.21	82.72
+SRR522869	locus	1	1.407							TsM_000881300	oncA_like		87.78	88.37
+SRR522869	locus	1	1.002							TsM_001183600	oncA_like		49.54	49.48
+SRR522869	locus	1	0.8142							TsM_000381700	oncA_like		16.92	16.34
+SRR522869	locus	1	0.715							TsM_000348000	oncA_like		8.028	7.358
+SRR522868	OAF (all loci)	71	1.807	0.5775	0.4789	0.01408	1.164e-20	2.291e-16	90.81					
+SRR522868	OAF_modelled	52	1.682	0.5577	0.4231	0.01923	1.571e-14	1.449e-12	89.81					
+SRR522868	OAF_orf_fragment	19	2.439	0.6316	0.6316	0	1.245e-07	3.065e-05	94.37					
+SRR522868	oncA_like	18	1.159	0.3889	0.2222	0.05556	0.002656	0.02676	75.84					
+SRR522868	all_WBPS_genes	12356	1.022	0.1147	0.07867	0.009712								
+SRR522868	all_WBPS_genes_map>=0.8	12068	1.022	0.1086	0.07325	0.006629								
+SRR522868	locus	1	5.516							tsol_wbps:L004	OAF_modelled		97.61	97.83
+SRR522868	locus	1	1.62							tsol_wbps:L007	OAF_modelled		89.42	90.01
+SRR522868	locus	1	2.137							tsol_wbps:L011	OAF_modelled	TSO45-type	93.01	93.51
+SRR522868	locus	1	1.137							tsol_wbps:L012	OAF_modelled	Tso31	73.52	74.11
+SRR522868	locus	1	0.9812							tsol_wbps:L013	OAF_modelled	Tso31-like	38.77	38.61
+SRR522868	locus	1	1.101							tsol_wbps:L014	OAF_modelled	TSO45-type	67.77	68.25
+SRR522868	locus	1	1.302							tsol_wbps:L019	OAF_modelled		84.94	85.69
+SRR522868	locus	1	0.8706							tsol_wbps:L021	OAF_modelled		16.17	15.59
+SRR522868	locus	1	6.639							tsol_wbps:L022	OAF_modelled		98.07	98.21
+SRR522868	locus	1	4.787							tsol_wbps:L023	OAF_modelled		97.23	97.49
+SRR522868	locus	1	3.546							tsol_wbps:L029	OAF_modelled		96.2	96.54
+SRR522868	locus	1	2.159							tsol_wbps:L030	OAF_modelled		93.13	93.64
+SRR522868	locus	1	2.121							tsol_wbps:L033	OAF_modelled		92.9	93.41
+SRR522868	locus	1	1.981							tsol_wbps:L034	OAF_modelled		92.04	92.58
+SRR522868	locus	1	3.613							tsol_wbps:L038	OAF_modelled		96.29	96.64
+SRR522868	locus	1	1.136							tsol_wbps:L039	OAF_modelled		73.35	73.94
+SRR522868	locus	1	1.472							tsol_wbps:L046	OAF_modelled		88.26	88.89
+SRR522868	locus	1	1.25							tsol_wbps:L047	OAF_modelled	TSO45-type	82.84	83.57
+SRR522868	locus	1	1.067							tsol_wbps:L048	OAF_modelled		61.2	61.53
+SRR522868	locus	1	3.31							tsol_wbps:L050	OAF_modelled	TSOL18	95.91	96.29
+SRR522868	locus	1	1.472							tsol_wbps:L056	OAF_modelled		88.26	88.89
+SRR522868	locus	1	1.235							tsol_wbps:L060	OAF_modelled		82.03	82.76
+SRR522868	locus	1	1.626							tsol_wbps:L062	OAF_modelled		89.45	90.04
+SRR522868	locus	1	2.284							tsol_wbps:L064	OAF_modelled		93.85	94.34
+SRR522868	locus	1	1.343							tsol_wbps:L066	OAF_modelled		86.11	86.85
+SRR522868	locus	1	2.27							tsol_wbps:L069	OAF_modelled		93.81	94.3
+SRR522868	locus	1	0.9453							tsol_wbps:L072	OAF_modelled		29.97	29.62
+SRR522868	locus	1	0.9238							tsol_wbps:L076	OAF_modelled		25.29	24.88
+SRR522868	locus	1	1.668							tsol_wbps:L077	OAF_modelled		89.71	90.29
+SRR522868	locus	1	4.005							tsol_wbps:L079	OAF_modelled	TSOL16	96.65	96.96
+SRR522868	locus	1	7.083							tsol_wbps:L080	OAF_modelled		98.23	98.35
+SRR522868	locus	1	1.208							tsol_wbps:L083	OAF_modelled		80.43	81.14
+SRR522868	locus	1	2.123							tsol_wbps:L084	OAF_modelled		92.91	93.42
+SRR522868	locus	1	1.141							tsol_wbps:L085	OAF_modelled		73.92	74.52
+SRR522868	locus	1	0.8723							tsol_wbps:L086	OAF_modelled		16.42	15.84
+SRR522868	locus	1	1.328							tsol_wbps:L093	OAF_modelled		85.68	86.43
+SRR522868	locus	1	13.1							tsol_wbps:L098	OAF_modelled		99.26	99.3
+SRR522868	locus	1	2.993							tsol_wbps:L100	OAF_modelled		95.48	95.88
+SRR522868	locus	1	6.976							tsol_wbps:L105	OAF_modelled		98.19	98.31
+SRR522868	locus	1	7.58							tsol_wbps:L106	OAF_modelled		98.34	98.45
+SRR522868	locus	1	1.147							tsol_wbps:L108	OAF_modelled		74.78	75.41
+SRR522868	locus	1	1.753							tsol_wbps:L111	OAF_modelled	Tso31-like	90.39	90.95
+SRR522868	locus	1	0.8509							tsol_wbps:L112	OAF_modelled		13.67	13.03
+SRR522868	locus	1	2.269							tsol_wbps:L114	OAF_modelled		93.81	94.3
+SRR522868	locus	1	4.345							tsol_wbps:L119	OAF_modelled	TSO45-type	96.94	97.21
+SRR522868	locus	1	1.133							tsol_wbps:L122	OAF_modelled		72.98	73.56
+SRR522868	locus	1	0.8768							tsol_wbps:L124	OAF_modelled		16.98	16.42
+SRR522868	locus	1	0.07148							tsol_wbps:L126	OAF_modelled		0.2266	0.2154
+SRR522868	locus	1	1.807							tsol_wbps:L130	OAF_modelled		90.81	91.37
+SRR522868	locus	1	3.157							tsol_wbps:L134	OAF_modelled		95.69	96.06
+SRR522868	locus	1	1.696							tsol_wbps:L141	OAF_modelled		89.9	90.47
+SRR522868	locus	1	6.204							tsol_wbps:L147	OAF_modelled		97.95	98.11
+SRR522868	locus	1	1.224							tsol_wbps:O156	OAF_orf_fragment		81.58	82.3
+SRR522868	locus	1	1.173							tsol_wbps:O158	OAF_orf_fragment		77.66	78.33
+SRR522868	locus	1	2.634							tsol_wbps:O159	OAF_orf_fragment		94.82	95.25
+SRR522868	locus	1	1.32							tsol_wbps:O162	OAF_orf_fragment		85.46	86.21
+SRR522868	locus	1	1.036							tsol_wbps:O164	OAF_orf_fragment		53.61	53.78
+SRR522868	locus	1	0.8012							tsol_wbps:O170	OAF_orf_fragment		8.797	8.063
+SRR522868	locus	1	2.091							tsol_wbps:O172	OAF_orf_fragment		92.69	93.2
+SRR522868	locus	1	0.7647							tsol_wbps:O173	OAF_orf_fragment		6.717	5.95
+SRR522868	locus	1	2.439							tsol_wbps:O175	OAF_orf_fragment		94.37	94.84
+SRR522868	locus	1	5.64							tsol_wbps:O176	OAF_orf_fragment		97.65	97.87
+SRR522868	locus	1	3.047							tsol_wbps:O178	OAF_orf_fragment		95.53	95.92
+SRR522868	locus	1	3.608							tsol_wbps:O180	OAF_orf_fragment		96.29	96.63
+SRR522868	locus	1	2.617							tsol_wbps:O181	OAF_orf_fragment		94.8	95.24
+SRR522868	locus	1	2.298							tsol_wbps:O184	OAF_orf_fragment		93.87	94.37
+SRR522868	locus	1	0.8403							tsol_wbps:O185	OAF_orf_fragment	TSO45-type	12.34	11.68
+SRR522868	locus	1	2.902							tsol_wbps:O186	OAF_orf_fragment		95.32	95.72
+SRR522868	locus	1	12.43							tsol_wbps:O187	OAF_orf_fragment		99.2	99.25
+SRR522868	locus	1	20.76							tsol_wbps:O188	OAF_orf_fragment		99.72	99.74
+SRR522868	locus	1	2.502							tsol_wbps:O190	OAF_orf_fragment		94.5	94.95
+SRR522868	locus	1	0.9873							TsM_001105300	oncA_like		40.51	40.39
+SRR522868	locus	1	11.84							TsM_000905300	oncA_like		99.14	99.21
+SRR522868	locus	1	1.045							TsM_000552000	oncA_like		55.84	56.06
+SRR522868	locus	1	1.22							TsM_000551300	oncA_like		81.25	81.97
+SRR522868	locus	1	1.133							TsM_000495600	oncA_like		72.92	73.5
+SRR522868	locus	1	0.8765							TsM_000574100	oncA_like		16.96	16.4
+SRR522868	locus	1	1.96							TsM_000855200	oncA_like		91.83	92.36
+SRR522868	locus	1	0.7337							TsM_001204400	oncA_like		5.107	4.342
+SRR522868	locus	1	1.09							TsM_000058400	oncA_like		65.99	66.42
+SRR522868	locus	1	1.835							TsM_000408700	oncA_like		90.98	91.52
+SRR522868	locus	1	4.202							TsM_000551900	oncA_like		96.83	97.12
+SRR522868	locus	1	11.34							TsM_000958000	oncA_like		99.08	99.15
+SRR522868	locus	1	6.424							TsM_000580600	oncA_like		98.03	98.17
+SRR522868	locus	1	1.084							TsM_000385700	oncA_like		64.75	65.16
+SRR522868	locus	1	1.606							TsM_000881300	oncA_like		89.33	89.92
+SRR522868	locus	1	1.186							TsM_001183600	oncA_like		78.76	79.44
+SRR522868	locus	1	0.9135							TsM_000381700	oncA_like		23.3	22.85
+SRR522868	locus	1	0.4677							TsM_000348000	oncA_like		0.7608	0.5055
+SRR644531	OAF (all loci)	71	0.3832	0.1972	0.1831	0.6197	0.02171	0.0001295	28.33					
+SRR644531	OAF_modelled	52	0.4142	0.2115	0.1923	0.6154	0.1017	0.002947	30.05					
+SRR644531	OAF_orf_fragment	19	0.2406	0.1579	0.1579	0.6316	0.1447	0.01281	19.18					
+SRR644531	oncA_like	18	0.4431	0.2222	0.1667	0.6667	0.4546	0.1299	31.56					
+SRR644531	all_WBPS_genes	12356	0.8862	0.3262	0.2173	0.342								
+SRR644531	all_WBPS_genes_map>=0.8	12068	0.889	0.3261	0.2168	0.3406								
+SRR644531	locus	1	6.319							tsol_wbps:L004	OAF_modelled		97.9	98.08
+SRR644531	locus	1	0.06809							tsol_wbps:L007	OAF_modelled		6.823	6.704
+SRR644531	locus	1	1.304							tsol_wbps:L011	OAF_modelled	TSO45-type	62.25	62.21
+SRR644531	locus	1	0							tsol_wbps:L012	OAF_modelled	Tso31	0	0
+SRR644531	locus	1	0.1245							tsol_wbps:L013	OAF_modelled	Tso31-like	10.91	10.8
+SRR644531	locus	1	0.3525							tsol_wbps:L014	OAF_modelled	TSO45-type	26.37	26.21
+SRR644531	locus	1	0.498							tsol_wbps:L019	OAF_modelled		34.1	33.95
+SRR644531	locus	1	0							tsol_wbps:L021	OAF_modelled		0	0
+SRR644531	locus	1	1.153							tsol_wbps:L022	OAF_modelled		58.1	58.07
+SRR644531	locus	1	1.475							tsol_wbps:L023	OAF_modelled		66.77	66.79
+SRR644531	locus	1	0.4686							tsol_wbps:L029	OAF_modelled		32.75	32.62
+SRR644531	locus	1	3.111							tsol_wbps:L030	OAF_modelled		91.43	91.63
+SRR644531	locus	1	3.946							tsol_wbps:L033	OAF_modelled		95.42	95.65
+SRR644531	locus	1	0.6866							tsol_wbps:L034	OAF_modelled		42.21	42.08
+SRR644531	locus	1	0.8176							tsol_wbps:L038	OAF_modelled		47.41	47.29
+SRR644531	locus	1	0.2146							tsol_wbps:L039	OAF_modelled		17.31	17.19
+SRR644531	locus	1	0.2262							tsol_wbps:L046	OAF_modelled		18.19	18.08
+SRR644531	locus	1	0.4205							tsol_wbps:L047	OAF_modelled	TSO45-type	30.41	30.26
+SRR644531	locus	1	0.1216							tsol_wbps:L048	OAF_modelled		10.69	10.57
+SRR644531	locus	1	3.134							tsol_wbps:L050	OAF_modelled	TSOL18	91.57	91.78
+SRR644531	locus	1	0.5837							tsol_wbps:L056	OAF_modelled		37.93	37.81
+SRR644531	locus	1	0.01078							tsol_wbps:L060	OAF_modelled		3.998	3.911
+SRR644531	locus	1	0.3832							tsol_wbps:L062	OAF_modelled		28.33	28.17
+SRR644531	locus	1	1.32							tsol_wbps:L064	OAF_modelled		62.66	62.63
+SRR644531	locus	1	0.3082							tsol_wbps:L066	OAF_modelled		23.75	23.57
+SRR644531	locus	1	0.1473							tsol_wbps:L069	OAF_modelled		12.67	12.55
+SRR644531	locus	1	0.182							tsol_wbps:L072	OAF_modelled		15.18	15.06
+SRR644531	locus	1	0.05633							tsol_wbps:L076	OAF_modelled		6.046	5.941
+SRR644531	locus	1	1.208							tsol_wbps:L077	OAF_modelled		59.78	59.73
+SRR644531	locus	1	2.938							tsol_wbps:L079	OAF_modelled	TSOL16	90.13	90.31
+SRR644531	locus	1	0.8731							tsol_wbps:L080	OAF_modelled		49.56	49.46
+SRR644531	locus	1	0							tsol_wbps:L083	OAF_modelled		0	0
+SRR644531	locus	1	0.08105							tsol_wbps:L084	OAF_modelled		7.753	7.632
+SRR644531	locus	1	0.4025							tsol_wbps:L085	OAF_modelled		29.39	29.23
+SRR644531	locus	1	0							tsol_wbps:L086	OAF_modelled		0	0
+SRR644531	locus	1	0							tsol_wbps:L093	OAF_modelled		0	0
+SRR644531	locus	1	2.454							tsol_wbps:L098	OAF_modelled		85.04	85.19
+SRR644531	locus	1	0.3211							tsol_wbps:L100	OAF_modelled		24.57	24.4
+SRR644531	locus	1	1.595							tsol_wbps:L105	OAF_modelled		69.6	69.59
+SRR644531	locus	1	2.473							tsol_wbps:L106	OAF_modelled		85.29	85.44
+SRR644531	locus	1	0.09596							tsol_wbps:L108	OAF_modelled		8.773	8.634
+SRR644531	locus	1	4.012							tsol_wbps:L111	OAF_modelled	Tso31-like	95.6	95.82
+SRR644531	locus	1	0.3332							tsol_wbps:L112	OAF_modelled		25.23	25.07
+SRR644531	locus	1	0.0919							tsol_wbps:L114	OAF_modelled		8.441	8.303
+SRR644531	locus	1	2.533							tsol_wbps:L119	OAF_modelled	TSO45-type	86.01	86.17
+SRR644531	locus	1	0							tsol_wbps:L122	OAF_modelled		0	0
+SRR644531	locus	1	0.4693							tsol_wbps:L124	OAF_modelled		32.8	32.66
+SRR644531	locus	1	0							tsol_wbps:L126	OAF_modelled		0	0
+SRR644531	locus	1	0.4843							tsol_wbps:L130	OAF_modelled		33.41	33.27
+SRR644531	locus	1	0.4078							tsol_wbps:L134	OAF_modelled		29.69	29.54
+SRR644531	locus	1	2.192							tsol_wbps:L141	OAF_modelled		81.22	81.29
+SRR644531	locus	1	0.4844							tsol_wbps:L147	OAF_modelled		33.42	33.28
+SRR644531	locus	1	0.2406							tsol_wbps:O156	OAF_orf_fragment		19.18	19.05
+SRR644531	locus	1	0.07011							tsol_wbps:O158	OAF_orf_fragment		7.001	6.886
+SRR644531	locus	1	0.3016							tsol_wbps:O159	OAF_orf_fragment		23.4	23.22
+SRR644531	locus	1	0.215							tsol_wbps:O162	OAF_orf_fragment		17.32	17.19
+SRR644531	locus	1	0							tsol_wbps:O164	OAF_orf_fragment		0	0
+SRR644531	locus	1	0							tsol_wbps:O170	OAF_orf_fragment		0	0
+SRR644531	locus	1	0.7963							tsol_wbps:O172	OAF_orf_fragment		46.54	46.42
+SRR644531	locus	1	0.1209							tsol_wbps:O173	OAF_orf_fragment		10.63	10.52
+SRR644531	locus	1	0.2345							tsol_wbps:O175	OAF_orf_fragment		18.75	18.64
+SRR644531	locus	1	3.608							tsol_wbps:O176	OAF_orf_fragment		94.19	94.41
+SRR644531	locus	1	0							tsol_wbps:O178	OAF_orf_fragment		0	0
+SRR644531	locus	1	1.404							tsol_wbps:O180	OAF_orf_fragment		65	64.98
+SRR644531	locus	1	0.2381							tsol_wbps:O181	OAF_orf_fragment		19.07	18.95
+SRR644531	locus	1	0.8309							tsol_wbps:O184	OAF_orf_fragment		48	47.87
+SRR644531	locus	1	0.7399							tsol_wbps:O185	OAF_orf_fragment	TSO45-type	44.36	44.2
+SRR644531	locus	1	0.2431							tsol_wbps:O186	OAF_orf_fragment		19.36	19.22
+SRR644531	locus	1	3.853							tsol_wbps:O187	OAF_orf_fragment		95.03	95.26
+SRR644531	locus	1	17.57							tsol_wbps:O188	OAF_orf_fragment		99.32	99.39
+SRR644531	locus	1	0.007539							tsol_wbps:O190	OAF_orf_fragment		3.885	3.803
+SRR644531	locus	1	0.1487							TsM_001105300	oncA_like		12.79	12.66
+SRR644531	locus	1	2.596							TsM_000905300	oncA_like		86.84	86.99
+SRR644531	locus	1	0.4058							TsM_000552000	oncA_like		29.61	29.46
+SRR644531	locus	1	0.3498							TsM_000551300	oncA_like		26.22	26.07
+SRR644531	locus	1	0.431							TsM_000495600	oncA_like		30.97	30.82
+SRR644531	locus	1	0.7307							TsM_000574100	oncA_like		44.04	43.87
+SRR644531	locus	1	0.2748							TsM_000855200	oncA_like		21.5	21.35
+SRR644531	locus	1	0.1104							TsM_001204400	oncA_like		9.858	9.728
+SRR644531	locus	1	0.2425							TsM_000058400	oncA_like		19.33	19.19
+SRR644531	locus	1	0.9302							TsM_000408700	oncA_like		51.49	51.39
+SRR644531	locus	1	0.4636							TsM_000551900	oncA_like		32.54	32.4
+SRR644531	locus	1	3.611							TsM_000958000	oncA_like		94.21	94.43
+SRR644531	locus	1	7.841							TsM_000580600	oncA_like		98.39	98.52
+SRR644531	locus	1	0.4552							TsM_000385700	oncA_like		32.15	32
+SRR644531	locus	1	1.995							TsM_000881300	oncA_like		78.14	78.2
+SRR644531	locus	1	0							TsM_001183600	oncA_like		0	0
+SRR644531	locus	1	0.1226							TsM_000381700	oncA_like		10.76	10.64
+SRR644531	locus	1	0.4888							TsM_000348000	oncA_like		33.65	33.5

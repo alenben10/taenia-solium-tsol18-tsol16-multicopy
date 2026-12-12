@@ -1,0 +1,12 @@
+# Rule: max N50 of annotated sequences (##sequence-region), tie-break n protein-coding genes. WBPS19.
+species	bioproject	chosen	n_annot_seqs	annot_span_bp	annot_seq_n50_bp	n_genes	n_protein_coding_genes	n_mRNA
+taenia_asiatica	PRJEB532	no	24137	135977618	52337	10331	10331	10331
+taenia_asiatica	PRJNA299871	yes	6900	168679183	342420	13322	13322	13322
+echinococcus_granulosus	PRJEB121	no	1288	114538160	5228736	10245	10236	10264
+echinococcus_granulosus	PRJNA182977	no	957	110837706	712683	11319	11319	11319
+echinococcus_granulosus	PRJNA754835	yes	31	172983221	18675433	9985	9985	9985
+schmidtea_mediterranea	PRJNA12585	no	43294	901626601	40862	29850	29850	29850
+schmidtea_mediterranea	S2F19H1_PRJNA885486	yes	656	839952239	270168396	21392	17294	33445
+schmidtea_mediterranea	S2F19H2_PRJNA885486	no	432	819865861	268961546	21310	17218	33121
+macrostomum_lignano	PRJNA284736	no	49174	1040124789	36723	60534	60534	60534
+macrostomum_lignano	PRJNA371498	yes	5269	764410778	246204	49022	49013	49013

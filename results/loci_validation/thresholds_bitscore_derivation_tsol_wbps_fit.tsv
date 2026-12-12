@@ -1,0 +1,58 @@
+section	metric	value
+bits_vs_raw	lambda_bits_per_raw	0.394772
+bits_vs_raw	log2K	-4.4662
+bits_vs_raw	max_abs_resid_bits(integer-rounded output)	0.503
+naive_long_orfs[main]	n_hsps(orf>=1000 codons)	210420.0
+naive_long_orfs[main]	median log2(E)+bits-log2(m)	27.52
+naive_long_orfs[main]	log2(N db residues)	28.003
+naive_long_orfs[self]	n_hsps(orf>=1000 codons)	628.0
+naive_long_orfs[self]	median log2(E)+bits-log2(m)	17.281
+naive_long_orfs[self]	log2(N db residues)	17.858
+ALP_fit[main]	a (length corr. slope, residues/raw)	1.6021
+ALP_fit[main]	b (residues)	-21.5553
+ALP_fit[main]	alpha (var slope)	30.7651
+ALP_fit[main]	beta (var)	-669.2908
+ALP_fit[main]	n_hsps_fitted	1000000.0
+residual_log2E[main] E in [1e-300,1e-30)	n	130769.0
+residual_log2E[main] E in [1e-300,1e-30)	mean	-0.031
+residual_log2E[main] E in [1e-300,1e-30)	sd	0.333
+residual_log2E[main] E in [1e-300,1e-30)	q01	-0.534
+residual_log2E[main] E in [1e-300,1e-30)	q99	0.464
+residual_log2E[main] E in [1e-30,1e-14)	n	520616.0
+residual_log2E[main] E in [1e-30,1e-14)	mean	-0.002
+residual_log2E[main] E in [1e-30,1e-14)	sd	0.336
+residual_log2E[main] E in [1e-30,1e-14)	q01	-0.447
+residual_log2E[main] E in [1e-30,1e-14)	q99	0.485
+residual_log2E[main] E in [1e-14,1e-06)	n	1704764.0
+residual_log2E[main] E in [1e-14,1e-06)	mean	0.026
+residual_log2E[main] E in [1e-14,1e-06)	sd	0.345
+residual_log2E[main] E in [1e-14,1e-06)	q01	-0.427
+residual_log2E[main] E in [1e-14,1e-06)	q99	0.502
+residual_log2E[main] E in [1e-06,0.001)	n	2130829.0
+residual_log2E[main] E in [1e-06,0.001)	mean	-0.01
+residual_log2E[main] E in [1e-06,0.001)	sd	0.342
+residual_log2E[main] E in [1e-06,0.001)	q01	-0.417
+residual_log2E[main] E in [1e-06,0.001)	q99	0.51
+residual_log2E[self] E in [1e-300,1e-30)	n	2571.0
+residual_log2E[self] E in [1e-300,1e-30)	mean	-0.019
+residual_log2E[self] E in [1e-300,1e-30)	sd	0.354
+residual_log2E[self] E in [1e-300,1e-30)	q01	-0.541
+residual_log2E[self] E in [1e-300,1e-30)	q99	0.481
+residual_log2E[self] E in [1e-30,1e-14)	n	4943.0
+residual_log2E[self] E in [1e-30,1e-14)	mean	0.01
+residual_log2E[self] E in [1e-30,1e-14)	sd	0.346
+residual_log2E[self] E in [1e-30,1e-14)	q01	-0.441
+residual_log2E[self] E in [1e-30,1e-14)	q99	0.498
+residual_log2E[self] E in [1e-14,1e-06)	n	8621.0
+residual_log2E[self] E in [1e-14,1e-06)	mean	0.018
+residual_log2E[self] E in [1e-14,1e-06)	sd	0.348
+residual_log2E[self] E in [1e-14,1e-06)	q01	-0.422
+residual_log2E[self] E in [1e-14,1e-06)	q99	0.511
+residual_log2E[self] E in [1e-06,0.001)	n	11274.0
+residual_log2E[self] E in [1e-06,0.001)	mean	0.061
+residual_log2E[self] E in [1e-06,0.001)	sd	0.35
+residual_log2E[self] E in [1e-06,0.001)	q01	-0.416
+residual_log2E[self] E in [1e-06,0.001)	q99	0.52
+self_N_estimated_with_main_fit	log2_N_estimated	17.823
+self_N_estimated_with_main_fit	log2_N_true	17.858
+self_N_estimated_with_main_fit	log2(N_main/N_self) = bits offset	10.144

@@ -1,0 +1,7 @@
+metric	value	source
+non-egg RNA-seq libraries (10 M pairs)	31	salmon_gene_tpm.tsv / libraries.tsv
+TsM_000390400 salmon TPM, maximum over these libraries	0.59	results/expression/salmon_gene_tpm.tsv
+TsM_000390400 salmon TPM, median over these libraries	0.0	results/expression/salmon_gene_tpm.tsv
+TsM_000390400 exon fragments, maximum per library (pass 1)	2	exon_coverage.tsv
+TsM_000390400 unique spliced fragments, all introns, summed over these libraries (pass 1)	2	intron_support_by_library.tsv
+ESTs at TSOL18 locus (SE041) from SAMN00168559 Taenia solium cysticerca cDNA library	19	est_support_by_library.tsv

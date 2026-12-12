@@ -1,0 +1,21 @@
+metric	value	description
+library	SRR28957005	library re-aligned
+read_pairs_input	300000	first N read pairs (hisat2 -u N), pass-1 options otherwise identical
+bam_records_p1	369900	alignment records, hisat2 -p 1
+bam_records_p2	369891	alignment records, hisat2 -p 2
+records_only_in_p1	319	records not identical in the other run
+records_only_in_p2	310	records not identical in the other run
+records_differing_pct	0.085	(only_in_p1 + only_in_p2) / (records_p1 + records_p2) x 100
+read_names_with_any_differing_record	166	read pairs affected
+records_differing_pct_full_sam_line	0.155	same, comparing the complete SAM line incl. all optional tags (alignment scores, mismatch strings)
+junctions_p1	13524	junctions with >= 1 fragment (shared convention), -p 1
+junctions_p2	13526	junctions with >= 1 fragment (shared convention), -p 2
+junctions_union	13528	junctions in either run
+junctions_count_differs	13	fragment count differs
+junctions_unique_count_differs	17	unique-fragment count differs
+sum_abs_diff_fragments	16	summed over junctions
+sum_abs_diff_unique	24	summed over junctions
+junctions_cross_ge2_fragments	2	>= 2 fragments in one run and < 2 in the other
+junctions_cross_ge2_unique	7	>= 2 unique fragments in one run and < 2 in the other (the support threshold of this module)
+junctions_ge2_vs_0_fragments	0	>= 2 fragments in one run and absent from the other (appear / disappear)
+max_abs_diff_one_junction	3	largest single difference

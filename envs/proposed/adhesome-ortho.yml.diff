@@ -1,0 +1,12 @@
+# PROPOSAL, not applied to any live environment (channel `defaults` -> `nodefaults`; packages from defaults must be re-solved from conda-forge)
+--- a/envs/adhesome-ortho.yml
++++ b/envs/proposed/adhesome-ortho.yml
+@@ -2,7 +2,7 @@
+ channels:
+   - conda-forge
+   - bioconda
+-  - defaults
++  - nodefaults   # proposed (review minor 12): no Anaconda `defaults` channel
+ dependencies:
+   - _openmp_mutex=4.5=20_gnu
+   - cafe=5.1.0=h5ca1c30_1

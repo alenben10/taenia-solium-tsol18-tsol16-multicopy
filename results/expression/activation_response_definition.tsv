@@ -1,0 +1,13 @@
+item	value
+flag	activation_responsive = yes if padj_union < 0.05 in >= 1 of the 6 successive-phase contrasts
+contrast_set	PRE_TAneg_vs_NC;PRE_TApos_vs_NC;EV_TAneg_vs_PRE_TAneg;EV_TApos_vs_PRE_TApos;POST_TAneg_vs_EV_TAneg;POST_TApos_vs_EV_TApos
+rationale_contrast_set	the six contrasts are the successive steps of the culture series (non-cultured -> 6 h -> 24-48 h -> 120 h) within each taurocholate arm; they describe activation over time without double-counting (POST vs NC and POST vs PRE are sums of steps), and they come from one model (~group, 7 levels) so that every test has the same dispersion estimates. Phase main effects of ~ta+phase are excluded because they assume no TA x phase interaction
+test	DESeq2 Wald test of H0 |log2FC| <= 1 (lfcThreshold = 1, altHypothesis = greaterAbs); column pvalue_lfc1 of de_results.tsv
+multiplicity	one Benjamini-Hochberg correction over all gene x contrast tests of the set (union-BH; genes passing the 04 count filter, non-NA p); FDR 0.05 over the set
+direction	up / down / mixed from the sign of the ashr-shrunken log2FC in the contrasts with padj_union < 0.05
+taurocholate_flag	taurocholate_responsive: same test and union-BH over TApos_vs_TAneg_at_PRE;TApos_vs_TAneg_at_EV;TApos_vs_TAneg_at_POST (TA+ vs TA- at each time); reported separately, not part of activation_responsive
+companion	lrt_7groups_padj: DESeq2 LRT ~group vs ~1 on the 21 activation libraries (any difference among the 7 groups); not used for the flag
+old_rule_5	old_rule_5contrasts: padj < 0.05 and |shrunken LFC| >= 1 in any of PRE_TAneg_vs_NC;PRE_TApos_vs_NC;EV_vs_PRE_adjTA;POST_vs_EV_adjTA;POST_vs_PRE_adjTA (workflow/08_adhesome/60_expression_join.py; no multiplicity control across contrasts)
+old_rule_15	old_rule_15contrasts: the same rule over all 15 activation contrasts of de_results.tsv
+replication_unit	each library pools RNA of 4 cysts; n = 3 pools per group; source animals of the pools are not recorded in GEO; inference is to these culture pools
+column_for_integration	integration (module 08/11) should read results/expression/activation_response.tsv columns activation_responsive (+ activation_direction) and taurocholate_responsive, keyed on gene_id, instead of recomputing from de_results.tsv

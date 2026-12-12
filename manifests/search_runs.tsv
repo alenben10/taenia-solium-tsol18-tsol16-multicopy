@@ -1,0 +1,9 @@
+run	kind	genome	library	n_targets	n_orfs	threads	nice	pass1_K	saturated_orfs	pass2_seconds	total_seconds	n_alignments	orfs_with_hit	status	notes
+pilot_self	pilot	WBPS 5.1 Mb slice (15 contigs)	self_set	318	101689	12	10	4000	0	0	118	1867	648	done	scratch; prefilter fixed cost dominates
+pilot_c70	pilot	WBPS 5.1 Mb slice (15 contigs)	library_c70	627922	101689	12	10	4000	121	223	1820	570720	1203	done	projection WBPS ~12.4 h > 8 h rule
+pilot_c50	pilot	WBPS 5.1 Mb slice (15 contigs)	library_c50	444769	101689	12	10	4000	119	205	1847	365383	1206	done	heavier machine load; same loci as c70 (180/183)
+tsol_wbps_c50	production	WBPS19 PRJNA170813	library_c50	444769	2488792	12	10	4000	1516	1109	34483	4487312	24126	done	data/search/tsol_wbps_c50
+tsol_wbps_self	production	WBPS19 PRJNA170813	self_set	318	2488792	12	10	4000	0	0	2857	27461	13446	done	data/search/tsol_wbps_self
+tsol_mex_c50	production	GCA_001870725.1 fcs_clean	library_c50	444769	2643628	12	10	4000				running	started 2026-12-12 02:15
+tsol_hua_c50	production	GCA_002082475.1 fcs_clean	library_c50	444769	2320762	12	10	4000				queued	
+tsol_pun_c50	production	GCA_002221735.1 fcs_clean	library_c50	444769	2362006	12	10	4000				queued	

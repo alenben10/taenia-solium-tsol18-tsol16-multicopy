@@ -1,0 +1,8 @@
+question	n_units	n_confident	n_OAF_like	n_generic_like	n_undecided	verdict	basis
+M_corti_candidates_primary	6	5	0	0	5	undecided by structure	member: >=3 confident, >=2/3 of confident OAF-like, none generic-like; not member: mirror; else undecided. t_hi=0.0780, t_lo=-0.0731, can_discriminate=True, adequacy=adequate
+oncA_like_secondary	50	43	0	38	5	not closer	fractions of confident: OAF-like 0/43 Wilson95 (0.0, 0.082), generic-like 38/43 (0.755, 0.949), undecided 5/43 (0.051, 0.245); AUC(oncA-like vs held-out generic)=0.7561; rule: >1/2 OAF-like and <10 % generic-like -> closer; >1/2 generic-like -> not closer; else intermediate
+context_TsM_000955400	1	1	1	0	0	context: counts only	no group statement (rule)
+context_candidate_gene_units	3	3	0	3	0	context: counts only	no group statement (rule)
+context_hmic_interval	12	0	0	0	0	context: counts only	no group statement (rule)
+context_mixed_architecture	20	17	16	0	1	context: counts only	no group statement (rule)
+context_nontaeniid_rows	14	14	0	10	4	context: counts only	no group statement (rule)

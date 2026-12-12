@@ -1,0 +1,788 @@
+locus_id	protein_aa	n_pfam	pfam_architecture	pfam_accessions	adhesion_families_with_domain	domain_family	family	family_domain_status	clean	annotation_status	region	high_confidence_v0	high_confidence_v1
+L000115	67	0					lectin_ctype	not_confirmed	True	novel	pilot	False	False
+L000137	637	4	RVT_1;RT_RNaseH;Integrase_H2C2;rve	PF00078;PF17917;PF17921;PF00665			lectin_ctype	not_confirmed	True	novel	pilot	False	False
+L000221	65	0					ph_domain	not_confirmed	True	novel	pilot	False	False
+L000361	211	0					cam_named	no_pfam_signature	True	novel	rest	False	False
+L000370	132	1	rve	PF00665			igsf	not_confirmed	True	novel	rest	False	False
+L000417	105	0					igsf	not_confirmed	True	novel	rest	False	False
+L000421	60	1	AdenylateSensor	PF16579			tsp1	not_confirmed	True	novel	rest	False	False
+L000483	102	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L000491	105	0					fn3	not_confirmed	True	novel	rest	False	False
+L000495	101	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L000500	302	0					collagen	not_confirmed	True	novel	rest	False	False
+L000541	66	0					vinculin_talin	not_confirmed	True	novel	rest	False	False
+L000584	87	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L000589	170	0					cub	not_confirmed	True	novel	rest	False	False
+L000664	206	0					fn3	not_confirmed	True	novel	rest	True	False
+L000669	144	0					igsf	not_confirmed	True	novel	rest	False	False
+L000679	177	0					cadherin	not_confirmed	True	novel	rest	False	False
+L000680	230	0					fn3	not_confirmed	True	novel	rest	True	False
+L000705	88	0					fn3	not_confirmed	True	novel	rest	False	False
+L000748	186	0					cub	not_confirmed	True	novel	rest	False	False
+L000819	48	1	GATA	PF00320			ph_domain	not_confirmed	True	novel	rest	False	False
+L000825	148	0					igsf	not_confirmed	True	novel	rest	False	False
+L000829	271	0					igsf	not_confirmed	True	novel	rest	False	False
+L000851	119	1	HSP70	PF00012			igsf	not_confirmed	True	novel	rest	False	False
+L000873	75	1	DIE2_ALG10	PF04922			fn3	not_confirmed	True	novel	rest	False	False
+L000881	144	1	rve	PF00665			ldla	not_confirmed	True	novel	rest	False	False
+L000885	89	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L000921	105	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L000922	203	1	Ferritin	PF00210			cub	not_confirmed	True	novel	rest	False	False
+L000926	76	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L000947	58	1	DUF23467	PF49084			igsf	not_confirmed	True	novel	rest	True	False
+L000949	190	0					cub	not_confirmed	True	novel	rest	False	False
+L000960	67	1	Histone	PF00125			igsf	not_confirmed	True	novel	rest	False	False
+L000962	123	1	Bestrophin	PF01062			fn3	not_confirmed	True	novel	rest	False	False
+L000963	169	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	True	False
+L001010	92	1	Kunitz_BPTI	PF00014			igsf	not_confirmed	True	novel	rest	False	False
+L001020	101	1	CUB	PF00431	cub	cub	cub	confirmed	True	novel	rest	True	False
+L001021	84	1	CUB	PF00431	cub	cub	cub	confirmed	True	novel	rest	True	False
+L001030	65	0					egf	not_confirmed	True	novel	rest	False	False
+L001043	470	0					cub	not_confirmed	True	novel	rest	False	False
+L001044	98	0					cub	not_confirmed	True	novel	rest	False	False
+L001047	97	0					cub	not_confirmed	True	novel	rest	False	False
+L001050	72	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L001057	104	1	COG3_C	PF20671			tsp1	not_confirmed	True	novel	rest	False	False
+L001067	208	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L001069	159	2	RVT_1;RT_RNaseH	PF00078;PF17917			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L001086	91	0					fn3	not_confirmed	True	novel	rest	True	False
+L001089	76	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L001092	80	1	HSP70	PF00012			igsf	not_confirmed	True	novel	rest	False	False
+L001094	79	1	EGF	PF00008	egf	egf	egf	confirmed	True	novel	rest	False	False
+L001099	57	0					cub	not_confirmed	True	novel	rest	False	False
+L001101	115	1	MLIP	PF15274			laminin	not_confirmed	True	novel	rest	False	False
+L001102	106	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L001147	115	1	PLAT	PF01477			adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L001148	98	1	PLAT	PF01477			adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L001176	129	0					igsf	not_confirmed	True	novel	rest	False	False
+L001272	110	1	PHD	PF00628			cadherin	not_confirmed	True	novel	rest	False	False
+L001296	96	0					collagen	not_confirmed	True	novel	rest	False	False
+L001297	119	0					fn3	not_confirmed	True	novel	rest	False	False
+L001298	106	1	Integrase_H2C2	PF17921			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L001305	149	0					cub	not_confirmed	True	novel	rest	False	False
+L001334	98	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L001346	170	0					fn3	not_confirmed	True	novel	rest	False	False
+L001347	395	0					fn3	not_confirmed	True	novel	rest	False	False
+L001349	55	0					fn3	not_confirmed	True	novel	rest	False	False
+L001351	72	0					fn3	not_confirmed	True	novel	rest	False	False
+L001359	67	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L001361	79	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L001381	107	0					fn3	not_confirmed	True	novel	rest	False	False
+L001382	482	0					tsp1	not_confirmed	True	novel	rest	True	False
+L001460	65	0					igsf	not_confirmed	True	novel	rest	False	False
+L001476	327	3	Pkinase;UBA_BRSK;KA1_BRSK	PF00069;PF21115;PF21122			ldla	not_confirmed	True	novel	rest	False	False
+L001478	172	1	Cytochrom_B561	PF03188			tsp1	not_confirmed	True	novel	rest	False	False
+L001492	145	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L001501	134	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L001554	150	1	Ig_3	PF13927	igsf	igsf	igsf	confirmed	True	novel	rest	True	False
+L001565	344	0					igsf	not_confirmed	True	novel	rest	False	False
+L001582	53	1	Histone	PF00125			igsf	not_confirmed	True	novel	rest	False	False
+L001592	58	0					igsf	not_confirmed	True	novel	rest	False	False
+L001612	126	0					ldla	not_confirmed	True	novel	rest	False	False
+L001735	79	1	Peptidase_C2	PF00648			collagen	not_confirmed	True	novel	rest	False	False
+L001828	364	0					igsf	not_confirmed	True	novel	rest	False	False
+L001870	132	0					cub	not_confirmed	True	novel	rest	False	False
+L001871	233	0					cub	not_confirmed	True	novel	rest	False	False
+L001872	165	0					cub	not_confirmed	True	novel	rest	False	False
+L001873	118	1	CUB	PF00431	cub	cub	cub	confirmed	True	novel	rest	True	False
+L001957	51	1	Histone	PF00125			igsf	not_confirmed	True	novel	rest	False	False
+L001978	60	1	DHHC	PF01529			igsf	not_confirmed	True	novel	rest	False	False
+L001992	52	0					cadherin	not_confirmed	True	novel	rest	False	False
+L002047	54	0					igsf	not_confirmed	True	novel	rest	False	False
+L002086	474	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L002088	53	0					igsf	not_confirmed	True	novel	rest	False	False
+L002092	307	0					fn3	not_confirmed	True	novel	rest	True	False
+L002093	87	0					tsp1	not_confirmed	True	novel	rest	False	False
+L002102	56	0					laminin	not_confirmed	True	novel	rest	False	False
+L002120	99	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L002121	57	0					collagen	not_confirmed	True	novel	rest	False	False
+L002125	175	0					fn3	not_confirmed	True	novel	rest	False	False
+L002138	265	1	Branch	PF02485			claudin	not_confirmed	True	novel	rest	False	False
+L002139	59	1	Bestrophin	PF01062			prok_adhesin	not_confirmed	True	novel	rest	False	False
+L002141	121	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	True	False
+L002142	71	0					fn3	not_confirmed	True	novel	rest	False	False
+L002146	143	0					taeniid_onco_antigen	no_pfam_signature	True	novel	rest	True	False
+L002150	178	1	I-set	PF07679	igsf	igsf	igsf	confirmed	True	novel	rest	True	False
+L002152	52	0					claudin	not_confirmed	True	novel	rest	False	False
+L002154	59	1	Tnp_22_dsRBD	PF17490			igsf	not_confirmed	True	novel	rest	False	False
+L002155	57	1	Exo_endo_phos	PF03372			galectin	not_confirmed	True	novel	rest	False	False
+L002156	127	0					fn3	not_confirmed	True	novel	rest	False	False
+L002158	108	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L002159	116	0					fn3	not_confirmed	True	novel	rest	False	False
+L002166	55	0					selectin	no_pfam_signature	True	novel	rest	False	False
+L002184	60	0					igsf	not_confirmed	True	novel	rest	False	False
+L002201	66	0					vwa	not_confirmed	True	novel	rest	False	False
+L002312	171	0					igsf	not_confirmed	True	novel	rest	False	False
+L002397	61	0					fn3	not_confirmed	True	novel	rest	False	False
+L002411	176	0					fn3	not_confirmed	True	novel	rest	True	False
+L002426	271	2	GTP_EFTU;GTP_EFTU_D2	PF00009;PF03144			fn3	not_confirmed	True	novel	rest	False	False
+L002427	283	3	INI1_DNA-bd;SNF5;SNF5	PF21459;PF04855;PF04855			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L002428	811	0					lectin_other	no_pfam_signature	True	novel	rest	False	False
+L002494	204	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L002504	226	0					fn3	not_confirmed	True	novel	rest	False	False
+L002507	347	0					fn3	not_confirmed	True	novel	rest	True	False
+L002530	81	1	Homeodomain	PF00046			igsf	not_confirmed	True	novel	rest	False	False
+L002582	291	0					cub	not_confirmed	True	novel	rest	False	False
+L002612	258	0					lectin_other	no_pfam_signature	True	novel	rest	True	False
+L002639	278	0					igsf	not_confirmed	True	novel	rest	False	False
+L002695	238	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L002697	103	0					fn3	not_confirmed	True	novel	rest	False	False
+L002701	117	1	TMEM144	PF07857			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L002713	169	0					fn3	not_confirmed	True	novel	rest	False	False
+L002714	148	0					fn3	not_confirmed	True	novel	rest	False	False
+L002717	56	0					lectin_other	no_pfam_signature	True	novel	rest	False	False
+L002721	249	0					fn3	not_confirmed	True	novel	rest	False	False
+L002722	105	0					egf	not_confirmed	True	novel	rest	False	False
+L002727	72	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L002728	126	0					fn3	not_confirmed	True	novel	rest	True	False
+L002730	86	1	tRNA_bind	PF01588			egf	not_confirmed	True	novel	rest	False	False
+L002731	127	1	SLC12	PF03522			collagen	not_confirmed	True	novel	rest	False	False
+L002748	74	0					cub	not_confirmed	True	novel	rest	False	False
+L002751	52	1	Pkinase	PF00069			collagen	not_confirmed	True	novel	rest	False	False
+L002752	121	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	True	False
+L002756	77	0					fn3	not_confirmed	True	novel	rest	False	False
+L002844	104	0					fn3	not_confirmed	True	novel	rest	False	False
+L002871	73	0					fn3	not_confirmed	True	novel	rest	False	False
+L002875	119	0					fn3	not_confirmed	True	novel	rest	False	False
+L002878	112	0					taeniid_onco_antigen	no_pfam_signature	True	novel	pilot	False	False
+L002917	76	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L002946	79	1	zf-met	PF12874			igsf	not_confirmed	True	novel	rest	False	False
+L002947	301	0					adhesion_gpcr	not_confirmed	True	novel	rest	True	False
+L002953	159	0					fn3	not_confirmed	True	novel	rest	True	False
+L002965	232	0					fn3	not_confirmed	True	novel	rest	False	False
+L002966	428	0					collagen	not_confirmed	True	novel	rest	False	False
+L002968	57	0					igsf	not_confirmed	True	novel	rest	False	False
+L002969	58	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L003003	221	2	PAP_NTPase;PAP_central	PF20750;PF04928			igsf	not_confirmed	True	novel	rest	False	False
+L003101	129	0					dystrophin	not_confirmed	True	novel	rest	False	False
+L003122	202	1	HSP70	PF00012			igsf	not_confirmed	True	novel	rest	False	False
+L003220	230	0					igsf	not_confirmed	True	novel	rest	False	False
+L003253	50	0					cub	not_confirmed	True	novel	rest	False	False
+L003254	299	0					cub	not_confirmed	True	novel	rest	False	False
+L003263	115	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L003264	103	0					cub	not_confirmed	True	novel	rest	True	False
+L003273	198	1	Linker_histone	PF00538			cadherin	not_confirmed	True	novel	rest	False	False
+L003275	403	1	SNF2-rel_dom	PF00176			ldla	not_confirmed	True	novel	rest	True	False
+L003277	478	2	Lig_chan-Glu_bd;Lig_chan	PF10613;PF00060			claudin	not_confirmed	True	novel	rest	True	False
+L003278	509	3	Lig_chan-Glu_bd;Lig_chan;Lig_chan	PF10613;PF00060;PF00060			claudin	not_confirmed	True	novel	rest	True	False
+L003317	88	0					igsf	not_confirmed	True	novel	rest	False	False
+L003323	280	0					igsf	not_confirmed	True	novel	rest	False	False
+L003326	119	0					igsf	not_confirmed	True	novel	rest	False	False
+L003328	160	0					igsf	not_confirmed	True	novel	rest	False	False
+L003331	168	0					igsf	not_confirmed	True	novel	rest	False	False
+L003371	153	0					fn3	not_confirmed	True	novel	rest	False	False
+L003372	179	0					fn3	not_confirmed	True	novel	rest	True	False
+L003380	92	0					fn3	not_confirmed	True	novel	rest	False	False
+L003382	79	1	DNA_pol_A_exo1	PF01612			igsf	not_confirmed	True	novel	rest	False	False
+L003384	228	1	Integrase_H2C2	PF17921			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L003387	214	2	fn3;fn3	PF00041;PF00041	fn3	fn3	igsf	not_confirmed	True	novel	rest	True	False
+L003476	186	0					fn3	not_confirmed	True	novel	rest	False	False
+L003484	203	1	RVT_1	PF00078			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L003492	89	0					fn3	not_confirmed	True	novel	rest	False	False
+L003493	543	1	rve	PF00665			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L003497	89	0					fn3	not_confirmed	True	novel	rest	False	False
+L003506	88	2	TCR;TCR	PF03638;PF03638			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L003514	80	0					cadherin	not_confirmed	True	novel	rest	False	False
+L003516	54	0					laminin	not_confirmed	True	novel	rest	False	False
+L003557	72	0					cub	not_confirmed	True	novel	rest	False	False
+L003558	109	0					cub	not_confirmed	True	novel	rest	False	False
+L003580	73	0					fn3	not_confirmed	True	novel	rest	False	False
+L003635	78	0					egf	not_confirmed	True	novel	rest	False	False
+L003637	87	1	HSP70	PF00012			igsf	not_confirmed	True	novel	rest	True	False
+L003639	89	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L003642	81	2	zf-C2H2;zf-C2H2	PF00096;PF00096			collagen	not_confirmed	True	novel	rest	False	False
+L003643	165	2	Kunitz_BPTI;Kunitz_BPTI	PF00014;PF00014			tsp1	not_confirmed	True	novel	rest	False	False
+L003682	70	0					collagen	not_confirmed	True	novel	rest	False	False
+L003705	141	0					igsf	not_confirmed	True	novel	rest	True	False
+L003709	1298	3	Cadherin;Cadherin;Cadherin	PF00028;PF00028;PF00028	cadherin	cadherin	cadherin	confirmed	True	novel	rest	True	False
+L003720	60	0					igsf	not_confirmed	True	novel	rest	False	False
+L003740	85	0					fn3	not_confirmed	True	novel	rest	False	False
+L003741	78	1	SERF-like_N	PF04419			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L003743	265	1	SMC_N	PF02463			egf	not_confirmed	True	novel	rest	False	False
+L003791	204	0					fn3	not_confirmed	True	novel	rest	False	False
+L003863	107	0					collagen	not_confirmed	True	novel	rest	False	False
+L003926	51	0					ldla	not_confirmed	True	novel	rest	False	False
+L003949	88	1	Helicase_C	PF00271			collagen	not_confirmed	True	novel	rest	False	False
+L003984	94	0					lectin_other	no_pfam_signature	True	novel	rest	False	False
+L004001	57	0					lectin_other	no_pfam_signature	True	novel	rest	False	False
+L004005	74	0					fn3	not_confirmed	True	novel	rest	False	False
+L004017	88	1	HSP70	PF00012			igsf	not_confirmed	True	novel	rest	True	False
+L004052	120	0					igsf	not_confirmed	True	novel	rest	False	False
+L004065	133	0					cub	not_confirmed	True	novel	rest	False	False
+L004098	112	0					igsf	not_confirmed	True	novel	rest	False	False
+L004117	92	0					fn3	not_confirmed	True	novel	rest	False	False
+L004120	684	1	LRR_8	PF13855			igsf	not_confirmed	True	novel	rest	True	False
+L004125	113	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L004143	107	1	RT_RNaseH	PF17917			cub	not_confirmed	True	novel	rest	False	False
+L004158	80	1	Kunitz_BPTI	PF00014			tsp1	not_confirmed	True	novel	rest	True	False
+L004184	177	0					igsf	not_confirmed	True	novel	rest	False	False
+L004185	156	0					tsp1	not_confirmed	True	novel	rest	False	False
+L004195	492	0					cadherin	not_confirmed	True	novel	rest	False	False
+L004196	122	1	SH3_2	PF07653			cub	not_confirmed	True	novel	rest	False	False
+L004209	175	0					tsp1	not_confirmed	True	novel	rest	False	False
+L004275	63	0					fn3	not_confirmed	True	novel	rest	False	False
+L004333	739	2	PFK;PFK	PF00365;PF00365			integrin	not_confirmed	True	novel	rest	False	False
+L004392	203	1	Not3	PF04065			igsf	not_confirmed	True	novel	rest	False	False
+L004413	139	1	PA28_C	PF02252			ldla	not_confirmed	True	novel	rest	False	False
+L004459	189	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L004475	89	0					fn3	not_confirmed	True	novel	rest	False	False
+L004581	284	0					igsf	not_confirmed	True	novel	rest	False	False
+L004624	111	0					collagen	not_confirmed	True	novel	rest	False	False
+L004627	108	0					fn3	not_confirmed	True	novel	rest	False	False
+L004629	86	0					cub	not_confirmed	True	novel	rest	False	False
+L004631	66	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	False	False
+L004632	54	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L004635	169	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L004640	73	1	DUF23467	PF49084			igsf	not_confirmed	True	novel	rest	True	False
+L004641	68	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L004644	126	0					fn3	not_confirmed	True	novel	rest	True	False
+L004653	207	0					fn3	not_confirmed	True	novel	rest	False	False
+L004658	89	0					lectin_other	no_pfam_signature	True	novel	rest	False	False
+L004692	152	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	True	False
+L004693	234	0					collagen	not_confirmed	True	novel	rest	False	False
+L004695	52	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L004698	244	0					fn3	not_confirmed	True	novel	rest	True	False
+L004700	54	1	Pkinase	PF00069			igsf	not_confirmed	True	novel	rest	False	False
+L004701	54	1	Pkinase	PF00069			igsf	not_confirmed	True	novel	rest	False	False
+L004706	349	0					cub	not_confirmed	True	novel	rest	True	False
+L004707	105	0					collagen	not_confirmed	True	novel	rest	False	False
+L004708	123	0					collagen	not_confirmed	True	novel	rest	False	False
+L004710	76	1	zf-C2H2	PF00096			collagen	not_confirmed	True	novel	rest	False	False
+L004734	73	0					dystrophin	not_confirmed	True	novel	rest	False	False
+L004737	235	0					lectin_ctype	not_confirmed	True	novel	rest	True	False
+L004783	169	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L004857	52	1	ARF7EP_C	PF14949			collagen	not_confirmed	True	novel	rest	False	False
+L004864	66	1	Kunitz_BPTI	PF00014			tsp1	not_confirmed	True	novel	rest	False	False
+L004872	136	0					fn3	not_confirmed	True	novel	rest	True	False
+L004879	103	1	HSP70	PF00012			igsf	not_confirmed	True	novel	rest	False	False
+L004880	388	1	Ig_3	PF13927	igsf	igsf	igsf	confirmed	True	novel	rest	True	False
+L004882	118	0					fn3	not_confirmed	True	novel	rest	False	False
+L004883	52	1	Pkinase	PF00069			collagen	not_confirmed	True	novel	rest	False	False
+L004888	88	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L004925	169	1	rve	PF00665			lectin_ctype	not_confirmed	True	novel	pilot	False	False
+L004929	197	1	RT_RNaseH_2	PF17919			adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L004969	684	1	LRR_8	PF13855			igsf	not_confirmed	True	novel	rest	True	False
+L004982	88	0					fn3	not_confirmed	True	novel	rest	True	False
+L004991	68	0					fn3	not_confirmed	True	novel	rest	False	False
+L005021	81	1	Ribosom_S12_S23	PF00164			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L005111	83	1	Histone	PF00125			igsf	not_confirmed	True	novel	rest	True	False
+L005120	81	1	HSP70	PF00012			igsf	not_confirmed	True	novel	rest	True	False
+L005124	60	0					fn3	not_confirmed	True	novel	rest	False	False
+L005125	172	0					cub	not_confirmed	True	novel	rest	False	False
+L005129	64	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L005131	170	0					adhesion_gpcr	not_confirmed	True	novel	rest	True	False
+L005133	123	0					cub	not_confirmed	True	novel	rest	False	False
+L005279	90	0					igsf	not_confirmed	True	novel	rest	False	False
+L005312	96	0					fn3	not_confirmed	True	novel	rest	False	False
+L005324	156	0					fn3	not_confirmed	True	novel	rest	False	False
+L005331	299	0					cub	not_confirmed	True	novel	rest	True	False
+L005333	123	0					cub	not_confirmed	True	novel	rest	False	False
+L005339	115	2	TPR_2;TPR_8	PF07719;PF13181			cub	not_confirmed	True	novel	rest	False	False
+L005362	54	0					laminin	not_confirmed	True	novel	rest	False	False
+L005365	115	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	novel	rest	True	False
+L005367	80	0					adhesion_gpcr	not_confirmed	True	novel	rest	False	False
+L005369	318	0					fn3	not_confirmed	True	novel	rest	True	False
+L005376	111	0					taeniid_onco_antigen	no_pfam_signature	True	novel	rest	True	False
+L005388	62	0					lectin_ctype	not_confirmed	True	novel	rest	False	False
+L005410	112	1	RT_RNaseH	PF17917			claudin	not_confirmed	True	novel	rest	False	False
+L005413	78	1	Pkinase	PF00069			lectin_ctype	not_confirmed	True	novel	rest	False	False
+L003835	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003108	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001041	326	1	BTB	PF00651			adhesion_gpcr	not_confirmed	True	annotated	rest	False	False
+L001309	190	1	RPEL	PF02755			egf	not_confirmed	True	annotated	rest	False	False
+L001931	413	1	DUF5726	PF18996			igsf	not_confirmed	False	partially_annotated	rest	False	False
+L003030	760	3	DUF5726;RVT_1;RT_RNaseH	PF18996;PF00078;PF17917			lectin_ctype	not_confirmed	True	partially_annotated	rest	False	False
+L001589	347	1	HSP70	PF00012			igsf	not_confirmed	True	annotated	rest	True	True
+L002065	552	1	Cpn60_TCP1	PF00118			egf	not_confirmed	True	annotated	rest	True	True
+L005221	76	0					ldla	not_confirmed	False	novel	rest	False	False
+L000912	79	1	Histone_H2A_C	PF16211			igsf	not_confirmed	False	annotated	rest	False	False
+L002974	286	1	HD	PF01966			galectin	not_confirmed	True	annotated	rest	True	True
+L005844	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002932	59	0					vinculin_talin	not_confirmed	False	partially_annotated	rest	False	False
+L003288	157	1	DUF846	PF05832			tsp1	not_confirmed	True	annotated	rest	True	True
+L005661	59	1	DUF5726	PF18996			igsf	not_confirmed	False	novel	rest	False	False
+L000933	533	1	HSP70	PF00012			igsf	not_confirmed	True	annotated	rest	True	True
+L002279	71	0					igsf	not_confirmed	False	novel	rest	False	False
+L002510	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005534	2312	6	TSP_1;TSP1_ADAMTS;TSP1_ADAMTS;TSP_1;GON;GON	PF00090;PF19030;PF19030;PF00090;PF08685;PF08685	tsp1	tsp1	tsp1	confirmed	True	annotated	rest	True	True
+L003636	133	1	DnaJ	PF00226			cub	not_confirmed	True	annotated	rest	False	False
+L000961	104	1	fn3	PF00041	fn3	fn3	taeniid_onco_antigen	no_pfam_signature	True	annotated	rest	False	False
+L000325	579	3	AWS;SET;C5HCH	PF17907;PF00856;PF17982			igsf	not_confirmed	True	annotated	rest	False	False
+L004702	107	2	Histone;Histone_H2A_C	PF00125;PF16211			igsf	not_confirmed	False	annotated	rest	False	False
+L000998	214	1	Ribosomal_L15e	PF00827			fn3	not_confirmed	True	annotated	rest	False	False
+L003423	316	1	B56	PF01603			collagen	not_confirmed	True	annotated	rest	True	True
+L003964	151	0					igsf	not_confirmed	True	annotated	rest	False	False
+L003539	88	1	ubiquitin	PF00240			fn3	not_confirmed	True	annotated	rest	True	True
+L003501	90	1	Oxysterol_BP	PF01237			ph_domain	not_confirmed	True	annotated	rest	False	False
+L003838	396	1	mRNA_G-N7_MeTrfase	PF03291			ldla	not_confirmed	True	annotated	rest	True	True
+L002891	167	1	CycT2-like_C	PF21797			igsf	not_confirmed	True	annotated	rest	False	False
+L000684	200	1	CASP_C	PF08172			ph_domain	not_confirmed	True	annotated	rest	False	False
+L000359	297	1	Vps26	PF03643			igsf	not_confirmed	True	annotated	rest	True	True
+L002001	97	1	zf-HIT	PF04438			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L000465	61	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002671	1136	10	CH;CH;Spectrin;Spectrin;Spectrin;Spectrin;Spectrin;Spectrin;Spectrin;Spectrin	PF00307;PF00307;PF00435;PF00435;PF00435;PF00435;PF00435;PF00435;PF00435;PF00435	dystrophin	dystrophin	dystrophin	confirmed	True	annotated	rest	True	True
+L003118	74	0					egf	not_confirmed	False	novel	rest	False	False
+L005061	293	0					prok_adhesin	not_confirmed	False	novel	rest	False	False
+L002338	356	1	Inositol_P	PF00459			igsf	not_confirmed	True	annotated	rest	True	True
+L005258	155	2	Kunitz_BPTI;Kunitz_BPTI	PF00014;PF00014			igsf	not_confirmed	True	annotated	rest	False	False
+L000911	299	3	RRM_1;RRM_1;RRM_1	PF00076;PF00076;PF00076			igsf	not_confirmed	True	annotated	rest	True	True
+L002247	1461	1	Cadherin	PF00028	cadherin	cadherin	cadherin	confirmed	True	annotated	rest	True	True
+L000538	89	1	Disintegrin	PF00200			tsp1	not_confirmed	True	annotated	rest	False	False
+L005358	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004169	157	1	Choline_transpo	PF04515			fn3	not_confirmed	True	annotated	rest	False	False
+L002091	162	1	TCTP	PF00838			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L003468	226	2	PrmA;PRMT_C	PF06325;PF22528			egf	not_confirmed	True	annotated	rest	False	False
+L001465	60	0					taeniid_onco_antigen	no_pfam_signature	True	annotated	rest	True	True
+L003692	77	2	zf-C2H2;zf-C2H2	PF00096;PF00096			egf	not_confirmed	True	annotated	rest	False	False
+L001742	67	1	Ank_2	PF12796			cadherin	not_confirmed	True	annotated	rest	False	False
+L002367	268	1	Iso_dh	PF00180			egf	not_confirmed	True	annotated	rest	False	False
+L001170	231	2	SRP54_N;SRP54	PF02881;PF00448			galectin	not_confirmed	True	annotated	rest	True	True
+L003879	107	1	OATP	PF03137			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L000244	3338	11	DHC_N2;AAA_6;AAA_6;AAA_7;AAA_lid_1;AAA_8;MT;AAA_9;Dynein_heavy;AAA_lid_11;Dynein_C	PF08393;PF12774;PF12774;PF12775;PF17857;PF12780;PF12777;PF12781;PF03028;PF18198;PF18199			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L005337	180	1	Pkinase	PF00069			igsf	not_confirmed	True	annotated	rest	False	False
+L004618	221	1	eIF-6	PF01912			integrin	not_confirmed	True	annotated	rest	True	True
+L004528	1393	4	Laminin_G_2;Laminin_G_2;Laminin_G_2;Laminin_G_2	PF02210;PF02210;PF02210;PF02210			egf	not_confirmed	True	annotated	rest	True	True
+L002559	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001314	185	1	DNA_pol_A_exo1	PF01612			igsf	not_confirmed	True	annotated	rest	False	False
+L005911	168	1	RVP	PF00077			igsf	not_confirmed	False	novel	rest	False	False
+L005664	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003014	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002262	67	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004651	143	1	SNF	PF00209			fn3	not_confirmed	True	annotated	rest	False	False
+L000608	64	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004833	111	1	TFIIB	PF00382			egf	not_confirmed	True	annotated	rest	False	False
+L003626	506	2	IBN_N;Cse1	PF03810;PF08506			fn3	not_confirmed	True	annotated	rest	True	True
+L001691	50	1	NUDIX_2	PF13869			lectin_other	no_pfam_signature	True	annotated	rest	False	False
+L002265	451	2	AdoHcyase;AdoHcyase_NAD	PF05221;PF00670			collagen	not_confirmed	True	annotated	rest	True	True
+L001954	135	0					egf	not_confirmed	False	novel	rest	False	False
+L005783	53	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002207	88	1	HSP70	PF00012			igsf	not_confirmed	True	annotated	rest	False	False
+L002759	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002837	265	1	Glycolytic	PF00274			integrin	not_confirmed	True	annotated	rest	False	False
+L001407	202	1	polyprenyl_synt	PF00348			igsf	not_confirmed	True	annotated	rest	False	False
+L001171	324	2	Glyco_hydro_47;Glyco_hydro_47	PF01532;PF01532			igsf	not_confirmed	True	annotated	rest	False	False
+L001053	457	3	Peptidase_M1_N;Peptidase_M1;ERAP1_C	PF17900;PF01433;PF11838			ph_domain	not_confirmed	True	annotated	rest	False	False
+L004839	309	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	annotated	rest	True	True
+L005054	346	2	MH1;MH2	PF03165;PF03166			igsf	not_confirmed	True	annotated	rest	True	True
+L000884	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004532	53	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002271	369	1	COesterase	PF00135			igsf	not_confirmed	True	annotated	rest	True	True
+L005303	184	1	dNK	PF01712			ldla	not_confirmed	True	annotated	rest	False	False
+L004926	57	0					vinculin_talin	not_confirmed	False	novel	pilot	False	False
+L005703	130	1	gag-asp_proteas	PF13975			igsf	not_confirmed	False	novel	rest	False	False
+L000623	149	1	Tmemb_55A	PF09788			fn3	not_confirmed	True	annotated	rest	False	False
+L000087	6228	3	Cadherin;Cadherin;Cadherin	PF00028;PF00028;PF00028	cadherin	cadherin	cadherin	confirmed	True	partially_annotated	pilot	True	True
+L004557	64	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004129	618	4	MCM_OB;MCM;MCM_lid;WHD_MCM7	PF17207;PF00493;PF17855;PF24901			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L003092	116	1	CAS_CSE1	PF03378			igsf	not_confirmed	True	annotated	rest	False	False
+L000952	93	0					ldla	not_confirmed	False	novel	rest	False	False
+L004004	75	1	Histone_H2A_C	PF16211			igsf	not_confirmed	False	annotated	rest	False	False
+L000477	871	4	Bromodomain;RING_CBP-p300;PHD_P300;KAT3	PF00439;PF06001;PF23570;PF29847			collagen	not_confirmed	True	annotated	rest	True	True
+L005711	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005295	172	1	AA_permease_2	PF13520			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L005585	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004598	2686	0					igsf	not_confirmed	True	annotated	rest	True	True
+L005020	72	1	CBFD_NFYB_HMF	PF00808			tsp1	not_confirmed	True	annotated	rest	False	False
+L001405	175	1	MH2	PF03166			egf	not_confirmed	True	annotated	rest	False	False
+L001472	80	1	DUF5726	PF18996			igsf	not_confirmed	False	novel	rest	False	False
+L005581	71	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001122	481	3	DUF5726;RVP;RT_RNaseH	PF18996;PF00077;PF17917			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L000365	181	2	zf-C4;Hormone_recep	PF00105;PF00104			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L005626	58	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004081	271	1	Kinesin	PF00225			igsf	not_confirmed	True	annotated	rest	False	False
+L001793	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005672	54	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004460	333	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L004514	677	3	GT_PLOD;Glyco_tranf_2_4;2OG-FeII_Oxy	PF25342;PF13704;PF03171			tsp1	not_confirmed	True	annotated	rest	True	True
+L001396	50	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005272	253	1	Peptidase_C2	PF00648			vwa	not_confirmed	True	annotated	rest	False	False
+L005891	49	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001621	61	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001135	427	2	ABC_tran;ABC2_membrane	PF00005;PF01061			igsf	not_confirmed	True	annotated	rest	False	False
+L005881	54	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003116	267	1	Neur_chan_LBD	PF02931			igsf	not_confirmed	True	annotated	rest	False	False
+L004614	389	1	ERCC4	PF02732			egf	not_confirmed	True	annotated	rest	False	False
+L004913	743	2	RabGAP-TBC;C2_ITFG1	PF00566;PF23122			integrin	not_confirmed	True	annotated	pilot	True	True
+L003883	261	1	Na_K-ATPase	PF00287			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L002737	102	1	OB_NTP_bind	PF07717			vwa	not_confirmed	True	annotated	rest	False	False
+L003769	236	1	rve	PF00665			lectin_ctype	not_confirmed	False	novel	rest	False	False
+L005632	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003481	148	2	SH3_9;SH3_1	PF14604;PF00018			adhesion_gpcr	not_confirmed	True	annotated	rest	False	False
+L003665	65	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001977	377	0					lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L002684	54	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000838	64	1	zf-RING_2	PF13639			egf	not_confirmed	True	partially_annotated	rest	False	False
+L000774	57	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000846	106	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L003459	579	3	ABC_tran;ABC2_membrane_7;ABC2_membrane	PF00005;PF19055;PF01061			igsf	not_confirmed	True	annotated	rest	True	True
+L005173	53	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004549	1911	1	fn3	PF00041	fn3	fn3	fn3	confirmed	True	annotated	rest	True	True
+L005751	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004309	586	4	DNA_ligase_A_N;DNA_ligase_A_N;DNA_ligase_A_M;DNA_ligase_A_C	PF04675;PF04675;PF01068;PF04679			igsf	not_confirmed	True	annotated	rest	True	True
+L003915	105	1	Acetyltransf_1	PF00583			egf	not_confirmed	True	annotated	rest	False	False
+L003780	192	2	HMG_box_2;HMG_box	PF09011;PF00505			cadherin	not_confirmed	True	annotated	rest	False	False
+L001451	363	1	Peptidase_M3	PF01432			cadherin	not_confirmed	True	annotated	rest	False	False
+L003369	82	1	UQ_con	PF00179			laminin	not_confirmed	True	annotated	rest	False	False
+L005105	879	0					catenin	no_pfam_signature	True	annotated	rest	True	True
+L002236	90	2	Collagen;Collagen	PF01391;PF01391	collagen	collagen	collagen	confirmed	False	annotated	rest	True	True
+L000636	134	1	CH	PF00307			igsf	not_confirmed	True	annotated	rest	False	False
+L003487	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000231	121	1	F5_F8_type_C_2	PF22633			aggrecan_link	not_confirmed	True	annotated	rest	False	False
+L003803	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002140	113	1	Snf7	PF03357			ph_domain	not_confirmed	True	annotated	rest	False	False
+L003082	286	1	Pkinase	PF00069			igsf	not_confirmed	True	annotated	rest	False	False
+L005638	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004278	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004204	370	2	RPN7;PCI	PF10602;PF01399			cub	not_confirmed	True	annotated	rest	False	False
+L003140	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000380	108	2	Ank_4;Ank	PF13637;PF00023			cadherin	not_confirmed	True	annotated	rest	False	False
+L005738	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000241	84	1	Homeodomain	PF00046			collagen	not_confirmed	True	annotated	rest	False	False
+L000685	110	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L001709	61	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003090	259	3	Tropomodulin;Tropomodulin;LRR_TMOD-LMOD	PF03250;PF03250;PF27087			ldla	not_confirmed	True	annotated	rest	False	False
+L004817	171	2	DUF5726;gag-asp_proteas	PF18996;PF13975			igsf	not_confirmed	False	novel	rest	False	False
+L000456	96	1	LRR_8	PF13855			cub	not_confirmed	True	annotated	rest	False	False
+L001379	110	2	PRP8_domainIV;PRP8_domainIV_fingers	PF12134;PF38787			egf	not_confirmed	True	annotated	rest	False	False
+L000077	87	1	RVT_1	PF00078			igsf	not_confirmed	True	annotated	pilot	False	False
+L002406	990	8	Spectrin;Spectrin;Spectrin;Spectrin;Spectrin;Spectrin;Spectrin;PH_9	PF00435;PF00435;PF00435;PF00435;PF00435;PF00435;PF00435;PF15410	dystrophin	dystrophin	dystrophin	confirmed	True	annotated	rest	True	True
+L002754	100	0					adhesion_gpcr	not_confirmed	False	annotated	rest	False	False
+L003989	272	1	Pkinase	PF00069			igsf	not_confirmed	True	annotated	rest	True	True
+L004930	609	4	DUF1908;DUF1908;Pkinase;PDZ	PF08926;PF08926;PF00069;PF00595			laminin	not_confirmed	True	annotated	rest	True	True
+L004586	368	1	WD40	PF00400			collagen	not_confirmed	True	annotated	rest	False	False
+L004082	56	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002068	123	2	MBF1;HTH_3	PF08523;PF01381			cam_named	no_pfam_signature	True	annotated	rest	True	True
+L004432	515	2	SH2;PK_Tyr_Ser-Thr	PF00017;PF07714			igsf	not_confirmed	True	partially_annotated	rest	True	True
+L005140	51	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000324	135	1	Ets	PF00178			igsf	not_confirmed	True	annotated	rest	False	False
+L005769	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002281	435	2	BTB_2;Ion_trans	PF02214;PF00520			igsf	not_confirmed	True	annotated	rest	True	True
+L003878	139	1	ThiF	PF00899			cadherin	not_confirmed	True	annotated	rest	False	False
+L004054	94	1	zf-C4	PF00105			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L000574	50	0					vinculin_talin	not_confirmed	False	partially_annotated	rest	False	False
+L000078	55	0					vinculin_talin	not_confirmed	False	novel	pilot	False	False
+L001725	51	1	Bromodomain	PF00439			prok_adhesin	not_confirmed	True	annotated	rest	False	False
+L000796	237	1	LRR_8	PF13855			igsf	not_confirmed	True	annotated	rest	False	False
+L005101	289	2	RVT_1;RT_RNaseH_2	PF00078;PF17919			lectin_ctype	not_confirmed	False	partially_annotated	rest	False	False
+L002126	105	1	rve	PF00665			lectin_ctype	not_confirmed	False	novel	rest	False	False
+L000290	111	1	Innexin	PF00876			igsf	not_confirmed	True	annotated	rest	False	False
+L005864	53	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005163	66	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003281	371	1	rve	PF00665			ldla	not_confirmed	False	annotated	rest	False	False
+L002923	269	5	WD40;WD40;WD40;WD40;WD40	PF00400;PF00400;PF00400;PF00400;PF00400			lectin_other	no_pfam_signature	True	annotated	rest	False	False
+L004534	163	1	Fz	PF01392			ldla	not_confirmed	True	annotated	rest	True	True
+L005849	61	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002289	157	1	CHGN_N	PF38065			collagen	not_confirmed	True	annotated	rest	False	False
+L002654	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004018	106	1	Aldo_ket_red	PF00248			lectin_other	no_pfam_signature	False	annotated	rest	False	False
+L005565	105	1	DUF5726	PF18996			igsf	not_confirmed	False	annotated	rest	False	False
+L000236	66	0					collagen	not_confirmed	False	partially_annotated	rest	False	False
+L003888	96	1	Pkinase	PF00069			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L000552	98	1	Na_K-ATPase	PF00287			collagen	not_confirmed	True	annotated	rest	False	False
+L004074	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004083	380	2	Lectin_leg-like;Lectin_leg-like	PF03388;PF03388			lectin_other	no_pfam_signature	True	annotated	rest	True	True
+L004197	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004302	93	0					egf	not_confirmed	True	annotated	rest	False	False
+L000928	243	1	Aldedh	PF00171			collagen	not_confirmed	True	annotated	rest	False	False
+L004022	268	1	Nuc_sug_transp	PF04142			cadherin	not_confirmed	True	annotated	rest	False	False
+L001531	54	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002081	161	0					claudin	not_confirmed	True	annotated	rest	False	False
+L003052	249	3	Peptidase_M10;Hemopexin;Hemopexin	PF00413;PF00045;PF00045			egf	not_confirmed	True	annotated	rest	False	False
+L004288	293	1	UCH	PF00443			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L003921	363	2	DEAD;Helicase_C	PF00270;PF00271			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L002073	94	1	Helicase_C	PF00271			ldla	not_confirmed	True	annotated	rest	False	False
+L003831	132	3	zf-C2H2;zf-C2H2;zf-C2H2	PF00096;PF00096;PF00096			igsf	not_confirmed	True	annotated	rest	True	True
+L001006	664	3	RhoGEF;RasGEF_N;RasGEF	PF00621;PF00618;PF00617			tsp1	not_confirmed	True	annotated	rest	True	True
+L003872	382	2	Glyco_hydro_47;Glyco_hydro_47	PF01532;PF01532			collagen	not_confirmed	True	annotated	rest	True	True
+L001559	184	0					tsp1	not_confirmed	True	annotated	rest	False	False
+L000670	56	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005820	55	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002583	1986	5	Myosin_N;Myosin_head;Myosin_head;IQ;Myosin_tail_1	PF02736;PF00063;PF00063;PF00612;PF01576			igsf	not_confirmed	True	annotated	rest	True	True
+L005325	113	1	Ets	PF00178			igsf	not_confirmed	True	annotated	rest	False	False
+L002835	224	0					taeniid_onco_antigen	no_pfam_signature	True	annotated	rest	True	True
+L004934	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000651	77	0					lectin_ctype	not_confirmed	False	novel	rest	False	False
+L002378	180	1	tRNA_bind	PF01588			egf	not_confirmed	True	annotated	rest	False	False
+L004357	216	1	Ras	PF00071			igsf	not_confirmed	True	annotated	rest	True	True
+L000407	179	2	NAD_Gly3P_dh_N;NAD_Gly3P_dh_C	PF01210;PF07479			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L004156	74	1	Kunitz_BPTI	PF00014			igsf	not_confirmed	True	annotated	rest	False	False
+L005612	67	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001107	180	1	RVT_1	PF00078			lectin_ctype	not_confirmed	False	annotated	rest	False	False
+L003507	50	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005525	93	1	Tetraspanin	PF00335			ph_domain	not_confirmed	True	annotated	rest	False	False
+L000526	376	1	Pkinase	PF00069			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L001049	78	1	DHHC	PF01529			igsf	not_confirmed	True	annotated	rest	False	False
+L001466	61	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001013	58	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000366	71	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005226	293	1	Metallophos	PF00149			egf	not_confirmed	True	annotated	rest	True	True
+L002822	67	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000747	281	2	Ldh_1_N;Ldh_1_C	PF00056;PF02866			tsp1	not_confirmed	True	annotated	rest	True	True
+L001867	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002382	277	1	DUF5726	PF18996			igsf	not_confirmed	False	novel	rest	False	False
+L005307	55	1	PDEase_I	PF00233			igsf	not_confirmed	True	annotated	rest	False	False
+L003600	90	1	Homeodomain	PF00046			igsf	not_confirmed	True	annotated	rest	False	False
+L000785	576	2	PRKCSH;PRKCSH	PF07915;PF07915			lectin_other	no_pfam_signature	True	annotated	rest	True	True
+L004713	113	0					galectin	not_confirmed	True	annotated	rest	False	False
+L005003	284	1	BACK	PF07707			adhesion_gpcr	not_confirmed	True	annotated	rest	False	False
+L001434	225	2	PK_Tyr_Ser-Thr;PK_Tyr_Ser-Thr	PF07714;PF07714			fn3	not_confirmed	True	annotated	rest	False	False
+L000094	201	0					collagen	not_confirmed	False	novel	pilot	False	False
+L000663	283	0					fn3	not_confirmed	True	annotated	rest	True	True
+L005311	86	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L005040	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001352	188	3	WD40;WD40;WD40	PF00400;PF00400;PF00400			lectin_other	no_pfam_signature	True	annotated	rest	False	False
+L004429	320	0					fn3	not_confirmed	True	annotated	rest	False	False
+L001578	67	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001300	485	1	Amidohydro_1	PF01979			igsf	not_confirmed	True	annotated	rest	True	True
+L003697	113	1	BTB_2	PF02214			igsf	not_confirmed	True	annotated	rest	False	False
+L000150	2787	8	DHC_N2;AAA_6;DYN_lid;AAA_8;MT;AAA_9;Dynein_heavy;AAA_lid_11	PF08393;PF12774;PF22597;PF12780;PF12777;PF12781;PF03028;PF18198			laminin	not_confirmed	True	annotated	pilot	True	True
+L003243	496	2	Peptidase_M13_N;Peptidase_M13	PF05649;PF01431			collagen	not_confirmed	True	annotated	rest	True	True
+L004523	206	2	Proteasome_A_N;Proteasome	PF10584;PF00227			collagen	not_confirmed	True	annotated	rest	True	True
+L004892	57	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L000255	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004200	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001680	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001943	5946	22	fn3;fn3;fn3;I-set;fn3;fn3;fn3;fn3;fn3;fn3;fn3;fn3;fn3;Pkinase;I-set;I-set;I-set;I-set;I-set;Mito_carr;Mito_carr;Mito_carr	PF00041;PF00041;PF00041;PF07679;PF00041;PF00041;PF00041;PF00041;PF00041;PF00041;PF00041;PF00041;PF00041;PF00069;PF07679;PF07679;PF07679;PF07679;PF07679;PF00153;PF00153;PF00153	igsf;fn3	igsf	igsf	confirmed	True	annotated	rest	True	True
+L001354	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005091	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001323	93	1	zf-C4	PF00105			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L002282	612	3	Kinesin;Kinesin;KIF3_C	PF00225;PF00225;PF32951			igsf	not_confirmed	True	annotated	rest	False	False
+L000990	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004079	165	1	RINGv	PF12906			ldla	not_confirmed	True	annotated	rest	False	False
+L001623	213	1	Aldo_ket_red	PF00248			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L003602	454	2	PPP5;Metallophos	PF08321;PF00149			egf	not_confirmed	True	annotated	rest	True	True
+L001748	169	1	Endonuclease_NS	PF01223			collagen	not_confirmed	True	annotated	rest	False	False
+L005200	162	1	DUF5726	PF18996			igsf	not_confirmed	False	partially_annotated	rest	False	False
+L001913	226	0					collagen	not_confirmed	False	novel	rest	False	False
+L003088	731	0					igsf	not_confirmed	True	annotated	rest	True	True
+L003130	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002851	99	0					collagen	not_confirmed	True	annotated	rest	False	False
+L003222	208	1	CLP_protease	PF00574			vwa	not_confirmed	True	annotated	rest	False	False
+L004420	70	0					ldla	not_confirmed	False	novel	rest	False	False
+L004840	138	0					fn3	not_confirmed	True	annotated	rest	True	True
+L001456	84	1	CAP	PF00188			tsp1	not_confirmed	True	annotated	rest	False	False
+L002563	87	2	WD40;WD40	PF00400;PF00400			lectin_other	no_pfam_signature	True	annotated	rest	False	False
+L005354	239	2	GTP1_OBG;MMR_HSR1	PF01018;PF01926			claudin	not_confirmed	True	annotated	rest	False	False
+L001467	79	0					lectin_ctype	not_confirmed	False	novel	rest	False	False
+L003965	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004229	199	1	DUF5726	PF18996			igsf	not_confirmed	False	annotated	rest	False	False
+L004315	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004386	61	1	MTS	PF05175			selectin	no_pfam_signature	True	annotated	rest	False	False
+L000126	260	1	LETM1_RBD	PF07766			cub	not_confirmed	True	annotated	pilot	False	False
+L001577	62	0					collagen	not_confirmed	False	novel	rest	False	False
+L005422	77	1	Homeobox_KN	PF05920			cub	not_confirmed	True	annotated	rest	False	False
+L003173	124	1	Bromodomain	PF00439			ldla	not_confirmed	True	partially_annotated	rest	False	False
+L002640	253	2	BTB;BACK	PF00651;PF07707			adhesion_gpcr	not_confirmed	True	annotated	rest	False	False
+L001098	281	1	RVT_1	PF00078			lectin_ctype	not_confirmed	False	annotated	rest	False	False
+L004650	100	0					egf	not_confirmed	True	annotated	rest	False	False
+L000507	108	1	Amidase	PF01425			fn3	not_confirmed	True	annotated	rest	False	False
+L002904	165	1	SPase_CTS	PF31032			igsf	not_confirmed	True	annotated	rest	False	False
+L004777	1007	2	LRR_8;LRR_1	PF13855;PF00560			igsf	not_confirmed	True	annotated	rest	True	True
+L003033	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002239	54	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003654	135	3	SHIPPO-rpt;SHIPPO-rpt;SHIPPO-rpt	PF07004;PF07004;PF07004			igsf	not_confirmed	True	annotated	rest	False	False
+L003992	127	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L003598	559	1	SSF	PF00474			igsf	not_confirmed	True	annotated	rest	False	False
+L003667	642	2	Fz;Frizzled	PF01392;PF01534			igsf	not_confirmed	True	annotated	rest	True	True
+L000134	55	0					vinculin_talin	not_confirmed	False	novel	pilot	False	False
+L001368	333	1	DUF5726	PF18996			igsf	not_confirmed	False	novel	rest	False	False
+L004048	60	1	XRN_M	PF17846			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L005799	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004000	131	0					adhesion_gpcr	not_confirmed	False	annotated	rest	False	False
+L005102	288	2	Pkinase;Pkinase	PF00069;PF00069			igsf	not_confirmed	True	annotated	rest	True	True
+L002623	144	2	Ank;Ank_2	PF00023;PF12796			prok_adhesin	not_confirmed	True	annotated	rest	False	False
+L001408	328	2	Neur_chan_LBD;Neur_chan_memb	PF02931;PF02932			igsf	not_confirmed	True	annotated	rest	True	True
+L001967	174	1	Forkhead	PF00250			igsf	not_confirmed	True	annotated	rest	False	False
+L001022	136	1	SPOC	PF07744			fn3	not_confirmed	True	annotated	rest	False	False
+L005109	51	1	Coprogen_oxidas	PF01218			lectin_other	no_pfam_signature	True	annotated	rest	False	False
+L002854	289	2	STPPase_N;Metallophos	PF16891;PF00149			egf	not_confirmed	True	annotated	rest	True	True
+L004739	319	1	AAA	PF00004			cub	not_confirmed	True	annotated	rest	False	False
+L004736	293	2	Metallophos;Metallophos_C	PF00149;PF14008			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L000132	154	0					fn3	not_confirmed	True	annotated	pilot	False	False
+L000764	135	1	Pkinase	PF00069			egf	not_confirmed	True	annotated	rest	False	False
+L000368	61	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000889	315	2	Lipid_DES;FA_desaturase	PF08557;PF00487			collagen	not_confirmed	True	annotated	rest	True	True
+L003117	140	1	T-box	PF00907			egf	not_confirmed	True	annotated	rest	True	True
+L001813	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003864	181	2	ZSWIM_N;ZSWIM	PF30892;PF32950			collagen	not_confirmed	True	annotated	rest	False	False
+L002415	1715	9	fn3;fn3;fn3;fn3;fn3;fn3;fn3;I-set;fn3	PF00041;PF00041;PF00041;PF00041;PF00041;PF00041;PF00041;PF07679;PF00041	igsf;fn3	igsf	igsf	confirmed	True	annotated	rest	True	True
+L002506	69	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001886	64	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000054	152	1	BACK	PF07707			ldla	not_confirmed	True	annotated	pilot	False	False
+L001876	1999	4	Cadherin_2;Cadherin;Cadherin;IRS	PF08266;PF00028;PF00028;PF02174	protocadherin;cadherin	protocadherin	protocadherin	confirmed	True	annotated	rest	True	True
+L002679	68	0					cub	not_confirmed	True	annotated	rest	False	False
+L003499	370	3	Prot_ATP_ID_OB_C;AAA;AAA_lid_3	PF16450;PF00004;PF17862			collagen	not_confirmed	True	annotated	rest	True	True
+L001676	957	4	Chromo;SNF2-rel_dom;Helicase_C;HTH_CHD6-9	PF00385;PF00176;PF00271;PF23078			ldla	not_confirmed	True	annotated	rest	True	True
+L001279	55	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005423	434	3	Sec7;Sec7;IQ_SEC7_PH	PF01369;PF01369;PF16453			ph_domain	not_confirmed	True	annotated	rest	False	False
+L005644	57	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000358	441	2	DEAD;Helicase_C	PF00270;PF00271			igsf	not_confirmed	True	annotated	rest	True	True
+L005427	67	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000605	149	0					igsf	not_confirmed	True	annotated	rest	False	False
+L003269	905	3	PhoLip_ATPase_N;Cation_ATPase;PhoLip_ATPase_C	PF16209;PF13246;PF16212			fn3	not_confirmed	True	annotated	rest	False	False
+L000102	60	0					vinculin_talin	not_confirmed	False	novel	pilot	False	False
+L003309	183	2	SANT_DAMP1_like;DMAP1	PF16282;PF05499			vwa	not_confirmed	True	annotated	rest	False	False
+L002089	64	0					cub	not_confirmed	True	annotated	rest	False	False
+L001345	210	1	ArsA_ATPase	PF02374			unassigned	no_pfam_signature	True	annotated	rest	False	False
+L004541	66	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004972	116	1	Fic	PF02661			ldla	not_confirmed	True	annotated	rest	False	False
+L005123	61	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L002405	504	5	DUF4704;DUF22171;DUF1088;DUF1088;PH_BEACH	PF15787;PF47783;PF06469;PF06469;PF14844			lectin_other	no_pfam_signature	True	annotated	rest	False	False
+L005270	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003000	237	2	ERO1;ERO1	PF04137;PF04137			fn3	not_confirmed	True	annotated	rest	False	False
+L002337	269	1	Pkinase	PF00069			igsf	not_confirmed	True	annotated	rest	False	False
+L002850	282	1	MOR2-PAG1_C	PF14225			egf	not_confirmed	True	annotated	rest	False	False
+L004069	554	3	Ion_trans;cNMP_binding;CLZ	PF00520;PF00027;PF16526			prok_adhesin	not_confirmed	True	annotated	rest	True	True
+L004851	101	1	Histone_H2A_C	PF16211			igsf	not_confirmed	False	annotated	rest	False	False
+L003911	195	2	AhpC-TSA;1-cysPrx_C	PF00578;PF10417			adhesion_gpcr	not_confirmed	True	annotated	rest	True	True
+L005877	50	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002848	58	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005608	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001754	74	0					igsf	not_confirmed	False	novel	rest	False	False
+L004819	251	1	vATP-synt_AC39	PF01992			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L003689	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003657	572	1	ASC	PF00858			cadherin	not_confirmed	True	annotated	rest	False	False
+L002967	233	2	Integrase_H2C2;rve	PF17921;PF00665			igsf	not_confirmed	False	annotated	rest	False	False
+L005894	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004858	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001981	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002919	383	3	RRM_1;Surp;CID	PF00076;PF01805;PF04818			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L005390	102	2	HMG_box;ZNF704_C	PF00505;PF27556			igsf	not_confirmed	True	annotated	rest	False	False
+L005811	113	0					ldla	not_confirmed	False	novel	rest	False	False
+L004049	1415	2	Cadherin_2;Cadherin	PF08266;PF00028	protocadherin;cadherin	protocadherin	protocadherin	confirmed	True	annotated	rest	True	True
+L005485	347	1	Actin	PF00022			collagen	not_confirmed	True	annotated	rest	True	True
+L003150	346	0					claudin	not_confirmed	True	annotated	rest	True	True
+L000902	423	2	Enolase_N;Enolase_C	PF03952;PF00113			laminin	not_confirmed	True	annotated	rest	True	True
+L004553	812	4	Adaptin_N;Adaptin_N;COP-gamma_platf;Coatomer_g_Cpla	PF01602;PF01602;PF08752;PF16381			collagen	not_confirmed	True	annotated	rest	True	True
+L005635	57	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005750	53	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004673	56	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001953	458	3	Tubulin;Tubulin_C;TUB2_C	PF00091;PF03953;PF31485			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L000591	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004568	75	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L003535	311	1	fn3	PF00041	fn3	fn3	taeniid_onco_antigen	no_pfam_signature	True	annotated	rest	True	True
+L005533	134	1	RNase_T	PF00929			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L001178	86	1	TRAF-mep_MATH	PF21355			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L005521	3760	12	DHC_N_C;DHC_N2;AAA_6;Dynein_AAA_lid;AAA_7;DYN_lid;AAA_8;MT;AAA_9;Dynein_heavy;AAA_lid_11;Dynein_C	PF49575;PF08393;PF12774;PF17852;PF12775;PF22597;PF12780;PF12777;PF12781;PF03028;PF18198;PF18199			collagen	not_confirmed	True	annotated	rest	True	True
+L001065	67	0					fn3	not_confirmed	False	novel	rest	False	False
+L003330	466	3	Tubulin;Tubulin_C;TUB2_C	PF00091;PF03953;PF31485			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L001856	77	1	BAR	PF03114			igsf	not_confirmed	True	annotated	rest	False	False
+L002591	593	6	BTB;BACK;Kelch_1;Kelch_1;Kelch_1;Kelch_1	PF00651;PF07707;PF01344;PF01344;PF01344;PF01344			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L005347	109	1	Toxin_TOLIP	PF00087			igsf	not_confirmed	True	annotated	rest	False	False
+L004510	54	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004576	339	1	PfkB	PF00294			vinculin_talin	not_confirmed	True	annotated	rest	True	True
+L002077	69	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005401	151	1	Ras	PF00071			collagen	not_confirmed	True	annotated	rest	False	False
+L003141	375	1	Actin	PF00022			collagen	not_confirmed	True	annotated	rest	True	True
+L002321	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001921	397	0					collagen	not_confirmed	False	novel	rest	False	False
+L003800	291	2	Thioredoxin;Thioredoxin	PF00085;PF00085			adhesion_gpcr	not_confirmed	True	annotated	rest	False	False
+L005115	103	0					igsf	not_confirmed	False	novel	rest	False	False
+L001271	717	2	FAM91_N;FAM91_C	PF14647;PF14648			ph_domain	not_confirmed	True	annotated	rest	True	True
+L004810	63	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000519	129	1	YIF1	PF03878			egf	not_confirmed	True	annotated	rest	False	False
+L005202	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005453	165	1	UCH	PF00443			claudin	not_confirmed	True	annotated	rest	False	False
+L001880	68	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001144	96	1	ArfGap	PF01412			igsf	not_confirmed	True	annotated	rest	False	False
+L003715	56	0					collagen	not_confirmed	False	novel	rest	False	False
+L001307	224	2	RRM_1;Pro_isomerase	PF00076;PF00160			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L005696	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000806	68	0					adhesion_gpcr	not_confirmed	False	novel	rest	False	False
+L003400	390	1	WD_LRWD1	PF23215			integrin	not_confirmed	True	annotated	rest	True	True
+L001340	83	1	RRM_11	PF28441			tsp1	not_confirmed	True	annotated	rest	False	False
+L001546	515	1	Glyco_hydro_20	PF00728			cub	not_confirmed	True	annotated	rest	True	True
+L004324	99	1	Amidase	PF01425			igsf	not_confirmed	True	annotated	rest	False	False
+L003712	127	1	Peptidase_C78	PF07910			igsf	not_confirmed	True	annotated	rest	False	False
+L005824	64	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005238	432	2	NOP5NT;Nop	PF08156;PF01798			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L004599	69	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005700	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001088	399	0					prok_adhesin	not_confirmed	False	novel	rest	False	False
+L000688	174	3	Sina_RING;Sina_ZnF;Sina_TRAF	PF21362;PF21361;PF03145			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L004752	77	0					igsf	not_confirmed	True	annotated	rest	False	False
+L004622	801	2	Cadherin;Cadherin	PF00028;PF00028	cadherin	cadherin	cadherin	confirmed	True	annotated	rest	True	True
+L005076	85	0					vwa	not_confirmed	True	annotated	rest	False	False
+L002627	186	1	AA_permease	PF00324			collagen	not_confirmed	True	annotated	rest	False	False
+L005796	55	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004096	209	1	ZU5	PF00791			cam_named	no_pfam_signature	True	annotated	rest	True	True
+L002445	85	1	EF-hand_6	PF13405			egf	not_confirmed	True	annotated	rest	True	True
+L005892	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001552	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002090	170	1	HSP70	PF00012			igsf	not_confirmed	True	partially_annotated	rest	True	True
+L002913	320	1	ABC_membrane	PF00664			egf	not_confirmed	True	annotated	rest	False	False
+L004201	357	2	Gln-synt_N;Gln-synt_C	PF03951;PF00120			ldla	not_confirmed	True	annotated	rest	False	False
+L005901	62	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004891	92	0					integrin	not_confirmed	False	annotated	rest	False	False
+L004346	462	2	DEAD;Helicase_C	PF00270;PF00271			fn3	not_confirmed	True	annotated	rest	True	True
+L002495	125	0					tsp1	not_confirmed	True	annotated	rest	False	False
+L003906	1181	0					igsf	not_confirmed	True	annotated	rest	True	True
+L003350	159	1	UQ_con	PF00179			vwa	not_confirmed	True	annotated	rest	False	False
+L002883	63	0					vwa	not_confirmed	True	annotated	rest	False	False
+L004705	253	2	RT_RNaseH;Integrase_H2C2	PF17917;PF17921			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L000039	417	4	Spt5_N;Spt5-NGN;KOW2_Spt5;KOWx_SPT5	PF11942;PF03439;PF23284;PF23037			vwa	not_confirmed	True	annotated	pilot	False	False
+L005199	59	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L004997	280	1	Patatin	PF01734			egf	not_confirmed	True	annotated	rest	False	False
+L005848	174	0					fn3	not_confirmed	False	novel	rest	False	False
+L001223	359	2	IRF;IRF-3	PF00605;PF10401			cadherin	not_confirmed	True	annotated	rest	True	True
+L000396	1520	9	fn3;I-set;fn3;Pkinase;Pkinase;I-set;I-set;I-set;I-set	PF00041;PF07679;PF00041;PF00069;PF00069;PF07679;PF07679;PF07679;PF07679	igsf;fn3	igsf	igsf	confirmed	True	annotated	rest	True	True
+L001004	57	1	Peptidase_M14	PF00246			collagen	not_confirmed	True	annotated	rest	False	False
+L000169	359	2	Aldedh;Aldedh	PF00171;PF00171			vwa	not_confirmed	True	annotated	pilot	False	False
+L002076	51	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002836	292	1	Pkinase	PF00069			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L001336	210	1	Nuc_sug_transp	PF04142			cadherin	not_confirmed	True	annotated	rest	False	False
+L001529	193	1	Proteasome	PF00227			fn3	not_confirmed	True	annotated	rest	False	False
+L001253	82	1	Ets	PF00178			igsf	not_confirmed	True	annotated	rest	False	False
+L005210	193	1	Ras	PF00071			igsf	not_confirmed	True	annotated	rest	False	False
+L000694	103	1	HhH-GPD	PF00730			lectin_other	no_pfam_signature	True	annotated	rest	False	False
+L005086	60	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L005613	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002097	59	0					lectin_ctype	not_confirmed	False	novel	rest	False	False
+L004808	561	3	ARM_TBCD;ARM_TBCD_2nd;ARM_TBCD_2nd	PF23579;PF25767;PF25767			catenin	no_pfam_signature	True	annotated	rest	False	False
+L002357	57	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L002520	167	1	PROH4_C	PF28662			ldla	not_confirmed	True	annotated	rest	False	False
+L004194	50	0					lectin_other	no_pfam_signature	False	novel	rest	False	False
+L000467	302	2	CID;RRM_1	PF04818;PF00076			cub	not_confirmed	True	annotated	rest	False	False
+L004773	58	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001143	251	1	Band_7	PF01145			dystrophin	not_confirmed	True	annotated	rest	True	True
+L000695	336	2	BCDHK_Adom3;BCDHK_Adom3	PF10436;PF10436			integrin	not_confirmed	True	annotated	rest	False	False
+L002185	2160	10	Laminin_N;EGF_laminin;EGF_LMN_ATRN;EGF_laminin;EGF_laminin;EGF_laminin;EGF_laminin;EGF_laminin;EGF_laminin;EGF_laminin	PF00055;PF00053;PF24973;PF00053;PF00053;PF00053;PF00053;PF00053;PF00053;PF00053	laminin;egf	laminin	laminin	confirmed	True	annotated	rest	True	True
+L000710	55	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000413	127	1	Forkhead	PF00250			fn3	not_confirmed	True	annotated	rest	False	False
+L005188	84	0					claudin	not_confirmed	False	novel	rest	False	False
+L001461	1325	3	I-set;ZU5;UPA	PF07679;PF00791;PF17217	igsf	igsf	igsf	confirmed	True	annotated	rest	True	True
+L001385	130	0					vwa	not_confirmed	True	annotated	rest	False	False
+L000645	288	2	Pkinase;Pkinase	PF00069;PF00069			igsf	not_confirmed	True	annotated	rest	True	True
+L003091	250	5	zf-C2H2;zf-C2H2;zf-C2H2;zf-C2H2_6;zf-met	PF00096;PF00096;PF00096;PF13912;PF12874			igsf	not_confirmed	True	annotated	rest	True	True
+L001881	415	3	Hobbit;Hobbit;Hobbit	PF10344;PF10344;PF10344			collagen	not_confirmed	True	annotated	rest	False	False
+L004754	54	0					collagen	not_confirmed	False	novel	rest	False	False
+L002115	214	1	LRR_1	PF00560			ph_domain	not_confirmed	True	annotated	rest	True	True
+L002305	290	1	Peptidase_M24	PF00557			integrin	not_confirmed	True	annotated	rest	False	False
+L004703	109	0					igsf	not_confirmed	False	novel	rest	False	False
+L002763	405	1	Peptidase_M20	PF01546			collagen	not_confirmed	True	annotated	rest	True	True
+L004648	166	1	Phosphodiest	PF01663			cub	not_confirmed	True	annotated	rest	False	False
+L001330	93	1	HSP70	PF00012			igsf	not_confirmed	True	annotated	rest	True	True
+L005412	201	1	RVT_1	PF00078			lectin_ctype	not_confirmed	False	annotated	rest	False	False
+L000585	149	2	EF-hand_1;EF-hand_7	PF00036;PF13499			igsf	not_confirmed	True	annotated	rest	True	True
+L003063	125	2	Skp1_POZ;Skp1	PF03931;PF01466			cub	not_confirmed	True	partially_annotated	rest	False	False
+L000959	163	1	PS_Dcarbxylase	PF02666			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L003048	868	3	DUF5726;RVT_1;RT_RNaseH_2	PF18996;PF00078;PF17919			igsf	not_confirmed	True	annotated	rest	True	True
+L004742	826	4	Chromo;Chromo;SNF2-rel_dom;Helicase_C	PF00385;PF00385;PF00176;PF00271			ldla	not_confirmed	True	annotated	rest	True	True
+L005216	157	1	DEAD	PF00270			igsf	not_confirmed	True	annotated	rest	False	False
+L004630	52	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L000640	76	0					igsf	not_confirmed	True	annotated	rest	False	False
+L001401	103	1	PDZ	PF00595			ph_domain	not_confirmed	True	annotated	rest	False	False
+L002157	253	2	Integrase_H2C2;rve	PF17921;PF00665			ldla	not_confirmed	False	annotated	rest	False	False
+L005381	349	2	Glyco_hydro_47;Glyco_hydro_47	PF01532;PF01532			igsf	not_confirmed	True	annotated	rest	False	False
+L000352	192	1	ECH_1	PF00378			galectin	not_confirmed	True	annotated	rest	False	False
+L004779	53	0					vinculin_talin	not_confirmed	False	novel	rest	False	False
+L001373	374	2	Peptidase_M1;ERAP1_C	PF01433;PF11838			ph_domain	not_confirmed	True	annotated	rest	False	False
+L002887	176	3	zf-C2H2;zf-C2H2;zf-C2H2	PF00096;PF00096;PF00096			prok_adhesin	not_confirmed	True	annotated	rest	False	False
+L000647	237	1	Pkinase	PF00069			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L001851	248	1	Pkinase	PF00069			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L005338	138	1	LRR_9	PF14580			integrin	not_confirmed	True	annotated	rest	False	False
+L000653	216	1	rve	PF00665			ldla	not_confirmed	False	partially_annotated	rest	False	False
+L003518	185	1	Dopey_N	PF04118			collagen	not_confirmed	True	annotated	rest	False	False
+L004155	164	1	Acetyltransf_1	PF00583			lectin_ctype	not_confirmed	True	annotated	rest	False	False
+L003249	288	3	Mito_carr;Mito_carr;Mito_carr	PF00153;PF00153;PF00153			lectin_ctype	not_confirmed	True	annotated	rest	True	True
+L003589	109	1	FYVE	PF01363			igsf	not_confirmed	True	annotated	rest	False	False

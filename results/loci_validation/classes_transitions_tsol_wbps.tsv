@@ -1,0 +1,72 @@
+dataset	section	item	n	note
+tsol_wbps	prod_hc_to_bits_v1	production_hc	1467	
+tsol_wbps	prod_hc_to_bits_v1	kept_hc	1435	
+tsol_wbps	prod_hc_to_bits_v1	lost_hc(matched bits locus not hc)	32	
+tsol_wbps	prod_hc_to_bits_v1	unmatched(no overlapping bits locus)	0	
+tsol_wbps	prod_hc_to_bits_v1	lost_reason:tcov<0.3	18	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v1	lost_reason:repeat_like	6	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v1	lost_reason:evalue>1e-20	6	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v1	lost_reason:novel_with_<3_nonself_support_clusters	4	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v1	lost_reason:self_only	1	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v1	bits_v1_hc	1450	
+tsol_wbps	prod_hc_to_bits_v1	gained_hc(matched production locus not hc)	14	
+tsol_wbps	prod_hc_to_bits_v1	gained_unmatched(no overlapping production locus)	0	
+tsol_wbps	prod_hc_to_bits_v1	gained_prod_reason:evalue>1e-20	7	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v1	gained_prod_reason:tcov<0.3	7	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v1	gained_prod_reason:self_only	1	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v1	gained_prod_reason:low_complexity	1	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v1	gained_prod_reason:novel_with_<3_nonself_targets	1	reason on the production locus
+tsol_wbps	family_vote_bits	bits_loci_family_changes_under_cluster_vote	17	
+tsol_wbps	family_vote_bits	bits_v1_hc_loci_family_changes_under_cluster_vote	12	
+tsol_wbps	family_vote_matched	production_loci_matched	5628	
+tsol_wbps	family_vote_matched	production_family != bits family_cluster (matched loci)	166	
+tsol_wbps	family_vote_matched	production hc loci: family != bits family_cluster	43	
+tsol_wbps	prod_hc_to_bits_v2	production_hc	1467	
+tsol_wbps	prod_hc_to_bits_v2	kept_hc	1413	
+tsol_wbps	prod_hc_to_bits_v2	lost_hc(matched bits locus not hc)	54	
+tsol_wbps	prod_hc_to_bits_v2	unmatched(no overlapping bits locus)	0	
+tsol_wbps	prod_hc_to_bits_v2	lost_reason:novel_with_<2_taxon_groups_and_<1_nonplaty_targets	27	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v2	lost_reason:tcov<0.3	18	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v2	lost_reason:repeat_like	6	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v2	lost_reason:evalue>1e-20	6	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v2	lost_reason:self_only	1	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v2	bits_v2_hc	1427	
+tsol_wbps	prod_hc_to_bits_v2	gained_hc(matched production locus not hc)	14	
+tsol_wbps	prod_hc_to_bits_v2	gained_unmatched(no overlapping production locus)	0	
+tsol_wbps	prod_hc_to_bits_v2	gained_prod_reason:evalue>1e-20	7	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v2	gained_prod_reason:tcov<0.3	7	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v2	gained_prod_reason:self_only	1	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v2	gained_prod_reason:low_complexity	1	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v2	gained_prod_reason:novel_with_<3_nonself_targets	1	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v0	production_hc	1467	
+tsol_wbps	prod_hc_to_bits_v0	kept_hc	1438	
+tsol_wbps	prod_hc_to_bits_v0	lost_hc(matched bits locus not hc)	29	
+tsol_wbps	prod_hc_to_bits_v0	unmatched(no overlapping bits locus)	0	
+tsol_wbps	prod_hc_to_bits_v0	lost_reason:tcov<0.3	18	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v0	lost_reason:repeat_like	6	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v0	lost_reason:evalue>1e-20	6	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v0	lost_reason:self_only	1	reason on the bits locus (a locus can have several)
+tsol_wbps	prod_hc_to_bits_v0	bits_v0_hc	1453	
+tsol_wbps	prod_hc_to_bits_v0	gained_hc(matched production locus not hc)	14	
+tsol_wbps	prod_hc_to_bits_v0	gained_unmatched(no overlapping production locus)	0	
+tsol_wbps	prod_hc_to_bits_v0	gained_prod_reason:evalue>1e-20	7	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v0	gained_prod_reason:tcov<0.3	7	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v0	gained_prod_reason:self_only	1	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v0	gained_prod_reason:low_complexity	1	reason on the production locus
+tsol_wbps	prod_hc_to_bits_v0	gained_prod_reason:novel_with_<3_nonself_targets	1	reason on the production locus
+tsol_wbps	prod_novel_hc_to_bits_v1	keeps_hc	45	
+tsol_wbps	prod_novel_hc_to_bits_v1	loses_hc	5	
+tsol_wbps	prod_novel_hc_to_bits_v1	lost_reason:novel_with_<3_nonself_support_clusters	4	
+tsol_wbps	prod_novel_hc_to_bits_v1	lost_reason:repeat_like	1	
+tsol_wbps	prod_novel_hc_to_bits_v1	lost_reason:evalue>1e-20	1	
+tsol_wbps	prod_novel_hc_to_bits_v2	loses_hc	27	
+tsol_wbps	prod_novel_hc_to_bits_v2	keeps_hc	23	
+tsol_wbps	prod_novel_hc_to_bits_v2	lost_reason:novel_with_<2_taxon_groups_and_<1_nonplaty_targets	27	
+tsol_wbps	prod_novel_hc_to_bits_v2	lost_reason:repeat_like	1	
+tsol_wbps	prod_novel_hc_to_bits_v2	lost_reason:evalue>1e-20	1	
+tsol_wbps	prod_novel_hc_lost_v1_by_support_rule	loci	4	
+tsol_wbps	prod_novel_hc_lost_v1_by_support_rule	sum_nonself_targets	17	
+tsol_wbps	prod_novel_hc_lost_v1_by_support_rule	sum_targets_protected_platyhelminthes	17	protected = kept as singleton c50 representatives in the library (flatworm sequences)
+tsol_wbps	prod_novel_hc_lost_v1_by_support_rule	sum_support_clusters(50% id)	7	
+tsol_wbps	prod_novel_hc_lost_v1_by_support_rule	sum_protected_targets_collapsed_at_50pct	10	
+tsol_wbps	prod_novel_hc_lost_v1_by_support_rule	loci_all_nonself_support_platy	4	

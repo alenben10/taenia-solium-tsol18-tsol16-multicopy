@@ -1,0 +1,6 @@
+tier	n_loci	n_clean	n_high_confidence	n_adhesome_set	n_adhesome_set_novel	n_clean_annotated	n_clean_partially_annotated	n_clean_novel	n_hc_novel	n_clean_family_domain_confirmed	n_hc_family_domain_confirmed	n_clean_no_pfam_signature	n_self_only	n_repeat_like	n_low_complexity	median_tcov_clean	median_nonself_targets_clean
+core_adhesion	3836	3293	1279	241	15	2905	124	264	50	205	195	123	193	384	123	0.2128	3.0
+ecm	386	323	120	11	0	300	5	18	0	2	11	0	0	25	38	0.2073	2.0
+legacy_not_adhesion	121	117	45	10	0	110	3	4	0	17	10	0	3	0	1	0.2707	2.0
+junction_cytoplasmic	1568	45	23	19	0	42	2	1	0	3	3	30	1521	1521	6	0.4385	2.0
+unassigned	1	1	0	0	0	1	0	0	0	0	0	1	0	0	0	0.2291	1.0

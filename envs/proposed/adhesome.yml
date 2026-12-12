@@ -1,0 +1,48 @@
+# Conda environment for the Taenia solium adhesome v2 redesign.
+# Create with:
+#   conda env create -f workflow/00_env/environment.yml        (libmamba solver)
+# Exact reproduction: environment.lock.yml (conda env export, with builds) or
+#   conda create -n adhesome --file workflow/00_env/environment.explicit.txt   (bit-exact, linux-64)
+# Tool versions: VERSIONS.txt (regenerate with record_versions.sh).
+# Solved as ONE env with strict channel priority (CONDA_CHANNEL_PRIORITY=strict).
+# Note: orthofinder's launcher uses `#!/usr/bin/env python3`, so activate the env (or put
+# its bin/ first on PATH) before calling it; calling the absolute path from another
+# python environment fails with "No module named Bio".
+name: adhesome
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - biopython
+  - pytest
+  - pyhmmer
+  - hmmer
+  - seqkit
+  - bedtools
+  - gffread
+  - miniprot
+  - diamond
+  - mafft
+  - trimal
+  - iqtree
+  - orthofinder
+  - compleasm
+  - ncbi-datasets-cli
+  - curl
+  - wget
+  - pigz
+  # --- proposed (R3-03): tools used by stages that run in `adhesome`, now declared explicitly ---------------
+  - mmseqs2=20.ae60e        # CPU build of the GPU release commit; tests/v2, 02_library, 04_loci_next (now only an orthofinder dependency)
+  - blast=2.17.0            # 10_antigen_family (blastp/blastn/makeblastdb), 09 07b, 14; now only an orthofinder dependency
+  - aria2=1.37.0            # 08_adhesome/00_install_interproscan.sh:14 (now taken from adhesome-quant)
+  - minimap2=2.28           # 11_integration join_loci.py:55, 01_validate_crosswalk.py:53, 09_inventory_manifest.py:105;
+                            # 04_loci_next/cross_assembly.py; 10 42_synteny.py:56, 37_extra_species_raw.py:129 (adhesome-antigen)
+  - samtools=1.21           # 10 13_rnaseq_support.py:20, 26/29/06_call_loci/fig_maps; 14 31_egg_bam_evidence.py:32 (adhesome-antigen)

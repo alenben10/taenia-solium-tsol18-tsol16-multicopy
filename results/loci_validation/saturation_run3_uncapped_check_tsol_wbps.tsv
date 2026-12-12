@@ -1,0 +1,10 @@
+stratum	N_population	n_sampled	n_done	residues_done	pass1_hsps	uncapped_hsps	pass1_rows_not_reproduced	orfs_with_hit_uncapped	orfs_lost_any	lost_hsps	best_lost_evalue	best_lost_bits	lost_rank_min	lost_rank_median	orfs_lost_anchor_E	lost_anchor_hsps_E	ub95_frac_orfs_lost_anchor_E	orfs_lost_anchor_bits60	lost_anchor_hsps_bits60	ub95_frac_orfs_lost_anchor_bits60	orfs_lost_anchor_bits68	lost_anchor_hsps_bits68	ub95_frac_orfs_lost_anchor_bits68	orfs_lost_anchor_bits75	lost_anchor_hsps_bits75	ub95_frac_orfs_lost_anchor_bits75	note
+nb_rank	464	274	274	44605	48440	48510	0	274	41	70	2.078e-10	70.0	4003	6302	0	0	0.01087	0	0	0.01087	0	0	0.01087	0	0	0.01087	
+acc100_999_deep	219	25	25	3717	5901	5902	0	25	1	1	0.0003245	42.0	7202	7202	0	0	0.1129	0	0	0.1129	0	0	0.1129	0	0	0.1129	
+acc10_99_deep	290	25	25	3763	1243	1247	0	25	3	4	7.765e-05	47.0	5006	16887	0	0	0.1129	0	0	0.1129	0	0	0.1129	0	0	0.1129	
+acc1_9_deep	129	25	25	4196	98	98	0	25	0	0					0	0	0.1129	0	0	0.1129	0	0	0.1129	0	0	0.1129	
+acc100_999_shallow	323	25	25	3644	3103	3103	0	25	0	0					0	0	0.1129	0	0	0.1129	0	0	0.1129	0	0	0.1129	
+acc10_99_shallow	3898	25	25	3088	665	665	0	25	0	0					0	0	0.1129	0	0	0.1129	0	0	0.1129	0	0	0.1129	
+acc1_9_shallow	17242	25	25	3003	61	61	0	25	0	0					0	0	0.1129	0	0	0.1129	0	0	0.1129	0	0	0.1129	
+hitless	2464666	500	500	25490	0	0	0	0	0	0					0	0	0.005974	0	0	0.005974	0	0	0.005974	0	0	0.005974	hit-less in pass 1; orfs_with_hit_uncapped must be 0
+ALL_NOT_SATURATED_weighted	2487231		924				0		45 (est. population 113.0)	75 (est. population 173.7)					0 (est. population 0.0)	0	0.006925	0 (est. population 0.0)	0	0.006925	0 (est. population 0.0)	0	0.006925	0 (est. population 0.0)	0	0.006925	population-weighted over not-saturated strata; ub95 = sum_h N_h*UB_h / N (conservative)

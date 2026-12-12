@@ -1,0 +1,30 @@
+assembly	track	contig	contig_len	locus	start	end	strand	orthogroup	completeness	source	in_family_loci_tsv	family_class_r1	named_type_call_r1	canonical_small_antigen_r1	type_group	label
+tsol_wbps	OG004	pathogen_TSM_contig_00794	38278	tsol_wbps:L011	2	1301	-	OG003	partial_contig_edge	miniprot	True	OAF_member	45W_d2	True	45W	TSO45-4B (edge)
+tsol_wbps	OG004	pathogen_TSM_contig_00794	38278	tsol_wbps:O158	4729	6317	-	NA	ORF_fragment	orf_only	True	OAF_member	divergent_unnamed	False	unnamed	
+tsol_wbps	OG004	pathogen_TSM_contig_00794	38278	tsol_wbps:L012	15174	17366	-	OG004	complete	miniprot	True	OAF_member	Tso31_d2	True	Tso31	Tso31
+tsol_wbps	OG004	pathogen_TSM_contig_00794	38278	tsol_wbps:L013	22551	22943	+	OG005	incomplete_alignment	miniprot	True	OAF_member	divergent_unnamed	True	unnamed	Tso31-like
+tsol_wbps	OG004	pathogen_TSM_contig_00794	38278	tsol_wbps:L014	35248	36640	+	OG006	disrupted	miniprot	True	OAF_member	45W_d1	True	45W	TSO45-like (TsM_000794200) ψ
+tsol_wbps	OG020	pathogen_TSM_contig_01408	18098	tsol_wbps:L050	1843	2986	+	OG020	complete	miniprot	True	OAF_member	18K	True	18K	TSOL18
+tsol_wbps	OG020	pathogen_TSM_contig_01408	18098	tsol_wbps:O167	12288	12599	+	NA	ORF_fragment	orf_only	False	OAF_member	divergent_unnamed	True	unnamed	+
+tsol_wbps	OG030	pathogen_TSM_contig_02541	6665	tsol_wbps:L079	3245	5749	+	OG030	complete	miniprot	True	OAF_member	16K	True	16K	TSOL16
+tsol_mex	OG004	MIEF01007009.1	62230	tsol_mex:L091	4626	6018	-	OG006	disrupted	miniprot	True	OAF_member	45W_d1	True	45W	TSO45-like (TsM_000794200) ψ
+tsol_mex	OG004	MIEF01007009.1	62230	tsol_mex:L092	18323	18715	-	OG005	incomplete_alignment	miniprot	True	OAF_member	divergent_unnamed	True	unnamed	Tso31-like
+tsol_mex	OG004	MIEF01007009.1	62230	tsol_mex:L093	23900	26092	+	OG004	complete	miniprot	True	OAF_member	Tso31_d2	True	Tso31	Tso31
+tsol_mex	OG004	MIEF01007009.1	62230	tsol_mex:O196	34949	36537	+	NA	ORF_fragment	orf_only	True	OAF_member	divergent_unnamed	False	unnamed	
+tsol_mex	OG004	MIEF01007009.1	62230	tsol_mex:L094	39965	41690	+	OG003	complete	miniprot	True	OAF_member	45W_d2	True	45W	TSO45-4B
+tsol_mex	OG004	MIEF01007009.1	62230	tsol_mex:L095	46916	48857	+	OG018	complete	miniprot	True	OAF_member	45W_d2	True	45W	TSO45-like (TsM_001089600)
+tsol_mex	OG020	MIEF01007865.1	26440	tsol_mex:L115	2429	3572	+	OG020	complete	miniprot	True	OAF_member	18K	True	18K	TSOL18
+tsol_mex	OG020	MIEF01007865.1	26440	tsol_mex:O205	12871	13182	+	NA	ORF_fragment	orf_only	False	OAF_member	divergent_unnamed	True	unnamed	+
+tsol_mex	OG030	MIEF01009986.1	19585	tsol_mex:L154	5421	7925	+	OG030	complete	miniprot	True	OAF_member	16K	True	16K	TSOL16
+tsol_hua	OG004	AOMU01002834.1	31742	tsol_hua:L035	1	1357	-	OG003	partial_contig_edge	miniprot	True	OAF_member	45W_d2	True	45W	TSO45-4B (edge)
+tsol_hua	OG004	AOMU01002834.1	31742	tsol_hua:O136	4785	6373	-	NA	ORF_fragment	orf_only	True	OAF_member	divergent_unnamed	False	unnamed	
+tsol_hua	OG004	AOMU01002834.1	31742	tsol_hua:L036	15230	17422	-	OG004	complete	miniprot	True	OAF_member	Tso31_d2	True	Tso31	Tso31
+tsol_hua	OG004	AOMU01002834.1	31742	tsol_hua:L037	30719	31742	+	OG006	partial_contig_edge	miniprot	True	OAF_member	45W_d1	True	45W	TSO45-like (TsM_000794200) (edge)
+tsol_hua	OG020	AOMU01001494.1	4721	tsol_hua:L021	1899	3042	+	OG020	complete	miniprot	True	OAF_member	18K	True	18K	TSOL18
+tsol_hua	OG030	AOMU01001931.1	5830	tsol_hua:L024	2487	4990	+	OG030	complete	miniprot	True	OAF_member	16K	True	16K	TSOL16
+tsol_pun	OG004	JSUL01000985.1	33325	tsol_pun:L008	1042	2767	-	OG003	complete	miniprot	True	OAF_member	45W_d2	True	45W	TSO45-4B
+tsol_pun	OG004	JSUL01000985.1	33325	tsol_pun:O121	6195	7783	-	NA	ORF_fragment	orf_only	True	OAF_member	divergent_unnamed	False	unnamed	
+tsol_pun	OG004	JSUL01000985.1	33325	tsol_pun:L009	16640	18832	-	OG004	complete	miniprot	True	OAF_member	Tso31_d2	True	Tso31	Tso31
+tsol_pun	OG004	JSUL01000985.1	33325	tsol_pun:L010	32129	33209	+	OG006	disrupted	miniprot	True	OAF_member	45W_d1	True	45W	TSO45-like (TsM_000794200) ψ
+tsol_pun	OG020	JSUL01003484.1	4721	tsol_pun:L059	1680	2823	-	OG020	complete	miniprot	True	OAF_member	18K	True	18K	TSOL18
+tsol_pun	OG030	JSUL01003179.1	5887	tsol_pun:L051	897	3401	-	OG030	complete	miniprot	True	OAF_member	16K	True	16K	TSOL16

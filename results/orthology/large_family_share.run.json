@@ -1,0 +1,81 @@
+{
+ "baseline_bin": "single_copy_all7",
+ "inputs": {
+  "n7": {
+   "exists": true,
+   "md5": "9d6795bf06a707d69345a4a5d9225adb",
+   "path": "data/orthology/orthofinder/run/Results_ultrasens/Phylogenetic_Hierarchical_Orthogroups/N7.tsv"
+  },
+  "oaf_members": {
+   "exists": true,
+   "md5": "623911b97e9646362afb29b4752c0f08",
+   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_family_members.tsv"
+  },
+  "onca_like": {
+   "exists": true,
+   "md5": "4b795ba9a2ea1cd4996f66435fb44064",
+   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_oncA_like.tsv"
+  },
+  "orthogroups": {
+   "exists": true,
+   "md5": "a5d7745fbbe15e26f604014b3d2a1704",
+   "path": "data/orthology/orthofinder/run/Results_ultrasens/Orthogroups/Orthogroups.tsv"
+  },
+  "panel_membership": {
+   "exists": true,
+   "md5": "b062adaf9f5f78d475a25b3ccfbd6e03",
+   "path": "results/host_interface/panel_membership_all_species.tsv"
+  },
+  "te_pfam_accessions": {
+   "exists": true,
+   "md5": "ce214050d5d39892693e4827e5a6a6f0",
+   "path": "workflow/09_orthology/te_pfam_accessions.tsv"
+  }
+ },
+ "k_matched": 50,
+ "n_multilabel_oaf_and_oncA_like": 24,
+ "n_units": {
+  "N7_Taeniidae_HOG": 12264,
+  "root_OG_with_taeniid": 9654
+ },
+ "reviewer_check": {
+  "median_share": {
+   "egra": 0.0551,
+   "emul": 0.0663,
+   "htae": 0.0462,
+   "tasi": 0.1927,
+   "tmul": 0.2193,
+   "tsag": 0.2053,
+   "tsol_wbps": 0.1303
+  },
+  "n_root_ogs_ge56": 86,
+  "pooled_share": {
+   "egra": 0.0613,
+   "emul": 0.0729,
+   "htae": 0.0523,
+   "tasi": 0.21,
+   "tmul": 0.254,
+   "tsag": 0.2246,
+   "tsol_wbps": 0.1249
+  }
+ },
+ "script": "workflow/09_orthology/21_large_family_share.py",
+ "size_bins": [
+  "2-6",
+  "7-13",
+  "14-27",
+  "28-55",
+  ">=56"
+ ],
+ "te_suspect_rule": {
+  "min_frac_members_without_pfam": 0.8,
+  "min_total_taeniid_copies": 56
+ },
+ "versions": {
+  "matplotlib": "3.11.2",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "python": "3.11.18",
+  "scipy": "1.17.1"
+ }
+}

@@ -1,0 +1,20 @@
+[2026-12-11T15:51:04-0500] driver start pid=1132378 host=berg lib=c50 threads_search=12 datasets='tsol_wbps tsol_mex tsol_hua tsol_pun' git=d812e27
+[2026-12-11T15:51:04-0500] tsol_wbps: begin (genome /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/genomes/raw/wbps/taenia_solium.PRJNA170813.WBPS19.genomic.fa.gz)
+[2026-12-11T15:51:08-0500] tsol_wbps: 3 mitochondrial contig(s)
+[2026-12-11T15:51:08-0500] tsol_wbps: step mito done (4 s)
+[2026-12-12T01:25:52-0500] tsol_wbps: step search done (34484 s)
+[2026-12-12T02:13:29-0500] tsol_wbps: step self done (2857 s)
+[2026-12-12T02:15:22-0500] tsol_wbps: step loci done (113 s)
+[2026-12-12T02:15:23-0500] tsol_wbps: step annot done (1 s)
+[2026-12-12T02:15:23-0500] tsol_wbps: DONE
+[2026-12-12T02:15:23-0500] tsol_mex: begin (genome /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/genomes/tsol_mex.GCA_001870725.1.fcs_clean.fna.gz)
+[2026-12-12T02:15:24-0500] tsol_mex: 2 mitochondrial contig(s)
+[2026-12-12T02:15:24-0500] tsol_mex: step mito done (1 s)
+[2026-12-12T11:47:08-0500] tsol_mex: step search done (34304 s)
+[2026-12-12T12:36:27-0500] tsol_mex: step self done (2959 s)
+[2026-12-12T12:38:17-0500] tsol_mex: step loci done (110 s)
+[2026-12-12T12:38:18-0500] tsol_mex: step annot done (1 s)
+[2026-12-12T12:38:18-0500] tsol_mex: DONE
+[2026-12-12T12:38:18-0500] tsol_hua: begin (genome /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/genomes/tsol_hua.GCA_002082475.1.fcs_clean.fna.gz)
+[2026-12-12T12:38:19-0500] tsol_hua: 9 mitochondrial contig(s)
+[2026-12-12T12:38:19-0500] tsol_hua: step mito done (1 s)

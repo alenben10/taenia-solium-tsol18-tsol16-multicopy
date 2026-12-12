@@ -1,0 +1,17 @@
+tag	species	family_order	level	assembly_or_annotation	genes_or_loci_searched	OAF_total	OAF_canonical_small_antigen	OAF_with_generic_FnIII_units	OAF_oncA_mixed	oncA_like_total	oncA_only	family_associated_noFnIII	FnIII_ambiguous	generic_FnIII	OAF_total_per_10k_genes	OAF_canonical_small_antigen_per_10k_genes	oncA_like_total_per_10k_genes	family_associated_noFnIII_per_10k_genes	FnIII_ambiguous_per_10k_genes	n_family_units	n_family_units_complete	n_loci_miniprot	n_loci_orf_only	OAF_complete_alignment_loci	OAF_orf_only_loci	OAF_n_arrays_ge2	OAF_loci_in_arrays	OAF_largest_array	oncA_n_arrays_ge2	oncA_loci_in_arrays	oncA_largest_array
+tcra	Taenia crassiceps	Taeniidae (Cyclophyllidea)	proteome	tcra	10553	19	11.0	0.0	2.0	11	9.0	0.0	3	55	18.0	10.42	10.42	0.0	2.84	36.0	29.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+hdim	Hymenolepis diminuta	Hymenolepididae (Cyclophyllidea)	proteome	hdim	14956	0	0.0	0.0	0.0	0	0.0	0.0	2	93	0.0	0.0	0.0	0.0	1.34	0.0	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+hdim_wbps	Hymenolepis diminuta	Hymenolepididae (Cyclophyllidea)	proteome	hdim_wbps	19306	0	0.0	0.0	0.0	0	0.0	0.0	1	64	0.0	0.0	0.0	0.0	0.52	0.0	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+hnan	Hymenolepis nana	Hymenolepididae (Cyclophyllidea)	proteome	hnan	13777	0	0.0	0.0	0.0	0	0.0	0.0	0	73	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+dcan	Dipylidium caninum	Dipylidiidae (Cyclophyllidea)	genome	primary_excluding_contaminant_contigs	4	0	0.0	0.0	0.0	0	0.0	0.0	0	1	NA	NA	NA	NA	NA	0.0	0.0	3.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+dcan	Dipylidium caninum	Dipylidiidae (Cyclophyllidea)	genome	all_contigs	23	5	5.0	0.0	0.0	4	4.0	1.0	1	1	NA	NA	NA	NA	NA	11.0	6.0	19.0	4.0	1.0	1.0	0.0	0.0	1.0	0.0	0.0	1.0
+mexp	Moniezia expansa	Anoplocephalidae (Cyclophyllidea)	genome	all_contigs	3	0	0.0	0.0	0.0	0	0.0	0.0	0	0	NA	NA	NA	NA	NA	0.0	0.0	3.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+tpis	Taenia pisiformis	Taeniidae (Cyclophyllidea)	genome	all_contigs	475	275	239.0	19.0	0.0	140	140.0	1.0	19	10	NA	NA	NA	NA	NA	555.0	529.0	254.0	221.0	24.0	165.0	26.0	234.0	47.0	29.0	78.0	10.0
+thyd	Taenia hydatigena	Taeniidae (Cyclophyllidea)	genome	all_contigs	1232	715	684.0	15.0	0.0	318	318.0	30.0	79	17	NA	NA	NA	NA	NA	1335.0	1176.0	704.0	528.0	106.0	394.0	108.0	579.0	53.0	50.0	143.0	17.0
+tcra	Taenia crassiceps	Taeniidae (Cyclophyllidea)	genome	all_contigs	196	114	90.0	14.0	0.0	61	61.0	3.0	6	6	NA	NA	NA	NA	NA	301.0	285.0	94.0	102.0	12.0	64.0	13.0	106.0	22.0	16.0	52.0	6.0
+hdim	Hymenolepis diminuta	Hymenolepididae (Cyclophyllidea)	genome	all_contigs	13	0	0.0	0.0	0.0	0	0.0	0.0	0	1	NA	NA	NA	NA	NA	0.0	0.0	12.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+hnan	Hymenolepis nana	Hymenolepididae (Cyclophyllidea)	genome	all_contigs	1	0	0.0	0.0	0.0	0	0.0	0.0	0	0	NA	NA	NA	NA	NA	0.0	0.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+tsag	Taenia saginata	Taeniidae (Cyclophyllidea)	genome_positive_control	r1_locus_builder_31c	388	167	NA	NA	NA	138	NA	NA	3	19	NA	NA	NA	NA	NA	NA	NA	338.0	50.0	NA	NA	NA	NA	NA	NA	NA	NA
+tsag	Taenia saginata	Taeniidae (Cyclophyllidea)	genome_positive_control	locus_membership_r1	385	167	NA	NA	NA	138	NA	NA	3	19	NA	NA	NA	NA	NA	NA	NA	338.0	47.0	NA	NA	NA	NA	NA	NA	NA	NA
+emul	Echinococcus multilocularis	Taeniidae (Cyclophyllidea)	genome_positive_control	r1_locus_builder_31c	39	25	NA	NA	NA	4	NA	NA	1	0	NA	NA	NA	NA	NA	NA	NA	28.0	11.0	NA	NA	NA	NA	NA	NA	NA	NA
+emul	Echinococcus multilocularis	Taeniidae (Cyclophyllidea)	genome_positive_control	locus_membership_r1	39	25	NA	NA	NA	4	NA	NA	1	0	NA	NA	NA	NA	NA	NA	NA	28.0	11.0	NA	NA	NA	NA	NA	NA	NA	NA

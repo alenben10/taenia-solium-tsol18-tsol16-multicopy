@@ -1,0 +1,144 @@
+{
+  "pfam_release": "39.0",
+  "n_pfam_models_full": 53275,
+  "n_models_subset": 7889,
+  "subset_definition": "results/adhesome/outgroups/clansubset_families.tsv (10_clansubset_families.py)",
+  "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+  "pfam_hmm_gz_md5": "743b20dde4c846dfd67ef30913a4c7b3",
+  "pyhmmer": "0.12.3",
+  "cut": "gathering (--cut_ga)",
+  "Z": 53275,
+  "domZ": 53275,
+  "clan_resolution": "workflow/05_domains/pfam_scan.py resolve() imported",
+  "cpus": 1,
+  "species": {
+    "tsol_wbps": {
+      "proteome": "data/proteomes/tsol_wbps.longest_isoform.faa",
+      "proteome_md5": "3bbe43fed304c7676cd9b4951a39b1cd",
+      "n_proteins": 12356,
+      "n_residues": 5094376,
+      "n_domains_raw": 6867,
+      "n_domains_resolved": 5093,
+      "runtime_s": 214.3,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.raw.tsv",
+        "results/adhesome/outgroups/clansubset_validation/tsol_wbps.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T04:49:22Z"
+    },
+    "gsal": {
+      "proteome": "data/outgroups/gsal.longest_isoform.faa",
+      "proteome_md5": "c712c37e475f3dc0536971197b4768af",
+      "n_proteins": 15411,
+      "n_residues": 4659077,
+      "n_domains_raw": 6217,
+      "n_domains_resolved": 4568,
+      "runtime_s": 200.9,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/domains/gsal.pfam.clansubset.raw.tsv",
+        "results/domains/gsal.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T05:59:16Z"
+    },
+    "fhep": {
+      "proteome": "data/outgroups/fhep.longest_isoform.faa",
+      "proteome_md5": "4440ac7ae1e3b8f83e4ad1abdc00a61a",
+      "n_proteins": 15986,
+      "n_residues": 7389784,
+      "n_domains_raw": 8705,
+      "n_domains_resolved": 6455,
+      "runtime_s": 349.5,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/domains/fhep.pfam.clansubset.raw.tsv",
+        "results/domains/fhep.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T04:58:45Z"
+    },
+    "lgig": {
+      "proteome": "data/outgroups/lgig.longest_isoform.faa",
+      "proteome_md5": "ae471e0f076b1d035a566fc79f261a73",
+      "n_proteins": 23656,
+      "n_residues": 8978660,
+      "n_domains_raw": 17391,
+      "n_domains_resolved": 11929,
+      "runtime_s": 419.8,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/domains/lgig.pfam.clansubset.raw.tsv",
+        "results/domains/lgig.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T05:05:45Z"
+    },
+    "ctel": {
+      "proteome": "data/outgroups/ctel.longest_isoform.faa",
+      "proteome_md5": "58cc48746f929948f5f7e1de24817b2d",
+      "n_proteins": 31824,
+      "n_residues": 11381324,
+      "n_domains_raw": 22602,
+      "n_domains_resolved": 15586,
+      "runtime_s": 511.0,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/domains/ctel.pfam.clansubset.raw.tsv",
+        "results/domains/ctel.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T05:14:16Z"
+    },
+    "mgig": {
+      "proteome": "data/outgroups/mgig.longest_isoform.faa",
+      "proteome_md5": "d57c8c59f0871a2aa14220a44cb8cef2",
+      "n_proteins": 30270,
+      "n_residues": 14952885,
+      "n_domains_raw": 27972,
+      "n_domains_resolved": 18914,
+      "runtime_s": 710.7,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/domains/mgig.pfam.clansubset.raw.tsv",
+        "results/domains/mgig.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T05:26:07Z"
+    },
+    "smed": {
+      "proteome": "data/proteomes/smed.longest_isoform.faa",
+      "proteome_md5": "583d5429623b4d8a011c020359353716",
+      "n_proteins": 17294,
+      "n_residues": 8933024,
+      "n_domains_raw": 13185,
+      "n_domains_resolved": 9437,
+      "runtime_s": 380.0,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.raw.tsv",
+        "results/adhesome/outgroups/clansubset_validation/smed.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T05:32:27Z"
+    },
+    "hsap": {
+      "proteome": "data/proteomes/hsap.longest_isoform.faa",
+      "proteome_md5": "13217d8bb9fcff0b2729fc69e8dde520",
+      "n_proteins": 20647,
+      "n_residues": 11453412,
+      "n_domains_raw": 27655,
+      "n_domains_resolved": 19201,
+      "runtime_s": 614.1,
+      "cpus": 1,
+      "subset_t_list_md5": "e0317f8b46dd5c1a977ccab19dc926e4",
+      "outputs": [
+        "results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.raw.tsv",
+        "results/adhesome/outgroups/clansubset_validation/hsap.pfam.clansubset.tsv"
+      ],
+      "finished_utc": "2026-12-12T05:42:41Z"
+    }
+  }
+}

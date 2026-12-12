@@ -1,0 +1,161 @@
+# data/ directories (two levels) with size (du -k, nice/ionice), purpose, regeneration and verdict; round-1 integration 2026-12-12 09:30.
+# Nothing was deleted. Free disk at the time (df -h of the data volume): 3.7T size, 3.1T used, 402G available (89%). data/ total 386.1 GB.
+# Verdicts: regenerable_intermediate = safe deletion candidate; expensive_keep; not_regenerable_keep (not re-fetchable, production / driver inputs, frozen provenance).
+path	size_gb	what	regenerated_by_and_cost	verdict	verdict_source
+data/analysis	0.0	small legacy/analysis files	-	not_regenerable_keep	assessed
+data/annotation	0.363	WBPS19 / GenBank annotations (GFF3); read by the driver post-processing	01_data (download)	not_regenerable_keep	assessed
+data/annotation/checksums	0.0	sub-directory of data/annotation (WBPS19 / GenBank annotations (GFF3); read by the driver post)	see data/annotation	not_regenerable_keep	inherited from parent
+data/annotation/raw	0.362	sub-directory of data/annotation (WBPS19 / GenBank annotations (GFF3); read by the driver post)	see data/annotation	not_regenerable_keep	inherited from parent
+data/antigen_family	20.939	module 10 genomes, searches, curated models, alignments	workflow/10_antigen_family README	expensive_keep	assessed
+data/antigen_family/curation	0.0	curated T. solium models (hand curation)	-	not_regenerable_keep	assessed
+data/antigen_family/genome_search	5.66	round-0 genome searches (miniprot / six-frame ORF scans) superseded by genome_search_r1	10 05_genome_search.sh	regenerable_intermediate	assessed
+data/antigen_family/genome_search_r1	0.506	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/genomes	2.209	downloaded taeniid genomes (round 0)	10 01_fetch_genomes.sh (NCBI/WBPS download)	regenerable_intermediate	assessed
+data/antigen_family/genomes_r1	1.56	downloaded genomes of the round-1 extra species	10 30_fetch_genomes_r1.sh	regenerable_intermediate	assessed
+data/antigen_family/genomes_tsol	0.461	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/loci	0.028	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/phylogeny	0.003	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/phylogeny_r1	0.307	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/profiles	0.133	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/published_map	0.001	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/r1	1.838	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/r1_recall	1.091	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/refseqs	0.001	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/rnaseq	7.052	HISAT2 BAMs of egg + cyst libraries; read by 06 steps 10-18 and 14's 31_egg_bam_evidence.py	10 07_rnaseq_align.sh (~3-4 h)	expensive_keep	assessed
+data/antigen_family/round0_snapshot	0.005	frozen round-0 results (baseline of r0/r1 comparisons; md5 recorded)	cannot be regenerated after the code changed	not_regenerable_keep	assessed
+data/antigen_family/search	0.046	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/synteny	0.021	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/variation	0.001	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/wga	0.017	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/antigen_family/work	0.0	sub-directory of data/antigen_family (module 10 genomes, searches, curated models, alignments)	see data/antigen_family	expensive_keep	inherited from parent
+data/assembly_qc	4.014	compleasm genome-mode work dirs; summaries already in results/assembly_qc/completeness.tsv	workflow/07_run/run_completeness.sh (~15 min per assembly x lineage; operator script)	regenerable_intermediate	assessed
+data/assembly_qc/mb_downloads	0.89	compleasm lineage downloads for genome mode	re-download by compleasm	regenerable_intermediate	assessed
+data/assembly_qc/tmp	0.0	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_hua.metazoa_odb10	0.38	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_hua.metazoa_odb12	0.384	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_mex.metazoa_odb10	0.395	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_mex.metazoa_odb12	0.399	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_pun.metazoa_odb10	0.38	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_pun.metazoa_odb12	0.381	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_wbps.metazoa_odb10	0.403	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/assembly_qc/tsol_wbps.metazoa_odb12	0.402	sub-directory of data/assembly_qc (compleasm genome-mode work dirs; summaries already in result)	see data/assembly_qc	regenerable_intermediate	inherited from parent
+data/demo	0.0	synthetic demo inputs (tests)	-	not_regenerable_keep	assessed
+data/genomes	0.26	the four T. solium assemblies (FCS-cleaned); read by the running driver	01_data (download + FCS-GX) - keep while the driver runs	not_regenerable_keep	assessed
+data/genomes/checksums	0.0	sub-directory of data/genomes (the four T. solium assemblies (FCS-cleaned); read by the run)	see data/genomes	not_regenerable_keep	inherited from parent
+data/genomes/raw	0.148	sub-directory of data/genomes (the four T. solium assemblies (FCS-cleaned); read by the run)	see data/genomes	not_regenerable_keep	inherited from parent
+data/interpro	56.07	module 08 InterProScan install, runs and work tables	workflow/08_adhesome	expensive_keep	assessed
+data/interpro/adhesome_work	0.009	module-08 per-gene work tables (read by modules 08 / 11)	08 steps 20-60 (minutes, but needs InterProScan outputs)	expensive_keep	assessed
+data/interpro/api	0.0	sub-directory of data/interpro (module 08 InterProScan install, runs and work tables)	see data/interpro	expensive_keep	inherited from parent
+data/interpro/ascertainment	0.027	sub-directory of data/interpro (module 08 InterProScan install, runs and work tables)	see data/interpro	expensive_keep	inherited from parent
+data/interpro/candidates	0.009	sub-directory of data/interpro (module 08 InterProScan install, runs and work tables)	see data/interpro	expensive_keep	inherited from parent
+data/interpro/compleasm	0.115	sub-directory of data/interpro (module 08 InterProScan install, runs and work tables)	see data/interpro	expensive_keep	inherited from parent
+data/interpro/compleasm_lib	0.504	BUSCO metazoa/eukaryota odb12 lineage files (symlinked by 08b)	compleasm download	expensive_keep	assessed
+data/interpro/dist	6.555	InterProScan download tarball (6.5 GB) - redundant once unpacked	00_install_interproscan.sh re-downloads it (EBI keeps old versions)	regenerable_intermediate	assessed
+data/interpro/interproscan-5.78-109.0	48.807	InterProScan 5.78-109.0 installation (49 GB, never redistributed)	08_adhesome/00_install_interproscan.sh (download 6.5 GB + setup; md5 pinned)	expensive_keep	assessed
+data/interpro/out	0.039	InterProScan outputs of the 9,377 candidates (~5.5 h)	08 01_run_interproscan.sh	expensive_keep	assessed
+data/interpro/prefilter	0.001	sub-directory of data/interpro (module 08 InterProScan install, runs and work tables)	see data/interpro	expensive_keep	inherited from parent
+data/interpro/timing	0.001	sub-directory of data/interpro (module 08 InterProScan install, runs and work tables)	see data/interpro	expensive_keep	inherited from parent
+data/library	4.973	UniProt 2026_04 adhesion library, self set, clusters; input of the running driver	workflow/02_library/run_all.sh gives a DIFFERENT library after the next UniProt release (deposit Z1)	not_regenerable_keep	assessed
+data/library/clusters	0.792	sub-directory of data/library (UniProt 2026_04 adhesion library, self set, clusters; input )	see data/library	not_regenerable_keep	inherited from parent
+data/library/mmseqs	1.603	MMseqs2 clustering databases of the library (c90/c70/c50 intermediates)	02_library/05_cluster.py (~1 h CPU); library itself not re-fetchable, keep with it	expensive_keep	assessed
+data/library/queries	0.011	sub-directory of data/library (UniProt 2026_04 adhesion library, self set, clusters; input )	see data/library	not_regenerable_keep	inherited from parent
+data/library/records	0.841	sub-directory of data/library (UniProt 2026_04 adhesion library, self set, clusters; input )	see data/library	not_regenerable_keep	inherited from parent
+data/loci	0.212	production loci of the driver (+ operator post-processing); IN USE	workflow/07_run (minutes from the kept hit tables via 04_loci_next/rerun_dataset.sh, but the driver writes here now)	not_regenerable_keep	assessed
+data/loci/tsol_wbps	0.212	sub-directory of data/loci (production loci of the driver (+ operator post-processing); )	see data/loci	not_regenerable_keep	inherited from parent
+data/orthology	1.956	module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs	workflow/09_orthology/run_all.sh	expensive_keep	assessed
+data/orthology/antigen_search	0.124	sub-directory of data/orthology (module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs)	see data/orthology	expensive_keep	inherited from parent
+data/orthology/cafe	0.003	sub-directory of data/orthology (module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs)	see data/orthology	expensive_keep	inherited from parent
+data/orthology/egg_evidence	0.008	BAM evidence per egg library + frozen copy of the calibrated egg table (md5 in run.json)	14 31_egg_bam_evidence.py (2 min) / frozen copy	not_regenerable_keep	assessed
+data/orthology/flatworm_core	0.002	sub-directory of data/orthology (module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs)	see data/orthology	expensive_keep	inherited from parent
+data/orthology/host_diamond	0.06	sub-directory of data/orthology (module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs)	see data/orthology	expensive_keep	inherited from parent
+data/orthology/membership_inputs	0.0	frozen r1 membership tables (md5) used by 08/09/13/14	frozen copies; regenerating changes provenance	not_regenerable_keep	assessed
+data/orthology/mlig_clusters	0.006	sub-directory of data/orthology (module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs)	see data/orthology	expensive_keep	inherited from parent
+data/orthology/of_input	0.111	sub-directory of data/orthology (module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs)	see data/orthology	expensive_keep	inherited from parent
+data/orthology/orthofinder	1.599	OrthoFinder results (search 74 min + algorithm 25 min)	09 04_run_orthofinder.sh	expensive_keep	assessed
+data/orthology/screens	0.013	sub-directory of data/orthology (module 09 OrthoFinder run, DIAMOND, CAFE, membership inputs)	see data/orthology	expensive_keep	inherited from parent
+data/outgroups	0.867	outgroup proteomes, compleasm, clan-subset HMM	workflow/08_adhesome/outgroups/run_all.sh	expensive_keep	assessed
+data/outgroups/candidates	0.033	sub-directory of data/outgroups (outgroup proteomes, compleasm, clan-subset HMM)	see data/outgroups	expensive_keep	inherited from parent
+data/outgroups/checksums	0.0	sub-directory of data/outgroups (outgroup proteomes, compleasm, clan-subset HMM)	see data/outgroups	expensive_keep	inherited from parent
+data/outgroups/compleasm	0.048	sub-directory of data/outgroups (outgroup proteomes, compleasm, clan-subset HMM)	see data/outgroups	expensive_keep	inherited from parent
+data/outgroups/compleasm_lib	0.0	sub-directory of data/outgroups (outgroup proteomes, compleasm, clan-subset HMM)	see data/outgroups	expensive_keep	inherited from parent
+data/outgroups/gp50_seeds	0.0	sub-directory of data/outgroups (outgroup proteomes, compleasm, clan-subset HMM)	see data/outgroups	expensive_keep	inherited from parent
+data/outgroups/pfam_clansubset	0.566	copy of 7,889 Pfam HMMs (rebuildable subset)	08b 11_clansubset_scan.py rebuilds it from data/pfam	regenerable_intermediate	assessed
+data/outgroups/raw	0.104	sub-directory of data/outgroups (outgroup proteomes, compleasm, clan-subset HMM)	see data/outgroups	expensive_keep	inherited from parent
+data/pfam	4.012	Pfam-A 39.0 HMMs (+ decompressed Pfam-A.hmm 3.6 GB); read by 07_run/locus_domains.py of the running post-processing	01_data download; Pfam-A.hmm is re-decompressed by pfam_scan.ensure_hmm() - not while the driver runs	not_regenerable_keep	assessed
+data/pfam/checksums	0.0	sub-directory of data/pfam (Pfam-A 39.0 HMMs (+ decompressed Pfam-A.hmm 3.6 GB); read by)	see data/pfam	not_regenerable_keep	inherited from parent
+data/proteomes	0.171	one-protein-per-gene proteomes of the 15 core sets (input of every module)	01_data (minutes) - small, keep	not_regenerable_keep	assessed
+data/proteomes/checksums	0.0	sub-directory of data/proteomes (one-protein-per-gene proteomes of the 15 core sets (input of)	see data/proteomes	not_regenerable_keep	inherited from parent
+data/proteomes/raw	0.019	sub-directory of data/proteomes (one-protein-per-gene proteomes of the 15 core sets (input of)	see data/proteomes	not_regenerable_keep	inherited from parent
+data/raw	0.0	raw downloads of 01_data	01_data (download)	not_regenerable_keep	assessed
+data/reads	77.698	module 12 genomic reads (raw reads already deleted by the team: data/reads/logs/deleted_files.tsv)	workflow/12_reads (README_mapping/depth/variants)	expensive_keep	assessed
+data/reads/bam	20.133	genomic read alignments behind depth/variant results	12_reads 03_qc_map.sh (hours)	expensive_keep	assessed
+data/reads/bam_family	0.229	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/depth	13.794	per-base depth arrays derived from the BAMs	12_reads 11_depth.sh / 11_perbase_to_npy.py (minutes per library)	regenerable_intermediate	assessed
+data/reads/fastp	0.003	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/host	18.049	human / pig reference downloads + minimap2 host index (.mmi derivable)	12_reads 05_host_screen.sh (download + index ~30 min)	regenerable_intermediate	assessed
+data/reads/logs	0.003	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/meta	0.002	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/raw	0.0	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/ref	0.745	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/sra	0.0	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/targets	1.146	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/tmp	0.0	sub-directory of data/reads (module 12 genomic reads (raw reads already deleted by the te)	see data/reads	expensive_keep	inherited from parent
+data/reads/trimmed	18.883	trimmed genomic reads = the only on-disk copy (raw deleted); also the gDNA control of module 06	re-download (SRA) + fastp; network-bound	expensive_keep	assessed
+data/reads/variants	4.712	variant calls (genome-wide + family)	12_reads 20/31_call_*.sh (hours)	expensive_keep	assessed
+data/rnaseq	149.954	module 06 RNA-seq data and intermediates	workflow/06_expression/run_all.sh	expensive_keep	assessed
+data/rnaseq/.cpu_slots	0.0	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/antigen_locus_check	0.001	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/egg_calibration	2.614	egg-library fragment arrays, intergenic null placements (seed 20261211)	06 steps 10-13 (hours)	expensive_keep	assessed
+data/rnaseq/est	0.509	74,730 T. solium ESTs + alignments	06 steps 26-27 (network + minutes)	regenerable_intermediate	assessed
+data/rnaseq/fastp	0.018	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/fastq	113.117	raw FASTQ of the 33 public T. solium RNA-seq runs (ENA/SRA; md5 in manifests/rnaseq_*); all quantification, BAMs and calibrations are derived	06_expression/02_download_fastq.sh + 02b (~113 GB network, hours); NCBI .sra of SRR14668032 not saved (fallback ENA)	regenerable_intermediate	assessed
+data/rnaseq/hisat2	17.732	HISAT2 BAMs (first 10 M pairs of 33 libraries + egg) behind results/expression/splice_evidence	06 steps 20-25 (hours at 1-2 threads)	expensive_keep	assessed
+data/rnaseq/host_decoy	1.218	host-decoy re-quantification outputs (sensitivity)	06 steps 14-16	regenerable_intermediate	assessed
+data/rnaseq/index	6.39	salmon indices (decoy, host-decoy, screen)	06 steps 03/14 (index builds, ~1 h)	regenerable_intermediate	assessed
+data/rnaseq/logs	0.001	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/meta	0.0	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/ref	0.3	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/salmon	0.022	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/screen	8.033	contamination-screen salmon runs of the egg-evidence classes (step 17)	06_expression/17_egg_evidence_classes.py (salmon -p 2, < 1 h)	regenerable_intermediate	assessed
+data/rnaseq/tmp_sra	0.0	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/rnaseq/trimmed	0.0	sub-directory of data/rnaseq (module 06 RNA-seq data and intermediates)	see data/rnaseq	expensive_keep	inherited from parent
+data/search	4.316	production search outputs (hit tables, run records) and driver state; IN USE by the running driver	workflow/07_run/run_all_genomes.sh (GPU, ~10-13 h per assembly)	not_regenerable_keep	assessed
+data/search/driver_state	0.0	sub-directory of data/search (production search outputs (hit tables, run records) and driv)	see data/search	not_regenerable_keep	inherited from parent
+data/search/ref	0.0	sub-directory of data/search (production search outputs (hit tables, run records) and driv)	see data/search	not_regenerable_keep	inherited from parent
+data/search/targetdb	0.799	sub-directory of data/search (production search outputs (hit tables, run records) and driv)	see data/search	not_regenerable_keep	inherited from parent
+data/search/tsol_mex_c50	0.681	sub-directory of data/search (production search outputs (hit tables, run records) and driv)	see data/search	not_regenerable_keep	inherited from parent
+data/search/tsol_wbps_c50	2.379	sub-directory of data/search (production search outputs (hit tables, run records) and driv)	see data/search	not_regenerable_keep	inherited from parent
+data/search/tsol_wbps_self	0.457	sub-directory of data/search (production search outputs (hit tables, run records) and driv)	see data/search	not_regenerable_keep	inherited from parent
+data/search_validation	8.223	module 03/04 validation (WP-G) outputs	workflow/03_search_next, 04_loci_next	expensive_keep	assessed
+data/search_validation/bench	0.052	sub-directory of data/search_validation (module 03/04 validation (WP-G) outputs)	see data/search_validation	expensive_keep	inherited from parent
+data/search_validation/crossasm	2.673	cross-assembly placements (minimap2 / miniprot) and the semi-synthetic test	04_loci_next/cross_assembly.py (minutes-hour)	regenerable_intermediate	assessed
+data/search_validation/negctrl	0.267	sub-directory of data/search_validation (module 03/04 validation (WP-G) outputs)	see data/search_validation	expensive_keep	inherited from parent
+data/search_validation/pilot	0.093	sub-directory of data/search_validation (module 03/04 validation (WP-G) outputs)	see data/search_validation	expensive_keep	inherited from parent
+data/search_validation/rerun_pilot	0.063	sub-directory of data/search_validation (module 03/04 validation (WP-G) outputs)	see data/search_validation	expensive_keep	inherited from parent
+data/search_validation/rerun_tsol_wbps	0.849	sha256-checked COPIES of the WBPS hit tables + re-derived loci	04_loci_next/rerun_dataset.sh (25 min; inputs re-copied from data/search)	regenerable_intermediate	assessed
+data/search_validation/rerun_wbps_partial	0.559	re-derived loci of the partial run	rerun_dataset.sh	regenerable_intermediate	assessed
+data/search_validation/saturation	1.336	uncapped CPU re-search of 2,099 ORFs (~4 h CPU)	03_search_next/saturation_uncapped_check.sh	expensive_keep	assessed
+data/search_validation/support_clusters	0.003	sub-directory of data/search_validation (module 03/04 validation (WP-G) outputs)	see data/search_validation	expensive_keep	inherited from parent
+data/search_validation/targetdb_cpu	0.323	CPU target DBs for the validation copies	03_search_next/build_target_db.sh	regenerable_intermediate	assessed
+data/search_validation/te_filter	0.808	TE / copy-number filter work	04_loci_next/te_repeat_filter.py	regenerable_intermediate	assessed
+data/search_validation/wbps_partial	1.196	partial WBPS search output (GPU, earlier)	GPU re-search (not affordable on CPU)	expensive_keep	assessed
+data/topology	4.61	DeepSig / PredGPI / TMbed outputs and model weights	08 steps 10/12/13	expensive_keep	assessed
+data/topology/deepsig	0.02	sub-directory of data/topology (DeepSig / PredGPI / TMbed outputs and model weights)	see data/topology	expensive_keep	inherited from parent
+data/topology/hf_cache	4.501	ProtT5 encoder weights (HuggingFace, pinned revision); IN USE by TMbed runs of the gene-model agent	download (4.5 GB)	expensive_keep	assessed
+data/topology/predgpi	0.001	PredGPI clone (GPL; pinned commit)	git clone (envs/EXTERNAL_TOOLS.md)	not_regenerable_keep	assessed
+data/topology/predgpi_out	0.019	sub-directory of data/topology (DeepSig / PredGPI / TMbed outputs and model weights)	see data/topology	expensive_keep	inherited from parent
+data/topology/prott5	0.0	sub-directory of data/topology (DeepSig / PredGPI / TMbed outputs and model weights)	see data/topology	expensive_keep	inherited from parent
+data/topology/tmbed	0.003	sub-directory of data/topology (DeepSig / PredGPI / TMbed outputs and model weights)	see data/topology	expensive_keep	inherited from parent
+data/topology/uniprot	0.065	sub-directory of data/topology (DeepSig / PredGPI / TMbed outputs and model weights)	see data/topology	expensive_keep	inherited from parent
+data/xspecies_expression	47.422	module 13 cross-species expression	workflow/13_xspecies_expression/run_all.sh	expensive_keep	assessed
+data/xspecies_expression/egra_check	0.0	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent
+data/xspecies_expression/fastp	0.015	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent
+data/xspecies_expression/fastq	33.524	first 10 M raw pairs of 26 public runs (capped copies)	13 02_download_cap.sh (~34 GB network)	regenerable_intermediate	assessed
+data/xspecies_expression/hisat2	13.08	genome-wide BAMs; the team keeps them so that a membership revision needs only steps 06, 08-10	13 04_hisat2_loci.sh (hours)	expensive_keep	assessed
+data/xspecies_expression/index	0.765	salmon/HISAT2 indices	13 01_prepare_refs.sh	regenerable_intermediate	assessed
+data/xspecies_expression/logs	0.0	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent
+data/xspecies_expression/meta	0.001	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent
+data/xspecies_expression/ref	0.02	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent
+data/xspecies_expression/salmon	0.016	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent
+data/xspecies_expression/tmp_sra	0.0	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent
+data/xspecies_expression/trimmed	0.0	sub-directory of data/xspecies_expression (module 13 cross-species expression)	see data/xspecies_expression	expensive_keep	inherited from parent

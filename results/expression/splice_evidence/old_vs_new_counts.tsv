@@ -1,0 +1,41 @@
+metric	v1_prerevision	current
+merged loci	90	110
+models ORF	19	22
+models WBPS	57	65
+models curated	52	52
+models locus_model		19
+models WBPS with >= 1 intron	51	58
+model introns tested WBPS	114	133
+model introns supported pass 1 WBPS	33	34
+model introns supported pass 2 WBPS	33	34
+model introns contradicted (pooled) WBPS	14	16
+model introns contradicted in >= 1 stage group WBPS		13
+model introns with >= 1 exact EST WBPS	25	31
+model introns with >= 1 exact EST, flagged EST library excluded WBPS		8
+models curated with >= 1 intron	38	38
+model introns tested curated	65	65
+model introns supported pass 1 curated	10	10
+model introns supported pass 2 curated	10	10
+model introns contradicted (pooled) curated	13	13
+model introns contradicted in >= 1 stage group curated		12
+model introns with >= 1 exact EST curated	10	10
+model introns with >= 1 exact EST, flagged EST library excluded curated		1
+models locus_model with >= 1 intron		18
+model introns tested locus_model		30
+model introns supported pass 1 locus_model		3
+model introns supported pass 2 locus_model		3
+model introns contradicted (pooled) locus_model		1
+model introns contradicted in >= 1 stage group locus_model		1
+model introns with >= 1 exact EST locus_model		4
+model introns with >= 1 exact EST, flagged EST library excluded locus_model		2
+distinct model-intron coordinates	160	204
+novel junction rows	97	127
+loci: neither_supported_no_spliced_reads	27	39
+loci: neither_supported_other_junctions_observed	14	18
+loci: no_intron_to_test	15	16
+loci: no_gene_model_ORF_fragment_only	13	14
+loci: partial_support_only	13	13
+loci: curated_supported_only	4	4
+loci: WBPS_supported_only	2	2
+loci: both_supported	2	2
+loci: locus_model_supported_only		2

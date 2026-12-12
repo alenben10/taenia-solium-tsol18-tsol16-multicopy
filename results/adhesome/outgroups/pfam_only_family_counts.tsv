@@ -1,0 +1,961 @@
+family_id	family_label	row_type	species_tag	clade	definition	count_mode	n_genes	proteome_genes	per_10k_genes	busco_C	per_10k_complete_adj	pfam_accessions_used	domain_source
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	11	12356	8.903	69.05	12.893	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	46	12356	37.229	69.05	53.916	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	5	12356	4.047	69.05	5.86	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	3	12356	2.428	69.05	3.516	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	0	12356	0	69.05	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	2	12356	1.619	69.05	2.344	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	5	12356	4.047	69.05	5.86	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	0	12356	0	69.05	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	0	12356	0	69.05	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	1	12356	0.809	69.05	1.172	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	3	12356	2.428	69.05	3.516	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	0	12356	0	69.05	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	0	12356	0	69.05	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	11	12356	8.903	69.05	12.893	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	5	12356	4.047	69.05	5.86	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	8	12356	6.475	69.05	9.377	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	5	12356	4.047	69.05	5.86	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	12	12356	9.712	69.05	14.065	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	2	12356	1.619	69.05	2.344	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	65	12356	52.606	69.05	76.185	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	64	12356	51.797	69.05	75.013	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	tsol_wbps	Taeniidae	pfam_ga	multilabel	34	12356	27.517	69.05	39.851	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	tsol_wbps	Taeniidae	pfam_ga	multilabel	1	12356	0.809	69.05	1.172	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	tsol_wbps	Taeniidae	pfam_ga	multilabel	5	12356	4.047	69.05	5.86	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	3	12356	2.428	69.05	3.516	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	1	12356	0.809	69.05	1.172	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	1	12356	0.809	69.05	1.172	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	1	12356	0.809	69.05	1.172	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	0	12356	0	69.05	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	0	12356	0	69.05	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	1	12356	0.809	69.05	1.172	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	6	12356	4.856	69.05	7.032	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	tsol_wbps	Taeniidae	pfam_ga	multilabel	13	12356	10.521	69.05	15.237	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	38	12356	30.754	69.05	44.539	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	25	12356	20.233	69.05	29.302	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	11	12356	8.903	69.05	12.893	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	26	12356	21.042	69.05	30.474	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	10	12356	8.093	69.05	11.721	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	5	12356	4.047	69.05	5.86	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	3	12356	2.428	69.05	3.516	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	3	12356	2.428	69.05	3.516	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	2	12356	1.619	69.05	2.344	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	5	12356	4.047	69.05	5.86	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	22	12356	17.805	69.05	25.786	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	1	12356	0.809	69.05	1.172	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	4	12356	3.237	69.05	4.688	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	13	12356	10.521	69.05	15.237	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	tsol_wbps	Taeniidae	pfam_ga	multilabel	6	12356	4.856	69.05	7.032	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	11	11854	9.28	65.18	14.237	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	46	11854	38.805	65.18	59.536	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	5	11854	4.218	65.18	6.471	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	3	11854	2.531	65.18	3.883	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	0	11854	0	65.18	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	2	11854	1.687	65.18	2.589	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	4	11854	3.374	65.18	5.177	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	0	11854	0	65.18	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	0	11854	0	65.18	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	1	11854	0.844	65.18	1.294	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	3	11854	2.531	65.18	3.883	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	0	11854	0	65.18	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	0	11854	0	65.18	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	11	11854	9.28	65.18	14.237	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	5	11854	4.218	65.18	6.471	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	6	11854	5.062	65.18	7.766	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	5	11854	4.218	65.18	6.471	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	10	11854	8.436	65.18	12.943	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	2	11854	1.687	65.18	2.589	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	63	11854	53.147	65.18	81.538	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	64	11854	53.99	65.18	82.832	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	33	11854	27.839	65.18	42.711	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	1	11854	0.844	65.18	1.294	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	4	11854	3.374	65.18	5.177	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	3	11854	2.531	65.18	3.883	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	1	11854	0.844	65.18	1.294	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	1	11854	0.844	65.18	1.294	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	1	11854	0.844	65.18	1.294	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	0	11854	0	65.18	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	0	11854	0	65.18	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	1	11854	0.844	65.18	1.294	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	6	11854	5.062	65.18	7.766	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	13	11854	10.967	65.18	16.825	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	36	11854	30.369	65.18	46.593	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	24	11854	20.246	65.18	31.062	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	8	11854	6.749	65.18	10.354	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	26	11854	21.934	65.18	33.651	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	9	11854	7.592	65.18	11.648	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	5	11854	4.218	65.18	6.471	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	3	11854	2.531	65.18	3.883	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	3	11854	2.531	65.18	3.883	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	2	11854	1.687	65.18	2.589	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	5	11854	4.218	65.18	6.471	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	22	11854	18.559	65.18	28.474	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	1	11854	0.844	65.18	1.294	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	4	11854	3.374	65.18	5.177	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	12	11854	10.123	65.18	15.531	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	tsol_gb	Taeniidae (GenBank annot.)	pfam_ga	multilabel	6	11854	5.062	65.18	7.766	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	tsag	Taeniidae	pfam_ga	multilabel	10	13160	7.599	66.81	11.374	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	tsag	Taeniidae	pfam_ga	multilabel	38	13160	28.875	66.81	43.22	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	tsag	Taeniidae	pfam_ga	multilabel	5	13160	3.799	66.81	5.687	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	tsag	Taeniidae	pfam_ga	multilabel	10	13160	7.599	66.81	11.374	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	tsag	Taeniidae	pfam_ga	multilabel	4	13160	3.04	66.81	4.549	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	tsag	Taeniidae	pfam_ga	multilabel	5	13160	3.799	66.81	5.687	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	tsag	Taeniidae	pfam_ga	multilabel	1	13160	0.76	66.81	1.137	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	4	13160	3.04	66.81	4.549	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	tsag	Taeniidae	pfam_ga	multilabel	10	13160	7.599	66.81	11.374	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	tsag	Taeniidae	pfam_ga	multilabel	4	13160	3.04	66.81	4.549	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	6	13160	4.559	66.81	6.824	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	6	13160	4.559	66.81	6.824	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	5	13160	3.799	66.81	5.687	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	2	13160	1.52	66.81	2.275	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	48	13160	36.474	66.81	54.594	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	96	13160	72.948	66.81	109.188	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	tsag	Taeniidae	pfam_ga	multilabel	27	13160	20.517	66.81	30.709	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	tsag	Taeniidae	pfam_ga	multilabel	3	13160	2.28	66.81	3.412	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	4	13160	3.04	66.81	4.549	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	1	13160	0.76	66.81	1.137	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	3	13160	2.28	66.81	3.412	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	1	13160	0.76	66.81	1.137	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	0	13160	0	66.81	0	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	6	13160	4.559	66.81	6.824	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	tsag	Taeniidae	pfam_ga	multilabel	15	13160	11.398	66.81	17.061	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	tsag	Taeniidae	pfam_ga	multilabel	31	13160	23.556	66.81	35.259	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	tsag	Taeniidae	pfam_ga	multilabel	83	13160	63.07	66.81	94.402	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	tsag	Taeniidae	pfam_ga	multilabel	28	13160	21.277	66.81	31.846	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	tsag	Taeniidae	pfam_ga	multilabel	22	13160	16.717	66.81	25.022	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	tsag	Taeniidae	pfam_ga	multilabel	12	13160	9.119	66.81	13.648	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	tsag	Taeniidae	pfam_ga	multilabel	5	13160	3.799	66.81	5.687	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	tsag	Taeniidae	pfam_ga	multilabel	3	13160	2.28	66.81	3.412	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	tsag	Taeniidae	pfam_ga	multilabel	3	13160	2.28	66.81	3.412	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	tsag	Taeniidae	pfam_ga	multilabel	1	13160	0.76	66.81	1.137	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	tsag	Taeniidae	pfam_ga	multilabel	4	13160	3.04	66.81	4.549	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	tsag	Taeniidae	pfam_ga	multilabel	19	13160	14.438	66.81	21.61	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	tsag	Taeniidae	pfam_ga	multilabel	1	13160	0.76	66.81	1.137	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	tsag	Taeniidae	pfam_ga	multilabel	3	13160	2.28	66.81	3.412	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	tsag	Taeniidae	pfam_ga	multilabel	11	13160	8.359	66.81	12.511	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	tsag	Taeniidae	pfam_ga	multilabel	6	13160	4.559	66.81	6.824	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	tasi	Taeniidae	pfam_ga	multilabel	11	13322	8.257	66.52	12.413	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	tasi	Taeniidae	pfam_ga	multilabel	43	13322	32.277	66.52	48.523	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	tasi	Taeniidae	pfam_ga	multilabel	5	13322	3.753	66.52	5.642	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	tasi	Taeniidae	pfam_ga	multilabel	10	13322	7.506	66.52	11.284	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	tasi	Taeniidae	pfam_ga	multilabel	2	13322	1.501	66.52	2.257	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	tasi	Taeniidae	pfam_ga	multilabel	5	13322	3.753	66.52	5.642	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	tasi	Taeniidae	pfam_ga	multilabel	1	13322	0.751	66.52	1.128	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	4	13322	3.003	66.52	4.514	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	tasi	Taeniidae	pfam_ga	multilabel	10	13322	7.506	66.52	11.284	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	tasi	Taeniidae	pfam_ga	multilabel	4	13322	3.003	66.52	4.514	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	5	13322	3.753	66.52	5.642	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	7	13322	5.254	66.52	7.899	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	6	13322	4.504	66.52	6.771	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	2	13322	1.501	66.52	2.257	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	49	13322	36.781	66.52	55.294	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	83	13322	62.303	66.52	93.66	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	tasi	Taeniidae	pfam_ga	multilabel	27	13322	20.267	66.52	30.468	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	tasi	Taeniidae	pfam_ga	multilabel	3	13322	2.252	66.52	3.385	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	4	13322	3.003	66.52	4.514	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	1	13322	0.751	66.52	1.128	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	3	13322	2.252	66.52	3.385	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	1	13322	0.751	66.52	1.128	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	0	13322	0	66.52	0	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	6	13322	4.504	66.52	6.771	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	tasi	Taeniidae	pfam_ga	multilabel	15	13322	11.26	66.52	16.927	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	tasi	Taeniidae	pfam_ga	multilabel	31	13322	23.27	66.52	34.982	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	tasi	Taeniidae	pfam_ga	multilabel	75	13322	56.298	66.52	84.633	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	tasi	Taeniidae	pfam_ga	multilabel	14	13322	10.509	66.52	15.798	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	tasi	Taeniidae	pfam_ga	multilabel	20	13322	15.013	66.52	22.569	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	tasi	Taeniidae	pfam_ga	multilabel	12	13322	9.008	66.52	13.541	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	tasi	Taeniidae	pfam_ga	multilabel	6	13322	4.504	66.52	6.771	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	tasi	Taeniidae	pfam_ga	multilabel	3	13322	2.252	66.52	3.385	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	tasi	Taeniidae	pfam_ga	multilabel	3	13322	2.252	66.52	3.385	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	tasi	Taeniidae	pfam_ga	multilabel	1	13322	0.751	66.52	1.128	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	tasi	Taeniidae	pfam_ga	multilabel	4	13322	3.003	66.52	4.514	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	tasi	Taeniidae	pfam_ga	multilabel	19	13322	14.262	66.52	21.44	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	tasi	Taeniidae	pfam_ga	multilabel	1	13322	0.751	66.52	1.128	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	tasi	Taeniidae	pfam_ga	multilabel	3	13322	2.252	66.52	3.385	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	tasi	Taeniidae	pfam_ga	multilabel	10	13322	7.506	66.52	11.284	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	tasi	Taeniidae	pfam_ga	multilabel	6	13322	4.504	66.52	6.771	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	tmul	Taeniidae	pfam_ga	multilabel	10	12502	7.999	56.55	14.145	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	tmul	Taeniidae	pfam_ga	multilabel	37	12502	29.595	56.55	52.335	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	tmul	Taeniidae	pfam_ga	multilabel	5	12502	3.999	56.55	7.072	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	tmul	Taeniidae	pfam_ga	multilabel	20	12502	15.997	56.55	28.289	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	tmul	Taeniidae	pfam_ga	multilabel	1	12502	0.8	56.55	1.414	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	tmul	Taeniidae	pfam_ga	multilabel	5	12502	3.999	56.55	7.072	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	tmul	Taeniidae	pfam_ga	multilabel	1	12502	0.8	56.55	1.414	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	2	12502	1.6	56.55	2.829	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	tmul	Taeniidae	pfam_ga	multilabel	9	12502	7.199	56.55	12.73	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	tmul	Taeniidae	pfam_ga	multilabel	4	12502	3.199	56.55	5.658	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	6	12502	4.799	56.55	8.487	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	6	12502	4.799	56.55	8.487	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	5	12502	3.999	56.55	7.072	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	2	12502	1.6	56.55	2.829	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	40	12502	31.995	56.55	56.578	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	115	12502	91.985	56.55	162.662	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	tmul	Taeniidae	pfam_ga	multilabel	27	12502	21.597	56.55	38.19	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	tmul	Taeniidae	pfam_ga	multilabel	1	12502	0.8	56.55	1.414	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	tmul	Taeniidae	pfam_ga	multilabel	4	12502	3.199	56.55	5.658	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	2	12502	1.6	56.55	2.829	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	1	12502	0.8	56.55	1.414	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	2	12502	1.6	56.55	2.829	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	1	12502	0.8	56.55	1.414	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	1	12502	0.8	56.55	1.414	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	5	12502	3.999	56.55	7.072	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	tmul	Taeniidae	pfam_ga	multilabel	12	12502	9.598	56.55	16.973	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	tmul	Taeniidae	pfam_ga	multilabel	29	12502	23.196	56.55	41.019	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	tmul	Taeniidae	pfam_ga	multilabel	56	12502	44.793	56.55	79.209	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	tmul	Taeniidae	pfam_ga	multilabel	37	12502	29.595	56.55	52.335	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	tmul	Taeniidae	pfam_ga	multilabel	22	12502	17.597	56.55	31.118	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	tmul	Taeniidae	pfam_ga	multilabel	13	12502	10.398	56.55	18.388	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	tmul	Taeniidae	pfam_ga	multilabel	5	12502	3.999	56.55	7.072	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	tmul	Taeniidae	pfam_ga	multilabel	3	12502	2.4	56.55	4.243	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	tmul	Taeniidae	pfam_ga	multilabel	3	12502	2.4	56.55	4.243	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	tmul	Taeniidae	pfam_ga	multilabel	1	12502	0.8	56.55	1.414	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	tmul	Taeniidae	pfam_ga	multilabel	4	12502	3.199	56.55	5.658	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	tmul	Taeniidae	pfam_ga	multilabel	17	12502	13.598	56.55	24.046	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	tmul	Taeniidae	pfam_ga	multilabel	0	12502	0	56.55	0	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	tmul	Taeniidae	pfam_ga	multilabel	2	12502	1.6	56.55	2.829	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	tmul	Taeniidae	pfam_ga	multilabel	13	12502	10.398	56.55	18.388	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	tmul	Taeniidae	pfam_ga	multilabel	6	12502	4.799	56.55	8.487	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	htae	Taeniidae	pfam_ga	multilabel	11	11649	9.443	56.1	16.832	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	htae	Taeniidae	pfam_ga	multilabel	46	11649	39.488	56.1	70.389	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	htae	Taeniidae	pfam_ga	multilabel	8	11649	6.868	56.1	12.242	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	htae	Taeniidae	pfam_ga	multilabel	2	11649	1.717	56.1	3.06	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	htae	Taeniidae	pfam_ga	multilabel	1	11649	0.858	56.1	1.53	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	htae	Taeniidae	pfam_ga	multilabel	5	11649	4.292	56.1	7.651	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	htae	Taeniidae	pfam_ga	multilabel	1	11649	0.858	56.1	1.53	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	2	11649	1.717	56.1	3.06	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	htae	Taeniidae	pfam_ga	multilabel	16	11649	13.735	56.1	24.483	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	htae	Taeniidae	pfam_ga	multilabel	3	11649	2.575	56.1	4.591	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	5	11649	4.292	56.1	7.651	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	10	11649	8.584	56.1	15.302	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	8	11649	6.868	56.1	12.242	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	2	11649	1.717	56.1	3.06	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	57	11649	48.931	56.1	87.221	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	63	11649	54.082	56.1	96.403	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	htae	Taeniidae	pfam_ga	multilabel	30	11649	25.753	56.1	45.906	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	htae	Taeniidae	pfam_ga	multilabel	1	11649	0.858	56.1	1.53	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	htae	Taeniidae	pfam_ga	multilabel	3	11649	2.575	56.1	4.591	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	2	11649	1.717	56.1	3.06	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	1	11649	0.858	56.1	1.53	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	2	11649	1.717	56.1	3.06	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	1	11649	0.858	56.1	1.53	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	0	11649	0	56.1	0	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	4	11649	3.434	56.1	6.121	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	htae	Taeniidae	pfam_ga	multilabel	10	11649	8.584	56.1	15.302	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	htae	Taeniidae	pfam_ga	multilabel	24	11649	20.603	56.1	36.725	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	htae	Taeniidae	pfam_ga	multilabel	9	11649	7.726	56.1	13.772	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	htae	Taeniidae	pfam_ga	multilabel	4	11649	3.434	56.1	6.121	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	htae	Taeniidae	pfam_ga	multilabel	20	11649	17.169	56.1	30.604	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	htae	Taeniidae	pfam_ga	multilabel	6	11649	5.151	56.1	9.181	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	htae	Taeniidae	pfam_ga	multilabel	5	11649	4.292	56.1	7.651	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	htae	Taeniidae	pfam_ga	multilabel	2	11649	1.717	56.1	3.06	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	htae	Taeniidae	pfam_ga	multilabel	3	11649	2.575	56.1	4.591	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	htae	Taeniidae	pfam_ga	multilabel	1	11649	0.858	56.1	1.53	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	htae	Taeniidae	pfam_ga	multilabel	4	11649	3.434	56.1	6.121	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	htae	Taeniidae	pfam_ga	multilabel	20	11649	17.169	56.1	30.604	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	htae	Taeniidae	pfam_ga	multilabel	1	11649	0.858	56.1	1.53	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	htae	Taeniidae	pfam_ga	multilabel	4	11649	3.434	56.1	6.121	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	htae	Taeniidae	pfam_ga	multilabel	12	11649	10.301	56.1	18.362	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	htae	Taeniidae	pfam_ga	multilabel	6	11649	5.151	56.1	9.181	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	emul	Taeniidae	pfam_ga	multilabel	10	10663	9.378	75.44	12.431	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	emul	Taeniidae	pfam_ga	multilabel	37	10663	34.699	75.44	45.996	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	emul	Taeniidae	pfam_ga	multilabel	5	10663	4.689	75.44	6.216	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	emul	Taeniidae	pfam_ga	multilabel	5	10663	4.689	75.44	6.216	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	emul	Taeniidae	pfam_ga	multilabel	1	10663	0.938	75.44	1.243	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	emul	Taeniidae	pfam_ga	multilabel	5	10663	4.689	75.44	6.216	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	emul	Taeniidae	pfam_ga	multilabel	1	10663	0.938	75.44	1.243	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	4	10663	3.751	75.44	4.973	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	emul	Taeniidae	pfam_ga	multilabel	10	10663	9.378	75.44	12.431	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	emul	Taeniidae	pfam_ga	multilabel	5	10663	4.689	75.44	6.216	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	5	10663	4.689	75.44	6.216	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	5	10663	4.689	75.44	6.216	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	7	10663	6.565	75.44	8.702	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	2	10663	1.876	75.44	2.486	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	47	10663	44.078	75.44	58.427	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	27	10663	25.321	75.44	33.565	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	emul	Taeniidae	pfam_ga	multilabel	23	10663	21.57	75.44	28.592	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	emul	Taeniidae	pfam_ga	multilabel	3	10663	2.813	75.44	3.729	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	4	10663	3.751	75.44	4.973	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	1	10663	0.938	75.44	1.243	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	2	10663	1.876	75.44	2.486	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	1	10663	0.938	75.44	1.243	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	1	10663	0.938	75.44	1.243	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	6	10663	5.627	75.44	7.459	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	emul	Taeniidae	pfam_ga	multilabel	15	10663	14.067	75.44	18.647	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	emul	Taeniidae	pfam_ga	multilabel	41	10663	38.451	75.44	50.969	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	emul	Taeniidae	pfam_ga	multilabel	24	10663	22.508	75.44	29.835	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	emul	Taeniidae	pfam_ga	multilabel	10	10663	9.378	75.44	12.431	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	emul	Taeniidae	pfam_ga	multilabel	22	10663	20.632	75.44	27.349	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	emul	Taeniidae	pfam_ga	multilabel	10	10663	9.378	75.44	12.431	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	emul	Taeniidae	pfam_ga	multilabel	6	10663	5.627	75.44	7.459	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	emul	Taeniidae	pfam_ga	multilabel	2	10663	1.876	75.44	2.486	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	emul	Taeniidae	pfam_ga	multilabel	4	10663	3.751	75.44	4.973	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	emul	Taeniidae	pfam_ga	multilabel	1	10663	0.938	75.44	1.243	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	emul	Taeniidae	pfam_ga	multilabel	6	10663	5.627	75.44	7.459	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	emul	Taeniidae	pfam_ga	multilabel	20	10663	18.756	75.44	24.863	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	emul	Taeniidae	pfam_ga	multilabel	0	10663	0	75.44	0	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	emul	Taeniidae	pfam_ga	multilabel	3	10663	2.813	75.44	3.729	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	emul	Taeniidae	pfam_ga	multilabel	13	10663	12.192	75.44	16.161	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	emul	Taeniidae	pfam_ga	multilabel	6	10663	5.627	75.44	7.459	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	egra	Taeniidae	pfam_ga	multilabel	12	9985	12.018	76.34	15.743	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	egra	Taeniidae	pfam_ga	multilabel	39	9985	39.059	76.34	51.164	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	egra	Taeniidae	pfam_ga	multilabel	4	9985	4.006	76.34	5.248	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	egra	Taeniidae	pfam_ga	multilabel	4	9985	4.006	76.34	5.248	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	egra	Taeniidae	pfam_ga	multilabel	3	9985	3.005	76.34	3.936	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	egra	Taeniidae	pfam_ga	multilabel	5	9985	5.008	76.34	6.559	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	egra	Taeniidae	pfam_ga	multilabel	1	9985	1.002	76.34	1.312	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	4	9985	4.006	76.34	5.248	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	egra	Taeniidae	pfam_ga	multilabel	8	9985	8.012	76.34	10.495	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	egra	Taeniidae	pfam_ga	multilabel	5	9985	5.008	76.34	6.559	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	4	9985	4.006	76.34	5.248	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	4	9985	4.006	76.34	5.248	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	7	9985	7.011	76.34	9.183	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	2	9985	2.003	76.34	2.624	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	43	9985	43.065	76.34	56.412	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	39	9985	39.059	76.34	51.164	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	egra	Taeniidae	pfam_ga	multilabel	25	9985	25.038	76.34	32.797	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	egra	Taeniidae	pfam_ga	multilabel	4	9985	4.006	76.34	5.248	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	4	9985	4.006	76.34	5.248	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	1	9985	1.002	76.34	1.312	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	1	9985	1.002	76.34	1.312	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	1	9985	1.002	76.34	1.312	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	0	9985	0	76.34	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	1	9985	1.002	76.34	1.312	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	6	9985	6.009	76.34	7.871	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	egra	Taeniidae	pfam_ga	multilabel	14	9985	14.021	76.34	18.367	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	egra	Taeniidae	pfam_ga	multilabel	35	9985	35.053	76.34	45.916	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	egra	Taeniidae	pfam_ga	multilabel	7	9985	7.011	76.34	9.183	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	egra	Taeniidae	pfam_ga	multilabel	9	9985	9.014	76.34	11.807	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	egra	Taeniidae	pfam_ga	multilabel	15	9985	15.023	76.34	19.678	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	egra	Taeniidae	pfam_ga	multilabel	16	9985	16.024	76.34	20.99	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	egra	Taeniidae	pfam_ga	multilabel	6	9985	6.009	76.34	7.871	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	egra	Taeniidae	pfam_ga	multilabel	2	9985	2.003	76.34	2.624	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	egra	Taeniidae	pfam_ga	multilabel	3	9985	3.005	76.34	3.936	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	egra	Taeniidae	pfam_ga	multilabel	1	9985	1.002	76.34	1.312	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	egra	Taeniidae	pfam_ga	multilabel	6	9985	6.009	76.34	7.871	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	egra	Taeniidae	pfam_ga	multilabel	18	9985	18.027	76.34	23.614	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	egra	Taeniidae	pfam_ga	multilabel	1	9985	1.002	76.34	1.312	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	egra	Taeniidae	pfam_ga	multilabel	3	9985	3.005	76.34	3.936	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	egra	Taeniidae	pfam_ga	multilabel	13	9985	13.02	76.34	17.055	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	egra	Taeniidae	pfam_ga	multilabel	6	9985	6.009	76.34	7.871	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	hmic	other cestode	pfam_ga	multilabel	10	10139	9.863	72.02	13.695	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	hmic	other cestode	pfam_ga	multilabel	40	10139	39.452	72.02	54.779	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	hmic	other cestode	pfam_ga	multilabel	4	10139	3.945	72.02	5.478	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	hmic	other cestode	pfam_ga	multilabel	4	10139	3.945	72.02	5.478	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	hmic	other cestode	pfam_ga	multilabel	2	10139	1.973	72.02	2.739	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	hmic	other cestode	pfam_ga	multilabel	5	10139	4.931	72.02	6.847	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	hmic	other cestode	pfam_ga	multilabel	1	10139	0.986	72.02	1.369	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	hmic	other cestode	pfam_ga	multilabel	3	10139	2.959	72.02	4.108	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	hmic	other cestode	pfam_ga	multilabel	10	10139	9.863	72.02	13.695	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	hmic	other cestode	pfam_ga	multilabel	4	10139	3.945	72.02	5.478	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	hmic	other cestode	pfam_ga	multilabel	9	10139	8.877	72.02	12.325	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	hmic	other cestode	pfam_ga	multilabel	8	10139	7.89	72.02	10.956	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	hmic	other cestode	pfam_ga	multilabel	7	10139	6.904	72.02	9.586	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	hmic	other cestode	pfam_ga	multilabel	3	10139	2.959	72.02	4.108	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	hmic	other cestode	pfam_ga	multilabel	55	10139	54.246	72.02	75.321	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	hmic	other cestode	pfam_ga	multilabel	38	10139	37.479	72.02	52.04	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	hmic	other cestode	pfam_ga	multilabel	28	10139	27.616	72.02	38.345	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	hmic	other cestode	pfam_ga	multilabel	6	10139	5.918	72.02	8.217	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	3	10139	2.959	72.02	4.108	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	1	10139	0.986	72.02	1.369	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	3	10139	2.959	72.02	4.108	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	1	10139	0.986	72.02	1.369	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	hmic	other cestode	pfam_ga	multilabel	0	10139	0	72.02	0	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	7	10139	6.904	72.02	9.586	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	hmic	other cestode	pfam_ga	multilabel	15	10139	14.794	72.02	20.542	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	hmic	other cestode	pfam_ga	multilabel	47	10139	46.356	72.02	64.365	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	hmic	other cestode	pfam_ga	multilabel	41	10139	40.438	72.02	56.148	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	hmic	other cestode	pfam_ga	multilabel	7	10139	6.904	72.02	9.586	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	hmic	other cestode	pfam_ga	multilabel	21	10139	20.712	72.02	28.759	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	hmic	other cestode	pfam_ga	multilabel	7	10139	6.904	72.02	9.586	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	hmic	other cestode	pfam_ga	multilabel	10	10139	9.863	72.02	13.695	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	hmic	other cestode	pfam_ga	multilabel	3	10139	2.959	72.02	4.108	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	hmic	other cestode	pfam_ga	multilabel	3	10139	2.959	72.02	4.108	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	hmic	other cestode	pfam_ga	multilabel	1	10139	0.986	72.02	1.369	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	hmic	other cestode	pfam_ga	multilabel	5	10139	4.931	72.02	6.847	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	hmic	other cestode	pfam_ga	multilabel	21	10139	20.712	72.02	28.759	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	hmic	other cestode	pfam_ga	multilabel	1	10139	0.986	72.02	1.369	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	hmic	other cestode	pfam_ga	multilabel	3	10139	2.959	72.02	4.108	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	hmic	other cestode	pfam_ga	multilabel	24	10139	23.671	72.02	32.867	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	hmic	other cestode	pfam_ga	multilabel	6	10139	5.918	72.02	8.217	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	mcor	other cestode	pfam_ga	multilabel	9	14704	6.121	67.12	9.119	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	mcor	other cestode	pfam_ga	multilabel	45	14704	30.604	67.12	45.596	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	mcor	other cestode	pfam_ga	multilabel	3	14704	2.04	67.12	3.04	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	mcor	other cestode	pfam_ga	multilabel	4	14704	2.72	67.12	4.053	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	mcor	other cestode	pfam_ga	multilabel	6	14704	4.081	67.12	6.079	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	mcor	other cestode	pfam_ga	multilabel	4	14704	2.72	67.12	4.053	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	mcor	other cestode	pfam_ga	multilabel	2	14704	1.36	67.12	2.026	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	mcor	other cestode	pfam_ga	multilabel	4	14704	2.72	67.12	4.053	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	mcor	other cestode	pfam_ga	multilabel	10	14704	6.801	67.12	10.132	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	mcor	other cestode	pfam_ga	multilabel	6	14704	4.081	67.12	6.079	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	mcor	other cestode	pfam_ga	multilabel	9	14704	6.121	67.12	9.119	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	mcor	other cestode	pfam_ga	multilabel	5	14704	3.4	67.12	5.066	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	mcor	other cestode	pfam_ga	multilabel	7	14704	4.761	67.12	7.093	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	mcor	other cestode	pfam_ga	multilabel	2	14704	1.36	67.12	2.026	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	mcor	other cestode	pfam_ga	multilabel	68	14704	46.246	67.12	68.9	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	mcor	other cestode	pfam_ga	multilabel	61	14704	41.485	67.12	61.808	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	mcor	other cestode	pfam_ga	multilabel	28	14704	19.042	67.12	28.371	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	mcor	other cestode	pfam_ga	multilabel	1	14704	0.68	67.12	1.013	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	mcor	other cestode	pfam_ga	multilabel	3	14704	2.04	67.12	3.04	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	4	14704	2.72	67.12	4.053	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	2	14704	1.36	67.12	2.026	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	2	14704	1.36	67.12	2.026	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	1	14704	0.68	67.12	1.013	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	mcor	other cestode	pfam_ga	multilabel	1	14704	0.68	67.12	1.013	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	5	14704	3.4	67.12	5.066	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	mcor	other cestode	pfam_ga	multilabel	15	14704	10.201	67.12	15.199	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	mcor	other cestode	pfam_ga	multilabel	38	14704	25.843	67.12	38.503	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	mcor	other cestode	pfam_ga	multilabel	0	14704	0	67.12	0	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	mcor	other cestode	pfam_ga	multilabel	1	14704	0.68	67.12	1.013	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	mcor	other cestode	pfam_ga	multilabel	27	14704	18.362	67.12	27.357	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	mcor	other cestode	pfam_ga	multilabel	8	14704	5.441	67.12	8.106	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	mcor	other cestode	pfam_ga	multilabel	6	14704	4.081	67.12	6.079	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	mcor	other cestode	pfam_ga	multilabel	3	14704	2.04	67.12	3.04	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	mcor	other cestode	pfam_ga	multilabel	4	14704	2.72	67.12	4.053	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	mcor	other cestode	pfam_ga	multilabel	1	14704	0.68	67.12	1.013	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	mcor	other cestode	pfam_ga	multilabel	9	14704	6.121	67.12	9.119	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	mcor	other cestode	pfam_ga	multilabel	16	14704	10.881	67.12	16.212	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	mcor	other cestode	pfam_ga	multilabel	1	14704	0.68	67.12	1.013	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	mcor	other cestode	pfam_ga	multilabel	2	14704	1.36	67.12	2.026	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	mcor	other cestode	pfam_ga	multilabel	13	14704	8.841	67.12	13.172	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	mcor	other cestode	pfam_ga	multilabel	7	14704	4.761	67.12	7.093	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	sman	trematode	pfam_ga	multilabel	41	9896	41.431	83.49	49.624	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	sman	trematode	pfam_ga	multilabel	1	9896	1.011	83.49	1.21	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	sman	trematode	pfam_ga	multilabel	7	9896	7.074	83.49	8.472	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	sman	trematode	pfam_ga	multilabel	6	9896	6.063	83.49	7.262	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	sman	trematode	pfam_ga	multilabel	2	9896	2.021	83.49	2.421	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	sman	trematode	pfam_ga	multilabel	6	9896	6.063	83.49	7.262	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	sman	trematode	pfam_ga	multilabel	11	9896	11.116	83.49	13.314	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	sman	trematode	pfam_ga	multilabel	12	9896	12.126	83.49	14.524	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	sman	trematode	pfam_ga	multilabel	8	9896	8.084	83.49	9.683	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	sman	trematode	pfam_ga	multilabel	55	9896	55.578	83.49	66.568	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	sman	trematode	pfam_ga	multilabel	28	9896	28.294	83.49	33.889	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	sman	trematode	pfam_ga	multilabel	26	9896	26.273	83.49	31.469	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	sman	trematode	pfam_ga	multilabel	7	9896	7.074	83.49	8.472	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	sman	trematode	pfam_ga	multilabel	6	9896	6.063	83.49	7.262	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	sman	trematode	pfam_ga	multilabel	2	9896	2.021	83.49	2.421	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	sman	trematode	pfam_ga	multilabel	1	9896	1.011	83.49	1.21	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	sman	trematode	pfam_ga	multilabel	7	9896	7.074	83.49	8.472	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	sman	trematode	pfam_ga	multilabel	20	9896	20.21	83.49	24.207	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	sman	trematode	pfam_ga	multilabel	52	9896	52.546	83.49	62.937	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	sman	trematode	pfam_ga	multilabel	0	9896	0	83.49	0	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	sman	trematode	pfam_ga	multilabel	18	9896	18.189	83.49	21.786	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	sman	trematode	pfam_ga	multilabel	14	9896	14.147	83.49	16.945	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	sman	trematode	pfam_ga	multilabel	33	9896	33.347	83.49	39.941	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	sman	trematode	pfam_ga	multilabel	3	9896	3.032	83.49	3.631	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	sman	trematode	pfam_ga	multilabel	1	9896	1.011	83.49	1.21	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	sman	trematode	pfam_ga	multilabel	4	9896	4.042	83.49	4.841	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	sman	trematode	pfam_ga	multilabel	15	9896	15.158	83.49	18.155	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	sman	trematode	pfam_ga	multilabel	1	9896	1.011	83.49	1.21	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	sman	trematode	pfam_ga	multilabel	2	9896	2.021	83.49	2.421	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	sman	trematode	pfam_ga	multilabel	14	9896	14.147	83.49	16.945	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	sman	trematode	pfam_ga	multilabel	5	9896	5.053	83.49	6.052	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	smed	free-living	pfam_ga	multilabel	20	17294	11.565	86.16	13.422	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	smed	free-living	pfam_ga	multilabel	89	17294	51.463	86.16	59.729	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	smed	free-living	pfam_ga	multilabel	5	17294	2.891	86.16	3.356	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	smed	free-living	pfam_ga	multilabel	5	17294	2.891	86.16	3.356	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	smed	free-living	pfam_ga	multilabel	14	17294	8.095	86.16	9.396	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	smed	free-living	pfam_ga	multilabel	11	17294	6.361	86.16	7.382	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	smed	free-living	pfam_ga	multilabel	2	17294	1.156	86.16	1.342	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	smed	free-living	pfam_ga	multilabel	34	17294	19.66	86.16	22.818	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	smed	free-living	pfam_ga	multilabel	17	17294	9.83	86.16	11.409	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	smed	free-living	pfam_ga	multilabel	5	17294	2.891	86.16	3.356	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	smed	free-living	pfam_ga	multilabel	20	17294	11.565	86.16	13.422	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	smed	free-living	pfam_ga	multilabel	12	17294	6.939	86.16	8.053	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	smed	free-living	pfam_ga	multilabel	21	17294	12.143	86.16	14.093	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	smed	free-living	pfam_ga	multilabel	14	17294	8.095	86.16	9.396	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	smed	free-living	pfam_ga	multilabel	109	17294	63.028	86.16	73.152	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	smed	free-living	pfam_ga	multilabel	40	17294	23.129	86.16	26.845	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	smed	free-living	pfam_ga	multilabel	39	17294	22.551	86.16	26.174	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	smed	free-living	pfam_ga	multilabel	3	17294	1.735	86.16	2.013	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	smed	free-living	pfam_ga	multilabel	27	17294	15.612	86.16	18.12	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	smed	free-living	pfam_ga	multilabel	34	17294	19.66	86.16	22.818	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	smed	free-living	pfam_ga	multilabel	2	17294	1.156	86.16	1.342	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	smed	free-living	pfam_ga	multilabel	13	17294	7.517	86.16	8.725	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	smed	free-living	pfam_ga	multilabel	2	17294	1.156	86.16	1.342	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	smed	free-living	pfam_ga	multilabel	1	17294	0.578	86.16	0.671	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	smed	free-living	pfam_ga	multilabel	2	17294	1.156	86.16	1.342	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	smed	free-living	pfam_ga	multilabel	13	17294	7.517	86.16	8.725	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	smed	free-living	pfam_ga	multilabel	67	17294	38.742	86.16	44.965	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	smed	free-living	pfam_ga	multilabel	59	17294	34.116	86.16	39.596	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	smed	free-living	pfam_ga	multilabel	0	17294	0	86.16	0	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	smed	free-living	pfam_ga	multilabel	5	17294	2.891	86.16	3.356	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	smed	free-living	pfam_ga	multilabel	20	17294	11.565	86.16	13.422	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	smed	free-living	pfam_ga	multilabel	27	17294	15.612	86.16	18.12	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	smed	free-living	pfam_ga	multilabel	3	17294	1.735	86.16	2.013	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	smed	free-living	pfam_ga	multilabel	3	17294	1.735	86.16	2.013	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	smed	free-living	pfam_ga	multilabel	2	17294	1.156	86.16	1.342	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	smed	free-living	pfam_ga	multilabel	2	17294	1.156	86.16	1.342	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	smed	free-living	pfam_ga	multilabel	67	17294	38.742	86.16	44.965	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	smed	free-living	pfam_ga	multilabel	1	17294	0.578	86.16	0.671	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	smed	free-living	pfam_ga	multilabel	4	17294	2.313	86.16	2.684	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	smed	free-living	pfam_ga	multilabel	3	17294	1.735	86.16	2.013	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	smed	free-living	pfam_ga	multilabel	10	17294	5.782	86.16	6.711	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	mlig	free-living	pfam_ga	multilabel	17	49013	3.468	85.86	4.04	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	mlig	free-living	pfam_ga	multilabel	202	49013	41.214	85.86	48.001	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	mlig	free-living	pfam_ga	multilabel	10	49013	2.04	85.86	2.376	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	mlig	free-living	pfam_ga	multilabel	24	49013	4.897	85.86	5.703	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	mlig	free-living	pfam_ga	multilabel	32	49013	6.529	85.86	7.604	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	mlig	free-living	pfam_ga	multilabel	23	49013	4.693	85.86	5.465	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	mlig	free-living	pfam_ga	multilabel	6	49013	1.224	85.86	1.426	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	mlig	free-living	pfam_ga	multilabel	88	49013	17.954	85.86	20.911	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	mlig	free-living	pfam_ga	multilabel	39	49013	7.957	85.86	9.267	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	mlig	free-living	pfam_ga	multilabel	12	49013	2.448	85.86	2.852	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	mlig	free-living	pfam_ga	multilabel	70	49013	14.282	85.86	16.634	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	mlig	free-living	pfam_ga	multilabel	80	49013	16.322	85.86	19.01	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	mlig	free-living	pfam_ga	multilabel	74	49013	15.098	85.86	17.584	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	mlig	free-living	pfam_ga	multilabel	69	49013	14.078	85.86	16.396	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	mlig	free-living	pfam_ga	multilabel	190	49013	38.765	85.86	45.149	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	mlig	free-living	pfam_ga	multilabel	107	49013	21.831	85.86	25.426	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	mlig	free-living	pfam_ga	multilabel	190	49013	38.765	85.86	45.149	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	mlig	free-living	pfam_ga	multilabel	15	49013	3.06	85.86	3.564	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	mlig	free-living	pfam_ga	multilabel	25	49013	5.101	85.86	5.941	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	mlig	free-living	pfam_ga	multilabel	88	49013	17.954	85.86	20.911	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	mlig	free-living	pfam_ga	multilabel	6	49013	1.224	85.86	1.426	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	mlig	free-living	pfam_ga	multilabel	23	49013	4.693	85.86	5.465	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	mlig	free-living	pfam_ga	multilabel	11	49013	2.244	85.86	2.614	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	mlig	free-living	pfam_ga	multilabel	12	49013	2.448	85.86	2.852	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	mlig	free-living	pfam_ga	multilabel	22	49013	4.489	85.86	5.228	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	mlig	free-living	pfam_ga	multilabel	161	49013	32.848	85.86	38.258	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	mlig	free-living	pfam_ga	multilabel	170	49013	34.685	85.86	40.397	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	mlig	free-living	pfam_ga	multilabel	0	49013	0	85.86	0	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	mlig	free-living	pfam_ga	multilabel	13	49013	2.652	85.86	3.089	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	mlig	free-living	pfam_ga	multilabel	28	49013	5.713	85.86	6.654	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	mlig	free-living	pfam_ga	multilabel	44	49013	8.977	85.86	10.456	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	mlig	free-living	pfam_ga	multilabel	8	49013	1.632	85.86	1.901	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	mlig	free-living	pfam_ga	multilabel	6	49013	1.224	85.86	1.426	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	mlig	free-living	pfam_ga	multilabel	8	49013	1.632	85.86	1.901	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	mlig	free-living	pfam_ga	multilabel	16	49013	3.264	85.86	3.802	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	mlig	free-living	pfam_ga	multilabel	112	49013	22.851	85.86	26.614	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	mlig	free-living	pfam_ga	multilabel	4	49013	0.816	85.86	0.951	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	mlig	free-living	pfam_ga	multilabel	6	49013	1.224	85.86	1.426	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	mlig	free-living	pfam_ga	multilabel	20	49013	4.081	85.86	4.753	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	mlig	free-living	pfam_ga	multilabel	28	49013	5.713	85.86	6.654	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	hsap	host	pfam_ga	multilabel	65	20647	31.482	100	31.482	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	hsap	host	pfam_ga	multilabel	112	20647	54.245	100	54.245	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	hsap	host	pfam_ga	multilabel	26	20647	12.593	100	12.593	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	hsap	host	pfam_ga	multilabel	33	20647	15.983	100	15.983	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	hsap	host	pfam_ga	multilabel	5	20647	2.422	100	2.422	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	hsap	host	pfam_ga	multilabel	45	20647	21.795	100	21.795	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	hsap	host	pfam_ga	multilabel	19	20647	9.202	100	9.202	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	hsap	host	pfam_ga	multilabel	3	20647	1.453	100	1.453	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	hsap	host	pfam_ga	multilabel	14	20647	6.781	100	6.781	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	hsap	host	pfam_ga	multilabel	16	20647	7.749	100	7.749	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	hsap	host	pfam_ga	multilabel	83	20647	40.2	100	40.2	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	hsap	host	pfam_ga	multilabel	0	20647	0	100	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	hsap	host	pfam_ga	multilabel	0	20647	0	100	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	hsap	host	pfam_ga	multilabel	79	20647	38.262	100	38.262	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	hsap	host	pfam_ga	multilabel	7	20647	3.39	100	3.39	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	hsap	host	pfam_ga	multilabel	52	20647	25.185	100	25.185	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	hsap	host	pfam_ga	multilabel	49	20647	23.732	100	23.732	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	hsap	host	pfam_ga	multilabel	43	20647	20.826	100	20.826	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	hsap	host	pfam_ga	multilabel	46	20647	22.279	100	22.279	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	hsap	host	pfam_ga	multilabel	685	20647	331.767	100	331.767	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	hsap	host	pfam_ga	multilabel	140	20647	67.806	100	67.806	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	hsap	host	pfam_ga	multilabel	148	20647	71.681	100	71.681	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	hsap	host	pfam_ga	multilabel	32	20647	15.499	100	15.499	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	hsap	host	pfam_ga	multilabel	49	20647	23.732	100	23.732	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	hsap	host	pfam_ga	multilabel	83	20647	40.2	100	40.2	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	hsap	host	pfam_ga	multilabel	16	20647	7.749	100	7.749	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	hsap	host	pfam_ga	multilabel	22	20647	10.655	100	10.655	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	hsap	host	pfam_ga	multilabel	4	20647	1.937	100	1.937	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	hsap	host	pfam_ga	multilabel	0	20647	0	100	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	hsap	host	pfam_ga	multilabel	5	20647	2.422	100	2.422	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	hsap	host	pfam_ga	multilabel	2	20647	0.969	100	0.969	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	hsap	host	pfam_ga	multilabel	24	20647	11.624	100	11.624	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	hsap	host	pfam_ga	multilabel	155	20647	75.071	100	75.071	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	hsap	host	pfam_ga	multilabel	33	20647	15.983	100	15.983	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	hsap	host	pfam_ga	multilabel	0	20647	0	100	0	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	hsap	host	pfam_ga	multilabel	0	20647	0	100	0	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	hsap	host	pfam_ga	multilabel	17	20647	8.234	100	8.234	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	hsap	host	pfam_ga	multilabel	13	20647	6.296	100	6.296	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	hsap	host	pfam_ga	multilabel	119	20647	57.635	100	57.635	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	hsap	host	pfam_ga	multilabel	4	20647	1.937	100	1.937	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	hsap	host	pfam_ga	multilabel	6	20647	2.906	100	2.906	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	hsap	host	pfam_ga	multilabel	4	20647	1.937	100	1.937	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	hsap	host	pfam_ga	multilabel	3	20647	1.453	100	1.453	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	hsap	host	pfam_ga	multilabel	3	20647	1.453	100	1.453	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	hsap	host	pfam_ga	multilabel	7	20647	3.39	100	3.39	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	hsap	host	pfam_ga	multilabel	4	20647	1.937	100	1.937	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	hsap	host	pfam_ga	multilabel	14	20647	6.781	100	6.781	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	hsap	host	pfam_ga	multilabel	7	20647	3.39	100	3.39	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	sscr	host	pfam_ga	multilabel	28	22800	12.281	97.62	12.58	PF08266 OR PF08374	full_pfam_scan
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	sscr	host	pfam_ga	multilabel	83	22800	36.404	97.62	37.291	PF00028 OR PF01049	full_pfam_scan
+integrin	Integrin alpha and beta subunits	config_family	sscr	host	pfam_ga	multilabel	29	22800	12.719	97.62	13.029	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	full_pfam_scan
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	sscr	host	pfam_ga	multilabel	34	22800	14.912	97.62	15.276	PF01825 OR PF16489	full_pfam_scan
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	sscr	host	pfam_ga	multilabel	6	22800	2.632	97.62	2.696	PF03921	full_pfam_scan
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	sscr	host	pfam_ga	multilabel	45	22800	19.737	97.62	20.218	PF00822 OR PF13903	full_pfam_scan
+laminin	Laminins (domains VI/LN, IV, I)	config_family	sscr	host	pfam_ga	multilabel	20	22800	8.772	97.62	8.986	PF00055 OR PF00052 OR PF06008	full_pfam_scan
+fibronectin_matrix	Fibronectin (type I module)	config_family	sscr	host	pfam_ga	multilabel	6	22800	2.632	97.62	2.696	PF00039	full_pfam_scan
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	sscr	host	pfam_ga	multilabel	15	22800	6.579	97.62	6.739	PF00193	full_pfam_scan
+galectin	Galectins (S-type lectins)	config_family	sscr	host	pfam_ga	multilabel	15	22800	6.579	97.62	6.739	PF00337	full_pfam_scan
+lectin_ctype	C-type lectin-like domain proteins	config_family	sscr	host	pfam_ga	multilabel	90	22800	39.474	97.62	40.436	PF00059	full_pfam_scan
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	sscr	host	pfam_ga	multilabel	0	22800	0	97.62	0	PF02369 OR PF07979 OR PF11924	full_pfam_scan
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	sscr	host	pfam_ga	multilabel	0	22800	0	97.62	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	full_pfam_scan
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	sscr	host	pfam_ga	multilabel	77	22800	33.772	97.62	34.595	PF01391 OR PF01410 OR PF01413	full_pfam_scan
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	sscr	host	pfam_ga	multilabel	8	22800	3.509	97.62	3.594	PF01044 OR PF09141 OR PF08913	full_pfam_scan
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	sscr	host	pfam_ga	multilabel	50	22800	21.93	97.62	22.464	PF00090	full_pfam_scan
+cub	CUB domain proteins	config_family	sscr	host	pfam_ga	multilabel	62	22800	27.193	97.62	27.856	PF00431	full_pfam_scan
+ldla	LDL-receptor class A repeat proteins	config_family	sscr	host	pfam_ga	multilabel	46	22800	20.175	97.62	20.667	PF00057	full_pfam_scan
+vwa	von Willebrand factor type A domain proteins	config_family	sscr	host	pfam_ga	multilabel	48	22800	21.053	97.62	21.566	PF00092	full_pfam_scan
+igsf	Immunoglobulin-superfamily domain proteins	config_family	sscr	host	pfam_ga	multilabel	527	22800	231.14	97.62	236.776	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	full_pfam_scan
+fn3	Fibronectin type III domain proteins	config_family	sscr	host	pfam_ga	multilabel	142	22800	62.281	97.62	63.799	PF00041	full_pfam_scan
+egf	EGF-like and laminin-type EGF domain proteins	config_family	sscr	host	pfam_ga	multilabel	158	22800	69.298	97.62	70.988	PF00008 OR PF07645 OR PF00053	full_pfam_scan
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	sscr	host	pfam_ga	multilabel	35	22800	15.351	97.62	15.725	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	full_pfam_scan
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	sscr	host	pfam_ga	multilabel	55	22800	24.123	97.62	24.711	PF00002	full_pfam_scan
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	sscr	host	pfam_ga	multilabel	90	22800	39.474	97.62	40.436	PF00059	full_pfam_scan
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	sscr	host	pfam_ga	multilabel	15	22800	6.579	97.62	6.739	PF00337	full_pfam_scan
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	sscr	host	pfam_ga	multilabel	22	22800	9.649	97.62	9.884	PF00652	full_pfam_scan
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	sscr	host	pfam_ga	multilabel	4	22800	1.754	97.62	1.797	PF03388	full_pfam_scan
+lectin_PF09458	H-type (H_lectin)	lectin_domain	sscr	host	pfam_ga	multilabel	0	22800	0	97.62	0	PF09458	full_pfam_scan
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	sscr	host	pfam_ga	multilabel	5	22800	2.193	97.62	2.246	PF02140	full_pfam_scan
+lectin_PF01419	Jacalin	lectin_domain	sscr	host	pfam_ga	multilabel	2	22800	0.877	97.62	0.899	PF01419	full_pfam_scan
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	sscr	host	pfam_ga	multilabel	25	22800	10.965	97.62	11.232	PF00754	full_pfam_scan
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	sscr	host	pfam_ga	multilabel	162	22800	71.053	97.62	72.785	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	full_pfam_scan
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	sscr	host	pfam_ga	multilabel	35	22800	15.351	97.62	15.725	PF00335	full_pfam_scan
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	sscr	host	pfam_ga	multilabel	0	22800	0	97.62	0	PF18997	full_pfam_scan
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	sscr	host	pfam_ga	multilabel	0	22800	0	97.62	0	PF05596	full_pfam_scan
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	sscr	host	pfam_ga	multilabel	26	22800	11.404	97.62	11.682	PF00014	full_pfam_scan
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	sscr	host	pfam_ga	multilabel	13	22800	5.702	97.62	5.841	PF00112	full_pfam_scan
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	sscr	host	pfam_ga	multilabel	136	22800	59.649	97.62	61.103	PF00089	full_pfam_scan
+fasciclin	Fasciclin (FAS1) domain proteins	panel	sscr	host	pfam_ga	multilabel	6	22800	2.632	97.62	2.696	PF02469	full_pfam_scan
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	sscr	host	pfam_ga	multilabel	6	22800	2.632	97.62	2.696	PF01153	full_pfam_scan
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	sscr	host	pfam_ga	multilabel	7	22800	3.07	97.62	3.145	PF01034	full_pfam_scan
+cd36	CD36 / class B scavenger receptors	panel	sscr	host	pfam_ga	multilabel	6	22800	2.632	97.62	2.696	PF01130	full_pfam_scan
+innexin	Innexins (invertebrate gap-junction channels)	panel	sscr	host	pfam_ga	multilabel	2	22800	0.877	97.62	0.899	PF00876	full_pfam_scan
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	sscr	host	pfam_ga	multilabel	5	22800	2.193	97.62	2.246	PF00754 AND (PF02210 OR PF00054)	full_pfam_scan
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	sscr	host	pfam_ga	multilabel	5	22800	2.193	97.62	2.246	PF03952 OR PF00113	full_pfam_scan
+annexin	Annexins	panel	sscr	host	pfam_ga	multilabel	14	22800	6.14	97.62	6.29	PF00191	full_pfam_scan
+protein_14_3_3	14-3-3 proteins	panel	sscr	host	pfam_ga	multilabel	10	22800	4.386	97.62	4.493	PF00244	full_pfam_scan
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	gsal	monogenean	pfam_ga	multilabel	4	15411	2.596	48.66	5.334	PF08266 OR PF08374	clan_complete_subset
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	gsal	monogenean	pfam_ga	multilabel	47	15411	30.498	48.66	62.675	PF00028 OR PF01049	clan_complete_subset
+integrin	Integrin alpha and beta subunits	config_family	gsal	monogenean	pfam_ga	multilabel	6	15411	3.893	48.66	8.001	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	clan_complete_subset
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	gsal	monogenean	pfam_ga	multilabel	1	15411	0.649	48.66	1.334	PF01825 OR PF16489	clan_complete_subset
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF03921	clan_complete_subset
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	gsal	monogenean	pfam_ga	multilabel	3	15411	1.947	48.66	4.001	PF00822 OR PF13903	clan_complete_subset
+laminin	Laminins (domains VI/LN, IV, I)	config_family	gsal	monogenean	pfam_ga	multilabel	4	15411	2.596	48.66	5.334	PF00055 OR PF00052 OR PF06008	clan_complete_subset
+fibronectin_matrix	Fibronectin (type I module)	config_family	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF00039	clan_complete_subset
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF00193	clan_complete_subset
+galectin	Galectins (S-type lectins)	config_family	gsal	monogenean	pfam_ga	multilabel	1	15411	0.649	48.66	1.334	PF00337	clan_complete_subset
+lectin_ctype	C-type lectin-like domain proteins	config_family	gsal	monogenean	pfam_ga	multilabel	24	15411	15.573	48.66	32.004	PF00059	clan_complete_subset
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF02369 OR PF07979 OR PF11924	clan_complete_subset
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	clan_complete_subset
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	gsal	monogenean	pfam_ga	multilabel	14	15411	9.084	48.66	18.669	PF01391 OR PF01410 OR PF01413	clan_complete_subset
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	gsal	monogenean	pfam_ga	multilabel	5	15411	3.244	48.66	6.668	PF01044 OR PF09141 OR PF08913	clan_complete_subset
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	gsal	monogenean	pfam_ga	multilabel	7	15411	4.542	48.66	9.335	PF00090	clan_complete_subset
+cub	CUB domain proteins	config_family	gsal	monogenean	pfam_ga	multilabel	7	15411	4.542	48.66	9.335	PF00431	clan_complete_subset
+ldla	LDL-receptor class A repeat proteins	config_family	gsal	monogenean	pfam_ga	multilabel	12	15411	7.787	48.66	16.002	PF00057	clan_complete_subset
+vwa	von Willebrand factor type A domain proteins	config_family	gsal	monogenean	pfam_ga	multilabel	3	15411	1.947	48.66	4.001	PF00092	clan_complete_subset
+igsf	Immunoglobulin-superfamily domain proteins	config_family	gsal	monogenean	pfam_ga	multilabel	61	15411	39.582	48.66	81.344	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	clan_complete_subset
+fn3	Fibronectin type III domain proteins	config_family	gsal	monogenean	pfam_ga	multilabel	28	15411	18.169	48.66	37.338	PF00041	clan_complete_subset
+egf	EGF-like and laminin-type EGF domain proteins	config_family	gsal	monogenean	pfam_ga	multilabel	33	15411	21.413	48.66	44.006	PF00008 OR PF07645 OR PF00053	clan_complete_subset
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	clan_complete_subset
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	gsal	monogenean	pfam_ga	multilabel	8	15411	5.191	48.66	10.668	PF00002	clan_complete_subset
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	24	15411	15.573	48.66	32.004	PF00059	clan_complete_subset
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	1	15411	0.649	48.66	1.334	PF00337	clan_complete_subset
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	4	15411	2.596	48.66	5.334	PF00652	clan_complete_subset
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	1	15411	0.649	48.66	1.334	PF03388	clan_complete_subset
+lectin_PF09458	H-type (H_lectin)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF09458	clan_complete_subset
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF02140	clan_complete_subset
+lectin_PF01419	Jacalin	lectin_domain	gsal	monogenean	pfam_ga	multilabel	1	15411	0.649	48.66	1.334	PF01419	clan_complete_subset
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	4	15411	2.596	48.66	5.334	PF00754	clan_complete_subset
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	gsal	monogenean	pfam_ga	multilabel	35	15411	22.711	48.66	46.673	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	clan_complete_subset
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	gsal	monogenean	pfam_ga	multilabel	19	15411	12.329	48.66	25.337	PF00335	clan_complete_subset
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF18997	clan_complete_subset
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF05596	clan_complete_subset
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	gsal	monogenean	pfam_ga	multilabel	15	15411	9.733	48.66	20.003	PF00014	clan_complete_subset
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	gsal	monogenean	pfam_ga	multilabel	13	15411	8.436	48.66	17.336	PF00112	clan_complete_subset
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	gsal	monogenean	pfam_ga	multilabel	40	15411	25.955	48.66	53.34	PF00089	clan_complete_subset
+fasciclin	Fasciclin (FAS1) domain proteins	panel	gsal	monogenean	pfam_ga	multilabel	2	15411	1.298	48.66	2.667	PF02469	clan_complete_subset
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	gsal	monogenean	pfam_ga	multilabel	2	15411	1.298	48.66	2.667	PF01153	clan_complete_subset
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	gsal	monogenean	pfam_ga	multilabel	1	15411	0.649	48.66	1.334	PF01034	clan_complete_subset
+cd36	CD36 / class B scavenger receptors	panel	gsal	monogenean	pfam_ga	multilabel	1	15411	0.649	48.66	1.334	PF01130	clan_complete_subset
+innexin	Innexins (invertebrate gap-junction channels)	panel	gsal	monogenean	pfam_ga	multilabel	25	15411	16.222	48.66	33.338	PF00876	clan_complete_subset
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	gsal	monogenean	pfam_ga	multilabel	0	15411	0	48.66	0	PF00754 AND (PF02210 OR PF00054)	clan_complete_subset
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	gsal	monogenean	pfam_ga	multilabel	2	15411	1.298	48.66	2.667	PF03952 OR PF00113	clan_complete_subset
+annexin	Annexins	panel	gsal	monogenean	pfam_ga	multilabel	13	15411	8.436	48.66	17.336	PF00191	clan_complete_subset
+protein_14_3_3	14-3-3 proteins	panel	gsal	monogenean	pfam_ga	multilabel	7	15411	4.542	48.66	9.335	PF00244	clan_complete_subset
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	fhep	trematode	pfam_ga	multilabel	8	15986	5.004	73.21	6.836	PF08266 OR PF08374	clan_complete_subset
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	fhep	trematode	pfam_ga	multilabel	41	15986	25.647	73.21	35.033	PF00028 OR PF01049	clan_complete_subset
+integrin	Integrin alpha and beta subunits	config_family	fhep	trematode	pfam_ga	multilabel	5	15986	3.128	73.21	4.272	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	clan_complete_subset
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	fhep	trematode	pfam_ga	multilabel	1	15986	0.626	73.21	0.854	PF01825 OR PF16489	clan_complete_subset
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF03921	clan_complete_subset
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	fhep	trematode	pfam_ga	multilabel	5	15986	3.128	73.21	4.272	PF00822 OR PF13903	clan_complete_subset
+laminin	Laminins (domains VI/LN, IV, I)	config_family	fhep	trematode	pfam_ga	multilabel	6	15986	3.753	73.21	5.127	PF00055 OR PF00052 OR PF06008	clan_complete_subset
+fibronectin_matrix	Fibronectin (type I module)	config_family	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF00039	clan_complete_subset
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF00193	clan_complete_subset
+galectin	Galectins (S-type lectins)	config_family	fhep	trematode	pfam_ga	multilabel	2	15986	1.251	73.21	1.709	PF00337	clan_complete_subset
+lectin_ctype	C-type lectin-like domain proteins	config_family	fhep	trematode	pfam_ga	multilabel	9	15986	5.63	73.21	7.69	PF00059	clan_complete_subset
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF02369 OR PF07979 OR PF11924	clan_complete_subset
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	clan_complete_subset
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	fhep	trematode	pfam_ga	multilabel	11	15986	6.881	73.21	9.399	PF01391 OR PF01410 OR PF01413	clan_complete_subset
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	fhep	trematode	pfam_ga	multilabel	5	15986	3.128	73.21	4.272	PF01044 OR PF09141 OR PF08913	clan_complete_subset
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	fhep	trematode	pfam_ga	multilabel	12	15986	7.507	73.21	10.253	PF00090	clan_complete_subset
+cub	CUB domain proteins	config_family	fhep	trematode	pfam_ga	multilabel	38	15986	23.771	73.21	32.469	PF00431	clan_complete_subset
+ldla	LDL-receptor class A repeat proteins	config_family	fhep	trematode	pfam_ga	multilabel	8	15986	5.004	73.21	6.836	PF00057	clan_complete_subset
+vwa	von Willebrand factor type A domain proteins	config_family	fhep	trematode	pfam_ga	multilabel	3	15986	1.877	73.21	2.563	PF00092	clan_complete_subset
+igsf	Immunoglobulin-superfamily domain proteins	config_family	fhep	trematode	pfam_ga	multilabel	68	15986	42.537	73.21	58.103	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	clan_complete_subset
+fn3	Fibronectin type III domain proteins	config_family	fhep	trematode	pfam_ga	multilabel	28	15986	17.515	73.21	23.925	PF00041	clan_complete_subset
+egf	EGF-like and laminin-type EGF domain proteins	config_family	fhep	trematode	pfam_ga	multilabel	27	15986	16.89	73.21	23.07	PF00008 OR PF07645 OR PF00053	clan_complete_subset
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	fhep	trematode	pfam_ga	multilabel	1	15986	0.626	73.21	0.854	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	clan_complete_subset
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	fhep	trematode	pfam_ga	multilabel	6	15986	3.753	73.21	5.127	PF00002	clan_complete_subset
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	fhep	trematode	pfam_ga	multilabel	9	15986	5.63	73.21	7.69	PF00059	clan_complete_subset
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	fhep	trematode	pfam_ga	multilabel	2	15986	1.251	73.21	1.709	PF00337	clan_complete_subset
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	fhep	trematode	pfam_ga	multilabel	5	15986	3.128	73.21	4.272	PF00652	clan_complete_subset
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	fhep	trematode	pfam_ga	multilabel	1	15986	0.626	73.21	0.854	PF03388	clan_complete_subset
+lectin_PF09458	H-type (H_lectin)	lectin_domain	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF09458	clan_complete_subset
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF02140	clan_complete_subset
+lectin_PF01419	Jacalin	lectin_domain	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF01419	clan_complete_subset
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	fhep	trematode	pfam_ga	multilabel	6	15986	3.753	73.21	5.127	PF00754	clan_complete_subset
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	fhep	trematode	pfam_ga	multilabel	23	15986	14.388	73.21	19.652	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	clan_complete_subset
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	fhep	trematode	pfam_ga	multilabel	44	15986	27.524	73.21	37.596	PF00335	clan_complete_subset
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF18997	clan_complete_subset
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	fhep	trematode	pfam_ga	multilabel	0	15986	0	73.21	0	PF05596	clan_complete_subset
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	fhep	trematode	pfam_ga	multilabel	18	15986	11.26	73.21	15.38	PF00014	clan_complete_subset
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	fhep	trematode	pfam_ga	multilabel	81	15986	50.669	73.21	69.211	PF00112	clan_complete_subset
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	fhep	trematode	pfam_ga	multilabel	9	15986	5.63	73.21	7.69	PF00089	clan_complete_subset
+fasciclin	Fasciclin (FAS1) domain proteins	panel	fhep	trematode	pfam_ga	multilabel	3	15986	1.877	73.21	2.563	PF02469	clan_complete_subset
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	fhep	trematode	pfam_ga	multilabel	4	15986	2.502	73.21	3.418	PF01153	clan_complete_subset
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	fhep	trematode	pfam_ga	multilabel	2	15986	1.251	73.21	1.709	PF01034	clan_complete_subset
+cd36	CD36 / class B scavenger receptors	panel	fhep	trematode	pfam_ga	multilabel	3	15986	1.877	73.21	2.563	PF01130	clan_complete_subset
+innexin	Innexins (invertebrate gap-junction channels)	panel	fhep	trematode	pfam_ga	multilabel	23	15986	14.388	73.21	19.652	PF00876	clan_complete_subset
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	fhep	trematode	pfam_ga	multilabel	1	15986	0.626	73.21	0.854	PF00754 AND (PF02210 OR PF00054)	clan_complete_subset
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	fhep	trematode	pfam_ga	multilabel	2	15986	1.251	73.21	1.709	PF03952 OR PF00113	clan_complete_subset
+annexin	Annexins	panel	fhep	trematode	pfam_ga	multilabel	6	15986	3.753	73.21	5.127	PF00191	clan_complete_subset
+protein_14_3_3	14-3-3 proteins	panel	fhep	trematode	pfam_ga	multilabel	12	15986	7.507	73.21	10.253	PF00244	clan_complete_subset
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	15	30270	4.955	95.39	5.195	PF08266 OR PF08374	clan_complete_subset
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	77	30270	25.438	95.39	26.667	PF00028 OR PF01049	clan_complete_subset
+integrin	Integrin alpha and beta subunits	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	26	30270	8.589	95.39	9.004	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	clan_complete_subset
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	45	30270	14.866	95.39	15.585	PF01825 OR PF16489	clan_complete_subset
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF03921	clan_complete_subset
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	56	30270	18.5	95.39	19.394	PF00822 OR PF13903	clan_complete_subset
+laminin	Laminins (domains VI/LN, IV, I)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	8	30270	2.643	95.39	2.771	PF00055 OR PF00052 OR PF06008	clan_complete_subset
+fibronectin_matrix	Fibronectin (type I module)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF00039	clan_complete_subset
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF00193	clan_complete_subset
+galectin	Galectins (S-type lectins)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	10	30270	3.304	95.39	3.463	PF00337	clan_complete_subset
+lectin_ctype	C-type lectin-like domain proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	417	30270	137.76	95.39	144.418	PF00059	clan_complete_subset
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF02369 OR PF07979 OR PF11924	clan_complete_subset
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	clan_complete_subset
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	33	30270	10.902	95.39	11.429	PF01391 OR PF01410 OR PF01413	clan_complete_subset
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	9	30270	2.973	95.39	3.117	PF01044 OR PF09141 OR PF08913	clan_complete_subset
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	135	30270	44.599	95.39	46.754	PF00090	clan_complete_subset
+cub	CUB domain proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	136	30270	44.929	95.39	47.1	PF00431	clan_complete_subset
+ldla	LDL-receptor class A repeat proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	101	30270	33.366	95.39	34.979	PF00057	clan_complete_subset
+vwa	von Willebrand factor type A domain proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	148	30270	48.893	95.39	51.256	PF00092	clan_complete_subset
+igsf	Immunoglobulin-superfamily domain proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	320	30270	105.715	95.39	110.824	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	clan_complete_subset
+fn3	Fibronectin type III domain proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	123	30270	40.634	95.39	42.598	PF00041	clan_complete_subset
+egf	EGF-like and laminin-type EGF domain proteins	config_family	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	260	30270	85.894	95.39	90.045	PF00008 OR PF07645 OR PF00053	clan_complete_subset
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	34	30270	11.232	95.39	11.775	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	clan_complete_subset
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	83	30270	27.42	95.39	28.745	PF00002	clan_complete_subset
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	417	30270	137.76	95.39	144.418	PF00059	clan_complete_subset
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	10	30270	3.304	95.39	3.463	PF00337	clan_complete_subset
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	15	30270	4.955	95.39	5.195	PF00652	clan_complete_subset
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	3	30270	0.991	95.39	1.039	PF03388	clan_complete_subset
+lectin_PF09458	H-type (H_lectin)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	10	30270	3.304	95.39	3.463	PF09458	clan_complete_subset
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	27	30270	8.92	95.39	9.351	PF02140	clan_complete_subset
+lectin_PF01419	Jacalin	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF01419	clan_complete_subset
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	52	30270	17.179	95.39	18.009	PF00754	clan_complete_subset
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	527	30270	174.1	95.39	182.514	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	clan_complete_subset
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	68	30270	22.464	95.39	23.55	PF00335	clan_complete_subset
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF18997	clan_complete_subset
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	30270	0	95.39	0	PF05596	clan_complete_subset
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	50	30270	16.518	95.39	17.316	PF00014	clan_complete_subset
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	18	30270	5.946	95.39	6.234	PF00112	clan_complete_subset
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	37	30270	12.223	95.39	12.814	PF00089	clan_complete_subset
+fasciclin	Fasciclin (FAS1) domain proteins	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	27	30270	8.92	95.39	9.351	PF02469	clan_complete_subset
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	30270	0.661	95.39	0.693	PF01153	clan_complete_subset
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	1	30270	0.33	95.39	0.346	PF01034	clan_complete_subset
+cd36	CD36 / class B scavenger receptors	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	30270	0.661	95.39	0.693	PF01130	clan_complete_subset
+innexin	Innexins (invertebrate gap-junction channels)	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	17	30270	5.616	95.39	5.888	PF00876	clan_complete_subset
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	1	30270	0.33	95.39	0.346	PF00754 AND (PF02210 OR PF00054)	clan_complete_subset
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	30270	0.661	95.39	0.693	PF03952 OR PF00113	clan_complete_subset
+annexin	Annexins	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	11	30270	3.634	95.39	3.81	PF00191	clan_complete_subset
+protein_14_3_3	14-3-3 proteins	panel	mgig	lophotrochozoan outgroup	pfam_ga	multilabel	4	30270	1.321	95.39	1.385	PF00244	clan_complete_subset
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	13	23656	5.495	88.24	6.228	PF08266 OR PF08374	clan_complete_subset
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	58	23656	24.518	88.24	27.786	PF00028 OR PF01049	clan_complete_subset
+integrin	Integrin alpha and beta subunits	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	7	23656	2.959	88.24	3.353	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	clan_complete_subset
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	15	23656	6.341	88.24	7.186	PF01825 OR PF16489	clan_complete_subset
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF03921	clan_complete_subset
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	30	23656	12.682	88.24	14.372	PF00822 OR PF13903	clan_complete_subset
+laminin	Laminins (domains VI/LN, IV, I)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	12	23656	5.073	88.24	5.749	PF00055 OR PF00052 OR PF06008	clan_complete_subset
+fibronectin_matrix	Fibronectin (type I module)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF00039	clan_complete_subset
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF00193	clan_complete_subset
+galectin	Galectins (S-type lectins)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	23656	0.845	88.24	0.958	PF00337	clan_complete_subset
+lectin_ctype	C-type lectin-like domain proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	114	23656	48.191	88.24	54.613	PF00059	clan_complete_subset
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF02369 OR PF07979 OR PF11924	clan_complete_subset
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	clan_complete_subset
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	29	23656	12.259	88.24	13.893	PF01391 OR PF01410 OR PF01413	clan_complete_subset
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	4	23656	1.691	88.24	1.916	PF01044 OR PF09141 OR PF08913	clan_complete_subset
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	49	23656	20.714	88.24	23.474	PF00090	clan_complete_subset
+cub	CUB domain proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	66	23656	27.9	88.24	31.618	PF00431	clan_complete_subset
+ldla	LDL-receptor class A repeat proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	53	23656	22.404	88.24	25.39	PF00057	clan_complete_subset
+vwa	von Willebrand factor type A domain proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	72	23656	30.436	88.24	34.493	PF00092	clan_complete_subset
+igsf	Immunoglobulin-superfamily domain proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	181	23656	76.513	88.24	86.711	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	clan_complete_subset
+fn3	Fibronectin type III domain proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	62	23656	26.209	88.24	29.702	PF00041	clan_complete_subset
+egf	EGF-like and laminin-type EGF domain proteins	config_family	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	113	23656	47.768	88.24	54.134	PF00008 OR PF07645 OR PF00053	clan_complete_subset
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	11	23656	4.65	88.24	5.27	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	clan_complete_subset
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	59	23656	24.941	88.24	28.265	PF00002	clan_complete_subset
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	114	23656	48.191	88.24	54.613	PF00059	clan_complete_subset
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	23656	0.845	88.24	0.958	PF00337	clan_complete_subset
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	14	23656	5.918	88.24	6.707	PF00652	clan_complete_subset
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	23656	0.845	88.24	0.958	PF03388	clan_complete_subset
+lectin_PF09458	H-type (H_lectin)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	1	23656	0.423	88.24	0.479	PF09458	clan_complete_subset
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	1	23656	0.423	88.24	0.479	PF02140	clan_complete_subset
+lectin_PF01419	Jacalin	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF01419	clan_complete_subset
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	9	23656	3.805	88.24	4.312	PF00754	clan_complete_subset
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	142	23656	60.027	88.24	68.027	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	clan_complete_subset
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	39	23656	16.486	88.24	18.683	PF00335	clan_complete_subset
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF18997	clan_complete_subset
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	0	23656	0	88.24	0	PF05596	clan_complete_subset
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	27	23656	11.414	88.24	12.935	PF00014	clan_complete_subset
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	22	23656	9.3	88.24	10.539	PF00112	clan_complete_subset
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	57	23656	24.095	88.24	27.307	PF00089	clan_complete_subset
+fasciclin	Fasciclin (FAS1) domain proteins	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	9	23656	3.805	88.24	4.312	PF02469	clan_complete_subset
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	4	23656	1.691	88.24	1.916	PF01153	clan_complete_subset
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	23656	0.845	88.24	0.958	PF01034	clan_complete_subset
+cd36	CD36 / class B scavenger receptors	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	23656	0.845	88.24	0.958	PF01130	clan_complete_subset
+innexin	Innexins (invertebrate gap-junction channels)	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	12	23656	5.073	88.24	5.749	PF00876	clan_complete_subset
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	1	23656	0.423	88.24	0.479	PF00754 AND (PF02210 OR PF00054)	clan_complete_subset
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	2	23656	0.845	88.24	0.958	PF03952 OR PF00113	clan_complete_subset
+annexin	Annexins	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	16	23656	6.764	88.24	7.665	PF00191	clan_complete_subset
+protein_14_3_3	14-3-3 proteins	panel	lgig	lophotrochozoan outgroup	pfam_ga	multilabel	4	23656	1.691	88.24	1.916	PF00244	clan_complete_subset
+protocadherin	Protocadherins (clustered and non-clustered)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	15	31824	4.713	89.88	5.244	PF08266 OR PF08374	clan_complete_subset
+cadherin	Cadherins (cadherin repeat / cadherin cytoplasmic domain)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	61	31824	19.168	89.88	21.326	PF00028 OR PF01049	clan_complete_subset
+integrin	Integrin alpha and beta subunits	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	7	31824	2.2	89.88	2.447	PF08441 OR PF00357 OR PF00362 OR PF07965 OR PF08725 OR PF20805 OR PF20806	clan_complete_subset
+adhesion_gpcr	Adhesion GPCRs (GAIN domain / GPS motif)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	9	31824	2.828	89.88	3.146	PF01825 OR PF16489	clan_complete_subset
+icam	Intercellular adhesion molecules (ICAM N-terminal domain)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF03921	clan_complete_subset
+claudin	Claudins and PMP22/EMP/MP20 tetraspan family (tight junction)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	28	31824	8.798	89.88	9.789	PF00822 OR PF13903	clan_complete_subset
+laminin	Laminins (domains VI/LN, IV, I)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	15	31824	4.713	89.88	5.244	PF00055 OR PF00052 OR PF06008	clan_complete_subset
+fibronectin_matrix	Fibronectin (type I module)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF00039	clan_complete_subset
+aggrecan_link	Link-module proteins (aggrecan/lecticans, HAPLN, CD44, TSG-6)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF00193	clan_complete_subset
+galectin	Galectins (S-type lectins)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	4	31824	1.257	89.88	1.398	PF00337	clan_complete_subset
+lectin_ctype	C-type lectin-like domain proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	188	31824	59.075	89.88	65.726	PF00059	clan_complete_subset
+prok_invasin_intimin	[Prokaryotic] Invasin/intimin family	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF02369 OR PF07979 OR PF11924	clan_complete_subset
+prok_adhesin	[Prokaryotic] Bacterial adhesins (fimbrial, TAA, MSCRAMM, FadA)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF00419 OR PF09222 OR PF03627 OR PF05658 OR PF03895 OR PF02986 OR PF05737 OR PF10425 OR PF09403	clan_complete_subset
+collagen	Collagens (triple-helix repeat, fibrillar NC1, type IV NC1)	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	99	31824	31.109	89.88	34.611	PF01391 OR PF01410 OR PF01413	clan_complete_subset
+vinculin_talin	Vinculin/alpha-catenin family and talin	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	7	31824	2.2	89.88	2.447	PF01044 OR PF09141 OR PF08913	clan_complete_subset
+tsp1	Thrombospondin type-1 repeat (TSR) proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	71	31824	22.31	89.88	24.822	PF00090	clan_complete_subset
+cub	CUB domain proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	77	31824	24.196	89.88	26.92	PF00431	clan_complete_subset
+ldla	LDL-receptor class A repeat proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	92	31824	28.909	89.88	32.164	PF00057	clan_complete_subset
+vwa	von Willebrand factor type A domain proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	78	31824	24.51	89.88	27.269	PF00092	clan_complete_subset
+igsf	Immunoglobulin-superfamily domain proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	176	31824	55.304	89.88	61.531	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205	clan_complete_subset
+fn3	Fibronectin type III domain proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	100	31824	31.423	89.88	34.961	PF00041	clan_complete_subset
+egf	EGF-like and laminin-type EGF domain proteins	config_family	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	284	31824	89.241	89.88	99.289	PF00008 OR PF07645 OR PF00053	clan_complete_subset
+adhesion_gpcr_7tm2_gps	Adhesion-GPCR architecture: 7tm_2 (PF00002) AND GAIN/GPS domain in one protein	architecture	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	6	31824	1.885	89.88	2.098	PF00002 AND (PF01825 OR PF16489 OR PF18619 OR PF22259 OR PF22261 OR PF26574 OR PF26588 OR PF42329)	clan_complete_subset
+7tm_2_any	Any secretin-family 7TM (7tm_2, PF00002) protein	architecture	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	39	31824	12.255	89.88	13.635	PF00002	clan_complete_subset
+lectin_PF00059	C-type lectin (Lectin_C)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	188	31824	59.075	89.88	65.726	PF00059	clan_complete_subset
+lectin_PF00337	galectin (Gal-bind_lectin)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	4	31824	1.257	89.88	1.398	PF00337	clan_complete_subset
+lectin_PF00652	R-type (Ricin_B_lectin)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	16	31824	5.028	89.88	5.594	PF00652	clan_complete_subset
+lectin_PF03388	L-type (Lectin_leg-like)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	2	31824	0.628	89.88	0.699	PF03388	clan_complete_subset
+lectin_PF09458	H-type (H_lectin)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF09458	clan_complete_subset
+lectin_PF02140	SUEL (Gal_Lectin)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	94	31824	29.537	89.88	32.863	PF02140	clan_complete_subset
+lectin_PF01419	Jacalin	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	7	31824	2.2	89.88	2.447	PF01419	clan_complete_subset
+lectin_PF00754	F5/8 type C (discoidin)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	140	31824	43.992	89.88	48.945	PF00754	clan_complete_subset
+lectin_any	any lectin-type Pfam domain (union of the rows above)	lectin_domain	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	447	31824	140.46	89.88	156.275	PF00059 OR PF00337 OR PF00652 OR PF03388 OR PF09458 OR PF02140 OR PF01419 OR PF00754	clan_complete_subset
+tetraspanin	Tetraspanins (TM4SF; incl. the T24 diagnostic antigen)	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	50	31824	15.711	89.88	17.48	PF00335	clan_complete_subset
+gp50	GP50 diagnostic glycoprotein family (Pfam DUF5727)	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF18997	clan_complete_subset
+taeniidae_antigen_8kDa	8-kDa / antigen B-type 'Taeniidae antigen' family	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF05596	clan_complete_subset
+kunitz	Kunitz/BPTI-type serine-protease inhibitors	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	36	31824	11.312	89.88	12.586	PF00014	clan_complete_subset
+papain_c1	Papain-family (C1) cysteine peptidases, cathepsin L/B-like	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	17	31824	5.342	89.88	5.943	PF00112	clan_complete_subset
+trypsin_s1	Trypsin-fold (S1) serine peptidase domain, incl. antigen 5 (Ag5)	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	41	31824	12.883	89.88	14.334	PF00089	clan_complete_subset
+fasciclin	Fasciclin (FAS1) domain proteins	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	2	31824	0.628	89.88	0.699	PF02469	clan_complete_subset
+glypican	Glypicans (GPI-anchored heparan-sulfate proteoglycans)	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	3	31824	0.943	89.88	1.049	PF01153	clan_complete_subset
+syndecan	Syndecans (transmembrane heparan-sulfate proteoglycans)	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	1	31824	0.314	89.88	0.35	PF01034	clan_complete_subset
+cd36	CD36 / class B scavenger receptors	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	4	31824	1.257	89.88	1.398	PF01130	clan_complete_subset
+innexin	Innexins (invertebrate gap-junction channels)	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	29	31824	9.113	89.88	10.139	PF00876	clan_complete_subset
+neurexin_iv_caspr	Neurexin IV / Caspr (contactin-associated protein) septate-junction core component	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	0	31824	0	89.88	0	PF00754 AND (PF02210 OR PF00054)	clan_complete_subset
+enolase	Enolase (plasminogen-binding moonlighting glycolytic enzyme)	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	3	31824	0.943	89.88	1.049	PF03952 OR PF00113	clan_complete_subset
+annexin	Annexins	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	13	31824	4.085	89.88	4.545	PF00191	clan_complete_subset
+protein_14_3_3	14-3-3 proteins	panel	ctel	lophotrochozoan outgroup	pfam_ga	multilabel	2	31824	0.628	89.88	0.699	PF00244	clan_complete_subset

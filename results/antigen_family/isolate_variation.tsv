@@ -1,0 +1,181 @@
+orthogroup	reference_locus	reference_assembly	reference_model	reference_tier	reference_protein_len	compared	compared_assembly	comparison_type	paralog_ambiguous	cds_bp_compared	cds_len	snv	indel_columns	missense	synonymous	aa_changes	source	pident
+OG001	tsol_wbps:L004	tsol_wbps	miniprot best family query	partial_or_unresolved	114	tsol_mex:L145	tsol_mex	same_isolate_control	False	180.0	345.0	0	0	0	0		genome assembly	
+OG002	tsol_wbps:L007	tsol_wbps	miniprot best family query	partial_or_unresolved	114	tsol_mex:L174	tsol_mex	same_isolate_control	False	342.0	342.0	1	0	1	0	L40M(FnIII)	genome assembly	
+OG002	tsol_wbps:L007	tsol_wbps	miniprot best family query	partial_or_unresolved	114	tsol_hua:L086	tsol_hua	Mexico_vs_Peru	False	342.0	342.0	0	0	0	0		genome assembly	
+OG003	tsol_wbps:L011	tsol_wbps	miniprot best family query	partial_or_unresolved	183	tsol_mex:L094	tsol_mex	same_isolate_control	False	549.0	549.0	0	0	0	0		genome assembly	
+OG003	tsol_wbps:L011	tsol_wbps	miniprot best family query	partial_or_unresolved	183	tsol_hua:L035	tsol_hua	Mexico_vs_Peru	False	549.0	549.0	0	0	0	0		genome assembly	
+OG003	tsol_wbps:L011	tsol_wbps	miniprot best family query	partial_or_unresolved	183	tsol_pun:L008	tsol_pun	Mexico_vs_Peru	False	549.0	549.0	0	0	0	0		genome assembly	
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	tsol_mex:L093	tsol_mex	same_isolate_control	False	762.0	762.0	0	0	0	0		genome assembly	
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	tsol_hua:L036	tsol_hua	Mexico_vs_Peru	False	762.0	762.0	0	0	0	0		genome assembly	
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	tsol_pun:L009	tsol_pun	Mexico_vs_Peru	False	762.0	762.0	0	0	0	0		genome assembly	
+OG005	tsol_wbps:L013	tsol_wbps	miniprot best family query	partial_or_unresolved	130	tsol_mex:L092	tsol_mex	same_isolate_control	False	393.0	393.0	0	0	0	0		genome assembly	
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	tsol_mex:L091	tsol_mex	same_isolate_control	False	658.0	658.0	0	0	0	0		genome assembly	
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	tsol_hua:L037	tsol_hua	Mexico_vs_Peru	False	505.0	658.0	0	0	0	0		genome assembly	
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	tsol_pun:L010	tsol_pun	Mexico_vs_Peru	False	560.0	658.0	0	0	0	0		genome assembly	
+OG007	tsol_wbps:L019	tsol_wbps	miniprot best family query	partial_or_unresolved	188	tsol_mex:L175	tsol_mex	same_isolate_control	False	567.0	567.0	0	0	0	0		genome assembly	
+OG007	tsol_wbps:L019	tsol_wbps	miniprot best family query	partial_or_unresolved	188	tsol_hua:L050	tsol_hua	Mexico_vs_Peru	False	567.0	567.0	0	0	0	0		genome assembly	
+OG007	tsol_wbps:L019	tsol_wbps	miniprot best family query	partial_or_unresolved	188	tsol_pun:L014	tsol_pun	Mexico_vs_Peru	False	567.0	567.0	0	0	0	0		genome assembly	
+OG008	tsol_wbps:L021	tsol_wbps	miniprot best family query	complete_ORF_homology_model	127	tsol_mex:L066	tsol_mex	same_isolate_control	False	384.0	384.0	0	0	0	0		genome assembly	
+OG008	tsol_wbps:L021	tsol_wbps	miniprot best family query	complete_ORF_homology_model	127	tsol_hua:L081	tsol_hua	Mexico_vs_Peru	False	384.0	384.0	0	0	0	0		genome assembly	
+OG008	tsol_wbps:L021	tsol_wbps	miniprot best family query	complete_ORF_homology_model	127	tsol_pun:L034	tsol_pun	Mexico_vs_Peru	False	384.0	384.0	0	0	0	0		genome assembly	
+OG009	tsol_wbps:L022	tsol_wbps	miniprot best family query	partial_or_unresolved	164	tsol_mex:L140	tsol_mex	same_isolate_control	False	495.0	495.0	0	0	0	0		genome assembly	
+OG010	tsol_wbps:L023	tsol_wbps	miniprot best family query	complete_ORF_homology_model	149	tsol_mex:L119	tsol_mex	same_isolate_control	False	450.0	450.0	0	0	0	0		genome assembly	
+OG010	tsol_wbps:L023	tsol_wbps	miniprot best family query	complete_ORF_homology_model	149	tsol_hua:L034	tsol_hua	Mexico_vs_Peru	False	450.0	450.0	0	0	0	0		genome assembly	
+OG010	tsol_wbps:L023	tsol_wbps	miniprot best family query	complete_ORF_homology_model	149	tsol_pun:L064	tsol_pun	Mexico_vs_Peru	False	450.0	450.0	0	0	0	0		genome assembly	
+OG011	tsol_wbps:L029	tsol_wbps	miniprot best family query	complete_ORF_homology_model	181	tsol_mex:L120	tsol_mex	same_isolate_control	False	546.0	546.0	0	0	0	0		genome assembly	
+OG011	tsol_wbps:L029	tsol_wbps	miniprot best family query	complete_ORF_homology_model	181	tsol_hua:L007	tsol_hua	Mexico_vs_Peru	False	546.0	546.0	0	0	0	0		genome assembly	
+OG011	tsol_wbps:L029	tsol_wbps	miniprot best family query	complete_ORF_homology_model	181	tsol_pun:L038	tsol_pun	Mexico_vs_Peru	False	546.0	546.0	0	0	0	0		genome assembly	
+OG012	tsol_wbps:L030	tsol_wbps	miniprot best family query	partial_or_unresolved	152	tsol_mex:L121	tsol_mex	same_isolate_control	False	459.0	459.0	0	0	0	0		genome assembly	
+OG012	tsol_wbps:L030	tsol_wbps	miniprot best family query	partial_or_unresolved	152	tsol_hua:L025	tsol_hua	Mexico_vs_Peru	False	459.0	459.0	0	0	0	0		genome assembly	
+OG012	tsol_wbps:L030	tsol_wbps	miniprot best family query	partial_or_unresolved	152	tsol_pun:L041	tsol_pun	Mexico_vs_Peru	False	459.0	459.0	0	0	0	0		genome assembly	
+OG013	tsol_wbps:L033	tsol_wbps	miniprot best family query	partial_or_unresolved	418	tsol_mex:L126	tsol_mex	same_isolate_control	False	1257.0	1257.0	1	0	1	0	R82H(FnIII)	genome assembly	
+OG014	tsol_wbps:L034	tsol_wbps	miniprot best family query	complete_ORF_homology_model	277	tsol_mex:L127	tsol_mex	same_isolate_control	False	834.0	834.0	0	0	0	0		genome assembly	
+OG014	tsol_wbps:L034	tsol_wbps	miniprot best family query	complete_ORF_homology_model	277	tsol_hua:L059	tsol_hua	Mexico_vs_Peru	False	394.0	834.0	0	0	0	0		genome assembly	
+OG014	tsol_wbps:L034	tsol_wbps	miniprot best family query	complete_ORF_homology_model	277	tsol_pun:L079	tsol_pun	Mexico_vs_Peru	False	394.0	834.0	0	0	0	0		genome assembly	
+OG015	tsol_wbps:L038	tsol_wbps	miniprot best family query	complete_ORF_homology_model	177	tsol_mex:L079	tsol_mex	same_isolate_control	False	534.0	534.0	0	0	0	0		genome assembly	
+OG015	tsol_wbps:L038	tsol_wbps	miniprot best family query	complete_ORF_homology_model	177	tsol_hua:L039	tsol_hua	Mexico_vs_Peru	False	534.0	534.0	0	0	0	0		genome assembly	
+OG015	tsol_wbps:L038	tsol_wbps	miniprot best family query	complete_ORF_homology_model	177	tsol_pun:L070	tsol_pun	Mexico_vs_Peru	False	534.0	534.0	0	0	0	0		genome assembly	
+OG016	tsol_wbps:L039	tsol_wbps	miniprot best family query	partial_or_unresolved	159	tsol_mex:L011	tsol_mex	same_isolate_control	False	479.0	479.0	0	0	0	0		genome assembly	
+OG016	tsol_wbps:L039	tsol_wbps	miniprot best family query	partial_or_unresolved	159	tsol_hua:L060	tsol_hua	Mexico_vs_Peru	False	479.0	479.0	0	0	0	0		genome assembly	
+OG016	tsol_wbps:L039	tsol_wbps	miniprot best family query	partial_or_unresolved	159	tsol_pun:L049	tsol_pun	Mexico_vs_Peru	False	479.0	479.0	0	0	0	0		genome assembly	
+OG017	tsol_wbps:L046	tsol_wbps	miniprot best family query	partial_or_unresolved	185	tsol_mex:L042	tsol_mex	same_isolate_control	False	558.0	558.0	0	0	0	0		genome assembly	
+OG018	tsol_wbps:L047	tsol_wbps	miniprot best family query	complete_ORF_homology_model	253	tsol_mex:L095	tsol_mex	same_isolate_control	False	762.0	762.0	0	0	0	0		genome assembly	
+OG018	tsol_wbps:L047	tsol_wbps	miniprot best family query	complete_ORF_homology_model	253	tsol_hua:L026	tsol_hua	Mexico_vs_Peru	False	762.0	762.0	0	0	0	0		genome assembly	
+OG018	tsol_wbps:L047	tsol_wbps	miniprot best family query	complete_ORF_homology_model	253	tsol_pun:L028	tsol_pun	Mexico_vs_Peru	False	762.0	762.0	0	0	0	0		genome assembly	
+OG019	tsol_wbps:L048	tsol_wbps	miniprot best family query	partial_or_unresolved	274	tsol_mex:L131	tsol_mex	same_isolate_control	False	825.0	825.0	0	0	0	0		genome assembly	
+OG019	tsol_wbps:L048	tsol_wbps	miniprot best family query	partial_or_unresolved	274	tsol_hua:L071	tsol_hua	Mexico_vs_Peru	False	825.0	825.0	0	0	0	0		genome assembly	
+OG019	tsol_wbps:L048	tsol_wbps	miniprot best family query	partial_or_unresolved	274	tsol_pun:L032	tsol_pun	Mexico_vs_Peru	False	825.0	825.0	0	0	0	0		genome assembly	
+OG020	tsol_wbps:L050	tsol_wbps	T. solium cDNA TSOL18 (O96346)	curated_cDNA_supported	130	tsol_mex:L115	tsol_mex	same_isolate_control	False	393.0	393.0	0	0	0	0		genome assembly	
+OG020	tsol_wbps:L050	tsol_wbps	T. solium cDNA TSOL18 (O96346)	curated_cDNA_supported	130	tsol_hua:L021	tsol_hua	Mexico_vs_Peru	False	393.0	393.0	0	0	0	0		genome assembly	
+OG020	tsol_wbps:L050	tsol_wbps	T. solium cDNA TSOL18 (O96346)	curated_cDNA_supported	130	tsol_pun:L059	tsol_pun	Mexico_vs_Peru	False	393.0	393.0	0	0	0	0		genome assembly	
+OG021	tsol_wbps:L056	tsol_wbps	miniprot best family query	partial_or_unresolved	136	tsol_mex:L072	tsol_mex	same_isolate_control	False	411.0	411.0	0	0	0	0		genome assembly	
+OG021	tsol_wbps:L056	tsol_wbps	miniprot best family query	partial_or_unresolved	136	tsol_hua:L064	tsol_hua	Mexico_vs_Peru	False	411.0	411.0	0	0	0	0		genome assembly	
+OG021	tsol_wbps:L056	tsol_wbps	miniprot best family query	partial_or_unresolved	136	tsol_pun:L075	tsol_pun	Mexico_vs_Peru	False	411.0	411.0	0	0	0	0		genome assembly	
+OG022	tsol_wbps:L060	tsol_wbps	miniprot best family query	complete_ORF_homology_model	180	tsol_mex:L139	tsol_mex	same_isolate_control	False	543.0	543.0	0	0	0	0		genome assembly	
+OG022	tsol_wbps:L060	tsol_wbps	miniprot best family query	complete_ORF_homology_model	180	tsol_hua:L094	tsol_hua	Mexico_vs_Peru	False	543.0	543.0	0	0	0	0		genome assembly	
+OG022	tsol_wbps:L060	tsol_wbps	miniprot best family query	complete_ORF_homology_model	180	tsol_pun:L026	tsol_pun	Mexico_vs_Peru	False	543.0	543.0	0	0	0	0		genome assembly	
+OG023	tsol_wbps:L062	tsol_wbps	miniprot best family query	partial_or_unresolved	229	tsol_mex:L076	tsol_mex	same_isolate_control	False	687.0	687.0	0	0	0	0		genome assembly	
+OG023	tsol_wbps:L062	tsol_wbps	miniprot best family query	partial_or_unresolved	229	tsol_hua:L046	tsol_hua	Mexico_vs_Peru	False	687.0	687.0	0	0	0	0		genome assembly	
+OG023	tsol_wbps:L062	tsol_wbps	miniprot best family query	partial_or_unresolved	229	tsol_pun:L043	tsol_pun	Mexico_vs_Peru	False	687.0	687.0	0	0	0	0		genome assembly	
+OG024	tsol_wbps:L064	tsol_wbps	miniprot best family query	partial_or_unresolved	144	tsol_mex:L180	tsol_mex	same_isolate_control	False	338.0	432.0	2	0	1	1	E87G(FnIII)	genome assembly	
+OG024	tsol_wbps:L064	tsol_wbps	miniprot best family query	partial_or_unresolved	144	tsol_hua:L073	tsol_hua	Mexico_vs_Peru	False	338.0	432.0	15	0	12	3	Y98F(FnIII);G120A(FnIII);L121F(FnIII);Q122E(FnIII);K123T(FnIII);N124D(FnIII);N124S(FnIII);N124K(FnIII);E125K(FnIII);E125D(FnIII);V127I(FnIII);Y128F(FnIII)	genome assembly	
+OG024	tsol_wbps:L064	tsol_wbps	miniprot best family query	partial_or_unresolved	144	tsol_pun:L114	tsol_pun	Mexico_vs_Peru	False	338.0	432.0	15	0	12	3	Y98F(FnIII);G120A(FnIII);L121F(FnIII);Q122E(FnIII);K123T(FnIII);N124D(FnIII);N124S(FnIII);N124K(FnIII);E125K(FnIII);E125D(FnIII);V127I(FnIII);Y128F(FnIII)	genome assembly	
+OG025	tsol_wbps:L066	tsol_wbps	miniprot best family query	complete_ORF_homology_model	120	tsol_mex:L028	tsol_mex	same_isolate_control	False	363.0	363.0	0	0	0	0		genome assembly	
+OG025	tsol_wbps:L066	tsol_wbps	miniprot best family query	complete_ORF_homology_model	120	tsol_hua:L053	tsol_hua	Mexico_vs_Peru	False	363.0	363.0	0	0	0	0		genome assembly	
+OG025	tsol_wbps:L066	tsol_wbps	miniprot best family query	complete_ORF_homology_model	120	tsol_pun:L020	tsol_pun	Mexico_vs_Peru	False	363.0	363.0	0	0	0	0		genome assembly	
+OG026	tsol_wbps:L069	tsol_wbps	miniprot best family query	partial_or_unresolved	310	tsol_hua:L009	tsol_hua	Mexico_vs_Peru	False	495.0	931.0	0	0	0	0		genome assembly	
+OG026	tsol_wbps:L069	tsol_wbps	miniprot best family query	partial_or_unresolved	310	tsol_pun:L087	tsol_pun	Mexico_vs_Peru	False	322.0	931.0	0	0	0	0		genome assembly	
+OG027	tsol_wbps:L072	tsol_wbps	miniprot best family query	partial_or_unresolved	165	tsol_mex:L053	tsol_mex	same_isolate_control	False	498.0	498.0	0	0	0	0		genome assembly	
+OG027	tsol_wbps:L072	tsol_wbps	miniprot best family query	partial_or_unresolved	165	tsol_hua:L057	tsol_hua	Mexico_vs_Peru	False	498.0	498.0	0	0	0	0		genome assembly	
+OG027	tsol_wbps:L072	tsol_wbps	miniprot best family query	partial_or_unresolved	165	tsol_pun:L036	tsol_pun	Mexico_vs_Peru	False	498.0	498.0	0	0	0	0		genome assembly	
+OG028	tsol_wbps:L076	tsol_wbps	miniprot best family query	complete_ORF_homology_model	208	tsol_mex:L111	tsol_mex	same_isolate_control	False	627.0	627.0	0	0	0	0		genome assembly	
+OG028	tsol_wbps:L076	tsol_wbps	miniprot best family query	complete_ORF_homology_model	208	tsol_hua:L068	tsol_hua	Mexico_vs_Peru	False	627.0	627.0	0	0	0	0		genome assembly	
+OG028	tsol_wbps:L076	tsol_wbps	miniprot best family query	complete_ORF_homology_model	208	tsol_pun:L056	tsol_pun	Mexico_vs_Peru	False	627.0	627.0	0	0	0	0		genome assembly	
+OG029	tsol_wbps:L077	tsol_wbps	miniprot best family query	partial_or_unresolved	132	tsol_mex:L112	tsol_mex	same_isolate_control	False	396.0	396.0	4	0	3	1	V89I(FnIII);R90S(FnIII);S132T(other)	genome assembly	
+OG030	tsol_wbps:L079	tsol_wbps	T. solium cDNA TSOL16A (Q867R3)	curated_cDNA_supported	133	tsol_mex:L154	tsol_mex	same_isolate_control	False	402.0	402.0	0	0	0	0		genome assembly	
+OG030	tsol_wbps:L079	tsol_wbps	T. solium cDNA TSOL16A (Q867R3)	curated_cDNA_supported	133	tsol_hua:L024	tsol_hua	Mexico_vs_Peru	False	402.0	402.0	0	0	0	0		genome assembly	
+OG030	tsol_wbps:L079	tsol_wbps	T. solium cDNA TSOL16A (Q867R3)	curated_cDNA_supported	133	tsol_pun:L051	tsol_pun	Mexico_vs_Peru	False	402.0	402.0	0	0	0	0		genome assembly	
+OG031	tsol_wbps:L080	tsol_wbps	miniprot best family query	partial_or_unresolved	157	tsol_mex:L117	tsol_mex	same_isolate_control	False	474.0	474.0	0	0	0	0		genome assembly	
+OG032	tsol_wbps:L083	tsol_wbps	miniprot best family query	partial_or_unresolved	184	tsol_mex:L109	tsol_mex	same_isolate_control	False	555.0	555.0	0	0	0	0		genome assembly	
+OG032	tsol_wbps:L083	tsol_wbps	miniprot best family query	partial_or_unresolved	184	tsol_pun:L052	tsol_pun	Mexico_vs_Peru	False	408.0	555.0	4	0	2	2	R91G(FnIII);K92T(FnIII)	genome assembly	
+OG033	tsol_wbps:L084	tsol_wbps	miniprot best family query	complete_ORF_homology_model	160	tsol_mex:L058	tsol_mex	same_isolate_control	False	483.0	483.0	1	0	0	1		genome assembly	
+OG034	tsol_wbps:L085	tsol_wbps	miniprot best family query	partial_or_unresolved	121	tsol_mex:L100	tsol_mex	same_isolate_control	False	366.0	366.0	0	0	0	0		genome assembly	
+OG034	tsol_wbps:L085	tsol_wbps	miniprot best family query	partial_or_unresolved	121	tsol_hua:L043	tsol_hua	Mexico_vs_Peru	False	366.0	366.0	0	0	0	0		genome assembly	
+OG034	tsol_wbps:L085	tsol_wbps	miniprot best family query	partial_or_unresolved	121	tsol_pun:L050	tsol_pun	Mexico_vs_Peru	False	366.0	366.0	0	0	0	0		genome assembly	
+OG035	tsol_wbps:L086	tsol_wbps	miniprot best family query	complete_ORF_homology_model	161	tsol_mex:L010	tsol_mex	same_isolate_control	False	486.0	486.0	1	0	1	0	E133D(other)	genome assembly	
+OG035	tsol_wbps:L086	tsol_wbps	miniprot best family query	complete_ORF_homology_model	161	tsol_hua:L065	tsol_hua	Mexico_vs_Peru	False	486.0	486.0	1	0	1	0	E133D(other)	genome assembly	
+OG035	tsol_wbps:L086	tsol_wbps	miniprot best family query	complete_ORF_homology_model	161	tsol_pun:L006	tsol_pun	Mexico_vs_Peru	False	486.0	486.0	1	0	1	0	E133D(other)	genome assembly	
+OG036	tsol_wbps:L093	tsol_wbps	miniprot best family query	complete_ORF_homology_model	170	tsol_mex:L097	tsol_mex	same_isolate_control	False	513.0	513.0	0	0	0	0		genome assembly	
+OG036	tsol_wbps:L093	tsol_wbps	miniprot best family query	complete_ORF_homology_model	170	tsol_hua:L084	tsol_hua	Mexico_vs_Peru	False	513.0	513.0	0	0	0	0		genome assembly	
+OG036	tsol_wbps:L093	tsol_wbps	miniprot best family query	complete_ORF_homology_model	170	tsol_pun:L002	tsol_pun	Mexico_vs_Peru	False	513.0	513.0	0	0	0	0		genome assembly	
+OG038	tsol_wbps:L100	tsol_wbps	miniprot best family query	partial_or_unresolved	251	tsol_mex:L024	tsol_mex	same_isolate_control	True	264.0	754.0	7	0	5	2	A15T(FnIII);L28P(FnIII);R46S(FnIII);K48R(FnIII);K63T(other)	genome assembly	
+OG038	tsol_wbps:L100	tsol_wbps	miniprot best family query	partial_or_unresolved	251	tsol_hua:L120	tsol_hua	Mexico_vs_Peru	True	199.0	754.0	4	0	3	1	L28P(FnIII);R46S(FnIII);K48R(FnIII)	genome assembly	
+OG038	tsol_wbps:L100	tsol_wbps	miniprot best family query	partial_or_unresolved	251	tsol_pun:L086	tsol_pun	Mexico_vs_Peru	True	264.0	754.0	2	0	2	0	L28P(FnIII);K63T(other)	genome assembly	
+OG039	tsol_wbps:L105	tsol_wbps	miniprot best family query	partial_or_unresolved	201	tsol_mex:L004	tsol_mex	same_isolate_control	False	606.0	606.0	3	0	3	0	R129C(other);L157S(other);Y167C(other)	genome assembly	
+OG040	tsol_wbps:L106	tsol_wbps	miniprot best family query	partial_or_unresolved	116	tsol_mex:L073	tsol_mex	same_isolate_control	False	351.0	351.0	0	0	0	0		genome assembly	
+OG040	tsol_wbps:L106	tsol_wbps	miniprot best family query	partial_or_unresolved	116	tsol_hua:L103	tsol_hua	Mexico_vs_Peru	False	351.0	351.0	0	0	0	0		genome assembly	
+OG040	tsol_wbps:L106	tsol_wbps	miniprot best family query	partial_or_unresolved	116	tsol_pun:L108	tsol_pun	Mexico_vs_Peru	False	351.0	351.0	0	0	0	0		genome assembly	
+OG041	tsol_wbps:L108	tsol_wbps	miniprot best family query	partial_or_unresolved	129	tsol_mex:L067	tsol_mex	same_isolate_control	False	390.0	390.0	0	0	0	0		genome assembly	
+OG042	tsol_wbps:L111	tsol_wbps	miniprot best family query	partial_or_unresolved	172	tsol_mex:L130	tsol_mex	same_isolate_control	False	516.0	516.0	2	0	1	1	T136I(FnIII)	genome assembly	
+OG042	tsol_wbps:L111	tsol_wbps	miniprot best family query	partial_or_unresolved	172	tsol_hua:L095	tsol_hua	Mexico_vs_Peru	False	516.0	516.0	2	0	1	1	T136I(FnIII)	genome assembly	
+OG042	tsol_wbps:L111	tsol_wbps	miniprot best family query	partial_or_unresolved	172	tsol_pun:L084	tsol_pun	Mexico_vs_Peru	False	516.0	516.0	0	0	0	0		genome assembly	
+OG043	tsol_wbps:L112	tsol_wbps	miniprot best family query	partial_or_unresolved	124	tsol_hua:L047	tsol_hua	Mexico_vs_Peru	False	373.0	373.0	0	0	0	0		genome assembly	
+OG044	tsol_wbps:L114	tsol_wbps	miniprot best family query	partial_or_unresolved	132	tsol_mex:L096	tsol_mex	same_isolate_control	False	399.0	399.0	0	0	0	0		genome assembly	
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	tsol_mex:L056	tsol_mex	same_isolate_control	True	420.0	420.0	19	0	16	2	E20K(signal_peptide);E25K(other);K45E(FnIII);D51Y(FnIII);Q81E(FnIII);Q81P(FnIII);I82N(FnIII);L83F(FnIII);G84S(FnIII);Y85N(FnIII);Y85C(FnIII);R87S(FnIII);A88V(FnIII);P122S(FnIII);R133Q(other);H139D(other)	genome assembly	
+OG046	tsol_wbps:L122	tsol_wbps	miniprot best family query	partial_or_unresolved	153	tsol_mex:L110	tsol_mex	same_isolate_control	False	462.0	462.0	0	0	0	0		genome assembly	
+OG046	tsol_wbps:L122	tsol_wbps	miniprot best family query	partial_or_unresolved	153	tsol_hua:L042	tsol_hua	Mexico_vs_Peru	False	462.0	462.0	0	0	0	0		genome assembly	
+OG046	tsol_wbps:L122	tsol_wbps	miniprot best family query	partial_or_unresolved	153	tsol_pun:L047	tsol_pun	Mexico_vs_Peru	False	462.0	462.0	0	0	0	0		genome assembly	
+OG047	tsol_wbps:L124	tsol_wbps	miniprot best family query	partial_or_unresolved	135	tsol_hua:L056	tsol_hua	Mexico_vs_Peru	False	408.0	408.0	0	0	0	0		genome assembly	
+OG047	tsol_wbps:L124	tsol_wbps	miniprot best family query	partial_or_unresolved	135	tsol_pun:L062	tsol_pun	Mexico_vs_Peru	False	408.0	408.0	0	0	0	0		genome assembly	
+OG048	tsol_wbps:L126	tsol_wbps	miniprot best family query	partial_or_unresolved	138	tsol_mex:L003	tsol_mex	same_isolate_control	False	408.0	417.0	11	0	8	3	N23S(FnIII);Y48C(FnIII);E59D(FnIII);C81R(FnIII);K85N(FnIII);Q87K(FnIII);V88F(FnIII);V88D(FnIII)	genome assembly	
+OG049	tsol_wbps:L130	tsol_wbps	miniprot best family query	partial_or_unresolved	99	tsol_mex:L146	tsol_mex	same_isolate_control	True	298.0	298.0	7	0	5	2	P38S(other);*57R(other);S59R(other);S68F(other);H73N(other)	genome assembly	
+OG050	tsol_wbps:L134	tsol_wbps	miniprot best family query	partial_or_unresolved	145	tsol_mex:L181	tsol_mex	same_isolate_control	False	438.0	438.0	1	0	0	1		genome assembly	
+OG050	tsol_wbps:L134	tsol_wbps	miniprot best family query	partial_or_unresolved	145	tsol_hua:L093	tsol_hua	Mexico_vs_Peru	False	438.0	438.0	2	0	0	2		genome assembly	
+OG050	tsol_wbps:L134	tsol_wbps	miniprot best family query	partial_or_unresolved	145	tsol_pun:L076	tsol_pun	Mexico_vs_Peru	False	438.0	438.0	2	0	0	2		genome assembly	
+OG051	tsol_wbps:L141	tsol_wbps	miniprot best family query	partial_or_unresolved	135	tsol_mex:L171	tsol_mex	same_isolate_control	True	407.0	407.0	0	0	0	0		genome assembly	
+OG051	tsol_wbps:L141	tsol_wbps	miniprot best family query	partial_or_unresolved	135	tsol_hua:L083	tsol_hua	Mexico_vs_Peru	True	407.0	407.0	0	0	0	0		genome assembly	
+OG051	tsol_wbps:L141	tsol_wbps	miniprot best family query	partial_or_unresolved	135	tsol_pun:L111	tsol_pun	Mexico_vs_Peru	True	407.0	407.0	0	0	0	0		genome assembly	
+OG052	tsol_wbps:L147	tsol_wbps	miniprot best family query	partial_or_unresolved	271	tsol_mex:L017	tsol_mex	same_isolate_control	True	816.0	816.0	10	68	8	2	H62Q(FnIII);L118F(other);Q119K(other);E120G(other);K121R(other);K121N(other);V127A(other);M129T(other)	genome assembly	
+OG052	tsol_wbps:L147	tsol_wbps	miniprot best family query	partial_or_unresolved	271	tsol_hua:L077	tsol_hua	Mexico_vs_Peru	True	242.0	816.0	1	0	1	0	H62Q(FnIII)	genome assembly	
+OG052	tsol_wbps:L147	tsol_wbps	miniprot best family query	partial_or_unresolved	271	tsol_pun:L104	tsol_pun	Mexico_vs_Peru	True	242.0	816.0	1	0	1	0	H62Q(FnIII)	genome assembly	
+OG055	tsol_mex:L082	tsol_mex	miniprot best family query	partial_or_unresolved	337	tsol_hua:L072	tsol_hua	Mexico_vs_Peru	False	358.0	1013.0	5	0	3	0	E109K(other);V113I(other);P117L(other)	genome assembly	
+OG055	tsol_mex:L082	tsol_mex	miniprot best family query	partial_or_unresolved	337	tsol_pun:L065	tsol_pun	Mexico_vs_Peru	False	438.0	1013.0	5	0	3	1	A47G(other);T48A(other);L130P(other)	genome assembly	
+OG060	tsol_mex:L142	tsol_mex	miniprot best family query	partial_or_unresolved	203	tsol_hua:L104	tsol_hua	Mexico_vs_Peru	False	370.0	612.0	9	96	9	0	E47D(FnIII);H49Y(FnIII);I55K(FnIII);S59F(FnIII);Y103N(FnIII);Y103F(FnIII);G104A(FnIII);G105E(FnIII);F119L(FnIII)	genome assembly	
+OG060	tsol_mex:L142	tsol_mex	miniprot best family query	partial_or_unresolved	203	tsol_pun:L116	tsol_pun	Mexico_vs_Peru	False	370.0	612.0	11	96	11	0	I4M(other);K8N(other);E47D(FnIII);H49Y(FnIII);I55K(FnIII);S59F(FnIII);Y103N(FnIII);Y103F(FnIII);G104A(FnIII);G105E(FnIII);F119L(FnIII)	genome assembly	
+OG062	tsol_hua:L044	tsol_hua	miniprot best family query	partial_or_unresolved	125	tsol_pun:L097	tsol_pun	Peru_vs_Peru_not_independent	False	378.0	378.0	0	0	0	0		genome assembly	
+OG063	tsol_hua:L048	tsol_hua	miniprot best family query	partial_or_unresolved	107	tsol_pun:L110	tsol_pun	Peru_vs_Peru_not_independent	True	324.0	324.0	0	0	0	0		genome assembly	
+OG064	tsol_hua:L067	tsol_hua	miniprot best family query	partial_or_unresolved	120	tsol_pun:L077	tsol_pun	Peru_vs_Peru_not_independent	True	363.0	363.0	3	0	2	0	P96S(other);P96L(other)	genome assembly	
+OG065	tsol_hua:L078	tsol_hua	miniprot best family query	partial_or_unresolved	75	tsol_pun:L105	tsol_pun	Peru_vs_Peru_not_independent	False	225.0	225.0	0	0	0	0		genome assembly	
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	DQ861410.1 oncosphere protein Tso31a	published GenBank	published (country not given)		762.0	762.0	0	0	0			Mayta J. Clin. Microbiol. 46 (1), 286-289 (2008) PMID:17989190; Mayta Unpublished	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	DQ861410.1 oncosphere protein Tso31d	published GenBank	published (country not given)		373.0	762.0	0	0	0			Mayta J. Clin. Microbiol. 46 (1), 286-289 (2008) PMID:17989190; Mayta Unpublished	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	DQ861410.1 oncosphere protein Tso31c	published GenBank	published (country not given)		339.0	762.0	1	1	0			Mayta J. Clin. Microbiol. 46 (1), 286-289 (2008) PMID:17989190; Mayta Unpublished	99.41
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	DQ861410.1 oncosphere protein Tso31b	published GenBank	published (country not given)		391.0	762.0	0	0	0			Mayta J. Clin. Microbiol. 46 (1), 286-289 (2008) PMID:17989190; Mayta Unpublished	100.0
+OG020	tsol_wbps:L050	tsol_wbps	T. solium cDNA TSOL18 (O96346)	curated_cDNA_supported	130	KY270461.2 vaccine antigen	published GenBank	published (country not given)		393.0	393.0	0	0	0			Gauci Int. J. Parasitol. 28 (5), 757-760 (1998) PMID:9650055; Gauci Mol. Biochem. Parasitol. 127 (2), 193-198 (2003) PMI	100.0
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF267123.1 TSO45-1A	published GenBank	published (Mexico)		373.0	420.0	2	0	2		E20K;E91K	Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	99.464
+OG003	tsol_wbps:L011	tsol_wbps	miniprot best family query	partial_or_unresolved	183	AF267124.1 TSO45-4B	published GenBank	published (Mexico)		549.0	549.0	0	0	0			Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	100.0
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF267115.1 activated oncosphere TSO45-1A	published GenBank	published (Mexico)		373.0	420.0	2	0	2		E20K;E91K	Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	99.464
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF267116.1 activated oncosphere TSO45-2A	published GenBank	published (Mexico)		373.0	420.0	8	0	7		R24W;E25K;L35F;L37H;G39V;K45A;T78A	Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	97.855
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF267117.1 activated oncosphere TSO45-3A	published GenBank	published (Mexico)		374.0	420.0	14	2	0			Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	95.722
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF267118.1 activated oncosphere TSO45-5A	published GenBank	published (Mexico)		374.0	420.0	14	2	0			Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	95.722
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AF267119.1 activated oncosphere TSO45-4B	published GenBank	published (Mexico)		218.0	658.0	4	0	2		N150G;P210L	Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	98.165
+OG070	tsol_pun:L118	tsol_pun	miniprot best family query	partial_or_unresolved	67	AF267120.1 activated oncosphere TSO45-5B	published GenBank	published (Mexico)		201.0	201.0	12	0	8		L19Q;D20I;E22G;D23E;A24E;R25S;I48R;P49F	Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	94.03
+OG070	tsol_pun:L118	tsol_pun	miniprot best family query	partial_or_unresolved	67	AF267121.1 activated oncosphere TSO45-1B	published GenBank	published (Mexico)		201.0	201.0	0	0	0			Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	100.0
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AF267122.1 activated oncosphere TSO45-1C	published GenBank	published (Mexico)		98.0	658.0	1	0	1		P210L	Gauci Mol. Biochem. Parasitol. 112 (2), 173-181 (2001) PMID:11223124	98.98
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421576.1 oncosphere protein	published GenBank	published (Peru)		85.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421577.1 oncosphere protein	published GenBank	published (Peru)		83.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421578.1 oncosphere protein	published GenBank	published (country not given)		85.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421579.1 oncosphere protein	published GenBank	published (Peru)		83.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421580.1 oncosphere protein	published GenBank	published (Peru)		83.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421581.1 oncosphere protein	published GenBank	published (Peru)		83.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421582.1 oncosphere protein	published GenBank	published (Peru)		84.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421583.1 oncosphere protein	published GenBank	published (Peru)		85.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421584.1 oncosphere protein	published GenBank	published (Peru)		83.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	MK421585.1 oncosphere protein	published GenBank	published (Peru)		83.0	762.0	0	0	0			Vargas-Calla Parasitol. Res. (2019) In press PMID:30627807	100.0
+OG020	tsol_wbps:L050	tsol_wbps	T. solium cDNA TSOL18 (O96346)	curated_cDNA_supported	130	AM774400.1 HP6 protein	published GenBank	published (Venezuela:Maracay)		393.0	393.0	0	0	0			Parkhouse Parasitol. Res. 102 (5), 921-926 (2008) PMID:18214543	100.0
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF523825.1 TSO45-A1	published GenBank	published (China)		374.0	420.0	17	2	0			nan	94.92
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF523826.1 TSO45-A3	published GenBank	published (China)		374.0	420.0	17	2	0			nan	94.92
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF523827.1 TSO45-A7	published GenBank	published (China)		374.0	420.0	16	2	0			nan	95.187
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF523828.1 TSO45-A6	published GenBank	published (China)		373.0	420.0	5	0	5		E20K;E25K;V26E;G27A;T78A	nan	98.66
+OG070	tsol_pun:L118	tsol_pun	miniprot best family query	partial_or_unresolved	67	AF523829.1 TSO45-B1	published GenBank	published (China)		201.0	201.0	12	0	8		L19Q;D20I;E22G;D23E;A24E;R25S;I48R;P49F	nan	94.03
+OG070	tsol_pun:L118	tsol_pun	miniprot best family query	partial_or_unresolved	67	AF523830.1 TSO45-B3	published GenBank	published (China)		201.0	201.0	12	0	8		L19Q;D20I;E22G;D23E;A24E;R25S;I48R;P49F	nan	94.03
+OG070	tsol_pun:L118	tsol_pun	miniprot best family query	partial_or_unresolved	67	AF523831.1 TSO45-B11	published GenBank	published (China)		201.0	201.0	12	0	7		E22V;D23E;R25S;S26G;M27R;I48R;P49F	nan	94.03
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF523865.1 TSO45-A2	published GenBank	published (China)		374.0	420.0	14	2	0			nan	95.722
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF523866.1 TSO45-A4	published GenBank	published (China)		374.0	420.0	19	2	0			nan	94.385
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF523867.1 TSO45-A5	published GenBank	published (China)		374.0	420.0	18	2	0			nan	94.652
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AF523868.1 TSO45-B2	published GenBank	published (China)		217.0	658.0	17	1	0			nan	91.705
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AF523869.1 TSO45-B8	published GenBank	published (China)		217.0	658.0	17	1	0			nan	91.705
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AF523870.1 TSO45-B9	published GenBank	published (China)		217.0	658.0	17	1	0			nan	91.705
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AF523871.1 TSO45-B10	published GenBank	published (China)		217.0	658.0	17	1	0			nan	91.705
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AF525461.1 activated oncosphere TSO45W-C1	published GenBank	published (China)		98.0	658.0	1	0	1		P210L	nan	98.98
+OG045	tsol_wbps:L119	tsol_wbps	miniprot best family query	partial_or_unresolved	139	AF525462.1 activated oncosphere TSO45W-A12	published GenBank	published (China)		374.0	420.0	15	2	0			nan	95.455
+OG030	tsol_wbps:L079	tsol_wbps	T. solium cDNA TSOL16A (Q867R3)	curated_cDNA_supported	133	AY147841.1 oncosphere protein TSOL16A	published GenBank	published (country not given)		402.0	402.0	0	0	0			Gauci Mol. Biochem. Parasitol. 127 (2), 193-198 (2003) PMID:12672528	100.0
+OG030	tsol_wbps:L079	tsol_wbps	T. solium cDNA TSOL16A (Q867R3)	curated_cDNA_supported	133	AY147842.1 oncosphere protein TSOL16B	published GenBank	published (country not given)		402.0	402.0	3	0	2		T37M;Y38H	Gauci Mol. Biochem. Parasitol. 127 (2), 193-198 (2003) PMID:12672528	99.254
+OG030	tsol_wbps:L079	tsol_wbps	T. solium cDNA TSOL16A (Q867R3)	curated_cDNA_supported	133	AY147843.1 oncosphere protein TSOL16A	published GenBank	published (country not given)		402.0	402.0	0	0	0			Gauci Mol. Biochem. Parasitol. 127 (2), 193-198 (2003) PMID:12672528	100.0
+OG020	tsol_wbps:L050	tsol_wbps	T. solium cDNA TSOL18 (O96346)	curated_cDNA_supported	130	HQ318713.1 18 kDa oncosphere antigen	published GenBank	published (Venezuela)		393.0	393.0	0	0	0			Gonzalez Mol. Biochem. Parasitol. 176 (2), 131-134 (2011) PMID:21232558	100.0
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AY379478.1 glucoprotein TSO45W-4B	published GenBank	published (country not given)		218.0	658.0	3	0	1		N150G	nan	98.624
+OG006	tsol_wbps:L014	tsol_wbps	miniprot best family query	partial_or_unresolved	219	AY379479.1 glucoprotein TSO45W-4B	published GenBank	published (country not given)		218.0	658.0	3	0	1		N150G	nan	98.624
+OG020	tsol_wbps:L050	tsol_wbps	T. solium cDNA TSOL18 (O96346)	curated_cDNA_supported	130	AF017788.1 activated oncosphere TSOL18	published GenBank	published (country not given)		393.0	393.0	1	0	1		H69Y	Gauci Int. J. Parasitol. 28 (5), 757-760 (1998) PMID:9650055; Lightowlers Parasitol. Today (Regul. Ed.) 16 (5), 191-196 	99.746
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	AY752889.1 oncosphere protein Tso31a	published GenBank	published (Peru)		762.0	762.0	0	0	0			Mayta Unpublished	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	AY752890.1 oncosphere protein Tso31b	published GenBank	published (Peru)		391.0	762.0	0	0	0			Mayta Unpublished	100.0
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	AY752891.1 oncosphere protein Tso31c	published GenBank	published (Peru)		339.0	762.0	1	1	0			Mayta Unpublished	99.41
+OG004	tsol_wbps:L012	tsol_wbps	T. solium cDNA Tso31a (Q08EV8)	curated_cDNA_supported	253	AY752892.1 oncosphere protein Tso31d	published GenBank	published (Peru)		373.0	762.0	0	0	0			Mayta Unpublished	100.0

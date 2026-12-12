@@ -1,0 +1,150 @@
+name	value	definition	source_file
+r2_L_OAF_all_units	31.8	single-linkage join level (bits) of the first non-cestode unit to the 16 OAF prototypes, all units (frozen graph; sets floor 32)	r2_boundary_leave_one_unit_out.tsv
+r2_L_OAF_joining_edge	htae TTAC_0001142401/3-93 -- hsap COL14A1 Q05707/536-621	the single edge of weight L_OAF that sets the frozen floor	r2_boundary_leave_one_unit_out.tsv
+r2_bridge_unit_best_OAF_bits	41.1	best OAF score (bits) of the bridging H. taeniaeformis unit TTAC_0001142401/3-93	r2_boundary_leave_one_unit_out.tsv
+r2_bridge_unit_margin_bits	9.4	its classifier margin (OAF 41.1 minus generic 31.7; <= 10, so the unit is unassigned under the frozen rule)	r2_boundary_leave_one_unit_out.tsv
+r2_bridge_unit_frozen_call	unassigned	frozen-rule call of the bridging unit	r2_boundary_leave_one_unit_out.tsv
+r2_bridge_protein_len_aa	103	length of the bridging protein TTAC_0001142401	r2_boundary_leave_one_unit_out.tsv
+r2_n_boundary_units_leave_one_out	59	boundary nodes tested by leave-one-unit-out (endpoints of edges >= 25 bits across the frozen OAF component)	r2_boundary_leave_one_unit_out.tsv
+r2_n_separator_nodes_tested	3731	nodes tested exhaustively as separators of prototypes and outside units (from the 50.log run; stated in the r2 doc)	workflow/10_antigen_family/docs/r2_boundary_specificity_recall.md
+r2_n_single_units_moving_L	2	single units whose removal changes a join level (the two ends of the joining edge: htae bridge unit, human COL14A1 unit)	r2_boundary_leave_one_unit_out.tsv
+r2_L_noncestode_without_bridge	29.6	first non-cestode join level (bits) without either end of the joining edge	r2_boundary_leave_one_unit_out.tsv
+r2_L_mcorti_without_bridge	29.8	join level (bits) of the first outside unit without the bridge: M. corti MCU_013283/39-130 via T. solium TsM_000383800/32-128	r2_boundary_leave_one_unit_out.tsv
+r2_floor_without_bridge	30	floor = ceil(L) that would result without the bridging unit	r2_boundary_leave_one_unit_out.tsv
+r2_component_units_without_bridge	761	reference-component units without the bridging unit (incl. the 6 M. corti candidate units)	r2_boundary_leave_one_unit_out.tsv
+r2_successive_removal_noncestode_bits	31.8;29.6;29.5;28.5;28.1;28.1	non-cestode join level at steps 0-5 of the referee's successive removal	r2_boundary_leave_one_unit_out.tsv
+r2_successive_removal_mcorti_bits	29.8	non-taeniid cestode (M. corti) join level at successive-removal steps 1-5 (constant)	r2_boundary_leave_one_unit_out.tsv
+r2_fixed_point_V1_noncestode_bits	29.6	fixed point V1 (component units without an OAF call removed, iterated): non-cestode join level; M. corti joins at 29.8	r2_boundary_leave_one_unit_out.tsv
+r2_fixed_point_V2_noncestode_bits	29.5	fixed point V2 (only OAF-called units may bridge): non-cestode join level (M. lignano); M. corti joins first at 29.8	r2_boundary_leave_one_unit_out.tsv
+r2_fixed_point_first_outside	M. corti	group that joins first under every fixed-point variant	r2_boundary_leave_one_unit_out.tsv
+r2_SL_all_prototypes_joined_bits	55.0	highest single-linkage threshold (bits) with all 16 prototypes in one component	r2_boundary_linkage.tsv
+r2_SL_nontaeniid_free_band_bits	31.8-55.0	thresholds (exclusive-inclusive, bits) at which one prototype component holds all 16 prototypes and no non-taeniid unit	r2_boundary_linkage.tsv
+r2_SL_component_units_ge35bits	752	units in the prototype component at single linkage >= 35 bits (no non-taeniid unit)	r2_boundary_linkage.tsv
+r2_SL_component_units_ge40bits	750	units in the prototype component at single linkage >= 40 bits (no non-taeniid unit)	r2_boundary_linkage.tsv
+r2_SL_component_units_ge50bits	709	units in the prototype component at single linkage >= 50 bits (no non-taeniid unit)	r2_boundary_linkage.tsv
+r2_SL_component_units_ge55bits	653	units in the prototype component at single linkage >= 55 bits (no non-taeniid unit)	r2_boundary_linkage.tsv
+r2_UPGMA_bits_frozen_units_in_cluster	755/756	average linkage on bit scores (missing pair = 0): frozen OAF reference units inside the single outgroup-free prototype cluster	r2_boundary_linkage.tsv
+r2_UPGMA_bits_mcorti_units_in_cluster	6	M. corti candidate units inside that cluster (no non-cestode unit)	r2_boundary_linkage.tsv
+r2_UPGMA_bits_cluster_units	761	units in the average-linkage prototype cluster	r2_boundary_linkage.tsv
+r2_complete_linkage_n_clusters	7	outgroup-free prototype clusters under complete linkage on bit scores (missing = 0)	r2_boundary_linkage.tsv
+r2_complete_linkage_frozen_units_covered	405/756	frozen OAF reference units in those clusters	r2_boundary_linkage.tsv
+r2_MCL_I1p4_noncestode_units_in_prototype_clusters	2	non-cestode units in prototype-containing MCL clusters at inflation 1.4 (M. lignano BOX15_Mlig008391g2; + human Q8TB73); M. corti units: 0	r2_boundary_linkage.tsv
+r2_MCL_I2p0_noncestode_units_in_prototype_clusters	1	non-cestode units in prototype-containing MCL clusters at inflation 2.0 (M. lignano BOX15_Mlig008391g2); M. corti units: 0	r2_boundary_linkage.tsv
+r2_MCL_I4p0_noncestode_units_in_prototype_clusters	1	non-cestode units in prototype-containing MCL clusters at inflation 4.0 (M. lignano BOX15_Mlig008391g2); M. corti units: 0	r2_boundary_linkage.tsv
+r2_grid_floors_bits	25;28;30;32;35;40;45;50	floors of the sensitivity grid	r2_boundary_floor_margin_grid.tsv
+r2_grid_margins_bits	0;5;10;15;20	margins of the sensitivity grid	r2_boundary_floor_margin_grid.tsv
+r2_grid_frozen_point_reproduces	yes (19/19 proteomes)	grid point (32, 10) reproduces the frozen gene sets and counts exactly	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_tsol_wbps	41-42	T. solium WBPS: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 42)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_tsol_gb	37-38	T. solium GenBank: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 38)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_tsag	59-59	T. saginata: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 59)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_tasi	70-71	T. asiatica: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 71)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_tmul	84-86	T. multiceps: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 86)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_tcra	18-19	T. crassiceps: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 19)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_htae	25-38	H. taeniaeformis: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 36)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_emul	15-16	E. multilocularis: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 16)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_egra	15-23	E. granulosus: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 23)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_mcor	0-2	M. corti: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 0)	r2_boundary_floor_margin_grid.tsv
+r2_grid_range_mlig	0-1	M. lignano: OAF genes, min-max over floors 25-50 x margins 0-20 (frozen 0)	r2_boundary_floor_margin_grid.tsv
+r2_grid_taenia_constant_floors_bits	25-35	Taenia proteome OAF counts are identical at every floor 25-35 and every margin 0-20	r2_boundary_floor_margin_grid.tsv
+r2_grid_taenia_margin_dependence	0	Taenia proteomes whose OAF count changes with the margin (0-20) at any floor	r2_boundary_floor_margin_grid.tsv
+r2_grid_taenia_max_genes_lost_floor40_50	2	largest loss of OAF genes per Taenia proteome at floors 40-50 (margin 10): tmul 2 (at 40), tcra 1 (40), tsol WBPS 1 and GenBank 1 (45), tasi 1 (50), tsag 0	r2_boundary_floor_margin_grid.tsv
+r2_grid_mcorti_genes_floor25_28	2	M. corti OAF genes at floors 25 and 28 (margin 10): MCU_013283, MCU_000941; 0 from floor 30	r2_boundary_floor_margin_grid.tsv
+r2_members_robust_15proteomes	361/371	frozen OAF members of the 15 proteomes called OAF at every core-band point (floors 28-40 x margins 5-15)	r2_boundary_member_robustness.tsv
+r2_members_boundary_15proteomes	10	frozen members lost somewhere in the core band, 15 proteomes	r2_boundary_member_robustness.tsv
+r2_members_boundary_htae	4	boundary members, H. taeniaeformis	r2_boundary_member_robustness.tsv
+r2_members_boundary_egra	4	boundary members, E. granulosus	r2_boundary_member_robustness.tsv
+r2_members_boundary_tmul	2	boundary members, T. multiceps	r2_boundary_member_robustness.tsv
+r2_members_robust_tcra	18/19	T. crassiceps (extra proteome): robust members; 1 boundary (KAL5103846.1)	r2_boundary_member_robustness.tsv
+r2_members_boundary_all_divergent_unnamed	yes	every boundary member is a divergent_unnamed gene	workflow/10_antigen_family/docs/r2_boundary_specificity_recall.md
+r2_outside_gained_n	4	non-members called OAF somewhere in the core band: M. corti 2 (MCU_013283, MCU_000941), M. lignano 1, H. taeniaeformis 1 (the bridge gene TTAC_0001142401)	r2_boundary_member_robustness.tsv
+r2_units_ge40_14proteomes	437/449	proteome OAF units scoring >= 40 bits, 14 proteomes (T. solium GenBank annotation excluded)	r2_boundary_low_scoring_members.tsv
+r2_units_lt40_14proteomes	12	proteome OAF units < 40 bits, 14 proteomes	r2_boundary_low_scoring_members.tsv
+r2_units_lt50_14proteomes	29	proteome OAF units < 50 bits, 14 proteomes	r2_boundary_low_scoring_members.tsv
+r2_units_ge40_15proteomes	481/493	the same with both T. solium annotations	r2_boundary_low_scoring_members.tsv
+r2_units_lt50_15proteomes	30	OAF units < 50 bits with both T. solium annotations	r2_boundary_low_scoring_members.tsv
+r2_units_lt40_htae	6	H. taeniaeformis OAF units < 40 bits	r2_boundary_low_scoring_members.tsv
+r2_units_lt50_htae	16	H. taeniaeformis OAF units < 50 bits	r2_boundary_low_scoring_members.tsv
+r2_units_lt40_egra	4	E. granulosus OAF units < 40 bits	r2_boundary_low_scoring_members.tsv
+r2_units_lt50_egra	8	E. granulosus OAF units < 50 bits	r2_boundary_low_scoring_members.tsv
+r2_units_lt40_tmul	2	T. multiceps OAF units < 40 bits	r2_boundary_low_scoring_members.tsv
+r2_units_lt50_tmul	2	T. multiceps OAF units < 50 bits	r2_boundary_low_scoring_members.tsv
+r2_mcorti_status_sequence	undecided_by_sequence	status of the six M. corti candidate genes under the sequence analyses	r2_boundary_mcorti_candidates.tsv
+r2_mcorti_MCU_013283_best_OAF_bits	29.3	MCU_013283: best OAF score (bits); passes margin 10 (margin 12.2), fails floor 32	r2_boundary_mcorti_candidates.tsv
+r2_mcorti_MCU_000941_best_OAF_bits	28.4	MCU_000941: best OAF score (bits); passes margin 10 (margin 10.6), fails floor 32	r2_boundary_mcorti_candidates.tsv
+r2_mcorti_n_fail_floor_and_margin	3	candidate units failing both floor 32 and margin 10 (MCU_014664, MCU_005639, MCU_013220); MCU_005641 (14.3 bits) passes the margin only because it has no other hit	r2_boundary_mcorti_candidates.tsv
+r2_spec_i_loso_calls	0/2509	(i) OAF calls among units of each non-cestode species held out in turn, floor re-derived (pooled over 5 runs)	r2_heldout_specificity.tsv
+r2_spec_i_loso_upper95	0.0012	one-sided 95 % Clopper-Pearson upper bound of the call rate	r2_heldout_specificity.tsv
+r2_spec_i_floor_without_human	30	floor re-derived with human held out (the only run that moves it; L 29.6; component then holds the 6 M. corti units)	r2_heldout_specificity.tsv
+r2_spec_i_sman	0/187	(i) calls / units, sman held out (upper95 0.0159)	r2_heldout_specificity.tsv
+r2_spec_i_smed	0/224	(i) calls / units, smed held out (upper95 0.0133)	r2_heldout_specificity.tsv
+r2_spec_i_mlig	0/643	(i) calls / units, mlig held out (upper95 0.0046)	r2_heldout_specificity.tsv
+r2_spec_i_hsap	0/803	(i) calls / units, hsap held out (upper95 0.0037)	r2_heldout_specificity.tsv
+r2_spec_i_sscr	0/652	(i) calls / units, sscr held out (upper95 0.0046)	r2_heldout_specificity.tsv
+r2_spec_ii_n_splits	200	(ii) random half hold-outs of the non-cestode + hmic/mcor generic reference units (3,032 distinct units held out at least once; median 1,517 per split)	r2_heldout_specificity.tsv
+r2_spec_ii_max_calls_per_split	0	(ii) largest number of OAF calls in any of the 200 splits (0 distinct units ever called; no single bound: splits overlap)	r2_heldout_specificity.tsv
+r2_spec_ii_floor30_splits	111	(ii) splits in which the re-derived floor is 30 bits (COL14A1 held out)	r2_heldout_specificity.tsv
+r2_spec_ii_floor32_splits	89	(ii) splits in which the re-derived floor stays 32 bits	r2_heldout_specificity.tsv
+r2_spec_iii_outgroup_calls	0/1537	(iii) OAF calls among FnIII units of 5 gene sets never used to build the rule (C. teleta, L. gigantea, M. gigas, G. salaris, F. hepatica), frozen rule	r2_heldout_specificity.tsv
+r2_spec_iii_outgroup_upper95	0.0019	one-sided 95 % Clopper-Pearson upper bound	r2_heldout_specificity.tsv
+r2_spec_iii_max_best_OAF_bits	31.3	highest OAF score among those units (M. gigas A0A8W8I7P0; scores higher against generic FnIII)	r2_heldout_specificity.tsv
+r2_spec_iv_cestode_calls	0/1265	(iv) OAF calls among FnIII units of non-taeniid cestode proteomes (H. microstoma, M. corti, H. diminuta x2, H. nana), frozen rule; an observation, not provably false calls	r2_heldout_specificity.tsv
+r2_spec_iv_cestode_upper95	0.0024	one-sided 95 % Clopper-Pearson upper bound	r2_heldout_specificity.tsv
+r2_spec_generic_2194_status	by construction	the 0 / 2,194 non-cestode generic units of round 1 set the floor; not a specificity estimate	workflow/10_antigen_family/docs/r2_boundary_specificity_recall.md
+r2_recall_rate_ratio_median	6.471	median family / genome-wide distance ratio, within-genus FnIII-unit orthologue pairs (pooled; = Tso31 median, a genuine coincidence)	r2_recall_statement.tsv
+r2_recall_rate_n_pairs	20	within-genus unit pairs in the pooled rate basis	r2_recall_statement.tsv
+r2_recall_rate_n_species_pairs	7	species pairs behind them	r2_recall_statement.tsv
+r2_recall_rate_ratio_iqr	4.96-9.26	inter-quartile range of the pair rate ratios	r2_recall_statement.tsv
+r2_recall_rate_ratio_range	2.39-18.61	range of the pair rate ratios	r2_recall_statement.tsv
+r2_recall_pooled_row_check	genuine coincidence	pooled and Tso31 medians both = (6.463 + 6.480) / 2 = 6.471; no error in 35_/36_	workflow/10_antigen_family/docs/r2_boundary_specificity_recall.md
+r2_recall_TaeHym_genome_wide_distance	0.5193	genome-wide median ML distance T. solium - H. microstoma (subs/site)	r2_recall_statement.tsv
+r2_recall_TaeHym_expected_subs_per_site	3.361	expected distance of an OAF orthologue at the median rate	r2_recall_statement.tsv
+r2_recall_TaeHym_point_pct	5	predicted recall (%) at the median rate, frozen rule, FnIII units; never quoted without its interval	r2_recall_statement.tsv
+r2_recall_TaeHym_boot95_pct	1-16	95 % bootstrap interval (%) of the median-rate prediction: species-pair cluster bootstrap of the rate, genome-wide distance, binomial simulation error	r2_recall_statement.tsv
+r2_recall_TaeHym_iqr_rates_pct	0.4-29	inter-quartile range of single-pair rates pushed through the recall curve (%); not a confidence interval	r2_recall_statement.tsv
+r2_recall_TaeHym_pred95_pct	0-94	95 % prediction interval (%) for a homologue evolving like one randomly drawn within-genus pair	r2_recall_statement.tsv
+r2_recall_TaeHym_p_recall_ge_30pct	0.25	probability that recall >= 30 % under that prediction interval	r2_recall_statement.tsv
+r2_recall_TaeMes_point_pct	11	predicted recall (%) at the Taeniidae-Mesocestoididae split, median rate	r2_recall_statement.tsv
+r2_recall_TaeMes_boot95_pct	4-29	95 % bootstrap interval (%) of that prediction (all sources)	r2_recall_statement.tsv
+r2_recall_assumption_extrapolation_fold_pairs	4.3-26	depth of the Taeniidae-Hymenolepididae split (0.5193) relative to the genome-wide distances at which the rates were measured (0.020-0.120)	r2_recall_pairs.tsv
+r2_recall_assumption_extrapolation_fold_taenia_echinococcus	3.2-3.5	depth relative to the Taenia-Echinococcus split (genome-wide 0.150-0.164)	divergence_reference_points.tsv
+r2_recall_assumption_min_genome_wide_distance	0.0201	lowest genome-wide distance at which a rate ratio was taken (T. asiatica - T. multiceps)	r2_recall_pairs.tsv
+r2_recall_assumption_gamma_alpha	1.0	LG + G4 simulation, gamma shape fixed (site rate categories drawn at random)	workflow/10_antigen_family/34_simulate_divergence.py
+r2_recall_assumption_indel_rate	0.03	indels per site per unit t in the simulation (Poisson; geometric length, mean 2)	workflow/10_antigen_family/34_simulate_divergence.py
+r2_recall_logo_taenia	545/666	frozen-rule leave-one-genus-out recall of held-out Taenia family units (Taenia incl. oncA-like units)	detection_limit.tsv
+r2_recall_logo_echinococcus	102/105	frozen-rule leave-one-genus-out recall of held-out Echinococcus family units (Taenia incl. oncA-like units)	detection_limit.tsv
+r2_recall_logo_hydatigera	87/90	frozen-rule leave-one-genus-out recall of held-out Hydatigera family units (Taenia incl. oncA-like units)	detection_limit.tsv
+r2_recall_logo_taenia_named_types	0.875-1.000	leave-one-genus-out recall of the named OAF types, Taenia held out	detection_limit.tsv
+r2_struct_n_models	306	ESMFold unit / protein models (one GPU burst)	results/structure/model_quality.tsv
+r2_struct_gpu_wall_seconds	138.1	wall clock of the single GPU burst (s); 135.0 s in inference	results/structure/gpu_burst.tsv
+r2_struct_gpu_peak_GiB	8.546	peak GPU memory allocated (GiB)	results/structure/gpu_burst.tsv
+r2_struct_esmfold_model	facebook/esmfold_v1@75a3841ee059df2bf4d56688166c8fb459ddd97a	predictor and revision	results/structure/VERSIONS.txt
+r2_struct_confident_OAF	73/100	OAF units with envelope pLDDT >= 70 (both halves)	results/structure/plddt_filter_counts.tsv
+r2_struct_confident_generic	92/100	generic FnIII units with pLDDT >= 70	results/structure/plddt_filter_counts.tsv
+r2_struct_confident_oncA	43/50	oncA-like units with pLDDT >= 70	results/structure/plddt_filter_counts.tsv
+r2_struct_confident_mcorti	5/6	M. corti candidate units with pLDDT >= 70	results/structure/plddt_filter_counts.tsv
+r2_struct_confident_context	35/50	context units with pLDDT >= 70 (H. microstoma interval genes 0/12)	results/structure/plddt_filter_counts.tsv
+r2_struct_esmfold_vs_afdb_median_TM	0.848	median TM-score ESMFold vs AlphaFold DB v6 unit models	results/structure/calibration.tsv
+r2_struct_esmfold_vs_afdb_n_pairs	18	pairs with both pLDDT >= 70 (of 21 compared)	results/structure/calibration.tsv
+r2_struct_predictor_adequacy	adequate	predictor adequacy under the rule (>= 0.70)	results/structure/calibration.tsv
+r2_struct_n_pos_heldout_OAF	36	calibration positives (confident held-out OAF units)	results/structure/calibration.tsv
+r2_struct_n_neg_heldout_generic	47	calibration negatives (confident held-out generic units)	results/structure/calibration.tsv
+r2_struct_AUC	1.0	ROC AUC of Delta, held-out OAF vs held-out generic (bootstrap 95 % 1.0-1.0)	results/structure/calibration.tsv
+r2_struct_AUC_LOTO	1.0	AUC with leave-one-named-type-out positives	results/structure/calibration.tsv
+r2_struct_n_LOTO	28	leave-one-type-out positives (18 of them 45W units)	results/structure/calibration.tsv
+r2_struct_t_hi	0.078	upper Delta threshold (= t_oaf05)	results/structure/calibration.tsv
+r2_struct_t_lo	-0.0731	lower Delta threshold (= t_gen95)	results/structure/calibration.tsv
+r2_struct_mcorti_delta_range	-0.029 to 0.023	Delta of the 5 confident M. corti candidate units	results/structure/candidate_units.tsv
+r2_struct_mcorti_delta_above_heldout_generic	46/47	held-out generic units with Delta below every confident candidate (the other one: H. microstoma HmN_003000910, +0.030)	results/structure/calibration_units.tsv
+r2_struct_min_OAF_positive_delta	0.0505	lowest Delta among all OAF calibration positives (held-out and leave-one-type-out); above every candidate	results/structure/calibration_units.tsv
+r2_struct_mcorti_outcomes	0 OAF-like / 0 generic-like / 5 undecided / 1 no confident model	unit outcomes of the 6 candidates	results/structure/verdict.tsv
+r2_struct_mcorti_verdict	undecided by structure	verdict for the M. corti group under the frozen rule	results/structure/verdict.tsv
+r2_mcorti_wording	undecided by sequence and by predicted structure	wording for the M. corti group (rule: sequence status + structure verdict)	results/structure/verdict.tsv
+r2_struct_oncA_generic_like	38/43	confident oncA-like units that are generic-like (Wilson 95 % 75.5-94.9 %)	results/structure/verdict.tsv
+r2_struct_oncA_OAF_like	0/43	confident oncA-like units that are OAF-like (Wilson 95 % 0-8.2 %)	results/structure/verdict.tsv
+r2_struct_oncA_undecided	5/43	confident oncA-like units that are undecided	results/structure/verdict.tsv
+r2_struct_oncA_verdict	not closer	oncA-like group: not closer to OAF than to generic FnIII	results/structure/verdict.tsv
+r2_struct_AUC_oncA_vs_generic	0.7561	AUC of Delta, oncA-like vs held-out generic	results/structure/calibration.tsv
+r2_struct_context_mixed_OAF_like	16/17	mixed-architecture OAF units that are OAF-like (of confident)	results/structure/verdict.tsv
+r2_struct_context_TsM_000955400	OAF-like	outcome of the OAF unit of TsM_000955400	results/structure/verdict.tsv
+r2_struct_context_candidate_gene_units_generic_like	3/3	other units of the candidate genes that are generic-like	results/structure/verdict.tsv
+r2_struct_decision_rule_sha256	4e679758517a7640fd81e381cdd528a359faef9150ec07b0d6e9730f07db9d43	sha256 of DECISION_RULE.md (unchanged; = DECISION_RULE.sha256)	workflow/15_structure/DECISION_RULE.sha256

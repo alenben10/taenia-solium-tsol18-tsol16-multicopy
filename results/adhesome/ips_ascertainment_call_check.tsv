@@ -1,0 +1,65 @@
+family_id	definition	calls_without_adjustment	depletion_point_rate_tsag	depletion_point_calls_collapsed_excluded	expansion_point_rate_smed	expansion_point_calls_collapsed_excluded	depletion_upper_rate_tsag	depletion_upper_calls_collapsed_excluded	expansion_upper_rate_smed	expansion_upper_calls_collapsed_excluded	ips_upper_bound_could_change_call	break_even_miss_rate	break_even_genes_per_target_set_median
+taeniid_onco_antigen	permissive	expanded/expanded	0.0	expanded/expanded	0.0	expanded/expanded	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		
+protocadherin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+cadherin	permissive	none/none	0.0	none/none	0.002	none/none	0.00735	expanded/expanded	0.01109	none/none	no call to change		
+integrin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+selectin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+adhesion_gpcr	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+icam	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+claudin	permissive	depleted/depleted	0.0	depleted/depleted	0.0	depleted/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	0.000121	1.4
+laminin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+fibronectin_matrix	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+aggrecan_link	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+galectin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+lectin_ctype	permissive	depleted/depleted	0.0	depleted/depleted	0.0	depleted/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	0.001063	12.2
+prok_invasin_intimin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+prok_adhesin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+collagen	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+alpha_catulin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+catenin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+vinculin_talin	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+tsp1	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+cub	permissive	depleted/none	0.0	depleted/none	0.0	depleted/none	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	0.000242	2.8
+ldla	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+vwa	permissive	depleted/depleted	0.002	none/expanded	0.0	depleted/depleted	0.01109	expanded/expanded	0.00735	depleted/depleted	YES_at_point_estimate	0.000275	3.2
+igsf	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	none/none	0.00735	depleted/depleted	no call to change		
+fn3	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+egf	permissive	none/none	0.002	none/none	0.0	none/none	0.01109	expanded/expanded	0.00735	depleted/depleted	no call to change		
+cam_named	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		
+lectin_other	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		
+fn3_excl_onco_antigen	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+fn3_excl_oaf_and_oncA_like	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+ALL_ADHESOME	permissive	none/none	0.004	none/none	0.002	none/none	0.01437	none/none	0.01109	none/none	no call to change		
+oncA_like_FnIII_group	permissive	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		
+taeniid_onco_antigen	strict	expanded/expanded	0.0	expanded/expanded	0.0	expanded/expanded	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		
+protocadherin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+cadherin	strict	none/none	0.0	none/none	0.002	none/none	0.00735	expanded/expanded	0.01109	none/none	no call to change		
+integrin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+selectin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+adhesion_gpcr	strict	depleted/depleted	0.0	depleted/depleted	0.0	depleted/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	6.5e-05	0.7
+icam	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+claudin	strict	depleted/depleted	0.0	depleted/depleted	0.0	depleted/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	0.000121	1.4
+laminin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+fibronectin_matrix	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+aggrecan_link	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+galectin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+lectin_ctype	strict	depleted/depleted	0.0	depleted/depleted	0.0	depleted/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	0.000943	10.8
+prok_invasin_intimin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+prok_adhesin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+collagen	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+alpha_catulin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+catenin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+vinculin_talin	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+tsp1	strict	depleted/depleted	0.0	depleted/depleted	0.0	depleted/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	0.000138	1.6
+cub	strict	depleted/none	0.0	depleted/none	0.0	depleted/none	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	9.3e-05	1.1
+ldla	strict	depleted/depleted	0.0	depleted/depleted	0.0	depleted/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	1.1e-05	0.1
+vwa	strict	none/depleted	0.002	expanded/expanded	0.0	none/depleted	0.01109	expanded/expanded	0.00735	depleted/depleted	YES_at_point_estimate	4e-06	0.0
+igsf	strict	none/depleted	0.0	none/depleted	0.0	none/depleted	0.00735	expanded/expanded	0.00735	depleted/depleted	only_at_upper_bound	0.000117	1.3
+fn3	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	no call to change		
+egf	strict	depleted/none	0.002	expanded/expanded	0.0	depleted/none	0.01109	expanded/expanded	0.00735	depleted/depleted	YES_at_point_estimate	4.2e-05	0.5
+cam_named	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		
+lectin_other	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		
+fn3_excl_onco_antigen	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+fn3_excl_oaf_and_oncA_like	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	depleted/depleted	no call to change		
+ALL_ADHESOME	strict	none/none	0.004	none/none	0.002	none/none	0.01437	expanded/expanded	0.01109	none/none	no call to change		
+oncA_like_FnIII_group	strict	none/none	0.0	none/none	0.0	none/none	0.00735	expanded/expanded	0.00735	none/none	not_applicable (family has no InterPro accession; InterProScan cannot assign it)		

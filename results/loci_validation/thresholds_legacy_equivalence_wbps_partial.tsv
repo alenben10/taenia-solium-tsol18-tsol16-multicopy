@@ -1,0 +1,9 @@
+dataset	file	original	next_legacy_mode	identical
+wbps_partial	loci.tsv	data/search_validation/wbps_partial/loci_orig/wbps_partial.loci.tsv	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.loci.tsv	yes
+wbps_partial	chains.tsv	data/search_validation/wbps_partial/loci_orig/wbps_partial.chains.tsv	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.chains.tsv	yes
+wbps_partial	loci.bed	data/search_validation/wbps_partial/loci_orig/wbps_partial.loci.bed	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.loci.bed	yes
+wbps_partial	loci.gff3	data/search_validation/wbps_partial/loci_orig/wbps_partial.loci.gff3	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.loci.gff3	yes
+wbps_partial	summary_family.tsv	data/search_validation/wbps_partial/loci_orig/wbps_partial.summary_family.tsv	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.summary_family.tsv	yes
+wbps_partial	summary_taxon.tsv	data/search_validation/wbps_partial/loci_orig/wbps_partial.summary_taxon.tsv	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.summary_taxon.tsv	yes
+wbps_partial	summary_family_taxon.tsv	data/search_validation/wbps_partial/loci_orig/wbps_partial.summary_family_taxon.tsv	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.summary_family_taxon.tsv	yes
+wbps_partial	qc.tsv(without seconds_* timing lines)	data/search_validation/wbps_partial/loci_orig/wbps_partial.qc.tsv	data/search_validation/rerun_wbps_partial/loci_legacy/wbps_partial.qc.tsv	yes

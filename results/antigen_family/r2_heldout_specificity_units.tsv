@@ -1,0 +1,487 @@
+analysis	held_out_set	unit_id	tag	protein	protein_len	best_OAF_bits	best_other_class	best_other_bits	OAF_minus_other	top_class	call	floor_used	n_splits_held_out	n_splits_called_OAF	best_OAF_bits_min	best_OAF_bits_max
+i_leave_one_noncestode_species_out	sman	sman|Smp_124210|Smp_124210.1/400-490	sman	sman|Smp_124210|Smp_124210.1	1446	21.7	generic_FnIII	59.2	-37.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sman	sman|Smp_126240|Smp_126240.2/3789-3879	sman	sman|Smp_126240|Smp_126240.2	6393	22.1	generic_FnIII	123.3	-101.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sman	sman|Smp_157620|Smp_157620.1/465-556	sman	sman|Smp_157620|Smp_157620.1	1800	21.2	generic_FnIII	61.3	-40.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sman	sman|Smp_159450|Smp_159450.1/870-943	sman	sman|Smp_159450|Smp_159450.1	1103	23.7	generic_FnIII	38.8	-15.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sman	sman|Smp_164270|Smp_164270.1/1689-1781	sman	sman|Smp_164270|Smp_164270.1	3209	22.3	generic_FnIII	145.2	-122.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sman	sman|Smp_303910|Smp_306120.1/6778-6868	sman	sman|Smp_303910|Smp_306120.1	8564	20.1	generic_FnIII	48.3	-28.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	smed	smed|h1SMcG0003207|h1SMcT0003207.1/577-669	smed	smed|h1SMcG0003207|h1SMcT0003207.1	2184	21.3	generic_FnIII	40.3	-19.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	smed	smed|h1SMcG0010434|h1SMcT0010434.1/745-834	smed	smed|h1SMcG0010434|h1SMcT0010434.1	1185	22.3	generic_FnIII	46.6	-24.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	smed	smed|h1SMcG0015712|h1SMcT0015712.1/560-650	smed	smed|h1SMcG0015712|h1SMcT0015712.1	1407	23.1	generic_FnIII	53.2	-30.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig000129g2|BOX15_Mlig000129g2/1081-1183	mlig	mlig|BOX15_Mlig000129g2|BOX15_Mlig000129g2	2155	20.2	generic_FnIII	37.4	-17.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4/376-470	mlig	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4	932	21.3	generic_FnIII	29.4	-8.1	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4/801-903	mlig	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4	932	20.2	generic_FnIII	37.4	-17.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig000421g1|BOX15_Mlig000421g1/2097-2198	mlig	mlig|BOX15_Mlig000421g1|BOX15_Mlig000421g1	3333	21.6	generic_FnIII	37.9	-16.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig000421g3|BOX15_Mlig000421g3/1149-1250	mlig	mlig|BOX15_Mlig000421g3|BOX15_Mlig000421g3	2385	21.6	generic_FnIII	37.9	-16.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig002095g1|BOX15_Mlig002095g1/349-436	mlig	mlig|BOX15_Mlig002095g1|BOX15_Mlig002095g1	1056	20.9	generic_FnIII	58.4	-37.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig002840g1|BOX15_Mlig002840g1/414-505	mlig	mlig|BOX15_Mlig002840g1|BOX15_Mlig002840g1	1095	20.7	generic_FnIII	99.2	-78.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig004022g1|BOX15_Mlig004022g1/441-543	mlig	mlig|BOX15_Mlig004022g1|BOX15_Mlig004022g1	947	20.2	generic_FnIII	37.4	-17.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig008391g1|BOX15_Mlig008391g1/4572-4659	mlig	mlig|BOX15_Mlig008391g1|BOX15_Mlig008391g1	5273	21.0	generic_FnIII	46.4	-25.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig008391g2|BOX15_Mlig008391g2/1336-1429	mlig	mlig|BOX15_Mlig008391g2|BOX15_Mlig008391g2	2919	29.5	generic_FnIII	22.9	6.6	OAF	unassigned	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig010451g1|BOX15_Mlig010451g1/348-435	mlig	mlig|BOX15_Mlig010451g1|BOX15_Mlig010451g1	1055	20.7	generic_FnIII	58.9	-38.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig016065g1|BOX15_Mlig016065g1/462-550	mlig	mlig|BOX15_Mlig016065g1|BOX15_Mlig016065g1	1505	22.3	generic_FnIII	34.7	-12.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig016458g1|BOX15_Mlig016458g1/591-676	mlig	mlig|BOX15_Mlig016458g1|BOX15_Mlig016458g1	981	22.0	generic_FnIII	43.5	-21.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig019415g1|BOX15_Mlig019415g1/610-718	mlig	mlig|BOX15_Mlig019415g1|BOX15_Mlig019415g1	781	22.6	generic_FnIII	59.4	-36.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig020634g1|BOX15_Mlig020634g1/2364-2453	mlig	mlig|BOX15_Mlig020634g1|BOX15_Mlig020634g1	3853	20.4	generic_FnIII	111.7	-91.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig021422g1|BOX15_Mlig021422g1/832-921	mlig	mlig|BOX15_Mlig021422g1|BOX15_Mlig021422g1	1500	24.0	generic_FnIII	41.7	-17.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig022718g2|BOX15_Mlig022718g2/963-1065	mlig	mlig|BOX15_Mlig022718g2|BOX15_Mlig022718g2	1148	21.6	generic_FnIII	37.8	-16.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig025270g1|BOX15_Mlig025270g1/65-154	mlig	mlig|BOX15_Mlig025270g1|BOX15_Mlig025270g1	1468	20.4	generic_FnIII	111.7	-91.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig026250g1|BOX15_Mlig026250g1/522-618	mlig	mlig|BOX15_Mlig026250g1|BOX15_Mlig026250g1	2088	20.3	generic_FnIII	36.1	-15.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig027676g1|BOX15_Mlig027676g1/741-826	mlig	mlig|BOX15_Mlig027676g1|BOX15_Mlig027676g1	1131	22.0	generic_FnIII	43.5	-21.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig031414g1|BOX15_Mlig031414g1/312-401	mlig	mlig|BOX15_Mlig031414g1|BOX15_Mlig031414g1	980	24.0	generic_FnIII	41.7	-17.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	mlig	mlig|BOX15_Mlig031894g1|BOX15_Mlig031894g1/6266-6355	mlig	mlig|BOX15_Mlig031894g1|BOX15_Mlig031894g1	7876	21.4	generic_FnIII	53.0	-31.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:10249|Q9Y6N7/562-652	hsap	hsap|HGNC:10249|Q9Y6N7	1651	21.7	generic_FnIII	188.0	-166.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:10250|Q9HCK4/523-613	hsap	hsap|HGNC:10250|Q9HCK4	1378	25.7	generic_FnIII	193.1	-167.4	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:10250|Q9HCK4/738-832	hsap	hsap|HGNC:10250|Q9HCK4	1378	25.3	generic_FnIII	205.5	-180.2	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11724|Q02763/640-729	hsap	hsap|HGNC:11724|Q02763	1124	23.3	generic_FnIII	172.2	-148.9	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11953|Q92752/775-859	hsap	hsap|HGNC:11953|Q92752	1358	22.3	generic_FnIII	174.2	-151.9	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11975|Q16473/41-130	hsap	hsap|HGNC:11975|Q16473	311	24.4	generic_FnIII	148.0	-123.6	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/1260-1347	hsap	hsap|HGNC:11976|P22105	4244	20.5	generic_FnIII	159.5	-139.0	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/1473-1560	hsap	hsap|HGNC:11976|P22105	4244	25.1	generic_FnIII	168.2	-143.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/1576-1660	hsap	hsap|HGNC:11976|P22105	4244	22.4	generic_FnIII	175.6	-153.2	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/2094-2178	hsap	hsap|HGNC:11976|P22105	4244	22.7	generic_FnIII	151.8	-129.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/2407-2494	hsap	hsap|HGNC:11976|P22105	4244	22.6	generic_FnIII	159.7	-137.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/2518-2605	hsap	hsap|HGNC:11976|P22105	4244	21.6	generic_FnIII	153.1	-131.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/2732-2819	hsap	hsap|HGNC:11976|P22105	4244	20.0	generic_FnIII	158.2	-138.2	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/2948-3035	hsap	hsap|HGNC:11976|P22105	4244	20.3	generic_FnIII	154.6	-134.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/3162-3249	hsap	hsap|HGNC:11976|P22105	4244	20.4	generic_FnIII	154.7	-134.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/3354-3442	hsap	hsap|HGNC:11976|P22105	4244	24.8	generic_FnIII	152.5	-127.7	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:11976|P22105/3553-3642	hsap	hsap|HGNC:11976|P22105	4244	24.4	generic_FnIII	148.0	-123.6	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:12403|Q8WZ42/22285-22377	hsap	hsap|HGNC:12403|Q8WZ42	34350	23.3	generic_FnIII	71.6	-48.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:12403|Q8WZ42/22977-23066	hsap	hsap|HGNC:12403|Q8WZ42	34350	22.9	generic_FnIII	80.2	-57.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:12403|Q8WZ42/24059-24149	hsap	hsap|HGNC:12403|Q8WZ42	34350	25.4	generic_FnIII	72.3	-46.9	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:12601|O75445/1956-2050	hsap	hsap|HGNC:12601|O75445	5202	20.8	generic_FnIII	30.0	-9.2	generic_FnIII	unassigned	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:13433|Q96MS0/557-647	hsap	hsap|HGNC:13433|Q96MS0	1386	22.3	generic_FnIII	182.2	-159.9	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:13770|Q8TDY8/430-521	hsap	hsap|HGNC:13770|Q8TDY8	1250	20.5	generic_FnIII	191.0	-170.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:14656|Q8TD84/988-1084	hsap	hsap|HGNC:14656|Q8TD84	2053	21.1	generic_FnIII	151.2	-130.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:14670|Q9P218/468-551	hsap	hsap|HGNC:14670|Q9P218	1284	20.0	generic_FnIII	132.5	-112.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:19307|Q7Z5N4/972-1064	hsap	hsap|HGNC:19307|Q7Z5N4	2213	20.3	generic_FnIII	172.7	-152.4	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:19987|Q5JZY3/453-543	hsap	hsap|HGNC:19987|Q5JZY3	1008	20.7	generic_FnIII	184.8	-164.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2188|Q99715/633-719	hsap	hsap|HGNC:2188|Q99715	3063	20.6	generic_FnIII	163.2	-142.6	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2188|Q99715/815-895	hsap	hsap|HGNC:2188|Q99715	3063	20.8	generic_FnIII	159.6	-138.8	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2188|Q99715/1088-1172	hsap	hsap|HGNC:2188|Q99715	3063	20.2	generic_FnIII	180.9	-160.7	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2188|Q99715/1475-1560	hsap	hsap|HGNC:2188|Q99715	3063	21.7	generic_FnIII	138.2	-116.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2188|Q99715/1754-1837	hsap	hsap|HGNC:2188|Q99715	3063	21.8	generic_FnIII	178.6	-156.8	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2191|Q05707/31-114	hsap	hsap|HGNC:2191|Q05707	1796	20.6	generic_FnIII	175.1	-154.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2191|Q05707/536-621	hsap	hsap|HGNC:2191|Q05707	1796	31.8	generic_FnIII	174.5	-142.7	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2191|Q05707/736-826	hsap	hsap|HGNC:2191|Q05707	1796	20.9	generic_FnIII	161.8	-140.9	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2191|Q05707/830-914	hsap	hsap|HGNC:2191|Q05707	1796	20.6	generic_FnIII	177.9	-157.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2214|Q02388/865-951	hsap	hsap|HGNC:2214|Q02388	2944	21.7	generic_FnIII	149.2	-127.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:22942|Q9UQP3/532-615	hsap	hsap|HGNC:22942|Q9UQP3	1299	21.7	generic_FnIII	146.5	-124.8	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:23404|Q9P2V4/429-509	hsap	hsap|HGNC:23404|Q9P2V4	623	20.9	generic_FnIII	137.4	-116.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:2439|Q99062/526-615	hsap	hsap|HGNC:2439|Q99062	836	20.4	generic_FnIII	170.0	-149.6	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:24607|Q86VF2/844-933	hsap	hsap|HGNC:24607|Q86VF2	1251	23.9	generic_FnIII	148.1	-124.2	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:24670|Q53EP0/573-665	hsap	hsap|HGNC:24670|Q53EP0	1204	20.4	generic_FnIII	210.9	-190.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:24783|Q3SXY7/485-561	hsap	hsap|HGNC:24783|Q3SXY7	679	22.5	generic_FnIII	125.2	-102.7	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:26373|Q2VWP7/723-813	hsap	hsap|HGNC:26373|Q2VWP7	1150	22.4	generic_FnIII	201.7	-179.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:26810|Q63HQ2/36-132	hsap	hsap|HGNC:26810|Q63HQ2	1017	21.5	generic_FnIII	38.6	-17.1	generic_FnIII	unassigned	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3386|P29317/437-525	hsap	hsap|HGNC:3386|P29317	976	24.2	generic_FnIII	188.6	-164.4	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3389|P54756/470-558	hsap	hsap|HGNC:3389|P54756	1037	20.4	generic_FnIII	126.0	-105.6	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3392|P54762/432-523	hsap	hsap|HGNC:3392|P54762	984	24.8	generic_FnIII	133.7	-108.9	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3393|P29323/434-526	hsap	hsap|HGNC:3393|P29323	1055	20.1	generic_FnIII	133.1	-113.0	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3778|P02751/1092-1168	hsap	hsap|HGNC:3778|P02751	2477	23.1	generic_FnIII	156.4	-133.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3778|P02751/1266-1356	hsap	hsap|HGNC:3778|P02751	2477	21.6	generic_FnIII	185.6	-164.0	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3778|P02751/1540-1628	hsap	hsap|HGNC:3778|P02751	2477	20.7	generic_FnIII	179.8	-159.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3778|P02751/1634-1720	hsap	hsap|HGNC:3778|P02751	2477	20.5	generic_FnIII	164.5	-144.0	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3778|P02751/1906-1989	hsap	hsap|HGNC:3778|P02751	2477	20.3	generic_FnIII	54.4	-34.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:3778|P02751/1995-2079	hsap	hsap|HGNC:3778|P02751	2477	27.2	generic_FnIII	174.8	-147.6	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:7754|Q92859/440-531	hsap	hsap|HGNC:7754|Q92859	1461	20.7	generic_FnIII	193.9	-173.2	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:7754|Q92859/855-948	hsap	hsap|HGNC:7754|Q92859	1461	22.7	generic_FnIII	144.6	-121.9	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9668|P23468/920-1012	hsap	hsap|HGNC:9668|P23468	1912	24.5	generic_FnIII	198.7	-174.2	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9670|P10586/917-1006	hsap	hsap|HGNC:9670|P10586	1907	26.7	generic_FnIII	156.0	-129.3	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9672|Q9HD43/28-116	hsap	hsap|HGNC:9672|Q9HD43	1115	28.1	generic_FnIII	108.6	-80.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9672|Q9HD43/120-207	hsap	hsap|HGNC:9672|Q9HD43	1115	28.5	generic_FnIII	109.7	-81.2	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9672|Q9HD43/209-293	hsap	hsap|HGNC:9672|Q9HD43	1115	26.6	generic_FnIII	110.7	-84.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9672|Q9HD43/298-385	hsap	hsap|HGNC:9672|Q9HD43	1115	28.0	generic_FnIII	106.5	-78.5	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9672|Q9HD43/387-473	hsap	hsap|HGNC:9672|Q9HD43	1115	20.7	generic_FnIII	126.5	-105.8	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9673|Q12913/455-534	hsap	hsap|HGNC:9673|Q12913	1337	24.7	generic_FnIII	108.3	-83.6	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	hsap	hsap|HGNC:9685|P23471/313-407	hsap	hsap|HGNC:9685|P23471	2315	25.5	generic_FnIII	205.6	-180.1	generic_FnIII	generic_FnIII	30.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000001921|A0A286ZR55/460-551	sscr	sscr|ENSSSCG00000001921|A0A286ZR55	1465	22.8	generic_FnIII	193.9	-171.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000001921|A0A286ZR55/859-952	sscr	sscr|ENSSSCG00000001921|A0A286ZR55	1465	22.7	generic_FnIII	142.3	-119.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000003344|F1RJE3/371-457	sscr	sscr|ENSSSCG00000003344|F1RJE3	480	20.5	generic_FnIII	159.6	-139.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000003471|F1SUT8/437-525	sscr	sscr|ENSSSCG00000003471|F1SUT8	975	22.4	generic_FnIII	188.5	-166.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000003527|F1STZ2/434-526	sscr	sscr|ENSSSCG00000003527|F1STZ2	987	20.1	generic_FnIII	133.1	-113.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000004052|A0A8W4FAI7/256-348	sscr	sscr|ENSSSCG00000004052|A0A8W4FAI7	1955	20.4	generic_FnIII	179.1	-158.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000004484|F1RQI0/1089-1173	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	20.2	generic_FnIII	181.0	-160.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000004484|F1RQI0/1476-1561	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	23.5	generic_FnIII	137.8	-114.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000004484|F1RQI0/1657-1738	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	27.6	generic_FnIII	161.6	-134.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000004484|F1RQI0/1757-1840	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	21.8	generic_FnIII	178.6	-156.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000005122|K7GQ34/613-702	sscr	sscr|ENSSSCG00000005122|K7GQ34	1097	23.9	generic_FnIII	172.1	-148.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000005194|A0A5G2R128/918-1010	sscr	sscr|ENSSSCG00000005194|A0A5G2R128	1928	23.0	generic_FnIII	198.7	-175.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000005494|I3LUI4/1564-1654	sscr	sscr|ENSSSCG00000005494|I3LUI4	2400	20.7	generic_FnIII	154.5	-133.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000005997|A0A480I6I0/31-114	sscr	sscr|ENSSSCG00000005997|A0A480I6I0	1796	20.4	generic_FnIII	175.2	-154.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000005997|A0A480I6I0/444-529	sscr	sscr|ENSSSCG00000005997|A0A480I6I0	1796	20.4	generic_FnIII	163.7	-143.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000005997|A0A480I6I0/536-620	sscr	sscr|ENSSSCG00000005997|A0A480I6I0	1796	25.3	generic_FnIII	174.4	-149.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000008919|I3LG48/473-561	sscr	sscr|ENSSSCG00000008919|I3LG48	1019	20.4	generic_FnIII	127.4	-107.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000011355|F1SKM1/233-325	sscr	sscr|ENSSSCG00000011355|F1SKM1	2938	21.0	generic_FnIII	177.3	-156.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3/550-642	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3	1181	20.4	generic_FnIII	210.9	-190.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3/653-738	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3	1181	20.4	generic_FnIII	189.6	-169.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000012001|A0A5G2RCG2/562-652	sscr	sscr|ENSSSCG00000012001|A0A5G2RCG2	1646	21.7	generic_FnIII	188.0	-166.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000012002|A0A481C5J5/523-613	sscr	sscr|ENSSSCG00000012002|A0A481C5J5	1439	25.6	generic_FnIII	192.8	-167.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000012002|A0A481C5J5/738-832	sscr	sscr|ENSSSCG00000012002|A0A481C5J5	1439	25.3	generic_FnIII	205.5	-180.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000015082|A0A5G2QYF1/1048-1144	sscr	sscr|ENSSSCG00000015082|A0A5G2QYF1	2111	21.1	generic_FnIII	149.3	-128.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000015202|F1S796/557-647	sscr	sscr|ENSSSCG00000015202|F1S796	1387	22.2	generic_FnIII	182.0	-159.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000016174|F1SS24/1092-1168	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	24.1	generic_FnIII	156.5	-132.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000016174|F1SS24/1266-1356	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	21.8	generic_FnIII	185.6	-163.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000016174|F1SS24/1539-1627	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	20.5	generic_FnIII	180.0	-159.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000016174|F1SS24/1633-1719	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	24.3	generic_FnIII	163.7	-139.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000016174|F1SS24/1905-1988	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	20.3	generic_FnIII	49.7	-29.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000016174|F1SS24/1994-2078	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	25.1	generic_FnIII	174.8	-149.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000016614|A0A287BQK7/302-396	sscr	sscr|ENSSSCG00000016614|A0A287BQK7	2305	27.2	generic_FnIII	205.5	-178.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000017204|K7GPD4/1624-1716	sscr	sscr|ENSSSCG00000017204|K7GPD4	1804	22.0	generic_FnIII	187.1	-165.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023611|K7GRK7/1473-1563	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	25.0	generic_FnIII	168.4	-143.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023611|K7GRK7/1574-1660	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	20.0	generic_FnIII	175.8	-155.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023611|K7GRK7/2411-2497	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	157.8	-135.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023611|K7GRK7/2737-2823	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	157.8	-135.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023611|K7GRK7/2849-2935	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	157.8	-135.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023611|K7GRK7/3195-3279	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	154.9	-132.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023611|K7GRK7/3687-3781	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	20.6	generic_FnIII	177.9	-157.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000023709|A0A287B2T2/262-342	sscr	sscr|ENSSSCG00000023709|A0A287B2T2	1235	20.7	generic_FnIII	102.1	-81.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000024492|I3LEB9/432-523	sscr	sscr|ENSSSCG00000024492|I3LEB9	984	24.8	generic_FnIII	133.7	-108.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000026516|I3L5X3/412-502	sscr	sscr|ENSSSCG00000026516|I3L5X3	961	20.7	generic_FnIII	185.6	-164.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000028612|A0A287BHV6/708-804	sscr	sscr|ENSSSCG00000028612|A0A287BHV6	1908	20.2	generic_FnIII	189.6	-169.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000029668|A0A287AFR0/167-263	sscr	sscr|ENSSSCG00000029668|A0A287AFR0	549	24.7	generic_FnIII	32.8	-8.1	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000031716|A0A5G2QWE7/704-790	sscr	sscr|ENSSSCG00000031716|A0A5G2QWE7	2327	20.5	generic_FnIII	139.3	-118.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000035798|A0A287BEN3/723-813	sscr	sscr|ENSSSCG00000035798|A0A287BEN3	1150	21.4	generic_FnIII	201.7	-180.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000035849|A0A287A7L8/917-1006	sscr	sscr|ENSSSCG00000035849|A0A287A7L8	1908	23.1	generic_FnIII	155.6	-132.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000036948|I3LUI1/845-936	sscr	sscr|ENSSSCG00000036948|I3LUI1	1253	22.0	generic_FnIII	148.8	-126.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|ENSSSCG00000037260|A0A8W4F6G2/496-577	sscr	sscr|ENSSSCG00000037260|A0A8W4F6G2	1397	22.1	generic_FnIII	132.3	-110.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+i_leave_one_noncestode_species_out	sscr	sscr|TNC|Q29116/1073-1163	sscr	sscr|TNC|Q29116	1746	20.7	generic_FnIII	154.5	-133.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sman|Smp_124210|Smp_124210.1/400-490	sman	sman|Smp_124210|Smp_124210.1	1446	21.7	generic_FnIII	58.8	-37.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sman|Smp_126240|Smp_126240.2/3789-3879	sman	sman|Smp_126240|Smp_126240.2	6393	22.1	generic_FnIII	123.3	-101.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sman|Smp_157620|Smp_157620.1/465-556	sman	sman|Smp_157620|Smp_157620.1	1800	21.2	generic_FnIII	61.3	-40.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sman|Smp_159450|Smp_159450.1/870-943	sman	sman|Smp_159450|Smp_159450.1	1103	23.7	generic_FnIII	38.8	-15.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sman|Smp_164270|Smp_164270.1/1689-1781	sman	sman|Smp_164270|Smp_164270.1	3209	22.3	generic_FnIII	144.3	-122.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	smed|h1SMcG0003207|h1SMcT0003207.1/577-669	smed	smed|h1SMcG0003207|h1SMcT0003207.1	2184	21.3	generic_FnIII	39.2	-17.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	smed|h1SMcG0010434|h1SMcT0010434.1/745-834	smed	smed|h1SMcG0010434|h1SMcT0010434.1	1185	22.3	generic_FnIII	46.6	-24.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	smed|h1SMcG0015712|h1SMcT0015712.1/560-650	smed	smed|h1SMcG0015712|h1SMcT0015712.1	1407	23.1	generic_FnIII	51.7	-28.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	mlig|BOX15_Mlig008391g1|BOX15_Mlig008391g1/4572-4659	mlig	mlig|BOX15_Mlig008391g1|BOX15_Mlig008391g1	5273	21.0	generic_FnIII	46.4	-25.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	mlig|BOX15_Mlig010451g1|BOX15_Mlig010451g1/348-435	mlig	mlig|BOX15_Mlig010451g1|BOX15_Mlig010451g1	1055	20.7	generic_FnIII	53.0	-32.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	mlig|BOX15_Mlig016065g1|BOX15_Mlig016065g1/462-550	mlig	mlig|BOX15_Mlig016065g1|BOX15_Mlig016065g1	1505	22.3	generic_FnIII	34.7	-12.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	mlig|BOX15_Mlig022718g2|BOX15_Mlig022718g2/963-1065	mlig	mlig|BOX15_Mlig022718g2|BOX15_Mlig022718g2	1148	21.6	generic_FnIII	37.8	-16.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	mlig|BOX15_Mlig031894g1|BOX15_Mlig031894g1/6266-6355	mlig	mlig|BOX15_Mlig031894g1|BOX15_Mlig031894g1	7876	21.4	generic_FnIII	53.0	-31.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:10249|Q9Y6N7/562-652	hsap	hsap|HGNC:10249|Q9Y6N7	1651	21.7	generic_FnIII	55.7	-34.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:10250|Q9HCK4/523-613	hsap	hsap|HGNC:10250|Q9HCK4	1378	25.7	generic_FnIII	50.2	-24.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:11953|Q92752/775-859	hsap	hsap|HGNC:11953|Q92752	1358	22.3	generic_FnIII	41.0	-18.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:11976|P22105/1260-1347	hsap	hsap|HGNC:11976|P22105	4244	20.5	generic_FnIII	159.5	-139.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:11976|P22105/1576-1660	hsap	hsap|HGNC:11976|P22105	4244	22.4	generic_FnIII	175.6	-153.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:11976|P22105/2732-2819	hsap	hsap|HGNC:11976|P22105	4244	20.0	generic_FnIII	153.0	-133.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:11976|P22105/2948-3035	hsap	hsap|HGNC:11976|P22105	4244	20.3	generic_FnIII	149.1	-128.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:12403|Q8WZ42/22977-23066	hsap	hsap|HGNC:12403|Q8WZ42	34350	22.9	generic_FnIII	79.4	-56.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:12403|Q8WZ42/24059-24149	hsap	hsap|HGNC:12403|Q8WZ42	34350	25.4	generic_FnIII	68.5	-43.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:13770|Q8TDY8/430-521	hsap	hsap|HGNC:13770|Q8TDY8	1250	20.5	generic_FnIII	191.0	-170.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:14670|Q9P218/468-551	hsap	hsap|HGNC:14670|Q9P218	1284	20.0	generic_FnIII	132.5	-112.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:19307|Q7Z5N4/972-1064	hsap	hsap|HGNC:19307|Q7Z5N4	2213	20.3	generic_FnIII	172.7	-152.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:19987|Q5JZY3/453-543	hsap	hsap|HGNC:19987|Q5JZY3	1008	20.7	generic_FnIII	60.8	-40.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:2188|Q99715/815-895	hsap	hsap|HGNC:2188|Q99715	3063	20.8	generic_FnIII	159.6	-138.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:2188|Q99715/1088-1172	hsap	hsap|HGNC:2188|Q99715	3063	20.2	generic_FnIII	59.2	-39.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:2188|Q99715/1475-1560	hsap	hsap|HGNC:2188|Q99715	3063	21.7	generic_FnIII	66.3	-44.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:2191|Q05707/31-114	hsap	hsap|HGNC:2191|Q05707	1796	20.6	generic_FnIII	175.1	-154.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:23404|Q9P2V4/429-509	hsap	hsap|HGNC:23404|Q9P2V4	623	20.9	generic_FnIII	137.4	-116.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:2439|Q99062/526-615	hsap	hsap|HGNC:2439|Q99062	836	20.4	generic_FnIII	170.0	-149.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:24783|Q3SXY7/485-561	hsap	hsap|HGNC:24783|Q3SXY7	679	22.5	generic_FnIII	48.8	-26.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:3386|P29317/437-525	hsap	hsap|HGNC:3386|P29317	976	24.2	generic_FnIII	188.6	-164.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:3389|P54756/470-558	hsap	hsap|HGNC:3389|P54756	1037	20.4	generic_FnIII	96.5	-76.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:3392|P54762/432-523	hsap	hsap|HGNC:3392|P54762	984	24.8	generic_FnIII	133.7	-108.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:3778|P02751/1092-1168	hsap	hsap|HGNC:3778|P02751	2477	23.1	generic_FnIII	31.5	-8.4	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:3778|P02751/1266-1356	hsap	hsap|HGNC:3778|P02751	2477	21.6	generic_FnIII	41.1	-19.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:3778|P02751/1995-2079	hsap	hsap|HGNC:3778|P02751	2477	27.2	generic_FnIII	174.8	-147.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:7754|Q92859/855-948	hsap	hsap|HGNC:7754|Q92859	1461	22.7	generic_FnIII	50.8	-28.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:9668|P23468/920-1012	hsap	hsap|HGNC:9668|P23468	1912	24.5	generic_FnIII	124.4	-99.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:9670|P10586/917-1006	hsap	hsap|HGNC:9670|P10586	1907	26.7	generic_FnIII	156.0	-129.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:9672|Q9HD43/28-116	hsap	hsap|HGNC:9672|Q9HD43	1115	28.1	generic_FnIII	108.6	-80.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:9672|Q9HD43/387-473	hsap	hsap|HGNC:9672|Q9HD43	1115	20.7	generic_FnIII	126.5	-105.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	hsap|HGNC:9685|P23471/313-407	hsap	hsap|HGNC:9685|P23471	2315	25.5	generic_FnIII	30.2	-4.7	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000001921|A0A286ZR55/859-952	sscr	sscr|ENSSSCG00000001921|A0A286ZR55	1465	22.7	generic_FnIII	47.5	-24.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000003344|F1RJE3/371-457	sscr	sscr|ENSSSCG00000003344|F1RJE3	480	20.5	generic_FnIII	159.6	-139.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000004484|F1RQI0/1089-1173	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	20.2	generic_FnIII	53.7	-33.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000004484|F1RQI0/1476-1561	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	23.5	generic_FnIII	66.4	-42.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000004484|F1RQI0/1657-1738	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	27.6	generic_FnIII	50.3	-22.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000004484|F1RQI0/1757-1840	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	21.8	generic_FnIII	178.6	-156.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000005194|A0A5G2R128/918-1010	sscr	sscr|ENSSSCG00000005194|A0A5G2R128	1928	23.0	generic_FnIII	83.0	-60.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000008919|I3LG48/473-561	sscr	sscr|ENSSSCG00000008919|I3LG48	1019	20.4	generic_FnIII	127.4	-107.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000011752|A0A287AMQ3/550-642	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3	1181	20.4	generic_FnIII	210.9	-190.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000011752|A0A287AMQ3/653-738	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3	1181	20.4	generic_FnIII	189.6	-169.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000012001|A0A5G2RCG2/562-652	sscr	sscr|ENSSSCG00000012001|A0A5G2RCG2	1646	21.7	generic_FnIII	115.9	-94.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000012002|A0A481C5J5/523-613	sscr	sscr|ENSSSCG00000012002|A0A481C5J5	1439	25.6	generic_FnIII	101.6	-76.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000015202|F1S796/557-647	sscr	sscr|ENSSSCG00000015202|F1S796	1387	22.2	generic_FnIII	182.0	-159.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000016174|F1SS24/1092-1168	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	24.1	generic_FnIII	32.5	-8.4	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000016174|F1SS24/1266-1356	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	21.8	generic_FnIII	38.2	-16.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000016174|F1SS24/1633-1719	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	24.3	generic_FnIII	163.7	-139.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000016614|A0A287BQK7/302-396	sscr	sscr|ENSSSCG00000016614|A0A287BQK7	2305	27.2	generic_FnIII	26.3	0.9	OAF	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000017204|K7GPD4/1624-1716	sscr	sscr|ENSSSCG00000017204|K7GPD4	1804	22.0	generic_FnIII	187.1	-165.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000023611|K7GRK7/2411-2497	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	157.8	-135.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000023611|K7GRK7/2737-2823	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	157.8	-135.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000023611|K7GRK7/2849-2935	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	157.8	-135.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000023611|K7GRK7/3195-3279	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	22.3	generic_FnIII	154.9	-132.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000023611|K7GRK7/3687-3781	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	20.6	generic_FnIII	177.9	-157.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000024492|I3LEB9/432-523	sscr	sscr|ENSSSCG00000024492|I3LEB9	984	24.8	generic_FnIII	133.7	-108.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000035798|A0A287BEN3/723-813	sscr	sscr|ENSSSCG00000035798|A0A287BEN3	1150	21.4	generic_FnIII	201.7	-180.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	non-cestode half (canonical split 0, seed 20261212)	sscr|ENSSSCG00000036948|I3LUI1/845-936	sscr	sscr|ENSSSCG00000036948|I3LUI1	1253	22.0	generic_FnIII	148.8	-126.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	hmic|HmN_000555700|HmN_000555700/726-814	hmic	hmic|HmN_000555700|HmN_000555700	852	22.5	generic_FnIII	185.2	-162.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	hmic|HmN_003030280|HmN_003030280.1/352-436	hmic	hmic|HmN_003030280|HmN_003030280.1	544	24.2	generic_FnIII	30.1	-5.9	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	hmic|HmN_003030300|HmN_003030300/325-409	hmic	hmic|HmN_003030300|HmN_003030300	585	24.2	generic_FnIII	30.1	-5.9	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	hmic|HmN_003030360|HmN_003030360/325-409	hmic	hmic|HmN_003030360|HmN_003030360	585	24.2	generic_FnIII	30.1	-5.9	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	mcor|MCU_000539|MCU_000539-RA/370-462	mcor	mcor|MCU_000539|MCU_000539-RA	698	22.7	generic_FnIII	25.1	-2.4	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	mcor|MCU_001834|MCU_001834-RC/3030-3119	mcor	mcor|MCU_001834|MCU_001834-RC	5661	20.6	generic_FnIII	173.6	-153.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	mcor|MCU_005854|MCU_005854-RB/1481-1573	mcor	mcor|MCU_005854|MCU_005854-RB	1776	20.5	generic_FnIII	187.7	-167.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_canonical_split	hmic/mcor generic half (canonical split 0, seed 20261212)	mcor|MCU_009249|MCU_009249-RA/364-446	mcor	mcor|MCU_009249|MCU_009249-RA	789	20.5	generic_FnIII	48.3	-27.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+ii_random_half_holdout_200_splits	aggregated over splits	sman|Smp_124210|Smp_124210.1/400-490	sman	sman|Smp_124210|Smp_124210.1	1446	NA	NA	NA	NA	NA	NA	NA	98.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	sman|Smp_126240|Smp_126240.2/3789-3879	sman	sman|Smp_126240|Smp_126240.2	6393	NA	NA	NA	NA	NA	NA	NA	102.0	0.0	22.1	22.1
+ii_random_half_holdout_200_splits	aggregated over splits	sman|Smp_157620|Smp_157620.1/465-556	sman	sman|Smp_157620|Smp_157620.1	1800	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	21.2	21.2
+ii_random_half_holdout_200_splits	aggregated over splits	sman|Smp_159450|Smp_159450.1/870-943	sman	sman|Smp_159450|Smp_159450.1	1103	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	23.7	23.7
+ii_random_half_holdout_200_splits	aggregated over splits	sman|Smp_164270|Smp_164270.1/1689-1781	sman	sman|Smp_164270|Smp_164270.1	3209	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	smed|h1SMcG0003207|h1SMcT0003207.1/577-669	smed	smed|h1SMcG0003207|h1SMcT0003207.1	2184	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	21.3	21.3
+ii_random_half_holdout_200_splits	aggregated over splits	smed|h1SMcG0010434|h1SMcT0010434.1/745-834	smed	smed|h1SMcG0010434|h1SMcT0010434.1	1185	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	smed|h1SMcG0015712|h1SMcT0015712.1/560-650	smed	smed|h1SMcG0015712|h1SMcT0015712.1	1407	NA	NA	NA	NA	NA	NA	NA	104.0	0.0	23.1	23.1
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig008391g1|BOX15_Mlig008391g1/4572-4659	mlig	mlig|BOX15_Mlig008391g1|BOX15_Mlig008391g1	5273	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	21.0	21.0
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig010451g1|BOX15_Mlig010451g1/348-435	mlig	mlig|BOX15_Mlig010451g1|BOX15_Mlig010451g1	1055	NA	NA	NA	NA	NA	NA	NA	107.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig016065g1|BOX15_Mlig016065g1/462-550	mlig	mlig|BOX15_Mlig016065g1|BOX15_Mlig016065g1	1505	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig022718g2|BOX15_Mlig022718g2/963-1065	mlig	mlig|BOX15_Mlig022718g2|BOX15_Mlig022718g2	1148	NA	NA	NA	NA	NA	NA	NA	104.0	0.0	21.6	21.6
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig031894g1|BOX15_Mlig031894g1/6266-6355	mlig	mlig|BOX15_Mlig031894g1|BOX15_Mlig031894g1	7876	NA	NA	NA	NA	NA	NA	NA	109.0	0.0	21.4	21.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:10249|Q9Y6N7/562-652	hsap	hsap|HGNC:10249|Q9Y6N7	1651	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:10250|Q9HCK4/523-613	hsap	hsap|HGNC:10250|Q9HCK4	1378	NA	NA	NA	NA	NA	NA	NA	90.0	0.0	25.7	25.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11953|Q92752/775-859	hsap	hsap|HGNC:11953|Q92752	1358	NA	NA	NA	NA	NA	NA	NA	110.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/1260-1347	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	97.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/1576-1660	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	22.4	22.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/2732-2819	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	98.0	0.0	20.0	20.0
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/2948-3035	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	92.0	0.0	20.3	20.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:12403|Q8WZ42/22977-23066	hsap	hsap|HGNC:12403|Q8WZ42	34350	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	22.9	22.9
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:12403|Q8WZ42/24059-24149	hsap	hsap|HGNC:12403|Q8WZ42	34350	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	25.4	25.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:13770|Q8TDY8/430-521	hsap	hsap|HGNC:13770|Q8TDY8	1250	NA	NA	NA	NA	NA	NA	NA	88.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:14670|Q9P218/468-551	hsap	hsap|HGNC:14670|Q9P218	1284	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	20.0	20.0
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:19307|Q7Z5N4/972-1064	hsap	hsap|HGNC:19307|Q7Z5N4	2213	NA	NA	NA	NA	NA	NA	NA	98.0	0.0	20.3	20.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:19987|Q5JZY3/453-543	hsap	hsap|HGNC:19987|Q5JZY3	1008	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2188|Q99715/815-895	hsap	hsap|HGNC:2188|Q99715	3063	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	20.8	20.8
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2188|Q99715/1088-1172	hsap	hsap|HGNC:2188|Q99715	3063	NA	NA	NA	NA	NA	NA	NA	83.0	0.0	20.2	20.2
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2188|Q99715/1475-1560	hsap	hsap|HGNC:2188|Q99715	3063	NA	NA	NA	NA	NA	NA	NA	107.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2191|Q05707/31-114	hsap	hsap|HGNC:2191|Q05707	1796	NA	NA	NA	NA	NA	NA	NA	93.0	0.0	20.6	20.6
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:23404|Q9P2V4/429-509	hsap	hsap|HGNC:23404|Q9P2V4	623	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	20.9	20.9
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2439|Q99062/526-615	hsap	hsap|HGNC:2439|Q99062	836	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:24783|Q3SXY7/485-561	hsap	hsap|HGNC:24783|Q3SXY7	679	NA	NA	NA	NA	NA	NA	NA	106.0	0.0	22.5	22.5
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3386|P29317/437-525	hsap	hsap|HGNC:3386|P29317	976	NA	NA	NA	NA	NA	NA	NA	113.0	0.0	24.2	24.2
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3389|P54756/470-558	hsap	hsap|HGNC:3389|P54756	1037	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3392|P54762/432-523	hsap	hsap|HGNC:3392|P54762	984	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	24.8	24.8
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3778|P02751/1092-1168	hsap	hsap|HGNC:3778|P02751	2477	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	23.1	23.1
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3778|P02751/1266-1356	hsap	hsap|HGNC:3778|P02751	2477	NA	NA	NA	NA	NA	NA	NA	92.0	0.0	21.6	21.6
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3778|P02751/1995-2079	hsap	hsap|HGNC:3778|P02751	2477	NA	NA	NA	NA	NA	NA	NA	106.0	0.0	27.2	27.2
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:7754|Q92859/855-948	hsap	hsap|HGNC:7754|Q92859	1461	NA	NA	NA	NA	NA	NA	NA	84.0	0.0	22.7	22.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9668|P23468/920-1012	hsap	hsap|HGNC:9668|P23468	1912	NA	NA	NA	NA	NA	NA	NA	111.0	0.0	24.5	24.5
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9670|P10586/917-1006	hsap	hsap|HGNC:9670|P10586	1907	NA	NA	NA	NA	NA	NA	NA	89.0	0.0	26.7	26.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9672|Q9HD43/28-116	hsap	hsap|HGNC:9672|Q9HD43	1115	NA	NA	NA	NA	NA	NA	NA	95.0	0.0	28.1	28.1
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9672|Q9HD43/387-473	hsap	hsap|HGNC:9672|Q9HD43	1115	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9685|P23471/313-407	hsap	hsap|HGNC:9685|P23471	2315	NA	NA	NA	NA	NA	NA	NA	102.0	0.0	25.5	25.5
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000001921|A0A286ZR55/859-952	sscr	sscr|ENSSSCG00000001921|A0A286ZR55	1465	NA	NA	NA	NA	NA	NA	NA	84.0	0.0	22.7	22.7
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000003344|F1RJE3/371-457	sscr	sscr|ENSSSCG00000003344|F1RJE3	480	NA	NA	NA	NA	NA	NA	NA	109.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000004484|F1RQI0/1089-1173	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	20.2	20.2
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000004484|F1RQI0/1476-1561	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	NA	NA	NA	NA	NA	NA	NA	97.0	0.0	23.5	23.5
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000004484|F1RQI0/1657-1738	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	NA	NA	NA	NA	NA	NA	NA	91.0	0.0	27.6	27.6
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000004484|F1RQI0/1757-1840	sscr	sscr|ENSSSCG00000004484|F1RQI0	3065	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	21.8	21.8
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000005194|A0A5G2R128/918-1010	sscr	sscr|ENSSSCG00000005194|A0A5G2R128	1928	NA	NA	NA	NA	NA	NA	NA	99.0	0.0	23.0	23.0
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000008919|I3LG48/473-561	sscr	sscr|ENSSSCG00000008919|I3LG48	1019	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000011752|A0A287AMQ3/550-642	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3	1181	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000011752|A0A287AMQ3/653-738	sscr	sscr|ENSSSCG00000011752|A0A287AMQ3	1181	NA	NA	NA	NA	NA	NA	NA	102.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000012001|A0A5G2RCG2/562-652	sscr	sscr|ENSSSCG00000012001|A0A5G2RCG2	1646	NA	NA	NA	NA	NA	NA	NA	91.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000012002|A0A481C5J5/523-613	sscr	sscr|ENSSSCG00000012002|A0A481C5J5	1439	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	25.6	25.6
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000015202|F1S796/557-647	sscr	sscr|ENSSSCG00000015202|F1S796	1387	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	22.2	22.2
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000016174|F1SS24/1092-1168	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	NA	NA	NA	NA	NA	NA	NA	87.0	0.0	24.1	24.1
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000016174|F1SS24/1266-1356	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	21.8	21.8
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000016174|F1SS24/1633-1719	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	NA	NA	NA	NA	NA	NA	NA	112.0	0.0	24.3	24.3
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000016614|A0A287BQK7/302-396	sscr	sscr|ENSSSCG00000016614|A0A287BQK7	2305	NA	NA	NA	NA	NA	NA	NA	89.0	0.0	27.2	27.2
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000017204|K7GPD4/1624-1716	sscr	sscr|ENSSSCG00000017204|K7GPD4	1804	NA	NA	NA	NA	NA	NA	NA	91.0	0.0	22.0	22.0
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023611|K7GRK7/2411-2497	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023611|K7GRK7/2737-2823	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023611|K7GRK7/2849-2935	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023611|K7GRK7/3195-3279	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	NA	NA	NA	NA	NA	NA	NA	89.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023611|K7GRK7/3687-3781	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	20.6	20.6
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000024492|I3LEB9/432-523	sscr	sscr|ENSSSCG00000024492|I3LEB9	984	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	24.8	24.8
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000035798|A0A287BEN3/723-813	sscr	sscr|ENSSSCG00000035798|A0A287BEN3	1150	NA	NA	NA	NA	NA	NA	NA	100.0	0.0	21.4	21.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000036948|I3LUI1/845-936	sscr	sscr|ENSSSCG00000036948|I3LUI1	1253	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	22.0	22.0
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_000555700|HmN_000555700/726-814	hmic	hmic|HmN_000555700|HmN_000555700	852	NA	NA	NA	NA	NA	NA	NA	114.0	0.0	22.5	22.5
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_003030280|HmN_003030280.1/352-436	hmic	hmic|HmN_003030280|HmN_003030280.1	544	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	24.2	24.2
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_003030300|HmN_003030300/325-409	hmic	hmic|HmN_003030300|HmN_003030300	585	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	24.2	24.2
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_003030360|HmN_003030360/325-409	hmic	hmic|HmN_003030360|HmN_003030360	585	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	24.2	24.2
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_000539|MCU_000539-RA/370-462	mcor	mcor|MCU_000539|MCU_000539-RA	698	NA	NA	NA	NA	NA	NA	NA	102.0	0.0	22.7	22.7
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_001834|MCU_001834-RC/3030-3119	mcor	mcor|MCU_001834|MCU_001834-RC	5661	NA	NA	NA	NA	NA	NA	NA	93.0	0.0	20.6	20.6
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_005854|MCU_005854-RB/1481-1573	mcor	mcor|MCU_005854|MCU_005854-RB	1776	NA	NA	NA	NA	NA	NA	NA	99.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_009249|MCU_009249-RA/364-446	mcor	mcor|MCU_009249|MCU_009249-RA	789	NA	NA	NA	NA	NA	NA	NA	112.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	sman|Smp_303910|Smp_306120.1/6778-6868	sman	sman|Smp_303910|Smp_306120.1	8564	NA	NA	NA	NA	NA	NA	NA	99.0	0.0	20.1	20.1
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig000129g2|BOX15_Mlig000129g2/1081-1183	mlig	mlig|BOX15_Mlig000129g2|BOX15_Mlig000129g2	2155	NA	NA	NA	NA	NA	NA	NA	104.0	0.0	20.2	20.2
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4/376-470	mlig	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4	932	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	21.3	21.3
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4/801-903	mlig	mlig|BOX15_Mlig000129g4|BOX15_Mlig000129g4	932	NA	NA	NA	NA	NA	NA	NA	104.0	0.0	20.2	20.2
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig000421g1|BOX15_Mlig000421g1/2097-2198	mlig	mlig|BOX15_Mlig000421g1|BOX15_Mlig000421g1	3333	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	21.6	21.6
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig000421g3|BOX15_Mlig000421g3/1149-1250	mlig	mlig|BOX15_Mlig000421g3|BOX15_Mlig000421g3	2385	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	21.6	21.6
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig002095g1|BOX15_Mlig002095g1/349-436	mlig	mlig|BOX15_Mlig002095g1|BOX15_Mlig002095g1	1056	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	20.9	20.9
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig002840g1|BOX15_Mlig002840g1/414-505	mlig	mlig|BOX15_Mlig002840g1|BOX15_Mlig002840g1	1095	NA	NA	NA	NA	NA	NA	NA	92.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig004022g1|BOX15_Mlig004022g1/441-543	mlig	mlig|BOX15_Mlig004022g1|BOX15_Mlig004022g1	947	NA	NA	NA	NA	NA	NA	NA	104.0	0.0	20.2	20.2
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig008391g2|BOX15_Mlig008391g2/1336-1429	mlig	mlig|BOX15_Mlig008391g2|BOX15_Mlig008391g2	2919	NA	NA	NA	NA	NA	NA	NA	89.0	0.0	29.5	29.5
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig016458g1|BOX15_Mlig016458g1/591-676	mlig	mlig|BOX15_Mlig016458g1|BOX15_Mlig016458g1	981	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	22.0	22.0
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig021422g1|BOX15_Mlig021422g1/832-921	mlig	mlig|BOX15_Mlig021422g1|BOX15_Mlig021422g1	1500	NA	NA	NA	NA	NA	NA	NA	113.0	0.0	24.0	24.0
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig027676g1|BOX15_Mlig027676g1/741-826	mlig	mlig|BOX15_Mlig027676g1|BOX15_Mlig027676g1	1131	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	22.0	22.0
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig031414g1|BOX15_Mlig031414g1/312-401	mlig	mlig|BOX15_Mlig031414g1|BOX15_Mlig031414g1	980	NA	NA	NA	NA	NA	NA	NA	113.0	0.0	24.0	24.0
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11975|Q16473/41-130	hsap	hsap|HGNC:11975|Q16473	311	NA	NA	NA	NA	NA	NA	NA	112.0	0.0	24.4	24.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/1473-1560	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	113.0	0.0	25.1	25.1
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/2094-2178	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	104.0	0.0	22.7	22.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/2407-2494	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	22.6	22.6
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/2518-2605	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	21.6	21.6
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/3553-3642	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	112.0	0.0	24.4	24.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:12403|Q8WZ42/22285-22377	hsap	hsap|HGNC:12403|Q8WZ42	34350	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	23.3	23.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:14656|Q8TD84/988-1084	hsap	hsap|HGNC:14656|Q8TD84	2053	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	21.1	21.1
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2188|Q99715/633-719	hsap	hsap|HGNC:2188|Q99715	3063	NA	NA	NA	NA	NA	NA	NA	95.0	0.0	20.6	20.6
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2191|Q05707/736-826	hsap	hsap|HGNC:2191|Q05707	1796	NA	NA	NA	NA	NA	NA	NA	95.0	0.0	20.9	20.9
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2214|Q02388/865-951	hsap	hsap|HGNC:2214|Q02388	2944	NA	NA	NA	NA	NA	NA	NA	99.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:22942|Q9UQP3/532-615	hsap	hsap|HGNC:22942|Q9UQP3	1299	NA	NA	NA	NA	NA	NA	NA	107.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:24607|Q86VF2/844-933	hsap	hsap|HGNC:24607|Q86VF2	1251	NA	NA	NA	NA	NA	NA	NA	104.0	0.0	23.9	23.9
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:26810|Q63HQ2/36-132	hsap	hsap|HGNC:26810|Q63HQ2	1017	NA	NA	NA	NA	NA	NA	NA	106.0	0.0	21.5	21.5
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3393|P29323/434-526	hsap	hsap|HGNC:3393|P29323	1055	NA	NA	NA	NA	NA	NA	NA	95.0	0.0	20.1	20.1
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3778|P02751/1540-1628	hsap	hsap|HGNC:3778|P02751	2477	NA	NA	NA	NA	NA	NA	NA	99.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3778|P02751/1906-1989	hsap	hsap|HGNC:3778|P02751	2477	NA	NA	NA	NA	NA	NA	NA	89.0	0.0	20.3	20.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:7754|Q92859/440-531	hsap	hsap|HGNC:7754|Q92859	1461	NA	NA	NA	NA	NA	NA	NA	95.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9672|Q9HD43/120-207	hsap	hsap|HGNC:9672|Q9HD43	1115	NA	NA	NA	NA	NA	NA	NA	98.0	0.0	28.5	28.5
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9672|Q9HD43/209-293	hsap	hsap|HGNC:9672|Q9HD43	1115	NA	NA	NA	NA	NA	NA	NA	106.0	0.0	26.6	26.6
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9673|Q12913/455-534	hsap	hsap|HGNC:9673|Q12913	1337	NA	NA	NA	NA	NA	NA	NA	83.0	0.0	24.7	24.7
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000003471|F1SUT8/437-525	sscr	sscr|ENSSSCG00000003471|F1SUT8	975	NA	NA	NA	NA	NA	NA	NA	99.0	0.0	22.4	22.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000003527|F1STZ2/434-526	sscr	sscr|ENSSSCG00000003527|F1STZ2	987	NA	NA	NA	NA	NA	NA	NA	95.0	0.0	20.1	20.1
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000005122|K7GQ34/613-702	sscr	sscr|ENSSSCG00000005122|K7GQ34	1097	NA	NA	NA	NA	NA	NA	NA	106.0	0.0	23.9	23.9
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000005494|I3LUI4/1564-1654	sscr	sscr|ENSSSCG00000005494|I3LUI4	2400	NA	NA	NA	NA	NA	NA	NA	114.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000012002|A0A481C5J5/738-832	sscr	sscr|ENSSSCG00000012002|A0A481C5J5	1439	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	25.3	25.3
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000015082|A0A5G2QYF1/1048-1144	sscr	sscr|ENSSSCG00000015082|A0A5G2QYF1	2111	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	21.1	21.1
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000016174|F1SS24/1539-1627	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000016174|F1SS24/1905-1988	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	NA	NA	NA	NA	NA	NA	NA	89.0	0.0	20.3	20.3
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000026516|I3L5X3/412-502	sscr	sscr|ENSSSCG00000026516|I3L5X3	961	NA	NA	NA	NA	NA	NA	NA	102.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000035849|A0A287A7L8/917-1006	sscr	sscr|ENSSSCG00000035849|A0A287A7L8	1908	NA	NA	NA	NA	NA	NA	NA	95.0	0.0	23.1	23.1
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000037260|A0A8W4F6G2/496-577	sscr	sscr|ENSSSCG00000037260|A0A8W4F6G2	1397	NA	NA	NA	NA	NA	NA	NA	98.0	0.0	22.1	22.1
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|TNC|Q29116/1073-1163	sscr	sscr|TNC|Q29116	1746	NA	NA	NA	NA	NA	NA	NA	114.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_000718800|HmN_000718800/923-1004	hmic	hmic|HmN_000718800|HmN_000718800	1633	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	23.3	23.3
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_000795000|HmN_000795000/122-206	hmic	hmic|HmN_000795000|HmN_000795000	1187	NA	NA	NA	NA	NA	NA	NA	118.0	0.0	21.9	21.9
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_005639|MCU_005639-RA/75-167	mcor	mcor|MCU_005639|MCU_005639-RA	175	NA	NA	NA	NA	NA	NA	NA	99.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_009971|MCU_009971-RA/302-387	mcor	mcor|MCU_009971|MCU_009971-RA	469	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	22.1	22.1
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_013220|MCU_013220-RB/110-201	mcor	mcor|MCU_013220|MCU_013220-RB	202	NA	NA	NA	NA	NA	NA	NA	107.0	0.0	21.7	21.7
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_014664|MCU_014664-RA/8-98	mcor	mcor|MCU_014664|MCU_014664-RA	110	NA	NA	NA	NA	NA	NA	NA	108.0	0.0	24.1	24.1
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig019415g1|BOX15_Mlig019415g1/610-718	mlig	mlig|BOX15_Mlig019415g1|BOX15_Mlig019415g1	781	NA	NA	NA	NA	NA	NA	NA	100.0	0.0	22.6	22.6
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11724|Q02763/640-729	hsap	hsap|HGNC:11724|Q02763	1124	NA	NA	NA	NA	NA	NA	NA	92.0	0.0	23.3	23.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:13433|Q96MS0/557-647	hsap	hsap|HGNC:13433|Q96MS0	1386	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	22.3	22.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2188|Q99715/1754-1837	hsap	hsap|HGNC:2188|Q99715	3063	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	21.8	21.8
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2191|Q05707/536-621	hsap	hsap|HGNC:2191|Q05707	1796	NA	NA	NA	NA	NA	NA	NA	111.0	0.0	31.8	31.8
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:24670|Q53EP0/573-665	hsap	hsap|HGNC:24670|Q53EP0	1204	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:26373|Q2VWP7/723-813	hsap	hsap|HGNC:26373|Q2VWP7	1150	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	22.4	22.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:3778|P02751/1634-1720	hsap	hsap|HGNC:3778|P02751	2477	NA	NA	NA	NA	NA	NA	NA	109.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000001921|A0A286ZR55/460-551	sscr	sscr|ENSSSCG00000001921|A0A286ZR55	1465	NA	NA	NA	NA	NA	NA	NA	97.0	0.0	22.8	22.8
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000004052|A0A8W4FAI7/256-348	sscr	sscr|ENSSSCG00000004052|A0A8W4FAI7	1955	NA	NA	NA	NA	NA	NA	NA	88.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000005997|A0A480I6I0/31-114	sscr	sscr|ENSSSCG00000005997|A0A480I6I0	1796	NA	NA	NA	NA	NA	NA	NA	109.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023709|A0A287B2T2/262-342	sscr	sscr|ENSSSCG00000023709|A0A287B2T2	1235	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	20.7	20.7
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000031716|A0A5G2QWE7/704-790	sscr	sscr|ENSSSCG00000031716|A0A5G2QWE7	2327	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	20.5	20.5
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_000389300|HmN_000389300/315-423	hmic	hmic|HmN_000389300|HmN_000389300	823	NA	NA	NA	NA	NA	NA	NA	98.0	0.0	20.8	20.8
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_013283|MCU_013283-RA/39-130	mcor	mcor|MCU_013283|MCU_013283-RA	139	NA	NA	NA	NA	NA	NA	NA	88.0	0.0	29.3	29.3
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_013527|MCU_013527-RA/100-183	mcor	mcor|MCU_013527|MCU_013527-RA	188	NA	NA	NA	NA	NA	NA	NA	96.0	0.0	20.8	20.8
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig020634g1|BOX15_Mlig020634g1/2364-2453	mlig	mlig|BOX15_Mlig020634g1|BOX15_Mlig020634g1	3853	NA	NA	NA	NA	NA	NA	NA	97.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig025270g1|BOX15_Mlig025270g1/65-154	mlig	mlig|BOX15_Mlig025270g1|BOX15_Mlig025270g1	1468	NA	NA	NA	NA	NA	NA	NA	97.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	mlig|BOX15_Mlig026250g1|BOX15_Mlig026250g1/522-618	mlig	mlig|BOX15_Mlig026250g1|BOX15_Mlig026250g1	2088	NA	NA	NA	NA	NA	NA	NA	103.0	0.0	20.3	20.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:10250|Q9HCK4/738-832	hsap	hsap|HGNC:10250|Q9HCK4	1378	NA	NA	NA	NA	NA	NA	NA	97.0	0.0	25.3	25.3
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/3162-3249	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	107.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:9672|Q9HD43/298-385	hsap	hsap|HGNC:9672|Q9HD43	1115	NA	NA	NA	NA	NA	NA	NA	101.0	0.0	28.0	28.0
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000005997|A0A480I6I0/444-529	sscr	sscr|ENSSSCG00000005997|A0A480I6I0	1796	NA	NA	NA	NA	NA	NA	NA	94.0	0.0	20.4	20.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000011355|F1SKM1/233-325	sscr	sscr|ENSSSCG00000011355|F1SKM1	2938	NA	NA	NA	NA	NA	NA	NA	102.0	0.0	21.0	21.0
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023611|K7GRK7/1473-1563	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	NA	NA	NA	NA	NA	NA	NA	93.0	0.0	25.0	25.0
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000023611|K7GRK7/1574-1660	sscr	sscr|ENSSSCG00000023611|K7GRK7	4277	NA	NA	NA	NA	NA	NA	NA	82.0	0.0	20.0	20.0
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000028612|A0A287BHV6/708-804	sscr	sscr|ENSSSCG00000028612|A0A287BHV6	1908	NA	NA	NA	NA	NA	NA	NA	98.0	0.0	20.2	20.2
+ii_random_half_holdout_200_splits	aggregated over splits	mcor|MCU_000941|MCU_000941-RD/169-256	mcor	mcor|MCU_000941|MCU_000941-RD	417	NA	NA	NA	NA	NA	NA	NA	111.0	0.0	28.4	28.4
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000016174|F1SS24/1994-2078	sscr	sscr|ENSSSCG00000016174|F1SS24	2476	NA	NA	NA	NA	NA	NA	NA	109.0	0.0	25.1	25.1
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000029668|A0A287AFR0/167-263	sscr	sscr|ENSSSCG00000029668|A0A287AFR0	549	NA	NA	NA	NA	NA	NA	NA	107.0	0.0	24.7	24.7
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:11976|P22105/3354-3442	hsap	hsap|HGNC:11976|P22105	4244	NA	NA	NA	NA	NA	NA	NA	113.0	0.0	24.8	24.8
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:12601|O75445/1956-2050	hsap	hsap|HGNC:12601|O75445	5202	NA	NA	NA	NA	NA	NA	NA	105.0	0.0	20.8	20.8
+ii_random_half_holdout_200_splits	aggregated over splits	hsap|HGNC:2191|Q05707/830-914	hsap	hsap|HGNC:2191|Q05707	1796	NA	NA	NA	NA	NA	NA	NA	88.0	0.0	20.6	20.6
+ii_random_half_holdout_200_splits	aggregated over splits	sscr|ENSSSCG00000005997|A0A480I6I0/536-620	sscr	sscr|ENSSSCG00000005997|A0A480I6I0	1796	NA	NA	NA	NA	NA	NA	NA	102.0	0.0	25.3	25.3
+ii_random_half_holdout_200_splits	aggregated over splits	hmic|HmN_003044200|HmN_003044200/466-555	hmic	hmic|HmN_003044200|HmN_003044200	2359	NA	NA	NA	NA	NA	NA	NA	92.0	0.0	21.2	21.2
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG198909|R7UCY0/410-492	ctel	ctel|CapteG198909|R7UCY0	915	20.2	generic_FnIII	31.3	-11.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG210987|R7V6R3/472-587	ctel	ctel|CapteG210987|R7V6R3	611	20.6	generic_FnIII	42.4	-21.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG219707|R7U594/2004-2089	ctel	ctel|CapteG219707|R7U594	4496	22.8	generic_FnIII	66.7	-43.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG219707|R7U594/2198-2289	ctel	ctel|CapteG219707|R7U594	4496	20.6	generic_FnIII	34.8	-14.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG219707|R7U594/3246-3343	ctel	ctel|CapteG219707|R7U594	4496	20.0	generic_FnIII	69.4	-49.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG229069|X2B1B9/709-806	ctel	ctel|CapteG229069|X2B1B9	1890	24.0	generic_FnIII	91.0	-67.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG229306|R7VIR5/905-991	ctel	ctel|CapteG229306|R7VIR5	2026	20.4	generic_FnIII	26.1	-5.7	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	ctel	ctel|CapteG52109|R7VIW8/702-794	ctel	ctel|CapteG52109|R7VIW8	1389	20.1	generic_FnIII	56.6	-36.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	lgig	lgig|LOTGIDRAFT_105485|V4AD33/282-370	lgig	lgig|LOTGIDRAFT_105485|V4AD33	848	21.7	generic_FnIII	54.3	-32.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	lgig	lgig|LOTGIDRAFT_118598|V4AG81/985-1072	lgig	lgig|LOTGIDRAFT_118598|V4AG81	4922	21.1	generic_FnIII	57.9	-36.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	lgig	lgig|LOTGIDRAFT_118598|V4AG81/3599-3684	lgig	lgig|LOTGIDRAFT_118598|V4AG81	4922	23.1	generic_FnIII	46.7	-23.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	lgig	lgig|LOTGIDRAFT_175856|V4A627/167-257	lgig	lgig|LOTGIDRAFT_175856|V4A627	265	22.2	generic_FnIII	28.1	-5.9	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	lgig	lgig|LOTGIDRAFT_238038|V4B4B0/956-1043	lgig	lgig|LOTGIDRAFT_238038|V4B4B0	1111	20.7	generic_FnIII	22.5	-1.8	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	lgig	lgig|LOTGIDRAFT_239611|V3ZCE2/215-308	lgig	lgig|LOTGIDRAFT_239611|V3ZCE2	350	23.9	generic_FnIII	22.0	1.9	OAF	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G10189|A0A8W8HM08/63-150	mgig	mgig|G10189|A0A8W8HM08	597	21.4	generic_FnIII	23.6	-2.2	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G10189|A0A8W8HM08/156-251	mgig	mgig|G10189|A0A8W8HM08	597	20.5	generic_FnIII	42.5	-22.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G12886|A0A8W8I7P0/2997-3085	mgig	mgig|G12886|A0A8W8I7P0	5243	31.3	generic_FnIII	36.9	-5.6	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G1424|A0A8W8IGY4/580-674	mgig	mgig|G1424|A0A8W8IGY4	1595	21.8	generic_FnIII	37.3	-15.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G1424|A0A8W8IGY4/679-766	mgig	mgig|G1424|A0A8W8IGY4	1595	21.6	generic_FnIII	37.0	-15.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G1453|A0A8W8IJ05/245-336	mgig	mgig|G1453|A0A8W8IJ05	956	26.6	generic_FnIII	24.6	2.0	OAF	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G18692|A0A8W8JHZ9/68-157	mgig	mgig|G18692|A0A8W8JHZ9	782	20.8	generic_FnIII	33.0	-12.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G25222|A0A8W8KZA8/879-964	mgig	mgig|G25222|A0A8W8KZA8	1653	23.9	generic_FnIII	45.1	-21.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G2567|A0A8W8KXC1/663-749	mgig	mgig|G2567|A0A8W8KXC1	1655	23.5	generic_FnIII	37.5	-14.0	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G2567|A0A8W8KXC1/1452-1537	mgig	mgig|G2567|A0A8W8KXC1	1655	25.8	generic_FnIII	42.8	-17.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G27516|A0A8W8LCM3/446-533	mgig	mgig|G27516|A0A8W8LCM3	1573	20.8	generic_FnIII	35.2	-14.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G30258|A0A8W8LXZ2/298-390	mgig	mgig|G30258|A0A8W8LXZ2	1361	28.2	generic_FnIII	51.2	-23.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G33297|A0A8W8ME32/615-700	mgig	mgig|G33297|A0A8W8ME32	1277	21.3	generic_FnIII	31.4	-10.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G33315|A0A8W8ME53/1093-1173	mgig	mgig|G33315|A0A8W8ME53	1588	21.1	generic_FnIII	32.0	-10.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G33321|A0A8W8MJW3/368-459	mgig	mgig|G33321|A0A8W8MJW3	1034	22.1	generic_FnIII	30.0	-7.9	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G34741|A0A8W8MRL1/558-646	mgig	mgig|G34741|A0A8W8MRL1	1747	22.3	generic_FnIII	28.1	-5.8	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G4997|A0A8W8N7M5/1435-1526	mgig	mgig|G4997|A0A8W8N7M5	3587	23.8	generic_FnIII	102.5	-78.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G7706|A0A8W8NUV0/488-580	mgig	mgig|G7706|A0A8W8NUV0	1283	24.6	generic_FnIII	40.6	-16.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G7748|A0A8W8NUZ4/434-517	mgig	mgig|G7748|A0A8W8NUZ4	1480	20.6	generic_FnIII	42.0	-21.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	mgig	mgig|G8120|A0A8W8P169/923-1012	mgig	mgig|G8120|A0A8W8P169	1331	20.2	generic_FnIII	58.9	-38.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	gsal	gsal|snap_masked-scf7180006948285-processed-gene-0.2|snap_masked-scf7180006948285-processed-gene-0.2-mRNA-1/6-102	gsal	gsal|snap_masked-scf7180006948285-processed-gene-0.2|snap_masked-scf7180006948285-processed-gene-0.2-mRNA-1	237	22.1	generic_FnIII	20.1	2.0	OAF	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	gsal	gsal|snap_masked-scf7180006950725-processed-gene-0.16|snap_masked-scf7180006950725-processed-gene-0.16-mRNA-1/20-101	gsal	gsal|snap_masked-scf7180006950725-processed-gene-0.16|snap_masked-scf7180006950725-processed-gene-0.16-mRNA-1	389	20.8	generic_FnIII	0.0	20.8	OAF	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	gsal	gsal|snap_masked-scf7180006951178-processed-gene-0.5|snap_masked-scf7180006951178-processed-gene-0.5-mRNA-1/574-668	gsal	gsal|snap_masked-scf7180006951178-processed-gene-0.5|snap_masked-scf7180006951178-processed-gene-0.5-mRNA-1	1128	23.3	generic_FnIII	29.5	-6.2	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iii_outgroup_gene_sets_never_used	fhep	fhep|FhHiC23_g14622|FhHiC23_g14622.t1/401-492	fhep	fhep|FhHiC23_g14622|FhHiC23_g14622.t1	1684	21.6	generic_FnIII	128.4	-106.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_000389300|HmN_000389300/315-423	hmic	hmic|HmN_000389300|HmN_000389300	823	20.8	generic_FnIII	170.8	-150.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_000555700|HmN_000555700/726-814	hmic	hmic|HmN_000555700|HmN_000555700	852	22.5	generic_FnIII	185.2	-162.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_000718800|HmN_000718800/923-1004	hmic	hmic|HmN_000718800|HmN_000718800	1633	23.3	generic_FnIII	153.6	-130.3	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_000795000|HmN_000795000/122-206	hmic	hmic|HmN_000795000|HmN_000795000	1187	21.9	generic_FnIII	122.6	-100.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_003030280|HmN_003030280.1/352-436	hmic	hmic|HmN_003030280|HmN_003030280.1	544	24.2	generic_FnIII	34.4	-10.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_003030300|HmN_003030300/325-409	hmic	hmic|HmN_003030300|HmN_003030300	585	24.2	generic_FnIII	34.4	-10.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_003030360|HmN_003030360/325-409	hmic	hmic|HmN_003030360|HmN_003030360	585	24.2	generic_FnIII	34.4	-10.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hmic	hmic|HmN_003044200|HmN_003044200/466-555	hmic	hmic|HmN_003044200|HmN_003044200	2359	21.2	generic_FnIII	183.3	-162.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_000539|MCU_000539-RA/370-462	mcor	mcor|MCU_000539|MCU_000539-RA	698	22.7	generic_FnIII	25.1	-2.4	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_000941|MCU_000941-RD/169-256	mcor	mcor|MCU_000941|MCU_000941-RD	417	28.4	generic_FnIII	17.8	10.6	OAF	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_001834|MCU_001834-RC/3030-3119	mcor	mcor|MCU_001834|MCU_001834-RC	5661	20.6	generic_FnIII	173.6	-153.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_005639|MCU_005639-RA/75-167	mcor	mcor|MCU_005639|MCU_005639-RA	175	21.7	generic_FnIII	15.6	6.1	OAF	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_005854|MCU_005854-RB/1481-1573	mcor	mcor|MCU_005854|MCU_005854-RB	1776	20.5	generic_FnIII	187.7	-167.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_009249|MCU_009249-RA/364-446	mcor	mcor|MCU_009249|MCU_009249-RA	789	20.5	generic_FnIII	48.3	-27.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_009971|MCU_009971-RA/302-387	mcor	mcor|MCU_009971|MCU_009971-RA	469	22.1	generic_FnIII	42.5	-20.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_013220|MCU_013220-RB/110-201	mcor	mcor|MCU_013220|MCU_013220-RB	202	21.7	generic_FnIII	12.9	8.8	OAF	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_013283|MCU_013283-RA/39-130	mcor	mcor|MCU_013283|MCU_013283-RA	139	29.3	generic_FnIII	17.1	12.2	OAF	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_013527|MCU_013527-RA/100-183	mcor	mcor|MCU_013527|MCU_013527-RA	188	20.8	generic_FnIII	42.9	-22.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	mcor	mcor|MCU_014664|MCU_014664-RA/8-98	mcor	mcor|MCU_014664|MCU_014664-RA	110	24.1	generic_FnIII	17.9	6.2	OAF	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1745805.1/124-209	hdim	KAN1745805.1	1189	25.5	generic_FnIII	155.6	-130.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1745805.1/332-422	hdim	KAN1745805.1	1189	20.4	generic_FnIII	178.6	-158.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1747588.1/459-548	hdim	KAN1747588.1	2328	20.4	generic_FnIII	186.6	-166.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1747589.1/472-561	hdim	KAN1747589.1	2341	20.4	generic_FnIII	186.6	-166.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1747590.1/482-571	hdim	KAN1747590.1	2351	20.4	generic_FnIII	186.6	-166.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1748355.1/973-1074	hdim	KAN1748355.1	1510	20.3	generic_FnIII	126.0	-105.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1748356.1/973-1074	hdim	KAN1748356.1	1518	20.3	generic_FnIII	126.0	-105.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1755163.1/112-198	hdim	KAN1755163.1	354	23.0	generic_FnIII	44.8	-21.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1755177.1/115-200	hdim	KAN1755177.1	283	24.4	generic_FnIII	42.4	-18.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1755178.1/115-200	hdim	KAN1755178.1	269	24.4	generic_FnIII	42.4	-18.0	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1756533.1/315-423	hdim	KAN1756533.1	826	22.9	generic_FnIII	220.6	-197.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1757225.1/725-813	hdim	KAN1757225.1	851	22.5	generic_FnIII	187.9	-165.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1758717.1/922-1003	hdim	KAN1758717.1	1639	24.7	generic_FnIII	169.6	-144.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim	KAN1758718.1/922-1003	hdim	KAN1758718.1	1630	24.7	generic_FnIII	169.6	-144.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS10910/112-198	hdim_wbps	WMSIL1_LOCUS10910	354	23.0	generic_FnIII	44.8	-21.8	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS11196/922-1003	hdim_wbps	WMSIL1_LOCUS11196	1349	24.7	generic_FnIII	169.6	-144.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS14872.1/124-212	hdim_wbps	WMSIL1_LOCUS14872.1	237	22.5	generic_FnIII	187.9	-165.4	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS1910.2/973-1074	hdim_wbps	WMSIL1_LOCUS1910.2	1518	20.3	generic_FnIII	126.0	-105.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS1910.3/973-1074	hdim_wbps	WMSIL1_LOCUS1910.3	1510	20.3	generic_FnIII	126.0	-105.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS2657/313-421	hdim_wbps	WMSIL1_LOCUS2657	824	22.9	generic_FnIII	220.6	-197.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS959.1/20-106	hdim_wbps	WMSIL1_LOCUS959.1	1085	25.5	generic_FnIII	155.6	-130.1	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hdim_wbps	WMSIL1_LOCUS959.1/228-318	hdim_wbps	WMSIL1_LOCUS959.1	1085	20.4	generic_FnIII	178.6	-158.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hnan	HNAJ_0000006001-mRNA-1/743-830	hnan	HNAJ_0000006001-mRNA-1	864	22.5	generic_FnIII	189.7	-167.2	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hnan	HNAJ_0000014101-mRNA-1/16-100	hnan	HNAJ_0000014101-mRNA-1	1082	21.0	generic_FnIII	166.6	-145.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hnan	HNAJ_0000014101-mRNA-1/224-314	hnan	HNAJ_0000014101-mRNA-1	1082	23.0	generic_FnIII	190.6	-167.6	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hnan	HNAJ_0000358401-mRNA-1/119-208	hnan	HNAJ_0000358401-mRNA-1	219	22.2	generic_FnIII	192.1	-169.9	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hnan	HNAJ_0001069501-mRNA-1/315-423	hnan	HNAJ_0001069501-mRNA-1	784	24.5	generic_FnIII	233.2	-208.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	hnan	HNAJ_0001078901-mRNA-1/317-403	hnan	HNAJ_0001078901-mRNA-1	496	22.6	generic_FnIII	156.3	-133.7	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	genome loci	ssol:L003/1-84	loci_ssol	ssol:L003	91	21.2	oncA_like	51.3	-30.1	oncA_like	oncA_like	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	genome loci	ssol:O059/3-90	loci_ssol	ssol:O059	100	28.4	generic_FnIII	24.1	4.3	OAF	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	genome loci	ssol:O060/11-107	loci_ssol	ssol:O060	117	25.4	generic_FnIII	23.0	2.4	OAF	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	genome loci	ssol:O062/11-96	loci_ssol	ssol:O062	107	20.3	generic_FnIII	29.7	-9.4	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	genome loci	ssol:O063/11-96	loci_ssol	ssol:O063	107	21.5	generic_FnIII	29.0	-7.5	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	genome loci	ssol:O064/13-93	loci_ssol	ssol:O064	109	22.9	generic_FnIII	26.4	-3.5	generic_FnIII	unassigned	32.0	NA	NA	NA	NA
+iv_cestode_outside_Taeniidae_frozen	genome loci	dcan:O020/11-102	loci_dcan	dcan:O020	112	21.3	generic_FnIII	107.8	-86.5	generic_FnIII	generic_FnIII	32.0	NA	NA	NA	NA

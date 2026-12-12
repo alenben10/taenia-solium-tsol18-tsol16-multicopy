@@ -1,0 +1,20 @@
+locus	library	transcript	strand	n_tx_exons	tx_span	orf_aa	orf_id	orf_cds	orf_cds_overlap_bp	same_strand_as_model	orf_introns_equal_curated	curated_introns_in_tx	curated_n_introns	curated_protein_len	orf_equals_curated_protein	orf_best_hmm	orf_best_hmm_bits
+tsol_wbps:L004	egg_rep1	STRG.3085.1	-	2	73170-75157	82	egg_rep1|STRG.3085.1|-	73306-73554	0	True	False	0	1	114	False		0.0
+tsol_wbps:L014	egg_rep1	STRG.4259.1	+	1	26955-35717	82	egg_rep1|STRG.4259.1|+	34942-35190	0	True	False	0	2	219	False	OAF31	18.5
+tsol_wbps:L038	egg_rep1	STRG.5149.1	+	1	3614-7280	127	egg_rep1|STRG.5149.1|+	6553-6936	0	True	False	0	1	177	False		0.0
+tsol_wbps:L039	egg_rep1	STRG.5150.1	+	1	18569-20197	99	egg_rep1|STRG.5150.1|+	18861-19160	300	True	True	0	0	159	False	OAF95	18.0
+tsol_wbps:L050	egg_rep1	STRG.5323.1	+	2	1-3555	126	egg_rep1|STRG.5323.1|+	2048-2393,2952-2986	341	True	False	1	2	130	False	OAF18	204.0
+tsol_wbps:L050	egg_rep1	STRG.5323.4	+	2	2558-3555	86	egg_rep1|STRG.5323.4|+	2833-3010,3085-3167	35	True	False	0	2	130	False		0.0
+tsol_wbps:L084	egg_rep1	STRG.6492.1	-	1	3377-5963	88	egg_rep1|STRG.6492.1|-	4604-4870	0	True	False	0	2	160	False		0.0
+tsol_wbps:L100	egg_rep1	STRG.6825.1	+	1	2264-4083	91	egg_rep1|STRG.6825.1|+	3346-3621	0	True	False	0	2	251	False		0.0
+tsol_wbps:L105	egg_rep1	STRG.7055.1	-	1	1339-3222	201	egg_rep1|STRG.7055.1|-	2345-2950	606	True	True	0	0	201	True	OAF_FN3	57.0
+tsol_wbps:L124	egg_rep1	STRG.7674.1	+	1	1-1847	96	egg_rep1|STRG.7674.1|+	118-408	291	True	True	0	0	135	False	OAF45W	24.1
+tsol_wbps:L004	egg_rep2	STRG.3470.1	-	1	72883-75105	82	egg_rep2|STRG.3470.1|-	73306-73554	0	True	False	0	1	114	False		0.0
+tsol_wbps:L022	egg_rep2	STRG.5122.1	+	1	17296-20875	187	egg_rep2|STRG.5122.1|+	19940-20503	0	True	False	0	1	164	False		0.0
+tsol_wbps:L038	egg_rep2	STRG.5712.1	+	1	2842-4281	98	egg_rep2|STRG.5712.1|+	3783-4079	297	True	False	0	1	177	False	OAF45W	25.3
+tsol_wbps:L039	egg_rep2	STRG.5714.1	+	1	18569-20857	99	egg_rep2|STRG.5714.1|+	18861-19160	300	True	True	0	0	159	False	OAF95	18.0
+tsol_wbps:L047	egg_rep2	STRG.5875.1	+	1	1497-4166	109	egg_rep2|STRG.5875.1|+	2529-2858	0	True	False	0	3	253	False		0.0
+tsol_wbps:L050	egg_rep2	STRG.5908.1	+	4	1824-3209	130	egg_rep2|STRG.5908.1|+	1843-1894,2088-2393,2952-2986	393	True	True	2	2	130	True	OAF18	237.8
+tsol_wbps:L050	egg_rep2	STRG.5908.2	+	4	1824-3209	130	egg_rep2|STRG.5908.2|+	1843-1894,2088-2393,2952-2986	393	True	True	2	2	130	True	OAF18	237.8
+tsol_wbps:L079	egg_rep2	STRG.7004.1	+	1	3118-3724	60	egg_rep2|STRG.7004.1|+	3186-3368	70	True	False	0	2	133	False		0.0
+tsol_wbps:L105	egg_rep2	STRG.7686.1	-	1	1336-2746	76	egg_rep2|STRG.7686.1|-	2345-2575	231	True	True	0	0	201	False		0.0

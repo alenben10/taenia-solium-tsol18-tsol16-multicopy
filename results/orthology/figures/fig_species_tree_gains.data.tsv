@@ -1,0 +1,28 @@
+clade	n_leaves	node	hog_gains	duplications_ge50pct_support	cafe_expansions	cafe_contractions
+egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps	14		0	16		
+hsap,sscr	2	N1	5175	5382		
+egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps	12	N2	708	288		
+sscr	1	sscr	94	4106		
+hsap	1	hsap	69	2050		
+mlig	1	mlig	4003	30103		
+egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps	11	N3	292	315		
+smed	1	smed	584	5919	1439	19
+egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps	10	N4	303	165	256	23
+sman	1	sman	132	1399	401	614
+egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps	9	N5	642	480	405	63
+mcor	1	mcor	215	3826	701	348
+egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps	8	N6	102	83	47	104
+hmic	1	hmic	180	1606	339	632
+egra,emul,htae,tasi,tmul,tsag,tsol_wbps	7	N7	306	268	195	133
+htae,tasi,tmul,tsag,tsol_wbps	5	N9	107	100	68	40
+egra,emul	2	N8	324	188	138	231
+htae	1	htae	84	1486	911	469
+tasi,tmul,tsag,tsol_wbps	4	N10	281	781	123	121
+emul	1	emul	52	881	182	132
+egra	1	egra	33	744	212	359
+tsol_wbps	1	tsol_wbps	26	1310	731	139
+tasi,tmul,tsag	3	N11	266	486	77	471
+tmul	1	tmul	143	3056	150	839
+tasi,tsag	2	N12	1259	837	94	492
+tsag	1	tsag	49	1413	92	188
+tasi	1	tasi	67	1499	197	151

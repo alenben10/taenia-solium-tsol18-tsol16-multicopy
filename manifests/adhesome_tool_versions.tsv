@@ -1,0 +1,10 @@
+tool	version	source
+InterProScan	5.78-109.0 (InterPro 109.0; SMART 9.0, ProSiteProfiles 2026_01, CDD 3.21, Gene3D 4.3.0, SUPERFAMILY 1.75, PANTHER 19.0)	EBI FTP, md5 3bb9a0794e9d69a0418a5298cdb04445
+Pfam	39.0 (workflow/05_domains)	results/domains
+pyhmmer	0.12.3 (HMMER 3.4)	env adhesome
+DeepSig	1.2.5 bioconda pyhca03a8a_1	env adhesome-deepsig
+TMbed	1.0.2 (git tag v1.0.2, e87e5dd), ProtT5-XL-U50 half encoder	env adhesome-tmbed
+PredGPI	BolognaBiocomp/predgpi 35ac13788771aaf06b7174852476baea9321ae36	data/topology/predgpi
+compleasm	0.2.10, metazoa_odb12 2026-05-22	env adhesome
+UniProt	2026_04 (REST)	data/topology/uniprot/*.headers
+InterPro API	entry metadata, InterPro 111.0	data/interpro/api

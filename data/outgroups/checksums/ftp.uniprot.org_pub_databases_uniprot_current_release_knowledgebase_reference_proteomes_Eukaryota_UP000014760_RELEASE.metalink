@@ -1,0 +1,80 @@
+<metalink xmlns="http://www.metalinker.org/" version="3.0">
+  <publisher>
+    <name>UniProt Consortium</name>
+    <url>http://www.uniprot.org/</url>
+  </publisher>
+  <license>
+    <name>Creative Commons Attribution 4.0 International (CC BY 4.0)</name>
+    <url>http://creativecommons.org/licenses/by/4.0/</url>
+  </license>
+  <description>UniProt</description>
+  <version>2026_04</version>
+  <files>
+    <file name="UP000014760_283909.idmapping.gz">
+      <size>3099198</size>
+      <verification>
+        <hash type="md5">01099d46562a0fcbaeb06cbdc12f3c34</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.idmapping.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.idmapping.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.idmapping.gz</url>
+      </resources>
+    </file>
+  <file name="UP000014760_283909.gene2acc.gz">
+      <size>271163</size>
+      <verification>
+        <hash type="md5">02ae6f36492ad32b15fab59fef364a62</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.gene2acc.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.gene2acc.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.gene2acc.gz</url>
+      </resources>
+    </file>
+  <file name="UP000014760_283909_DNA.fasta.gz">
+      <size>10977414</size>
+      <verification>
+        <hash type="md5">8ae8572a552e0df1a8ad1ee3d466c8b2</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909_DNA.fasta.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909_DNA.fasta.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909_DNA.fasta.gz</url>
+      </resources>
+    </file>
+  <file name="UP000014760_283909.dat.gz">
+      <size>22031733</size>
+      <verification>
+        <hash type="md5">a67e8b581e280470bdde06a6e51bc828</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.dat.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.dat.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.dat.gz</url>
+      </resources>
+    </file>
+  <file name="UP000014760_283909.fasta.gz">
+      <size>7606329</size>
+      <verification>
+        <hash type="md5">17cdeb8cd48ebf6c1d15aa6028d7c8a3</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.fasta.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.fasta.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.fasta.gz</url>
+      </resources>
+    </file>
+  <file name="UP000014760_283909.xml.gz">
+      <size>26726668</size>
+      <verification>
+        <hash type="md5">384de59d00aac28eeb19c3ba90cb435b</hash>
+      </verification>
+      <resources>
+        <url type="ftp" location="ch" preference="100">ftp://ftp.expasy.org/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.xml.gz</url>
+        <url type="ftp" location="uk" preference="100">ftp://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.xml.gz</url>
+        <url type="ftp" location="us" preference="100">ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Eukaryota/UP000014760/UP000014760_283909.xml.gz</url>
+      </resources>
+    </file>
+  </files>
+</metalink>

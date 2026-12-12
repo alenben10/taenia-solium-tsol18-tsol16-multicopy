@@ -1,0 +1,32 @@
+section	metric	value
+bits_vs_raw	lambda_bits_per_raw	0.394764
+bits_vs_raw	log2K	-4.4671
+bits_vs_raw	max_abs_resid_bits(integer-rounded output)	0.454
+naive_long_orfs[main]	n_hsps(orf>=1000 codons)	63759.0
+naive_long_orfs[main]	median log2(E)+bits-log2(m)	27.334
+naive_long_orfs[main]	log2(N db residues)	28.003
+ALP_fit[main]	a (length corr. slope, residues/raw)	1.6041
+ALP_fit[main]	b (residues)	-21.8949
+ALP_fit[main]	alpha (var slope)	30.8902
+ALP_fit[main]	beta (var)	-693.0646
+ALP_fit[main]	n_hsps_fitted	1000000.0
+residual_log2E[main] E in [1e-300,1e-30)	n	100664.0
+residual_log2E[main] E in [1e-300,1e-30)	mean	-0.031
+residual_log2E[main] E in [1e-300,1e-30)	sd	0.335
+residual_log2E[main] E in [1e-300,1e-30)	q01	-0.532
+residual_log2E[main] E in [1e-300,1e-30)	q99	0.472
+residual_log2E[main] E in [1e-30,1e-14)	n	311023.0
+residual_log2E[main] E in [1e-30,1e-14)	mean	-0.004
+residual_log2E[main] E in [1e-30,1e-14)	sd	0.34
+residual_log2E[main] E in [1e-30,1e-14)	q01	-0.45
+residual_log2E[main] E in [1e-30,1e-14)	q99	0.485
+residual_log2E[main] E in [1e-14,1e-06)	n	839860.0
+residual_log2E[main] E in [1e-14,1e-06)	mean	0.03
+residual_log2E[main] E in [1e-14,1e-06)	sd	0.349
+residual_log2E[main] E in [1e-14,1e-06)	q01	-0.429
+residual_log2E[main] E in [1e-14,1e-06)	q99	0.497
+residual_log2E[main] E in [1e-06,0.001)	n	939266.0
+residual_log2E[main] E in [1e-06,0.001)	mean	-0.016
+residual_log2E[main] E in [1e-06,0.001)	sd	0.345
+residual_log2E[main] E in [1e-06,0.001)	q01	-0.425
+residual_log2E[main] E in [1e-06,0.001)	q99	0.504

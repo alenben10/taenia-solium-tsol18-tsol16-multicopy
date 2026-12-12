@@ -1,0 +1,93 @@
+block	pattern	note
+B1_library	data/library/uniprot_release.json	UniProt release record (2026_04)
+B1_library	data/library/plan.json	query plan
+B1_library	data/library/queries/*.acc.txt.gz	accession list of every UniProt query (2026_04)
+B1_library	data/library/library_main.fasta.gz	production library FASTA
+B1_library	data/library/library_metadata.tsv.gz	accession, sequence sha1, labels, family
+B1_library	data/library/library_nr100_groups.tsv.gz	identical-sequence groups
+B1_library	data/library/clusters/library_c50.fasta.gz	production target (c50 representatives)
+B1_library	data/library/clusters/library_c*_members.tsv.gz	cluster membership c90/c70/c50
+B1_library	data/library/self_set.fasta	self set (318 T. solium proteins)
+B1_library	data/library/self_set_metadata.tsv	self set metadata
+B1_library	manifests/library_*	build logs, counts, validation
+B1_library	data/search_validation/support_clusters/**	support clusters (library-level artefact, MIGRATION.md)
+B1x_library_optional	data/library/records/**	raw UniProt REST records per query (2026_04); metadata is derived from them
+B1x_library_optional	data/library/clusters/library_c70.fasta.gz	regenerable from main FASTA + members
+B1x_library_optional	data/library/clusters/library_c90.fasta.gz	regenerable from main FASTA + members
+B1x_library_optional	data/library/library_nr100.fasta.gz	regenerable from main FASTA + nr100 groups
+B2_search_tsol_wbps	data/search/tsol_wbps_c50/*.tsv.gz	hits, alnseq, per-ORF saturation
+B2_search_tsol_wbps	data/search/tsol_wbps_c50/*.tsv	saturation table
+B2_search_tsol_wbps	data/search/tsol_wbps_c50/*.sha256	checksums written by the run
+B2_search_tsol_wbps	data/search/tsol_wbps_c50/run.*	run.params, run.paths
+B2_search_tsol_wbps	data/search/tsol_wbps_c50/MANIFEST.tsv	run manifest
+B2_search_tsol_wbps	data/search/tsol_wbps_c50/logs/**	search.log (parameter lines), versions.txt, timing
+B2_search_tsol_wbps	data/search/tsol_wbps_self/*.tsv.gz	self-set search
+B2_search_tsol_wbps	data/search/tsol_wbps_self/*.tsv	
+B2_search_tsol_wbps	data/search/tsol_wbps_self/*.sha256	
+B2_search_tsol_wbps	data/search/tsol_wbps_self/run.*	
+B2_search_tsol_wbps	data/search/tsol_wbps_self/MANIFEST.tsv	
+B2_search_tsol_wbps	data/search/tsol_wbps_self/logs/**	
+B2_search_tsol_wbps	data/search/tsol_wbps.mito_contigs.*	mitochondrial contigs
+B2_search_tsol_wbps	data/search/driver.log	driver log
+B2_search_tsol_wbps	data/search/driver_state/tsol_wbps/timing.tsv	step timings
+B2_search_tsol_wbps	data/search/targetdb/*.manifest.tsv	target DB manifests (sha256 of inputs and mmseqs)
+B2x_search_resultdb_tsol_wbps	data/search/tsol_wbps_c50/result/**	mmseqs resultDB: re-extract any column without a GPU (reextract.sh)
+B2x_search_resultdb_tsol_wbps	data/search/tsol_wbps_self/result/**	
+B2x_search_resultdb_tsol_wbps	data/search/tsol_wbps_c50/db/**	query (ORF) DB needed by convertalis
+B3_loci	data/loci/tsol_wbps/**	production loci (WBPS), chains, QC, params, annotation
+B3_loci	results/loci/**	validation of the WBPS loci
+B3_loci	results/loci_validation/**	bit-score thresholds, sweeps, benches, negative control, saturation checks
+B3_loci	data/search_validation/rerun_tsol_wbps/loci_bits/**	re-derived bit-score loci (04_loci_next)
+B3_loci	data/search_validation/rerun_tsol_wbps/loci_evalue/**	legacy-equivalent E-value re-run
+B4_gene_tables	results/adhesome/**	module 08 (incl. git-ignored Pfam clan-subset tables)
+B4_gene_tables	results/domains/**	Pfam per-domain tables (git-ignored, 181 MB) + run JSON
+B4_gene_tables	results/integrated/*	module 11 (work/ excluded: regenerable)
+B4_gene_tables	results/host_interface/**	module 14
+B4_gene_tables	results/read_based/**	module 12
+B4_gene_tables	results/assembly_qc/**	compleasm summary
+B4_gene_tables	data/interpro/*.ips.tsv.gz	InterProScan output per gene set (module 08/11 input; git-ignored)
+B4_gene_tables	data/interpro/adhesome_work/**	module 11 input (git-ignored)
+B4_gene_tables	data/interpro/out/**	InterProScan raw outputs
+B4_gene_tables	data/topology/deepsig/**	DeepSig predictions
+B4_gene_tables	data/topology/tmbed/**	TMbed predictions
+B4_gene_tables	data/topology/predgpi_out/**	PredGPI predictions (outputs only; the GPL clone is NOT deposited)
+B5_orthology	results/orthology/**	module 09 tables and figures
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/Orthogroups/**	OrthoFinder orthogroups
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/Phylogenetic_Hierarchical_Orthogroups/**	HOGs
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/Species_Tree/**	species tree
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/Resolved_Gene_Trees/**	gene trees
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/Gene_Duplication_Events/**	
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/Comparative_Genomics_Statistics/**	
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/Orthologs/**	
+B5_orthology	data/orthology/orthofinder/run/Results_ultrasens/*.txt	Log.txt, Citation.txt
+B5_orthology	data/orthology/cafe/**	CAFE5 input/output
+B5_orthology	data/orthology/host_diamond/**	DIAMOND host tables
+B5_orthology	data/orthology/membership_inputs/**	frozen OAF membership inputs (round 1)
+B5_orthology	data/orthology/id_map.tsv	gene id map
+B6_oaf	results/antigen_family/**	module 10 tables, curated GFF3/FASTA, figures
+B6_oaf	data/antigen_family/profiles/**	HMMs, seed alignments
+B6_oaf	data/antigen_family/phylogeny/**	trees (round 0)
+B6_oaf	data/antigen_family/phylogeny_r1/**	alignments and trees (round 1)
+B6_oaf	data/antigen_family/curation/**	curated models
+B6_oaf	data/antigen_family/loci/**	genome loci
+B6_oaf	data/antigen_family/synteny/**	
+B6_oaf	data/antigen_family/refseqs/**	reference sequences
+B6_oaf	data/antigen_family/published_map/**	
+B6_oaf	data/antigen_family/variation/**	
+B6_oaf	data/antigen_family/rnaseq/*.gtf	StringTie models (egg runs)
+B6_oaf	data/antigen_family/rnaseq/*.txt	HISAT2 summaries
+B6_oaf	data/antigen_family/rnaseq/*.tsv	junction/support tables
+B6_oaf	data/antigen_family/round0_snapshot/**	round-0 state (read-only snapshot)
+B7_expression	results/expression/**	module 06 (de_results.tsv, salmon matrices: git-ignored)
+B7_expression	results/xspecies_expression/**	module 13
+B7_expression	data/rnaseq/salmon/**	salmon quant.sf + run metadata per run
+B7_expression	data/xspecies_expression/salmon/**	salmon per run (4 cestodes)
+B7_expression	data/rnaseq/meta/*	ENA/SRA run reports (raw reads stay in SRA/ENA)
+B7_expression	data/xspecies_expression/meta/*	
+B7_expression	data/reads/meta/*	genomic read run reports
+B7_expression	manifests/rnaseq_*	run tables incl. md5
+B7_expression	manifests/xspecies_*	
+B7_expression	manifests/reads_*	
+B8_code_envs	envs/**	environment specs and locks
+B8_code_envs	manifests/search_code_manifest.tsv	sha256 of the code executed by the production driver
+B8_code_envs	manifests/data_manifest.tsv	input data checksums

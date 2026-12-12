@@ -1,0 +1,29 @@
+threshold	evalue	search	database	db_residues	orf_codons	search_space	bits_equiv	raw_equiv	bits_equiv_naive_mN	mmseqs_bits_of_same_raw
+anchor	1e-10	MMseqs2 per-ORF	main	268904741	50.0	ORF (50 codons) x 268904741 residues	58.3	136.3	66.9	58.3
+anchor	1e-10	MMseqs2 per-ORF	main	268904741	100.0	ORF (100 codons) x 268904741 residues	61.1	143.5	67.9	61.1
+anchor	1e-10	MMseqs2 per-ORF	main	268904741	150.0	ORF (150 codons) x 268904741 residues	63.4	149.2	68.5	63.4
+anchor	1e-10	MMseqs2 per-ORF	main	268904741	200.0	ORF (200 codons) x 268904741 residues	65.1	153.7	68.9	65.1
+anchor	1e-10	MMseqs2 per-ORF	main	268904741	500.0	ORF (500 codons) x 268904741 residues	69.2	164.1	70.2	69.2
+anchor	1e-10	MMseqs2 per-ORF	main	268904741	1000.0	ORF (1000 codons) x 268904741 residues	70.8	168.0	71.2	70.8
+anchor	1e-10	MMseqs2 per-ORF	self	237604	50.0	ORF (50 codons) x 237604 residues	49.6	114.3	56.7	49.6
+anchor	1e-10	MMseqs2 per-ORF	self	237604	100.0	ORF (100 codons) x 237604 residues	52.4	121.3	57.7	52.4
+anchor	1e-10	MMseqs2 per-ORF	self	237604	150.0	ORF (150 codons) x 237604 residues	54.5	126.6	58.3	54.5
+anchor	1e-10	MMseqs2 per-ORF	self	237604	200.0	ORF (200 codons) x 237604 residues	56.0	130.5	58.7	56.0
+anchor	1e-10	MMseqs2 per-ORF	self	237604	500.0	ORF (500 codons) x 237604 residues	59.3	138.9	60.0	59.3
+anchor	1e-10	MMseqs2 per-ORF	self	237604	1000.0	ORF (1000 codons) x 237604 residues	60.7	142.5	61.0	60.7
+anchor	1e-10	BLASTX per-contig (2024)	library_2024	786090522		contig 68000 nt/3 x 786090522 residues (len.adj. 162)	76.9	187.6	77.2	78.5
+anchor	1e-10	BLASTX-style per-contig, c50 library	main	268904741		contig 68000 nt/3 x 268904741 residues (len.adj. 154)	75.3	183.4	75.7	76.9
+member/reporting	0.001	MMseqs2 per-ORF	main	268904741	50.0	ORF (50 codons) x 268904741 residues	38.4	86.0	43.6	38.4
+member/reporting	0.001	MMseqs2 per-ORF	main	268904741	100.0	ORF (100 codons) x 268904741 residues	41.0	92.6	44.6	41.0
+member/reporting	0.001	MMseqs2 per-ORF	main	268904741	150.0	ORF (150 codons) x 268904741 residues	42.8	97.1	45.2	42.8
+member/reporting	0.001	MMseqs2 per-ORF	main	268904741	200.0	ORF (200 codons) x 268904741 residues	44.0	100.0	45.6	44.0
+member/reporting	0.001	MMseqs2 per-ORF	main	268904741	500.0	ORF (500 codons) x 268904741 residues	46.4	106.3	46.9	46.4
+member/reporting	0.001	MMseqs2 per-ORF	main	268904741	1000.0	ORF (1000 codons) x 268904741 residues	47.7	109.5	47.9	47.7
+member/reporting	0.001	MMseqs2 per-ORF	self	237604	50.0	ORF (50 codons) x 237604 residues	29.8	64.1	33.5	29.8
+member/reporting	0.001	MMseqs2 per-ORF	self	237604	100.0	ORF (100 codons) x 237604 residues	32.2	70.2	34.5	32.2
+member/reporting	0.001	MMseqs2 per-ORF	self	237604	150.0	ORF (150 codons) x 237604 residues	33.6	73.8	35.1	33.6
+member/reporting	0.001	MMseqs2 per-ORF	self	237604	200.0	ORF (200 codons) x 237604 residues	34.5	76.0	35.5	34.5
+member/reporting	0.001	MMseqs2 per-ORF	self	237604	500.0	ORF (500 codons) x 237604 residues	36.4	81.0	36.8	36.4
+member/reporting	0.001	MMseqs2 per-ORF	self	237604	1000.0	ORF (1000 codons) x 237604 residues	37.6	84.0	37.8	37.6
+member/reporting	0.001	BLASTX per-contig (2024)	library_2024	786090522		contig 68000 nt/3 x 786090522 residues (len.adj. 162)	53.6	127.2	54.0	54.7
+member/reporting	0.001	BLASTX-style per-contig, c50 library	main	268904741		contig 68000 nt/3 x 268904741 residues (len.adj. 154)	52.0	123.0	52.4	53.0

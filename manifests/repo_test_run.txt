@@ -1,0 +1,62 @@
+# Test-configuration evidence (R3-37), written by repo engineering part A, 2026-12-12T01:54:51-05:00
+# pytest pytest 9.2.0, python Python 3.11.18; env: CUDA_VISIBLE_DEVICES="", PATH shim with fake nvidia-smi (exit 1) first, taskset -c 23, nice 10
+
+## Before the change: pyproject.toml testpaths=['tests'] collected 176 tests (129 legacy in tests/, 47 tests/v2), including
+## tests/test_mmseqs_gpu.py::test_mmseqs_gpu_end_to_end_pipeline, gated only on an mmseqs binary being found (old lines 729-737).
+
+## pytest --collect-only -q (default) - per directory
+     47 tests/v2
+      8 workflow/08_adhesome/outgroups/tests
+     40 workflow/08_adhesome/tests
+     23 workflow/09_orthology/tests
+     19 workflow/10_antigen_family/tests
+      8 workflow/11_integration/tests
+     34 workflow/14_host_interface/tests
+179 tests collected in 0.60s
+
+## ADHESOME_RUN_LEGACY=1 pytest --collect-only -q
+    129 tests
+     47 tests/v2
+      8 workflow/08_adhesome/outgroups/tests
+     40 workflow/08_adhesome/tests
+     23 workflow/09_orthology/tests
+     19 workflow/10_antigen_family/tests
+      8 workflow/11_integration/tests
+     34 workflow/14_host_interface/tests
+308 tests collected in 0.73s
+
+## bare 'pytest -q -rs' at the root (full output tail)
+SKIPPED [1] tests/v2/test_search.py:156: GPU test: set ADHESOME_RUN_GPU=1
+178 passed, 1 skipped in 124.63s (0:02:04)
+
+real	2m5.020s
+user	2m2.441s
+sys	0m2.426s
+
+## legacy files by explicit path
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_mmseqs_gpu.py:735: legacy GPU end-to-end test: needs BOTH ADHESOME_RUN_GPU=1 and ADHESOME_RUN_LEGACY_GPU=1 (it launches a real MMseqs2-GPU search; never run it next to a production search)
+128 passed, 1 skipped in 0.43s
+
+## GPU gate: the legacy GPU test run by node id with ADHESOME_RUN_GPU=1 only
+SKIPPED [1] tests/test_mmseqs_gpu.py:735: legacy GPU end-to-end test: needs BOTH ADHESOME_RUN_GPU=1 and ADHESOME_RUN_LEGACY_GPU=1 (it launches a real MMseqs2-GPU search; never run it next to a production search)
+1 skipped in 0.23s
+
+## GPU compute apps before the full run
+2026-12-12T01:52:14-05:00
+pid, process_name
+1813, /opt/ont/dorado/bin/dorado_basecall_server
+45263, gmx
+489678, gmx
+1113081, /home/berg/bin/mmseqs
+    PID     ELAPSED CMD
+1132378    10:01:09 bash workflow/07_run/run_all_genomes.sh
+
+## GPU compute apps after the full run (mmseqs 1113081 = the driver's own GPU prefilter of a tsol_wbps_self pass-1 chunk; the driver runs one prefilter per chunk (~2 min each) and was in its CPU align step of chunk_0014 at 01:54:15 per data/search/tsol_wbps_self.stderr.log; no mmseqs or other GPU process was started by the tests; driver PID 1132378 alive)
+2026-12-12T01:54:19-05:00
+pid, process_name
+1813, /opt/ont/dorado/bin/dorado_basecall_server
+45263, gmx
+489678, gmx
+    PID     ELAPSED CMD
+1132378    10:03:15 bash workflow/07_run/run_all_genomes.sh

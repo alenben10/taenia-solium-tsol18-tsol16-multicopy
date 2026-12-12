@@ -1,0 +1,52 @@
+library_a	library_b	metric	value	note
+egg_rep1		top1pct_windows_spliced_fraction	0.00564	364 windows; all-window spliced fraction 0.00393
+egg_rep1	egg_rep2	spearman_window_counts_nonzero_either	-0.3248	10035 windows
+egg_rep1	egg_rep2	jaccard_top1pct_windows	0.1269	expected if independent ~0.0050
+egg_rep1	egg_rep2	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.7258	
+egg_rep1	cyst_noncultured_rep1	spearman_window_counts_nonzero_either	-0.6066	12836 windows
+egg_rep1	cyst_noncultured_rep1	jaccard_top1pct_windows	0.0055	expected if independent ~0.0050
+egg_rep1	cyst_noncultured_rep1	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.2222	
+egg_rep1	scolex_rep3	spearman_window_counts_nonzero_either	-0.5937	13667 windows
+egg_rep1	scolex_rep3	jaccard_top1pct_windows	0.0124	expected if independent ~0.0051
+egg_rep1	scolex_rep3	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.2701	
+egg_rep1	vesicular_bladderwall_rep1	spearman_window_counts_nonzero_either	-0.5607	15089 windows
+egg_rep1	vesicular_bladderwall_rep1	jaccard_top1pct_windows	0.0125	expected if independent ~0.0050
+egg_rep1	vesicular_bladderwall_rep1	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.2966	
+egg_rep1	gdna_control	spearman_window_counts_nonzero_either	0.1054	30111 windows
+egg_rep1	gdna_control	jaccard_top1pct_windows	0.0812	expected if independent ~0.0051
+egg_rep1	gdna_control	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.9175	
+egg_rep2		top1pct_windows_spliced_fraction	0.00425	364 windows; all-window spliced fraction 0.00402
+egg_rep2	cyst_noncultured_rep1	spearman_window_counts_nonzero_either	-0.6011	12652 windows
+egg_rep2	cyst_noncultured_rep1	jaccard_top1pct_windows	0.0041	expected if independent ~0.0050
+egg_rep2	cyst_noncultured_rep1	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.2342	
+egg_rep2	scolex_rep3	spearman_window_counts_nonzero_either	-0.5977	13464 windows
+egg_rep2	scolex_rep3	jaccard_top1pct_windows	0.0082	expected if independent ~0.0051
+egg_rep2	scolex_rep3	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.2526	
+egg_rep2	vesicular_bladderwall_rep1	spearman_window_counts_nonzero_either	-0.5487	14896 windows
+egg_rep2	vesicular_bladderwall_rep1	jaccard_top1pct_windows	0.0139	expected if independent ~0.0050
+egg_rep2	vesicular_bladderwall_rep1	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.312	
+egg_rep2	gdna_control	spearman_window_counts_nonzero_either	0.109	30043 windows
+egg_rep2	gdna_control	jaccard_top1pct_windows	0.0877	expected if independent ~0.0051
+egg_rep2	gdna_control	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.9614	
+cyst_noncultured_rep1		top1pct_windows_spliced_fraction	0.20729	365 windows; all-window spliced fraction 0.19613
+cyst_noncultured_rep1	scolex_rep3	spearman_window_counts_nonzero_either	0.3234	11114 windows
+cyst_noncultured_rep1	scolex_rep3	jaccard_top1pct_windows	0.2907	expected if independent ~0.0051
+cyst_noncultured_rep1	scolex_rep3	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.9744	
+cyst_noncultured_rep1	vesicular_bladderwall_rep1	spearman_window_counts_nonzero_either	0.253	12653 windows
+cyst_noncultured_rep1	vesicular_bladderwall_rep1	jaccard_top1pct_windows	0.2504	expected if independent ~0.0050
+cyst_noncultured_rep1	vesicular_bladderwall_rep1	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.9852	
+cyst_noncultured_rep1	gdna_control	spearman_window_counts_nonzero_either	-0.1939	30844 windows
+cyst_noncultured_rep1	gdna_control	jaccard_top1pct_windows	0.0027	expected if independent ~0.0051
+cyst_noncultured_rep1	gdna_control	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.8612	
+scolex_rep3		top1pct_windows_spliced_fraction	0.06464	372 windows; all-window spliced fraction 0.07859
+scolex_rep3	vesicular_bladderwall_rep1	spearman_window_counts_nonzero_either	0.4304	12589 windows
+scolex_rep3	vesicular_bladderwall_rep1	jaccard_top1pct_windows	0.5082	expected if independent ~0.0051
+scolex_rep3	vesicular_bladderwall_rep1	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	1.0	
+scolex_rep3	gdna_control	spearman_window_counts_nonzero_either	-0.2299	31104 windows
+scolex_rep3	gdna_control	jaccard_top1pct_windows	0.0109	expected if independent ~0.0051
+scolex_rep3	gdna_control	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.9747	
+vesicular_bladderwall_rep1		top1pct_windows_spliced_fraction	0.06704	364 windows; all-window spliced fraction 0.07704
+vesicular_bladderwall_rep1	gdna_control	spearman_window_counts_nonzero_either	-0.2363	31440 windows
+vesicular_bladderwall_rep1	gdna_control	jaccard_top1pct_windows	0.0097	expected if independent ~0.0051
+vesicular_bladderwall_rep1	gdna_control	share_of_a_top1pct_fragments_in_windows_nonzero_in_b	0.9668	
+gdna_control		top1pct_windows_spliced_fraction	0.02501	368 windows; all-window spliced fraction 0.01081

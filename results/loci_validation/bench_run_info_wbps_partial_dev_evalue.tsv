@@ -1,0 +1,18 @@
+key	value
+dataset	wbps_partial_dev
+tag	evalue
+loci_source	data/search_validation/rerun_wbps_partial/loci_evalue/validation/wbps_partial_loci_final.tsv
+n_loci_in_scope	3379
+n_loci_total	3379
+covered_contigs	data/search_validation/bench/partial_dev/covered_contigs.txt
+n_covered_contigs	1303
+n_protein_coding_genes	9937
+n_truth_pfam_ga	210
+pfam_defined_families	adhesion_gpcr,aggrecan_link,cadherin,claudin,collagen,cub,egf,fibronectin_matrix,fn3,galectin,icam,igsf,integrin,laminin,ldla,lectin_ctype,prok_adhesin,prok_invasin_intimin,protocadherin,tsp1,vinculin_talin,vwa
+adhesome_permissive_in_scope	(288, 356)
+adhesome_strict_in_scope	(136, 163)
+anchor_mode	evalue
+hit_tables	data/search_validation/wbps_partial/wbps_partial.hits.tsv.gz
+locus_domains	locus_domains.py on 3379 loci (all; 151 clean novel), one thread, 311s; 200-locus pilot 40s
+lenient_map	{'fn3': {'cam_named', 'laminin', 'taeniid_onco_antigen', 'protocadherin', 'fibronectin_matrix', 'icam', 'igsf', 'fn3', 'adhesion_gpcr', 'cadherin'}, 'cadherin': {'protocadherin', 'cadherin'}, 'protocadherin': {'protocadherin', 'cadherin'}, 'lectin_ctype': {'lectin_ctype', 'selectin'}, 'igsf': {'cam_named', 'icam', 'igsf', 'fn3'}, 'laminin': {'laminin', 'egf'}, 'egf': {'egf', 'laminin'}}
+seconds	361

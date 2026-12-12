@@ -1,0 +1,60 @@
+{
+ "uniprot_release": "2026_04 (x-uniprot-release header in data/topology/uniprot/*.headers)",
+ "interpro_in_uniprot": "111.0",
+ "interproscan": "5.78-109.0 (InterPro 109.0)",
+ "appl_random_sample": "SMART,ProSiteProfiles,CDD,Gene3D,PANTHER (SUPERFAMILY dropped: never maps to a config entry)",
+ "sample_manifest": {
+  "seed": 20261211,
+  "n_per_species": 500,
+  "candidates_tsv": "data/interpro/candidates/candidates.tsv",
+  "candidates_md5": "9340b599dab407d07beb295dbe7e109d",
+  "species": {
+   "smed": {
+    "proteome": "data/proteomes/smed.longest_isoform.faa",
+    "proteome_md5": "583d5429623b4d8a011c020359353716",
+    "n_proteins": 17294,
+    "n_candidates": 537,
+    "n_noncandidates": 16757,
+    "n_sampled": 500,
+    "rng": "numpy.random.default_rng(20261211)",
+    "sample_faa_md5": "455cb8722e2f9d219f9e4005bd6be2a6"
+   },
+   "tsag": {
+    "proteome": "data/proteomes/tsag.longest_isoform.faa",
+    "proteome_md5": "bbed24494fee20c85f34268a60a287ee",
+    "n_proteins": 13160,
+    "n_candidates": 407,
+    "n_noncandidates": 12753,
+    "n_sampled": 500,
+    "rng": "numpy.random.default_rng(20261212)",
+    "sample_faa_md5": "881401c340efd209bb61fffe70953380"
+   }
+  }
+ },
+ "missed_summary": {
+  "smed": {
+   "n_done": 500,
+   "n_nc": 16757,
+   "byfam": {
+    "cadherin": 1
+   },
+   "any": 1
+  },
+  "tsag": {
+   "n_done": 500,
+   "n_nc": 12753,
+   "byfam": {
+    "vwa": 1,
+    "egf": 1
+   },
+   "any": 2
+  }
+ },
+ "inputs": {
+  "data/interpro/candidates/candidates.tsv": "9340b599dab407d07beb295dbe7e109d",
+  "data/topology/uniprot/hsap.UP000005640.tsv": "f2fad1600d26653c4d6a919d1ca7fca9",
+  "data/topology/uniprot/sscr.UP000008227.tsv": "e38a9f1b1407b7de6bb0e15ca1e70fc4",
+  "data/topology/uniprot/UP001732900.tsv": "199679f0f90e6f8dbcf8a20fae684035",
+  "results/adhesome/family_counts_by_species_v2.tsv": "8367da7ef395b2d6156d760692244c95"
+ }
+}

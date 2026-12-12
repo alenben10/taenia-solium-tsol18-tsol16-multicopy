@@ -1,0 +1,16 @@
+locus_set	region	n_truth_genes_found	n_split_genes	split_rate	n_loci_on_truth_genes	n_merge_loci_truth	merge_rate_truth	n_loci_on_any_gene	n_merge_loci_any	merge_rate_any	split_fault_counts	merge_fault_counts
+all	all	210	12	0.0571	190	71	0.3737	3022	291	0.0963		
+all	pilot	19	0	0.0	16	8	0.5	174	23	0.1322		
+all	rest	191	12	0.0628	174	63	0.3621	2848	268	0.0941		
+clean	all	201	11	0.0547	181	69	0.3812	2981	287	0.0963	caller_probable:7;ambiguous:3;caller_known_limitation_or_annotation:1	annotation_probable(gene_model_split):59;caller_probable(cluster_merge):6;ambiguous:3;ambiguous(gene_proteins_longer_than_target):1
+clean	pilot	18	0	0.0	15	8	0.5333	172	23	0.1337		annotation_probable(gene_model_split):7;ambiguous(gene_proteins_longer_than_target):1
+clean	rest	183	11	0.0601	166	61	0.3675	2809	264	0.094	caller_probable:7;ambiguous:3;caller_known_limitation_or_annotation:1	annotation_probable(gene_model_split):52;caller_probable(cluster_merge):6;ambiguous:3
+hc_v0	all	192	4	0.0208	166	66	0.3976	871	171	0.1963		
+hc_v0	pilot	18	0	0.0	15	8	0.5333	51	18	0.3529		
+hc_v0	rest	174	4	0.023	151	58	0.3841	820	153	0.1866		
+hc_v1	all	192	4	0.0208	166	66	0.3976	871	171	0.1963		
+hc_v1	pilot	18	0	0.0	15	8	0.5333	51	18	0.3529		
+hc_v1	rest	174	4	0.023	151	58	0.3841	820	153	0.1866		
+hc_v2	all	192	4	0.0208	166	66	0.3976	871	171	0.1963		
+hc_v2	pilot	18	0	0.0	15	8	0.5333	51	18	0.3529		
+hc_v2	rest	174	4	0.023	151	58	0.3841	820	153	0.1866		

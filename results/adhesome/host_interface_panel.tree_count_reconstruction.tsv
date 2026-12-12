@@ -1,0 +1,1069 @@
+family_id	definition	node	node_type	parent	tips_below	observed_count	dollo_state	dollo_event	wagner_count	wagner_mpr_min	wagner_mpr_max	wagner_branch_change
+tetraspanin	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	35	35	50	
+tetraspanin	signature	Mammalia	internal	root	hsap,sscr		1		35	35	35	0.0
+tetraspanin	signature	hsap	tip	Mammalia	hsap	33.0	1		33	33	33	-2.0
+tetraspanin	signature	sscr	tip	Mammalia	sscr	35.0	1		35	35	35	0.0
+tetraspanin	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		50	50	50	15.0
+tetraspanin	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		50	50	50	0.0
+tetraspanin	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		50	50	50	0.0
+tetraspanin	signature	mgig	tip	Mollusca	mgig	68.0	1		68	68	68	18.0
+tetraspanin	signature	lgig	tip	Mollusca	lgig	39.0	1		39	39	39	-11.0
+tetraspanin	signature	ctel	tip	Mollusca_Annelida	ctel	50.0	1		50	50	50	0.0
+tetraspanin	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		50	50	59	0.0
+tetraspanin	signature	mlig	tip	Platyhelminthes	mlig	76.0	1		76	76	76	26.0
+tetraspanin	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		50	50	59	0.0
+tetraspanin	signature	smed	tip	smed_Neodermata	smed	59.0	1		59	59	59	9.0
+tetraspanin	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		44	38	44	-6.0
+tetraspanin	signature	gsal	tip	Neodermata	gsal	19.0	1		19	19	19	-25.0
+tetraspanin	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		44	38	44	0.0
+tetraspanin	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		44	44	44	0.0
+tetraspanin	signature	sman	tip	Trematoda	sman	52.0	1		52	52	52	8.0
+tetraspanin	signature	fhep	tip	Trematoda	fhep	44.0	1		44	44	44	0.0
+tetraspanin	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		44	38	44	0.0
+tetraspanin	signature	mcor	tip	Cestoda	mcor	38.0	1		38	38	38	-6.0
+tetraspanin	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		44	38	44	0.0
+tetraspanin	signature	hmic	tip	n0	hmic	47.0	1		47	47	47	3.0
+tetraspanin	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		41	35	41	-3.0
+tetraspanin	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		38	31	38	-3.0
+tetraspanin	signature	htae	tip	Hydatigera_Taenia	htae	24.0	1		24	24	24	-14.0
+tetraspanin	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		38	31	38	0.0
+tetraspanin	signature	tsol_wbps	tip	Taenia	tsol_wbps	38.0	1		38	38	38	0.0
+tetraspanin	signature	n1	internal	Taenia	tasi,tmul,tsag		1		31	31	31	-7.0
+tetraspanin	signature	tmul	tip	n1	tmul	29.0	1		29	29	29	-2.0
+tetraspanin	signature	n2	internal	n1	tasi,tsag		1		31	31	31	0.0
+tetraspanin	signature	tsag	tip	n2	tsag	31.0	1		31	31	31	0.0
+tetraspanin	signature	tasi	tip	n2	tasi	31.0	1		31	31	31	0.0
+tetraspanin	signature	Echinococcus	internal	Taeniidae	egra,emul		1		41	35	41	0.0
+tetraspanin	signature	emul	tip	Echinococcus	emul	41.0	1		41	41	41	0.0
+tetraspanin	signature	egra	tip	Echinococcus	egra	35.0	1		35	35	35	-6.0
+tetraspanin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	31	31	58	
+tetraspanin	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		31	31	31	0.0
+tetraspanin	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	28.0	1		28	28	28	-3.0
+tetraspanin	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	31.0	1		31	31	31	0.0
+tetraspanin	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		49	49	58	18.0
+tetraspanin	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	69.0	1		69	69	69	20.0
+tetraspanin	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		49	49	58	0.0
+tetraspanin	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	58.0	1		58	58	58	9.0
+tetraspanin	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		49	49	49	0.0
+tetraspanin	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	49.0	1		49	49	49	0.0
+tetraspanin	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		45	37	45	-4.0
+tetraspanin	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	37.0	1		37	37	37	-8.0
+tetraspanin	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		45	37	45	0.0
+tetraspanin	signature_secreted_or_membrane	hmic	tip	n0	hmic	45.0	1		45	45	45	0.0
+tetraspanin	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		40	33	40	-5.0
+tetraspanin	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		36	30	36	-4.0
+tetraspanin	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	21.0	1		21	21	21	-15.0
+tetraspanin	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		36	30	36	0.0
+tetraspanin	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	36.0	1		36	36	36	0.0
+tetraspanin	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		30	30	30	-6.0
+tetraspanin	signature_secreted_or_membrane	tmul	tip	n1	tmul	28.0	1		28	28	28	-2.0
+tetraspanin	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		30	30	30	0.0
+tetraspanin	signature_secreted_or_membrane	tsag	tip	n2	tsag	30.0	1		30	30	30	0.0
+tetraspanin	signature_secreted_or_membrane	tasi	tip	n2	tasi	30.0	1		30	30	30	0.0
+tetraspanin	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		40	33	40	0.0
+tetraspanin	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	40.0	1		40	40	40	0.0
+tetraspanin	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	33.0	1		33	33	33	-7.0
+gp50	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+gp50	signature	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+gp50	signature	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+gp50	signature	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+gp50	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		0		0	0	0	0.0
+gp50	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		0		0	0	0	0.0
+gp50	signature	mgig	tip	Mollusca	mgig	0.0	0		0	0	0	0.0
+gp50	signature	lgig	tip	Mollusca	lgig	0.0	0		0	0	0	0.0
+gp50	signature	ctel	tip	Mollusca_Annelida	ctel	0.0	0		0	0	0	0.0
+gp50	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+gp50	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+gp50	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	gsal	tip	Neodermata	gsal	0.0	0		0	0	0	0.0
+gp50	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		0		0	0	0	0.0
+gp50	signature	sman	tip	Trematoda	sman	0.0	0		0	0	0	0.0
+gp50	signature	fhep	tip	Trematoda	fhep	0.0	0		0	0	0	0.0
+gp50	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature	mcor	tip	Cestoda	mcor	0.0	0		0	0	0	0.0
+gp50	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1	gain	9	9	24	9.0
+gp50	signature	hmic	tip	n0	hmic	41.0	1		41	41	41	32.0
+gp50	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		9	9	24	0.0
+gp50	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		9	9	24	0.0
+gp50	signature	htae	tip	Hydatigera_Taenia	htae	9.0	1		9	9	9	0.0
+gp50	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		25	25	25	16.0
+gp50	signature	tsol_wbps	tip	Taenia	tsol_wbps	25.0	1		25	25	25	0.0
+gp50	signature	n1	internal	Taenia	tasi,tmul,tsag		1		56	56	56	31.0
+gp50	signature	tmul	tip	n1	tmul	56.0	1		56	56	56	0.0
+gp50	signature	n2	internal	n1	tasi,tsag		1		75	75	75	19.0
+gp50	signature	tsag	tip	n2	tsag	83.0	1		83	83	83	8.0
+gp50	signature	tasi	tip	n2	tasi	75.0	1		75	75	75	0.0
+gp50	signature	Echinococcus	internal	Taeniidae	egra,emul		1		9	9	24	0.0
+gp50	signature	emul	tip	Echinococcus	emul	24.0	1		24	24	24	15.0
+gp50	signature	egra	tip	Echinococcus	egra	7.0	1		7	7	7	-2.0
+gp50	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+gp50	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	0.0	0		0	0	0	0.0
+gp50	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1	gain	6	6	9	6.0
+gp50	signature_secreted_or_membrane	hmic	tip	n0	hmic	21.0	1		21	21	21	15.0
+gp50	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	9	0.0
+gp50	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		6	6	9	0.0
+gp50	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	1.0	1		1	1	1	-5.0
+gp50	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		9	9	9	3.0
+gp50	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	9.0	1		9	9	9	0.0
+gp50	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		9	9	9	0.0
+gp50	signature_secreted_or_membrane	tmul	tip	n1	tmul	9.0	1		9	9	9	0.0
+gp50	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		40	40	40	31.0
+gp50	signature_secreted_or_membrane	tsag	tip	n2	tsag	48.0	1		48	48	48	8.0
+gp50	signature_secreted_or_membrane	tasi	tip	n2	tasi	40.0	1		40	40	40	0.0
+gp50	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		6	6	9	0.0
+gp50	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	20.0	1		20	20	20	14.0
+gp50	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	6.0	1		6	6	6	0.0
+taeniidae_antigen_8kDa	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+taeniidae_antigen_8kDa	signature	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	mgig	tip	Mollusca	mgig	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	lgig	tip	Mollusca	lgig	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	ctel	tip	Mollusca_Annelida	ctel	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	gsal	tip	Neodermata	gsal	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	sman	tip	Trematoda	sman	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	fhep	tip	Trematoda	fhep	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	1	1	1	1.0
+taeniidae_antigen_8kDa	signature	mcor	tip	Cestoda	mcor	1.0	1		1	1	1	0.0
+taeniidae_antigen_8kDa	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	7	6.0
+taeniidae_antigen_8kDa	signature	hmic	tip	n0	hmic	7.0	1		7	7	7	0.0
+taeniidae_antigen_8kDa	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	9	0.0
+taeniidae_antigen_8kDa	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		7	7	9	0.0
+taeniidae_antigen_8kDa	signature	htae	tip	Hydatigera_Taenia	htae	4.0	1		4	4	4	-3.0
+taeniidae_antigen_8kDa	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		11	11	11	4.0
+taeniidae_antigen_8kDa	signature	tsol_wbps	tip	Taenia	tsol_wbps	11.0	1		11	11	11	0.0
+taeniidae_antigen_8kDa	signature	n1	internal	Taenia	tasi,tmul,tsag		1		14	14	28	3.0
+taeniidae_antigen_8kDa	signature	tmul	tip	n1	tmul	37.0	1		37	37	37	23.0
+taeniidae_antigen_8kDa	signature	n2	internal	n1	tasi,tsag		1		14	14	28	0.0
+taeniidae_antigen_8kDa	signature	tsag	tip	n2	tsag	28.0	1		28	28	28	14.0
+taeniidae_antigen_8kDa	signature	tasi	tip	n2	tasi	14.0	1		14	14	14	0.0
+taeniidae_antigen_8kDa	signature	Echinococcus	internal	Taeniidae	egra,emul		1		9	9	9	2.0
+taeniidae_antigen_8kDa	signature	emul	tip	Echinococcus	emul	10.0	1		10	10	10	1.0
+taeniidae_antigen_8kDa	signature	egra	tip	Echinococcus	egra	9.0	1		9	9	9	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	1	1	1	1.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	1.0	1		1	1	1	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	5.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	hmic	tip	n0	hmic	6.0	1		6	6	6	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	3.0	1		3	3	3	-3.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		8	8	8	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	8.0	1		8	8	8	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		10	10	22	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tmul	tip	n1	tmul	31.0	1		31	31	31	21.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		10	10	22	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tsag	tip	n2	tsag	22.0	1		22	22	22	12.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	tasi	tip	n2	tasi	10.0	1		10	10	10	0.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		8	8	8	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	10.0	1		10	10	10	2.0
+taeniidae_antigen_8kDa	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	8.0	1		8	8	8	0.0
+kunitz	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	17	17	26	
+kunitz	signature	Mammalia	internal	root	hsap,sscr		1		17	17	26	0.0
+kunitz	signature	hsap	tip	Mammalia	hsap	17.0	1		17	17	17	0.0
+kunitz	signature	sscr	tip	Mammalia	sscr	26.0	1		26	26	26	9.0
+kunitz	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		17	17	26	0.0
+kunitz	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		27	27	36	10.0
+kunitz	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		27	27	36	0.0
+kunitz	signature	mgig	tip	Mollusca	mgig	50.0	1		50	50	50	23.0
+kunitz	signature	lgig	tip	Mollusca	lgig	27.0	1		27	27	27	0.0
+kunitz	signature	ctel	tip	Mollusca_Annelida	ctel	36.0	1		36	36	36	9.0
+kunitz	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		15	7	15	-2.0
+kunitz	signature	mlig	tip	Platyhelminthes	mlig	7.0	1		7	7	7	-8.0
+kunitz	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		15	7	15	0.0
+kunitz	signature	smed	tip	smed_Neodermata	smed	5.0	1		5	5	5	-10.0
+kunitz	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		15	15	15	0.0
+kunitz	signature	gsal	tip	Neodermata	gsal	15.0	1		15	15	15	0.0
+kunitz	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		18	18	18	3.0
+kunitz	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		18	18	18	0.0
+kunitz	signature	sman	tip	Trematoda	sman	18.0	1		18	18	18	0.0
+kunitz	signature	fhep	tip	Trematoda	fhep	18.0	1		18	18	18	0.0
+kunitz	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		21	21	21	3.0
+kunitz	signature	mcor	tip	Cestoda	mcor	27.0	1		27	27	27	6.0
+kunitz	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		21	21	21	0.0
+kunitz	signature	hmic	tip	n0	hmic	21.0	1		21	21	21	0.0
+kunitz	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		21	21	21	0.0
+kunitz	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		21	21	21	0.0
+kunitz	signature	htae	tip	Hydatigera_Taenia	htae	20.0	1		20	20	20	-1.0
+kunitz	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		22	22	22	1.0
+kunitz	signature	tsol_wbps	tip	Taenia	tsol_wbps	26.0	1		26	26	26	4.0
+kunitz	signature	n1	internal	Taenia	tasi,tmul,tsag		1		22	22	22	0.0
+kunitz	signature	tmul	tip	n1	tmul	22.0	1		22	22	22	0.0
+kunitz	signature	n2	internal	n1	tasi,tsag		1		22	22	22	0.0
+kunitz	signature	tsag	tip	n2	tsag	22.0	1		22	22	22	0.0
+kunitz	signature	tasi	tip	n2	tasi	20.0	1		20	20	20	-2.0
+kunitz	signature	Echinococcus	internal	Taeniidae	egra,emul		1		21	21	21	0.0
+kunitz	signature	emul	tip	Echinococcus	emul	22.0	1		22	22	22	1.0
+kunitz	signature	egra	tip	Echinococcus	egra	15.0	1		15	15	15	-6.0
+kunitz	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	5	5	16	
+kunitz	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		16	16	16	11.0
+kunitz	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	16.0	1		16	16	16	0.0
+kunitz	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	20.0	1		20	20	20	4.0
+kunitz	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	14	0.0
+kunitz	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	4.0	1		4	4	4	-1.0
+kunitz	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		5	5	14	0.0
+kunitz	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	5.0	1		5	5	5	0.0
+kunitz	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		14	14	14	9.0
+kunitz	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	16.0	1		16	16	16	2.0
+kunitz	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	hmic	tip	n0	hmic	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	5.0	1		5	5	5	-9.0
+kunitz	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	tmul	tip	n1	tmul	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	tsag	tip	n2	tsag	12.0	1		12	12	12	-2.0
+kunitz	signature_secreted_or_membrane	tasi	tip	n2	tasi	14.0	1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		14	14	14	0.0
+kunitz	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	20.0	1		20	20	20	6.0
+kunitz	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	11.0	1		11	11	11	-3.0
+papain_c1	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	13	13	13	
+papain_c1	signature	Mammalia	internal	root	hsap,sscr		1		13	13	13	0.0
+papain_c1	signature	hsap	tip	Mammalia	hsap	13.0	1		13	13	13	0.0
+papain_c1	signature	sscr	tip	Mammalia	sscr	13.0	1		13	13	13	0.0
+papain_c1	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+papain_c1	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		17	17	17	4.0
+papain_c1	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		18	18	18	1.0
+papain_c1	signature	mgig	tip	Mollusca	mgig	18.0	1		18	18	18	0.0
+papain_c1	signature	lgig	tip	Mollusca	lgig	22.0	1		22	22	22	4.0
+papain_c1	signature	ctel	tip	Mollusca_Annelida	ctel	17.0	1		17	17	17	0.0
+papain_c1	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+papain_c1	signature	mlig	tip	Platyhelminthes	mlig	13.0	1		13	13	13	0.0
+papain_c1	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+papain_c1	signature	smed	tip	smed_Neodermata	smed	20.0	1		20	20	20	7.0
+papain_c1	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+papain_c1	signature	gsal	tip	Neodermata	gsal	13.0	1		13	13	13	0.0
+papain_c1	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+papain_c1	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		14	14	14	1.0
+papain_c1	signature	sman	tip	Trematoda	sman	14.0	1		14	14	14	0.0
+papain_c1	signature	fhep	tip	Trematoda	fhep	81.0	1		81	81	81	67.0
+papain_c1	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		10	8	10	-3.0
+papain_c1	signature	mcor	tip	Cestoda	mcor	8.0	1		8	8	8	-2.0
+papain_c1	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		10	8	10	0.0
+papain_c1	signature	hmic	tip	n0	hmic	7.0	1		7	7	7	-3.0
+papain_c1	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		10	8	10	0.0
+papain_c1	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		10	8	10	0.0
+papain_c1	signature	htae	tip	Hydatigera_Taenia	htae	6.0	1		6	6	6	-4.0
+papain_c1	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		10	10	10	0.0
+papain_c1	signature	tsol_wbps	tip	Taenia	tsol_wbps	10.0	1		10	10	10	0.0
+papain_c1	signature	n1	internal	Taenia	tasi,tmul,tsag		1		12	12	12	2.0
+papain_c1	signature	tmul	tip	n1	tmul	13.0	1		13	13	13	1.0
+papain_c1	signature	n2	internal	n1	tasi,tsag		1		12	12	12	0.0
+papain_c1	signature	tsag	tip	n2	tsag	12.0	1		12	12	12	0.0
+papain_c1	signature	tasi	tip	n2	tasi	12.0	1		12	12	12	0.0
+papain_c1	signature	Echinococcus	internal	Taeniidae	egra,emul		1		10	10	10	0.0
+papain_c1	signature	emul	tip	Echinococcus	emul	10.0	1		10	10	10	0.0
+papain_c1	signature	egra	tip	Echinococcus	egra	16.0	1		16	16	16	6.0
+papain_c1	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	11	11	13	
+papain_c1	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		13	13	13	2.0
+papain_c1	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	13.0	1		13	13	13	0.0
+papain_c1	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	13.0	1		13	13	13	0.0
+papain_c1	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	13	0.0
+papain_c1	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	9.0	1		9	9	9	-2.0
+papain_c1	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		11	11	13	0.0
+papain_c1	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	18.0	1		18	18	18	7.0
+papain_c1	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		11	11	11	0.0
+papain_c1	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	11.0	1		11	11	11	0.0
+papain_c1	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-6.0
+papain_c1	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	5.0	1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	hmic	tip	n0	hmic	5.0	1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+papain_c1	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+papain_c1	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	4.0	1		4	4	4	-1.0
+papain_c1	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+papain_c1	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	3.0	1		3	3	3	-2.0
+papain_c1	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		7	7	7	2.0
+papain_c1	signature_secreted_or_membrane	tmul	tip	n1	tmul	9.0	1		9	9	9	2.0
+papain_c1	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		7	7	7	0.0
+papain_c1	signature_secreted_or_membrane	tsag	tip	n2	tsag	7.0	1		7	7	7	0.0
+papain_c1	signature_secreted_or_membrane	tasi	tip	n2	tasi	7.0	1		7	7	7	0.0
+papain_c1	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		8	8	8	3.0
+papain_c1	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	9.0	1		9	9	9	1.0
+papain_c1	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	8.0	1		8	8	8	0.0
+trypsin_s1	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	41	41	119	
+trypsin_s1	signature	Mammalia	internal	root	hsap,sscr		1		119	119	119	78.0
+trypsin_s1	signature	hsap	tip	Mammalia	hsap	119.0	1		119	119	119	0.0
+trypsin_s1	signature	sscr	tip	Mammalia	sscr	136.0	1		136	136	136	17.0
+trypsin_s1	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		41	41	41	0.0
+trypsin_s1	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		41	41	41	0.0
+trypsin_s1	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		41	41	41	0.0
+trypsin_s1	signature	mgig	tip	Mollusca	mgig	37.0	1		37	37	37	-4.0
+trypsin_s1	signature	lgig	tip	Mollusca	lgig	57.0	1		57	57	57	16.0
+trypsin_s1	signature	ctel	tip	Mollusca_Annelida	ctel	41.0	1		41	41	41	0.0
+trypsin_s1	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		27	27	27	-14.0
+trypsin_s1	signature	mlig	tip	Platyhelminthes	mlig	21.0	1		21	21	21	-6.0
+trypsin_s1	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		27	27	27	0.0
+trypsin_s1	signature	smed	tip	smed_Neodermata	smed	27.0	1		27	27	27	0.0
+trypsin_s1	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		27	27	27	0.0
+trypsin_s1	signature	gsal	tip	Neodermata	gsal	40.0	1		40	40	40	13.0
+trypsin_s1	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		27	9	27	0.0
+trypsin_s1	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		27	9	27	0.0
+trypsin_s1	signature	sman	tip	Trematoda	sman	33.0	1		33	33	33	6.0
+trypsin_s1	signature	fhep	tip	Trematoda	fhep	9.0	1		9	9	9	-18.0
+trypsin_s1	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		10	6	10	-17.0
+trypsin_s1	signature	mcor	tip	Cestoda	mcor	6.0	1		6	6	6	-4.0
+trypsin_s1	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		10	6	10	0.0
+trypsin_s1	signature	hmic	tip	n0	hmic	10.0	1		10	10	10	0.0
+trypsin_s1	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-4.0
+trypsin_s1	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-1.0
+trypsin_s1	signature	htae	tip	Hydatigera_Taenia	htae	5.0	1		5	5	5	0.0
+trypsin_s1	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature	tsol_wbps	tip	Taenia	tsol_wbps	5.0	1		5	5	5	0.0
+trypsin_s1	signature	n1	internal	Taenia	tasi,tmul,tsag		1		5	5	5	0.0
+trypsin_s1	signature	tmul	tip	n1	tmul	5.0	1		5	5	5	0.0
+trypsin_s1	signature	n2	internal	n1	tasi,tsag		1		5	5	5	0.0
+trypsin_s1	signature	tsag	tip	n2	tsag	5.0	1		5	5	5	0.0
+trypsin_s1	signature	tasi	tip	n2	tasi	6.0	1		6	6	6	1.0
+trypsin_s1	signature	Echinococcus	internal	Taeniidae	egra,emul		1		6	6	6	0.0
+trypsin_s1	signature	emul	tip	Echinococcus	emul	6.0	1		6	6	6	0.0
+trypsin_s1	signature	egra	tip	Echinococcus	egra	6.0	1		6	6	6	0.0
+trypsin_s1	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	12	12	93	
+trypsin_s1	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		93	93	93	81.0
+trypsin_s1	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	93.0	1		93	93	93	0.0
+trypsin_s1	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	94.0	1		94	94	94	1.0
+trypsin_s1	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	16	0.0
+trypsin_s1	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	12.0	1		12	12	12	0.0
+trypsin_s1	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		12	12	16	0.0
+trypsin_s1	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	16.0	1		16	16	16	4.0
+trypsin_s1	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		5	5	5	-7.0
+trypsin_s1	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	4.0	1		4	4	4	-1.0
+trypsin_s1	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	5.0	1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	hmic	tip	n0	hmic	7.0	1		7	7	7	2.0
+trypsin_s1	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	-2.0
+trypsin_s1	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tmul	tip	n1	tmul	4.0	1		4	4	4	1.0
+trypsin_s1	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tsag	tip	n2	tsag	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	tasi	tip	n2	tasi	3.0	1		3	3	3	0.0
+trypsin_s1	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	5.0	1		5	5	5	0.0
+trypsin_s1	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	5.0	1		5	5	5	0.0
+fasciclin	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	4	
+fasciclin	signature	Mammalia	internal	root	hsap,sscr		1		4	4	4	0.0
+fasciclin	signature	hsap	tip	Mammalia	hsap	4.0	1		4	4	4	0.0
+fasciclin	signature	sscr	tip	Mammalia	sscr	6.0	1		6	6	6	2.0
+fasciclin	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+fasciclin	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		4	4	4	0.0
+fasciclin	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		9	9	9	5.0
+fasciclin	signature	mgig	tip	Mollusca	mgig	27.0	1		27	27	27	18.0
+fasciclin	signature	lgig	tip	Mollusca	lgig	9.0	1		9	9	9	0.0
+fasciclin	signature	ctel	tip	Mollusca_Annelida	ctel	2.0	1		2	2	2	-2.0
+fasciclin	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+fasciclin	signature	mlig	tip	Platyhelminthes	mlig	4.0	1		4	4	4	0.0
+fasciclin	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	-1.0
+fasciclin	signature	smed	tip	smed_Neodermata	smed	3.0	1		3	3	3	0.0
+fasciclin	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	gsal	tip	Neodermata	gsal	2.0	1		2	2	2	-1.0
+fasciclin	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		3	3	3	0.0
+fasciclin	signature	sman	tip	Trematoda	sman	3.0	1		3	3	3	0.0
+fasciclin	signature	fhep	tip	Trematoda	fhep	3.0	1		3	3	3	0.0
+fasciclin	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	mcor	tip	Cestoda	mcor	3.0	1		3	3	3	0.0
+fasciclin	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	hmic	tip	n0	hmic	3.0	1		3	3	3	0.0
+fasciclin	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		3	2	3	0.0
+fasciclin	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		3	2	3	0.0
+fasciclin	signature	htae	tip	Hydatigera_Taenia	htae	2.0	1		2	2	2	-1.0
+fasciclin	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature	tsol_wbps	tip	Taenia	tsol_wbps	3.0	1		3	3	3	0.0
+fasciclin	signature	n1	internal	Taenia	tasi,tmul,tsag		1		3	3	3	0.0
+fasciclin	signature	tmul	tip	n1	tmul	3.0	1		3	3	3	0.0
+fasciclin	signature	n2	internal	n1	tasi,tsag		1		3	3	3	0.0
+fasciclin	signature	tsag	tip	n2	tsag	3.0	1		3	3	3	0.0
+fasciclin	signature	tasi	tip	n2	tasi	3.0	1		3	3	3	0.0
+fasciclin	signature	Echinococcus	internal	Taeniidae	egra,emul		1		2	2	2	-1.0
+fasciclin	signature	emul	tip	Echinococcus	emul	2.0	1		2	2	2	0.0
+fasciclin	signature	egra	tip	Echinococcus	egra	2.0	1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	4	
+fasciclin	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		4	4	4	1.0
+fasciclin	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	4.0	1		4	4	4	0.0
+fasciclin	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	5.0	1		5	5	5	1.0
+fasciclin	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	3.0	1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	3.0	1		3	3	3	0.0
+fasciclin	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-1.0
+fasciclin	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	2.0	1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	2.0	1		2	2	2	0.0
+fasciclin	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+fasciclin	signature_secreted_or_membrane	hmic	tip	n0	hmic	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tmul	tip	n1	tmul	2.0	1		2	2	2	1.0
+fasciclin	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tsag	tip	n2	tsag	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	tasi	tip	n2	tasi	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	1.0	1		1	1	1	0.0
+fasciclin	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	1.0	1		1	1	1	0.0
+glypican	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	6	
+glypican	signature	Mammalia	internal	root	hsap,sscr		1		6	6	6	3.0
+glypican	signature	hsap	tip	Mammalia	hsap	6.0	1		6	6	6	0.0
+glypican	signature	sscr	tip	Mammalia	sscr	6.0	1		6	6	6	0.0
+glypican	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+glypican	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		3	3	4	0.0
+glypican	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		3	3	4	0.0
+glypican	signature	mgig	tip	Mollusca	mgig	2.0	1		2	2	2	-1.0
+glypican	signature	lgig	tip	Mollusca	lgig	4.0	1		4	4	4	1.0
+glypican	signature	ctel	tip	Mollusca_Annelida	ctel	3.0	1		3	3	3	0.0
+glypican	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+glypican	signature	mlig	tip	Platyhelminthes	mlig	4.0	1		4	4	4	1.0
+glypican	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+glypican	signature	smed	tip	smed_Neodermata	smed	3.0	1		3	3	3	0.0
+glypican	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+glypican	signature	gsal	tip	Neodermata	gsal	2.0	1		2	2	2	-1.0
+glypican	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+glypican	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		4	4	4	1.0
+glypican	signature	sman	tip	Trematoda	sman	4.0	1		4	4	4	0.0
+glypican	signature	fhep	tip	Trematoda	fhep	4.0	1		4	4	4	0.0
+glypican	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+glypican	signature	mcor	tip	Cestoda	mcor	4.0	1		4	4	4	1.0
+glypican	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature	hmic	tip	n0	hmic	3.0	1		3	3	3	0.0
+glypican	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature	htae	tip	Hydatigera_Taenia	htae	3.0	1		3	3	3	0.0
+glypican	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature	tsol_wbps	tip	Taenia	tsol_wbps	3.0	1		3	3	3	0.0
+glypican	signature	n1	internal	Taenia	tasi,tmul,tsag		1		3	3	3	0.0
+glypican	signature	tmul	tip	n1	tmul	3.0	1		3	3	3	0.0
+glypican	signature	n2	internal	n1	tasi,tsag		1		3	3	3	0.0
+glypican	signature	tsag	tip	n2	tsag	3.0	1		3	3	3	0.0
+glypican	signature	tasi	tip	n2	tasi	3.0	1		3	3	3	0.0
+glypican	signature	Echinococcus	internal	Taeniidae	egra,emul		1		3	3	3	0.0
+glypican	signature	emul	tip	Echinococcus	emul	4.0	1		4	4	4	1.0
+glypican	signature	egra	tip	Echinococcus	egra	3.0	1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	6	
+glypican	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		6	6	6	3.0
+glypican	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	6.0	1		6	6	6	0.0
+glypican	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	6.0	1		6	6	6	0.0
+glypican	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	3.0	1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	3.0	1		3	3	3	0.0
+glypican	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-1.0
+glypican	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	2.0	1		2	2	2	0.0
+glypican	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+glypican	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	1.0	1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	hmic	tip	n0	hmic	1.0	1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	0.0	0	loss	0	0	0	-1.0
+glypican	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	1.0	1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	tmul	tip	n1	tmul	0.0	0	loss	0	0	0	-1.0
+glypican	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		2	2	2	1.0
+glypican	signature_secreted_or_membrane	tsag	tip	n2	tsag	2.0	1		2	2	2	0.0
+glypican	signature_secreted_or_membrane	tasi	tip	n2	tasi	2.0	1		2	2	2	0.0
+glypican	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		1	1	1	0.0
+glypican	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	3.0	1		3	3	3	2.0
+glypican	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	1.0	1		1	1	1	0.0
+syndecan	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	2	2	4	
+syndecan	signature	Mammalia	internal	root	hsap,sscr		1		4	4	4	2.0
+syndecan	signature	hsap	tip	Mammalia	hsap	4.0	1		4	4	4	0.0
+syndecan	signature	sscr	tip	Mammalia	sscr	7.0	1		7	7	7	3.0
+syndecan	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	4	0.0
+syndecan	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		2	1	2	0.0
+syndecan	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		2	1	2	0.0
+syndecan	signature	mgig	tip	Mollusca	mgig	1.0	1		1	1	1	-1.0
+syndecan	signature	lgig	tip	Mollusca	lgig	2.0	1		2	2	2	0.0
+syndecan	signature	ctel	tip	Mollusca_Annelida	ctel	1.0	1		1	1	1	-1.0
+syndecan	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	4	0.0
+syndecan	signature	mlig	tip	Platyhelminthes	mlig	5.0	1		5	5	5	3.0
+syndecan	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+syndecan	signature	smed	tip	smed_Neodermata	smed	2.0	1		2	2	2	0.0
+syndecan	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+syndecan	signature	gsal	tip	Neodermata	gsal	1.0	1		1	1	1	0.0
+syndecan	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		1	1	1	0.0
+syndecan	signature	sman	tip	Trematoda	sman	1.0	1		1	1	1	0.0
+syndecan	signature	fhep	tip	Trematoda	fhep	2.0	1		2	2	2	1.0
+syndecan	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	mcor	tip	Cestoda	mcor	1.0	1		1	1	1	0.0
+syndecan	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	hmic	tip	n0	hmic	1.0	1		1	1	1	0.0
+syndecan	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	htae	tip	Hydatigera_Taenia	htae	1.0	1		1	1	1	0.0
+syndecan	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature	tsol_wbps	tip	Taenia	tsol_wbps	2.0	1		2	2	2	1.0
+syndecan	signature	n1	internal	Taenia	tasi,tmul,tsag		1		1	1	1	0.0
+syndecan	signature	tmul	tip	n1	tmul	1.0	1		1	1	1	0.0
+syndecan	signature	n2	internal	n1	tasi,tsag		1		1	1	1	0.0
+syndecan	signature	tsag	tip	n2	tsag	1.0	1		1	1	1	0.0
+syndecan	signature	tasi	tip	n2	tasi	1.0	1		1	1	1	0.0
+syndecan	signature	Echinococcus	internal	Taeniidae	egra,emul		1		1	1	1	0.0
+syndecan	signature	emul	tip	Echinococcus	emul	1.0	1		1	1	1	0.0
+syndecan	signature	egra	tip	Echinococcus	egra	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	4	4	5	
+syndecan	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		4	4	5	0.0
+syndecan	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	4.0	1		4	4	4	0.0
+syndecan	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	7.0	1		7	7	7	3.0
+syndecan	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		4	4	5	0.0
+syndecan	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	5.0	1		5	5	5	1.0
+syndecan	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-2.0
+syndecan	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	2.0	1		2	2	2	0.0
+syndecan	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+syndecan	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	hmic	tip	n0	hmic	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	2.0	1		2	2	2	1.0
+syndecan	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tmul	tip	n1	tmul	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tsag	tip	n2	tsag	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	tasi	tip	n2	tasi	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	1.0	1		1	1	1	0.0
+syndecan	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	1.0	1		1	1	1	0.0
+cd36	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	4	
+cd36	signature	Mammalia	internal	root	hsap,sscr		1		3	3	4	0.0
+cd36	signature	hsap	tip	Mammalia	hsap	3.0	1		3	3	3	0.0
+cd36	signature	sscr	tip	Mammalia	sscr	6.0	1		6	6	6	3.0
+cd36	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		3	3	4	0.0
+cd36	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		2	2	2	-1.0
+cd36	signature	mgig	tip	Mollusca	mgig	2.0	1		2	2	2	0.0
+cd36	signature	lgig	tip	Mollusca	lgig	2.0	1		2	2	2	0.0
+cd36	signature	ctel	tip	Mollusca_Annelida	ctel	4.0	1		4	4	4	1.0
+cd36	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature	mlig	tip	Platyhelminthes	mlig	6.0	1		6	6	6	3.0
+cd36	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	2	4	0.0
+cd36	signature	smed	tip	smed_Neodermata	smed	2.0	1		2	2	2	-1.0
+cd36	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	2	4	0.0
+cd36	signature	gsal	tip	Neodermata	gsal	1.0	1		1	1	1	-2.0
+cd36	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		3	3	4	0.0
+cd36	signature	sman	tip	Trematoda	sman	4.0	1		4	4	4	1.0
+cd36	signature	fhep	tip	Trematoda	fhep	3.0	1		3	3	3	0.0
+cd36	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		5	5	5	2.0
+cd36	signature	mcor	tip	Cestoda	mcor	9.0	1		9	9	9	4.0
+cd36	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+cd36	signature	hmic	tip	n0	hmic	5.0	1		5	5	5	0.0
+cd36	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		5	5	5	0.0
+cd36	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+cd36	signature	htae	tip	Hydatigera_Taenia	htae	4.0	1		4	4	4	-1.0
+cd36	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		5	4	5	0.0
+cd36	signature	tsol_wbps	tip	Taenia	tsol_wbps	5.0	1		5	5	5	0.0
+cd36	signature	n1	internal	Taenia	tasi,tmul,tsag		1		4	4	4	-1.0
+cd36	signature	tmul	tip	n1	tmul	4.0	1		4	4	4	0.0
+cd36	signature	n2	internal	n1	tasi,tsag		1		4	4	4	0.0
+cd36	signature	tsag	tip	n2	tsag	4.0	1		4	4	4	0.0
+cd36	signature	tasi	tip	n2	tasi	4.0	1		4	4	4	0.0
+cd36	signature	Echinococcus	internal	Taeniidae	egra,emul		1		6	6	6	1.0
+cd36	signature	emul	tip	Echinococcus	emul	6.0	1		6	6	6	0.0
+cd36	signature	egra	tip	Echinococcus	egra	6.0	1		6	6	6	0.0
+cd36	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	5	
+cd36	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		3	3	5	0.0
+cd36	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	2.0	1		2	2	2	-1.0
+cd36	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	5.0	1		5	5	5	2.0
+cd36	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	5	0.0
+cd36	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	5.0	1		5	5	5	2.0
+cd36	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	2.0	1		2	2	2	-1.0
+cd36	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	4.0	1		4	4	4	1.0
+cd36	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	3.0	1		3	3	3	0.0
+cd36	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+cd36	signature_secreted_or_membrane	hmic	tip	n0	hmic	3.0	1		3	3	3	0.0
+cd36	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	1.0
+cd36	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tmul	tip	n1	tmul	3.0	1		3	3	3	-1.0
+cd36	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tsag	tip	n2	tsag	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	tasi	tip	n2	tasi	4.0	1		4	4	4	0.0
+cd36	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		6	6	6	2.0
+cd36	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	6.0	1		6	6	6	0.0
+cd36	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	6.0	1		6	6	6	0.0
+innexin	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	29	
+innexin	signature	Mammalia	internal	root	hsap,sscr		1		3	3	3	0.0
+innexin	signature	hsap	tip	Mammalia	hsap	3.0	1		3	3	3	0.0
+innexin	signature	sscr	tip	Mammalia	sscr	2.0	1		2	2	2	-1.0
+innexin	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		17	17	29	14.0
+innexin	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		17	17	29	0.0
+innexin	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		17	17	17	0.0
+innexin	signature	mgig	tip	Mollusca	mgig	17.0	1		17	17	17	0.0
+innexin	signature	lgig	tip	Mollusca	lgig	12.0	1		12	12	12	-5.0
+innexin	signature	ctel	tip	Mollusca_Annelida	ctel	29.0	1		29	29	29	12.0
+innexin	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		25	25	50	8.0
+innexin	signature	mlig	tip	Platyhelminthes	mlig	50.0	1		50	50	50	25.0
+innexin	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		25	25	50	0.0
+innexin	signature	smed	tip	smed_Neodermata	smed	67.0	1		67	67	67	42.0
+innexin	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		25	25	25	0.0
+innexin	signature	gsal	tip	Neodermata	gsal	25.0	1		25	25	25	0.0
+innexin	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		23	20	23	-2.0
+innexin	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		23	20	23	0.0
+innexin	signature	sman	tip	Trematoda	sman	15.0	1		15	15	15	-8.0
+innexin	signature	fhep	tip	Trematoda	fhep	23.0	1		23	23	23	0.0
+innexin	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		21	20	21	-2.0
+innexin	signature	mcor	tip	Cestoda	mcor	16.0	1		16	16	16	-5.0
+innexin	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		21	20	21	0.0
+innexin	signature	hmic	tip	n0	hmic	21.0	1		21	21	21	0.0
+innexin	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		20	20	20	-1.0
+innexin	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		20	20	20	0.0
+innexin	signature	htae	tip	Hydatigera_Taenia	htae	20.0	1		20	20	20	0.0
+innexin	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		20	20	20	0.0
+innexin	signature	tsol_wbps	tip	Taenia	tsol_wbps	22.0	1		22	22	22	2.0
+innexin	signature	n1	internal	Taenia	tasi,tmul,tsag		1		19	19	19	-1.0
+innexin	signature	tmul	tip	n1	tmul	17.0	1		17	17	17	-2.0
+innexin	signature	n2	internal	n1	tasi,tsag		1		19	19	19	0.0
+innexin	signature	tsag	tip	n2	tsag	19.0	1		19	19	19	0.0
+innexin	signature	tasi	tip	n2	tasi	19.0	1		19	19	19	0.0
+innexin	signature	Echinococcus	internal	Taeniidae	egra,emul		1		20	20	20	0.0
+innexin	signature	emul	tip	Echinococcus	emul	20.0	1		20	20	20	0.0
+innexin	signature	egra	tip	Echinococcus	egra	18.0	1		18	18	18	-2.0
+innexin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	2	2	30	
+innexin	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		2	2	2	0.0
+innexin	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	2.0	1		2	2	2	0.0
+innexin	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	2.0	1		2	2	2	0.0
+innexin	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		6	6	30	4.0
+innexin	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	30.0	1		30	30	30	24.0
+innexin	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		6	6	30	0.0
+innexin	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	41.0	1		41	41	41	35.0
+innexin	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+innexin	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	6.0	1		6	6	6	0.0
+innexin	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		6	6	8	0.0
+innexin	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	6.0	1		6	6	6	0.0
+innexin	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	8	1.0
+innexin	signature_secreted_or_membrane	hmic	tip	n0	hmic	11.0	1		11	11	11	4.0
+innexin	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		7	7	8	0.0
+innexin	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		7	7	8	0.0
+innexin	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	6.0	1		6	6	6	-1.0
+innexin	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		8	8	8	1.0
+innexin	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	8.0	1		8	8	8	0.0
+innexin	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		8	8	8	0.0
+innexin	signature_secreted_or_membrane	tmul	tip	n1	tmul	8.0	1		8	8	8	0.0
+innexin	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		9	9	9	1.0
+innexin	signature_secreted_or_membrane	tsag	tip	n2	tsag	9.0	1		9	9	9	0.0
+innexin	signature_secreted_or_membrane	tasi	tip	n2	tasi	10.0	1		10	10	10	1.0
+innexin	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		7	7	8	0.0
+innexin	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	8.0	1		8	8	8	1.0
+innexin	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	7.0	1		7	7	7	0.0
+neurexin_iv_caspr	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	1	1	5	
+neurexin_iv_caspr	signature	Mammalia	internal	root	hsap,sscr		1		5	5	5	4.0
+neurexin_iv_caspr	signature	hsap	tip	Mammalia	hsap	7.0	1		7	7	7	2.0
+neurexin_iv_caspr	signature	sscr	tip	Mammalia	sscr	5.0	1		5	5	5	0.0
+neurexin_iv_caspr	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	2	0.0
+neurexin_iv_caspr	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		1	1	1	0.0
+neurexin_iv_caspr	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		1	1	1	0.0
+neurexin_iv_caspr	signature	mgig	tip	Mollusca	mgig	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	lgig	tip	Mollusca	lgig	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	ctel	tip	Mollusca_Annelida	ctel	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	2	0.0
+neurexin_iv_caspr	signature	mlig	tip	Platyhelminthes	mlig	2.0	1		2	2	2	1.0
+neurexin_iv_caspr	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	smed	tip	smed_Neodermata	smed	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	gsal	tip	Neodermata	gsal	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		1	1	1	0.0
+neurexin_iv_caspr	signature	sman	tip	Trematoda	sman	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	fhep	tip	Trematoda	fhep	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	mcor	tip	Cestoda	mcor	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	hmic	tip	n0	hmic	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	htae	tip	Hydatigera_Taenia	htae	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature	tsol_wbps	tip	Taenia	tsol_wbps	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	n1	internal	Taenia	tasi,tmul,tsag		1		1	1	1	0.0
+neurexin_iv_caspr	signature	tmul	tip	n1	tmul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature	n2	internal	n1	tasi,tsag		1		1	1	1	0.0
+neurexin_iv_caspr	signature	tsag	tip	n2	tsag	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	tasi	tip	n2	tasi	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature	Echinococcus	internal	Taeniidae	egra,emul		1		1	1	1	0.0
+neurexin_iv_caspr	signature	emul	tip	Echinococcus	emul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature	egra	tip	Echinococcus	egra	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	2	2	4	
+neurexin_iv_caspr	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		1		4	4	4	2.0
+neurexin_iv_caspr	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	7.0	1		7	7	7	3.0
+neurexin_iv_caspr	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	4.0	1		4	4	4	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	2.0	1		2	2	2	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		1	1	1	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	hmic	tip	n0	hmic	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		1	0	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tmul	tip	n1	tmul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		1	0	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tsag	tip	n2	tsag	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	tasi	tip	n2	tasi	1.0	1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		1	1	1	0.0
+neurexin_iv_caspr	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	0.0	0	loss	0	0	0	-1.0
+neurexin_iv_caspr	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	1.0	1		1	1	1	0.0
+enolase	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	3	3	4	
+enolase	signature	Mammalia	internal	root	hsap,sscr		1		4	4	4	1.0
+enolase	signature	hsap	tip	Mammalia	hsap	4.0	1		4	4	4	0.0
+enolase	signature	sscr	tip	Mammalia	sscr	5.0	1		5	5	5	1.0
+enolase	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+enolase	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		3	3	3	0.0
+enolase	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		2	2	2	-1.0
+enolase	signature	mgig	tip	Mollusca	mgig	2.0	1		2	2	2	0.0
+enolase	signature	lgig	tip	Mollusca	lgig	2.0	1		2	2	2	0.0
+enolase	signature	ctel	tip	Mollusca_Annelida	ctel	3.0	1		3	3	3	0.0
+enolase	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+enolase	signature	mlig	tip	Platyhelminthes	mlig	3.0	1		3	3	3	0.0
+enolase	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+enolase	signature	smed	tip	smed_Neodermata	smed	4.0	1		4	4	4	1.0
+enolase	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	-1.0
+enolase	signature	gsal	tip	Neodermata	gsal	2.0	1		2	2	2	0.0
+enolase	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+enolase	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		2	2	2	0.0
+enolase	signature	sman	tip	Trematoda	sman	2.0	1		2	2	2	0.0
+enolase	signature	fhep	tip	Trematoda	fhep	2.0	1		2	2	2	0.0
+enolase	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		2	2	2	0.0
+enolase	signature	mcor	tip	Cestoda	mcor	2.0	1		2	2	2	0.0
+enolase	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	1.0
+enolase	signature	hmic	tip	n0	hmic	3.0	1		3	3	3	0.0
+enolase	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		3	3	3	0.0
+enolase	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+enolase	signature	htae	tip	Hydatigera_Taenia	htae	4.0	1		4	4	4	1.0
+enolase	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		3	3	4	0.0
+enolase	signature	tsol_wbps	tip	Taenia	tsol_wbps	4.0	1		4	4	4	1.0
+enolase	signature	n1	internal	Taenia	tasi,tmul,tsag		1		3	3	3	0.0
+enolase	signature	tmul	tip	n1	tmul	2.0	1		2	2	2	-1.0
+enolase	signature	n2	internal	n1	tasi,tsag		1		3	3	3	0.0
+enolase	signature	tsag	tip	n2	tsag	3.0	1		3	3	3	0.0
+enolase	signature	tasi	tip	n2	tasi	3.0	1		3	3	3	0.0
+enolase	signature	Echinococcus	internal	Taeniidae	egra,emul		1		3	3	3	0.0
+enolase	signature	emul	tip	Echinococcus	emul	3.0	1		3	3	3	0.0
+enolase	signature	egra	tip	Echinococcus	egra	3.0	1		3	3	3	0.0
+enolase	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+enolase	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	hmic	tip	n0	hmic	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tmul	tip	n1	tmul	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tsag	tip	n2	tsag	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	tasi	tip	n2	tasi	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	0.0	0		0	0	0	0.0
+enolase	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	0.0	0		0	0	0	0.0
+annexin	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	13	13	14	
+annexin	signature	Mammalia	internal	root	hsap,sscr		1		14	14	14	1.0
+annexin	signature	hsap	tip	Mammalia	hsap	14.0	1		14	14	14	0.0
+annexin	signature	sscr	tip	Mammalia	sscr	14.0	1		14	14	14	0.0
+annexin	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		13	13	13	0.0
+annexin	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		13	13	13	0.0
+annexin	signature	mgig	tip	Mollusca	mgig	11.0	1		11	11	11	-2.0
+annexin	signature	lgig	tip	Mollusca	lgig	16.0	1		16	16	16	3.0
+annexin	signature	ctel	tip	Mollusca_Annelida	ctel	13.0	1		13	13	13	0.0
+annexin	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	8	13	0.0
+annexin	signature	mlig	tip	Platyhelminthes	mlig	8.0	1		8	8	8	-5.0
+annexin	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		13	8	13	0.0
+annexin	signature	smed	tip	smed_Neodermata	smed	3.0	1		3	3	3	-10.0
+annexin	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	gsal	tip	Neodermata	gsal	13.0	1		13	13	13	0.0
+annexin	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		13	13	13	0.0
+annexin	signature	sman	tip	Trematoda	sman	14.0	1		14	14	14	1.0
+annexin	signature	fhep	tip	Trematoda	fhep	6.0	1		6	6	6	-7.0
+annexin	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	mcor	tip	Cestoda	mcor	13.0	1		13	13	13	0.0
+annexin	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	hmic	tip	n0	hmic	24.0	1		24	24	24	11.0
+annexin	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	htae	tip	Hydatigera_Taenia	htae	12.0	1		12	12	12	-1.0
+annexin	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		13	13	13	0.0
+annexin	signature	tsol_wbps	tip	Taenia	tsol_wbps	13.0	1		13	13	13	0.0
+annexin	signature	n1	internal	Taenia	tasi,tmul,tsag		1		13	13	13	0.0
+annexin	signature	tmul	tip	n1	tmul	13.0	1		13	13	13	0.0
+annexin	signature	n2	internal	n1	tasi,tsag		1		11	11	11	-2.0
+annexin	signature	tsag	tip	n2	tsag	11.0	1		11	11	11	0.0
+annexin	signature	tasi	tip	n2	tasi	10.0	1		10	10	10	-1.0
+annexin	signature	Echinococcus	internal	Taeniidae	egra,emul		1		13	13	13	0.0
+annexin	signature	emul	tip	Echinococcus	emul	13.0	1		13	13	13	0.0
+annexin	signature	egra	tip	Echinococcus	egra	13.0	1		13	13	13	0.0
+annexin	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+annexin	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	hmic	tip	n0	hmic	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1	gain	1	1	1	1.0
+annexin	signature_secreted_or_membrane	tmul	tip	n1	tmul	1.0	1		1	1	1	0.0
+annexin	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		2	2	2	1.0
+annexin	signature_secreted_or_membrane	tsag	tip	n2	tsag	2.0	1		2	2	2	0.0
+annexin	signature_secreted_or_membrane	tasi	tip	n2	tasi	2.0	1		2	2	2	0.0
+annexin	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	0.0	0		0	0	0	0.0
+annexin	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	0.0	0		0	0	0	0.0
+protein_14_3_3	signature	root	internal		ctel,egra,emul,fhep,gsal,hmic,hsap,htae,lgig,mcor,mgig,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		1	present_at_root(gain_at_or_before_root)	7	7	10	
+protein_14_3_3	signature	Mammalia	internal	root	hsap,sscr		1		7	7	10	0.0
+protein_14_3_3	signature	hsap	tip	Mammalia	hsap	7.0	1		7	7	7	0.0
+protein_14_3_3	signature	sscr	tip	Mammalia	sscr	10.0	1		10	10	10	3.0
+protein_14_3_3	signature	Spiralia	internal	root	ctel,egra,emul,fhep,gsal,hmic,htae,lgig,mcor,mgig,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		7	7	10	0.0
+protein_14_3_3	signature	Mollusca_Annelida	internal	Spiralia	ctel,lgig,mgig		1		4	4	4	-3.0
+protein_14_3_3	signature	Mollusca	internal	Mollusca_Annelida	lgig,mgig		1		4	4	4	0.0
+protein_14_3_3	signature	mgig	tip	Mollusca	mgig	4.0	1		4	4	4	0.0
+protein_14_3_3	signature	lgig	tip	Mollusca	lgig	4.0	1		4	4	4	0.0
+protein_14_3_3	signature	ctel	tip	Mollusca_Annelida	ctel	2.0	1		2	2	2	-2.0
+protein_14_3_3	signature	Platyhelminthes	internal	Spiralia	egra,emul,fhep,gsal,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		1		7	7	10	0.0
+protein_14_3_3	signature	mlig	tip	Platyhelminthes	mlig	11.0	1		11	11	11	4.0
+protein_14_3_3	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,fhep,gsal,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		1		7	7	10	0.0
+protein_14_3_3	signature	smed	tip	smed_Neodermata	smed	10.0	1		10	10	10	3.0
+protein_14_3_3	signature	Neodermata	internal	smed_Neodermata	egra,emul,fhep,gsal,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		7	7	7	0.0
+protein_14_3_3	signature	gsal	tip	Neodermata	gsal	7.0	1		7	7	7	0.0
+protein_14_3_3	signature	Trematoda_Cestoda	internal	Neodermata	egra,emul,fhep,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		1		7	7	7	0.0
+protein_14_3_3	signature	Trematoda	internal	Trematoda_Cestoda	fhep,sman		1		7	7	7	0.0
+protein_14_3_3	signature	sman	tip	Trematoda	sman	5.0	1		5	5	5	-2.0
+protein_14_3_3	signature	fhep	tip	Trematoda	fhep	12.0	1		12	12	12	5.0
+protein_14_3_3	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1		7	7	7	0.0
+protein_14_3_3	signature	mcor	tip	Cestoda	mcor	7.0	1		7	7	7	0.0
+protein_14_3_3	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	-1.0
+protein_14_3_3	signature	hmic	tip	n0	hmic	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+protein_14_3_3	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+protein_14_3_3	signature	htae	tip	Hydatigera_Taenia	htae	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		6	6	6	0.0
+protein_14_3_3	signature	tsol_wbps	tip	Taenia	tsol_wbps	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	n1	internal	Taenia	tasi,tmul,tsag		1		6	6	6	0.0
+protein_14_3_3	signature	tmul	tip	n1	tmul	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	n2	internal	n1	tasi,tsag		1		6	6	6	0.0
+protein_14_3_3	signature	tsag	tip	n2	tsag	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	tasi	tip	n2	tasi	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	Echinococcus	internal	Taeniidae	egra,emul		1		6	6	6	0.0
+protein_14_3_3	signature	emul	tip	Echinococcus	emul	6.0	1		6	6	6	0.0
+protein_14_3_3	signature	egra	tip	Echinococcus	egra	6.0	1		6	6	6	0.0
+protein_14_3_3	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+protein_14_3_3	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	hmic	tip	n0	hmic	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tmul	tip	n1	tmul	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tsag	tip	n2	tsag	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	tasi	tip	n2	tasi	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	0.0	0		0	0	0	0.0
+protein_14_3_3	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncosphere_antigen_family_OAF	signature	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	mcor	tip	Cestoda	mcor	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	hmic	tip	n0	hmic	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1	gain	16	16	23	16.0
+oncosphere_antigen_family_OAF	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		36	36	36	20.0
+oncosphere_antigen_family_OAF	signature	htae	tip	Hydatigera_Taenia	htae	36.0	1		36	36	36	0.0
+oncosphere_antigen_family_OAF	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		42	42	42	6.0
+oncosphere_antigen_family_OAF	signature	tsol_wbps	tip	Taenia	tsol_wbps	42.0	1		42	42	42	0.0
+oncosphere_antigen_family_OAF	signature	n1	internal	Taenia	tasi,tmul,tsag		1		59	59	71	17.0
+oncosphere_antigen_family_OAF	signature	tmul	tip	n1	tmul	86.0	1		86	86	86	27.0
+oncosphere_antigen_family_OAF	signature	n2	internal	n1	tasi,tsag		1		59	59	71	0.0
+oncosphere_antigen_family_OAF	signature	tsag	tip	n2	tsag	59.0	1		59	59	59	0.0
+oncosphere_antigen_family_OAF	signature	tasi	tip	n2	tasi	71.0	1		71	71	71	12.0
+oncosphere_antigen_family_OAF	signature	Echinococcus	internal	Taeniidae	egra,emul		1		16	16	23	0.0
+oncosphere_antigen_family_OAF	signature	emul	tip	Echinococcus	emul	16.0	1		16	16	16	0.0
+oncosphere_antigen_family_OAF	signature	egra	tip	Echinococcus	egra	23.0	1		23	23	23	7.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	hmic	tip	n0	hmic	0.0	0		0	0	0	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1	gain	10	10	14	10.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		10	10	14	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	10.0	1		10	10	10	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		23	23	23	13.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	23.0	1		23	23	23	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		30	30	30	7.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tmul	tip	n1	tmul	49.0	1		49	49	49	19.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		30	30	30	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tsag	tip	n2	tsag	30.0	1		30	30	30	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	tasi	tip	n2	tasi	30.0	1		30	30	30	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		14	14	14	4.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	14.0	1		14	14	14	0.0
+oncosphere_antigen_family_OAF	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	14.0	1		14	14	14	0.0
+oncA_like_FnIII_group	signature	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncA_like_FnIII_group	signature	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	0	0	5	0.0
+oncA_like_FnIII_group	signature	mcor	tip	Cestoda	mcor	5.0	1		5	5	5	5.0
+oncA_like_FnIII_group	signature	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	5	0.0
+oncA_like_FnIII_group	signature	hmic	tip	n0	hmic	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	signature	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		2	2	13	2.0
+oncA_like_FnIII_group	signature	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		18	18	19	16.0
+oncA_like_FnIII_group	signature	htae	tip	Hydatigera_Taenia	htae	19.0	1		19	19	19	1.0
+oncA_like_FnIII_group	signature	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		18	18	19	0.0
+oncA_like_FnIII_group	signature	tsol_wbps	tip	Taenia	tsol_wbps	18.0	1		18	18	18	0.0
+oncA_like_FnIII_group	signature	n1	internal	Taenia	tasi,tmul,tsag		1		47	47	70	29.0
+oncA_like_FnIII_group	signature	tmul	tip	n1	tmul	89.0	1		89	89	89	42.0
+oncA_like_FnIII_group	signature	n2	internal	n1	tasi,tsag		1		47	47	70	0.0
+oncA_like_FnIII_group	signature	tsag	tip	n2	tsag	70.0	1		70	70	70	23.0
+oncA_like_FnIII_group	signature	tasi	tip	n2	tasi	47.0	1		47	47	47	0.0
+oncA_like_FnIII_group	signature	Echinococcus	internal	Taeniidae	egra,emul		1		2	2	13	0.0
+oncA_like_FnIII_group	signature	emul	tip	Echinococcus	emul	2.0	1		2	2	2	0.0
+oncA_like_FnIII_group	signature	egra	tip	Echinococcus	egra	13.0	1		13	13	13	11.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	root	internal		egra,emul,hmic,hsap,htae,mcor,mlig,sman,smed,sscr,tasi,tmul,tsag,tsol_wbps		0		0	0	0	
+oncA_like_FnIII_group	signature_secreted_or_membrane	Mammalia	internal	root	hsap,sscr		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	hsap	tip	Mammalia	hsap	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	sscr	tip	Mammalia	sscr	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	Platyhelminthes	internal	root	egra,emul,hmic,htae,mcor,mlig,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	mlig	tip	Platyhelminthes	mlig	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	smed_Neodermata	internal	Platyhelminthes	egra,emul,hmic,htae,mcor,sman,smed,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	smed	tip	smed_Neodermata	smed	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	Trematoda_Cestoda	internal	smed_Neodermata	egra,emul,hmic,htae,mcor,sman,tasi,tmul,tsag,tsol_wbps		0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	sman	tip	Trematoda_Cestoda	sman	0.0	0		0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	Cestoda	internal	Trematoda_Cestoda	egra,emul,hmic,htae,mcor,tasi,tmul,tsag,tsol_wbps		1	gain	0	0	2	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	mcor	tip	Cestoda	mcor	2.0	1		2	2	2	2.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	n0	internal	Cestoda	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	2	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	hmic	tip	n0	hmic	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	Taeniidae	internal	n0	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		0	0	3	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	Hydatigera_Taenia	internal	Taeniidae	htae,tasi,tmul,tsag,tsol_wbps		1		4	4	4	4.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	htae	tip	Hydatigera_Taenia	htae	4.0	1		4	4	4	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	Taenia	internal	Hydatigera_Taenia	tasi,tmul,tsag,tsol_wbps		1		4	4	4	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tsol_wbps	tip	Taenia	tsol_wbps	4.0	1		4	4	4	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	n1	internal	Taenia	tasi,tmul,tsag		1		19	19	27	15.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tmul	tip	n1	tmul	39.0	1		39	39	39	20.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	n2	internal	n1	tasi,tsag		1		19	19	27	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tsag	tip	n2	tsag	27.0	1		27	27	27	8.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	tasi	tip	n2	tasi	19.0	1		19	19	19	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	Echinococcus	internal	Taeniidae	egra,emul		1		0	0	3	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	emul	tip	Echinococcus	emul	0.0	0	loss	0	0	0	0.0
+oncA_like_FnIII_group	signature_secreted_or_membrane	egra	tip	Echinococcus	egra	3.0	1		3	3	3	3.0

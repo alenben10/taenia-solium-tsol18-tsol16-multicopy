@@ -1,0 +1,7 @@
+family_id	family_label	tier	interpro_accessions	reason
+taeniid_onco_antigen	Taeniid oncosphere antigens (TSOL18/TSOL45/TSOL16/EG95 family; FnIII-like)	core_adhesion		no Pfam accession in config/adhesion_families.tsv; membership is by curated positive controls + antigen-family homology (OAF; see results/antigen_family/)
+selectin	Selectins (L-, E-, P-selectin)	core_adhesion	IPR002396	no Pfam accession in config/adhesion_families.tsv; membership is by InterPro only (IPR002396)
+alpha_catulin	Alpha-catulin (CTNNAL1)	junction_cytoplasmic	IPR030045	no Pfam accession in config/adhesion_families.tsv; membership is by InterPro only (IPR030045)
+catenin	Catenins (alpha, beta/plakoglobin, p120/delta, plakophilin)	junction_cytoplasmic	IPR001033;IPR013284;IPR028435	no Pfam accession in config/adhesion_families.tsv; membership is by InterPro only (IPR001033;IPR013284;IPR028435)
+cam_named	Named cell adhesion molecules (name route only)	core_adhesion		no Pfam accession in config/adhesion_families.tsv; membership is by UniProt protein-name route only (no domain signature)
+lectin_other	Other lectins (name route only; heterogeneous)	core_adhesion		no Pfam accession in config/adhesion_families.tsv; membership is by UniProt protein-name route only (no domain signature)

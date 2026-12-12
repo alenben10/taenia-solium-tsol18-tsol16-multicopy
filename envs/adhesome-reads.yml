@@ -1,0 +1,39 @@
+# adhesome-reads: read mapping / depth / variant environment (workflow/12_reads).
+# Hand-written spec; versions pinned to what libmamba solved on 2026-12-11.
+# Full lock: environment.lock.yml (conda env export); exact URLs+md5: environment.explicit.txt.
+# Create: conda env create --solver libmamba -f workflow/12_reads/environment.yml
+name: adhesome-reads
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11.18
+  - bwa-mem2=2.3
+  - samtools=1.24
+  - bcftools=1.24
+  - htslib=1.24
+  - mosdepth=0.3.14
+  - fastp=1.4.0
+  - sra-tools=3.4.1
+  - seqkit=2.14.0
+  - bedtools=2.31.1
+  - minimap2=2.31
+  - freebayes=1.3.10
+  - whatshap=2.8
+  - kmer-jellyfish=2.3.1
+  - genomescope2=2.0.1
+  - barrnap=1.10.6
+  - blast=2.17.0
+  - diamond=2.2.9
+  - mafft=7.526
+  - numpy=2.4.6
+  - pandas=3.1.2
+  - scipy=1.17.1
+  - statsmodels=0.15.0
+  - matplotlib=3.11.2
+  - pysam=0.24.1
+  - biopython=1.88
+  - pyfaidx=0.9.4
+  - entrez-direct=26.0
+  - pigz=2.8

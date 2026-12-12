@@ -1,0 +1,13 @@
+check	value	status
+all_16_prototypes_included	16	PASS
+named_type_18K_in_both_halves	n=3;reference=1;heldout=2	NA (<4 units; not required)
+named_type_16K_in_both_halves	n=2;reference=1;heldout=1	NA (<4 units; not required)
+named_type_45W_d1_in_both_halves	n=12;reference=6;heldout=6	PASS
+named_type_45W_d2_in_both_halves	n=12;reference=6;heldout=6	PASS
+named_type_Tso31_d1_in_both_halves	n=2;reference=1;heldout=1	NA (<4 units; not required)
+named_type_Tso31_d2_in_both_halves	n=1;reference=0;heldout=1	NA (<4 units; not required)
+named_type_EG95_in_both_halves	n=3;reference=1;heldout=2	NA (<4 units; not required)
+named_type_oncB_in_both_halves	n=1;reference=1;heldout=0	NA (<4 units; not required)
+no_candidate_gene_in_reference_or_oncA_sets	0	PASS
+max_seg_len	240	PASS
+n_total	306	target ~300-330

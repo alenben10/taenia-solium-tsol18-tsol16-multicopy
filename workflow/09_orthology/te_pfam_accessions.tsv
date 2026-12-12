@@ -1,0 +1,46 @@
+pfam_acc	pfam_name	te_class	rule	reason
+PF00078	RVT_1	retroelement_RT	flag	reverse transcriptase (RNA-dependent DNA polymerase) of LINE / LTR retrotransposons; cellular RTs (telomerase TERT) carry PF12009/PF11474 in addition and are rare; any member with RVT_1 is treated as TE-derived
+PF07727	RVT_2	retroelement_RT	flag	reverse transcriptase of Ty1/copia-type LTR retrotransposons
+PF13456	RVT_3	retroelement_RT	flag	reverse transcriptase-like (RNase H-like fold of retroelement polyproteins)
+PF13966	zf-RVT	retroelement_RT	flag	zinc-binding domain of retroelement reverse transcriptases
+PF17917	RT_RNaseH	retroelement_RT	flag	RNase H-like domain found in reverse transcriptase (LTR retroelement polyproteins)
+PF17919	RT_RNaseH_2	retroelement_RT	flag	RNase H-like domain found in reverse transcriptase (LTR retroelement polyproteins)
+PF00665	rve	retroelement_integrase	flag	integrase core domain (LTR retrotransposons / retroviruses; also DDE transposases)
+PF17921	Integrase_H2C2	retroelement_integrase	flag	integrase zinc-binding domain of LTR retroelements
+PF22938	Integrase_p58_C	retroelement_integrase	flag	integrase p58 C-terminal domain (LTR retroelement polyproteins)
+PF13975	gag-asp_proteas	retroelement_protease	flag	gag-polyprotein putative aspartyl protease (LTR retroelements)
+PF00077	RVP	retroelement_protease	flag	retroviral aspartyl protease (LTR retroelement polyproteins)
+PF05380	Pao_retrotransp	retroelement_RT	flag	Pao/BEL retrotransposon RNase H-like domain
+PF14529	Exo_endo_phos_2	retroelement_endonuclease	flag	Pfam description 'Endonuclease-reverse transcriptase': the APE-type endonuclease of non-LTR (LINE) retrotransposons
+PF03184	DDE_1	DNA_transposon	flag	DDE superfamily endonuclease (pogo/Tc1-mariner-type transposases)
+PF13358	DDE_3	DNA_transposon	flag	DDE superfamily endonuclease (Tc1/mariner-type transposases)
+PF13359	DDE_Tnp_4	DNA_transposon	flag	DDE superfamily endonuclease (PIF/Harbinger transposases)
+PF13843	DDE_Tnp_1_7	DNA_transposon	flag	transposase IS4 / piggyBac-type DDE domain
+PF01359	Transposase_1	DNA_transposon	flag	mariner transposase (partial DDE domain)
+PF05699	Dimer_Tnp_hAT	DNA_transposon	flag	hAT family transposase C-terminal dimerisation region
+PF10683	DBD_Tnp_Hermes	DNA_transposon	flag	Hermes (hAT) transposase DNA-binding domain
+PF14214	Helitron_like_N	DNA_transposon	flag	Helitron helicase-like domain at N-terminus (rolling-circle transposons)
+PF10551	MULE	DNA_transposon	flag	MULE (Mutator-like) transposase domain
+PF02992	Transposase_21	DNA_transposon	flag	transposase family tnp2 (CACTA/En-Spm)
+PF12017	Tnp_P_element	DNA_transposon	flag	P-element transposase-like HTH domain
+PF12762	DDE_Tnp_IS1595	DNA_transposon	flag	ISXO2-like transposase domain
+PF13842	zf-Tnp_2	DNA_transposon	flag	DDE_Tnp_1-like (piggyBac) zinc finger
+PF17906	HTH_48	DNA_transposon	flag	HTH domain of Mos1 (mariner) transposase
+PF18758	KDZ	DNA_transposon	flag	Kyakuja-Dileera-Zisupton transposase
+PF25787	HTH_SB	DNA_transposon	flag	Sleeping Beauty (Tc1) transposase HTH domain
+PF03221	HTH_Tnp_Tc5	DNA_transposon	flag	Tc5 transposase DNA-binding domain
+PF00075	RNase_H	rt_context	rt_context_only	RNase H also occurs in cellular RNASEH1; counted as TE evidence only together with a flagged RT domain in the same protein, which flags the protein anyway (so it never flags on its own)
+PF03372	Exo_endo_phos	rt_context	rt_context_only	endonuclease/exonuclease/phosphatase fold also occurs in cellular APEX, INPP5, SMPD, CNOT6 etc.; TE evidence only together with RVT in the same protein (never flags on its own)
+PF22669	Exo_endo_phos2	rt_context	rt_context_only	as Exo_endo_phos (never flags on its own)
+PF05485	THAP	excluded	no	THAP zinc finger is the DNA-binding domain of many cellular transcription factors (THAP1-11); only THAP9 is transposase-derived, so the domain alone is not TE evidence
+PF04218	CENP-B_N	excluded	no	DNA-binding domain shared by pogo transposases and domesticated cellular genes (CENP-B, JRK, TIGD); ambiguous
+PF05225	HTH_psq	excluded	no	generic helix-turn-helix (psq) also in cellular transcription factors
+PF13384	HTH_23	excluded	no	generic homeodomain-like HTH
+PF00385	Chromo	excluded	no	chromodomain: cellular chromatin proteins (also in some LTR integrases, ambiguous)
+PF01541	GIY-YIG	excluded	no	GIY-YIG nuclease: cellular (SLX1, ANKLE1) and Penelope; ambiguous
+PF14291	DUF4371	excluded	no	ZMYM1/FAM200 RNase H-like domain of domesticated cellular proteins
+PF21787	TNP-like_RNaseH_N	excluded	no	TNP-like RNase H domain whose TE versus domesticated origin could not be verified; not used
+PF09668	Asp_protease	excluded	no	DDI1-type cellular aspartyl protease
+PF13650	Asp_protease_2	excluded	no	generic aspartyl protease fold (cellular and retroelement); ambiguous
+PF00589	Phage_integrase	excluded	no	tyrosine recombinase of bacteriophages/bacteria (contamination marker, not a metazoan TE)
+PF03732	PEG10_N-capsid	excluded	no	formerly 'Retrotrans_gag'; in Pfam 39 renamed PEG10_N-capsid (domesticated gag of mammalian PEG10); hits only the two host proteomes here (1 each), none in flatworms

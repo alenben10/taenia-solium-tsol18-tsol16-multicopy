@@ -1,0 +1,30 @@
+tool	version	build	channel	how_obtained	version_reported_by_tool	reported_by	note
+python	3.11.18	h5f976f7_0_cpython	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	3.11.18	python --version	consistent
+bwa-mem2	2.3	he70b90d_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.2.1	bwa-mem2 version	MISMATCH: bioconda package 2.3 installs a binary that reports 2.2.1; BAM @PG headers record VN:2.2.1. Cite as 'bwa-mem2 2.2.1 (bioconda package 2.3, build he70b90d_0)'.
+samtools	1.24	h9dcdb79_1	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	1.24	samtools --version	consistent
+bcftools	1.24	h487d631_1	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	1.24	bcftools --version	consistent
+htslib	1.24	ha79157c_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	1.24	bcftools --version (htslib line)	consistent
+mosdepth	0.3.14	h87be163_2	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	0.3.14	mosdepth --version	consistent
+fastp	1.4.0	h43da1c4_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	1.4.0	fastp --version	consistent
+sra-tools	3.4.1	2_linux_64	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	3.4.1	fasterq-dump --version	consistent
+seqkit	2.14.0	hb192632_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	v2.14.0	seqkit version	consistent
+bedtools	2.31.1	h13024bc_3	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	v2.31.1	bedtools --version	consistent
+minimap2	2.31	h118bc1c_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.31-r1302	minimap2 --version	consistent
+freebayes	1.3.10	h3752d28_1	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	v1.3.10	freebayes --version	consistent
+whatshap	2.8	py311h3cb736e_1	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.8	whatshap --version	consistent
+kmer-jellyfish	2.3.1	py311pl5321he264feb_6	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.3.1	jellyfish --version	consistent
+genomescope2	2.0.1	py313r44hdfd78af_1	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.0	genomescope2 --version	package 2.0.1; the script prints 2.0 (no patch level). Not used in any result.
+barrnap	1.10.6	pl5321hdfd78af_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	1.10.5	barrnap --version (env bin on PATH; needs the env's perl)	MISMATCH: bioconda package 1.10.6; the barrnap script reports 1.10.5. barrnap was not run by default (README_depth.md).
+blast	2.17.0	hb02a186_1	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.17.0+	blastn -version	consistent
+diamond	2.2.9	he361c42_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.2.9	diamond version	consistent
+mafft	7.526	h4bc722e_0	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	v7.526	mafft --version	consistent
+numpy	2.4.6	py311h2e04523_0	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.4.6	python -c 'import numpy; print(__version__)'	consistent
+pandas	3.1.2	np2py311h1e9b377_1	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	3.1.2	python -c 'import pandas; print(__version__)'	consistent
+scipy	1.17.1	py311hbe70eeb_1	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	1.17.1	python -c 'import scipy; print(__version__)'	consistent
+statsmodels	0.15.0	np2py311h98b8029_2	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	0.15.0	python -c 'import statsmodels; print(__version__)'	consistent
+matplotlib	3.11.2	py311h38be061_2	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	3.11.2	python -c 'import matplotlib; print(__version__)'	consistent
+pysam	0.24.1	py311h5f69268_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	0.24.1	python -c 'import pysam; print(__version__)'	consistent
+biopython	1.88	py311h0d48ccd_3	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	1.88	python -c 'import Bio; print(__version__)'	consistent
+pyfaidx	0.9.4	pyhdfd78af_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	0.9.4	python -c 'import pyfaidx; print(__version__)'	consistent
+entrez-direct	26.0	h1079eea_0	bioconda	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	26.0	efetch -version	consistent
+pigz	2.8	h421ea60_2	conda-forge	conda env adhesome-reads (bioconda/conda-forge, libmamba solver; see workflow/12_reads/environment.lock.yml)	2.8	pigz --version	consistent

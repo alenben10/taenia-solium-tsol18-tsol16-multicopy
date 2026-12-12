@@ -1,3 +1,5 @@
+# SUPERSEDED - 2024 BLASTX pipeline (package metadata, v1.0.0), kept for provenance; values unchanged.
+# The v2 study is in workflow/ (environments: workflow/00_env and the module READMEs); see docs/LEGACY.md.
 [build-system]
 requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
@@ -39,6 +41,6 @@ notebooks = [
 where = ["."]
 include = ["src*", "analysis*"]
 
-[tool.pytest.ini_options]
-pythonpath = ["."]
-testpaths = ["tests"]
+# [tool.pytest.ini_options] was removed (2026-12, review R3-37): the repository-wide pytest configuration is
+# pytest.ini at the root (it takes precedence over this file). The old block (pythonpath = ["."],
+# testpaths = ["tests"]) collected the legacy GPU end-to-end test by default.

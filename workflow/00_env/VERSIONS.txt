@@ -1,0 +1,27 @@
+# Tool versions in conda env 'adhesome' (/home/berg/anaconda3/envs/adhesome)
+# Recorded: 2026-12-11T17:00:09Z on Linux 6.17.0-35-generic x86_64
+# Each line: tool<TAB>reported version (first non-empty line of --version / equivalent)
+python	Python 3.11.18
+hmmer	# HMMER 3.4 (Aug 2023); http://hmmer.org/
+seqkit	seqkit v2.14.0
+bedtools	bedtools v2.31.1
+gffread	0.12.9
+miniprot	0.18-r281
+diamond	diamond version 2.2.9
+mafft	v7.526 (2024/Apr/26)
+trimal	trimAl v1.5.rev1 build[2025-11-25]
+iqtree	IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+orthofinder	OrthoFinder orthofinder-3.2-hdfd78af_0 (orthofinder -h OK)
+compleasm	compleasm 0.2.10
+ncbi-datasets	datasets version: 18.42.0
+pytest	pytest 9.2.0
+curl	curl 8.24.0 (x86_64-conda-linux-gnu) libcurl/8.24.0 OpenSSL/3.6.5 zlib/1.3.2 zstd/1.6.0 libpsl/0.23.1 libssh2/1.11.1 nghttp2/1.71.0 mit-krb5/1.22.3
+pigz	pigz 2.8
+py:pandas	3.1.2
+py:numpy	2.4.6
+py:scipy	1.17.1
+py:statsmodels	0.15.0
+py:matplotlib	3.11.2
+py:seaborn	0.13.2
+py:biopython	1.88
+py:pyhmmer	0.12.3

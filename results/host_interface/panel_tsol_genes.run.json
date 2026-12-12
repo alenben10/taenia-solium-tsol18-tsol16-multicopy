@@ -1,0 +1,63 @@
+{
+  "egg_libraries": [
+    "SRR14668032",
+    "SRR14668033"
+  ],
+  "inputs": {
+    "results/expression/gene_stage_summary.tsv": "b9a262b568a6a9fd336d7e06205cf438",
+    "results/expression/salmon_gene_counts.tsv": "73e2c22add551ae28d95b7284da961f3",
+    "results/expression/salmon_gene_tpm.tsv": "1eb8ae26800f878e404c4d7b64818c6f",
+    "results/host_interface/panel_membership_all_species.tsv": "b062adaf9f5f78d475a25b3ccfbd6e03",
+    "results/integrated/tsol_adhesome_master.tsv": "5ffce18e725c29bd0c9b94c4847350f5",
+    "results/orthology/tsol_gene_orthology.tsv": "25fdbab5f68b7587b560034d18a281f6",
+    "results/orthology/tsol_host_similarity.tsv": "2ee2df84bf078232e1e1261a92cdd366"
+  },
+  "n_genes": 174,
+  "n_nonegg_libraries": 31,
+  "nonegg_libraries": [
+    "SRR32203154",
+    "SRR32203153",
+    "SRR32203152",
+    "SRR32203157",
+    "SRR32203156",
+    "SRR32203155",
+    "SRR32203141",
+    "SRR32203140",
+    "SRR32203139",
+    "SRR32203144",
+    "SRR32203143",
+    "SRR32203142",
+    "SRR32203147",
+    "SRR32203146",
+    "SRR32203145",
+    "SRR32203150",
+    "SRR32203149",
+    "SRR32203148",
+    "SRR32203151",
+    "SRR32203159",
+    "SRR32203158",
+    "SRR28957005",
+    "SRR28957004",
+    "SRR28957003",
+    "SRR28956999",
+    "SRR28957006",
+    "SRR28956998",
+    "SRR28957002",
+    "SRR28957001",
+    "SRR28957000",
+    "SRR3745304"
+  ],
+  "oaf_members": {
+    "md5": "3490b892ef382a63b859430d0142d7ce",
+    "path": "results/antigen_family/proteome_family_members.tsv"
+  },
+  "onca_like": {
+    "md5": "d162698a2e815419357e9de572d3b03f",
+    "path": "results/antigen_family/proteome_oncA_like.tsv"
+  },
+  "reconciliation": {
+    "md5": "46397364a78475e071e2b96be73b6b58",
+    "path": "results/integrated/antigen_family_reconciliation.tsv"
+  },
+  "script": "workflow/14_host_interface/21_panel_tsol_genes.py"
+}

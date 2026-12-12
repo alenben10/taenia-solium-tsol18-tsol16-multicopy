@@ -1,3 +1,6 @@
+# SUPERSEDED - 2024 BLASTX pipeline test, kept for provenance (see docs/LEGACY.md and tests/README.md).
+# The v2 study is in workflow/ and its tests are tests/v2 and workflow/*/tests. Collected only with
+# ADHESOME_RUN_LEGACY=1 or when this file is named explicitly on the pytest command line.
 """Tests for protein family classification and reference FASTA counting."""
 
 from __future__ import annotations
@@ -13,6 +16,9 @@ from src.families import (
     get_protein_families,
     parse_family_list,
 )
+
+# 2024 pipeline: every test in this module carries the 'legacy' marker (see pytest.ini / tests/README.md).
+pytestmark = pytest.mark.legacy
 
 EXPECTED_CANONICAL_FAMILIES = (
     "Adhesin",

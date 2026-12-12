@@ -1,0 +1,30 @@
+# library validation 2026-12-11T18:39:49Z
+PASS	manifest: accepted downloads have received == expected	
+PASS	manifest: single UniProt release	2026_04
+PASS	metadata: main rows == assemble stats	2024983
+PASS	metadata: no taxid 6204 in main library	
+PASS	metadata: self set is all taxid 6204	318
+PASS	metadata: main and self disjoint	
+PASS	fasta: library_main ids == metadata accessions	
+PASS	fasta: self_set ids == self metadata	
+PASS	controls: all 37 present in the right set with expected taxid	
+PASS	metadata: every row has a route	
+PASS	metadata: primary family assigned (unassigned share < 1%)	unassigned=247
+PASS	nr100: every main accession in exactly one identical-sequence group	
+PASS	nr100: fasta has one sequence per group	
+PASS	c90: members cover every main accession exactly once	
+PASS	c90: representative fasta == reps in members table	1013880
+PASS	c90: flatworm/control sequences never absorbed into an unprotected representative	0 violations
+PASS	c90: protected representatives absorb nothing but identical sequences	0 identical non-flatworm copies
+PASS	c90: mmseqs DB entries == representatives	1013880
+PASS	c70: members cover every main accession exactly once	
+PASS	c70: representative fasta == reps in members table	627922
+PASS	c70: flatworm/control sequences never absorbed into an unprotected representative	0 violations
+PASS	c70: protected representatives absorb nothing but identical sequences	0 identical non-flatworm copies
+PASS	c70: mmseqs DB entries == representatives	627922
+PASS	c50: members cover every main accession exactly once	
+PASS	c50: representative fasta == reps in members table	444769
+PASS	c50: flatworm/control sequences never absorbed into an unprotected representative	0 violations
+PASS	c50: protected representatives absorb nothing but identical sequences	0 identical non-flatworm copies
+PASS	c50: mmseqs DB entries == representatives	444769
+PASS	self_set: mmseqs DB entries == self set	318

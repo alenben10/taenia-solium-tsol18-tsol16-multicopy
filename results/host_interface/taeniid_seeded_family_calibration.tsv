@@ -1,0 +1,43 @@
+family_id	pfam_acc	species_tag	group	ga_seq_bits	n_reported_hits_E10	n_seq_score_ge_GA	n_panel_members_clan_resolved_GA	best_seq_bits	best_seq_gene	best_below_GA_bits	best_below_GA_gene	min_member_seq_bits	lowest_scoring_cestode_member	best_noncestode_bits	best_noncestode_hit	ga_minus_best_noncestode_bits	calibration_status
+gp50	PF18997	tsol_wbps	Taeniidae	27.4	30	25	25	246.1	TsM_000313800	24.6	TsM_000341700	46.7					
+taeniidae_antigen_8kDa	PF05596	tsol_wbps	Taeniidae	31.9	13	11	11	88.3	TsM_000847900	22.6	TsM_000803200	35.4					
+gp50	PF18997	tsol_gb	Taeniidae (GenBank annot.)	27.4	29	24	24	246.2	TSMEX_005001	24.5	TSMEX_010850	50.7					
+taeniidae_antigen_8kDa	PF05596	tsol_gb	Taeniidae (GenBank annot.)	31.9	9	8	8	85.2	TSMEX_004722	17.6	TSMEX_004541	35.4					
+gp50	PF18997	tsag	Taeniidae	27.4	86	83	83	427	TSAs00133g09155	23.5	TSAs00409g11114	42.2					
+taeniidae_antigen_8kDa	PF05596	tsag	Taeniidae	31.9	55	34	28	113.8	TSAs00697g11980	31.7	TSAs00229g10117	33.6					
+gp50	PF18997	tasi	Taeniidae	27.4	80	76	75	328.6	TASs00379g10226	24.8	TASs00550g10830	34.5					
+taeniidae_antigen_8kDa	PF05596	tasi	Taeniidae	31.9	30	15	14	115.5	TASs01167g11963	28	TASs00861g11520	32.3					
+gp50	PF18997	tmul	Taeniidae	27.4	63	57	56	437.4	Tm4G010413	22.8	Tm2G007087	28.7					
+taeniidae_antigen_8kDa	PF05596	tmul	Taeniidae	31.9	58	43	37	87.8	Tm4G010560	30.8	Tm4G009721	33.1					
+gp50	PF18997	htae	Taeniidae	27.4	10	10	9	236.2	TTAC_0000976001	NA		36.5					
+taeniidae_antigen_8kDa	PF05596	htae	Taeniidae	31.9	4	4	4	88.9	TTAC_0001102701	NA		74.7					
+gp50	PF18997	emul	Taeniidae	27.4	26	25	24	271.7	EmuJ_000401200	23.2	EmuJ_000131300	31.2					
+taeniidae_antigen_8kDa	PF05596	emul	Taeniidae	31.9	13	10	10	88	EmuJ_000381800	25.2	EmuJ_000550500	33.6					
+gp50	PF18997	egra	Taeniidae	27.4	7	7	7	524.5	ECG_07563	NA		45.5					
+taeniidae_antigen_8kDa	PF05596	egra	Taeniidae	31.9	10	9	9	88	ECG_08342	14.5	ECG_00354	64.6					
+gp50	PF18997	hmic	other cestode	27.4	44	41	41	278.5	HmN_003037040	26.7	HmN_003023370	29.3					
+taeniidae_antigen_8kDa	PF05596	hmic	other cestode	31.9	10	7	7	84.9	HmN_000893100	13.7	HmN_003022240	68.5					
+gp50	PF18997	mcor	other cestode	27.4	2	0	0	22.5	MCU_002895	22.5	MCU_002895	NA					
+taeniidae_antigen_8kDa	PF05596	mcor	other cestode	31.9	6	1	1	36.5	MCU_004798	30.2	MCU_004796	36.5					
+gp50	PF18997	sman	trematode	27.4	1	0	0	16.7	Smp_347040	16.7	Smp_347040	NA					
+taeniidae_antigen_8kDa	PF05596	sman	trematode	31.9	5	0	0	18.8	Smp_096790	18.8	Smp_096790	NA					
+gp50	PF18997	smed	free-living	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	smed	free-living	31.9	0	0	0	NA		NA		NA					
+gp50	PF18997	mlig	free-living	27.4	1	0	0	11.8	BOX15_Mlig031972g1	11.8	BOX15_Mlig031972g1	NA					
+taeniidae_antigen_8kDa	PF05596	mlig	free-living	31.9	0	0	0	NA		NA		NA					
+gp50	PF18997	hsap	host	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	hsap	host	31.9	5	0	0	14.4	HGNC:20437	14.4	HGNC:20437	NA					
+gp50	PF18997	sscr	host	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	sscr	host	31.9	5	0	0	13.9	ENSSSCG00000008383	13.9	ENSSSCG00000008383	NA					
+gp50	PF18997	gsal	monogenean	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	gsal	monogenean	31.9	0	0	0	NA		NA		NA					
+gp50	PF18997	fhep	trematode	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	fhep	trematode	31.9	4	0	0	14.6	FhHiC23_g10485	14.6	FhHiC23_g10485	NA					
+gp50	PF18997	mgig	lophotrochozoan outgroup	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	mgig	lophotrochozoan outgroup	31.9	1	0	0	14.7	G32304	14.7	G32304	NA					
+gp50	PF18997	lgig	lophotrochozoan outgroup	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	lgig	lophotrochozoan outgroup	31.9	5	0	0	18.6	LOTGIDRAFT_230092	18.6	LOTGIDRAFT_230092	NA					
+gp50	PF18997	ctel	lophotrochozoan outgroup	27.4	0	0	0	NA		NA		NA					
+taeniidae_antigen_8kDa	PF05596	ctel	lophotrochozoan outgroup	31.9	1	0	0	14.2	CapteG163441	14.2	CapteG163441	NA					
+gp50	PF18997	ALL	summary	27.4		348						28.7	tmul|Tm6G012201	16.7	sman|Smp_347040	10.7	ga_above_ceiling
+taeniidae_antigen_8kDa	PF05596	ALL	summary	31.9		142						32.3	tasi|TASs00415g10387	18.8	sman|Smp_096790	13.1	ga_above_ceiling

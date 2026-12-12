@@ -1,0 +1,7 @@
+model	model_length	reference	reference_description	reference_length	aligned_columns	identical	identity	query_coverage	subject_coverage	query_range	subject_range
+WBPS:TsM_001089500	180	AF267124.1_cds1	TSO45-4 gene record CDS (252 aa, two FnIII)	252	180	180	1	1	0.714	1-180	1-180
+WBPS:TsM_001089500	180	AF267119.1_cds1	TSO45-4B mRNA (152 aa, B-type: first FnIII exon skipped)	152	56	56	1	0.311	0.368	125-180	25-80
+WBPS:TsM_001089500	180	AF267115.1_cds1	TSO45-1A mRNA (253 aa)	253	178	108	0.6102	0.983	0.704	1-177	1-178
+curated:tsol_wbps:L011	183	AF267124.1_cds1	TSO45-4 gene record CDS (252 aa, two FnIII)	252	183	183	1	1	0.726	1-183	1-183
+curated:tsol_wbps:L011	183	AF267119.1_cds1	TSO45-4B mRNA (152 aa, B-type: first FnIII exon skipped)	152	59	59	1	0.322	0.388	125-183	25-83
+curated:tsol_wbps:L011	183	AF267115.1_cds1	TSO45-1A mRNA (253 aa)	253	183	110	0.6044	0.995	0.723	1-182	1-183

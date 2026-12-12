@@ -1,3 +1,6 @@
+# SUPERSEDED - 2024 BLASTX pipeline test, kept for provenance (see docs/LEGACY.md and tests/README.md).
+# The v2 study is in workflow/ and its tests are tests/v2 and workflow/*/tests. Collected only with
+# ADHESOME_RUN_LEGACY=1 or when this file is named explicitly on the pytest command line.
 """Tests for reference DB deduplication, optional coverage/bitscore modes, and dataset comparison."""
 
 from __future__ import annotations
@@ -14,6 +17,9 @@ from src.blast_parser import HspRecord
 from src.hsp_filters import compute_qcovhsp, compute_scovhsp, is_hsp_valid, select_best_hsp
 from src.prepare_reference_db import deduplicate_fasta_by_title
 from tests.conftest import build_blast_xml, make_hsp
+
+# 2024 pipeline: every test in this module carries the 'legacy' marker (see pytest.ini / tests/README.md).
+pytestmark = pytest.mark.legacy
 
 
 def test_deduplicate_fasta_by_title_removes_duplicates_and_counts(tmp_path: Path) -> None:

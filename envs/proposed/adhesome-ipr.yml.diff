@@ -1,0 +1,12 @@
+# PROPOSAL, not applied to any live environment (channel `defaults` -> `nodefaults`; packages from defaults must be re-solved from conda-forge)
+--- a/envs/adhesome-ipr.yml
++++ b/envs/proposed/adhesome-ipr.yml
+@@ -1,7 +1,7 @@
+ name: adhesome-ipr
+ channels:
+   - conda-forge
+-  - defaults
++  - nodefaults   # proposed (review minor 12): no Anaconda `defaults` channel
+ dependencies:
+   - _openmp_mutex=4.5
+   - alsa-lib=1.2.16.1

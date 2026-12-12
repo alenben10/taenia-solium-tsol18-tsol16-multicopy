@@ -1,0 +1,91 @@
+contig	start	end	locus_id	locus_key	strands	window_start	window_end	sources	oaf_loci	wbps_oaf_genes	wbps_oncA_like_genes	wbps_models_tested	family_loci_existing_model	n_models
+pathogen_TSM_contig_00083	189112	189411	SE001	pathogen_TSM_contig_00083:189112-189411	+	189112	189411	OAF_locus	tsol_wbps:O156				nan	1
+pathogen_TSM_contig_00365	48244	49165	SE002	pathogen_TSM_contig_00365:48244-49165	+	48244	49165	WBPS_OAF_gene		TsM_000383800		TsM_000383800		1
+pathogen_TSM_contig_00379	12872	13579	SE003	pathogen_TSM_contig_00379:12872-13579	+	12872	13579	WBPS_oncA_like_gene			TsM_000058400	TsM_000058400		1
+pathogen_TSM_contig_00392	73555	75157	SE004	pathogen_TSM_contig_00392:73555-75157	-	73555	75157	OAF_locus,WBPS_OAF_gene	tsol_wbps:L004	TsM_000501100		TsM_000501100	TsM_000501100	2
+pathogen_TSM_contig_00405	9893	13855	SE005	pathogen_TSM_contig_00405:9893-13855	-	9893	13855	WBPS_oncA_like_gene			TsM_000381700	TsM_000381700		1
+pathogen_TSM_contig_00664	6	564	SE006	pathogen_TSM_contig_00664:6-564	-	6	564	OAF_locus	tsol_wbps:L007				nan	1
+pathogen_TSM_contig_00694	17651	19242	SE007	pathogen_TSM_contig_00694:17651-19242	-	17651	19242	WBPS_oncA_like_gene			TsM_001204400	TsM_001204400		1
+pathogen_TSM_contig_00794	2	1301	SE008	pathogen_TSM_contig_00794:2-1301	-	2	1301	OAF_locus,WBPS_OAF_gene	tsol_wbps:L011	TsM_001089500		TsM_001089500	TsM_001089500	2
+pathogen_TSM_contig_00794	4729	6317	SE009	pathogen_TSM_contig_00794:4729-6317	-	4729	6317	OAF_locus	tsol_wbps:O158				nan	1
+pathogen_TSM_contig_00794	15174	17366	SE010	pathogen_TSM_contig_00794:15174-17366	-	15174	17366	OAF_locus,WBPS_OAF_gene	tsol_wbps:L012	TsM_000203200		TsM_000203200	TsM_000203200	2
+pathogen_TSM_contig_00794	21807	23111	SE011	pathogen_TSM_contig_00794:21807-23111	+	21807	23111	OAF_locus,WBPS_OAF_gene	tsol_wbps:L013	TsM_000203100		TsM_000203100	TsM_000203100	2
+pathogen_TSM_contig_00794	34966	36640	SE012	pathogen_TSM_contig_00794:34966-36640	+	34966	36640	OAF_locus,WBPS_OAF_gene	tsol_wbps:L014	TsM_000794200		TsM_000794200	TsM_000794200	2
+pathogen_TSM_contig_00797	2940	3272	SE013	pathogen_TSM_contig_00797:2940-3272	-	2940	3272	OAF_locus	tsol_wbps:O159				nan	1
+pathogen_TSM_contig_00831	1575	3320	SE014	pathogen_TSM_contig_00831:1575-3320	+	1575	3320	WBPS_oncA_like_gene			TsM_000905300	TsM_000905300		1
+pathogen_TSM_contig_00865	3069	7807	SE015	pathogen_TSM_contig_00865:3069-7807	-	3069	7807	OAF_locus,WBPS_OAF_gene	tsol_wbps:L019	TsM_001064500		TsM_001064500	TsM_001064500	2
+pathogen_TSM_contig_00906	21860	22610	SE016	pathogen_TSM_contig_00906:21860-22610	-	21860	22610	OAF_locus,WBPS_OAF_gene	tsol_wbps:L021	TsM_000778800		TsM_000778800	TsM_000778800	2
+pathogen_TSM_contig_00923	20544	21796	SE017	pathogen_TSM_contig_00923:20544-21796	+	20544	22426	OAF_locus	tsol_wbps:L022			TsM_000742100	TsM_000742100	2
+pathogen_TSM_contig_00923	28433	29577	SE018	pathogen_TSM_contig_00923:28433-29577	-	28433	29577	OAF_locus,WBPS_OAF_gene	tsol_wbps:L023	TsM_001171300		TsM_001171300	TsM_001171300	2
+pathogen_TSM_contig_01016	9224	11149	SE019	pathogen_TSM_contig_01016:9224-11149	-	9224	11149	OAF_locus,WBPS_OAF_gene	tsol_wbps:O162	TsM_000406700		TsM_000406700	nan	2
+pathogen_TSM_contig_01035	24807	26567	SE020	pathogen_TSM_contig_01035:24807-26567	-	24807	26567	WBPS_OAF_gene		TsM_000655300		TsM_000655300		1
+pathogen_TSM_contig_01050	878	2255	SE021	pathogen_TSM_contig_01050:878-2255	+	878	2255	WBPS_OAF_gene		TsM_001221200		TsM_001221200		1
+pathogen_TSM_contig_01050	23285	23656	SE022	pathogen_TSM_contig_01050:23285-23656	-	23285	23656	OAF_locus	tsol_wbps:O164				nan	1
+pathogen_TSM_contig_01105	5013	6229	SE023	pathogen_TSM_contig_01105:5013-6229	+	5013	6229	OAF_locus,WBPS_OAF_gene	tsol_wbps:L029	TsM_000195700		TsM_000195700	TsM_000195700	2
+pathogen_TSM_contig_01105	20699	21827	SE024	pathogen_TSM_contig_01105:20699-21827	-	20699	22293	OAF_locus	tsol_wbps:L030			TsM_001083500	TsM_001083500	2
+pathogen_TSM_contig_01192	2061	8203	SE025	pathogen_TSM_contig_01192:2061-8203	-	420	8203	OAF_locus,WBPS_OAF_gene	tsol_wbps:L033,tsol_wbps:L034	TsM_000912200		TsM_000912100,TsM_000912200	TsM_000912100,TsM_000912200;TsM_000912200	4
+pathogen_TSM_contig_01265	2903	4079	SE026	pathogen_TSM_contig_01265:2903-4079	+	2903	4079	OAF_locus,WBPS_OAF_gene	tsol_wbps:L038	TsM_000885400		TsM_000885400	TsM_000885400	2
+pathogen_TSM_contig_01265	18682	19160	SE027	pathogen_TSM_contig_01265:18682-19160	+	18682	19160	OAF_locus	tsol_wbps:L039				nan	1
+pathogen_TSM_contig_01319	28	1455	SE028	pathogen_TSM_contig_01319:28-1455	-	28	1455	WBPS_oncA_like_gene			TsM_000574100	TsM_000574100		1
+pathogen_TSM_contig_01319	12676	15132	SE029	pathogen_TSM_contig_01319:12676-15132	-	12676	15132	WBPS_oncA_like_gene			TsM_000495600	TsM_000495600		1
+pathogen_TSM_contig_01352	14818	15375	SE030	pathogen_TSM_contig_01352:14818-15375	-	14818	15375	OAF_locus	tsol_wbps:L046				nan	1
+pathogen_TSM_contig_01377	3283	5224	SE031	pathogen_TSM_contig_01377:3283-5224	+	3283	5224	OAF_locus,WBPS_OAF_gene	tsol_wbps:L047	TsM_001089600		TsM_001089600	TsM_001089600	2
+pathogen_TSM_contig_01386	15636	17302	SE032	pathogen_TSM_contig_01386:15636-17302	-	15636	17302	OAF_locus,WBPS_OAF_gene	tsol_wbps:L048	TsM_001192600		TsM_001192600	TsM_001192600	2
+pathogen_TSM_contig_01394	11070	13022	SE033	pathogen_TSM_contig_01394:11070-13022	-	11070	13022	WBPS_oncA_like_gene			TsM_000408700	TsM_000408700		1
+pathogen_TSM_contig_01408	1843	3132	SE034	pathogen_TSM_contig_01408:1843-3132	+	1843	3132	OAF_locus,WBPS_OAF_gene	tsol_wbps:L050	TsM_000390400		TsM_000390400	TsM_000390400	2
+pathogen_TSM_contig_01604	3773	4114	SE035	pathogen_TSM_contig_01604:3773-4114	-	2523	4315	OAF_locus	tsol_wbps:O170			TsM_001066600	nan	2
+pathogen_TSM_contig_01698	4296	7569	SE036	pathogen_TSM_contig_01698:4296-7569	+	4296	7569	OAF_locus,WBPS_oncA_like_gene	tsol_wbps:O172		TsM_000855200	TsM_000855200	nan	2
+pathogen_TSM_contig_01699	9012	9425	SE037	pathogen_TSM_contig_01699:9012-9425	+	9012	9425	OAF_locus	tsol_wbps:O173				nan	1
+pathogen_TSM_contig_01766	3823	4452	SE038	pathogen_TSM_contig_01766:3823-4452	-	3823	4452	OAF_locus	tsol_wbps:L056				nan	1
+pathogen_TSM_contig_01878	5158	7922	SE039	pathogen_TSM_contig_01878:5158-7922	+	5158	7922	OAF_locus,WBPS_OAF_gene	tsol_wbps:L060	TsM_000334200		TsM_000334200	TsM_000334200	2
+pathogen_TSM_contig_01894	4	3094	SE040	pathogen_TSM_contig_01894:4-3094	-	4	3094	OAF_locus,WBPS_OAF_gene	tsol_wbps:L062	TsM_000121200		TsM_000121200	TsM_000121200	2
+pathogen_TSM_contig_01936	3127	3924	SE041	pathogen_TSM_contig_01936:3127-3924	+	3127	3924	WBPS_oncA_like_gene			TsM_001183600	TsM_001183600		1
+pathogen_TSM_contig_01944	36	1747	SE042	pathogen_TSM_contig_01944:36-1747	-	36	1747	OAF_locus	tsol_wbps:L064				nan	1
+pathogen_TSM_contig_02078	876	2803	SE043	pathogen_TSM_contig_02078:876-2803	-	876	2803	OAF_locus,WBPS_OAF_gene	tsol_wbps:L066	TsM_000704700		TsM_000704700	TsM_000704700	2
+pathogen_TSM_contig_02100	4117	5500	SE044	pathogen_TSM_contig_02100:4117-5500	+	4117	5500	OAF_locus,WBPS_OAF_gene	tsol_wbps:O175	TsM_000621200		TsM_000621200	nan	2
+pathogen_TSM_contig_02189	2310	5878	SE045	pathogen_TSM_contig_02189:2310-5878	-	2310	5878	OAF_locus	tsol_wbps:L069				nan	1
+pathogen_TSM_contig_02230	3414	4212	SE046	pathogen_TSM_contig_02230:3414-4212	+	3414	4212	OAF_locus,WBPS_OAF_gene	tsol_wbps:O176	TsM_000308000		TsM_000308000	nan	2
+pathogen_TSM_contig_02309	954	3894	SE047	pathogen_TSM_contig_02309:954-3894	+	954	3894	OAF_locus,WBPS_oncA_like_gene	tsol_wbps:L072		TsM_000552000	TsM_000552000	TsM_000552000	2
+pathogen_TSM_contig_02321	89	3349	SE048	pathogen_TSM_contig_02321:89-3349	-	89	3349	WBPS_oncA_like_gene			TsM_000551300	TsM_000551300		1
+pathogen_TSM_contig_02359	2274	5472	SE049	pathogen_TSM_contig_02359:2274-5472	+	2274	5472	OAF_locus,WBPS_OAF_gene	tsol_wbps:L076	TsM_001033500		TsM_001033500	TsM_001033500	2
+pathogen_TSM_contig_02359	6930	7526	SE050	pathogen_TSM_contig_02359:6930-7526	+	6930	7526	OAF_locus,WBPS_OAF_gene	tsol_wbps:L077	TsM_001033600		TsM_001033600	TsM_001033600	2
+pathogen_TSM_contig_02479	5129	5398	SE051	pathogen_TSM_contig_02479:5129-5398	+	5129	5398	OAF_locus	tsol_wbps:O178				nan	1
+pathogen_TSM_contig_02541	3245	5749	SE052	pathogen_TSM_contig_02541:3245-5749	+	3245	5749	OAF_locus,WBPS_OAF_gene	tsol_wbps:L079	TsM_000130200		TsM_000130200	TsM_000130200	2
+pathogen_TSM_contig_02542	4402	6006	SE053	pathogen_TSM_contig_02542:4402-6006	-	4402	6006	OAF_locus	tsol_wbps:L080				nan	1
+pathogen_TSM_contig_02701	266	820	SE054	pathogen_TSM_contig_02701:266-820	-	266	820	OAF_locus	tsol_wbps:L083				nan	1
+pathogen_TSM_contig_02710	1712	4264	SE055	pathogen_TSM_contig_02710:1712-4264	-	1712	4264	OAF_locus,WBPS_OAF_gene	tsol_wbps:L084	TsM_000120000		TsM_000120000	TsM_000120000	2
+pathogen_TSM_contig_02714	4781	5146	SE056	pathogen_TSM_contig_02714:4781-5146	+	4781	5146	OAF_locus	tsol_wbps:L085				nan	1
+pathogen_TSM_contig_02782	301	786	SE057	pathogen_TSM_contig_02782:301-786	+	301	786	OAF_locus,WBPS_OAF_gene	tsol_wbps:L086	TsM_000808400		TsM_000808400	TsM_000808400	2
+pathogen_TSM_contig_02808	1712	2565	SE058	pathogen_TSM_contig_02808:1712-2565	+	1712	2565	WBPS_oncA_like_gene			TsM_000580600	TsM_000580600		1
+pathogen_TSM_contig_02813	4167	5389	SE059	pathogen_TSM_contig_02813:4167-5389	-	4167	5389	WBPS_OAF_gene		TsM_001069200		TsM_001069200		1
+pathogen_TSM_contig_02868	3989	4612	SE060	pathogen_TSM_contig_02868:3989-4612	+	3989	4612	WBPS_oncA_like_gene			TsM_000881300	TsM_000881300		1
+pathogen_TSM_contig_02900	366	1346	SE061	pathogen_TSM_contig_02900:366-1346	-	366	1346	OAF_locus,WBPS_OAF_gene	tsol_wbps:L093	TsM_001003000		TsM_001003000	TsM_001003000	2
+pathogen_TSM_contig_03094	146	262	SE062	pathogen_TSM_contig_03094:146-262	+	146	262	OAF_locus	tsol_wbps:O180				nan	1
+pathogen_TSM_contig_03149	738	3417	SE063	pathogen_TSM_contig_03149:738-3417	+	738	3417	WBPS_oncA_like_gene			TsM_001105300	TsM_001105300		1
+pathogen_TSM_contig_03159	3	888	SE064	pathogen_TSM_contig_03159:3-888	+	3	888	OAF_locus	tsol_wbps:L098				nan	1
+pathogen_TSM_contig_03242	3660	3974	SE065	pathogen_TSM_contig_03242:3660-3974	-	3660	3974	OAF_locus,WBPS_OAF_gene	tsol_wbps:O181	TsM_001163500		TsM_001163500	nan	2
+pathogen_TSM_contig_03267	14	2363	SE066	pathogen_TSM_contig_03267:14-2363	+	14	2363	OAF_locus	tsol_wbps:L100				nan	1
+pathogen_TSM_contig_03512	132	799	SE067	pathogen_TSM_contig_03512:132-799	+	132	799	WBPS_oncA_like_gene			TsM_000551900	TsM_000551900		1
+pathogen_TSM_contig_03689	2345	2950	SE068	pathogen_TSM_contig_03689:2345-2950	-	2345	2950	OAF_locus	tsol_wbps:L105				nan	1
+pathogen_TSM_contig_03697	937	1287	SE069	pathogen_TSM_contig_03697:937-1287	+	937	1287	OAF_locus	tsol_wbps:L106				nan	1
+pathogen_TSM_contig_03879	966	1355	SE070	pathogen_TSM_contig_03879:966-1355	+	966	1355	OAF_locus	tsol_wbps:L108				nan	1
+pathogen_TSM_contig_03884	1977	2940	SE071	pathogen_TSM_contig_03884:1977-2940	+	1208	2940	OAF_locus,WBPS_OAF_gene	tsol_wbps:L111	TsM_000819700		TsM_000819700,TsM_000819800	TsM_000819700	3
+pathogen_TSM_contig_03886	2096	2652	SE072	pathogen_TSM_contig_03886:2096-2652	-	2096	2652	OAF_locus	tsol_wbps:L112				nan	1
+pathogen_TSM_contig_03909	1284	1758	SE073	pathogen_TSM_contig_03909:1284-1758	+	1284	1758	WBPS_oncA_like_gene			TsM_000385700	TsM_000385700		1
+pathogen_TSM_contig_03923	945	1343	SE074	pathogen_TSM_contig_03923:945-1343	-	945	1343	OAF_locus	tsol_wbps:L114				nan	1
+pathogen_TSM_contig_04413	503	1103	SE075	pathogen_TSM_contig_04413:503-1103	-	503	1103	OAF_locus	tsol_wbps:L119				nan	1
+pathogen_TSM_contig_04687	835	1227	SE076	pathogen_TSM_contig_04687:835-1227	+	835	1227	OAF_locus	tsol_wbps:O184				nan	1
+pathogen_TSM_contig_04719	1108	1736	SE077	pathogen_TSM_contig_04719:1108-1736	-	1108	1736	OAF_locus,WBPS_OAF_gene	tsol_wbps:L122	TsM_000833000		TsM_000833000	TsM_000833000	2
+pathogen_TSM_contig_05008	1	408	SE078	pathogen_TSM_contig_05008:1-408	+	1	408	OAF_locus	tsol_wbps:L124				nan	1
+pathogen_TSM_contig_05300	190	606	SE079	pathogen_TSM_contig_05300:190-606	+	190	606	OAF_locus	tsol_wbps:L126				nan	1
+pathogen_TSM_contig_05755	1123	1420	SE080	pathogen_TSM_contig_05755:1123-1420	+	1123	1420	OAF_locus	tsol_wbps:L130				nan	1
+pathogen_TSM_contig_06416	32	396	SE081	pathogen_TSM_contig_06416:32-396	-	32	396	WBPS_oncA_like_gene			TsM_000348000	TsM_000348000		1
+pathogen_TSM_contig_06687	8	933	SE082	pathogen_TSM_contig_06687:8-933	+	8	933	OAF_locus	tsol_wbps:L134				nan	1
+pathogen_TSM_contig_09015	3	170	SE083	pathogen_TSM_contig_09015:3-170	+	3	170	OAF_locus	tsol_wbps:O185				nan	1
+pathogen_TSM_contig_09345	1	141	SE084	pathogen_TSM_contig_09345:1-141	+	1	141	OAF_locus	tsol_wbps:O186				nan	1
+pathogen_TSM_contig_09799	241	429	SE085	pathogen_TSM_contig_09799:241-429	+	241	429	OAF_locus	tsol_wbps:O187				nan	1
+pathogen_TSM_contig_10131	41	469	SE086	pathogen_TSM_contig_10131:41-469	-	41	469	OAF_locus,WBPS_OAF_gene	tsol_wbps:L141	TsM_001215100		TsM_001215100	TsM_001215100	2
+pathogen_TSM_scaffold_01048	24357	25912	SE087	pathogen_TSM_scaffold_01048:24357-25912	-	24357	25912	OAF_locus	tsol_wbps:L147				nan	1
+pathogen_TSM_scaffold_03105	2660	2872	SE088	pathogen_TSM_scaffold_03105:2660-2872	-	2660	2872	OAF_locus	tsol_wbps:O188				nan	1
+pathogen_TSM_scaffold_03533	863	1282	SE089	pathogen_TSM_scaffold_03533:863-1282	-	863	1282	WBPS_oncA_like_gene			TsM_000958000	TsM_000958000		1
+pathogen_TSM_scaffold_03979	2602	2718	SE090	pathogen_TSM_scaffold_03979:2602-2718	-	2602	2718	OAF_locus	tsol_wbps:O190				nan	1

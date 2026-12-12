@@ -1,0 +1,23 @@
+variant	description	n_tier1	n_OAF	n_non_OAF	gained_vs_baseline	lost_vs_baseline	non_OAF_genes	lost_genes
+baseline	as defined	14	14	0	0	0		
+drop_C1_strict	criterion C1_strict not required	17	14	3	3	0	TsM_000593100;TsM_000869800;TsM_001038000	
+drop_C2_surface	criterion C2_surface not required	18	17	1	4	0	TsM_000925100	
+drop_C3_no_host	criterion C3_no_host not required	14	14	0	0	0		
+drop_C4_lineage	criterion C4_lineage not required	18	14	4	4	0	TsM_000148100;TsM_000554300;TsM_001131300;TsM_001172100	
+drop_C5_stage	criterion C5_stage not required	24	24	0	10	0		
+C5_salmon_only	egg evidence from salmon TPM only (ignore module-10 exon RPM of mis-modelled genes)	13	13	0	0	1		TsM_000130200
+C5_egg_both_libraries	egg TPM >= 1 in BOTH egg libraries (or activation-induced)	8	8	0	0	6		TsM_000130200;TsM_000308000;TsM_000794200;TsM_000819700;TsM_001089500;TsM_001089600
+C5_egg_only	egg evidence only (activation induction not accepted)	13	13	0	0	1		TsM_001033500
+C5_activation_only	activation induction only (egg libraries ignored)	1	1	0	0	13		TsM_000120000;TsM_000130200;TsM_000308000;TsM_000334200;TsM_000390400;TsM_000406700;TsM_000621200;TsM_000778800;TsM_000794200;TsM_000819700;TsM_000885400;TsM_001089500;TsM_001089600
+C2_unknown_as_yes	surface 'unknown' (N-terminally incomplete or disputed models) counted as surface	15	15	0	1	0		
+C2_conservative_sp	conservative SP rule (both local tools, or one + UniProt SignalP)	11	11	0	0	3		TsM_000120000;TsM_000308000;TsM_001089600
+C2_wbps_models_only	WBPS19 models only (curated module-10 models ignored)	13	13	0	0	1		TsM_000120000
+C1_strict_uniform	strict call with the uniform cross-species topology	14	14	0	0	0		
+C1_permissive	permissive adhesome instead of strict	17	14	3	3	0	TsM_000593100;TsM_000869800;TsM_001038000	
+C3_allow_remote	remote / domain-level host similarity allowed	14	14	0	0	0		
+C4_orthogroup_only	lineage-specific by orthogroup only	14	14	0	0	0		
+C4_diamond_only	lineage-specific by DIAMOND presence/absence only	14	14	0	0	0		
+C4_neodermata	lineage up to Neodermata accepted	14	14	0	0	0		
+C4_taeniid_or_narrower	only Taeniidae-or-narrower lineages	12	12	0	0	2		TsM_000120000;TsM_000334200
+module08_definitions	module-08 strict/surface calls (old OAF definition, WBPS models)	13	13	0	0	1		TsM_000120000
+exclude_moderate_OAF	OAF members of moderate confidence (5-20 bits over background) excluded	14	14	0	0	0		

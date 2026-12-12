@@ -1,0 +1,41 @@
+# Conda environment for the Taenia solium adhesome v2 redesign.
+# Create with:
+#   conda env create -f workflow/00_env/environment.yml        (libmamba solver)
+# Exact reproduction: environment.lock.yml (conda env export, with builds) or
+#   conda create -n adhesome --file workflow/00_env/environment.explicit.txt   (bit-exact, linux-64)
+# Tool versions: VERSIONS.txt (regenerate with record_versions.sh).
+# Solved as ONE env with strict channel priority (CONDA_CHANNEL_PRIORITY=strict).
+# Note: orthofinder's launcher uses `#!/usr/bin/env python3`, so activate the env (or put
+# its bin/ first on PATH) before calling it; calling the absolute path from another
+# python environment fails with "No module named Bio".
+name: adhesome
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - biopython
+  - pytest
+  - pyhmmer
+  - hmmer
+  - seqkit
+  - bedtools
+  - gffread
+  - miniprot
+  - diamond
+  - mafft
+  - trimal
+  - iqtree
+  - orthofinder
+  - compleasm
+  - ncbi-datasets-cli
+  - curl
+  - wget
+  - pigz

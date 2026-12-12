@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+<RecordSet><DocumentSummary uid="733169">
+    <Project>
+        <ProjectID>
+            <ArchiveID accession="PRJNA733169" archive="NCBI" id="733169"/>
+            <CenterID center="GEO" id="0">GSE175668</CenterID>
+        </ProjectID>
+        <ProjectDescr>
+            <Name>Diagnosis of Taenia solium infections based on “mail order” RNA-sequencing of single tapeworm egg isolates from stool samples</Name>
+            <Title>Diagnosis of Taenia solium infections based on “mail order” RNA-sequencing of single tapeworm egg isolates from stool samples</Title>
+            <Description>Combined community health programs aiming at health education, preventive antiparasitic chemotherapy, and vaccination of pigs have proven their potential to regionally reduce and even eliminate Taenia solium infections that are associated with a high risk of neurological disease through ingestion of T. solium eggs. Yet it remains challenging to target T. solium endemic regions precisely or to make exact diagnoses in individual patients. One major reason is that the widely available stool microscopy may identify Taenia ssp. eggs in stool samples as such, but fails to distinguish between invasive (T. solium) and less invasive Taenia (T. saginata, T. asiatica, and T. hydatigena) species. The identification of Taenia ssp. eggs in routine stool samples often prompts a time-consuming and frequently unsuccessful epidemiologic workup in remote villages far away from a diagnostic laboratory. Here we present “mail order” single egg RNA-sequencing, a new method allowing the identification of the exact Taenia ssp. based on a few eggs found in routine diagnostic stool samples. We provide first T. solium transcriptome data, which show extremely high mitochondrial DNA (mtDNA) transcript counts that can be used for subspecies identification. “Mail order” RNA-sequencing can be administered by health personnel equipped with basic laboratory tools such as a microscope, a Bunsen burner, and access to an international post office for shipment of samples to a next generation sequencing facility. Our suggested workflow combines traditional stool microscopy, RNA-extraction from single Taenia eggs with mitochondrial RNA-sequencing, followed by bioinformatic processing with a basic laptop computer. The workflow could help to better target preventive healthcare measures and improve diagnostic specificity in individual patients based on incidental findings of Taenia ssp. eggs in diagnostic laboratories with limited resources. Overall design: Sequencing of the transcriptome of single Taenia solium eggs isolated from a fresh stool sample. Sequencing of whole genomic DNA isolated from a proglottid of a Taenia solium tapeworm excreted after treatment with niclosamide. Grant Information: Grant ID: EXC-2049-390688087 Title: NeuroCure Funding Agency: Germany's Excellence Strategy German Research Foundation (DFG) Recipient of the grant: Markus Schuelke Grant ID: 01KA1618 Title: CYSTINET-Africa Funding Agency: German Federal Ministry of Education and Research Recipient of the grant: Andrea S. Winkler</Description>
+            <ExternalLink label="">
+                <dbXREF db="GEO">
+                    <ID>GSE175668</ID>
+                </dbXREF>
+            </ExternalLink>
+            <Publication date="2021-12-11T00:00:00Z" id="34890398" status="ePublished">
+                <Reference>34890398</Reference>
+                <DbType>ePubmed</DbType>
+            </Publication>
+            <Relevance>
+                <Other>Unknown</Other>
+            </Relevance>
+        </ProjectDescr>
+        <ProjectType>
+            <ProjectTypeSubmission>
+                <Target capture="eWhole" material="eOther" sample_scope="eMultiisolate">
+                    <Organism species="6204" taxID="6204">
+                        <OrganismName>Taenia solium</OrganismName>
+                        <Supergroup>eEukaryotes</Supergroup>
+                    </Organism>
+                </Target>
+                <Method method_type="eOther"/>
+                <Objectives>
+                    <Data data_type="eOther"/>
+                </Objectives>
+                <ProjectDataTypeSet>
+                    <DataType>Other</DataType>
+                </ProjectDataTypeSet>
+            </ProjectTypeSubmission>
+        </ProjectType>
+    </Project>
+    <Submission last_update="2022-01-07" submission_id="SUB10908860" submitted="2021-05-27">
+        <Description>
+            <!-- Submitter information has been removed -->
+            <Organization role="owner" type="institute">
+                <Name>Schuelke lab, Neuropediatrics, Charite</Name>
+                <!-- Contact information has been removed -->
+            </Organization>
+            <Access>public</Access>
+        </Description>
+        <Action action_id="SUB10908860-gse175668"/>
+    </Submission>
+</DocumentSummary>
+
+</RecordSet>

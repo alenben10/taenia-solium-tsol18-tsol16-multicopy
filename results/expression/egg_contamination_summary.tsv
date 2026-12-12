@@ -1,0 +1,23 @@
+gene_scope	n_genes	criterion	n_flagged
+all WBPS19 genes	12467	any flag	673
+all WBPS19 genes	12467	host_compatible_reads>=20%	0
+all WBPS19 genes	12467	host_better_reads>=50%	0
+all WBPS19 genes	12467	egg_mismatch_rate_>=2_per_100nt_above_cyst	190
+all WBPS19 genes	12467	high_identity_host_homologue	493
+screened: classes a-d (re-mapped against the screen index)	1275	any flag	147
+screened: classes a-d (re-mapped against the screen index)	1275	host_compatible_reads>=20%	0
+screened: classes a-d (re-mapped against the screen index)	1275	host_better_reads>=50%	0
+screened: classes a-d (re-mapped against the screen index)	1275	egg_mismatch_rate_>=2_per_100nt_above_cyst	28
+screened: classes a-d (re-mapped against the screen index)	1275	high_identity_host_homologue	123
+not screened: classes e1, e, f	11192	any flag	526
+not screened: classes e1, e, f	11192	host_compatible_reads>=20%	0
+not screened: classes e1, e, f	11192	host_better_reads>=50%	0
+not screened: classes e1, e, f	11192	egg_mismatch_rate_>=2_per_100nt_above_cyst	162
+not screened: classes e1, e, f	11192	high_identity_host_homologue	370
+egg_rna_evidence spliced (strong, replicated, one library)	886	any flag	129
+egg_rna_evidence spliced (strong, replicated, one library)	886	host_compatible_reads>=20%	0
+egg_rna_evidence spliced (strong, replicated, one library)	886	host_better_reads>=50%	0
+egg_rna_evidence spliced (strong, replicated, one library)	886	egg_mismatch_rate_>=2_per_100nt_above_cyst	27
+egg_rna_evidence spliced (strong, replicated, one library)	886	high_identity_host_homologue	106
+screened: classes a-d	1275	unique exon read pairs re-mapped (sum)	3492131
+screened: classes a-d	1275	re-mapped pairs with a pig/human target scoring >= the best parasite target (host_tied + host_better)	0

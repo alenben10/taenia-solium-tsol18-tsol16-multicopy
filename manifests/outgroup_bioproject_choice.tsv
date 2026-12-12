@@ -1,0 +1,4 @@
+# Rule: higher compleasm metazoa_odb12 complete % of the one-protein-per-gene set AFTER the low-complexity artefact filter (01_build_proteomes.py); if within 1.0 point, higher N50 of annotated sequences. WBPS19.
+species	bioproject	chosen	reason	busco_C	busco_S	busco_D	busco_F	busco_M	n_genes_one_protein_per_gene	n_low_complexity_removed	n_annot_seqs	annot_span_bp	annot_seq_n50_bp	n_protein_coding_genes	n_mRNA
+fasciola_hepatica	PRJEB58756	yes	higher compleasm complete fraction	73.21	69.79	3.42	14.73	12.05	15986	879	573	1506959366	131517522	16865	21110
+fasciola_hepatica	PRJNA179522	no		62.79	59.52	3.27	19.49	17.71	11217	0	23604	1138329001	161103	11217	11217

@@ -1,0 +1,50 @@
+level	step	sample	bp	snv_records_any_qual	snv_records_qual30	snv_records_site_pass
+bp_mask	nuclear_ACGT	all	122215142.0	389828.0	359004.0	173780.0
+bp_mask	not_host_like_contig	all	122158923.0	389352.0	358719.0	173501.0
+bp_mask	not_NUMT	all	122154380.0	389290.0	358657.0	173441.0
+bp_mask	window_ratio_lt1.5_all3	all	99172824.0	16187.0	11972.0	7891.0
+bp_mask	kmer74_unique	all	96560990.0	14117.0	10387.0	6608.0
+bp_mask	gt5bp_from_indel	all	96518909.0	14007.0	10307.0	6533.0
+bp_mask	depth_window_16-48	SRR524725	85209815.0	8894.0	6809.0	4419.0
+bp_mask	minus_positions_with_failed_nonref_genotype	SRR524725	85207810.0			
+sample_genotypes_in_depth_window	nonref_GT_any_qual	SRR524725		3967.0		
+sample_genotypes_in_depth_window	nonref_GT_qual30	SRR524725		3566.0		
+sample_genotypes_in_depth_window	nonref_GT_qual30_MQBZ	SRR524725		2357.0		
+sample_genotypes_in_depth_window	het_GT_site_pass	SRR524725		570.0		
+sample_genotypes_in_depth_window	het_GT_GQ20	SRR524725		517.0		
+sample_genotypes_in_depth_window	het_GT_GQ20_AB0.2-0.8	SRR524725		444.0		
+sample_genotypes_in_depth_window	het_GT_GQ20_AB_both_strands	SRR524725		180.0		
+sample_genotypes_in_depth_window	het_final_SP<=30	SRR524725		178.0		
+sample_genotypes_in_depth_window	homalt_GT_site_pass	SRR524725		1787.0		
+sample_genotypes_in_depth_window	homalt_final	SRR524725		1784.0		
+sample_genotypes_in_callable	het_final	SRR524725	85207810.0	178.0		
+sample_genotypes_in_callable	hom_alt_final	SRR524725	85207810.0	1784.0		
+bp_mask	depth_window_11-31	SRR646564	91412508.0	9579.0	7191.0	4889.0
+bp_mask	minus_positions_with_failed_nonref_genotype	SRR646564	91410032.0			
+sample_genotypes_in_depth_window	nonref_GT_any_qual	SRR646564		5222.0		
+sample_genotypes_in_depth_window	nonref_GT_qual30	SRR646564		4527.0		
+sample_genotypes_in_depth_window	nonref_GT_qual30_MQBZ	SRR646564		3293.0		
+sample_genotypes_in_depth_window	het_GT_site_pass	SRR646564		801.0		
+sample_genotypes_in_depth_window	het_GT_GQ20	SRR646564		740.0		
+sample_genotypes_in_depth_window	het_GT_GQ20_AB0.2-0.8	SRR646564		641.0		
+sample_genotypes_in_depth_window	het_GT_GQ20_AB_both_strands	SRR646564		265.0		
+sample_genotypes_in_depth_window	het_final_SP<=30	SRR646564		264.0		
+sample_genotypes_in_depth_window	homalt_GT_site_pass	SRR646564		2492.0		
+sample_genotypes_in_depth_window	homalt_final	SRR646564		2482.0		
+sample_genotypes_in_callable	het_final	SRR646564	91410032.0	264.0		
+sample_genotypes_in_callable	hom_alt_final	SRR646564	91410032.0	2482.0		
+bp_mask	depth_window_8-22	SRR650708	85601194.0	8996.0	6863.0	4591.0
+bp_mask	minus_positions_with_failed_nonref_genotype	SRR650708	85598074.0			
+sample_genotypes_in_depth_window	nonref_GT_any_qual	SRR650708		5624.0		
+sample_genotypes_in_depth_window	nonref_GT_qual30	SRR650708		4321.0		
+sample_genotypes_in_depth_window	nonref_GT_qual30_MQBZ	SRR650708		3051.0		
+sample_genotypes_in_depth_window	het_GT_site_pass	SRR650708		786.0		
+sample_genotypes_in_depth_window	het_GT_GQ20	SRR650708		666.0		
+sample_genotypes_in_depth_window	het_GT_GQ20_AB0.2-0.8	SRR650708		591.0		
+sample_genotypes_in_depth_window	het_GT_GQ20_AB_both_strands	SRR650708		307.0		
+sample_genotypes_in_depth_window	het_final_SP<=30	SRR650708		307.0		
+sample_genotypes_in_depth_window	homalt_GT_site_pass	SRR650708		2265.0		
+sample_genotypes_in_depth_window	homalt_final	SRR650708		2197.0		
+sample_genotypes_in_callable	het_final	SRR650708	85598074.0	307.0		
+sample_genotypes_in_callable	hom_alt_final	SRR650708	85598074.0	2197.0		
+bp_mask	joint_callable_all3	joint	72688287.0	2961.0	2961.0	2961.0

@@ -1,0 +1,8 @@
+gene	in_six_subthreshold	contig	start	end	contig_len	n_anchor_genes_on_contig	mcor_intervals_on_same_contig	tmul_position	tmul_n_anchors	tmul_synteny_groups_within_200kb	egra_position	egra_n_anchors	egra_arrays_within_200kb	position_class
+MCU_013283	True	MCOS_scaffold0001221	1759	2394	4790	0	none	not_found	0	none	not_found	0	none	no anchor gene on its scaffold: position untestable
+MCU_000941	True	MCOS_scaffold0000036	202965	211026	211038	3	none	LG5:14573893-14653184	3	SG129(14639230-15524585)	4:1102417-1112720	1	none	maps via 3 anchor(s) to T. multiceps LG5:14573893-14653184 (L), E. granulosus 4:1102417-1112720 (1 anchors); synteny groups within 200 kb: SG129(14639230-15524585); E. granulosus family arrays within 200 kb: none
+MCU_014664	True	MCOS_contig0003862	92	424	771	0	none	not_found	0	none	not_found	0	none	no anchor gene on its scaffold: position untestable
+MCU_005639	True	MCOS_scaffold0000307	3	2610	68764	4	none	LG7:7279384-7288020	1	none	8:2755195-2766507	3	none	maps via 1 anchor(s) to T. multiceps LG7:7279384-7288020 (R), E. granulosus 8:2755195-2766507 (3 anchors); synteny groups within 200 kb: none; E. granulosus family arrays within 200 kb: none
+MCU_013220	True	MCOS_scaffold0001196	23	4633	5093	0	none	not_found	0	none	not_found	0	none	no anchor gene on its scaffold: position untestable
+MCU_005641	True	MCOS_scaffold0000307	22930	23707	68764	4	none	LG7:7279384-7288020	1	none	8:2755195-2766507	3	none	maps via 1 anchor(s) to T. multiceps LG7:7279384-7288020 (R), E. granulosus 8:2755195-2766507 (3 anchors); synteny groups within 200 kb: none; E. granulosus family arrays within 200 kb: none
+MCU_013284	False	MCOS_scaffold0001221	4524	4790	4790	0	none	not_found	0	none	not_found	0	none	no anchor gene on its scaffold: position untestable

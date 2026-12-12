@@ -1,0 +1,21 @@
+assembly_tag	species	type	n_annotated_genes_final	annotated_genes_final	n_genes_in_r0_tree_clade	n_genome_loci	n_genome_loci_r0_rule	n_genome_loci_complete	n_genome_loci_contig_edge	n_contigs	n_arrays_50kb	largest_array_n_loci	n_loci_with_existing_model	protein_identity_min	protein_identity_max	genomic_flank_identity_min	genomic_flank_identity_max	contig_lengths	loci
+tsol_wbps	Taenia solium	18K	1	TsM_000390400	1	1	1	1	0	1	1	1	1	NA	NA	NA	NA	18098	tsol_wbps:L050@pathogen_TSM_contig_01408:1843-2986+
+tsol_mex	Taenia solium	18K	0	NA	0	1	1	1	0	1	1	1	1	NA	NA	NA	NA	26440	tsol_mex:L115@MIEF01007865.1:2429-3572+
+tsol_hua	Taenia solium	18K	0	NA	0	1	1	1	0	1	1	1	0	NA	NA	NA	NA	4721	tsol_hua:L021@AOMU01001494.1:1899-3042+
+tsol_pun	Taenia solium	18K	0	NA	0	1	1	1	0	1	1	1	0	NA	NA	NA	NA	4721	tsol_pun:L059@JSUL01003484.1:1680-2823-
+tsag	Taenia saginata	18K	1	TSAs00136g09227	1	1	1	1	0	1	1	1	1	NA	NA	NA	NA	189305	tsag:L115@Scaffold00136:184845-186252-
+tasi	Taenia asiatica	18K	2	TASs00375g10205;TASs01640g12407	2	2	3	2	0	2	2	1	2	0.9941	0.9941	0.9987	0.9987	68369;10330	tasi:L195@Scaffold00375:64491-65898-;tasi:L294@Scaffold01640:2661-4068+
+tmul	Taenia multiceps	18K	4	Tm5G011555;Tm5G011745;Tm5G011752;Tm5G011755	4	12	13	11	0	2	3	10	5	1.0	1.0	0.9944	1.0	21577917;67323	tmul:L357@LG5:15442881-15444025+;tmul:L363@LG5:18180498-18181642+;tmul:L364@LG5:18185864-18187008+;tmul:L365@LG5:18191230-18192374+;tmul:L366@LG5:18196596-18197740+;tmul:L367@LG5:18201962-18203106+;tmul:L369@LG5:18237144-18238288-;tmul:L370@LG5:18242510-18243654-;tmul:L371@LG5:18247876-18249020-;tmul:L372@LG5:18253239-18254383-;tmul:L373@LG5:18258603-18259747-;tmul:L423@tig00000413_pilon:62136-63278+
+htae	Hydatigera taeniaeformis	18K	0	NA	0	2	1	0	1	2	2	1	0	0.4239	0.4239	NA	NA	1675;980	htae:L013@TTAC_contig0005879:693-1043+;htae:L057@TTAC_scaffold0006390:3-278-
+egra	Echinococcus granulosus	18K	0	NA	0	0	0	0	0	0	0	0	0	NA	NA	NA	NA	NA	NA
+emul	Echinococcus multilocularis	18K	0	NA	0	0	0	0	0	0	0	0	0	NA	NA	NA	NA	NA	NA
+tsol_wbps	Taenia solium	16K	1	TsM_000130200	1	1	1	1	0	1	1	1	1	NA	NA	NA	NA	6665	tsol_wbps:L079@pathogen_TSM_contig_02541:3245-5549+
+tsol_mex	Taenia solium	16K	0	NA	0	1	1	1	0	1	1	1	1	NA	NA	NA	NA	19585	tsol_mex:L154@MIEF01009986.1:5421-7725+
+tsol_hua	Taenia solium	16K	0	NA	0	1	1	1	0	1	1	1	0	NA	NA	NA	NA	5830	tsol_hua:L024@AOMU01001931.1:2487-4791+
+tsol_pun	Taenia solium	16K	0	NA	0	1	1	1	0	1	1	1	0	NA	NA	NA	NA	5887	tsol_pun:L051@JSUL01003179.1:1097-3401-
+tsag	Taenia saginata	16K	1	TSAs00460g11314	1	1	1	1	0	1	1	1	1	NA	NA	NA	NA	58211	tsag:L237@Scaffold00460:41523-43778-
+tasi	Taenia asiatica	16K	1	TASs00273g09600	1	1	1	0	0	1	1	1	1	NA	NA	NA	NA	91681	tasi:L169@Scaffold00273:64149-66707-
+tmul	Taenia multiceps	16K	4	Tm6G012404;Tm6G012407;Tm6G012410;Tm6G012419	4	5	5	0	0	1	3	2	4	0.9724	0.9945	0.9795	0.995	11856962	tmul:L403@LG6:10048116-10050651+;tmul:L404@LG6:10096435-10098970-;tmul:L405@LG6:10149830-10152388-;tmul:L406@LG6:10266924-10269469-;tmul:L407@LG6:10316327-10319022-
+htae	Hydatigera taeniaeformis	16K	0	NA	0	0	0	0	0	0	0	0	0	NA	NA	NA	NA	NA	NA
+egra	Echinococcus granulosus	16K	0	NA	0	0	0	0	0	0	0	0	0	NA	NA	NA	NA	NA	NA
+emul	Echinococcus multilocularis	16K	0	NA	0	0	0	0	0	0	0	0	0	NA	NA	NA	NA	NA	NA

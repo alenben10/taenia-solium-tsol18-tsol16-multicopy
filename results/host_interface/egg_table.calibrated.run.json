@@ -1,0 +1,153 @@
+{
+ "bam_evidence_present": true,
+ "calibrated_mode": {
+  "class_selection": "default CAL_DEFAULT_CLASSES (a, b1, b2 = recommended_use == yes of the expression team's definitions)",
+  "definitions": {
+   "md5": "3e4b8529125961e13a5798375edb9c03",
+   "path": "data/orthology/egg_evidence/external/egg_evidence_class_definitions.tsv"
+  },
+  "egg_evidence_classes": [
+   "a_spliced_replicated",
+   "b1_spliced_both_exon_not_above_background",
+   "b2_spliced_one_library"
+  ],
+  "external_class_counts": {
+   "a_spliced_replicated": 3,
+   "b1_spliced_both_exon_not_above_background": 258,
+   "b2_spliced_one_library": 616,
+   "c1_unspliced_replicated_multiexon": 35,
+   "c2_unspliced_replicated_singleexon": 7,
+   "d_unspliced_one_library": 346,
+   "e1_coverage_not_above_local_background": 7,
+   "e_not_above_background": 10940,
+   "f_not_assessable": 144
+  },
+  "frozen_copy": {
+   "md5": "a7f8efa374c37a1d29c0129aa7962b4f",
+   "path": "data/orthology/egg_evidence/external/egg_evidence_genes.tsv"
+  },
+  "max_cyst_tpm": 2.0,
+  "n_egg_evidence_but_cyst_ge_max": 861,
+  "n_genes_with_egg_evidence_class": 877,
+  "replicated_classes": [
+   "a_spliced_replicated",
+   "b1_spliced_both_exon_not_above_background"
+  ],
+  "source": {
+   "exists": true,
+   "md5": "3e7d8a77544d6e4b32e8e5ab29904085",
+   "mtime": "2026-12-12T07:15:23-0500",
+   "path": "results/expression/egg_evidence_genes.tsv"
+  }
+ },
+ "caveat": "2 stool-derived egg libraries (~1.5 % parasite reads, poor replicate agreement); egg vs cyst only",
+ "egg_evidence_source": "external:egg_evidence_genes.tsv",
+ "egg_secreted_shares": {
+  "OAF": {
+   "n_a_spliced_replicated_secreted_or_gpi": 1.0,
+   "n_b1_spliced_both_exon_not_above_background_secreted_or_gpi": 2.0,
+   "n_b2_spliced_one_library_secreted_or_gpi": 2.0,
+   "share_of_eggevidence_secreted_TPM": 0.7533,
+   "share_of_eggevidence_secreted_genes": 0.625,
+   "share_of_replicated_secreted_TPM": 0.7225,
+   "share_of_replicated_secreted_genes": 0.5
+  },
+  "oncA_like": {
+   "n_a_spliced_replicated_secreted_or_gpi": 0.0,
+   "n_b1_spliced_both_exon_not_above_background_secreted_or_gpi": 0.0,
+   "n_b2_spliced_one_library_secreted_or_gpi": 0.0,
+   "share_of_eggevidence_secreted_TPM": 0.0,
+   "share_of_eggevidence_secreted_genes": 0.0,
+   "share_of_replicated_secreted_TPM": 0.0,
+   "share_of_replicated_secreted_genes": 0.0
+  }
+ },
+ "inputs": {
+  "annotation": {
+   "exists": true,
+   "md5": "7e8d0a41737b7c9831ffc9e5e3e80b69",
+   "path": "results/orthology/tsol_gene_annotation_genomewide.tsv"
+  },
+  "bam_evidence_SRR14668032": {
+   "exists": true,
+   "md5": "0da6a7f72da1632390005888f95da3f3",
+   "path": "data/orthology/egg_evidence/SRR14668032.gene_bam_evidence.tsv"
+  },
+  "bam_evidence_SRR14668033": {
+   "exists": true,
+   "md5": "b0250d3387a2857fc74e3e241d8ea704",
+   "path": "data/orthology/egg_evidence/SRR14668033.gene_bam_evidence.tsv"
+  },
+  "egg_evidence": {
+   "exists": true,
+   "md5": "a7f8efa374c37a1d29c0129aa7962b4f",
+   "path": "data/orthology/egg_evidence/external/egg_evidence_genes.tsv"
+  },
+  "oaf_members": {
+   "exists": true,
+   "md5": "623911b97e9646362afb29b4752c0f08",
+   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_family_members.tsv"
+  },
+  "onca_like": {
+   "exists": true,
+   "md5": "4b795ba9a2ea1cd4996f66435fb44064",
+   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_oncA_like.tsv"
+  },
+  "panel_membership": {
+   "exists": true,
+   "md5": "b062adaf9f5f78d475a25b3ccfbd6e03",
+   "path": "results/host_interface/panel_membership_all_species.tsv"
+  },
+  "superfamilies": {
+   "exists": true,
+   "md5": "90387e8c8b632425f208c647be6adc62",
+   "path": "results/orthology/superfamily_components.tsv"
+  }
+ },
+ "n_multilabel_oaf_and_oncA_like_tsol": 3,
+ "n_secreted_or_gpi": 8,
+ "n_tm_flagged": 4,
+ "reviewer_reproduction": {
+  "lenient_no_count_floor": 496,
+  "lenient_no_count_floor_deepsig_sp": 27,
+  "lenient_no_count_floor_deepsig_sp_outside_adhesome": 20,
+  "strict_no_count_floor": 122,
+  "strict_no_count_floor_in_adhesome": 11
+ },
+ "rule": {
+  "discordance": {
+   "max_salmon_tpm": 1,
+   "min_spliced_reads": 5
+  },
+  "egg_enriched": {
+   "min_egg_mean_tpm": 10,
+   "min_fold_over_max_cyst_stage_mean": 8,
+   "min_numreads_sum": 10
+  },
+  "egg_specific_lenient": {
+   "max_cyst_tpm_all_libs": 2,
+   "min_numreads_same_lib": 10,
+   "min_tpm_one_lib": 10
+  },
+  "egg_specific_strict": {
+   "max_cyst_tpm_all_libs": 2,
+   "min_numreads_each_lib": 10,
+   "min_tpm_each_lib": 10
+  },
+  "name": "interim_round1_agentC",
+  "spliced_support_min_annotated_junction_reads": 2
+ },
+ "script": "workflow/14_host_interface/30_egg_specific_table.py",
+ "tier_counts": {
+  "a_spliced_replicated": 1,
+  "b1_spliced_both_exon_not_above_background": 11,
+  "b2_spliced_one_library": 4
+ },
+ "versions": {
+  "matplotlib": "3.11.2",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "python": "3.11.18",
+  "scipy": "1.17.1"
+ }
+}

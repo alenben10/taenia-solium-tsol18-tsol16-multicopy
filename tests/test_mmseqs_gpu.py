@@ -1,3 +1,6 @@
+# SUPERSEDED - 2024 BLASTX pipeline test, kept for provenance (see docs/LEGACY.md and tests/README.md).
+# The v2 study is in workflow/ and its tests are tests/v2 and workflow/*/tests. Collected only with
+# ADHESOME_RUN_LEGACY=1 or when this file is named explicitly on the pytest command line.
 """Unit, XML-vs-TSV parity, and real MMseqs2-GPU integration tests."""
 
 from __future__ import annotations
@@ -27,6 +30,9 @@ from src.blast_parser import (
 from src.config import REPO_ROOT
 from src.families import count_database_proteins_by_family
 from src.hsp_filters import compute_qcovhsp, filter_non_nested_by_length
+
+# 2024 pipeline: every test in this module carries the 'legacy' marker (see pytest.ini / tests/README.md).
+pytestmark = pytest.mark.legacy
 
 DEMO_DIR: Path = REPO_ROOT / "data" / "demo"
 DEMO_REF_FASTA: Path = DEMO_DIR / "reference_adhesins_demo.fasta"
@@ -69,7 +75,7 @@ def _find_mmseqs_bin() -> str | None:
     in_path = shutil.which("mmseqs")
     if in_path:
         return in_path
-    fallback = Path("/home/berg/bin/mmseqs")
+    fallback = Path(os.environ.get("ADHESOME_TOOL_MMSEQS", "mmseqs"))
     if fallback.is_file() and os.access(fallback, os.X_OK):
         return str(fallback)
     return None
@@ -726,9 +732,15 @@ def test_exact_numerical_parity_xml_vs_mmseqs_tsv(tmp_path: Path) -> None:
 # ---------------------------------------------------------------------------
 
 
+@pytest.mark.gpu
+@pytest.mark.skipif(
+    os.environ.get("ADHESOME_RUN_GPU") != "1" or os.environ.get("ADHESOME_RUN_LEGACY_GPU") != "1",
+    reason="legacy GPU end-to-end test: needs BOTH ADHESOME_RUN_GPU=1 and ADHESOME_RUN_LEGACY_GPU=1 "
+    "(it launches a real MMseqs2-GPU search; never run it next to a production search)",
+)
 @pytest.mark.skipif(
     _find_mmseqs_bin() is None,
-    reason="mmseqs executable not found in PATH or /home/berg/bin/mmseqs",
+    reason="mmseqs executable not found in PATH or at $ADHESOME_TOOL_MMSEQS",
 )
 @pytest.mark.skipif(
     not DEMO_REF_FASTA.exists(),

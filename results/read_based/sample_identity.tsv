@@ -1,0 +1,413 @@
+test	comparison	comparison_label	site_set	metric	value	n_sites	note
+a_illumina_pairs	SRR524725 vs SRR646564		jointly callable	joint_callable_bp	8.09322e+07		
+a_illumina_pairs	SRR524725 vs SRR646564		jointly callable	opposite_homozygotes_per_kb	0.034461	2789	95% block-bootstrap CI 0.0270-0.0427
+a_illumina_pairs	SRR524725 vs SRR646564		sites non-ref in either run	genotype_concordance	0.163355	3422	identical class (het/het or hom_alt/hom_alt) / sites non-ref in either
+a_illumina_pairs	SRR524725 vs SRR646564		sites non-ref in either run	opposite_homozygotes	2789	3422	
+a_illumina_pairs	SRR524725 vs SRR646564		sites non-ref in either run	het_vs_hom_discordant	74	3422	
+a_illumina_pairs	SRR524725 vs SRR646564		hets of SRR524725	fraction_also_het_in_SRR646564	0.584416	77	
+a_illumina_pairs	SRR524725 vs SRR646564		hets of SRR646564	fraction_also_het_in_SRR524725	0.517241	87	
+a_illumina_pairs	SRR524725 vs SRR646564		hom_alt of SRR524725	fraction_hom_alt_in_SRR646564	0.306683	1676	
+a_illumina_pairs	SRR524725 vs SRR646564		jointly callable	alt_fraction_correlation_at_het_sites	0.220193	120	Pearson r of first-ALT allele fraction at sites het in either sample (both callable); mean |diff| = 0.257
+a_illumina_pairs	SRR524725 vs SRR646564		jointly callable	dxy_allele_counts	3.50696e-05	2838.26	per kb 0.0351; CI 0.0276-0.0433
+a_illumina_pairs	SRR524725 vs SRR646564		jointly callable	da_net_divergence	3.45463e-05		dxy - mean within-sample pi (joint callable set); no CI
+a_illumina_pairs	SRR524725 vs SRR650708		jointly callable	joint_callable_bp	7.64136e+07		
+a_illumina_pairs	SRR524725 vs SRR650708		jointly callable	opposite_homozygotes_per_kb	0.0333972	2552	95% block-bootstrap CI 0.0262-0.0414
+a_illumina_pairs	SRR524725 vs SRR650708		sites non-ref in either run	genotype_concordance	0.169036	3165	identical class (het/het or hom_alt/hom_alt) / sites non-ref in either
+a_illumina_pairs	SRR524725 vs SRR650708		sites non-ref in either run	opposite_homozygotes	2552	3165	
+a_illumina_pairs	SRR524725 vs SRR650708		sites non-ref in either run	het_vs_hom_discordant	78	3165	
+a_illumina_pairs	SRR524725 vs SRR650708		hets of SRR524725	fraction_also_het_in_SRR650708	0.761364	88	
+a_illumina_pairs	SRR524725 vs SRR650708		hets of SRR650708	fraction_also_het_in_SRR524725	0.540323	124	
+a_illumina_pairs	SRR524725 vs SRR650708		hom_alt of SRR524725	fraction_hom_alt_in_SRR650708	0.29866	1567	
+a_illumina_pairs	SRR524725 vs SRR650708		jointly callable	alt_fraction_correlation_at_het_sites	0.34854	146	Pearson r of first-ALT allele fraction at sites het in either sample (both callable); mean |diff| = 0.220
+a_illumina_pairs	SRR524725 vs SRR650708		jointly callable	dxy_allele_counts	3.42032e-05	2613.59	per kb 0.0342; CI 0.0270-0.0421
+a_illumina_pairs	SRR524725 vs SRR650708		jointly callable	da_net_divergence	3.34594e-05		dxy - mean within-sample pi (joint callable set); no CI
+a_illumina_pairs	SRR646564 vs SRR650708		jointly callable	joint_callable_bp	8.138e+07		
+a_illumina_pairs	SRR646564 vs SRR650708		jointly callable	opposite_homozygotes_per_kb	0	0	95% block-bootstrap CI 0.0000-0.0000
+a_illumina_pairs	SRR646564 vs SRR650708		sites non-ref in either run	genotype_concordance	0.962584	2245	identical class (het/het or hom_alt/hom_alt) / sites non-ref in either
+a_illumina_pairs	SRR646564 vs SRR650708		sites non-ref in either run	opposite_homozygotes	0	2245	
+a_illumina_pairs	SRR646564 vs SRR650708		sites non-ref in either run	het_vs_hom_discordant	84	2245	
+a_illumina_pairs	SRR646564 vs SRR650708		hets of SRR646564	fraction_also_het_in_SRR650708	0.696296	135	
+a_illumina_pairs	SRR646564 vs SRR650708		hets of SRR650708	fraction_also_het_in_SRR646564	0.686131	137	
+a_illumina_pairs	SRR646564 vs SRR650708		hom_alt of SRR646564	fraction_hom_alt_in_SRR650708	0.999033	2069	
+a_illumina_pairs	SRR646564 vs SRR650708		jointly callable	alt_fraction_correlation_at_het_sites	0.388549	180	Pearson r of first-ALT allele fraction at sites het in either sample (both callable); mean |diff| = 0.190
+a_illumina_pairs	SRR646564 vs SRR650708		jointly callable	dxy_allele_counts	9.32932e-07	75.922	per kb 0.0009; CI 0.0007-0.0013
+a_illumina_pairs	SRR646564 vs SRR650708		jointly callable	da_net_divergence	6.21344e-08		dxy - mean within-sample pi (joint callable set); no CI
+a_454_allele_presence	Illumina defines the set		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	n_sites	1374	1374	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	sites_with_>=2_reads	1288	1374	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_only_ALT_reads	0.0287267	1288	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_only_REF_reads	0.753106	1288	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_both_alleles	0.218168	1288	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	ALT_read_fraction_pooled	0.142487	1288	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	sites_with_>=2_reads	1349	1374	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_only_ALT_reads	0.224611	1349	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_only_REF_reads	0.767235	1349	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_both_alleles	0.00815419	1349	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	ALT_read_fraction_pooled	0.195426	1349	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	sites_with_>=2_reads	687	1374	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_only_ALT_reads	0.49345	687	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_only_REF_reads	0.502183	687	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_both_alleles	0.00436681	687	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	ALT_read_fraction_pooled	0.5146	687	
+a_454_allele_presence	Illumina defines the set		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	n_sites	1048	1048	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	sites_with_>=2_reads	945	1048	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_only_ALT_reads	0.531217	945	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_only_REF_reads	0.231746	945	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_both_alleles	0.237037	945	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	ALT_read_fraction_pooled	0.624289	945	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	sites_with_>=2_reads	1035	1048	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_only_ALT_reads	0.0222222	1035	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_only_REF_reads	0.976812	1035	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_both_alleles	0.000966184	1035	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	ALT_read_fraction_pooled	0.0131423	1035	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	sites_with_>=2_reads	492	1048	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_only_ALT_reads	0.168699	492	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_only_REF_reads	0.831301	492	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_both_alleles	0	492	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	ALT_read_fraction_pooled	0.164488	492	
+a_454_allele_presence	Illumina defines the set		all3_homalt (reference differs from all Illumina runs)	n_sites	446	446	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	all3_homalt (reference differs from all Illumina runs)	sites_with_>=2_reads	385	446	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	all3_homalt (reference differs from all Illumina runs)	frac_sites_only_ALT_reads	0.576623	385	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	all3_homalt (reference differs from all Illumina runs)	frac_sites_only_REF_reads	0.111688	385	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	all3_homalt (reference differs from all Illumina runs)	frac_sites_both_alleles	0.311688	385	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	all3_homalt (reference differs from all Illumina runs)	ALT_read_fraction_pooled	0.699666	385	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	all3_homalt (reference differs from all Illumina runs)	sites_with_>=2_reads	432	446	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	all3_homalt (reference differs from all Illumina runs)	frac_sites_only_ALT_reads	0.180556	432	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	all3_homalt (reference differs from all Illumina runs)	frac_sites_only_REF_reads	0.791667	432	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	all3_homalt (reference differs from all Illumina runs)	frac_sites_both_alleles	0.0277778	432	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	all3_homalt (reference differs from all Illumina runs)	ALT_read_fraction_pooled	0.157439	432	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	all3_homalt (reference differs from all Illumina runs)	sites_with_>=2_reads	192	446	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	all3_homalt (reference differs from all Illumina runs)	frac_sites_only_ALT_reads	0.755208	192	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	all3_homalt (reference differs from all Illumina runs)	frac_sites_only_REF_reads	0.21875	192	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	all3_homalt (reference differs from all Illumina runs)	frac_sites_both_alleles	0.0260417	192	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	all3_homalt (reference differs from all Illumina runs)	ALT_read_fraction_pooled	0.775374	192	
+a_454_allele_presence	Illumina defines the set		MX_het_only (het in Mexico, hom_ref in both Peru)	n_sites	13	13	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_het_only (het in Mexico, hom_ref in both Peru)	sites_with_>=2_reads	11	13	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_only_ALT_reads	0	11	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_only_REF_reads	0.818182	11	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_both_alleles	0.181818	11	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	MX_het_only (het in Mexico, hom_ref in both Peru)	ALT_read_fraction_pooled	0.06	11	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_het_only (het in Mexico, hom_ref in both Peru)	sites_with_>=2_reads	11	13	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_only_ALT_reads	0	11	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_only_REF_reads	1	11	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_both_alleles	0	11	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	MX_het_only (het in Mexico, hom_ref in both Peru)	ALT_read_fraction_pooled	0	11	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_het_only (het in Mexico, hom_ref in both Peru)	sites_with_>=2_reads	3	13	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_only_ALT_reads	0	3	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_only_REF_reads	1	3	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_het_only (het in Mexico, hom_ref in both Peru)	frac_sites_both_alleles	0	3	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_het_only (het in Mexico, hom_ref in both Peru)	ALT_read_fraction_pooled	0	3	
+a_454_allele_presence	Illumina defines the set		PE_het_both__MX_homref	n_sites	9	9	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	PE_het_both__MX_homref	sites_with_>=2_reads	8	9	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	PE_het_both__MX_homref	frac_sites_only_ALT_reads	0	8	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	PE_het_both__MX_homref	frac_sites_only_REF_reads	0.625	8	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	PE_het_both__MX_homref	frac_sites_both_alleles	0.375	8	
+a_454_allele_presence	SRR522868	Mexico TsM 454 GS20	PE_het_both__MX_homref	ALT_read_fraction_pooled	0.179487	8	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	PE_het_both__MX_homref	sites_with_>=2_reads	9	9	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	PE_het_both__MX_homref	frac_sites_only_ALT_reads	0	9	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	PE_het_both__MX_homref	frac_sites_only_REF_reads	0.777778	9	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	PE_het_both__MX_homref	frac_sites_both_alleles	0.222222	9	
+a_454_allele_presence	SRR522869	Mexico TsM 454 Titanium	PE_het_both__MX_homref	ALT_read_fraction_pooled	0.0508475	9	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_het_both__MX_homref	sites_with_>=2_reads	3	9	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_het_both__MX_homref	frac_sites_only_ALT_reads	0.333333	3	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_het_both__MX_homref	frac_sites_only_REF_reads	0.666667	3	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_het_both__MX_homref	frac_sites_both_alleles	0	3	
+a_454_allele_presence	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_het_both__MX_homref	ALT_read_fraction_pooled	0.181818	3	
+a_admixture_minor_reads	SRR524725	Mexico TsM Illumina	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	minor_allele_read_fraction	0.000244708	1374	minor reads 10 of 40865; Poisson upper 95% 4.50e-04
+a_admixture_minor_reads	SRR646564	Peru HiSeq PE ('Huancayo')	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	minor_allele_read_fraction	0.000475124	1374	minor reads 14 of 29466; Poisson upper 95% 7.97e-04
+a_admixture_minor_reads	SRR650708	Peru HiSeq mate-pair ('Puno' title)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	minor_allele_read_fraction	0.000316974	1374	minor reads 6 of 18929; Poisson upper 95% 6.90e-04
+a_admixture_minor_reads	SRR522868	Mexico TsM 454 GS20	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_with_both_alleles_(>=2_reads)	0.218168	1288	mean reads per scored site 5.1; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR522868	Mexico TsM 454 GS20	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	ALT_read_fraction_pooled	0.142487	1288	
+a_admixture_minor_reads	SRR522869	Mexico TsM 454 Titanium	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_with_both_alleles_(>=2_reads)	0.00815419	1349	mean reads per scored site 7.7; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR522869	Mexico TsM 454 Titanium	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	ALT_read_fraction_pooled	0.195426	1349	
+a_admixture_minor_reads	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_sites_with_both_alleles_(>=2_reads)	0.00436681	687	mean reads per scored site 6.5; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	ALT_read_fraction_pooled	0.5146	687	
+a_admixture_minor_reads	SRR524725	Mexico TsM Illumina	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	minor_allele_read_fraction	0.00017175	1048	minor reads 5 of 29112; Poisson upper 95% 4.01e-04
+a_admixture_minor_reads	SRR646564	Peru HiSeq PE ('Huancayo')	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	minor_allele_read_fraction	8.91345e-05	1048	minor reads 2 of 22438; Poisson upper 95% 3.22e-04
+a_admixture_minor_reads	SRR650708	Peru HiSeq mate-pair ('Puno' title)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	minor_allele_read_fraction	0.000463699	1048	minor reads 7 of 15096; Poisson upper 95% 9.55e-04
+a_admixture_minor_reads	SRR522868	Mexico TsM 454 GS20	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_with_both_alleles_(>=2_reads)	0.237037	945	mean reads per scored site 4.7; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR522868	Mexico TsM 454 GS20	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	ALT_read_fraction_pooled	0.624289	945	
+a_admixture_minor_reads	SRR522869	Mexico TsM 454 Titanium	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_with_both_alleles_(>=2_reads)	0.000966184	1035	mean reads per scored site 8.2; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR522869	Mexico TsM 454 Titanium	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	ALT_read_fraction_pooled	0.0131423	1035	
+a_admixture_minor_reads	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_sites_with_both_alleles_(>=2_reads)	0	492	mean reads per scored site 5.6; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_homalt__PE_homref_both (fixed; ref = Peru allele)	ALT_read_fraction_pooled	0.164488	492	
+a_admixture_minor_reads	SRR524725	Mexico TsM Illumina	all3_homalt (reference differs from all Illumina runs)	minor_allele_read_fraction	0.00086984	446	minor reads 11 of 12646; Poisson upper 95% 1.56e-03
+a_admixture_minor_reads	SRR646564	Peru HiSeq PE ('Huancayo')	all3_homalt (reference differs from all Illumina runs)	minor_allele_read_fraction	0.000214316	446	minor reads 2 of 9332; Poisson upper 95% 7.74e-04
+a_admixture_minor_reads	SRR650708	Peru HiSeq mate-pair ('Puno' title)	all3_homalt (reference differs from all Illumina runs)	minor_allele_read_fraction	0.00265516	446	minor reads 16 of 6026; Poisson upper 95% 4.31e-03
+a_admixture_minor_reads	SRR522868	Mexico TsM 454 GS20	all3_homalt (reference differs from all Illumina runs)	frac_sites_with_both_alleles_(>=2_reads)	0.311688	385	mean reads per scored site 4.7; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR522868	Mexico TsM 454 GS20	all3_homalt (reference differs from all Illumina runs)	ALT_read_fraction_pooled	0.699666	385	
+a_admixture_minor_reads	SRR522869	Mexico TsM 454 Titanium	all3_homalt (reference differs from all Illumina runs)	frac_sites_with_both_alleles_(>=2_reads)	0.0277778	432	mean reads per scored site 8.0; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR522869	Mexico TsM 454 Titanium	all3_homalt (reference differs from all Illumina runs)	ALT_read_fraction_pooled	0.157439	432	
+a_admixture_minor_reads	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	all3_homalt (reference differs from all Illumina runs)	frac_sites_with_both_alleles_(>=2_reads)	0.0260417	192	mean reads per scored site 6.3; single homozygous genotype -> ~error rate only
+a_admixture_minor_reads	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	all3_homalt (reference differs from all Illumina runs)	ALT_read_fraction_pooled	0.775374	192	
+a_admixture_minor_reads	SRR646564	Peru HiSeq PE ('Huancayo')	PE_both_hom_alt & SRR644531 >=2 reads all REF	minor_allele_read_fraction	0.000104548	448	minor (REF = SRR644531 allele) reads 1 of 9565; Poisson upper 95% 5.83e-04
+a_admixture_minor_reads	SRR650708	Peru HiSeq mate-pair ('Puno' title)	PE_both_hom_alt & SRR644531 >=2 reads all REF	minor_allele_read_fraction	0.000327493	448	minor (REF = SRR644531 allele) reads 2 of 6107; Poisson upper 95% 1.18e-03
+a_454_vs_Peru_Illumina	SRR522868	Mexico TsM 454 GS20	PE_both_hom_alt	sites_>=2_reads_all_opposite_allele	1150	1894	a 454 read set from the same material should show ~0 such sites (errors only)
+a_454_vs_Peru_Illumina	SRR522868	Mexico TsM 454 GS20	PE_both_hom_alt	fraction_opposite	0.607181	1894	
+a_454_vs_Peru_Illumina	SRR522868	Mexico TsM 454 GS20	PE_both_hom_ref (non-ref elsewhere)	sites_>=2_reads_all_opposite_allele	562	1125	a 454 read set from the same material should show ~0 such sites (errors only)
+a_454_vs_Peru_Illumina	SRR522868	Mexico TsM 454 GS20	PE_both_hom_ref (non-ref elsewhere)	fraction_opposite	0.499556	1125	
+a_454_vs_Mexico_Illumina	SRR522868	Mexico TsM 454 GS20	MX_hom_alt	sites_>=2_reads_all_opposite_allele	329	1570	
+a_454_vs_Mexico_Illumina	SRR522868	Mexico TsM 454 GS20	MX_hom_alt	fraction_opposite	0.209554	1570	
+a_454_vs_Mexico_Illumina	SRR522868	Mexico TsM 454 GS20	MX_hom_ref (non-ref elsewhere)	sites_>=2_reads_all_opposite_allele	56	1798	
+a_454_vs_Mexico_Illumina	SRR522868	Mexico TsM 454 GS20	MX_hom_ref (non-ref elsewhere)	fraction_opposite	0.0311457	1798	
+a_454_vs_Peru_Illumina	SRR522869	Mexico TsM 454 Titanium	PE_both_hom_alt	sites_>=2_reads_all_opposite_allele	1544	2022	a 454 read set from the same material should show ~0 such sites (errors only)
+a_454_vs_Peru_Illumina	SRR522869	Mexico TsM 454 Titanium	PE_both_hom_alt	fraction_opposite	0.7636	2022	
+a_454_vs_Peru_Illumina	SRR522869	Mexico TsM 454 Titanium	PE_both_hom_ref (non-ref elsewhere)	sites_>=2_reads_all_opposite_allele	25	1241	a 454 read set from the same material should show ~0 such sites (errors only)
+a_454_vs_Peru_Illumina	SRR522869	Mexico TsM 454 Titanium	PE_both_hom_ref (non-ref elsewhere)	fraction_opposite	0.020145	1241	
+a_454_vs_Mexico_Illumina	SRR522869	Mexico TsM 454 Titanium	MX_hom_alt	sites_>=2_reads_all_opposite_allele	1580	1744	
+a_454_vs_Mexico_Illumina	SRR522869	Mexico TsM 454 Titanium	MX_hom_alt	fraction_opposite	0.905963	1744	
+a_454_vs_Mexico_Illumina	SRR522869	Mexico TsM 454 Titanium	MX_hom_ref (non-ref elsewhere)	sites_>=2_reads_all_opposite_allele	366	1930	
+a_454_vs_Mexico_Illumina	SRR522869	Mexico TsM 454 Titanium	MX_hom_ref (non-ref elsewhere)	fraction_opposite	0.189637	1930	
+a_454_vs_Peru_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_both_hom_alt	sites_>=2_reads_all_opposite_allele	448	1002	a 454 read set from the same material should show ~0 such sites (errors only)
+a_454_vs_Peru_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_both_hom_alt	fraction_opposite	0.447106	1002	
+a_454_vs_Peru_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_both_hom_ref (non-ref elsewhere)	sites_>=2_reads_all_opposite_allele	90	572	a 454 read set from the same material should show ~0 such sites (errors only)
+a_454_vs_Peru_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	PE_both_hom_ref (non-ref elsewhere)	fraction_opposite	0.157343	572	
+a_454_vs_Mexico_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_hom_alt	sites_>=2_reads_all_opposite_allele	520	802	
+a_454_vs_Mexico_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_hom_alt	fraction_opposite	0.648379	802	
+a_454_vs_Mexico_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_hom_ref (non-ref elsewhere)	sites_>=2_reads_all_opposite_allele	414	946	
+a_454_vs_Mexico_Illumina	SRR644531	Peru 454 ('Huancayo' title; human DNA only)	MX_hom_ref (non-ref elsewhere)	fraction_opposite	0.437632	946	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	n_sites	1374	1374	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	unique_1to1_aligned	1364	1374	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_has_ALT_read_allele	4	1374	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_has_REF_WBPS_allele	1360	1374	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_other_base	0	1374	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_deletion	0	1374	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_ALT_among_unique	0.00293255	1364	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	n_sites	1374	1374	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	unique_1to1_aligned	1369	1374	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_has_ALT_read_allele	1369	1374	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_has_REF_WBPS_allele	0	1374	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_other_base	0	1374	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_deletion	0	1374	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_ALT_among_unique	1	1369	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	n_sites	1374	1374	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	unique_1to1_aligned	1370	1374	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_has_ALT_read_allele	1358	1374	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_has_REF_WBPS_allele	12	1374	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_other_base	0	1374	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	assembly_deletion	0	1374	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homref__PE_homalt_both (fixed; ref = Mexico allele)	frac_ALT_among_unique	0.991241	1370	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	n_sites	1048	1048	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	unique_1to1_aligned	1033	1048	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_has_ALT_read_allele	684	1048	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_has_REF_WBPS_allele	349	1048	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_other_base	0	1048	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_deletion	0	1048	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_ALT_among_unique	0.662149	1033	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	n_sites	1048	1048	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	unique_1to1_aligned	1046	1048	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_has_ALT_read_allele	0	1048	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_has_REF_WBPS_allele	1046	1048	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_other_base	0	1048	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_deletion	0	1048	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_ALT_among_unique	0	1046	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	n_sites	1048	1048	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	unique_1to1_aligned	1046	1048	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_has_ALT_read_allele	2	1048	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_has_REF_WBPS_allele	1044	1048	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_other_base	0	1048	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	assembly_deletion	0	1048	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_homalt__PE_homref_both (fixed; ref = Peru allele)	frac_ALT_among_unique	0.00191205	1046	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		all3_homalt (reference differs from all Illumina runs)	n_sites	446	446	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		all3_homalt (reference differs from all Illumina runs)	unique_1to1_aligned	422	446	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		all3_homalt (reference differs from all Illumina runs)	assembly_has_ALT_read_allele	282	446	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		all3_homalt (reference differs from all Illumina runs)	assembly_has_REF_WBPS_allele	140	446	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		all3_homalt (reference differs from all Illumina runs)	assembly_other_base	0	446	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		all3_homalt (reference differs from all Illumina runs)	assembly_deletion	0	446	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		all3_homalt (reference differs from all Illumina runs)	frac_ALT_among_unique	0.668246	422	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		all3_homalt (reference differs from all Illumina runs)	n_sites	446	446	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		all3_homalt (reference differs from all Illumina runs)	unique_1to1_aligned	426	446	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		all3_homalt (reference differs from all Illumina runs)	assembly_has_ALT_read_allele	426	446	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		all3_homalt (reference differs from all Illumina runs)	assembly_has_REF_WBPS_allele	0	446	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		all3_homalt (reference differs from all Illumina runs)	assembly_other_base	0	446	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		all3_homalt (reference differs from all Illumina runs)	assembly_deletion	0	446	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		all3_homalt (reference differs from all Illumina runs)	frac_ALT_among_unique	1	426	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		all3_homalt (reference differs from all Illumina runs)	n_sites	446	446	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		all3_homalt (reference differs from all Illumina runs)	unique_1to1_aligned	430	446	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		all3_homalt (reference differs from all Illumina runs)	assembly_has_ALT_read_allele	429	446	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		all3_homalt (reference differs from all Illumina runs)	assembly_has_REF_WBPS_allele	1	446	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		all3_homalt (reference differs from all Illumina runs)	assembly_other_base	0	446	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		all3_homalt (reference differs from all Illumina runs)	assembly_deletion	0	446	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		all3_homalt (reference differs from all Illumina runs)	frac_ALT_among_unique	0.997674	430	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_het_only (het in Mexico, hom_ref in both Peru)	n_sites	13	13	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_het_only (het in Mexico, hom_ref in both Peru)	unique_1to1_aligned	10	13	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_has_ALT_read_allele	1	13	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_has_REF_WBPS_allele	9	13	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_other_base	0	13	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_deletion	0	13	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		MX_het_only (het in Mexico, hom_ref in both Peru)	frac_ALT_among_unique	0.1	10	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_het_only (het in Mexico, hom_ref in both Peru)	n_sites	13	13	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_het_only (het in Mexico, hom_ref in both Peru)	unique_1to1_aligned	9	13	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_has_ALT_read_allele	0	13	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_has_REF_WBPS_allele	9	13	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_other_base	0	13	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_deletion	0	13	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		MX_het_only (het in Mexico, hom_ref in both Peru)	frac_ALT_among_unique	0	9	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_het_only (het in Mexico, hom_ref in both Peru)	n_sites	13	13	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_het_only (het in Mexico, hom_ref in both Peru)	unique_1to1_aligned	9	13	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_has_ALT_read_allele	1	13	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_has_REF_WBPS_allele	8	13	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_other_base	0	13	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_het_only (het in Mexico, hom_ref in both Peru)	assembly_deletion	0	13	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		MX_het_only (het in Mexico, hom_ref in both Peru)	frac_ALT_among_unique	0.111111	9	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_het_both__MX_homref	n_sites	9	9	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_het_both__MX_homref	unique_1to1_aligned	7	9	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_het_both__MX_homref	assembly_has_ALT_read_allele	0	9	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_het_both__MX_homref	assembly_has_REF_WBPS_allele	6	9	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_het_both__MX_homref	assembly_other_base	1	9	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_het_both__MX_homref	assembly_deletion	0	9	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_het_both__MX_homref	frac_ALT_among_unique	0	7	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_het_both__MX_homref	n_sites	9	9	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_het_both__MX_homref	unique_1to1_aligned	7	9	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_het_both__MX_homref	assembly_has_ALT_read_allele	1	9	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_het_both__MX_homref	assembly_has_REF_WBPS_allele	6	9	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_het_both__MX_homref	assembly_other_base	0	9	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_het_both__MX_homref	assembly_deletion	0	9	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_het_both__MX_homref	frac_ALT_among_unique	0.142857	7	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_het_both__MX_homref	n_sites	9	9	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_het_both__MX_homref	unique_1to1_aligned	6	9	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_het_both__MX_homref	assembly_has_ALT_read_allele	0	9	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_het_both__MX_homref	assembly_has_REF_WBPS_allele	6	9	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_het_both__MX_homref	assembly_other_base	0	9	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_het_both__MX_homref	assembly_deletion	0	9	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_het_both__MX_homref	frac_ALT_among_unique	0	6	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR524725_hom_alt (all)	n_sites	1783	1783	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR524725_hom_alt (all)	unique_1to1_aligned	1724	1783	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR524725_hom_alt (all)	assembly_has_ALT_read_allele	1134	1783	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR524725_hom_alt (all)	assembly_has_REF_WBPS_allele	589	1783	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR524725_hom_alt (all)	assembly_other_base	1	1783	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR524725_hom_alt (all)	assembly_deletion	0	1783	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR524725_hom_alt (all)	frac_ALT_among_unique	0.657773	1724	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR524725_hom_alt (all)	n_sites	1783	1783	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR524725_hom_alt (all)	unique_1to1_aligned	1721	1783	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR524725_hom_alt (all)	assembly_has_ALT_read_allele	509	1783	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR524725_hom_alt (all)	assembly_has_REF_WBPS_allele	1211	1783	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR524725_hom_alt (all)	assembly_other_base	0	1783	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR524725_hom_alt (all)	assembly_deletion	1	1783	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR524725_hom_alt (all)	frac_ALT_among_unique	0.295758	1721	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR524725_hom_alt (all)	n_sites	1783	1783	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR524725_hom_alt (all)	unique_1to1_aligned	1729	1783	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR524725_hom_alt (all)	assembly_has_ALT_read_allele	513	1783	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR524725_hom_alt (all)	assembly_has_REF_WBPS_allele	1215	1783	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR524725_hom_alt (all)	assembly_other_base	0	1783	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR524725_hom_alt (all)	assembly_deletion	1	1783	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR524725_hom_alt (all)	frac_ALT_among_unique	0.296703	1729	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR646564_hom_alt (all)	n_sites	2482	2482	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR646564_hom_alt (all)	unique_1to1_aligned	2420	2482	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR646564_hom_alt (all)	assembly_has_ALT_read_allele	347	2482	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR646564_hom_alt (all)	assembly_has_REF_WBPS_allele	2070	2482	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR646564_hom_alt (all)	assembly_other_base	2	2482	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR646564_hom_alt (all)	assembly_deletion	1	2482	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR646564_hom_alt (all)	frac_ALT_among_unique	0.143388	2420	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR646564_hom_alt (all)	n_sites	2482	2482	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR646564_hom_alt (all)	unique_1to1_aligned	2407	2482	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR646564_hom_alt (all)	assembly_has_ALT_read_allele	2406	2482	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR646564_hom_alt (all)	assembly_has_REF_WBPS_allele	1	2482	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR646564_hom_alt (all)	assembly_other_base	0	2482	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR646564_hom_alt (all)	assembly_deletion	0	2482	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR646564_hom_alt (all)	frac_ALT_among_unique	0.999585	2407	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR646564_hom_alt (all)	n_sites	2482	2482	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR646564_hom_alt (all)	unique_1to1_aligned	2416	2482	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR646564_hom_alt (all)	assembly_has_ALT_read_allele	2395	2482	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR646564_hom_alt (all)	assembly_has_REF_WBPS_allele	21	2482	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR646564_hom_alt (all)	assembly_other_base	0	2482	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR646564_hom_alt (all)	assembly_deletion	0	2482	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR646564_hom_alt (all)	frac_ALT_among_unique	0.991308	2416	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR650708_hom_alt (all)	n_sites	2194	2194	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR650708_hom_alt (all)	unique_1to1_aligned	2146	2194	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR650708_hom_alt (all)	assembly_has_ALT_read_allele	315	2194	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR650708_hom_alt (all)	assembly_has_REF_WBPS_allele	1829	2194	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR650708_hom_alt (all)	assembly_other_base	2	2194	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR650708_hom_alt (all)	assembly_deletion	0	2194	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		SRR650708_hom_alt (all)	frac_ALT_among_unique	0.146785	2146	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR650708_hom_alt (all)	n_sites	2194	2194	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR650708_hom_alt (all)	unique_1to1_aligned	2149	2194	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR650708_hom_alt (all)	assembly_has_ALT_read_allele	2148	2194	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR650708_hom_alt (all)	assembly_has_REF_WBPS_allele	0	2194	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR650708_hom_alt (all)	assembly_other_base	0	2194	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR650708_hom_alt (all)	assembly_deletion	1	2194	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		SRR650708_hom_alt (all)	frac_ALT_among_unique	0.999535	2149	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR650708_hom_alt (all)	n_sites	2194	2194	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR650708_hom_alt (all)	unique_1to1_aligned	2157	2194	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR650708_hom_alt (all)	assembly_has_ALT_read_allele	2137	2194	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR650708_hom_alt (all)	assembly_has_REF_WBPS_allele	19	2194	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR650708_hom_alt (all)	assembly_other_base	0	2194	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR650708_hom_alt (all)	assembly_deletion	1	2194	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		SRR650708_hom_alt (all)	frac_ALT_among_unique	0.990728	2157	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all REF	n_sites	448	448	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all REF	unique_1to1_aligned	444	448	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_has_ALT_read_allele	35	448	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_has_REF_WBPS_allele	409	448	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_other_base	0	448	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_deletion	0	448	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all REF	frac_ALT_among_unique	0.0788288	444	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all REF	n_sites	448	448	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all REF	unique_1to1_aligned	444	448	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_has_ALT_read_allele	444	448	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_has_REF_WBPS_allele	0	448	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_other_base	0	448	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_deletion	0	448	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all REF	frac_ALT_among_unique	1	444	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all REF	n_sites	448	448	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all REF	unique_1to1_aligned	445	448	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_has_ALT_read_allele	428	448	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_has_REF_WBPS_allele	17	448	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_other_base	0	448	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all REF	assembly_deletion	0	448	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all REF	frac_ALT_among_unique	0.961798	445	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	n_sites	543	543	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	unique_1to1_aligned	531	543	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_has_ALT_read_allele	110	543	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_has_REF_WBPS_allele	421	543	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_other_base	0	543	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_deletion	0	543	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	frac_ALT_among_unique	0.207156	531	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	n_sites	543	543	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	unique_1to1_aligned	542	543	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_has_ALT_read_allele	542	543	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_has_REF_WBPS_allele	0	543	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_other_base	0	543	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_deletion	0	543	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	frac_ALT_among_unique	1	542	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	n_sites	543	543	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	unique_1to1_aligned	543	543	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_has_ALT_read_allele	543	543	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_has_REF_WBPS_allele	0	543	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_other_base	0	543	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	assembly_deletion	0	543	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		PE_both_hom_alt, SRR644531 >=2 reads all ALT	frac_ALT_among_unique	1	543	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		Peru runs het-vs-hom discordant	n_sites	84	84	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		Peru runs het-vs-hom discordant	unique_1to1_aligned	47	84	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		Peru runs het-vs-hom discordant	assembly_has_ALT_read_allele	0	84	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		Peru runs het-vs-hom discordant	assembly_has_REF_WBPS_allele	47	84	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		Peru runs het-vs-hom discordant	assembly_other_base	0	84	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		Peru runs het-vs-hom discordant	assembly_deletion	0	84	
+b_assembly_bases	tsol_mex (GCA_001870725.1 Mexico TsM)		Peru runs het-vs-hom discordant	frac_ALT_among_unique	0	47	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		Peru runs het-vs-hom discordant	n_sites	84	84	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		Peru runs het-vs-hom discordant	unique_1to1_aligned	41	84	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		Peru runs het-vs-hom discordant	assembly_has_ALT_read_allele	2	84	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		Peru runs het-vs-hom discordant	assembly_has_REF_WBPS_allele	39	84	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		Peru runs het-vs-hom discordant	assembly_other_base	0	84	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		Peru runs het-vs-hom discordant	assembly_deletion	0	84	
+b_assembly_bases	tsol_hua (GCA_002082475.1 'Huancayo' SAMN01840458)		Peru runs het-vs-hom discordant	frac_ALT_among_unique	0.0487805	41	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		Peru runs het-vs-hom discordant	n_sites	84	84	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		Peru runs het-vs-hom discordant	unique_1to1_aligned	43	84	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		Peru runs het-vs-hom discordant	assembly_has_ALT_read_allele	1	84	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		Peru runs het-vs-hom discordant	assembly_has_REF_WBPS_allele	42	84	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		Peru runs het-vs-hom discordant	assembly_other_base	0	84	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		Peru runs het-vs-hom discordant	assembly_deletion	0	84	
+b_assembly_bases	tsol_pun (GCA_002221735.1 'Puno/Huancayo' SAMN03144737)		Peru runs het-vs-hom discordant	frac_ALT_among_unique	0.0232558	43	
+b_alignment_summary	tsol_mex		all	n_alignments	17158		
+b_alignment_summary	tsol_mex		all	reference_bp_aligned_sum	1.24575e+08		
+b_alignment_summary	tsol_mex		identity-test sites	frac_sites_cov1	0.800922	6505	
+b_alignment_summary	tsol_mex		identity-test sites	frac_sites_cov0	0.181245	6505	
+b_alignment_summary	tsol_mex		identity-test sites	frac_sites_cov_ge2	0.0178324	6505	
+b_alignment_summary	tsol_hua		all	n_alignments	16625		
+b_alignment_summary	tsol_hua		all	reference_bp_aligned_sum	1.12725e+08		
+b_alignment_summary	tsol_hua		identity-test sites	frac_sites_cov1	0.767871	6505	
+b_alignment_summary	tsol_hua		identity-test sites	frac_sites_cov0	0.227825	6505	
+b_alignment_summary	tsol_hua		identity-test sites	frac_sites_cov_ge2	0.00430438	6505	
+b_alignment_summary	tsol_pun		all	n_alignments	17457		
+b_alignment_summary	tsol_pun		all	reference_bp_aligned_sum	1.14231e+08		
+b_alignment_summary	tsol_pun		identity-test sites	frac_sites_cov1	0.776172	6505	
+b_alignment_summary	tsol_pun		identity-test sites	frac_sites_cov0	0.217832	6505	
+b_alignment_summary	tsol_pun		identity-test sites	frac_sites_cov_ge2	0.00599539	6505	

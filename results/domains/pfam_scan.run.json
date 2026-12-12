@@ -1,0 +1,179 @@
+{
+  "pfam_release": "39.0",
+  "pfam_version_file": "Pfam release       : 39.0\nPfam-A families    : 53275\nDate               : 2026-09\nBased on UniProtKB : 2026_02",
+  "n_pfam_models": 53275,
+  "pyhmmer": "0.12.3",
+  "hmmer": "3.4",
+  "cut": "gathering (--cut_ga)",
+  "Z": 53275,
+  "domZ": 53275,
+  "cpus": 24,
+  "clan_resolution": "pfam_scan.pl style; envelope overlap; lowest i-Evalue kept; NE nesting allowed",
+  "species": {
+    "tsol_wbps": {
+      "n_proteins": 12356,
+      "n_residues": 5094376,
+      "n_domains_raw": 16939,
+      "n_domains_resolved": 13223,
+      "n_proteins_with_domain": 7687,
+      "runtime_s": 210.8,
+      "finished_utc": "2026-12-11T16:58:14Z",
+      "proteome_md5": "3bbe43fed304c7676cd9b4951a39b1cd",
+      "pfam_release": "39.0"
+    },
+    "tsol_gb": {
+      "n_proteins": 11854,
+      "n_residues": 4869296,
+      "n_domains_raw": 16296,
+      "n_domains_resolved": 12702,
+      "n_proteins_with_domain": 7410,
+      "runtime_s": 199.7,
+      "finished_utc": "2026-12-11T17:02:22Z",
+      "proteome_md5": "3c1dd8c386f0361a37901d6f37de75dd",
+      "pfam_release": "39.0"
+    },
+    "tsag": {
+      "n_proteins": 13160,
+      "n_residues": 6096626,
+      "n_domains_raw": 18099,
+      "n_domains_resolved": 14194,
+      "n_proteins_with_domain": 7176,
+      "runtime_s": 266.3,
+      "finished_utc": "2026-12-11T17:06:48Z",
+      "proteome_md5": "bbed24494fee20c85f34268a60a287ee",
+      "pfam_release": "39.0"
+    },
+    "tasi": {
+      "n_proteins": 13322,
+      "n_residues": 6225882,
+      "n_domains_raw": 18519,
+      "n_domains_resolved": 14522,
+      "n_proteins_with_domain": 7262,
+      "runtime_s": 248.7,
+      "finished_utc": "2026-12-11T17:10:57Z",
+      "proteome_md5": "8f1f39de5ebc8cacd849eae0180044aa",
+      "pfam_release": "39.0"
+    },
+    "tmul": {
+      "n_proteins": 12502,
+      "n_residues": 5868885,
+      "n_domains_raw": 17198,
+      "n_domains_resolved": 13648,
+      "n_proteins_with_domain": 7139,
+      "runtime_s": 213.8,
+      "finished_utc": "2026-12-11T17:14:31Z",
+      "proteome_md5": "0b2fa61ff77219ea5148eb71fb6cd446",
+      "pfam_release": "39.0"
+    },
+    "htae": {
+      "n_proteins": 11649,
+      "n_residues": 4644270,
+      "n_domains_raw": 15370,
+      "n_domains_resolved": 12103,
+      "n_proteins_with_domain": 7088,
+      "runtime_s": 219.7,
+      "finished_utc": "2026-12-11T17:18:11Z",
+      "proteome_md5": "b6dc1af42fa03ad5309126760a6f0790",
+      "pfam_release": "39.0"
+    },
+    "emul": {
+      "n_proteins": 10663,
+      "n_residues": 5236665,
+      "n_domains_raw": 17243,
+      "n_domains_resolved": 13328,
+      "n_proteins_with_domain": 7177,
+      "runtime_s": 203.9,
+      "finished_utc": "2026-12-11T17:21:35Z",
+      "proteome_md5": "e4bff9c03b13c49e166e9bf290b9778e",
+      "pfam_release": "39.0"
+    },
+    "egra": {
+      "n_proteins": 9985,
+      "n_residues": 5155436,
+      "n_domains_raw": 16704,
+      "n_domains_resolved": 12970,
+      "n_proteins_with_domain": 6903,
+      "runtime_s": 186.7,
+      "finished_utc": "2026-12-11T17:24:41Z",
+      "proteome_md5": "d904f670e1704f193c9714d306f7adca",
+      "pfam_release": "39.0"
+    },
+    "hmic": {
+      "n_proteins": 10139,
+      "n_residues": 5512046,
+      "n_domains_raw": 18397,
+      "n_domains_resolved": 14030,
+      "n_proteins_with_domain": 7166,
+      "runtime_s": 255.4,
+      "finished_utc": "2026-12-11T17:28:57Z",
+      "proteome_md5": "967251cdaa567bce4057afcdb66bf792",
+      "pfam_release": "39.0"
+    },
+    "mcor": {
+      "n_proteins": 14704,
+      "n_residues": 5239246,
+      "n_domains_raw": 16927,
+      "n_domains_resolved": 13224,
+      "n_proteins_with_domain": 7725,
+      "runtime_s": 240.3,
+      "finished_utc": "2026-12-11T17:32:57Z",
+      "proteome_md5": "9bf7bf42ec599d64b8fcb8fb76e78ccf",
+      "pfam_release": "39.0"
+    },
+    "sman": {
+      "n_proteins": 9896,
+      "n_residues": 5887165,
+      "n_domains_raw": 18209,
+      "n_domains_resolved": 14221,
+      "n_proteins_with_domain": 7398,
+      "runtime_s": 331.0,
+      "finished_utc": "2026-12-11T17:38:28Z",
+      "proteome_md5": "1b8cf89765ebb2c59e46f36411cdbd43",
+      "pfam_release": "39.0"
+    },
+    "smed": {
+      "n_proteins": 17294,
+      "n_residues": 8933024,
+      "n_domains_raw": 33295,
+      "n_domains_resolved": 24063,
+      "n_proteins_with_domain": 12621,
+      "runtime_s": 410.2,
+      "finished_utc": "2026-12-11T17:45:18Z",
+      "proteome_md5": "583d5429623b4d8a011c020359353716",
+      "pfam_release": "39.0"
+    },
+    "mlig": {
+      "n_proteins": 49013,
+      "n_residues": 25275742,
+      "n_domains_raw": 97258,
+      "n_domains_resolved": 69560,
+      "n_proteins_with_domain": 35879,
+      "runtime_s": 1063.6,
+      "finished_utc": "2026-12-11T18:03:02Z",
+      "proteome_md5": "938df3063ceae52be1c80a63aa84ca80",
+      "pfam_release": "39.0"
+    },
+    "hsap": {
+      "n_proteins": 20647,
+      "n_residues": 11453412,
+      "n_domains_raw": 68753,
+      "n_domains_resolved": 51255,
+      "n_proteins_with_domain": 19689,
+      "runtime_s": 411.3,
+      "finished_utc": "2026-12-11T18:09:53Z",
+      "proteome_md5": "13217d8bb9fcff0b2729fc69e8dde520",
+      "pfam_release": "39.0"
+    },
+    "sscr": {
+      "n_proteins": 22800,
+      "n_residues": 11678053,
+      "n_domains_raw": 67484,
+      "n_domains_resolved": 50023,
+      "n_proteins_with_domain": 21204,
+      "runtime_s": 481.1,
+      "finished_utc": "2026-12-11T18:17:54Z",
+      "proteome_md5": "b2c6befd908e26b9070faccfe6387020",
+      "pfam_release": "39.0"
+    }
+  }
+}

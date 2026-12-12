@@ -1,0 +1,22 @@
+tag	species	clade	group	taeniidae_vs_other_flatworms	parasitic_vs_freeliving	host_control	artefact_check_only	outgroup_pfam_only	in_orthofinder	in_flatworm_core_definition	count_unit	notes
+tsol_wbps	Taenia solium (WBPS19 PRJNA170813)	Taenia	Taeniidae	taeniidae	parasitic	no	no	no	yes	yes	genes	focal gene set
+tsol_gb	Taenia solium (GenBank GCA_001870725.1 annotation)	Taenia	Taeniidae (GenBank annot.)	excluded	excluded	no	yes	no	no	no	genes	second annotation of the same genome; artefact checks only, never a data point in any comparison
+tsag	Taenia saginata	Taenia	Taeniidae	taeniidae	parasitic	no	no	no	yes	yes	genes
+tasi	Taenia asiatica	Taenia	Taeniidae	taeniidae	parasitic	no	no	no	yes	yes	genes
+tmul	Taenia multiceps	Taenia	Taeniidae	taeniidae	parasitic	no	no	no	yes	yes	genes
+htae	Hydatigera taeniaeformis	Taeniidae_nonTaenia	Taeniidae	taeniidae	parasitic	no	no	no	yes	yes	genes
+emul	Echinococcus multilocularis	Taeniidae_nonTaenia	Taeniidae	taeniidae	parasitic	no	no	no	yes	yes	genes
+egra	Echinococcus granulosus	Taeniidae_nonTaenia	Taeniidae	taeniidae	parasitic	no	no	no	yes	yes	genes
+hmic	Hymenolepis microstoma	other_cestode	other cestode	other_flatworm	parasitic	no	no	no	yes	yes	genes
+mcor	Mesocestoides corti	other_cestode	other cestode	other_flatworm	parasitic	no	no	no	yes	yes	genes
+sman	Schistosoma mansoni	trematode	trematode	other_flatworm	parasitic	no	no	no	yes	yes	genes
+smed	Schmidtea mediterranea	free_living	free-living	other_flatworm	freeliving	no	no	no	yes	yes	genes	every free-living contrast is computed with smed alone (mlig excluded) as well; a call must hold under both
+mlig	Macrostomum lignano	free_living	free-living	other_flatworm	freeliving	no	no	no	yes	no	clusters_95	ONE representative per 95 % identity cluster (mmseqs easy-cluster --min-seq-id 0.95 -c 0.8 --cov-mode 0; data/orthology/mlig_clusters/mlig_cluster_map.tsv); a cluster is a family member if ANY member gene is; denominator = number of clusters (25,598); comparisons that involve free-living flatworms are also run without mlig; raw gene counts are kept for the record only (species_tag mlig in the count tables; collapsed = mlig_c95). Not used to define the flatworm core set (residual duplication; scored against it instead)
+hsap	Homo sapiens (UniProt UP000005640)	host	host	excluded	excluded	yes	no	no	yes	no	genes	host control: never part of 'other flatworms'
+sscr	Sus scrofa (UniProt UP000008227)	host	host	excluded	excluded	yes	no	no	yes	no	genes	host control: never part of 'other flatworms'
+mgig	Magallana (Crassostrea) gigas	outgroup_mollusca	outgroup	excluded	excluded	no	no	yes	no	no	genes	lophotrochozoan outgroup; Pfam-only layer only (agent A)
+lgig	Lottia gigantea	outgroup_mollusca	outgroup	excluded	excluded	no	no	yes	no	no	genes	lophotrochozoan outgroup; Pfam-only layer only (agent A)
+ctel	Capitella teleta	outgroup_annelida	outgroup	excluded	excluded	no	no	yes	no	no	genes	lophotrochozoan outgroup; Pfam-only layer only (agent A)
+gsal	Gyrodactylus salaris	monogenean	outgroup	excluded	excluded	no	no	yes	no	no	genes	additional neodermatan (monogenean); Pfam-only layer only (agent A)
+fhep	Fasciola hepatica	trematode_extra	outgroup	excluded	excluded	no	no	yes	no	no	genes	additional trematode; Pfam-only layer only (agent A; fhep or csin, whichever agent A delivers)
+csin	Clonorchis sinensis	trematode_extra	outgroup	excluded	excluded	no	no	yes	no	no	genes	additional trematode; Pfam-only layer only (agent A; fhep or csin, whichever agent A delivers)

@@ -1,0 +1,20 @@
+# Extra tools for module 10 (oncosphere-antigen family). Created as env `adhesome-antigen` (round 0);
+# extended in revision round 1 with hhsuite (hhalign, 37b_) and MUSCLE 5 (40_phylogeny_r1.py), both installed with
+# --freeze-installed. The main `adhesome` env (miniprot, HMMER, MMseqs2, mcl, MAFFT, FAMSA, trimAl, IQ-TREE, BLAST+,
+# seqkit, NCBI datasets, pandas, numpy, scipy, scikit-learn, biopython, matplotlib) is used for the rest.
+# Exact solve: environment.lock.yml (conda env export --no-builds) and environment.explicit.txt (conda list --explicit).
+name: adhesome-antigen
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - hisat2=2.2.1
+  - samtools=1.21
+  - minimap2=2.28
+  - stringtie=2.2.3
+  - emboss=6.6.0
+  - paml=4.10.7
+  - bedtools=2.31.1
+  - hhsuite=3.3.0      # round 1: hhalign (37b_nontaeniid_bridging.py)
+  - muscle=5.3         # round 1: MUSCLE 5 aligner of 40_phylogeny_r1.py

@@ -1,0 +1,11 @@
+contig	contig_len	rrna_features	has_18S	has_5_8S	has_28S	blastn_taenia_rrna_bp	rdna_bp	human45S_ge90_bp	max_identity_taenia_rrna_ge100bp	control_class
+pathogen_TSM_contig_00191	122123	WBPS_cmscan_rfam:28S:74873-75028	False	False	True	0	155	173		rRNA_like_other
+pathogen_TSM_contig_01891	11036	WBPS_cmscan_rfam:28S:4152-5907;WBPS_cmscan_rfam:28S:5909-6419	False	False	True	0	2265	379		rRNA_like_other
+pathogen_TSM_contig_02082	9415	WBPS_cmscan_rfam:28S:7667-9415	False	False	True	0	1748	0		rRNA_like_other
+pathogen_TSM_contig_04587	2173	WBPS_cmscan_rfam:28S:970-2173	False	False	True	0	1203	0		rRNA_like_other
+pathogen_TSM_contig_09737	617	WBPS_cmscan_rfam:28S:114-617	False	False	True	0	503	0		rRNA_like_other
+pathogen_TSM_scaffold_02185	8739	WBPS_cmscan_rfam:28S:0-2378;WBPS_cmscan_rfam:5.8S:2897-3050;WBPS_cmscan_rfam:18S:3641-6270	True	True	True	2568	5160	0	100.0	rDNA
+pathogen_TSM_scaffold_02374	7449	WBPS_cmscan_rfam:18S:617-2201;WBPS_cmscan_rfam:28S:3268-5329	True	False	True	0	3645	0	89.414	rRNA_like_other
+pathogen_TSM_scaffold_07162	984	WBPS_cmscan_rfam:28S:771-984	False	False	True	121	213	0	95.868	rRNA_like_other
+pathogen_TSM_scaffold_09996	594		False	False	False	525	525	0	99.537	rDNA
+pathogen_TSM_scaffold_10744	535		False	False	False	118	118	0	99.153	rDNA

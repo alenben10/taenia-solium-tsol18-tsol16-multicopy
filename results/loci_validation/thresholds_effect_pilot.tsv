@@ -1,0 +1,163 @@
+dataset	region	metric	evalue_mode	bits_mode	delta
+pilot	all	loci_annotated	176.0	178.0	2.0
+pilot	all	loci_clean	183.0	185.0	2.0
+pilot	all	loci_clean_annotated	169.0	171.0	2.0
+pilot	all	loci_clean_novel	7.0	7.0	0.0
+pilot	all	loci_clean_partially_annotated	7.0	7.0	0.0
+pilot	all	loci_frame_shift_or_stop	13.0	11.0	-2.0
+pilot	all	loci_low_complexity	9.0	9.0	0.0
+pilot	all	loci_mito_contig	0.0	0.0	0.0
+pilot	all	loci_novel	81.0	67.0	-14.0
+pilot	all	loci_partial_at_contig_edge	5.0	4.0	-1.0
+pilot	all	loci_partially_annotated	10.0	9.0	-1.0
+pilot	all	loci_repeat_like	63.0	52.0	-11.0
+pilot	all	loci_self_only	75.0	60.0	-15.0
+pilot	all	loci_self_only_and_repeat_like	63.0	52.0	-11.0
+pilot	all	loci_total	267.0	254.0	-13.0
+pilot	all	family:adhesion_gpcr:clean	2.0	2.0	0.0
+pilot	all	family:adhesion_gpcr:loci	4.0	3.0	-1.0
+pilot	all	family:aggrecan_link:clean	1.0	1.0	0.0
+pilot	all	family:aggrecan_link:loci	1.0	1.0	0.0
+pilot	all	family:alpha_catulin:clean	1.0	1.0	0.0
+pilot	all	family:alpha_catulin:loci	1.0	1.0	0.0
+pilot	all	family:cadherin:clean	10.0	10.0	0.0
+pilot	all	family:cadherin:loci	10.0	10.0	0.0
+pilot	all	family:cam_named:clean	1.0	2.0	1.0
+pilot	all	family:cam_named:loci	1.0	2.0	1.0
+pilot	all	family:claudin:clean	1.0	1.0	0.0
+pilot	all	family:claudin:loci	1.0	1.0	0.0
+pilot	all	family:collagen:clean	12.0	14.0	2.0
+pilot	all	family:collagen:loci	18.0	19.0	1.0
+pilot	all	family:cub:clean	6.0	6.0	0.0
+pilot	all	family:cub:loci	6.0	6.0	0.0
+pilot	all	family:dystrophin:clean	2.0	2.0	0.0
+pilot	all	family:dystrophin:loci	2.0	2.0	0.0
+pilot	all	family:egf:clean	14.0	14.0	0.0
+pilot	all	family:egf:loci	14.0	14.0	0.0
+pilot	all	family:fn3:clean	17.0	17.0	0.0
+pilot	all	family:fn3:loci	18.0	17.0	-1.0
+pilot	all	family:galectin:clean	1.0	1.0	0.0
+pilot	all	family:galectin:loci	1.0	1.0	0.0
+pilot	all	family:igsf:clean	36.0	35.0	-1.0
+pilot	all	family:igsf:loci	42.0	41.0	-1.0
+pilot	all	family:integrin:clean	6.0	6.0	0.0
+pilot	all	family:integrin:loci	6.0	6.0	0.0
+pilot	all	family:laminin:clean	4.0	5.0	1.0
+pilot	all	family:laminin:loci	4.0	5.0	1.0
+pilot	all	family:ldla:clean	10.0	10.0	0.0
+pilot	all	family:ldla:loci	12.0	11.0	-1.0
+pilot	all	family:lectin_ctype:clean	21.0	21.0	0.0
+pilot	all	family:lectin_ctype:loci	23.0	23.0	0.0
+pilot	all	family:lectin_other:clean	2.0	1.0	-1.0
+pilot	all	family:lectin_other:loci	2.0	1.0	-1.0
+pilot	all	family:ph_domain:clean	5.0	5.0	0.0
+pilot	all	family:ph_domain:loci	6.0	6.0	0.0
+pilot	all	family:prok_adhesin:clean	8.0	8.0	0.0
+pilot	all	family:prok_adhesin:loci	8.0	8.0	0.0
+pilot	all	family:protocadherin:clean	3.0	3.0	0.0
+pilot	all	family:protocadherin:loci	3.0	3.0	0.0
+pilot	all	family:taeniid_onco_antigen:clean	2.0	2.0	0.0
+pilot	all	family:taeniid_onco_antigen:loci	2.0	2.0	0.0
+pilot	all	family:tsp1:clean	5.0	5.0	0.0
+pilot	all	family:tsp1:loci	6.0	5.0	-1.0
+pilot	all	family:vinculin_talin:clean	1.0	1.0	0.0
+pilot	all	family:vinculin_talin:loci	64.0	53.0	-11.0
+pilot	all	family:vwa:clean	12.0	12.0	0.0
+pilot	all	family:vwa:loci	12.0	13.0	1.0
+pilot	pilot	loci_annotated	176.0	178.0	2.0
+pilot	pilot	loci_clean	183.0	185.0	2.0
+pilot	pilot	loci_clean_annotated	169.0	171.0	2.0
+pilot	pilot	loci_clean_novel	7.0	7.0	0.0
+pilot	pilot	loci_clean_partially_annotated	7.0	7.0	0.0
+pilot	pilot	loci_frame_shift_or_stop	13.0	11.0	-2.0
+pilot	pilot	loci_low_complexity	9.0	9.0	0.0
+pilot	pilot	loci_mito_contig	0.0	0.0	0.0
+pilot	pilot	loci_novel	81.0	67.0	-14.0
+pilot	pilot	loci_partial_at_contig_edge	5.0	4.0	-1.0
+pilot	pilot	loci_partially_annotated	10.0	9.0	-1.0
+pilot	pilot	loci_repeat_like	63.0	52.0	-11.0
+pilot	pilot	loci_self_only	75.0	60.0	-15.0
+pilot	pilot	loci_self_only_and_repeat_like	63.0	52.0	-11.0
+pilot	pilot	loci_total	267.0	254.0	-13.0
+pilot	pilot	family:adhesion_gpcr:clean	2.0	2.0	0.0
+pilot	pilot	family:adhesion_gpcr:loci	4.0	3.0	-1.0
+pilot	pilot	family:aggrecan_link:clean	1.0	1.0	0.0
+pilot	pilot	family:aggrecan_link:loci	1.0	1.0	0.0
+pilot	pilot	family:alpha_catulin:clean	1.0	1.0	0.0
+pilot	pilot	family:alpha_catulin:loci	1.0	1.0	0.0
+pilot	pilot	family:cadherin:clean	10.0	10.0	0.0
+pilot	pilot	family:cadherin:loci	10.0	10.0	0.0
+pilot	pilot	family:cam_named:clean	1.0	2.0	1.0
+pilot	pilot	family:cam_named:loci	1.0	2.0	1.0
+pilot	pilot	family:claudin:clean	1.0	1.0	0.0
+pilot	pilot	family:claudin:loci	1.0	1.0	0.0
+pilot	pilot	family:collagen:clean	12.0	14.0	2.0
+pilot	pilot	family:collagen:loci	18.0	19.0	1.0
+pilot	pilot	family:cub:clean	6.0	6.0	0.0
+pilot	pilot	family:cub:loci	6.0	6.0	0.0
+pilot	pilot	family:dystrophin:clean	2.0	2.0	0.0
+pilot	pilot	family:dystrophin:loci	2.0	2.0	0.0
+pilot	pilot	family:egf:clean	14.0	14.0	0.0
+pilot	pilot	family:egf:loci	14.0	14.0	0.0
+pilot	pilot	family:fn3:clean	17.0	17.0	0.0
+pilot	pilot	family:fn3:loci	18.0	17.0	-1.0
+pilot	pilot	family:galectin:clean	1.0	1.0	0.0
+pilot	pilot	family:galectin:loci	1.0	1.0	0.0
+pilot	pilot	family:igsf:clean	36.0	35.0	-1.0
+pilot	pilot	family:igsf:loci	42.0	41.0	-1.0
+pilot	pilot	family:integrin:clean	6.0	6.0	0.0
+pilot	pilot	family:integrin:loci	6.0	6.0	0.0
+pilot	pilot	family:laminin:clean	4.0	5.0	1.0
+pilot	pilot	family:laminin:loci	4.0	5.0	1.0
+pilot	pilot	family:ldla:clean	10.0	10.0	0.0
+pilot	pilot	family:ldla:loci	12.0	11.0	-1.0
+pilot	pilot	family:lectin_ctype:clean	21.0	21.0	0.0
+pilot	pilot	family:lectin_ctype:loci	23.0	23.0	0.0
+pilot	pilot	family:lectin_other:clean	2.0	1.0	-1.0
+pilot	pilot	family:lectin_other:loci	2.0	1.0	-1.0
+pilot	pilot	family:ph_domain:clean	5.0	5.0	0.0
+pilot	pilot	family:ph_domain:loci	6.0	6.0	0.0
+pilot	pilot	family:prok_adhesin:clean	8.0	8.0	0.0
+pilot	pilot	family:prok_adhesin:loci	8.0	8.0	0.0
+pilot	pilot	family:protocadherin:clean	3.0	3.0	0.0
+pilot	pilot	family:protocadherin:loci	3.0	3.0	0.0
+pilot	pilot	family:taeniid_onco_antigen:clean	2.0	2.0	0.0
+pilot	pilot	family:taeniid_onco_antigen:loci	2.0	2.0	0.0
+pilot	pilot	family:tsp1:clean	5.0	5.0	0.0
+pilot	pilot	family:tsp1:loci	6.0	5.0	-1.0
+pilot	pilot	family:vinculin_talin:clean	1.0	1.0	0.0
+pilot	pilot	family:vinculin_talin:loci	64.0	53.0	-11.0
+pilot	pilot	family:vwa:clean	12.0	12.0	0.0
+pilot	pilot	family:vwa:loci	12.0	13.0	1.0
+pilot	rest	loci_annotated	0.0	0.0	0.0
+pilot	rest	loci_clean	0.0	0.0	0.0
+pilot	rest	loci_clean_annotated	0.0	0.0	0.0
+pilot	rest	loci_clean_novel	0.0	0.0	0.0
+pilot	rest	loci_clean_partially_annotated	0.0	0.0	0.0
+pilot	rest	loci_frame_shift_or_stop	0.0	0.0	0.0
+pilot	rest	loci_low_complexity	0.0	0.0	0.0
+pilot	rest	loci_mito_contig	0.0	0.0	0.0
+pilot	rest	loci_novel	0.0	0.0	0.0
+pilot	rest	loci_partial_at_contig_edge	0.0	0.0	0.0
+pilot	rest	loci_partially_annotated	0.0	0.0	0.0
+pilot	rest	loci_repeat_like	0.0	0.0	0.0
+pilot	rest	loci_self_only	0.0	0.0	0.0
+pilot	rest	loci_self_only_and_repeat_like	0.0	0.0	0.0
+pilot	rest	loci_total	0.0	0.0	0.0
+pilot	all	loci_matched(old->new)	249.0		
+pilot	all	loci_disappeared(old,no_overlap_in_new)	18.0		
+pilot	all	loci_appeared(new,no_overlap_in_old)		6.0	
+pilot	all	loci_old_split_into_>=2_new	5.0		
+pilot	all	loci_new_merging_>=2_old		6.0	
+pilot	pilot	loci_matched(old->new)	249.0		
+pilot	pilot	loci_disappeared(old,no_overlap_in_new)	18.0		
+pilot	pilot	loci_appeared(new,no_overlap_in_old)		6.0	
+pilot	pilot	loci_old_split_into_>=2_new	5.0		
+pilot	pilot	loci_new_merging_>=2_old		6.0	
+pilot	rest	loci_matched(old->new)	0.0		
+pilot	rest	loci_disappeared(old,no_overlap_in_new)	0.0		
+pilot	rest	loci_appeared(new,no_overlap_in_old)		0.0	
+pilot	rest	loci_old_split_into_>=2_new	0.0		
+pilot	rest	loci_new_merging_>=2_old		0.0	
+pilot	all	loci_1to1_matched	242.0	242.0	0.0
+pilot	all	loci_1to1_family_changed	5.0	5.0	0.0

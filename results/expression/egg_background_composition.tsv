@@ -1,0 +1,43 @@
+library	run	fragment_class	fragments	fraction_of_mapped	unique_fragments	spliced_fragments	spliced_fraction	genomic_bp_non_N	genomic_share	fragments_per_kb	enrichment_over_genomic_share	mapped_fragments_total	note
+egg_rep1	SRR14668032	rDNA	105254	0.00511	104081	10288	0.09774	19465	0.00016	5407.3465	32.108	20584741	
+egg_rep1	SRR14668032	mtDNA_like	492669	0.02393	475183	5392	0.01094	14859	0.00012	33156.2689	196.878	20584741	
+egg_rep1	SRR14668032	CDS_exon	4625243	0.22469	4576824	36623	0.00792	15478177	0.12663	298.8235	1.774	20584741	
+egg_rep1	SRR14668032	intron	3776437	0.18346	3757392	2346	0.00062	32692789	0.26747	115.5128	0.686	20584741	
+egg_rep1	SRR14668032	intergenic	11585138	0.5628	11218017	117959	0.01018	74024711	0.60562	156.5037	0.929	20584741	
+egg_rep1	SRR14668032	exon_of_genes_without_spliced_support	3808835	0.18503	3788464	5523	0.00145	12960312		293.8845		20584741	9778 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+egg_rep1	SRR14668032	intron_of_genes_without_spliced_support	3434691	0.16686	3415668	2302	0.00067	30515440		112.5558		20584741	9778 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+egg_rep2	SRR14668033	rDNA	214860	0.00949	212273	4222	0.01965	19465	0.00016	11038.2738	59.596	22639071	
+egg_rep2	SRR14668033	mtDNA_like	1029078	0.04546	994457	7711	0.00749	14859	0.00012	69256.2084	373.919	22639071	
+egg_rep2	SRR14668033	CDS_exon	5180418	0.22883	5143908	43419	0.00838	15478177	0.12663	334.6917	1.807	22639071	
+egg_rep2	SRR14668033	intron	4127093	0.1823	4106846	3120	0.00076	32692789	0.26747	126.2386	0.682	22639071	
+egg_rep2	SRR14668033	intergenic	12087622	0.53393	11799423	72104	0.00597	74024711	0.60562	163.2917	0.882	22639071	
+egg_rep2	SRR14668033	exon_of_genes_without_spliced_support	4382732	0.19359	4359692	6783	0.00155	13424547		326.4715		22639071	10087 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+egg_rep2	SRR14668033	intron_of_genes_without_spliced_support	3894142	0.17201	3873991	3005	0.00077	31240439		124.6507		22639071	10087 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+cyst_noncultured_rep1	SRR32203151	rDNA	215475	0.02796	210355	1530	0.0071	19465	0.00016	11069.869	175.557	7707311	
+cyst_noncultured_rep1	SRR32203151	mtDNA_like	457609	0.05937	446272	3634	0.00794	14859	0.00012	30796.7562	488.405	7707311	
+cyst_noncultured_rep1	SRR32203151	CDS_exon	5912825	0.76717	5874693	1954789	0.3306	15478177	0.12663	382.0104	6.058	7707311	
+cyst_noncultured_rep1	SRR32203151	intron	335885	0.04358	333230	13335	0.0397	32692789	0.26747	10.274	0.163	7707311	
+cyst_noncultured_rep1	SRR32203151	intergenic	785517	0.10192	747337	69691	0.08872	74024711	0.60562	10.6116	0.168	7707311	
+cyst_noncultured_rep1	SRR32203151	exon_of_genes_without_spliced_support	394149	0.05114	385898	40760	0.10341	1742786		226.1603		7707311	2681 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+cyst_noncultured_rep1	SRR32203151	intron_of_genes_without_spliced_support	27389	0.00355	26266	5481	0.20012	3250113		8.4271		7707311	2681 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+scolex_rep3	SRR28956998	rDNA	4148124	0.61129	4096913	21877	0.00527	19465	0.00016	213106.8071	3838.568	6785875	
+scolex_rep3	SRR28956998	mtDNA_like	85748	0.01264	83508	186	0.00217	14859	0.00012	5770.7787	103.946	6785875	
+scolex_rep3	SRR28956998	CDS_exon	1817855	0.26789	1798157	926333	0.50957	15478177	0.12663	117.4463	2.115	6785875	
+scolex_rep3	SRR28956998	intron	203121	0.02993	201842	5314	0.02616	32692789	0.26747	6.213	0.112	6785875	
+scolex_rep3	SRR28956998	intergenic	531027	0.07825	512127	30501	0.05744	74024711	0.60562	7.1736	0.129	6785875	
+scolex_rep3	SRR28956998	exon_of_genes_without_spliced_support	95984	0.01414	92851	22712	0.23662	2013580		47.6683		6785875	3014 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+scolex_rep3	SRR28956998	intron_of_genes_without_spliced_support	15972	0.00235	14988	1286	0.08052	3933487		4.0605		6785875	3014 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+vesicular_bladderwall_rep1	SRR28957002	rDNA	4138230	0.61899	4078603	28601	0.00691	19465	0.00016	212598.5101	3886.948	6685429	
+vesicular_bladderwall_rep1	SRR28957002	mtDNA_like	376664	0.05634	370719	514	0.00136	14859	0.00012	25349.216	463.461	6685429	
+vesicular_bladderwall_rep1	SRR28957002	CDS_exon	1511998	0.22616	1492154	730460	0.48311	15478177	0.12663	97.6858	1.786	6685429	
+vesicular_bladderwall_rep1	SRR28957002	intron	192090	0.02873	190807	4844	0.02522	32692789	0.26747	5.8756	0.107	6685429	
+vesicular_bladderwall_rep1	SRR28957002	intergenic	466447	0.06977	447213	25441	0.05454	74024711	0.60562	6.3012	0.115	6685429	
+vesicular_bladderwall_rep1	SRR28957002	exon_of_genes_without_spliced_support	88392	0.01322	86235	17258	0.19524	2101759		42.0562		6685429	3130 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+vesicular_bladderwall_rep1	SRR28957002	intron_of_genes_without_spliced_support	15302	0.00229	14593	891	0.05823	4206304		3.6379		6685429	3130 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+gdna_control	SRR14668031	rDNA	51079	0.04372	50543	14447	0.28284	19465	0.00016	2624.1459	274.554	1168254	
+gdna_control	SRR14668031	mtDNA_like	32294	0.02764	30488	336	0.0104	14859	0.00012	2173.3629	227.391	1168254	
+gdna_control	SRR14668031	CDS_exon	92004	0.07875	87334	3631	0.03947	15478177	0.12663	5.9441	0.622	1168254	
+gdna_control	SRR14668031	intron	45768	0.03918	45484	81	0.00177	32692789	0.26747	1.3999	0.146	1168254	
+gdna_control	SRR14668031	intergenic	947109	0.8107	804159	161830	0.17087	74024711	0.60562	12.7945	1.339	1168254	
+gdna_control	SRR14668031	exon_of_genes_without_spliced_support	71738	0.06141	70842	162	0.00226	14090253		5.0913		1168254	10508 multi-exon genes with no unique spliced fragment on any annotated intron in this library
+gdna_control	SRR14668031	intron_of_genes_without_spliced_support	45867	0.03926	45571	81	0.00177	32740046		1.4009		1168254	10508 multi-exon genes with no unique spliced fragment on any annotated intron in this library

@@ -1,0 +1,36 @@
+slot	files	content	status	files_exist
+Fig. 1 (main)	(new)	study design: data sets, family definitions, strict/permissive rules, canonical OAF definition	to draw; no existing figure	new
+Fig. 2 (main)	results/adhesome/figures/fig1_family_species_heatmap_strict.*	family x gene-set rates with completeness strip	REGENERATE: shows module-08 OAF counts; use results/integrated/family_counts_by_species_canonical.tsv and add the oncA-like row	yes
+Fig. 3 (main)	results/antigen_family/phylogeny_r1_tree_figure.* + results/antigen_family/figB_tsol_locus_map.*	OAF phylogeny (r1 tree; few stable clades) and T. solium arrays	usable; panel B must show read-depth copy number (results/read_based/), not assembled loci, as copy number	yes
+Fig. 4 (main)	results/antigen_family/figC_gene_structure_rnaseq.*	OAF gene structures with spliced reads; WBPS vs curated models	REDRAW from results/integrated/gene_models/ (evidence-graded models; restored L084 / L060 hybrids; spliced-read arcs, R2-33)	yes
+Fig. 5 (main)	results/expression/fig_egg_evidence.*	calibrated egg-evidence scale: composition, intergenic null, spliced support, detection power	usable	yes
+Fig. S1	results/orthology/figures/fig_species_tree_gains.*	species tree, gains	usable	yes
+Fig. S2	results/orthology/figures/fig_host_identity.*	best-host-hit identity distribution, class cut-offs	usable	yes
+Fig. S3	results/antigen_family/figE_fn3_unit_clustering.*	FnIII-unit clustering of OAF and generic FnIII domains	usable (replaces the superseded family-specificity figure)	yes
+Fig. S4	results/adhesome/figures/fig2_tsol_adhesome_composition.*	T. solium adhesion-domain repertoire, composition	REGENERATE with the canonical classes	yes
+Fig. S5	results/adhesome/figures/fig3_architecture_schematics.*	architecture schematics	check OAF examples; otherwise usable	yes
+Fig. S6	results/adhesome/figures/fig4_tsol_adhesome_expression.*	expression heatmap of the strict adhesion-domain set	REGENERATE with the canonical strict set; egg strip is the calibrated egg RNA evidence (r1)	yes
+Fig. S7	results/antigen_family/figD_variant_map.*	assembly-based isolate variation at OAF loci	DO NOT USE: assembly-based isolate variation is withdrawn; read-backed variation is Fig. S13	yes
+Fig. S8	results/expression/sample_pca_correlation.png	RNA-seq QC (PCA, correlation)	usable	yes
+Fig. S9	results/orthology/figures/fig_adhesion_composition.*	phyletic x host composition	REGENERATE: interim membership; use adhesion_phyletic_x_host_canonical.tsv	yes
+Fig. S10	results/antigen_family/figF_recall_calibration.*	recall calibration of the OAF search	usable	yes
+Fig. S11	results/antigen_family/figG_array_synteny.*	array synteny across taeniid assemblies	usable	yes
+Fig. S12	results/read_based/fig_copy_number_overview.* + results/read_based/fig_read_depth_loci.*	read-depth copy number of family loci	usable	yes
+Fig. S13	results/read_based/fig_read_variants.*	read-based variation at family loci	usable	yes
+Fig. S14	results/xspecies_expression/fig_family_stage_heatmap.*	cross-species stage expression of family members	usable (single libraries per stage: descriptive)	yes
+Fig. S15	results/orthology/figures/fig_large_family_share.*	large-family share control (genome-wide)	usable	yes
+Fig. S16	results/adhesome/figures/fig_counts_on_tree.*	family counts, gains and losses on the species tree	usable	yes
+Fig. S17	(new) from results/host_interface/panel_counts_by_species.tsv	host-interface comparator panel beside the adhesion families (R2-36)	to draw (next revision round)	new
+Table 1 (main)	manifests/data_manifest.tsv, results/assembly_qc/completeness.tsv, manifests/rnaseq_samples.tsv	data sources, versions, completeness	to assemble	yes
+Table 2 (main)	config/adhesion_families.tsv	family definitions (incl. the integrin amendment)	usable	yes
+Table 3 (main)	results/integrated/SYNTHESIS.md (claims section)	claims of the 2024 draft vs evidence	usable	this document
+Table 4 (main)	results/integrated/gene_models/family_member_table.tsv	descriptive per-member table of the OAF / oncA-like members (replaces the withdrawn candidate tiers)	usable	yes
+Table S1	results/integrated/tsol_adhesome_master.tsv + results/integrated/tsol_adhesome_master.data_dictionary.tsv	master gene table	locus columns pending	yes
+Table S2	results/integrated/key_numbers.tsv	every quoted number with source	locus numbers pending	yes
+Table S3	results/integrated/comparative_stats_canonical.tsv	per-family comparative counts	usable	yes
+Table S4	results/integrated/antigen_family_reconciliation.tsv + results/antigen_family/family_loci.tsv	OAF membership and loci	usable	yes
+Table S5	data/proteomes/tsol_gb__tsol_wbps.crosswalk.validated.tsv	validated annotation crosswalk	usable	yes
+Table S6	results/integrated/consistency_issues.tsv	cross-module audit	usable	yes
+Table S7	results/expression/de_results.tsv + results/expression/activation_response.tsv	differential expression and the activation definition	usable	yes
+Table S8	results/host_interface/panel_counts_by_species.tsv + results/host_interface/panel_calls_same_rules.tsv	host-interface comparator panel, counts and calls under the adhesion-family rules	usable	yes
+Table S9	results/expression/egg_evidence_genes.tsv + results/host_interface/egg_specific_genes.calibrated.tsv	egg RNA evidence per gene and egg-specific genes (calibrated scale)	usable	yes

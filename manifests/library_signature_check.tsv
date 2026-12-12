@@ -1,0 +1,126 @@
+family_id	tier	accession	db	status	type	short_name	name	integrated_into	integration_listed_in_family	url	checked_utc
+protocadherin	core_adhesion	PF08266	pfam	ok	domain	Cadherin_2	Cadherin-like	IPR013164	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF08266	2026-12-11T16:33:53Z
+protocadherin	core_adhesion	PF08374	pfam	ok	family	Protocadherin	Protocadherin	IPR013585	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF08374	2026-12-11T16:33:55Z
+protocadherin	core_adhesion	IPR013164	interpro	ok	domain	Cadherin_N	Cadherin, N-terminal			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013164	2026-12-11T16:33:55Z
+protocadherin	core_adhesion	IPR013585	interpro	ok	domain	Protocadherin	Protocadherin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013585	2026-12-11T16:33:56Z
+cadherin	core_adhesion	PF00028	pfam	ok	domain	Cadherin	Cadherin domain	IPR002126	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00028	2026-12-11T16:33:57Z
+cadherin	core_adhesion	PF01049	pfam	ok	family	CADH_Y-type_LIR	Cadherin, Y-type LIR-motif	IPR000233	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF01049	2026-12-11T16:33:58Z
+cadherin	core_adhesion	IPR002126	interpro	ok	domain	Cadherin-like_dom	Cadherin-like			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002126	2026-12-11T16:33:59Z
+cadherin	core_adhesion	IPR000233	interpro	ok	domain	Cadherin_Y-type_LIR	Cadherin, Y-type LIR-motif			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000233	2026-12-11T16:34:00Z
+integrin	core_adhesion	PF08441	pfam	ok	domain	Integrin_A_Ig_1	Integrin alpha Ig-like domain 1	IPR013649	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF08441	2026-12-11T16:34:01Z
+integrin	core_adhesion	PF00357	pfam	ok	family	Integrin_alpha	Integrin alpha cytoplasmic region	IPR018184	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00357	2026-12-11T16:34:02Z
+integrin	core_adhesion	PF00362	pfam	ok	domain	Integrin_beta	Integrin beta chain VWA domain	IPR002369	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00362	2026-12-11T16:34:03Z
+integrin	core_adhesion	PF07965	pfam	ok	domain	Integrin_B_tail	Integrin beta tail domain	IPR012896	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF07965	2026-12-11T16:34:04Z
+integrin	core_adhesion	PF08725	pfam	ok	domain	Integrin_b_cyt	Integrin beta cytoplasmic domain	IPR014836	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF08725	2026-12-11T16:34:05Z
+integrin	core_adhesion	IPR013649	interpro	ok	domain	Integrin_alpha_Ig-like_1	Integrin alpha, first immunoglubulin-like domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013649	2026-12-11T16:34:06Z
+integrin	core_adhesion	IPR018184	interpro	ok	conserved_site	Integrin_alpha_C_CS	Integrin alpha chain, C-terminal cytoplasmic region, conserved site			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR018184	2026-12-11T16:34:06Z
+integrin	core_adhesion	IPR000413	interpro	ok	family	Integrin_alpha	Integrin alpha chain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000413	2026-12-11T16:34:07Z
+integrin	core_adhesion	IPR002369	interpro	ok	domain	Integrin_bsu_VWA	Integrin beta subunit, VWA domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002369	2026-12-11T16:34:08Z
+integrin	core_adhesion	IPR012896	interpro	ok	domain	Integrin_bsu_tail	Integrin beta subunit, tail			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR012896	2026-12-11T16:34:09Z
+integrin	core_adhesion	IPR014836	interpro	ok	domain	Integrin_bsu_cyt_dom	Integrin beta subunit, cytoplasmic domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR014836	2026-12-11T16:34:09Z
+integrin	core_adhesion	IPR015812	interpro	ok	family	Integrin_bsu	Integrin beta subunit			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR015812	2026-12-11T16:34:10Z
+selectin	core_adhesion	IPR002396	interpro	ok	family	Selectin_superfamily	Selectin superfamily			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002396	2026-12-11T16:34:11Z
+adhesion_gpcr	core_adhesion	PF01825	pfam	ok	domain	GPS	GAIN subdomain B	IPR000203	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF01825	2026-12-11T16:34:12Z
+adhesion_gpcr	core_adhesion	PF16489	pfam	ok	domain	GAIN	AGRL2-4 GAIN subdomain A	IPR032471	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF16489	2026-12-11T16:34:12Z
+adhesion_gpcr	core_adhesion	IPR000203	interpro	ok	conserved_site	GPS	GPS motif			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000203	2026-12-11T16:34:13Z
+adhesion_gpcr	core_adhesion	IPR032471	interpro	ok	domain	AGRL2-4_GAIN_subdom_A	AGRL2-4 , GAIN subdomain A			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR032471	2026-12-11T16:34:14Z
+adhesion_gpcr	core_adhesion	IPR046338	interpro	ok	homologous_superfamily	GAIN_dom_sf	GAIN domain superfamily			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR046338	2026-12-11T16:34:15Z
+icam	core_adhesion	PF03921	pfam	ok	domain	ICAM_N	Intercellular adhesion molecule (ICAM), N-terminal domain	IPR013768	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF03921	2026-12-11T16:34:16Z
+icam	core_adhesion	IPR013768	interpro	ok	domain	ICAM_N	Intercellular adhesion molecule, N-terminal			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013768	2026-12-11T16:34:16Z
+claudin	core_adhesion	PF00822	pfam	ok	family	PMP22_Claudin	PMP-22/EMP/MP20/Claudin family	IPR004031	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00822	2026-12-11T16:34:18Z
+claudin	core_adhesion	PF13903	pfam	ok	family	Claudin_2	PMP-22/EMP/MP20/Claudin tight junction	IPR004031	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13903	2026-12-11T16:34:19Z
+claudin	core_adhesion	IPR004031	interpro	ok	family	PMP22/EMP/MP20/Claudin	PMP-22/EMP/MP20/Claudin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR004031	2026-12-11T16:34:20Z
+claudin	core_adhesion	IPR006187	interpro	ok	family	Claudin	Claudin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR006187	2026-12-11T16:34:21Z
+laminin	core_adhesion	PF00055	pfam	ok	domain	Laminin_N	Laminin N-terminal (Domain VI)	IPR008211	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00055	2026-12-11T16:34:22Z
+laminin	core_adhesion	PF00052	pfam	ok	domain	Laminin_B	Laminin B (Domain IV)	IPR000034	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00052	2026-12-11T16:34:23Z
+laminin	core_adhesion	PF06008	pfam	ok	coiled_coil	Laminin_I	Laminin Domain I	IPR009254	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF06008	2026-12-11T16:34:24Z
+laminin	core_adhesion	IPR008211	interpro	ok	domain	Laminin_N	Laminin, N-terminal			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008211	2026-12-11T16:34:25Z
+laminin	core_adhesion	IPR000034	interpro	ok	domain	Laminin_IV	Laminin IV			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000034	2026-12-11T16:34:26Z
+laminin	core_adhesion	IPR009254	interpro	ok	domain	Laminin_aI	Laminin alpha, domain I			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR009254	2026-12-11T16:34:26Z
+fibronectin_matrix	ecm	PF00039	pfam	ok	domain	fn1	Fibronectin type I domain	IPR000083	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00039	2026-12-11T16:34:27Z
+fibronectin_matrix	ecm	IPR000083	interpro	ok	domain	Fibronectin_type1	Fibronectin, type I			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000083	2026-12-11T16:34:28Z
+aggrecan_link	ecm	PF00193	pfam	ok	domain	Xlink	Extracellular link domain	IPR000538	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00193	2026-12-11T16:34:29Z
+aggrecan_link	ecm	IPR000538	interpro	ok	domain	Link_dom	Link domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000538	2026-12-11T16:34:29Z
+galectin	core_adhesion	PF00337	pfam	ok	domain	Gal-bind_lectin	Galactoside-binding lectin	IPR001079	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00337	2026-12-11T16:34:31Z
+galectin	core_adhesion	IPR001079	interpro	ok	domain	Galectin_CRD	Galectin, carbohydrate recognition domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR001079	2026-12-11T16:34:31Z
+lectin_ctype	core_adhesion	PF00059	pfam	ok	domain	Lectin_C	Lectin C-type domain	IPR001304	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00059	2026-12-11T16:34:32Z
+lectin_ctype	core_adhesion	IPR001304	interpro	ok	domain	C-type_lectin-like	C-type lectin-like			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR001304	2026-12-11T16:34:33Z
+prok_invasin_intimin	core_adhesion	PF02369	pfam	ok	domain	Big_1	Bacterial Ig-like domain (group 1)	IPR003344	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF02369	2026-12-11T16:34:34Z
+prok_invasin_intimin	core_adhesion	PF07979	pfam	ok	domain	Intimin_C	Intimin C-type lectin domain	IPR013117	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF07979	2026-12-11T16:34:35Z
+prok_invasin_intimin	core_adhesion	PF11924	pfam	ok	domain	IAT_beta	Inverse autotransporter, beta-domain	IPR024519	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF11924	2026-12-11T16:34:35Z
+prok_invasin_intimin	core_adhesion	IPR003344	interpro	ok	domain	Big_1_dom	Big-1 (bacterial Ig-like domain 1) domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR003344	2026-12-11T16:34:36Z
+prok_invasin_intimin	core_adhesion	IPR013117	interpro	ok	domain	Intimin_C	Intimin, C-terminal			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013117	2026-12-11T16:34:37Z
+prok_invasin_intimin	core_adhesion	IPR024519	interpro	ok	domain	IAT_beta	Inverse autotransporter, beta-domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR024519	2026-12-11T16:34:38Z
+prok_invasin_intimin	core_adhesion	IPR003535	interpro	ok	family	Intimin/invasin_bac	Intimin/invasin bacterial adhesion mediator protein			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR003535	2026-12-11T16:34:38Z
+prok_adhesin	core_adhesion	PF00419	pfam	ok	domain	Fimbrial	Fimbrial protein	IPR000259	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00419	2026-12-11T16:34:39Z
+prok_adhesin	core_adhesion	PF09222	pfam	ok	domain	Fim-adh_lectin	Fimbrial adhesin F17-AG, lectin domain	IPR015303	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF09222	2026-12-11T16:34:40Z
+prok_adhesin	core_adhesion	PF03627	pfam	ok	domain	PapG_N	PapG carbohydrate binding domain	IPR005310	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF03627	2026-12-11T16:34:41Z
+prok_adhesin	core_adhesion	PF05658	pfam	ok	repeat	YadA_head	YadA head domain repeat (2 copies)	IPR008640	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF05658	2026-12-11T16:34:42Z
+prok_adhesin	core_adhesion	PF03895	pfam	ok	domain	YadA_anchor	YadA-like membrane anchor domain	IPR005594	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF03895	2026-12-11T16:34:43Z
+prok_adhesin	core_adhesion	PF02986	pfam	ok	conserved_site	Fn_bind	Fibronectin binding repeat	IPR004237	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF02986	2026-12-11T16:34:43Z
+prok_adhesin	core_adhesion	PF05737	pfam	ok	domain	Collagen_bind	Collagen binding domain	IPR008456	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF05737	2026-12-11T16:34:44Z
+prok_adhesin	core_adhesion	PF10425	pfam	ok	domain	SdrG_C_C	C-terminus of bacterial fibrinogen-binding adhesin	IPR011266	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF10425	2026-12-11T16:34:45Z
+prok_adhesin	core_adhesion	PF09403	pfam	ok	coiled_coil	FadA	Adhesion protein FadA		n/a	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF09403	2026-12-11T16:34:46Z
+prok_adhesin	core_adhesion	IPR000259	interpro	ok	domain	Adhesion_dom_fimbrial	Fimbrial-type adhesion domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000259	2026-12-11T16:34:46Z
+prok_adhesin	core_adhesion	IPR015303	interpro	ok	domain	Fimbrial_adhesin_lectin_dom	Fimbrial adhesin F17-AG, lectin domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR015303	2026-12-11T16:34:47Z
+prok_adhesin	core_adhesion	IPR005310	interpro	ok	domain	PapG_carb-bd_N	PapG, carbohydrate-binding domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR005310	2026-12-11T16:34:48Z
+prok_adhesin	core_adhesion	IPR008640	interpro	ok	domain	Adhesin_Head_dom	Trimeric autotransporter adhesin YadA-like, head domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008640	2026-12-11T16:34:49Z
+prok_adhesin	core_adhesion	IPR005594	interpro	ok	domain	YadA_C	Trimeric autotransporter adhesin YadA-like, C-terminal membrane anchor domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR005594	2026-12-11T16:34:49Z
+prok_adhesin	core_adhesion	IPR004237	interpro	ok	repeat	Fibron_repeat-bd	Fibronectin binding repeat			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR004237	2026-12-11T16:34:50Z
+prok_adhesin	core_adhesion	IPR008456	interpro	ok	domain	Collagen-bd_dom	Collagen binding domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008456	2026-12-11T16:34:51Z
+prok_adhesin	core_adhesion	IPR011266	interpro	ok	domain	Adhesin_Fg-bd_dom_2	Fibrinogen-binding domain 2			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR011266	2026-12-11T16:34:52Z
+collagen	ecm	PF01391	pfam	ok	repeat	Collagen	Collagen triple helix repeat (20 copies)	IPR008160	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF01391	2026-12-11T16:34:53Z
+collagen	ecm	PF01410	pfam	ok	family	COLFI	Fibrillar collagen C-terminal domain	IPR000885	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF01410	2026-12-11T16:34:54Z
+collagen	ecm	PF01413	pfam	ok	domain	C4	C-terminal tandem repeated domain in type 4 procollagen	IPR001442	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF01413	2026-12-11T16:34:55Z
+collagen	ecm	IPR008160	interpro	ok	repeat	Collagen	Collagen triple helix repeat			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008160	2026-12-11T16:34:55Z
+collagen	ecm	IPR000885	interpro	ok	domain	Fib_collagen_C	Fibrillar collagen, C-terminal			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000885	2026-12-11T16:34:56Z
+collagen	ecm	IPR001442	interpro	ok	domain	Collagen_IV_NC	Collagen IV, non-collagenous			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR001442	2026-12-11T16:34:57Z
+alpha_catulin	junction_cytoplasmic	IPR030045	interpro	ok	family	CTNNAL1	Alpha-catulin 1			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR030045	2026-12-11T16:34:58Z
+catenin	junction_cytoplasmic	IPR001033	interpro	ok	family	Alpha_catenin	Alpha-catenin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR001033	2026-12-11T16:34:58Z
+catenin	junction_cytoplasmic	IPR013284	interpro	ok	family	Beta-catenin	Beta-catenin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013284	2026-12-11T16:34:59Z
+catenin	junction_cytoplasmic	IPR028435	interpro	ok	family	Plakophilin/d_Catenin	Plakophilin/Delta catenin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR028435	2026-12-11T16:35:00Z
+vinculin_talin	junction_cytoplasmic	PF01044	pfam	ok	family	Vinculin	Vinculin family	IPR006077	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF01044	2026-12-11T16:35:01Z
+vinculin_talin	junction_cytoplasmic	PF09141	pfam	ok	domain	Talin_middle	Talin, middle domain	IPR015224	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF09141	2026-12-11T16:35:01Z
+vinculin_talin	junction_cytoplasmic	PF08913	pfam	ok	domain	VBS	Vinculin Binding Site	IPR015009	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF08913	2026-12-11T16:35:03Z
+vinculin_talin	junction_cytoplasmic	IPR006077	interpro	ok	family	Vinculin/catenin	Vinculin/alpha-catenin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR006077	2026-12-11T16:35:03Z
+vinculin_talin	junction_cytoplasmic	IPR015224	interpro	ok	domain	Talin_cent	Talin, central			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR015224	2026-12-11T16:35:04Z
+vinculin_talin	junction_cytoplasmic	IPR015009	interpro	ok	domain	Vinculin-bd_dom	Vinculin-binding site-containing domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR015009	2026-12-11T16:35:05Z
+tsp1	core_adhesion	PF00090	pfam	ok	domain	TSP_1	Thrombospondin type 1 domain	IPR000884	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00090	2026-12-11T16:35:06Z
+tsp1	core_adhesion	IPR000884	interpro	ok	repeat	TSP1_rpt	Thrombospondin type-1 (TSP1) repeat			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000884	2026-12-11T16:35:06Z
+cub	core_adhesion	PF00431	pfam	ok	domain	CUB	CUB domain	IPR000859	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00431	2026-12-11T16:35:07Z
+cub	core_adhesion	IPR000859	interpro	ok	domain	CUB_dom	CUB domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000859	2026-12-11T16:35:08Z
+ldla	core_adhesion	PF00057	pfam	ok	repeat	Ldl_recept_a	Low-density lipoprotein receptor domain class A	IPR002172	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00057	2026-12-11T16:35:09Z
+ldla	core_adhesion	IPR002172	interpro	ok	repeat	LDrepeatLR_classA_rpt	Low-density lipoprotein (LDL) receptor class A repeat			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002172	2026-12-11T16:35:10Z
+vwa	core_adhesion	PF00092	pfam	ok	domain	VWA	von Willebrand factor type A domain	IPR002035	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00092	2026-12-11T16:35:10Z
+vwa	core_adhesion	IPR002035	interpro	ok	domain	VWF_A	von Willebrand factor, type A			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002035	2026-12-11T16:35:11Z
+igsf	core_adhesion	PF00047	pfam	ok	domain	ig	Immunoglobulin domain	IPR013151	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00047	2026-12-11T16:35:12Z
+igsf	core_adhesion	PF07679	pfam	ok	domain	I-set	Immunoglobulin I-set domain	IPR013098	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF07679	2026-12-11T16:35:13Z
+igsf	core_adhesion	PF13927	pfam	ok	domain	Ig_3	Immunoglobulin domain		n/a	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13927	2026-12-11T16:35:14Z
+igsf	core_adhesion	PF07686	pfam	ok	domain	V-set	Immunoglobulin V-set domain	IPR013106	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF07686	2026-12-11T16:35:15Z
+igsf	core_adhesion	PF13895	pfam	ok	domain	Ig_2	Immunoglobulin domain		n/a	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13895	2026-12-11T16:35:16Z
+igsf	core_adhesion	PF08205	pfam	ok	domain	C2-set_2	CD80-like C2-set immunoglobulin domain	IPR013162	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF08205	2026-12-11T16:35:17Z
+igsf	core_adhesion	IPR013151	interpro	ok	domain	Immunoglobulin_dom	Immunoglobulin-like beta-sandwich domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013151	2026-12-11T16:35:18Z
+igsf	core_adhesion	IPR013098	interpro	ok	domain	Ig_I-set	Immunoglobulin I-set			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013098	2026-12-11T16:35:19Z
+igsf	core_adhesion	IPR013106	interpro	ok	domain	Ig_V-set	Immunoglobulin V-set domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013106	2026-12-11T16:35:19Z
+igsf	core_adhesion	IPR003599	interpro	ok	domain	Ig_sub	Immunoglobulin domain subtype			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR003599	2026-12-11T16:35:20Z
+igsf	core_adhesion	IPR007110	interpro	ok	domain	Ig-like_dom	Immunoglobulin-like domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR007110	2026-12-11T16:35:21Z
+igsf	core_adhesion	IPR013162	interpro	ok	domain	CD80_C2-set	CD80-like, immunoglobulin C2-set			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR013162	2026-12-11T16:35:22Z
+fn3	core_adhesion	PF00041	pfam	ok	domain	fn3	Fibronectin type III domain	IPR003961	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00041	2026-12-11T16:35:23Z
+fn3	core_adhesion	IPR003961	interpro	ok	domain	FN3_dom	Fibronectin type III			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR003961	2026-12-11T16:35:24Z
+egf	core_adhesion	PF00008	pfam	ok	domain	EGF	EGF-like domain	IPR000742	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00008	2026-12-11T16:35:25Z
+egf	core_adhesion	PF07645	pfam	ok	domain	EGF_CA	Calcium-binding EGF domain	IPR049883	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF07645	2026-12-11T16:35:25Z
+egf	core_adhesion	PF00053	pfam	ok	domain	EGF_laminin	Laminin EGF domain	IPR002049	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00053	2026-12-11T16:35:26Z
+egf	core_adhesion	IPR000742	interpro	ok	domain	EGF	EGF-like domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR000742	2026-12-11T16:35:27Z
+egf	core_adhesion	IPR049883	interpro	ok	domain	NOTCH1_EGF-like	NOTCH1, EGF-like calcium-binding domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR049883	2026-12-11T16:35:28Z
+egf	core_adhesion	IPR002049	interpro	ok	domain	LE_dom	Laminin-type EGF domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002049	2026-12-11T16:35:29Z
+dystrophin	legacy_not_adhesion	PF00435	pfam	ok	domain	Spectrin	Spectrin repeat	IPR002017	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00435	2026-12-11T16:35:30Z
+dystrophin	legacy_not_adhesion	PF09068	pfam	ok	domain	EF-hand_2	EF hand	IPR015153	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF09068	2026-12-11T16:35:30Z
+dystrophin	legacy_not_adhesion	PF09069	pfam	ok	domain	EF-hand_3	EF-hand	IPR015154	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF09069	2026-12-11T16:35:31Z
+dystrophin	legacy_not_adhesion	IPR035436	interpro	ok	family	Dystrophin/utrophin	Dystrophin/utrophin			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR035436	2026-12-11T16:35:32Z
+dystrophin	legacy_not_adhesion	IPR002017	interpro	ok	repeat	Spectrin_repeat	Spectrin repeat			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002017	2026-12-11T16:35:33Z
+dystrophin	legacy_not_adhesion	IPR015153	interpro	ok	domain	EF-hand_dom_typ1	EF-hand domain, type 1			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR015153	2026-12-11T16:35:33Z
+dystrophin	legacy_not_adhesion	IPR015154	interpro	ok	domain	EF-hand_dom_typ2	EF-hand domain, type 2			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR015154	2026-12-11T16:35:34Z
+vimentin	legacy_not_adhesion	PF00038	pfam	ok	coiled_coil	Filament	Intermediate filament protein	IPR039008	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00038	2026-12-11T16:35:35Z
+vimentin	legacy_not_adhesion	IPR039008	interpro	ok	domain	IF_rod_dom	Intermediate filament, rod domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR039008	2026-12-11T16:35:36Z
+ph_domain	legacy_not_adhesion	PF00169	pfam	ok	domain	PH	PH domain	IPR001849	yes	https://www.ebi.ac.uk/interpro/api/entry/pfam/PF00169	2026-12-11T16:35:37Z
+ph_domain	legacy_not_adhesion	IPR001849	interpro	ok	domain	PH_domain	Pleckstrin homology domain			https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR001849	2026-12-11T16:35:38Z
