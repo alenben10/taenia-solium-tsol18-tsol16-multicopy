@@ -1,17 +1,15 @@
 {
  "product_id": "TableS12",
  "kind": "table",
- "status": "PENDING",
- "reasons": [
-  "key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing"
- ],
+ "status": "FINAL",
+ "reasons": [],
  "inputs": [
   {
    "name": "key_numbers_r2_loci",
    "path": "results/loci_next/r2_key_numbers.tsv",
    "kind": "tsv",
-   "sha256": "604dda169261026876db182259c718f8c636dca3d530569b259bde224af559fa",
-   "mtime": "2026-12-13T11:19:12-05:00",
+   "sha256": "5dadcfaaa591f8aa15d6bda245af0d7c78753413f39db824482e4dcc86dc1aeb",
+   "mtime": "2026-12-13T11:30:40-05:00",
    "fresh": true,
    "stale_reasons": [],
    "depends_on_freeze": false,
@@ -21,23 +19,29 @@
    "name": "key_numbers_r2_loci",
    "path": "results/loci_next/r2_key_numbers.tsv",
    "kind": "tsv",
-   "sha256": "604dda169261026876db182259c718f8c636dca3d530569b259bde224af559fa",
-   "mtime": "2026-12-13T11:19:12-05:00",
+   "sha256": "5dadcfaaa591f8aa15d6bda245af0d7c78753413f39db824482e4dcc86dc1aeb",
+   "mtime": "2026-12-13T11:30:40-05:00",
    "fresh": true,
    "stale_reasons": [],
    "depends_on_freeze": false,
    "producer": "workflow/04_loci_next/key_numbers.py"
   }
  ],
- "notes": [],
+ "notes": [
+  "TableS12: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
  "report_gates": [],
  "script": "workflow/18_figures/tables/ts_genome_search.py",
- "time": "2026-12-13T11:20:13-05:00",
+ "time": "2026-12-13T14:01:21-05:00",
  "freeze_id": "freeze2",
  "final_freeze_id": "freeze2",
  "draft_mode": false,
- "outdir": "",
- "outputs": [],
- "pending_input": "key_numbers_r2_loci",
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS12.docx",
+  "tables/TableS12.lint.json",
+  "tables/TableS12.md",
+  "tables/TableS12.tsv"
+ ],
  "superseded": []
 }

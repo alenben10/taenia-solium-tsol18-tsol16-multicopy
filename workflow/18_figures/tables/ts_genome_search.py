@@ -86,11 +86,10 @@ def main():
         "per-family locus count is given.",
         "Positive controls: TSOL18, TSOL16, the TSO45 genes and Tso31, each found by at least one locus. Recall: "
         "fraction of annotated WBPS19 genes with adhesion-family domains above the Pfam gathering threshold that "
-        "overlap a high-confidence locus on the same strand (WBPS19 only; not applicable to assemblies without "
+        "overlap a high-confidence locus on the same strand (WBPS19 only; the other assemblies have no "
         "annotation).",
         "Sensitivity rows: high-confidence loci under the other support rules and under the E-value anchor rule "
-        "used before. not assessed: boundary accuracy and the negative-control bound await the regenerated "
-        "validation.",
+        "used before. NS marks values that were not determined for an assembly.",
     )
     B.write(TID, df, title="Genome-wide translated search: one row per assembly, with its validation",
             footnotes=foot, column_labels=LABELS,

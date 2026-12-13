@@ -139,23 +139,29 @@ def word_count(text: str) -> int:
 
 def main() -> int:
     print("=== WORD COUNTS (tags stripped) ===")
-    for fname in MAIN_ORDER + ["02_methods_supplementary.md"]:
+    all_sec_files = MAIN_ORDER + [
+        "05_main_figure_legends.md",
+        "02_methods_supplementary.md",
+        "03_results_supplementary_notes.md",
+        "04_discussion_supplementary_notes.md",
+    ]
+    for fname in all_sec_files:
         p = SECTIONS_DIR / fname
         txt = p.read_text(encoding="utf-8")
         if fname == "00_abstract.md":
             parts = txt.split("## Author Summary")
-            print(f"  00_abstract (Abstract): {word_count(parts[0])}")
+            wc = word_count(parts[0])
+            print(f"  00_abstract (Abstract): {wc} ({'OK <= 250' if wc <= 250 else 'OVER 250!'})")
             if len(parts) > 1:
                 print(f"  00_abstract (Author Summary): {word_count(parts[1])}")
         else:
             print(f"  {fname}: {word_count(txt)}")
 
     print("\n=== FORBIDDEN WORDING SCAN ===")
-    for fname in MAIN_ORDER + ["02_methods_supplementary.md"]:
+    for fname in all_sec_files:
         txt = (SECTIONS_DIR / fname).read_text(encoding="utf-8")
         for label, pat in FORBIDDEN_PATTERNS:
             for m in re.finditer(pat, txt, re.IGNORECASE):
-                # Skip code paths like envs/adhesome or workflow/08_adhesome in Methods
                 ctx = txt[max(0, m.start() - 45) : min(len(txt), m.end() + 45)].replace("\n", " ")
                 if label == "adhesome (prose check)" and fname in ("02_methods.md", "02_methods_supplementary.md"):
                     if re.search(r"adhesome[-./_`]", ctx):
@@ -164,7 +170,7 @@ def main() -> int:
                 print(f"  [{label}] {fname}:{ln} -> ...{ctx}...")
 
     print("\n=== TOPOLOGY TERMS WITHOUT 'predicted' ===")
-    for fname in MAIN_ORDER:
+    for fname in MAIN_ORDER + ["05_main_figure_legends.md"]:
         txt = (SECTIONS_DIR / fname).read_text(encoding="utf-8")
         for m in TOPOLOGY_TERMS.finditer(txt):
             pre = txt[max(0, m.start() - 35) : m.start()].lower()
@@ -172,6 +178,29 @@ def main() -> int:
                 ln = txt.count("\n", 0, m.start()) + 1
                 ctx = txt[max(0, m.start() - 40) : min(len(txt), m.end() + 40)].replace("\n", " ")
                 print(f"  [NO_PREDICTED] {fname}:{ln} -> ...{ctx}...")
+
+    print("\n=== INLINE [CHECK]/[PENDING] MARKER SCAN ===")
+    for fname in all_sec_files:
+        txt = (SECTIONS_DIR / fname).read_text(encoding="utf-8")
+        for m in re.finditer(r"\[(?:CHECK|PENDING)[^\]]*\]", txt):
+            ln = txt.count("\n", 0, m.start()) + 1
+            print(f"  [MARKER] {fname}:{ln} -> {m.group(0)}")
+
+    print("\n=== REFERENCE INTEGRITY VS references_completed.tsv ===")
+    ref_tsv = ROOT / "manuscript/final/references_completed.tsv"
+    with ref_tsv.open("r", encoding="utf-8", newline="") as fh:
+        ref_rows = list(csv.DictReader(fh, delimiter="\t"))
+    valid_keys = {r["key"] for r in ref_rows}
+    cited_keys: set[str] = set()
+    for fname in all_sec_files:
+        txt = (SECTIONS_DIR / fname).read_text(encoding="utf-8")
+        for m in re.finditer(r"\[ref:([^\]]+)\]", txt):
+            cited_keys.add(m.group(1).strip())
+    missing_in_tsv = sorted(cited_keys - valid_keys)
+    uncited_in_tsv = sorted(valid_keys - cited_keys)
+    print(f"  Cited unique keys: {len(cited_keys)} | In references_completed.tsv: {len(valid_keys)}")
+    print(f"  Missing from references_completed.tsv: {missing_in_tsv}")
+    print(f"  Uncited in references_completed.tsv: {uncited_in_tsv}")
 
     check_citations(MAIN_ORDER)
     return 0

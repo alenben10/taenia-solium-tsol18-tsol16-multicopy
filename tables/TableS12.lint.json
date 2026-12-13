@@ -1,0 +1,102 @@
+{
+ "table_id": "TableS12",
+ "title": "Genome-wide translated search: one row per assembly, with its validation",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 20,
+   "n_columns": 12,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "assembly",
+    "rule",
+    "size_mb",
+    "contigs",
+    "loci",
+    "clean",
+    "hc",
+    "adhesion_set",
+    "controls",
+    "recall",
+    "boundary",
+    "negctrl"
+   ],
+   "widths_mm": [
+    28.9,
+    27.0,
+    19.0,
+    14.0,
+    10.4,
+    13.0,
+    26.9,
+    28.1,
+    19.3,
+    31.2,
+    18.8,
+    30.4
+   ]
+  }
+ ],
+ "n_rows": 20,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Translated search of the family and adhesion-domain profiles against each assembly; a locus is a chain of hits with a bit-score anchor and support clusters under the rule fixed before the remaining assemblies were searched. Clean: not low-complexity, repeat-like or self-only. High-confidence: support rule v1.",
+   "Loci are assembled sequence, not copy numbers. Counts are not compared between assemblies, and no per-family locus count is given.",
+   "Positive controls: TSOL18, TSOL16, the TSO45 genes and Tso31, each found by at least one locus. Recall: fraction of annotated WBPS19 genes with adhesion-family domains above the Pfam gathering threshold that overlap a high-confidence locus on the same strand (WBPS19 only; the other assemblies have no annotation).",
+   "Sensitivity rows: high-confidence loci under the other support rules and under the E-value anchor rule used before. NS marks values that were not determined for an assembly."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "key_numbers_r2_loci",
+   "path": "results/loci_next/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "5dadcfaaa591f8aa15d6bda245af0d7c78753413f39db824482e4dcc86dc1aeb",
+   "mtime": "2026-12-13T11:30:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/04_loci_next/key_numbers.py"
+  },
+  {
+   "name": "key_numbers_r2_loci",
+   "path": "results/loci_next/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "5dadcfaaa591f8aa15d6bda245af0d7c78753413f39db824482e4dcc86dc1aeb",
+   "mtime": "2026-12-13T11:30:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/04_loci_next/key_numbers.py"
+  }
+ ],
+ "time": "2026-12-13T14:01:21-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

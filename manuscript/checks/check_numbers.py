@@ -24,7 +24,9 @@ SECTION_FILES = [
     "02_methods.md",
     "02_methods_supplementary.md",
     "03_results.md",
+    "03_results_supplementary_notes.md",
     "04_discussion.md",
+    "04_discussion_supplementary_notes.md",
 ]
 
 METHOD_FILES = {"02_methods.md", "02_methods_supplementary.md"}

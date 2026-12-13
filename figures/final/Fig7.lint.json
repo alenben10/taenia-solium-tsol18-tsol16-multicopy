@@ -1,7 +1,7 @@
 {
  "figure_id": "Fig7",
  "script": "workflow/18_figures/fig7_stage_tsol.py",
- "script_sha256": "6d73bda33234500158ee32288546a55363ea435528ba5654e88921f5726fdf3c",
+ "script_sha256": "7b1ecd14c782ad73b4fdbd782822242fef89c3ffd738bb6fea0eda22b62697e2",
  "width_mm": 170.0,
  "height_mm": 190.0,
  "colour_scale": "FAMILY",
@@ -250,7 +250,7 @@
   {
    "path": "results/expression/egg_spliced_support_ladder.tsv",
    "sha256": "541d61fc7e6c367a342942b350da07151d56dbf9fe7b326e9e887e1d0510f52c",
-   "mtime": 1797184006.173791
+   "mtime": 1797186107.27299
   },
   {
    "path": "results/expression/egg_background_composition.tsv",
@@ -297,5 +297,5 @@
   "protan": "previews/Fig7.protan.png",
   "deutan": "previews/Fig7.deutan.png"
  },
- "git_commit": "955a5ebdf4dadd6e576fb9d324c2607d38aad20b"
+ "git_commit": "426d993e3f66063676350ca4d8ebcd022539097f"
 }

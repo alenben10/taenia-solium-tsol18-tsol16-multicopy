@@ -372,7 +372,7 @@ Fig7	5	alpha	PASS	none below 1
 Fig7	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
 Fig7	7	file-size	PASS	all <= 10 MB
 Fig7	8	names	PASS	ok
-Fig7	9	wording	PASS	311 text lines checked
+Fig7	9	wording	PASS	310 text lines checked
 Fig7	10	numbers	PASS	no key numbers used
 Fig7	11	data-table	PASS	8 input(s) recorded
 Fig7	12	min-font	PASS	minimum 8 pt
@@ -430,7 +430,7 @@ FigS23	7	file-size	PASS	all <= 10 MB
 FigS23	8	names	PASS	ok
 FigS23	9	wording	PASS	842 text lines checked
 FigS23	10	numbers	PASS	6 key(s) current
-FigS23	11	data-table	FAIL	input results/integrated/tsol_adhesome_master.tsv newer than the data table; STALE INPUT results/integrated/tsol_adhesome_master.tsv (checksum changed); input results/integrated/adhesome_counts_canonical.tsv newer than the data table; input results/expression/gene_stage_summary.tsv newer than the data table; input results/expression/egg_evidence_genes.tsv newer than the data table; input results/integrated/gene_models/family_member_table.tsv newer than the data table
+FigS23	11	data-table	FAIL	input results/integrated/tsol_adhesome_master.tsv newer than the data table; STALE INPUT results/integrated/tsol_adhesome_master.tsv (checksum changed); input results/integrated/adhesome_counts_canonical.tsv newer than the data table; input results/expression/gene_stage_summary.tsv newer than the data table; STALE INPUT results/expression/gene_stage_summary.tsv (checksum changed); input results/expression/egg_evidence_genes.tsv newer than the data table; input results/integrated/gene_models/family_member_table.tsv newer than the data table
 FigS23	12	min-font	PASS	minimum 8 pt
 FigS23	13	collisions	PASS	raster test clean
 FigS24	0	lint	PASS	2 finding(s), none an error

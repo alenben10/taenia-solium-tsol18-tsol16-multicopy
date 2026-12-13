@@ -1,8 +1,8 @@
-# Discussion Supplementary Notes and Background Details
+# Supplementary Discussion Notes and Background
 
-This file preserves quantitative sentences and secondary detail removed from `04_discussion.md` during decluttering (verbatim, with their `{key:...}` and `[ref:...]` tags), followed by background details and references moved from `01_introduction.md`.
+This section provides additional quantitative context and literature background supporting the Introduction and Discussion.
 
-## Supplementary Discussion Notes (Verbatim Keyed Sentences Moved from `04_discussion.md`)
+## Supplementary Discussion Notes
 
 ### Copy Number, Repeat Structure, and Genome Collapse
 
@@ -41,7 +41,7 @@ This file preserves quantitative sentences and secondary detail removed from `04
 - No *T. solium* adhesion-domain gene shares high full-length identity with a host protein (0 {key:host_high_identity_full_length_n} of 356 {key:host_high_identity_full_length_genes_tested}), while noting that FnIII domains occur in host proteins.
 - Second, annotation and evolutionary analyses face intrinsic limits: 11 {key:oaf_models_evidence_class_r2__homology_only} OAF models rest on homology only, L084 boundaries stay undecided, topology calls are purely computational (DeepSig, TMbed, PredGPI), and collapsed consensuses prevent selection analysis.
 
-## Background Details (Moved from `01_introduction.md`)
+## Supplementary Background Details
 
 - Protective antibodies against TSOL18 act mainly against conformational epitopes [ref:assana2010_epitopes]. Related antigens gave mixed experimental protection: TSOL45-1A protected in one early trial but not significantly in two others [ref:flisser2004_tsol18] [ref:gauci2012_tsol16], and neither TSOL45-1B nor Tso31 protected significantly [ref:gauci2012_tsol16] [ref:mayta2007_tso31].
 - The *Tso31* nested-PCR assay also amplifies *Taenia multiceps*, and PCR surveys monitor *Tso31* sequence variation alongside *TSOL18* and *TSA18* [ref:vargascalla2019_tso31].

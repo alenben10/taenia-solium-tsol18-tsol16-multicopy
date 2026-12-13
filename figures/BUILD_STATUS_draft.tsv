@@ -1,6 +1,6 @@
 product_id	kind	status	reason	stale_or_missing_inputs	validator	outdir	script	time	freeze_id	strict_status	strict_reason	strict_time
 fig4b_dosage_ecdf	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig4b_dosage_ecdf.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
-fig7_selected_model_counts	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig7_selected_model_counts.py	2026-12-13T09:34:08-05:00	freeze2	UPDATED	output older than a source	2026-12-13T13:19:16-05:00
+fig7_selected_model_counts	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig7_selected_model_counts.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T13:22:27-05:00
 fig8_type_sums	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig8_type_sums.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 fig_s5_collapsed_nodes	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS5_collapsed_tree.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 fig_s5_collapsed_tree	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS5_collapsed_tree.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
@@ -10,7 +10,7 @@ Fig2	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figu
 Fig3	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T13:11:23-05:00
 Fig4	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:14-05:00
 Fig5	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:37-05:00
-Fig6	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T13:19:24-05:00
+Fig6	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T13:22:27-05:00
 FigS1	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:21-05:00
 FigS2	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:23-05:00
 FigS3	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:19:06-05:00
@@ -45,7 +45,7 @@ TableS8	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_membership.py	202
 TableS9	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_complement.py	2026-12-13T09:34:17-05:00	freeze2	FINAL		2026-12-13T11:20:10-05:00
 TableS10	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_boundary.py	2026-12-13T09:34:18-05:00	freeze2	FINAL		2026-12-13T11:20:11-05:00
 TableS11	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_absence.py	2026-12-13T09:34:18-05:00	freeze2	FINAL		2026-12-13T11:20:12-05:00
-TableS12	table	PENDING	key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing	key_numbers_r2_loci	n/a		workflow/18_figures/tables/ts_genome_search.py	2026-12-13T09:34:19-05:00	freeze2	PENDING	key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing	2026-12-13T11:20:12-05:00
+TableS12	table	PENDING	key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing	key_numbers_r2_loci	n/a		workflow/18_figures/tables/ts_genome_search.py	2026-12-13T09:34:19-05:00	freeze2	FINAL		2026-12-13T14:01:20-05:00
 TableS13	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_structure.py	2026-12-13T09:34:19-05:00	freeze2	FINAL		2026-12-13T11:20:13-05:00
 TableS14	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_stable_bipartitions.py	2026-12-13T09:34:20-05:00	freeze2	FINAL		2026-12-13T11:20:13-05:00
 TableS15	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_recall.py	2026-12-13T09:34:20-05:00	freeze2	FINAL		2026-12-13T11:20:14-05:00
