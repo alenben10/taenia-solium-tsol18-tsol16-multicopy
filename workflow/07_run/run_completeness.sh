@@ -7,7 +7,7 @@
 set -euo pipefail
 main() {
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"; cd "${REPO}"
-source /home/berg/anaconda3/etc/profile.d/conda.sh; conda activate adhesome
+source "${ADHESOME_CONDA_BASE:-$(conda info --base)}"/etc/profile.d/conda.sh; conda activate adhesome
 T="${THREADS:-6}"; QC="${REPO}/data/assembly_qc"; L="${QC}/mb_downloads"; mkdir -p "${QC}/tmp"
 LINEAGES="${LINEAGES:-metazoa_odb12 metazoa_odb10}"
 declare -A G=(

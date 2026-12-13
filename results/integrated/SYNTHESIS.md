@@ -14,12 +14,12 @@ generated table that names its source file; the template itself contains no resu
 | item | state at render time |
 |---|---|
 | membership freeze | `freeze2`; family_membership.tsv sha256 `7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549`; sets sha256 `1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d` |
-| key table | `results/integrated/key_numbers.tsv`: 4243 keys (1132 of module 11, 3111 imported by reference from 7 module key tables); status: ok 3957, pending_phase_B 186, not_reported 36, supplement_only 19, superseded_basis 17, duplicate 12, supplementary_sensitivity 10, legacy_rule 4, external_literal 2 |
-| regeneration stamp | `manifests/regeneration_stamp.tsv`: 103 steps recorded; latest 2026-12-13T11:04:36-05:00 |
+| key table | `results/integrated/key_numbers.tsv`: 4442 keys (1132 of module 11, 3310 imported by reference from 7 module key tables); status: ok 4256, not_reported 72, requires_negctrl_review 50, supplement_only 19, superseded_basis 17, duplicate 12, supplementary_sensitivity 10, legacy_rule 4, external_literal 2 |
+| regeneration stamp | `manifests/regeneration_stamp.tsv`: 103 steps recorded (times per step in that file; not printed here, so that a re-run renders identical bytes) |
 | phase B: loci of the Peruvian assemblies | fixed-rule tables present for tsol_hua, tsol_pun |
-| phase B: four-way cross-assembly comparison | pending_phase_B |
-| phase B: GPU negative control | pending_phase_B |
-| keys still pending phase B | 186 (status `pending_phase_B`; they render as `pending_phase_B`) |
+| phase B: four-way cross-assembly comparison | matrix present for all four assemblies |
+| phase B: GPU negative control | summary present (gated keys: status requires_negctrl_review) |
+| keys still pending phase B | 0 (status `pending_phase_B`; they render as `pending_phase_B`) |
 
 _Generated table `status` (10_render_synthesis.py) from: `config/frozen/VERSION (via key_numbers.tsv)`, `results/integrated/key_numbers.tsv`, `manifests/regeneration_stamp.tsv`, `results/loci_next/ (phase-B outputs)`_
 
@@ -375,10 +375,15 @@ Supplementary resource and methods validation (ruling 2), not a core result. A s
 supplementary table with a row per assembly and a single census sentence:
 "A genome-wide translated search recovered 240/249 gene models with a Pfam-defined adhesion
 domain as loci passing quality filters (246/249 as high-confidence loci)."
-After the GPU negative control has run and been read (keys `requires_negctrl_review`), and only if it shows no false
-loci of that class: loci without a gene model in the domain-confirmed set, WBPS:
-pending_phase_B; negative control: pending_phase_B. Until then no
-statement about loci without a gene model. Detail: §4.
+Loci without a gene model (keys with status `requires_negctrl_review`: quoted only together with the control bound):
+in the WBPS assembly 22 high-confidence domain-confirmed loci lie
+outside gene models (11 pass the transposon filter).
+Negative control - false loci (all / clean / high-confidence / domain-confirmed set): reversed 10 / 3 / 0 / 0; dinucleotide-shuffled 0 / 0 / 0 / 0 (10.02 Mb each); 0 false high-confidence domain-confirmed loci in 20.0 Mb of control sequence; one-sided 95 % upper bound 18.3 per genome.
+Supported wording: "no false high-confidence or domain-confirmed locus arose in the reversed and dinucleotide-shuffled
+control sequence", with the upper bound as given. The bound is of the order of the observed count: the control is
+consistent with these loci being real but does not validate them and does not bound the false loci below the observed
+count; they are never called new adhesion genes. If a control key reads `pending_phase_B`, no statement about loci without a
+gene model is written. Detail: §4.
 
 ## 3. Results the claims rest on
 
@@ -643,12 +648,12 @@ assemblies were examined (ruling 1; rule id `bits63_43_supportv1_domainfamily_r2
 Pfam domain is found on the translated locus at the gathering threshold, or an FnIII-like unit assigned by the family
 rule (OAF; oncA-like FnIII group); loci without such a domain carry no family.
 
-| assembly | status | loci | clean | high-confidence | domain-confirmed set | adhesion-domain genes with a locus |
-|---|---|---|---|---|---|---|
-| WBPS19 (PRJNA170813) | available | 5715 | 3771 | 1450 | 244 | 344 |
-| GCA_001870725.1 | available | 6253 | 3818 | 1485 | 241 | 344 |
-| GCA_002082475.1 | pending_phase_B | pending_phase_B | pending_phase_B | pending_phase_B | pending_phase_B | pending_phase_B |
-| GCA_002221735.1 | pending_phase_B | pending_phase_B | pending_phase_B | pending_phase_B | pending_phase_B | pending_phase_B |
+| assembly | status | loci | clean | high-confidence | domain-confirmed set | of which without gene model | adhesion-domain genes with a locus |
+|---|---|---|---|---|---|---|---|
+| WBPS19 (PRJNA170813) | available | 5715 | 3771 | 1450 | 244 | 22 | 344 |
+| GCA_001870725.1 | available | 6253 | 3818 | 1485 | 241 | 39 | 344 |
+| GCA_002082475.1 | available | 5232 | 3751 | 1069 | 227 | not_applicable_no_annotation | 338 |
+| GCA_002221735.1 | available | 5340 | 3742 | 1098 | 235 | not_applicable_no_annotation | 340 |
 
 _Generated table `loci` (10_render_synthesis.py) from: `results/integrated/loci_join_summary.tsv`_
 
@@ -663,11 +668,11 @@ Saturation: WBPS 0 of 1099 sampled ORFs with hits lost a fixed-rule anchor; stra
 (WBPS and GCA_001870725.1): 0 of 5,506 assessable loci in state `absent` (one-sided 95 % upper bound 0.054 %); `not_assessable` 3.7 %; reciprocal pairs 94.3 % of placed loci; reverse
 0 of 5,649 assessable loci in state `absent` (one-sided 95 % upper bound 0.053 %); `not_assessable` 9.7 %; reciprocal pairs 92.4 % of placed loci. Curated OAF loci found 50/71, labelled OAF
 50/50 (not independent of the family rule).
-Peruvian assemblies (phase B; GCA_002082475.1 / GCA_002221735.1): loci pending_phase_B /
-pending_phase_B; high-confidence pending_phase_B / pending_phase_B
+Peruvian assemblies (phase B; GCA_002082475.1 / GCA_002221735.1): loci 5232 /
+5340; high-confidence 1069 / 1098
 (unannotated assemblies: every locus faces the stricter no-gene-model criteria, so these counts are not comparable with
-WBPS or GCA_001870725.1); cross-assembly states of the WBPS loci pending_phase_B /
-pending_phase_B. Negative control: pending_phase_B. No locus number is compared between
+WBPS or GCA_001870725.1); cross-assembly states of the WBPS loci `present` 5,086; `present_degraded` 32; `absent` 0; `not_assessable` 597 /
+`present` 5,124; `present_degraded` 36; `absent` 0; `not_assessable` 555. Negative control: false loci (all / clean / high-confidence / domain-confirmed set): reversed 10 / 3 / 0 / 0; dinucleotide-shuffled 0 / 0 / 0 / 0 (10.02 Mb each). No locus number is compared between
 assemblies and no presence or absence of a locus is read as a difference between isolates.
 Methods sentences and limitations of the layer: `reviews/round2/implementation/team_locus_layer.md` §6;
 `results/loci_next/SUMMARY.md`, `SCHEMA.md`, `table_S_locus_layer.tsv`.
@@ -869,66 +874,73 @@ figures now, so numbering and status below are theirs and not final. Figure-side
 
 | product | kind | strict status | reason (figure team) | built |
 |---|---|---|---|---|
-| Fig1 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| Fig2 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| Fig3 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| Fig4 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| Fig5 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| Fig6 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS1 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS2 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS3 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS4 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS5 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS6 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS7 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS8 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS9 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS10 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS11 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS12 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS13 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS14 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS15 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS16 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS17 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS18 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS19 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| FigS20 | figure | NOT SCRIPTED | planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet | 2026-12-13 09:34 |
-| Table1 | table | FINAL |  | 2026-12-13 09:33 |
-| Table2 | table | FINAL |  | 2026-12-13 09:33 |
-| Table3 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS1 | table | DRAFT | 387 records without a citation in the accession table | 2026-12-13 09:33 |
-| TableS2 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS3 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS4 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS5 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS6 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS7 | table | DRAFT | part E rests on the earlier locus list (variant tables not yet recounted on the final loci) | 2026-12-13 09:33 |
-| TableS8 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS9 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS10 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS11 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS12 | table | PENDING | key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing | 2026-12-13 09:33 |
-| TableS13 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS14 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS15 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS16 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS17 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS18 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS19 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS20 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS21 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS22 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS23 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS24 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS25 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS26 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS27 | table | FINAL |  | 2026-12-13 09:33 |
-| TableS28 | table | DRAFT | third file (compute resources, stage timing) pending: stage_timing: no path in the registry yet (producer: WP2-D (S3-27); file name not yet ... | 2026-12-13 09:33 |
-| GraphicalAbstract | extra | FINAL |  | 2026-12-12 22:21 |
+| Fig1 | figure | FINAL |  | 2026-12-13 11:31 |
+| Fig2 | figure | FINAL |  | 2026-12-13 11:18 |
+| Fig3 | figure | FINAL |  | 2026-12-13 11:18 |
+| Fig4 | figure | FINAL |  | 2026-12-13 11:18 |
+| Fig5 | figure | FINAL |  | 2026-12-13 11:18 |
+| Fig6 | figure | FINAL |  | 2026-12-13 11:29 |
+| Fig7 | figure | FINAL |  | 2026-12-13 11:19 |
+| Fig8 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS1 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS2 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS3 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS4 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS5 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS6 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS7 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS8 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS9 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS10 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS11 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS12 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS13 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS14 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS15 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS16 | figure | FINAL |  | 2026-12-13 11:18 |
+| FigS17 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS18 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS19 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS20 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS21 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS22 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS23 | figure | FINAL |  | 2026-12-13 11:25 |
+| FigS24 | figure | FINAL |  | 2026-12-13 11:19 |
+| FigS25 | figure | FINAL |  | 2026-12-13 11:19 |
+| Table1 | table | FINAL |  | 2026-12-13 11:20 |
+| Table2 | table | FINAL |  | 2026-12-13 11:20 |
+| Table3 | table | FINAL |  | 2026-12-13 11:26 |
+| TableS1 | table | DRAFT | 387 records without a citation in the accession table | 2026-12-13 11:20 |
+| TableS2 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS3 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS4 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS5 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS6 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS7 | table | FINAL |  | 2026-12-13 11:22 |
+| TableS8 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS9 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS10 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS11 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS12 | table | PENDING | key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing | 2026-12-13 11:20 |
+| TableS13 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS14 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS15 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS16 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS17 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS18 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS19 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS20 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS21 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS22 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS23 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS24 | table | FINAL |  | 2026-12-13 11:25 |
+| TableS25 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS26 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS27 | table | FINAL |  | 2026-12-13 11:20 |
+| TableS28 | table | FINAL |  | 2026-12-13 11:20 |
+| GraphicalAbstract | extra | FINAL |  | 2026-12-13 11:19 |
 
-Strict status counts: FINAL 28, NOT SCRIPTED 26, DRAFT 3, PENDING 1. Numbering and content follow the figure team's current plan, which is being renumbered and rebuilt.
+Strict status counts: FINAL 63, DRAFT 1, PENDING 1. Numbering and content follow the figure team's current plan, which is being renumbered and rebuilt.
 
 _Generated table `figure_build_status` (10_render_synthesis.py) from: `figures/BUILD_STATUS.tsv (figure team; read-only)`_
 

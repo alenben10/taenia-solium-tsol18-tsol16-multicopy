@@ -365,10 +365,15 @@ Supplementary resource and methods validation (ruling 2), not a core result. A s
 supplementary table with a row per assembly and a single census sentence:
 "A genome-wide translated search recovered {{locval_recall_pfam_genes__clean}} gene models with a Pfam-defined adhesion
 domain as loci passing quality filters ({{locval_recall_pfam_genes__hc}} as high-confidence loci)."
-After the GPU negative control has run and been read (keys `requires_negctrl_review`), and only if it shows no false
-loci of that class: loci without a gene model in the domain-confirmed set, WBPS:
-{{loci__n_loci_domain_confirmed_set_novel__tsol_wbps}}; negative control: {{locval_negative_control}}. Until then no
-statement about loci without a gene model. Detail: §4.
+Loci without a gene model (keys with status `requires_negctrl_review`: quoted only together with the control bound):
+in the WBPS assembly {{loci__n_loci_domain_confirmed_set_novel__tsol_wbps}} high-confidence domain-confirmed loci lie
+outside gene models ({{loci__n_loci_domain_confirmed_set_novel_te_pass__tsol_wbps}} pass the transposon filter).
+Negative control - {{locval_negative_control}}; {{locval_negative_control_per_genome}}.
+Supported wording: "no false high-confidence or domain-confirmed locus arose in the reversed and dinucleotide-shuffled
+control sequence", with the upper bound as given. The bound is of the order of the observed count: the control is
+consistent with these loci being real but does not validate them and does not bound the false loci below the observed
+count; they are never called new adhesion genes. If a control key reads `pending_phase_B`, no statement about loci without a
+gene model is written. Detail: §4.
 
 ## 3. Results the claims rest on
 

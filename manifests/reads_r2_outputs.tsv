@@ -1,29 +1,29 @@
 path	category	bytes	md5	mtime_utc	producing_script	block	triage_ids
-results/read_based/r2_collapsed_composition.tsv	round-2 result / note	30270	4c4769994f5d8737a299a5a4792881b5	2026-12-13T15:48:34Z	59_collapsed_composition.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_consistency_report.tsv	round-2 result / note	9832	dcd1f3ff69f0f37321e4bad070408e35	2026-12-13T15:51:51Z	91_r2_notes_lint.py	R7	all round-2 read-based items (integration)
-results/read_based/r2_copy_number_genotype_N.tsv	round-2 result / note	64061	aa764c682a3cea1268a7533ddfb178dd	2026-12-13T15:51:06Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
+results/read_based/r2_collapsed_composition.tsv	round-2 result / note	30270	4c4769994f5d8737a299a5a4792881b5	2026-12-13T17:28:04Z	59_collapsed_composition.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_consistency_report.tsv	round-2 result / note	9832	dcd1f3ff69f0f37321e4bad070408e35	2026-12-13T17:31:15Z	91_r2_notes_lint.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_copy_number_genotype_N.tsv	round-2 result / note	64061	aa764c682a3cea1268a7533ddfb178dd	2026-12-13T17:30:32Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_copy_number_headlines.md	round-2 result / note	22754	d67cf51e1b5f65c535b082fcf8226e56	2026-12-13T11:31:25Z	hand-written note (B1-copy-number; numbers from 50-52, 41, 42 tables)	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_copy_number_inputs.tsv	round-2 result / note	47330	fb013301aa192172d5a0c5778fb1286c	2026-12-12T20:48:28Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
-results/read_based/r2_copy_number_joint_likelihood.tsv	round-2 result / note	669779	1c69a07e508a464042dbb7fff3a3c2aa	2026-12-13T15:51:06Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
+results/read_based/r2_copy_number_joint_likelihood.tsv	round-2 result / note	669779	1c69a07e508a464042dbb7fff3a3c2aa	2026-12-13T17:30:31Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_copy_number_kmer_extra.tsv	round-2 result / note	2382	3e5c0074007b57cbe81883a05e8b968e	2026-12-12T20:33:21Z	41_junction_kmers.py extra	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_copy_number_rho.tsv	round-2 result / note	8860	fd1e591762bb69a307641f465fd8289b	2026-12-12T20:48:34Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
-results/read_based/r2_copy_number_supported_sets.tsv	round-2 result / note	153313	4730c5a8d7ebfeaa18cc058445fe8148	2026-12-13T15:51:06Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
+results/read_based/r2_copy_number_supported_sets.tsv	round-2 result / note	153313	4730c5a8d7ebfeaa18cc058445fe8148	2026-12-13T17:30:31Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_copy_number_tau.tsv	round-2 result / note	2246	2127b2e6604732cf05619033cab91569	2026-12-12T20:48:32Z	52_joint_copy_number.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_dosage_kmer_headlines.md	round-2 result / note	27208	23151e9264bae1547ba9c28f02e6174a	2026-12-13T10:44:01Z	hand-written note (B1-dosage; numbers from 55-59 tables)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_family_dosage_classes.tsv	round-2 result / note	187171	92168695c25733232b76589093a02430	2026-12-13T15:48:04Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_family_dosage_kmer_all_species.tsv	round-2 result / note	16110	0ec1972d66e910dd3986e1f76af6cab3	2026-12-13T15:48:00Z	57_tsol_kmer_loci.py analyse; column tsol_reference_dosage of the copied rows: 72_xsp_kmer_copy_number.py --tsol-reference-only	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_family_loci_depth.tsv	round-2 result / note	949167	20a710d508b677de779260195466530f	2026-12-13T15:48:02Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_family_loci_depth_summary.tsv	round-2 result / note	279633	a8f10c396ac5aeac5f89453a7620761a	2026-12-13T15:48:02Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_family_multimap_groups.tsv	round-2 result / note	4484	d5cf5f49522399d6b02997e9fb81ac7f	2026-12-13T15:48:02Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_fig_data_index.tsv	round-2 result / note	5247	0c15134f67d1d1492317654613ebeb2c	2026-12-13T15:51:52Z	92_r2_outputs_manifest.py figindex	R7	all round-2 read-based items (integration)
+results/read_based/r2_family_dosage_classes.tsv	round-2 result / note	187171	92168695c25733232b76589093a02430	2026-12-13T17:27:35Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_family_dosage_kmer_all_species.tsv	round-2 result / note	16110	0ec1972d66e910dd3986e1f76af6cab3	2026-12-13T17:27:31Z	57_tsol_kmer_loci.py analyse; column tsol_reference_dosage of the copied rows: 72_xsp_kmer_copy_number.py --tsol-reference-only	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_family_loci_depth.tsv	round-2 result / note	949167	20a710d508b677de779260195466530f	2026-12-13T17:27:33Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_family_loci_depth_summary.tsv	round-2 result / note	279633	a8f10c396ac5aeac5f89453a7620761a	2026-12-13T17:27:33Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_family_multimap_groups.tsv	round-2 result / note	4484	d5cf5f49522399d6b02997e9fb81ac7f	2026-12-13T17:27:33Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_fig_data_index.tsv	round-2 result / note	5247	0c15134f67d1d1492317654613ebeb2c	2026-12-13T17:31:16Z	92_r2_outputs_manifest.py figindex	R7	all round-2 read-based items (integration)
 results/read_based/r2_fig_tmul_array_longreads.png	round-2 result / note	144241	eaf11e692e78f4157936dad8a2c14602	2026-12-12T19:52:21Z	66_tmul_pacbio_units.py	R4	S1-05; S1-17; S2-05; S2-06
 results/read_based/r2_fig_tmul_array_longreads.tsv	round-2 result / note	20003	1686e49b3e4b8dd0a8ebf4438a8036bc	2026-12-12T19:52:21Z	66_tmul_pacbio_units.py	R4	S1-05; S1-17; S2-05; S2-06
-results/read_based/r2_fig_tsol18_locus_depth.tsv	round-2 result / note	84084	061245d17cb5625b2c6c1a1464a3c59d	2026-12-13T15:48:36Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
-results/read_based/r2_fig_tsol18_locus_features.tsv	round-2 result / note	3270	c7516063fb8f631a991ce42797b03b32	2026-12-13T15:48:37Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
-results/read_based/r2_fig_tsol18_locus_junction_arcs.tsv	round-2 result / note	16371	d5488778b79e4615ed69144f18eedcc1	2026-12-13T15:48:36Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
-results/read_based/r2_fig_tsol18_locus_quicklook.png	round-2 result / note	207765	fb7f8f52c4324e5d07a54c044c1abe44	2026-12-13T15:48:38Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
-results/read_based/r2_fig_tsol18_locus_variants.tsv	round-2 result / note	36135	1373b84e1aeb682c4f032429148e7724	2026-12-13T15:48:37Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
-results/read_based/r2_fig_tsol18_models_schematic.tsv	round-2 result / note	103645	0ce23a1e9da6fd765d57f10b46b49c79	2026-12-13T15:48:37Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
+results/read_based/r2_fig_tsol18_locus_depth.tsv	round-2 result / note	84084	061245d17cb5625b2c6c1a1464a3c59d	2026-12-13T17:28:06Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
+results/read_based/r2_fig_tsol18_locus_features.tsv	round-2 result / note	3270	c7516063fb8f631a991ce42797b03b32	2026-12-13T17:28:07Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
+results/read_based/r2_fig_tsol18_locus_junction_arcs.tsv	round-2 result / note	16371	d5488778b79e4615ed69144f18eedcc1	2026-12-13T17:28:06Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
+results/read_based/r2_fig_tsol18_locus_quicklook.png	round-2 result / note	207765	fb7f8f52c4324e5d07a54c044c1abe44	2026-12-13T17:28:07Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
+results/read_based/r2_fig_tsol18_locus_variants.tsv	round-2 result / note	36135	1373b84e1aeb682c4f032429148e7724	2026-12-13T17:28:07Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
+results/read_based/r2_fig_tsol18_models_schematic.tsv	round-2 result / note	103645	0ce23a1e9da6fd765d57f10b46b49c79	2026-12-13T17:28:07Z	44_fig_tsol18_locus_data.py	R1	S1-01; S1-02; S1-20
 results/read_based/r2_fig_variant_fractions.tsv	round-2 result / note	174381	9b1dc468032b8ed177e85d8b82c3a1a1	2026-12-12T20:48:17Z	50_variant_counts_all_material.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_fig_xsp_18K_locus_alignment.png	round-2 result / note	78881	58a0a803aa52086d271f7ef77982a0e1	2026-12-13T01:53:18Z	76_tmul_reconcile.py	R6	S1-05; S2-05; S2-06; S1-17
 results/read_based/r2_fig_xsp_18K_locus_alignment.tsv	round-2 result / note	4500	8f6f95f37faf2f5185cc676ab28c5d91	2026-12-13T01:53:18Z	76_tmul_reconcile.py	R6	S1-05; S2-05; S2-06; S1-17
@@ -31,26 +31,26 @@ results/read_based/r2_fig_xsp_copy_number.tsv	round-2 result / note	762779	4a8d9
 results/read_based/r2_gc_diagnostic_summary.tsv	round-2 result / note	22608	865385ddf1a03aafa0297dfdd8c9a32b	2026-12-12T19:33:55Z	43_gc_diagnostic.py	R1	S1-01; S1-02; S1-20
 results/read_based/r2_gc_diagnostic_windows.tsv	round-2 result / note	151177	4dab8e2fcf067f6bed04ed26456e1908	2026-12-12T19:33:55Z	43_gc_diagnostic.py	R1	S1-01; S1-02; S1-20
 results/read_based/r2_genbank_record_types.tsv	round-2 result / note	54380	2aabafa96154a2eae8b4fddd4d1ea46c	2026-12-12T20:48:18Z	51_genbank_record_types.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
-results/read_based/r2_genome_size_comparison.tsv	round-2 result / note	17386	0a91b2b9adcf512899865028350dac3b	2026-12-13T15:51:44Z	95_r2_evidence_tables.py	R7	all round-2 read-based items (integration)
-results/read_based/r2_genomescope_fits.tsv	round-2 result / note	7691	335af873a638ae3851182985a7cc9082	2026-12-13T15:48:29Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_key_numbers.tsv	round-2 result / note	933962	edff0bc759ee633258e2b5e26009595c	2026-12-13T15:51:49Z	90_r2_key_numbers.py	R7	all round-2 read-based items (integration)
-results/read_based/r2_kmer_copy_number_loci.tsv	round-2 result / note	408683	8acfc4d5f7e968cd12488f3188069245	2026-12-13T15:48:00Z	57_tsol_kmer_loci.py analyse	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_kmer_qc_tsol.tsv	round-2 result / note	3124	4b70cdbfc473a332f8391b0d5f8bed6d	2026-12-13T15:47:58Z	57_tsol_kmer_loci.py analyse	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_kmer_spectrum_histo.tsv	round-2 result / note	1344343	e9843af59f06d396dd846bdddc3e6c4e	2026-12-13T15:48:29Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_kmer_spectrum_summary.tsv	round-2 result / note	4870	42cc6a0e3d717a61b3779048a24a68dc	2026-12-13T15:48:29Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_kmer_vs_depth_summary.tsv	round-2 result / note	32987	1bc51674e8690218628ec2b3811dec3c	2026-12-13T15:48:00Z	57_tsol_kmer_loci.py analyse	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_genome_size_comparison.tsv	round-2 result / note	17386	0a91b2b9adcf512899865028350dac3b	2026-12-13T17:31:09Z	95_r2_evidence_tables.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_genomescope_fits.tsv	round-2 result / note	7691	335af873a638ae3851182985a7cc9082	2026-12-13T17:27:58Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_key_numbers.tsv	round-2 result / note	933962	edff0bc759ee633258e2b5e26009595c	2026-12-13T17:31:14Z	90_r2_key_numbers.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_kmer_copy_number_loci.tsv	round-2 result / note	408683	8acfc4d5f7e968cd12488f3188069245	2026-12-13T17:27:31Z	57_tsol_kmer_loci.py analyse	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_kmer_qc_tsol.tsv	round-2 result / note	3124	4b70cdbfc473a332f8391b0d5f8bed6d	2026-12-13T17:27:29Z	57_tsol_kmer_loci.py analyse	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_kmer_spectrum_histo.tsv	round-2 result / note	1344343	e9843af59f06d396dd846bdddc3e6c4e	2026-12-13T17:27:58Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_kmer_spectrum_summary.tsv	round-2 result / note	4870	42cc6a0e3d717a61b3779048a24a68dc	2026-12-13T17:27:58Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_kmer_vs_depth_summary.tsv	round-2 result / note	32987	1bc51674e8690218628ec2b3811dec3c	2026-12-13T17:27:31Z	57_tsol_kmer_loci.py analyse	R3	S1-18; S3-14; S1-03; S3-20; S1-07
 results/read_based/r2_locus_headlines.md	round-2 result / note	20731	d497a1f5492b64932ba90ad7308e5120	2026-12-13T11:31:25Z	hand-written note (B1-locus; numbers from 40-45 tables)	R1	S1-01; S1-02; S1-20
-results/read_based/r2_old_vs_new_headline_numbers.tsv	round-2 result / note	12393	b342a8886ca46dc027f3007d7efdcdb5	2026-12-13T15:51:49Z	90_r2_key_numbers.py	R7	all round-2 read-based items (integration)
-results/read_based/r2_positive_control_verdict.tsv	round-2 result / note	957	6b299b294b9e816a786c7faf30ee0ffb	2026-12-13T15:51:43Z	94_r2_control_verdict.py	R7	all round-2 read-based items (integration)
-results/read_based/r2_pvalue_removal_log.tsv	round-2 result / note	31078	95cd83163a87e139565be852508e0196	2026-12-13T15:46:40Z	56_remove_pvalues.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_read_vs_assembly_spectrum.tsv	round-2 result / note	8527	8ed72e0bccf6811fcb8aa5c19b26dab5	2026-12-13T15:48:29Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/r2_superseded_files.tsv	round-2 result / note	14606	27f83914f691eba49f2aeb89160e9e7e	2026-12-13T15:48:40Z	hand-maintained register (B1-locus, B1-copy-number, B1-dosage); round-1 figure rows: 92_r2_outputs_manifest.py superseded	R7	all round-2 read-based items (integration)
-results/read_based/r2_targets_final_family_loci.tsv	round-2 result / note	92199	4578a67f9594f0202b4fe764fd2b1545	2026-12-13T15:48:02Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_old_vs_new_headline_numbers.tsv	round-2 result / note	12393	b342a8886ca46dc027f3007d7efdcdb5	2026-12-13T17:31:14Z	90_r2_key_numbers.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_positive_control_verdict.tsv	round-2 result / note	957	6b299b294b9e816a786c7faf30ee0ffb	2026-12-13T17:31:08Z	94_r2_control_verdict.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_pvalue_removal_log.tsv	round-2 result / note	31078	95cd83163a87e139565be852508e0196	2026-12-13T17:26:13Z	56_remove_pvalues.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_read_vs_assembly_spectrum.tsv	round-2 result / note	8527	8ed72e0bccf6811fcb8aa5c19b26dab5	2026-12-13T17:27:58Z	58_kmer_spectra_summary.py (counts: 58_kmer_spectra.sh)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/r2_superseded_files.tsv	round-2 result / note	14606	27f83914f691eba49f2aeb89160e9e7e	2026-12-13T17:28:10Z	hand-maintained register (B1-locus, B1-copy-number, B1-dosage); round-1 figure rows: 92_r2_outputs_manifest.py superseded	R7	all round-2 read-based items (integration)
+results/read_based/r2_targets_final_family_loci.tsv	round-2 result / note	92199	4578a67f9594f0202b4fe764fd2b1545	2026-12-13T17:27:33Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
 results/read_based/r2_thyd_busco_summary.tsv	round-2 result / note	1014	e7d658f77693ed7359b8f79437fba5e2	2026-12-13T00:48:53Z	77_thyd_selfalign.py	R6	S1-05; S2-05; S2-06; S1-17
-results/read_based/r2_thyd_family_dosage.tsv	round-2 result / note	891	5f3e81b5c38b1b1b01feaac739521713	2026-12-13T15:51:38Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
-results/read_based/r2_thyd_haplotig_verdict.tsv	round-2 result / note	5188	a2bcc5dd6a4af8800da937bc4da137a0	2026-12-13T15:51:38Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
-results/read_based/r2_thyd_kmer_copy_number_loci.tsv	round-2 result / note	423856	1b0e3383d273842da81d965a1e9a46cb	2026-12-13T15:51:35Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
-results/read_based/r2_thyd_kmer_qc.tsv	round-2 result / note	3853	30373223bac09f63eb366844a0e0a2e8	2026-12-13T15:51:38Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
+results/read_based/r2_thyd_family_dosage.tsv	round-2 result / note	891	5f3e81b5c38b1b1b01feaac739521713	2026-12-13T17:31:04Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
+results/read_based/r2_thyd_haplotig_verdict.tsv	round-2 result / note	5188	a2bcc5dd6a4af8800da937bc4da137a0	2026-12-13T17:31:05Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
+results/read_based/r2_thyd_kmer_copy_number_loci.tsv	round-2 result / note	423856	1b0e3383d273842da81d965a1e9a46cb	2026-12-13T17:31:01Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
+results/read_based/r2_thyd_kmer_qc.tsv	round-2 result / note	3853	30373223bac09f63eb366844a0e0a2e8	2026-12-13T17:31:04Z	78_thyd_kmer.py analyse	R6	S1-05; S2-05; S2-06; S1-17
 results/read_based/r2_thyd_selfalign_oaf_blocks.tsv	round-2 result / note	212555	1efa06bdef9c376ba3a76eb8b741be24	2026-12-13T01:50:43Z	77_thyd_selfalign.py	R6	S1-05; S2-05; S2-06; S1-17
 results/read_based/r2_thyd_selfalign_summary.tsv	round-2 result / note	8531	4348ff3b6e55687c83dcaca40afcf6db	2026-12-13T01:50:43Z	77_thyd_selfalign.py	R6	S1-05; S2-05; S2-06; S1-17
 results/read_based/r2_tmul_array_arm_differences.tsv	round-2 result / note	23095	16c0fbf7d643bde58ca0d1397d055b99	2026-12-12T19:52:21Z	66_tmul_pacbio_units.py	R4	S1-05; S1-17; S2-05; S2-06
@@ -64,7 +64,7 @@ results/read_based/r2_tmul_pacbio_gap_edges.tsv	round-2 result / note	1720	e7820
 results/read_based/r2_tmul_pacbio_read_stats.tsv	round-2 result / note	1202	2e6cb49384dc846d634e3b05c113e22e	2026-12-12T19:52:14Z	66_tmul_pacbio_units.py	R4	S1-05; S1-17; S2-05; S2-06
 results/read_based/r2_tmul_pacbio_units_per_read.tsv	round-2 result / note	151511	9ba25b4b937aec269372c48398315d8e	2026-12-12T19:52:19Z	66_tmul_pacbio_units.py	R4	S1-05; S1-17; S2-05; S2-06
 results/read_based/r2_tmul_spacer_copies.tsv	round-2 result / note	14895	e37f71f02333f4e8bde333d30ec1d4a7	2026-12-13T01:52:48Z	76_tmul_reconcile.py	R6	S1-05; S2-05; S2-06; S1-17
-results/read_based/r2_tsa18_evidence_table.tsv	round-2 result / note	8986	00a1ad4ac90bba9073049a4f9bee80c7	2026-12-13T15:51:47Z	95_r2_evidence_tables.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_tsa18_evidence_table.tsv	round-2 result / note	8986	00a1ad4ac90bba9073049a4f9bee80c7	2026-12-13T17:31:12Z	95_r2_evidence_tables.py	R7	all round-2 read-based items (integration)
 results/read_based/r2_tsa18_genbank_records.tsv	round-2 result / note	5966	5e7f81521f77897db1cfa9147dd2b643	2026-12-12T20:18:09Z	75_tsag_tsa18_forms.py records	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_tsag_tsa18_diagnostic_sites.tsv	round-2 result / note	6351	603c2cf9b6874e2a5755191808436471	2026-12-12T22:04:14Z	75_tsag_tsa18_forms.py analyse	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_tsag_tsa18_read_support.tsv	round-2 result / note	41320	649b4b544d197ef3b17ee651d9776bd7	2026-12-12T22:04:30Z	75_tsag_tsa18_forms.py analyse	R5	S1-16; S2-06; S1-04; S1-17
@@ -80,8 +80,8 @@ results/read_based/r2_tsol18_junction_sequences.fa	round-2 result / note	5088	67
 results/read_based/r2_tsol18_kmer_window_profile.tsv	round-2 result / note	81089	25070d1aab2bf5a63fbecea8d5c2ac16	2026-12-12T19:33:48Z	41_junction_kmers.py	R1	S1-01; S1-02; S1-20
 results/read_based/r2_tsol18_split_read_chains.tsv	round-2 result / note	5622	15a6e20e4d9f6d940ab0c78a512c0117	2026-12-12T19:37:27Z	40_tsol18_junction_census.py	R1	S1-01; S1-02; S1-20
 results/read_based/r2_tsol18_unit_insilico_digest.tsv	round-2 result / note	12012	e64f5154fb8e82ebfa8dcb09ff694804	2026-12-12T18:43:34Z	63_tsol18_insilico_digest.py	R4	S1-05; S1-17; S2-05; S2-06
-results/read_based/r2_variant_count_definition.tsv	round-2 result / note	4804	6cdaa02a0bf531577b89f18aca85e610	2026-12-13T15:51:42Z	93_variant_count_reconciliation.py	R7	all round-2 read-based items (integration)
-results/read_based/r2_variant_count_reconciliation.tsv	round-2 result / note	146177	32fe7b5ab8386336d7926e023e2fa86d	2026-12-13T15:51:42Z	93_variant_count_reconciliation.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_variant_count_definition.tsv	round-2 result / note	4804	6cdaa02a0bf531577b89f18aca85e610	2026-12-13T17:31:07Z	93_variant_count_reconciliation.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_variant_count_reconciliation.tsv	round-2 result / note	146177	32fe7b5ab8386336d7926e023e2fa86d	2026-12-13T17:31:07Z	93_variant_count_reconciliation.py	R7	all round-2 read-based items (integration)
 results/read_based/r2_variant_counts_all_material.tsv	round-2 result / note	2641891	bb5c11e70c87037e86b57fedca3a8554	2026-12-12T20:47:14Z	50_variant_counts_all_material.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_variant_counts_summary.tsv	round-2 result / note	480161	02268736cdbdf88058ba27d2852d2bf9	2026-12-12T20:48:17Z	50_variant_counts_all_material.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
 results/read_based/r2_variant_haplotypes_all_material.tsv	round-2 result / note	25277	b58540b5117514d83fd04a5753af68a9	2026-12-12T20:47:14Z	50_variant_counts_all_material.py	R2	S2-01; S1-04; S2-02; S1-02; S3-13
@@ -98,12 +98,12 @@ results/read_based/r2_xsp_18K_unit_kmer_profile.tsv	round-2 result / note	18879	
 results/read_based/r2_xsp_18K_unit_summary.tsv	round-2 result / note	6438	aded84882c78a4bf9ab43762f481ab45	2026-12-12T19:51:34Z	62_xsp_unit_other_genomes.py	R4	S1-05; S1-17; S2-05; S2-06
 results/read_based/r2_xsp_18K_within_sample_variants.tsv	round-2 result / note	44794	a6c6cf260a0cbdf6338e7034b26d86cc	2026-12-12T22:04:34Z	75_tsag_tsa18_forms.py analyse	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_xsp_depth_qc.tsv	round-2 result / note	1450	f2d0d1a2e2c1d208e4ea34d292e33d74	2026-12-12T22:04:13Z	74_xsp_depth_named.py	R5	S1-16; S2-06; S1-04; S1-17
-results/read_based/r2_xsp_family_dosage.tsv	round-2 result / note	8660	20aefeb9f02e7d348124267b236fb924	2026-12-13T15:47:32Z	72_xsp_kmer_copy_number.py (column tsol_reference_dosage: 72 --tsol-reference-only)	R5	S1-16; S2-06; S1-04; S1-17
+results/read_based/r2_xsp_family_dosage.tsv	round-2 result / note	8660	20aefeb9f02e7d348124267b236fb924	2026-12-13T17:27:04Z	72_xsp_kmer_copy_number.py (column tsol_reference_dosage: 72 --tsol-reference-only)	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_xsp_kmer_copy_number_loci.tsv	round-2 result / note	855854	70b9d9fe92c19794c38a26f4eaf52569	2026-12-12T21:48:39Z	72_xsp_kmer_copy_number.py	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_xsp_kmer_qc.tsv	round-2 result / note	3498	9578ba004088ae5c65af424ca6cc8437	2026-12-12T21:48:39Z	72_xsp_kmer_copy_number.py	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_xsp_named_type_copy_number.tsv	round-2 result / note	16417	a8417891593add93309433d83306ee50	2026-12-12T21:48:39Z	72_xsp_kmer_copy_number.py	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_xsp_named_type_depth.tsv	round-2 result / note	187768	5b4dc21125a7895937958f5d6d10c909	2026-12-12T22:04:13Z	74_xsp_depth_named.py	R5	S1-16; S2-06; S1-04; S1-17
-results/read_based/r2_xsp_per_locus_feature_comparison.tsv	round-2 result / note	12993	23f5d0d5d8a42e94206559b96d25586e	2026-12-13T15:51:47Z	95_r2_evidence_tables.py	R7	all round-2 read-based items (integration)
+results/read_based/r2_xsp_per_locus_feature_comparison.tsv	round-2 result / note	12993	23f5d0d5d8a42e94206559b96d25586e	2026-12-13T17:31:12Z	95_r2_evidence_tables.py	R7	all round-2 read-based items (integration)
 results/read_based/r2_xspecies_copy_number_headlines.md	round-2 result / note	21163	66df2c373ae9c38bdb72fb2bb573ebbb	2026-12-13T11:31:25Z	hand-written note (B2-copy-number; numbers from 70-75 tables)	R5	S1-16; S2-06; S1-04; S1-17
 results/read_based/r2_xspecies_reconcile_thyd_headlines.md	round-2 result / note	20397	3ec7b6001cc1708cd3482a838cea082a	2026-12-13T10:46:06Z	hand-written note (B2-hydatigena+reconciliation; numbers from 76-78 tables)	R6	S1-05; S2-05; S2-06; S1-17
 results/read_based/r2_xspecies_unit_headlines.md	round-2 result / note	14300	3ebc1cac0637ea58cbfbd49f96c75bc8	2026-12-13T10:43:49Z	hand-written note (B2; numbers from 60-66 tables)	R4	S1-05; S1-17; S2-05; S2-06
@@ -132,18 +132,18 @@ results/read_based/superseded_round1/tsol16AB_distinguishing_positions.round1.ts
 results/read_based/superseded_round1/variants_family_headlines.round1.md	superseded round-1 copy	21660	b236313b70e74d219acabf233cc8d441	2026-12-12T10:31:44Z	56_remove_pvalues.py apply (copy of the round-1 file)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
 results/read_based/superseded_round1/variants_family_headlines.round1_note_pvalues_removed.md	superseded round-1 copy	21701	aac2fac8f6a460b661a7dac9dd864fa0	2026-12-12T22:33:46Z	round-1 note moved out of the current folder (final integration, 2026-12-13; hand-written, not regenerated)	R7	all round-2 read-based items (integration)
 results/read_based/superseded_round1/variants_family_loci.round1.tsv	superseded round-1 copy	11978336	666bf6d7d3778cf767cfb23f03856d29	2026-12-12T10:28:02Z	56_remove_pvalues.py apply (copy of the round-1 file)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/published_variant_read_support.tsv	round-1 table rewritten in round 2	2123247	18f8df3aeed32e6372a1dbf948d4a065	2026-12-13T15:48:40Z	50_variant_counts_all_material.py supersede	R2	S2-01; S1-04; S2-02; S1-02; S3-13
-results/read_based/family_dosage.tsv	round-1 table rewritten in round 2	499130	665a3dfd0249d740ccac58af7560a372	2026-12-13T15:48:02Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/locus_depth_copy_number.tsv	round-1 table rewritten in round 2	61907982	3645ffd1e958d58f4857ad55feeb54ee	2026-12-13T15:39:26Z	12_copy_number.py (re-run by 56_remove_pvalues.py verify)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/gene_ratio_context.tsv	round-1 table rewritten in round 2	48162	de095e5812127cd1607613390b79ab2d	2026-12-13T15:45:18Z	13_genomewide_scan.py (re-run by 56_remove_pvalues.py verify)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/psv_vs_depth.tsv	round-1 table rewritten in round 2	846	beb50f2cc67984f59103c646ab4937e5	2026-12-13T15:47:24Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/variants_family_loci.tsv	round-1 table rewritten in round 2	21851096	2981316ee6fb343e10c13c2b9b5de2a0	2026-12-13T15:47:18Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/isolate_genotypes.tsv	round-1 table rewritten in round 2	321211	d9a7343ca34d3f23e146fd6597dcce17	2026-12-13T15:47:24Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/named_antigen_site_matrix.tsv	round-1 table rewritten in round 2	170206	7db4049620dbbc10dba34463a57db129	2026-12-13T15:47:24Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/library_offset_checks.tsv	round-1 table rewritten in round 2	38987	53b2814e70f03b0d9392df638ab70769	2026-12-13T15:46:40Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
-results/read_based/tsol16AB_distinguishing_positions.tsv	round-1 table rewritten in round 2	2728	f5758878e26e9f80e9762e8b69c192f5	2026-12-13T15:47:29Z	56_remove_pvalues.py apply (count_definition added, final integration)	R7	all round-2 read-based items (integration)
-results/read_based/fig_variant_map_data.tsv	round-1 table rewritten in round 2	97274	9cc843aae8ee229f33f9108ec0c91f32	2026-12-13T15:47:24Z	56_remove_pvalues.py apply (count_definition added, final integration)	R7	all round-2 read-based items (integration)
-results/read_based/af_depth_compatibility.tsv	round-1 table rewritten in round 2	19762	fb2990d87a0dc56f27cd1e24067fd037	2026-12-13T15:45:28Z	16_cross_library.py (count_definition added, final integration)	R7	all round-2 read-based items (integration)
+results/read_based/published_variant_read_support.tsv	round-1 table rewritten in round 2	2123247	18f8df3aeed32e6372a1dbf948d4a065	2026-12-13T17:28:10Z	50_variant_counts_all_material.py supersede	R2	S2-01; S1-04; S2-02; S1-02; S3-13
+results/read_based/family_dosage.tsv	round-1 table rewritten in round 2	499130	665a3dfd0249d740ccac58af7560a372	2026-12-13T17:27:33Z	55_dosage_final_loci.py	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/locus_depth_copy_number.tsv	round-1 table rewritten in round 2	61907982	3645ffd1e958d58f4857ad55feeb54ee	2026-12-13T17:19:39Z	12_copy_number.py (re-run by 56_remove_pvalues.py verify)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/gene_ratio_context.tsv	round-1 table rewritten in round 2	48162	de095e5812127cd1607613390b79ab2d	2026-12-13T17:25:02Z	13_genomewide_scan.py (re-run by 56_remove_pvalues.py verify)	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/psv_vs_depth.tsv	round-1 table rewritten in round 2	846	beb50f2cc67984f59103c646ab4937e5	2026-12-13T17:26:56Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/variants_family_loci.tsv	round-1 table rewritten in round 2	21851096	2981316ee6fb343e10c13c2b9b5de2a0	2026-12-13T17:26:51Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/isolate_genotypes.tsv	round-1 table rewritten in round 2	321211	d9a7343ca34d3f23e146fd6597dcce17	2026-12-13T17:26:56Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/named_antigen_site_matrix.tsv	round-1 table rewritten in round 2	170206	7db4049620dbbc10dba34463a57db129	2026-12-13T17:26:56Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/library_offset_checks.tsv	round-1 table rewritten in round 2	38987	53b2814e70f03b0d9392df638ab70769	2026-12-13T17:26:13Z	56_remove_pvalues.py apply	R3	S1-18; S3-14; S1-03; S3-20; S1-07
+results/read_based/tsol16AB_distinguishing_positions.tsv	round-1 table rewritten in round 2	2728	f5758878e26e9f80e9762e8b69c192f5	2026-12-13T17:27:01Z	56_remove_pvalues.py apply (count_definition added, final integration)	R7	all round-2 read-based items (integration)
+results/read_based/fig_variant_map_data.tsv	round-1 table rewritten in round 2	97274	9cc843aae8ee229f33f9108ec0c91f32	2026-12-13T17:26:56Z	56_remove_pvalues.py apply (count_definition added, final integration)	R7	all round-2 read-based items (integration)
+results/read_based/af_depth_compatibility.tsv	round-1 table rewritten in round 2	19762	fb2990d87a0dc56f27cd1e24067fd037	2026-12-13T17:25:11Z	16_cross_library.py (count_definition added, final integration)	R7	all round-2 read-based items (integration)
 workflow/12_reads/40_tsol18_junction_census.py	round-2 script	46801	f86c25b12787001e9d8298a509c096cd	2026-12-13T13:09:08Z	script	R1	S1-01; S1-02; S1-20
 workflow/12_reads/41_junction_kmers.py	round-2 script	24927	d56ef2bfdaf478855addea7519bc9d00	2026-12-12T20:20:31Z	script	R1	S1-01; S1-02; S1-20
 workflow/12_reads/42_tsol18_arrangement_models.py	round-2 script	30116	2a30d3de5839fc8e91bb46022f142bad	2026-12-12T20:43:37Z	script	R1	S1-01; S1-02; S1-20

@@ -1,8 +1,8 @@
 family	gene	name	egg	cyst_noncultured	cyst_activated_6h_nonevaginated	cyst_evaginated_24-48h	cyst_evaginated_120h	vesicular_cyst_bladderwall	scolex	racemose_cyst_bladderwall	cyst_noncultured_china
-OAF	TsM_000085200	not applicable	no spliced read	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+OAF	TsM_000085200	not applicable	spliced, both libraries, strong	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 OAF	TsM_000120000	not applicable	spliced, both libraries, strong	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_000121200	not applicable	single exon, not assessable	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
-OAF	TsM_000130200	TSOL16A	spliced, one library	0.084	1.649	0.556	0.466	0.0	1.426	0.0	0.0
+OAF	TsM_000130200	TSOL16A	spliced, both libraries	0.084	1.649	0.556	0.466	0.0	1.426	0.0	0.0
 OAF	TsM_000195700	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_000203100	Tso31-like (L013)	no spliced read	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 OAF	TsM_000203200	Tso31 (Tso31a-d transcripts)	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
@@ -12,7 +12,7 @@ OAF	TsM_000383800	not applicable	no spliced read	0.0	0.0	0.0	0.032	0.0	0.0	0.0	0
 OAF	TsM_000390400	TSOL18	spliced, both libraries, strong	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_000406700	not applicable	spliced, both libraries, strong	0.079	0.069	0.088	0.026	0.0	0.112	0.0	0.0
 OAF	TsM_000495600	not applicable	no spliced read	0.09	0.05	0.35	0.161	0.019	0.0	0.107	0.0
-OAF	TsM_000621200	not applicable	spliced, both libraries	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+OAF	TsM_000621200	not applicable	spliced, both libraries, strong	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 OAF	TsM_000655300	not applicable	no spliced read	0.0	0.0	0.0	0.0	0.0	0.045	0.0	0.0
 OAF	TsM_000704700	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_000742100	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
@@ -20,11 +20,11 @@ OAF	TsM_000778800	not applicable	no spliced read	14.293	8.766	1.287	0.035	8.74	0
 OAF	TsM_000794200	TSO45 type (L014)	spliced, one library	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 OAF	TsM_000808400	not applicable	single exon, not assessable	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 OAF	TsM_000819700	Tso31-like (L111, contig edge)	no spliced read	0.0	0.0	0.0	0.033	0.0	0.0	0.0	0.0
-OAF	TsM_000833000	not applicable	single exon, not assessable	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
+OAF	TsM_000833000	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_000855200	not applicable	no spliced read	0.0	0.016	0.0	0.0	0.313	0.0	0.039	0.0
 OAF	TsM_000885400	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_000912200	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
-OAF	TsM_000955400	not applicable	spliced, one library	0.0	0.014	0.008	0.0	0.0	0.0	0.0	0.0
+OAF	TsM_000955400	not applicable	spliced, both libraries	0.0	0.014	0.008	0.0	0.0	0.0	0.0	0.0
 OAF	TsM_001003000	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_001033500	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_001033600	not applicable	no spliced read	161.465	193.949	231.536	153.323	80.802	239.017	40.666	23.906
@@ -36,7 +36,7 @@ OAF	TsM_001089500	TSO45-4-type two-FnIII product (contig-edge model)	no spliced 
 OAF	TsM_001089600	TSO45 type	no spliced read	0.0	0.0	0.018	0.027	0.0	0.0	0.179	0.0
 OAF	TsM_001105300	not applicable	no spliced read	0.012	0.0	0.007	0.399	0.018	0.0	0.181	0.0
 OAF	TsM_001163500	not applicable	single exon, not assessable	0.111	0.0	0.0	0.0	0.0	0.0	0.0	0.0
-OAF	TsM_001169900	not applicable	single exon, not assessable	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
+OAF	TsM_001169900	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_001171300	not applicable	no spliced read	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed	not assessed
 OAF	TsM_001192600	not applicable	no spliced read	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 OAF	TsM_001215100	not applicable	single exon, not assessable	0.0	0.042	0.114	0.0	0.0	0.0	0.0	0.0

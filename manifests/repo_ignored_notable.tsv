@@ -22,7 +22,7 @@ data/interpro/tsol_wbps.ips.tsv.gz	172055	1	yes	InterProScan outputs per species
 data/interpro/out/	41546758	115	partly (whitelisted provenance files tracked)	InterProScan raw outputs	deposit (gene-level tables) or regenerable
 data/library/library_main.fasta.gz	817656969	1	yes	production library (UniProt 2026_04)	deposit: library block
 data/library/library_metadata.tsv.gz	167922786	1	yes	library metadata	deposit: library block
-data/library/clusters/	849852881	6	partly (whitelisted provenance files tracked)	c90/c70/c50 representatives and members	deposit: library block
+data/library/clusters/	852581701	7	partly (whitelisted provenance files tracked)	c90/c70/c50 representatives and members	deposit: library block
 data/library/records/	903057157	12	partly (whitelisted provenance files tracked)	UniProt records per query	deposit: library block (or regenerable only until UniProt 2027_01)
 data/library/mmseqs/	1720961806	32	partly (whitelisted provenance files tracked)	clustering work files	regenerable
 data/search/tsol_hua_c50/tsol_hua_c50.hits.tsv.gz	354212602	1	yes	production search hit tables	deposit: search-results block
@@ -66,7 +66,7 @@ data/search/tsol_pun_self/db/	369848421	15	partly (whitelisted provenance files 
 data/search/tsol_wbps_c50/db/	388555369	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
 data/search/tsol_wbps_self/db/	388555370	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
 data/search/targetdb/	857891658	33	partly (whitelisted provenance files tracked)	mmseqs target DBs (manifests tracked)	regenerable from the library
-data/search_validation/	11122113238	9152	partly (whitelisted provenance files tracked)	validation search/locus runs (summaries, params, run records tracked)	regenerable; summaries tracked
+data/search_validation/	11291618354	11985	partly (whitelisted provenance files tracked)	validation search/locus runs (summaries, params, run records tracked)	regenerable; summaries tracked
 data/genomes/	279009100	23	partly (whitelisted provenance files tracked)	assemblies (checksums tracked)	public (WBPS19/NCBI); FCS-cleaned FASTA to deposit
 data/annotation/	389450099	37	partly (whitelisted provenance files tracked)	gene models (checksums tracked)	public (WBPS19/NCBI)
 data/proteomes/	183812830	54	partly (whitelisted provenance files tracked)	proteomes (checksums tracked)	public (UniProt/WBPS)
@@ -81,7 +81,7 @@ data/xspecies_expression/	50915978558	1067	partly (whitelisted provenance files 
 data/assembly_qc/	4291661841	8575	partly (whitelisted provenance files tracked)	compleasm runs	regenerable; summary in results/assembly_qc
 data/reads/meta/papers/	851742	10	yes	full-text paper downloads (licence not checked)	not redistributed
 data/xspecies_expression/meta/papers/	1091210	11	yes	full-text paper downloads (licence not checked)	not redistributed
-results/integrated/work/	55204866	31	yes	regenerable work files (DIAMOND DBs, SAM, FASTA copies)	regenerable (module 11)
+results/integrated/work/	55211167	33	yes	regenerable work files (DIAMOND DBs, SAM, FASTA copies)	regenerable (module 11)
 results/integrated/gene_models/work/	33544381	64	yes	gene-model tool caches and logs (DeepSig/PredGPI/TMbed/hmmer; machine paths; ignored since round 2, S3-06)	regenerable (workflow/11_integration/gene_models); cache reused in place
 data/smoke/	139170648	1	partly (whitelisted provenance files tracked)	module-11 smoke-test input bundle (S3-26; tests/smoke/BUNDLE.tsv)	deposit item (Z5); make smoke-bundle
 results/expression/splice_evidence/junctions_genomewide.tsv.gz	30697228	1	yes	> 10 MB table (ignored since round 2)	deposit: expression block

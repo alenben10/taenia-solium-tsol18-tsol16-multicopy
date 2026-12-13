@@ -1,6 +1,6 @@
 $ /home/berg/anaconda3/envs/adhesome/bin/python -B -m figstyle.validate /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/figures/final --manifest /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/figures.tsv --profile plos
 # cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures
-# exit 0 after 3.8 s
+# exit 0 after 2.5 s
 --- stdout
 Fig3	lint	PASS	12 finding(s), none an error
 Fig3	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
@@ -222,7 +222,7 @@ Fig6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4606 px (expected width 4016)
 Fig6	file-size	PASS	all <= 10 MB
 Fig6	names	PASS	ok
 Fig6	wording	PASS	234 text lines checked
-Fig6	numbers	PASS	1 key(s) current
+Fig6	numbers	PASS	7 key(s) current
 Fig6	data-table	PASS	17 input(s) recorded
 Fig6	min-font	PASS	minimum 8 pt
 Fig6	collisions	PASS	raster test clean
@@ -432,8 +432,8 @@ FigS23	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
 FigS23	file-size	PASS	all <= 10 MB
 FigS23	names	PASS	ok
 FigS23	wording	PASS	842 text lines checked
-FigS23	numbers	PASS	1 key(s) current
-FigS23	data-table	PASS	6 input(s) recorded
+FigS23	numbers	PASS	6 key(s) current
+FigS23	data-table	PASS	7 input(s) recorded
 FigS23	min-font	PASS	minimum 8 pt
 FigS23	collisions	PASS	raster test clean
 FigS24	lint	PASS	2 finding(s), none an error

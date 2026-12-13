@@ -135,11 +135,11 @@ A, B	fn3	FnIII-domain proteins	6.0	0.0	6.0	vesicular_cyst_bladderwall	vesicular 
 A, B	fn3	FnIII-domain proteins	6.0	0.0	6.0	scolex	scolex	3.0	Orrego2024_cysttypes	Orrego et al. 2024	7.134	6.0	100.0	7.1						
 A, B	fn3	FnIII-domain proteins	6.0	0.0	6.0	racemose_cyst_bladderwall	racemose cyst, bladder wall	3.0	Orrego2024_cysttypes	Orrego et al. 2024	3.9965	4.0	67.0	4.0						
 A, B	fn3	FnIII-domain proteins	6.0	0.0	6.0	cyst_noncultured_china	cysticercus, not cultured, second study	1.0	Wang2021_methylome	Wang et al. 2021	4.0945	6.0	100.0	4.1						
-C	taeniid_onco_antigen	OAF	42.0												spliced_replicated_strong	spliced, both libraries, strong	4.0			
-C	taeniid_onco_antigen	OAF	42.0												spliced_replicated	spliced, both libraries	1.0			
-C	taeniid_onco_antigen	OAF	42.0												spliced_one_library	spliced, one library	3.0			
-C	taeniid_onco_antigen	OAF	42.0												no_spliced_read_multiexon	no spliced read	28.0			
-C	taeniid_onco_antigen	OAF	42.0												not_assessable_single_exon	single exon, not assessable	6.0			
+C	taeniid_onco_antigen	OAF	42.0												spliced_replicated_strong	spliced, both libraries, strong	6.0			
+C	taeniid_onco_antigen	OAF	42.0												spliced_replicated	spliced, both libraries	2.0			
+C	taeniid_onco_antigen	OAF	42.0												spliced_one_library	spliced, one library	1.0			
+C	taeniid_onco_antigen	OAF	42.0												no_spliced_read_multiexon	no spliced read	29.0			
+C	taeniid_onco_antigen	OAF	42.0												not_assessable_single_exon	single exon, not assessable	4.0			
 C	protocadherin	protocadherins	11.0												spliced_replicated_strong	spliced, both libraries, strong	0.0			
 C	protocadherin	protocadherins	11.0												spliced_replicated	spliced, both libraries	0.0			
 C	protocadherin	protocadherins	11.0												spliced_one_library	spliced, one library	0.0			
@@ -316,14 +316,14 @@ per gene (source of A, B and C)	igsf					vesicular_cyst_bladderwall									no_s
 per gene (source of A, B and C)	igsf					scolex									no_spliced_read_multiexon			TsM_000073600	False	32.946
 per gene (source of A, B and C)	igsf					racemose_cyst_bladderwall									no_spliced_read_multiexon			TsM_000073600	False	30.993
 per gene (source of A, B and C)	igsf					cyst_noncultured_china									no_spliced_read_multiexon			TsM_000073600	False	21.34
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									no_spliced_read_multiexon			TsM_000085200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									no_spliced_read_multiexon			TsM_000085200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									no_spliced_read_multiexon			TsM_000085200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									no_spliced_read_multiexon			TsM_000085200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									no_spliced_read_multiexon			TsM_000085200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					scolex									no_spliced_read_multiexon			TsM_000085200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									no_spliced_read_multiexon			TsM_000085200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									no_spliced_read_multiexon			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									spliced_replicated_strong			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									spliced_replicated_strong			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									spliced_replicated_strong			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									spliced_replicated_strong			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									spliced_replicated_strong			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					scolex									spliced_replicated_strong			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									spliced_replicated_strong			TsM_000085200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									spliced_replicated_strong			TsM_000085200	False	0.0
 per gene (source of A, B and C)	protocadherin					cyst_noncultured									not_assessable_single_exon			TsM_000086800	False	4.476
 per gene (source of A, B and C)	protocadherin					cyst_activated_6h_nonevaginated									not_assessable_single_exon			TsM_000086800	False	7.362
 per gene (source of A, B and C)	protocadherin					cyst_evaginated_24-48h									not_assessable_single_exon			TsM_000086800	False	5.138
@@ -420,14 +420,14 @@ per gene (source of A, B and C)	laminin					vesicular_cyst_bladderwall									n
 per gene (source of A, B and C)	laminin					scolex									no_spliced_read_multiexon			TsM_000123600	False	69.448
 per gene (source of A, B and C)	laminin					racemose_cyst_bladderwall									no_spliced_read_multiexon			TsM_000123600	False	153.6
 per gene (source of A, B and C)	laminin					cyst_noncultured_china									no_spliced_read_multiexon			TsM_000123600	False	29.941
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									spliced_one_library			TsM_000130200	False	0.084
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									spliced_one_library			TsM_000130200	False	1.649
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									spliced_one_library			TsM_000130200	False	0.556
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									spliced_one_library			TsM_000130200	False	0.466
-per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									spliced_one_library			TsM_000130200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					scolex									spliced_one_library			TsM_000130200	False	1.426
-per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									spliced_one_library			TsM_000130200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									spliced_one_library			TsM_000130200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									spliced_replicated			TsM_000130200	False	0.084
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									spliced_replicated			TsM_000130200	False	1.649
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									spliced_replicated			TsM_000130200	False	0.556
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									spliced_replicated			TsM_000130200	False	0.466
+per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									spliced_replicated			TsM_000130200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					scolex									spliced_replicated			TsM_000130200	False	1.426
+per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									spliced_replicated			TsM_000130200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									spliced_replicated			TsM_000130200	False	0.0
 per gene (source of A, B and C)	cub					cyst_noncultured									no_spliced_read_multiexon			TsM_000137300	False	1.518
 per gene (source of A, B and C)	cub					cyst_activated_6h_nonevaginated									no_spliced_read_multiexon			TsM_000137300	False	4.854
 per gene (source of A, B and C)	cub					cyst_evaginated_24-48h									no_spliced_read_multiexon			TsM_000137300	False	4.826
@@ -852,14 +852,14 @@ per gene (source of A, B and C)	tsp1					vesicular_cyst_bladderwall									not_
 per gene (source of A, B and C)	tsp1					scolex									not_assessable_single_exon			TsM_000618400	False	0.035
 per gene (source of A, B and C)	tsp1					racemose_cyst_bladderwall									not_assessable_single_exon			TsM_000618400	False	0.039
 per gene (source of A, B and C)	tsp1					cyst_noncultured_china									not_assessable_single_exon			TsM_000618400	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									spliced_replicated			TsM_000621200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									spliced_replicated			TsM_000621200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									spliced_replicated			TsM_000621200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									spliced_replicated			TsM_000621200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									spliced_replicated			TsM_000621200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					scolex									spliced_replicated			TsM_000621200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									spliced_replicated			TsM_000621200	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									spliced_replicated			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									spliced_replicated_strong			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									spliced_replicated_strong			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									spliced_replicated_strong			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									spliced_replicated_strong			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									spliced_replicated_strong			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					scolex									spliced_replicated_strong			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									spliced_replicated_strong			TsM_000621200	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									spliced_replicated_strong			TsM_000621200	False	0.0
 per gene (source of A, B and C)	cadherin					cyst_noncultured									no_spliced_read_multiexon			TsM_000622500	False	1.706
 per gene (source of A, B and C)	cadherin					cyst_activated_6h_nonevaginated									no_spliced_read_multiexon			TsM_000622500	False	1.06
 per gene (source of A, B and C)	cadherin					cyst_evaginated_24-48h									no_spliced_read_multiexon			TsM_000622500	False	0.749
@@ -1076,14 +1076,14 @@ per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderw
 per gene (source of A, B and C)	taeniid_onco_antigen					scolex									no_spliced_read_multiexon			TsM_000819700	False	0.0
 per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									no_spliced_read_multiexon			TsM_000819700	False	0.0
 per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									no_spliced_read_multiexon			TsM_000819700	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									not_assessable_single_exon			TsM_000833000	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									not_assessable_single_exon			TsM_000833000	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									not_assessable_single_exon			TsM_000833000	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									not_assessable_single_exon			TsM_000833000	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									not_assessable_single_exon			TsM_000833000	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					scolex									not_assessable_single_exon			TsM_000833000	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									not_assessable_single_exon			TsM_000833000	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									not_assessable_single_exon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									no_spliced_read_multiexon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									no_spliced_read_multiexon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									no_spliced_read_multiexon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									no_spliced_read_multiexon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									no_spliced_read_multiexon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					scolex									no_spliced_read_multiexon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									no_spliced_read_multiexon			TsM_000833000	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									no_spliced_read_multiexon			TsM_000833000	True	
 per gene (source of A, B and C)	vinculin_talin					cyst_noncultured									spliced_one_library			TsM_000834500	False	25.819
 per gene (source of A, B and C)	vinculin_talin					cyst_activated_6h_nonevaginated									spliced_one_library			TsM_000834500	False	40.967
 per gene (source of A, B and C)	vinculin_talin					cyst_evaginated_24-48h									spliced_one_library			TsM_000834500	False	36.457
@@ -1220,14 +1220,14 @@ per gene (source of A, B and C)	claudin					vesicular_cyst_bladderwall									n
 per gene (source of A, B and C)	claudin					scolex									no_spliced_read_multiexon			TsM_000946800	False	0.647
 per gene (source of A, B and C)	claudin					racemose_cyst_bladderwall									no_spliced_read_multiexon			TsM_000946800	False	0.204
 per gene (source of A, B and C)	claudin					cyst_noncultured_china									no_spliced_read_multiexon			TsM_000946800	False	0.058
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									spliced_one_library			TsM_000955400	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									spliced_one_library			TsM_000955400	False	0.014
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									spliced_one_library			TsM_000955400	False	0.008
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									spliced_one_library			TsM_000955400	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									spliced_one_library			TsM_000955400	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					scolex									spliced_one_library			TsM_000955400	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									spliced_one_library			TsM_000955400	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									spliced_one_library			TsM_000955400	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									spliced_replicated			TsM_000955400	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									spliced_replicated			TsM_000955400	False	0.014
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									spliced_replicated			TsM_000955400	False	0.008
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									spliced_replicated			TsM_000955400	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									spliced_replicated			TsM_000955400	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					scolex									spliced_replicated			TsM_000955400	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									spliced_replicated			TsM_000955400	False	0.0
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									spliced_replicated			TsM_000955400	False	0.0
 per gene (source of A, B and C)	catenin					cyst_noncultured									no_spliced_read_multiexon			TsM_000971100	False	13.99
 per gene (source of A, B and C)	catenin					cyst_activated_6h_nonevaginated									no_spliced_read_multiexon			TsM_000971100	False	12.976
 per gene (source of A, B and C)	catenin					cyst_evaginated_24-48h									no_spliced_read_multiexon			TsM_000971100	False	7.016
@@ -1484,14 +1484,14 @@ per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderw
 per gene (source of A, B and C)	taeniid_onco_antigen					scolex									not_assessable_single_exon			TsM_001163500	False	0.0
 per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									not_assessable_single_exon			TsM_001163500	False	0.0
 per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									not_assessable_single_exon			TsM_001163500	False	0.0
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									not_assessable_single_exon			TsM_001169900	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									not_assessable_single_exon			TsM_001169900	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									not_assessable_single_exon			TsM_001169900	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									not_assessable_single_exon			TsM_001169900	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									not_assessable_single_exon			TsM_001169900	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					scolex									not_assessable_single_exon			TsM_001169900	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									not_assessable_single_exon			TsM_001169900	True	
-per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									not_assessable_single_exon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									no_spliced_read_multiexon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									no_spliced_read_multiexon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									no_spliced_read_multiexon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_120h									no_spliced_read_multiexon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					vesicular_cyst_bladderwall									no_spliced_read_multiexon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					scolex									no_spliced_read_multiexon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					racemose_cyst_bladderwall									no_spliced_read_multiexon			TsM_001169900	True	
+per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured_china									no_spliced_read_multiexon			TsM_001169900	True	
 per gene (source of A, B and C)	taeniid_onco_antigen					cyst_noncultured									no_spliced_read_multiexon			TsM_001171300	True	
 per gene (source of A, B and C)	taeniid_onco_antigen					cyst_activated_6h_nonevaginated									no_spliced_read_multiexon			TsM_001171300	True	
 per gene (source of A, B and C)	taeniid_onco_antigen					cyst_evaginated_24-48h									no_spliced_read_multiexon			TsM_001171300	True	

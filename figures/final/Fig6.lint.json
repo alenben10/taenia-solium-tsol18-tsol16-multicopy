@@ -1,7 +1,7 @@
 {
  "figure_id": "Fig6",
  "script": "workflow/18_figures/fig6_gene_models.py",
- "script_sha256": "2698f6718b0cacc29a22692e69d0623d617a5de31b7c950d322d94ac43627e31",
+ "script_sha256": "aee97cff044dcff8541a88615b43c602952354eeb2109b660973995e4c05dbfe",
  "width_mm": 170.0,
  "height_mm": 195.0,
  "colour_scale": "FAMILY",
@@ -367,13 +367,13 @@
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text '11/42'",
+   "artist": "Text '10/42'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
   },
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text '10/42'",
+   "artist": "Text '6/42'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
   },
   {
@@ -435,7 +435,13 @@
   12.0
  ],
  "numbers": {
-  "tsol18_curated_length": 130
+  "tsol18_curated_length": 130,
+  "oaf_models_evidence_class_r2__homology_only": 11,
+  "oaf_models_evidence_class_r2__RNA_supported_complete": 10,
+  "oaf_models_evidence_class_r2__RNA_supported_partial": 6,
+  "oaf_models_evidence_class_r2__contradicted": 6,
+  "oaf_models_evidence_class_r2__fragment_of_gene_split_across_contigs": 5,
+  "oaf_models_evidence_class_r2__single_exon_not_assessable": 4
  },
  "numbers_tables": {
   "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
@@ -542,12 +548,12 @@
   "png": "Fig6.png",
   "tif": "Fig6.tif"
  },
- "data_sha256": "89f93bad365515c7ed7489a842fa43bc9523792ebac3ea40b7004c2b19beb17f",
+ "data_sha256": "3cc551a238b87e0d3a88f46f19af7969352fd7753cbde15a239e1c7437a38a10",
  "tif_dpi": 600,
  "previews": {
   "grey": "previews/Fig6.grey.png",
   "protan": "previews/Fig6.protan.png",
   "deutan": "previews/Fig6.deutan.png"
  },
- "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+ "git_commit": "089b61f6930d0355d3f118dc652ea1e0f75aebec"
 }

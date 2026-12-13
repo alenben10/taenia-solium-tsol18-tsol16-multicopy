@@ -5,12 +5,12 @@ fig8_type_sums	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figur
 fig_s5_collapsed_nodes	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS5_collapsed_tree.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 fig_s5_collapsed_tree	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS5_collapsed_tree.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 fig_s6_synteny_rows	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS6_synteny_rows.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
-Fig1	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:33-05:00
+Fig1	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:31:02-05:00
 Fig2	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:18-05:00
 Fig3	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:06-05:00
 Fig4	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:14-05:00
 Fig5	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:37-05:00
-Fig6	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:56-05:00
+Fig6	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:29:22-05:00
 FigS1	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:21-05:00
 FigS2	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:23-05:00
 FigS3	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:19:06-05:00
@@ -33,7 +33,7 @@ FigS19	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in fi
 FigS20	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:19:02-05:00
 Table1	table	FINAL			n/a	tables	workflow/18_figures/tables/t_material.py	2026-12-13T09:34:08-05:00	freeze2	FINAL		2026-12-13T11:20:00-05:00
 Table2	table	FINAL			n/a	tables	workflow/18_figures/tables/t_copy_number.py	2026-12-13T09:34:08-05:00	freeze2	FINAL		2026-12-13T11:20:01-05:00
-Table3	table	FINAL			n/a	tables	workflow/18_figures/tables/t_named_members.py	2026-12-13T09:34:09-05:00	freeze2	FINAL		2026-12-13T11:20:02-05:00
+Table3	table	FINAL			n/a	tables	workflow/18_figures/tables/t_named_members.py	2026-12-13T09:34:09-05:00	freeze2	FINAL		2026-12-13T11:26:57-05:00
 TableS1	table	DRAFT	387 records without a citation in the accession table		n/a	tables/draft	workflow/18_figures/tables/ts_data_sources.py	2026-12-13T09:34:10-05:00	freeze2	DRAFT	387 records without a citation in the accession table	2026-12-13T11:20:03-05:00
 TableS2	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_nomenclature.py	2026-12-13T09:34:10-05:00	freeze2	FINAL		2026-12-13T11:20:03-05:00
 TableS3	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_junctions.py	2026-12-13T09:34:11-05:00	freeze2	FINAL		2026-12-13T11:20:04-05:00
@@ -57,7 +57,7 @@ TableS20	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_host_panel.py	20
 TableS21	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_gene_models.py	2026-12-13T09:34:26-05:00	freeze2	FINAL		2026-12-13T11:20:20-05:00
 TableS22	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_mixed_architecture.py	2026-12-13T09:34:26-05:00	freeze2	FINAL		2026-12-13T11:20:21-05:00
 TableS23	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_egg_evidence.py	2026-12-13T09:34:27-05:00	freeze2	FINAL		2026-12-13T11:20:21-05:00
-TableS24	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_adhesion_gene_expression.py	2026-12-13T09:34:30-05:00	freeze2	FINAL		2026-12-13T11:20:26-05:00
+TableS24	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_adhesion_gene_expression.py	2026-12-13T09:34:30-05:00	freeze2	FINAL		2026-12-13T11:25:56-05:00
 TableS25	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_comparator_calls.py	2026-12-13T09:34:30-05:00	freeze2	FINAL		2026-12-13T11:20:27-05:00
 TableS26	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_key_numbers.py	2026-12-13T09:34:31-05:00	freeze2	FINAL		2026-12-13T11:20:28-05:00
 TableS27	table	FINAL			n/a	tables	workflow/18_figures/tables/ts_claims.py	2026-12-13T09:34:35-05:00	freeze2	FINAL		2026-12-13T11:20:32-05:00

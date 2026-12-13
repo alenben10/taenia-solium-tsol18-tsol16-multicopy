@@ -689,7 +689,7 @@ def main():
     if outside:
         print(f"{FIG_ID} B: published records of organisms outside the species set (not rows): {outside}", file=sys.stderr)
     if len(not_used_short):
-        print("Fig1 B: cross-species runs in the accession table not used by the read module: "
+        print(f"{FIG} B: cross-species runs in the accession table not used by the read module: "
               + ", ".join(f"{r.accession} ({r.organism})" for r in not_used_short.itertuples()), file=sys.stderr)
 
     fig, _ = fs.figure(fs.W2, int(H_MM), rows=0)

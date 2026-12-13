@@ -9,9 +9,9 @@ copy_number	Fig4	WARN	300 words (target 60-150)
 copy_number	Fig4	INFO	300 words; title 15; letters ABCDE; keys -
 family	Fig5	WARN	295 words (target 60-150)
 family	Fig5	INFO	295 words; title 13; letters ABC; keys r2_recall_TaeHym_boot95_pct, r2_recall_TaeHym_point_pct
-gene_models	Fig6	WARN	298 words (target 60-150)
+gene_models	Fig6	WARN	300 words (target 60-150)
 gene_models	Fig6	WARN	numbers not in the plotted data: 15.2
-gene_models	Fig6	INFO	298 words; title 13; letters ABC; keys -
+gene_models	Fig6	INFO	300 words; title 13; letters ABC; keys -
 stage_tsol	Fig7	WARN	265 words (target 60-150)
 stage_tsol	Fig7	WARN	numbers not in the plotted data: 3.6
 stage_tsol	Fig7	INFO	265 words; title 12; letters ABC; keys oaf_members__tsol_wbps
@@ -60,8 +60,8 @@ s_other_gene_structures	FigS20	INFO	134 words; title 14; letters -; keys -
 s_egg_calibration	FigS21	WARN	161 words (target 30-120)
 s_egg_calibration	FigS21	INFO	161 words; title 10; letters ABC; keys -
 s_rnaseq_qc	FigS22	INFO	106 words; title 7; letters ABCD; keys rnaseq_runs
-s_adhesion_expression	FigS23	WARN	145 words (target 30-120)
-s_adhesion_expression	FigS23	INFO	145 words; title 11; letters ABC; keys -
+s_adhesion_expression	FigS23	WARN	164 words (target 30-120)
+s_adhesion_expression	FigS23	INFO	164 words; title 11; letters ABC; keys -
 s_comparator_oaf_genes	FigS24	WARN	138 words (target 30-120)
 s_comparator_oaf_genes	FigS24	INFO	138 words; title 13; letters -; keys -
 s_comparator_onca_genes	FigS25	INFO	97 words; title 12; letters -; keys -

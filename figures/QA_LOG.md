@@ -790,3 +790,21 @@ Verdict per figure (pass = I would send it; the points listed are the ones sent 
 - 11:07: the 11:03 regeneration pass ended at 11:05:21; derived tables re-derived; Fig5–Fig8, FigS2, FigS6 re-rendered
   strict FINAL, 0 lint errors, validate 6/6 clean (14/14 each), budget PASS (gutters Fig5 13.1, Fig6 8.8, Fig7 10.0 mm),
   build_legends 0 errors.
+
+## 2026-12-13 11:02–11:35 LEAD: data handover, single strict build, fixes
+- Handover `results/integrated/FIGURE_INPUTS_HANDOVER.md` read in full; canonical keys compared with the printed
+  values (joint estimates, variant read counts, genome size, T. multiceps 0.79, TSOL18 egg fragments, OAF evidence
+  classes, egg classes): all equal except the two below.
+- Strict build of everything (11:20): 33 figures + graphical abstract FINAL, validator pass; legends 0 errors.
+- Fixed directly: Table S21 (wording error: file path in "published variant forms"; egg class moved to the selected
+  model); Table S28 part D from the regeneration timings; Table S7 part E on the loci flagged final (draft mark
+  removed); Fig S23C / Table S24 OAF egg classes on the selected models (6/2/1/29/4; the old 4/1/3/28/6 is a
+  superseded basis); Table 3 WBPS19-basis egg column removed; Fig 6C key column "OAF models" on the canonical evidence
+  classes (10/6/6/11/4 + 5 fragments), legend reworded (300 words); registry rows; `figures/DEVIATIONS.md` line that used
+  a transcript name as a gene label; map heights of Fig 1–6.
+- Looked at (final size): Fig 1–8 complete; Fig S22, Fig S23; crops of Fig 6C and Fig S23C after their change. No
+  overlap, no clipped text. Plotted data of all other supplementary figures byte-identical to the 09:50–10:00 build.
+- Checks: 280 tests pass; `figstyle.validate figures/final` 0 failing; numbers lint of the handover: 30 coincidental
+  matches in table cells, none in legends; consistency check: 7 items outside this layer (read-only plan/style files,
+  regeneration stamp).
+- RESPONSE.tsv: the five rows deferred to the handover closed (S-002, S-005, S-015, S-025, S-052).

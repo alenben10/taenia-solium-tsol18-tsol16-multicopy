@@ -46,7 +46,8 @@
  "wording_backend": "figstyle.wording.check_text",
  "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
  "refs": [
-  "stage_tsol"
+  "stage_tsol",
+  "ts_gene_models"
  ],
  "ref_map_present": true,
  "wording_findings": [],
@@ -57,7 +58,8 @@
    "a": "TPM withheld for 18 gene models whose WBPS19 transcript is contradicted by RNA or differs from the selected model; their spliced-read support per stage is in {ref:stage_tsol}."
   },
   "general": [
-   "TPM: transcripts per million, mean over the libraries of a stage group; rows are not compared between studies."
+   "TPM: transcripts per million, mean over the libraries of a stage group; rows are not compared between studies.",
+   "Egg RNA evidence class: for the genes of the oncosphere-antigen family, the class of the selected model over its coding and untranslated-region introns ({ref:ts_gene_models}); for all other genes, the class on the introns of the WBPS19 annotation."
   ]
  },
  "inputs": [
@@ -126,9 +128,20 @@
    "stale_reasons": [],
    "depends_on_freeze": false,
    "producer": "workflow/06_expression/build_manifest.py"
+  },
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
   }
  ],
- "time": "2026-12-13T11:20:27-05:00",
+ "time": "2026-12-13T11:25:57-05:00",
  "docx": {
   "template": "tables/template/reference.docx",
   "orientation": "landscape",

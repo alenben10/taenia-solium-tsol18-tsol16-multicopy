@@ -86,11 +86,16 @@ with status `superseded_basis`.
 - the label `TSO45-4B` for TsM_001089500 (seven rows of `figures/plan/*`, `figures/style/*`, `figures/DEVIATIONS.md`
   are still listed by `python -B workflow/repo_tools/check_outputs_consistency.py --strict`).
 
-## 5. Locus layer (phase B)
-State of the keys at rendering: Peruvian assemblies / four-way comparison / negative control =
-pending (phase B) (tsol_hua loci). While this reads `pending (phase B)`, Table S23 and every locus sentence
-about the two Peruvian assemblies, the presence matrix and loci without a gene model stay pending; the document is
-re-rendered by the module-11 run after phase B, the migration and the final four-assembly join.
+## 5. Locus layer (phase B finished 2026-12-13; migration applied)
+Final: four assemblies on the fixed rule `bits63_43_supportv1_domainfamily_r2` (loci: WBPS 5715,
+Mexico 6253, tsol_hua 5232, tsol_pun 5340). Table S23
+input: `results/loci_next/table_S_locus_layer.tsv` (four rows), `assembly_summary.tsv`, `negctrl/negctrl_summary.tsv`
+(quote `ub95_one_sided_per_genome_wbps19`), `crossasm/<ds>.locus_presence_matrix.tsv` (states present /
+present_degraded / not_assessable only). Negative control: false loci (all / clean / high-confidence / domain-confirmed set): reversed 10 / 3 / 0 / 0; dinucleotide-shuffled 0 / 0 / 0 / 0 (10.02 Mb each);
+0 false high-confidence domain-confirmed loci in 20.0 Mb of control sequence; one-sided 95 % upper bound 18.3 per genome. Keys with status `requires_negctrl_review` (loci without a gene model) are
+printed only together with that bound; counts of the unannotated Peruvian assemblies are not comparable with WBPS or
+Mexico (`not_applicable_no_annotation`). The empty file `results/loci_next/r2_key_numbers.tsv.lock` is the writer's flock file (no process holds it; the table of
+11:30 on 13 Dec is final): the Table S23 gate that treats it as "pending" can be opened.
 
 ## 6. Checks for your rebuild
 `python -B workflow/11_integration/11_lint_summaries.py --docs figures/legends.md 'tables/*.md' --out-dir <DIR>`

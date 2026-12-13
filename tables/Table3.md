@@ -20,33 +20,33 @@
 
 **B. Evidence from reads and RNA**
 
-| Name | Egg RNA evidence class, selected model<sup>d</sup> | Spliced egg fragments, coding introns (library 1/2) | Spliced egg fragments, UTR introns (library 1/2)<sup>e</sup> | Egg RNA evidence class, WBPS19 annotation (genome-wide scale)<sup>f</sup> | Copies by read depth<sup>g</sup> | Copies by k-mers<sup>h</sup> | Coding differences between copies (n) | Published variant base on reads<sup>i</sup> |
-|:---|:---|---:|---:|:---|---:|---:|---:|:---|
-| *TSOL18* | spliced, both libraries, strong | 1,200/2,334 | 1,139/2,869 | spliced, both libraries, strong | 4.20 | 4.31–6.27 | 1 | H69Y: 22–28%<sup>j</sup> |
-| *TSOL16A* | spliced, both libraries | 1/0 | 2/183 | spliced, one library | 4.06 | 4.25–4.73 | 2 | T37M/Y38H: 20–33%<sup>j</sup> |
-| TSO45 type | spliced, one library | 4/0 | – | spliced, one library | 1.55 | 1.27–1.38 | 2 | 1/17 sites seen |
-| TSO45 type | no spliced read | 0/0 | – | no spliced read | 1.19 | 1.00–1.19 | 1 | – |
-| *TSO45-1A* type, 5' part | no spliced read | 0/0 | – | NA | 4.37 | 3.62–4.36 | 19 | 16/20 sites seen<sup>k</sup> |
-| *TSO45-4* type | no spliced read | 0/0 | – | no spliced read | 2.25 | 1.25–1.54 | 7 | 0/1 sites seen |
-| *TSO45-1* type, 3' part | spliced, both libraries | 8/2 | – | no spliced read | 5.53 | 5.06–6.18 | 8 | – |
-| unnamed<sup>c</sup> | spliced, both libraries, strong | 5/275 | – | spliced, both libraries, strong | 1.09 | 1.00–1.12 | 0 | – |
-| *Tso31* | no spliced read | 0/0 | – | no spliced read | 1.09 | 1.00–1.27 | 0 | – |
-| Tso31-like | no spliced read | 0/0 | – | no spliced read | 0.98<sup>l</sup> | 0.00–0.00 | 0 | – |
-| Tso31-like | no spliced read | 0/0 | – | no spliced read | 2.09 | 1.88–3.27 | 1 | – |
-| *Tsol15*, 3' part | spliced, both libraries, strong | 8/356 | 11/485 | spliced, both libraries, strong | 2.02 | 1.91–2.00 | 1 | – |
-| *Tsol15*, 5' part | spliced, both libraries, strong | 8/356 | 11/485 | no spliced read | NA | 0.94–1.27 | 0 | – |
+| Name | Egg RNA evidence class, selected model<sup>d</sup> | Spliced egg fragments, coding introns (library 1/2) | Spliced egg fragments, UTR introns (library 1/2)<sup>e</sup> | Copies by read depth<sup>f</sup> | Copies by k-mers<sup>g</sup> | Coding differences between copies (n) | Published variant base on reads<sup>h</sup> |
+|:---|:---|---:|---:|---:|---:|---:|:---|
+| *TSOL18* | spliced, both libraries, strong | 1,200/2,334 | 1,139/2,869 | 4.20 | 4.31–6.27 | 1 | H69Y: 22–28%<sup>i</sup> |
+| *TSOL16A* | spliced, both libraries | 1/0 | 2/183 | 4.06 | 4.25–4.73 | 2 | T37M/Y38H: 20–33%<sup>i</sup> |
+| TSO45 type | spliced, one library | 4/0 | – | 1.55 | 1.27–1.38 | 2 | 1/17 sites seen |
+| TSO45 type | no spliced read | 0/0 | – | 1.19 | 1.00–1.19 | 1 | – |
+| *TSO45-1A* type, 5' part | no spliced read | 0/0 | – | 4.37 | 3.62–4.36 | 19 | 16/20 sites seen<sup>j</sup> |
+| *TSO45-4* type | no spliced read | 0/0 | – | 2.25 | 1.25–1.54 | 7 | 0/1 sites seen |
+| *TSO45-1* type, 3' part | spliced, both libraries | 8/2 | – | 5.53 | 5.06–6.18 | 8 | – |
+| unnamed<sup>c</sup> | spliced, both libraries, strong | 5/275 | – | 1.09 | 1.00–1.12 | 0 | – |
+| *Tso31* | no spliced read | 0/0 | – | 1.09 | 1.00–1.27 | 0 | – |
+| Tso31-like | no spliced read | 0/0 | – | 0.98<sup>k</sup> | 0.00–0.00 | 0 | – |
+| Tso31-like | no spliced read | 0/0 | – | 2.09 | 1.88–3.27 | 1 | – |
+| *Tsol15*, 3' part | spliced, both libraries, strong | 8/356 | 11/485 | 2.02 | 1.91–2.00 | 1 | – |
+| *Tsol15*, 5' part | spliced, both libraries, strong | 8/356 | 11/485 | NA | 0.94–1.27 | 0 | – |
 
 **C. Published results and conservation**
 
-| Name | Published name | Immunisation trial, reference<sup>m</sup> | Localisation, reference<sup>m</sup> | Identity to the *T. saginata* counterpart (%) | Identity to the *T. asiatica* counterpart (%) |
+| Name | Published name | Immunisation trial, reference<sup>l</sup> | Localisation, reference<sup>l</sup> | Identity to the *T. saginata* counterpart (%) | Identity to the *T. asiatica* counterpart (%) |
 |:---|:---|:---|:---|:---|:---|
 | *TSOL18* | TSOL18 | Flisser et al. 2004; Assana et al. 2010 | Jabbar et al. 2010; Martinez-Ocana et al. 2011; Gauci et al. 2006; Lundstrom et al. 2010 | 61.1 | 63.4 |
 | *TSOL16A* | TSOL16A | Gauci et al. 2012 | Jabbar et al. 2010; Gauci et al. 2006; Gauci & Lightowlers 2003 | 82.0 | 82.0 |
 | TSO45 type | – | – | – | NA | NA |
 | TSO45 type | – | – | – | NA | NA |
-| *TSO45-1A* type, 5' part | TSOL45-1A | Flisser et al. 2004; Gauci et al. 2012 | Jabbar et al. 2010; Martinez-Ocana et al. 2011; Gauci & Lightowlers 2001 | NA<sup>n</sup> | NA<sup>n</sup> |
+| *TSO45-1A* type, 5' part | TSOL45-1A | Flisser et al. 2004; Gauci et al. 2012 | Jabbar et al. 2010; Martinez-Ocana et al. 2011; Gauci & Lightowlers 2001 | NA<sup>m</sup> | NA<sup>m</sup> |
 | *TSO45-4* type | *TSO45-4* gene | none published | Gauci & Lightowlers 2001 | 74.7 | 74.2 |
-| *TSO45-1* type, 3' part | 3' part of the collapsed TSO45-1-type locus | Gauci et al. 2012 | Gauci & Lightowlers 2001; Jabbar et al. 2010; Martinez-Ocana et al. 2011 | NA<sup>n</sup> | NA<sup>n</sup> |
+| *TSO45-1* type, 3' part | 3' part of the collapsed TSO45-1-type locus | Gauci et al. 2012 | Gauci & Lightowlers 2001; Jabbar et al. 2010; Martinez-Ocana et al. 2011 | NA<sup>m</sup> | NA<sup>m</sup> |
 | unnamed<sup>c</sup> | – | – | – | NA | NA |
 | *Tso31* | Tso31 | Mayta et al. 2007 | Mayta et al. 2007; Lundstrom et al. 2010; Vargas-Calla et al. 2019 | 81.4 | 85.4 |
 | Tso31-like | – | – | – | NA | NA |
@@ -66,24 +66,22 @@ Descriptive; no ranking. Named type: rule-based type of the best OAF unit ('dive
 
 <sup>e</sup> Introns in the untranslated regions of the selected model, observed in the RNA-seq reads.
 
-<sup>f</sup> Class of the WBPS19 annotated introns on the genome-wide calibrated scale of Table S23; it differs from the selected-model class where the selected model or its UTR introns differ from the annotation.
+<sup>f</sup> Median of the five interpretable libraries, copies per haploid genome (the locus of TSOL18: 4–5 complete units by the joint estimate, Table 2).
 
-<sup>g</sup> Median of the five interpretable libraries, copies per haploid genome (the locus of TSOL18: 4–5 complete units by the joint estimate, Table 2).
+<sup>g</sup> Range of the two Peruvian genotype 1 libraries (median count of assembly-unique 25-mers over the single-copy baseline); the GA IIx library is not used for locus k-mers.
 
-<sup>h</sup> Range of the two Peruvian genotype 1 libraries (median count of assembly-unique 25-mers over the single-copy baseline); the GA IIx library is not used for locus k-mers.
+<sup>h</sup> Coding published sites of the locus with the published base on at least one read in a library, of the sites counted.
 
-<sup>i</sup> Coding published sites of the locus with the published base on at least one read in a library, of the sites counted.
+<sup>i</sup> Reads with the published variant base, range over the five interpretable libraries (three genotypes and the Mexican pool); base quality at least 20, duplicates excluded; counts per library and material in Table S6. Within the genotypes where they are seen these are paralogous sequence variants.
 
-<sup>j</sup> Reads with the published variant base, range over the five interpretable libraries (three genotypes and the Mexican pool); base quality at least 20, duplicates excluded; counts per library and material in Table S6. Within the genotypes where they are seen these are paralogous sequence variants.
+<sup>j</sup> The published base is at A88V, R87S on 7/129, 3/120 fragments of Mexican genotype A, GA IIx, against 17–44% in the other interpretable libraries at the same sites: copy content differs between the libraries at this locus.
 
-<sup>k</sup> The published base is at A88V, R87S on 7/129, 3/120 fragments of Mexican genotype A, GA IIx, against 17–44% in the other interpretable libraries at the same sites: copy content differs between the libraries at this locus.
+<sup>k</sup> Deleted in Peruvian genotype 1 (homozygous deletion, read depth and k-mers); the median includes the Mexican libraries.
 
-<sup>l</sup> Deleted in Peruvian genotype 1 (homozygous deletion, read depth and k-mers); the median includes the Mexican libraries.
+<sup>l</sup> Reference of the published result; the quoted results, verified against the papers, are in Table S21.
 
-<sup>m</sup> Reference of the published result; the quoted results, verified against the papers, are in Table S21.
-
-<sup>n</sup> Identity of the selected *T. solium* model to the counterpart model; not computed for fragments.
+<sup>m</sup> Identity of the selected *T. solium* model to the counterpart model; not computed for fragments.
 
 –, not applicable; NA, not assessed; GA IIx, Illumina Genome Analyzer IIx; GPI, glycosylphosphatidylinositol; OAF, FnIII-like oncosphere-antigen family; UTR, untranslated region.
 
-<!-- generated by workflow/18_figures/tables/t_named_members.py via workflow/18_figures/tablelib.py at 2026-12-13T11:20:02-05:00; wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers; do not edit -->
+<!-- generated by workflow/18_figures/tables/t_named_members.py via workflow/18_figures/tablelib.py at 2026-12-13T11:26:57-05:00; wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers; do not edit -->

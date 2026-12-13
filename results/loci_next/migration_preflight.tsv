@@ -1,8 +1,8 @@
 test	baseline	migrated	migrated_with_legacy_patch	migrated_with_legacy_patch_and_e2e_retarget	classification
-__summary__:baseline	failed 10, passed 246, skipped 60				counts
-__summary__:migrated		failed 14, passed 242, skipped 60			counts
-__summary__:migrated_with_legacy_patch			failed 11, passed 245, skipped 60		counts
-__summary__:migrated_with_legacy_patch_and_e2e_retarget				failed 10, passed 246, skipped 60	counts
+__summary__:baseline	failed 11, passed 291, skipped 28				counts
+__summary__:migrated		failed 15, passed 287, skipped 28			counts
+__summary__:migrated_with_legacy_patch			failed 12, passed 290, skipped 28		counts
+__summary__:migrated_with_legacy_patch_and_e2e_retarget				failed 11, passed 291, skipped 28	counts
 __summary__:regressions_migrated					tests/v2/test_chaining.py::test_chain_requires_an_anchor;tests/v2/test_chaining.py::test_normalise_minus_strand_and_thresholds;tests/v2/test_loci.py::test_different_targets_same_gene_one_locus;tests/v2/test_next_e2e.py::test_legacy_equivalence_on_synthetic_fixtures
 __summary__:regressions_migrated_with_patch					tests/v2/test_next_e2e.py::test_legacy_equivalence_on_synthetic_fixtures
 __summary__:regressions_migrated_with_patch_and_retarget					none
@@ -16,71 +16,40 @@ tests/v2/test_family_membership.py::test_check_cli	failed	failed	failed	failed	p
 tests/v2/test_family_membership.py::test_compat_views_and_round0	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_family_membership.py::test_counts_equal_integrated_counts_table	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_family_membership.py::test_counts_equal_key_numbers_every_tag	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
-tests/v2/test_family_membership.py::test_no_direct_membership_readers	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
+tests/v2/test_family_membership.py::test_freeze2_annotation_columns_and_history	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_family_membership.py::test_reproduce_byte_identical	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_legacy_independence.py::test_legacy_entry_points_carry_superseded_banner	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_legacy_independence.py::test_relocation_script_dry_run_changes_nothing	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_loci.py::test_different_targets_same_gene_one_locus	passed	failed	passed	passed	expected_legacy_evalue_assert (fixed by the legacy-test patch)
+tests/v2/test_next_crossasm.py::test_end_to_end_minimap2	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
+tests/v2/test_next_crossasm_r2.py::test_cli_place_with_wga_and_pass_through	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_crossasm_r2.py::test_driver_dry_run	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_e2e.py::test_legacy_equivalence_on_synthetic_fixtures	passed	failed	failed	passed	fixed only by the test_next_e2e retarget patch (phase d)
+tests/v2/test_next_empty_loci.py::test_unit_placeholder_schema_equals_classifier_zero_unit_schema	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_family.py::test_assembly_summary_one_row_per_dataset	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_family.py::test_real_final_tables_contract[tsol_hua]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_family.py::test_real_final_tables_contract[tsol_mex]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_family.py::test_real_final_tables_contract[tsol_pun]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_family.py::test_real_final_tables_contract[tsol_wbps]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_family.py::test_real_wbps_final_table	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_fixed_rule_json	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_join_new_columns_and_no_vote_label	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_missing_dataset_error_without_flag	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_missing_dataset_pending_with_flag	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_old_rule_columns_rejected[adhesome_set]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_old_rule_columns_rejected[adhesome_set_v1]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_old_rule_columns_rejected[domain_family]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_old_rule_columns_rejected[family]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_old_rule_columns_rejected[family_domain_status]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_patch_applies_to_current_join_loci	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_presence_four_states	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_presence_matrix_contract[over0-crossasm_mode]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_presence_matrix_contract[over1-locus_rule_id]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_presence_matrix_contract[over2-coordinates]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_presence_matrix_contract[over3-unknown state]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
+tests/v2/test_next_join_contract.py::test_patch_applied_to_join_loci	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_join_contract.py::test_production_rule_table_rejected	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_join_contract.py::test_real_tables_satisfy_contract[tsol_hua]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_join_contract.py::test_real_tables_satisfy_contract[tsol_mex]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_join_contract.py::test_real_tables_satisfy_contract[tsol_pun]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_join_contract.py::test_real_tables_satisfy_contract[tsol_wbps]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_join_contract.py::test_real_wbps_join_tiny_master	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[annotation_status]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[best_chain_bits]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[domain_confirmed]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[domain_confirmed_set]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[family_locus]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[family_locus_basis]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[hc_rule]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[high_confidence]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[locus_rule_id]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[mito_contig]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[novel_locus_filter]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[segments]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[start]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_required_columns_enforced[te_domain]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_rule_json_required[code_mismatch]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_rule_json_required[missing]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_rule_json_required[other_rule]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_unannotated_assembly_counts_not_applicable	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_wbps_missing_is_always_an_error	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_wrong_rule_rejected[bad0]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_next_join_contract.py::test_wrong_rule_rejected[bad1]	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_migration_state.py::test_migrated_tree_is_byte_identical_to_sources	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_migration_state.py::test_unmigrated_tree_matches_staged_bases	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_next_negctrl_r2.py::test_frozen_control_genomes_match_manifest	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
+tests/v2/test_next_post_driver.py::test_dry_run_writes_only_under_dryrun	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_next_te.py::test_te_list_matches_pfam_dat	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_outputs_consistency.py::test_real_repository_has_no_new_violation	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_public_data_accessions.py::test_table_is_fresh	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
+tests/v2/test_repo_paths.py::test_cli_print_and_check_run	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_repo_paths.py::test_no_new_machine_paths	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
+tests/v2/test_repo_paths.py::test_paths_sh_sets_repo_independent_of_cwd	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
 tests/v2/test_repo_paths.py::test_pyyaml_and_fallback_agree	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_search.py::test_gpu_synthetic_two_pass_equals_uncapped_and_fixture	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_smoke_bundle.py::test_full_smoke_run	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
 tests/v2/test_smoke_bundle.py::test_smoke_files_are_not_git_ignored	skipped	skipped	skipped	skipped	pre-existing in baseline (skipped); not attributable to the migration
-tests/v2/test_stage_graph.py::test_every_feedback_edge_is_declared	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration
-tests/v2/test_stage_graph.py::test_scripts_read_only_ancestors_or_declared_feedback	failed	failed	failed	failed	pre-existing in baseline (failed); not attributable to the migration

@@ -219,7 +219,7 @@ Fig6	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4606 px (expected width 4016)
 Fig6	7	file-size	PASS	all <= 10 MB
 Fig6	8	names	PASS	ok
 Fig6	9	wording	PASS	234 text lines checked
-Fig6	10	numbers	PASS	1 key(s) current
+Fig6	10	numbers	PASS	7 key(s) current
 Fig6	11	data-table	PASS	17 input(s) recorded
 Fig6	12	min-font	PASS	minimum 8 pt
 Fig6	13	collisions	PASS	raster test clean
@@ -429,8 +429,8 @@ FigS23	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
 FigS23	7	file-size	PASS	all <= 10 MB
 FigS23	8	names	PASS	ok
 FigS23	9	wording	PASS	842 text lines checked
-FigS23	10	numbers	PASS	1 key(s) current
-FigS23	11	data-table	PASS	6 input(s) recorded
+FigS23	10	numbers	PASS	6 key(s) current
+FigS23	11	data-table	PASS	7 input(s) recorded
 FigS23	12	min-font	PASS	minimum 8 pt
 FigS23	13	collisions	PASS	raster test clean
 FigS24	0	lint	PASS	2 finding(s), none an error

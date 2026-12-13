@@ -7,7 +7,7 @@ resolve_mmseqs() {
     command -v "${MMSEQS_BIN}"; return 0
   fi
   if command -v mmseqs >/dev/null 2>&1; then command -v mmseqs; return 0; fi
-  if [[ -x /home/berg/bin/mmseqs ]]; then echo /home/berg/bin/mmseqs; return 0; fi
+  if [[ -x ${ADHESOME_TOOL_MMSEQS:-mmseqs} ]]; then echo ${ADHESOME_TOOL_MMSEQS:-mmseqs}; return 0; fi
   echo "ERROR: mmseqs not found (set MMSEQS_BIN)" >&2; return 1
 }
 

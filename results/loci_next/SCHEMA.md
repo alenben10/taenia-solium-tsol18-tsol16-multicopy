@@ -82,158 +82,159 @@ Role codes: key = key/coordinates; **rule** = fixed-rule output; evid = evidence
 
 ### 3.1 `<ds>/<ds>.loci_final.tsv` -- THE per-locus table
 
-One row = one locus of one assembly under the fixed rule. Key: `locus_id` (unique within the file; join across files/rules by `contig,start,end,strand`). 129 columns, profiled from `results/loci_next/tsol_wbps/tsol_wbps.loci_final.tsv`, `results/loci_next/tsol_mex/tsol_mex.loci_final.tsv` (identical headers).
+One row = one locus of one assembly under the fixed rule. Key: `locus_id` (unique within the file; join across files/rules by `contig,start,end,strand`). 130 columns, profiled from `results/loci_next/tsol_wbps/tsol_wbps.loci_final.tsv`, `results/loci_next/tsol_mex/tsol_mex.loci_final.tsv`, `results/loci_next/tsol_hua/tsol_hua.loci_final.tsv`, `results/loci_next/tsol_pun/tsol_pun.loci_final.tsv` (identical headers).
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
 | `locus_id` | str | text (6253 distinct) | key | locus id `L######`, numbered by position within this assembly and THIS rule (not stable across rules/assemblies: join by coordinates) |
-| `contig` | str | text (3486 distinct) | key | contig/scaffold of the assembly |
+| `contig` | str | text (8551 distinct) | key | contig/scaffold of the assembly |
 | `start` | int | 1 .. 1785847 | key | 1-based start of the locus footprint (incl. introns) |
 | `end` | int | 105 .. 1786457 | key | 1-based inclusive end of the footprint |
 | `strand` | str | `+` \| `-` | key | strand |
 | `length_nt` | int | 105 .. 65510 | evid | end - start + 1 |
-| `contig_len` | int | 207 .. 1802680 | evid | contig length (nt) |
+| `contig_len` | int | 203 .. 1802680 | evid | contig length (nt) |
 | `n_segments` | int | 1 .. 111 | evid | number of merged exon segments |
 | `n_exons_best_chain` | int | 1 .. 111 | evid | HSPs (exons) in the best chain |
 | `n_chains` | int | 1 .. 55888 | evid | chains (one per target x copy) in the locus |
 | `n_supporting_targets` | int | 1 .. 13363 | evid | distinct library targets with a chain in the locus |
 | `n_nonself_targets` | int | 0 .. 13353 | evid | of these, not T. solium (self set excluded) |
 | `n_bridging_chains` | int | 0 .. 984 | evid | chains overlapping >= 2 tiles (over-merge guard; never define boundaries) |
-| `best_target` | str | text (2656 distinct) | evid | best target by chained bits (accession) |
+| `best_target` | str | text (2783 distinct) | evid | best target by chained bits (accession) |
 | `best_target_source` | str | `main` \| `self` | evid | database of the best target: main (c50 library) or self (T. solium set) |
-| `best_target_description` | str | text (1617 distinct) | evid | description of the best target |
-| `best_target_organism` | str | text (700 distinct) | evid | organism of the best target |
+| `best_target_description` | str | text (1665 distinct) | evid | description of the best target |
+| `best_target_organism` | str | text (715 distinct) | evid | organism of the best target |
 | `best_chain_bits` | int | 63 .. 14648 | evid | summed bit score of the best chain (used to pick the best locus per row in module 11) |
 | `best_chain_evalue` | float | 0 .. 2.745e-08 | evid | best per-ORF MMseqs2 E-value of the best chain in its OWN database (not comparable across main/self) |
 | `best_chain_tcov` | float | 0.0039 .. 1 | evid | chained target coverage of the best chain (union of target intervals / target length) |
 | `best_chain_pident` | float | 23.99 .. 100 | evid | length-weighted identity of the best chain (%) |
 | `best_pident` | float | 30 .. 100 | evid | best HSP identity over all chains (%) |
 | `best_tcov` | float | 0.0039 .. 1 | evid | best chained target coverage over ALL chains/targets; the hc coverage criterion (>= 0.30) |
-| `best_nonself_target` | str | text (2616 distinct); 3289 empty | evid | best non-self target (empty: self-only locus) |
-| `best_nonself_bits` | int | 63 .. 14648; 3289 empty | evid | its chained bits |
+| `best_nonself_target` | str | text (2721 distinct); 5695 empty | evid | best non-self target (empty: self-only locus) |
+| `best_nonself_bits` | int | 63 .. 14648; 5695 empty | evid | its chained bits |
 | `library_vote_family` | str | text (30 distinct) | **LEGACY** | OLD score-vote label over the top-10 non-self targets (6.3 % precision): never a family |
 | `library_vote_frac` | float | 0.1466 .. 1 | **LEGACY** | vote fraction of that label |
 | `library_vote_basis` | str | `nonself` \| `self_only` | **LEGACY** | nonself / self_only vote |
-| `library_best_target_family` | str | text (30 distinct); 3289 empty | **LEGACY** | config family of the best non-self target |
-| `taxon_group_best` | str | text (11 distinct); 3289 empty | evid | taxon group of the best non-self target |
-| `library_vote_distribution_topk` | str | text (2756 distinct) | **LEGACY** | label:fraction over the top-k targets |
-| `library_vote_distribution_all` | str | text (2970 distinct) | **LEGACY** | label:fraction over all non-self targets |
+| `library_best_target_family` | str | text (30 distinct); 5695 empty | **LEGACY** | config family of the best non-self target |
+| `taxon_group_best` | str | text (11 distinct); 5695 empty | evid | taxon group of the best non-self target |
+| `library_vote_distribution_topk` | str | text (3462 distinct) | **LEGACY** | label:fraction over the top-k targets |
+| `library_vote_distribution_all` | str | text (3752 distinct) | **LEGACY** | label:fraction over all non-self targets |
 | `lc_fraction` | float | 0 .. 1 | evid | fraction of the best chain's aligned residues in low-complexity windows |
 | `low_complexity` | bool | True/False | evid | flag: lc_fraction >= 0.4 |
 | `mito_contig` | bool | True/False | evid | flag: locus on a mitochondrial contig |
 | `self_only` | bool | True/False | evid | flag: supported only by the T. solium self set |
 | `frame_shift_or_stop` | bool | True/False | evid | flag: frameshift / in-frame stop evidence in a chain |
 | `partial_at_contig_edge` | bool | True/False | evid | flag: within 2 kb of a contig end and the best target misses > 10 % on that side |
-| `segments` | str | text (11241 distinct) | key | exon segments `s-e,s-e` (union of the HSP segments of the defining chains) |
-| `best_chain_segments` | str | text (11233 distinct) | evid | exon segments of the best chain only |
-| `dist_prev_same_strand` | int | -35781 .. 409799; 4828 empty | evid | distance to the previous same-strand locus (nt; negative = overlap; empty = none) |
-| `dist_next_same_strand` | int | -35781 .. 409799; 4828 empty | evid | distance to the next same-strand locus |
+| `segments` | str | text (20725 distinct) | key | exon segments `s-e,s-e` (union of the HSP segments of the defining chains) |
+| `best_chain_segments` | str | text (20708 distinct) | evid | exon segments of the best chain only |
+| `dist_prev_same_strand` | int | -35781 .. 409799; 11479 empty | evid | distance to the previous same-strand locus (nt; negative = overlap; empty = none) |
+| `dist_next_same_strand` | int | -35781 .. 409799; 11479 empty | evid | distance to the next same-strand locus |
 | `n_loci_same_best_target` | int | 1 .. 1551 | evid | loci genome-wide sharing this best target (repeat_like input) |
 | `repeat_like` | bool | True/False | evid | flag: best target is best target of >= 10 loci and covered < 20 % |
 | `best_chain_best_hsp_bits` | int | 63 .. 2863 | evid | best single-HSP bit score in the best chain (>= 63 = anchor) |
 | `best_chain_evalue_db` | str | `main` \| `self` | evid | database the best chain's E-value refers to (main/self) |
 | `best_chain_evalue_std` | float | 0 .. 2.745e-08 | evid | same, standardised to the c50 search space (268,904,741 residues); the hc E criterion (<= 1e-20) |
-| `best_nonself_best_hsp_bits` | int | 63 .. 2756; 3289 empty | evid | its best HSP bits |
-| `best_nonself_evalue` | float | 0 .. 2.745e-08; 3289 empty | evid | its best E-value |
-| `best_nonself_tcov` | float | 0.0039 .. 1; 3289 empty | evid | its chained target coverage |
+| `best_nonself_best_hsp_bits` | int | 63 .. 2756; 5695 empty | evid | its best HSP bits |
+| `best_nonself_evalue` | float | 0 .. 2.745e-08; 5695 empty | evid | its best E-value |
+| `best_nonself_tcov` | float | 0.0039 .. 1; 5695 empty | evid | its chained target coverage |
 | `n_nonself_clusters` | int | 0 .. 12999 | evid | distinct support clusters (50 % id / 0.8 cov) among non-self targets; support rule v1 needs >= 3 for novel loci |
 | `n_nonself_taxon_groups` | int | 0 .. 13 | evid | distinct taxon groups among non-self targets (Cestoda and other Platyhelminthes separate) |
 | `n_nonself_taxon_groups_platy_merged` | int | 0 .. 12 | evid | same with all Platyhelminthes as one group (support rule v2) |
 | `n_nonself_platy_targets` | int | 0 .. 1025 | evid | non-self Platyhelminthes targets |
 | `n_nonself_nonplaty_targets` | int | 0 .. 12742 | evid | non-self targets outside Platyhelminthes |
-| `best_nonplaty_target` | str | text (2319 distinct); 4383 empty | evid | best target outside Platyhelminthes |
-| `best_nonplaty_bits` | int | 63 .. 4232; 4383 empty | evid | its chained bits |
-| `best_nonplaty_taxon_group` | str | text (9 distinct); 4383 empty | evid | its taxon group |
+| `best_nonplaty_target` | str | text (2423 distinct); 7842 empty | evid | best target outside Platyhelminthes |
+| `best_nonplaty_bits` | int | 63 .. 4232; 7842 empty | evid | its chained bits |
+| `best_nonplaty_taxon_group` | str | text (9 distinct); 7842 empty | evid | its taxon group |
 | `library_vote_family_cluster` | str | text (30 distinct) | **LEGACY** | same vote with one vote per support cluster |
 | `library_vote_frac_cluster` | float | 0.1466 .. 1 | **LEGACY** | its fraction |
-| `library_vote_distribution_topk_cluster` | str | text (2791 distinct) | **LEGACY** | its distribution |
+| `library_vote_distribution_topk_cluster` | str | text (3507 distinct) | **LEGACY** | its distribution |
 | `region` | str | `all` \| `pilot` \| `rest` | evid | pilot (15 WBPS tuning contigs) / rest; `rest` for every locus of the other assemblies |
-| `annotation_status` | str | `annotated` \| `novel` \| `partially_annotated` | evid | vs the assembly's own gene models (annotate_loci): annotated (>= 50 % of aligned bases in same-strand CDS) / partially_annotated / novel; `not_applicable_no_annotation` for assemblies without gene models (tsol_hua, tsol_pun): there `novel` must not be inferred |
+| `annotation_status` | str | `annotated` \| `not_applicable_no_annotation` \| `novel` \| `partially_annotated` | evid | vs the assembly's own gene models (annotate_loci): annotated (>= 50 % of aligned bases in same-strand CDS) / partially_annotated / novel; `not_applicable_no_annotation` for assemblies without gene models (tsol_hua, tsol_pun): there `novel` must not be inferred |
 | `cds_overlap_frac` | float | 0 .. 1 | evid | fraction of aligned bases in same-strand CDS |
-| `gene_ids` | str | text (6947 distinct); 4833 empty | evid | overlapping same-strand gene ids (`gene:<id>`, comma-separated) |
+| `gene_ids` | str | text (6947 distinct); 15405 empty | evid | overlapping same-strand gene ids (`gene:<id>`, comma-separated) |
 | `gene_cds_overlap_bp` | str | text (1921 distinct); 4833 empty | evid | CDS overlap (bp) per gene, same order |
 | `n_genes_cds_overlap` | int | 0 .. 8 | evid | genes with CDS overlap |
 | `genes_span_only` | str | text (183 distinct); 11783 empty | evid | genes overlapped only in intron/UTR |
-| `antisense_genes` | str | text (356 distinct); 11555 empty | evid | opposite-strand genes with CDS overlap (novel antisense loci fail hc) |
+| `antisense_genes` | str | text (356 distinct); 22127 empty | evid | opposite-strand genes with CDS overlap (novel antisense loci fail hc) |
 | `clean` | bool | True/False | evid | not low_complexity / mito_contig / self_only / repeat_like |
-| `pfam_architecture` | str | text (1845 distinct); 5006 empty | evid | GA-passing clan-resolved Pfam-A 39.0 domains on the locus protein (names, `;`) |
-| `pfam_accessions` | str | text (1845 distinct); 5006 empty | evid | their accessions |
+| `pfam_architecture` | str | text (1982 distinct); 8771 empty | evid | GA-passing clan-resolved Pfam-A 39.0 domains on the locus protein (names, `;`) |
+| `pfam_accessions` | str | text (1982 distinct); 8771 empty | evid | their accessions |
 | `library_vote_family_domain_status` | str | `confirmed` \| `no_pfam_signature` \| `not_confirmed` | **LEGACY** | was the OLD label Pfam-confirmed on the locus: confirmed / not_confirmed / no_pfam_signature |
 | `library_vote_family_domain_confirmed` | bool | True/False | **LEGACY** | old label confirmed (used ONLY by hc's low-complexity excuse, unchanged rule v1) |
 | `library_vote_tier` | str | `core_adhesion` \| `ecm` \| `junction_cytoplasmic` \| `legacy_not_adhesion` \| `unassigned` | **LEGACY** | config tier of the old label |
 | `te_domain` | bool | True/False | evid | a transposon Pfam domain on the locus protein (novel loci with it fail hc) |
 | `novel_support_v0` | bool | True/False | *sens* | support rule v0 met (>= 3 non-self targets) |
-| `hc_fail_reasons_v0` | str | text (83 distinct); 2942 empty | *sens* | hc failure reasons under support rule v0 (`;`) |
+| `hc_fail_reasons_v0` | str | text (86 distinct); 5143 empty | *sens* | hc failure reasons under support rule v0 (`;`) |
 | `high_confidence_v0` | bool | True/False | *sens* | hc with support rule v0 (sensitivity) |
 | `novel_support_v1` | bool | True/False | evid | support rule v1 met (>= 3 non-self support clusters) -- the fixed rule's support criterion |
-| `hc_fail_reasons_v1` | str | text (83 distinct); 2935 empty | evid | hc failure reasons under v1 (= hc_fail_reasons) |
+| `hc_fail_reasons_v1` | str | text (86 distinct); 5102 empty | evid | hc failure reasons under v1 (= hc_fail_reasons) |
 | `high_confidence_v1` | bool | True/False | evid | hc with support rule v1 (= high_confidence) |
 | `novel_support_v2` | bool | True/False | *sens* | support rule v2 met (>= 2 taxon groups platy-merged and >= 1 non-platy target) |
-| `hc_fail_reasons_v2` | str | text (71 distinct); 2883 empty | *sens* | hc failure reasons under v2 |
+| `hc_fail_reasons_v2` | str | text (75 distinct); 5215 empty | *sens* | hc failure reasons under v2 |
 | `high_confidence_v2` | bool | True/False | *sens* | hc with support rule v2 (sensitivity) |
-| `hc_fail_reasons` | str | text (83 distinct); 2935 empty | **rule** | reasons a locus is not high_confidence (empty = hc) |
+| `hc_fail_reasons` | str | text (86 distinct); 5102 empty | **rule** | reasons a locus is not high_confidence (empty = hc) |
 | `high_confidence` | bool | True/False | **rule** | validate_loci hc_versions() rule v1: not mito_contig/self_only/repeat_like; not low_complexity unless the OLD label is Pfam-confirmed (library_vote_family_domain_confirmed); best_chain_evalue_std <= 1e-20; best_tcov >= 0.30; novel loci also >= 3 support clusters, no te_domain, not antisense (FIXED_RULE.md section 2) |
 | `hc_rule` | str | text (1 distinct) | prov | text of the hc rule applied (starts with `v1;`) |
 | `family_locus` | str | text (19 distinct) | **rule** | THE family of the locus: confirmed family of highest config precedence (config family id, or `oncA_like_fn3`), else `family_unconfirmed` |
 | `family_locus_basis` | str | `none` \| `oaf_unit_rule` \| `oncA_like_unit_rule` \| `pfam_domain` | **rule** | route that confirmed family_locus: pfam_domain / oaf_unit_rule / oncA_like_unit_rule / none |
-| `families_on_locus` | str | text (26 distinct); 11374 empty | **rule** | all families confirmed on the locus (`;`, precedence order; empty = none) |
+| `families_on_locus` | str | text (26 distinct); 21386 empty | **rule** | all families confirmed on the locus (`;`, precedence order; empty = none) |
 | `domain_confirmed` | bool | True/False | **rule** | family_locus != family_unconfirmed |
-| `family_locus_tier` | str | `core_adhesion` \| `ecm` \| `junction_cytoplasmic`; 11374 empty | evid | config tier of family_locus (empty if unconfirmed) |
+| `family_locus_tier` | str | `core_adhesion` \| `ecm` \| `junction_cytoplasmic`; 21386 empty | evid | config tier of family_locus (empty if unconfirmed) |
 | `fn3_unit_class` | str | `FnIII_ambiguous` \| `OAF_member` \| `OAF_oncA_mixed` \| `family_associated_noFnIII` \| `generic_FnIII` \| `none` \| `oncA_like` | evid | module-10 protein class of the locus protein (same-species reference units excluded): OAF_member / oncA_like / OAF_oncA_mixed / FnIII_ambiguous / generic_FnIII / family_associated_noFnIII / none |
 | `fn3_unit_class_incl_same_species` | str | `FnIII_ambiguous` \| `OAF_member` \| `OAF_oncA_mixed` \| `family_associated_noFnIII` \| `generic_FnIII` \| `none` \| `oncA_like` | evid | same class with T. solium reference units included (diagnostic only) |
 | `n_fn3_units` | int | 0 .. 26 | evid | FnIII-like units detected on the locus protein |
 | `n_oaf_units` | int | 0, 1, 2 | evid | units assigned OAF (>= 1 -> taeniid_onco_antigen) |
 | `n_oncA_like_units` | int | 0 .. 4 | evid | units assigned oncA-like |
-| `best_oaf_unit_bits` | float | 42.2 .. 198; 11820 empty | evid | best OAF unit bits (floor 32) |
-| `best_oaf_unit_margin` | float | 23.6 .. 182.3; 11820 empty | evid | its margin over the next class (>= 10) |
-| `best_oncA_like_unit_bits` | float | 56.7 .. 191.3; 11885 empty | evid | best oncA-like unit bits |
-| `best_oncA_like_unit_margin` | float | 30.1 .. 159.4; 11885 empty | evid | its margin |
-| `best_family_unit_top_class` | str | `OAF` \| `oncA_like`; 11741 empty | evid | top class (OAF / oncA_like) of the best family-class unit, assigned or not (diagnostic) |
-| `best_family_unit_bits` | float | 42.2 .. 198; 11741 empty | evid | its bits |
-| `best_family_unit_margin` | float | 23.6 .. 182.3; 11741 empty | evid | its margin |
-| `non_adhesion_config_families_on_locus` | str | `dystrophin` \| `ph_domain` \| `vimentin`; 11915 empty | evid | legacy_not_adhesion config rows with a Pfam on the locus (dystrophin, vimentin, ph_domain); informational, never confirm |
-| `library_vote_agrees` | bool | True/False; 11374 empty | **LEGACY** | domain-confirmed loci: old label == family_locus (empty if unconfirmed) |
+| `best_oaf_unit_bits` | float | 42.2 .. 198; 22277 empty | evid | best OAF unit bits (floor 32) |
+| `best_oaf_unit_margin` | float | 23.6 .. 182.3; 22277 empty | evid | its margin over the next class (>= 10) |
+| `best_oncA_like_unit_bits` | float | 56.7 .. 191.3; 22397 empty | evid | best oncA-like unit bits |
+| `best_oncA_like_unit_margin` | float | 30.1 .. 159.4; 22397 empty | evid | its margin |
+| `best_family_unit_top_class` | str | `OAF` \| `oncA_like`; 22141 empty | evid | top class (OAF / oncA_like) of the best family-class unit, assigned or not (diagnostic) |
+| `best_family_unit_bits` | float | 42.2 .. 198; 22141 empty | evid | its bits |
+| `best_family_unit_margin` | float | 23.6 .. 182.3; 22141 empty | evid | its margin |
+| `non_adhesion_config_families_on_locus` | str | `dystrophin` \| `ph_domain` \| `vimentin`; 22432 empty | evid | legacy_not_adhesion config rows with a Pfam on the locus (dystrophin, vimentin, ph_domain); informational, never confirm |
+| `library_vote_agrees` | bool | True/False; 21386 empty | **LEGACY** | domain-confirmed loci: old label == family_locus (empty if unconfirmed) |
 | `library_vote_family_confirmable_on_locus` | bool | True/False | **LEGACY** | old label is a family that CAN be confirmed on a locus (Pfam or unit route) |
 | `domain_confirmed_set` | bool | True/False | **rule** | high_confidence AND domain_confirmed: THE adhesion-domain locus set (replaces adhesome_set) |
 | `domain_confirmed_set_v0` | bool | True/False | *sens* | high_confidence_v0 AND domain_confirmed |
 | `domain_confirmed_set_v1` | bool | True/False | evid | high_confidence_v1 AND domain_confirmed (= domain_confirmed_set) |
 | `domain_confirmed_set_v2` | bool | True/False | *sens* | high_confidence_v2 AND domain_confirmed |
 | `locus_rule_id` | str | `bits63_43_supportv1_domainfamily_r2` | prov | constant `bits63_43_supportv1_domainfamily_r2` (= fixed_rule.json `locus_rule_id`) |
-| `te_strong_locus` | str | text (28 distinct); 11695 empty | TE | strong TE Pfam domains on the locus protein |
-| `te_weak_locus` | str | `Asp_protease_2` \| `Chromo` \| `Exo_endo_phos` \| `HTH_psq` \| `RNase_H` \| `zf-CCHC`; 11945 empty | TE | weak (host-shared) TE Pfams on the locus; never fail alone |
-| `te_strong_flank` | str | text (24 distinct); 11789 empty | TE | strong TE Pfams in the +-2 kb flanks (six frames, --cut_ga) |
-| `te_weak_flank` | str | `Asp_protease_2` \| `Chromo` \| `Exo_endo_phos` \| `RNase_H` \| `zf-CCHC`; 11954 empty | TE | weak TE Pfams in the flanks |
+| `te_strong_locus` | str | text (29 distinct); 22029 empty | TE | strong TE Pfam domains on the locus protein |
+| `te_weak_locus` | str | `Asp_protease_2` \| `Chromo` \| `Exo_endo_phos` \| `HTH_psq` \| `RNase_H` \| `zf-CCHC`; 22498 empty | TE | weak (host-shared) TE Pfams on the locus; never fail alone |
+| `te_strong_flank` | str | text (25 distinct); 22228 empty | TE | strong TE Pfams in the +-2 kb flanks (six frames, --cut_ga) |
+| `te_weak_flank` | str | `Asp_protease_2` \| `Chromo` \| `Exo_endo_phos` \| `RNase_H` \| `zf-CCHC`; 22518 empty | TE | weak TE Pfams in the flanks |
 | `te_target_frac` | float | 0 .. 1 | TE | fraction of the top-k targets with a strong TE Pfam or TE keyword |
 | `te_targets_n` | int | 0 .. 10 | TE | number of such targets |
 | `te_topk_n` | int | 1 .. 10 | TE | k (targets examined, <= 10) |
-| `copy_number_50` | int | 0 .. 2365 | TE | genomic copies (blastn >= 80 % id over >= 50 % of the exonic query, own site excluded); filter: <= 3 |
+| `copy_number_50` | int | 0 .. 2428 | TE | genomic copies (blastn >= 80 % id over >= 50 % of the exonic query, own site excluded); filter: <= 3 |
 | `copy_number_80` | int | 0 .. 2146 | TE | same over >= 80 % of the query |
 | `te_filter_domain_present` | bool | True/False | TE | a non-TE Pfam domain exists on the locus for the intact-ORF check |
-| `te_filter_domain_checked` | str | text (1200 distinct); 5243 empty | TE | that domain (family_locus domain preferred) |
+| `te_filter_domain_checked` | str | text (1231 distinct); 9224 empty | TE | that domain (family_locus domain preferred) |
 | `orf_intact_over_domain` | bool | True/False | TE | no frameshift/stop over that domain |
-| `rnaseq_support` | str (empty) | (empty); 11968 empty | TE | reserved for the expression team; empty |
+| `rnaseq_support` | str (empty) | (empty); 22540 empty | TE | reserved for the expression team; empty |
 | `te_class` | str | text (16 distinct) | TE | none or `+`-joined te_domain_locus / te_domain_flank / te_domain_targets / multicopy |
 | `novel_locus_filter` | str | `fail` \| `pass` | TE | R1-30 TE/repeat filter verdict (pass/fail), computed for every locus, meaningful for loci without gene model |
-| `te_filter_reasons` | str | text (31 distinct); 6145 empty | TE | failed criteria (`;`), e.g. no_pfam_domain (unit-route loci without a non-TE Pfam always fail it) |
+| `te_filter_reasons` | str | text (32 distinct); 12324 empty | TE | failed criteria (`;`), e.g. no_pfam_domain (unit-route loci without a non-TE Pfam always fail it) |
+| `annotation_status_validate` | str | `novel` | evid | ONLY in unannotated assemblies: validate_loci's internal value (`novel` for every locus, so the novel-locus hc criteria were applied to all loci); not an annotation statement |
 | `annotation_status_validate` | str | `novel` | evid | NOT in the current files: added only for assemblies without gene models (tsol_hua, tsol_pun; locus_family.build_final(annotated=False)) -- ONLY in unannotated assemblies: validate_loci's internal value (`novel` for every locus, so the novel-locus hc criteria were applied to all loci); not an annotation statement |
 
 ### 3.2 `<ds>/<ds>.domain_confirmed_loci.tsv`
 
-Rows of loci_final with `domain_confirmed` True (all of them, hc or not); a column subset of loci_final, same meanings. Key `locus_id`. Files: `results/loci_next/tsol_wbps/tsol_wbps.domain_confirmed_loci.tsv`, `results/loci_next/tsol_mex/tsol_mex.domain_confirmed_loci.tsv`.
+Rows of loci_final with `domain_confirmed` True (all of them, hc or not); a column subset of loci_final, same meanings. Key `locus_id`. Files: `results/loci_next/tsol_wbps/tsol_wbps.domain_confirmed_loci.tsv`, `results/loci_next/tsol_mex/tsol_mex.domain_confirmed_loci.tsv`, `results/loci_next/tsol_hua/tsol_hua.domain_confirmed_loci.tsv`, `results/loci_next/tsol_pun/tsol_pun.domain_confirmed_loci.tsv`.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `locus_id` | str | text (577 distinct) | key | locus id `L######`, numbered by position within this assembly and THIS rule (not stable across rules/assemblies: join by coordinates) |
-| `contig` | str | text (471 distinct) | key | contig/scaffold of the assembly |
+| `locus_id` | str | text (1074 distinct) | key | locus id `L######`, numbered by position within this assembly and THIS rule (not stable across rules/assemblies: join by coordinates) |
+| `contig` | str | text (982 distinct) | key | contig/scaffold of the assembly |
 | `start` | int | 1 .. 1697574 | key | 1-based start of the locus footprint (incl. introns) |
 | `end` | int | 194 .. 1706130 | key | 1-based inclusive end of the footprint |
 | `strand` | str | `+` \| `-` | key | strand |
 | `length_nt` | int | 165 .. 62688 | evid | end - start + 1 |
-| `segments` | str | text (553 distinct) | key | exon segments `s-e,s-e` (union of the HSP segments of the defining chains) |
+| `segments` | str | text (1056 distinct) | key | exon segments `s-e,s-e` (union of the HSP segments of the defining chains) |
 | `region` | str | `all` \| `pilot` \| `rest` | evid | pilot (15 WBPS tuning contigs) / rest; `rest` for every locus of the other assemblies |
-| `annotation_status` | str | `annotated` \| `novel` \| `partially_annotated` | evid | vs the assembly's own gene models (annotate_loci): annotated (>= 50 % of aligned bases in same-strand CDS) / partially_annotated / novel; `not_applicable_no_annotation` for assemblies without gene models (tsol_hua, tsol_pun): there `novel` must not be inferred |
-| `gene_ids` | str | text (441 distinct); 147 empty | evid | overlapping same-strand gene ids (`gene:<id>`, comma-separated) |
-| `antisense_genes` | str | text (18 distinct); 576 empty | evid | opposite-strand genes with CDS overlap (novel antisense loci fail hc) |
+| `annotation_status` | str | `annotated` \| `not_applicable_no_annotation` \| `novel` \| `partially_annotated` | evid | vs the assembly's own gene models (annotate_loci): annotated (>= 50 % of aligned bases in same-strand CDS) / partially_annotated / novel; `not_applicable_no_annotation` for assemblies without gene models (tsol_hua, tsol_pun): there `novel` must not be inferred |
+| `gene_ids` | str | text (441 distinct); 707 empty | evid | overlapping same-strand gene ids (`gene:<id>`, comma-separated) |
+| `antisense_genes` | str | text (18 distinct); 1136 empty | evid | opposite-strand genes with CDS overlap (novel antisense loci fail hc) |
 | `family_locus` | str | text (18 distinct) | **rule** | THE family of the locus: confirmed family of highest config precedence (config family id, or `oncA_like_fn3`), else `family_unconfirmed` |
 | `family_locus_basis` | str | `oaf_unit_rule` \| `oncA_like_unit_rule` \| `pfam_domain` | **rule** | route that confirmed family_locus: pfam_domain / oaf_unit_rule / oncA_like_unit_rule / none |
 | `families_on_locus` | str | text (26 distinct) | **rule** | all families confirmed on the locus (`;`, precedence order; empty = none) |
@@ -241,12 +242,12 @@ Rows of loci_final with `domain_confirmed` True (all of them, hc or not); a colu
 | `fn3_unit_class` | str | `OAF_member` \| `OAF_oncA_mixed` \| `generic_FnIII` \| `none` \| `oncA_like` | evid | module-10 protein class of the locus protein (same-species reference units excluded): OAF_member / oncA_like / OAF_oncA_mixed / FnIII_ambiguous / generic_FnIII / family_associated_noFnIII / none |
 | `n_oaf_units` | int | 0, 1, 2 | evid | units assigned OAF (>= 1 -> taeniid_onco_antigen) |
 | `n_oncA_like_units` | int | 0 .. 4 | evid | units assigned oncA-like |
-| `best_oaf_unit_bits` | float | 42.2 .. 198; 446 empty | evid | best OAF unit bits (floor 32) |
-| `best_oaf_unit_margin` | float | 23.6 .. 182.3; 446 empty | evid | its margin over the next class (>= 10) |
-| `best_oncA_like_unit_bits` | float | 56.7 .. 191.3; 511 empty | evid | best oncA-like unit bits |
-| `best_oncA_like_unit_margin` | float | 30.1 .. 159.4; 511 empty | evid | its margin |
-| `non_adhesion_config_families_on_locus` | str (empty) | (empty); 594 empty | evid | legacy_not_adhesion config rows with a Pfam on the locus (dystrophin, vimentin, ph_domain); informational, never confirm |
-| `pfam_architecture` | str | text (135 distinct); 142 empty | evid | GA-passing clan-resolved Pfam-A 39.0 domains on the locus protein (names, `;`) |
+| `best_oaf_unit_bits` | float | 42.2 .. 198; 891 empty | evid | best OAF unit bits (floor 32) |
+| `best_oaf_unit_margin` | float | 23.6 .. 182.3; 891 empty | evid | its margin over the next class (>= 10) |
+| `best_oncA_like_unit_bits` | float | 56.7 .. 191.3; 1011 empty | evid | best oncA-like unit bits |
+| `best_oncA_like_unit_margin` | float | 30.1 .. 159.4; 1011 empty | evid | its margin |
+| `non_adhesion_config_families_on_locus` | str (empty) | (empty); 1154 empty | evid | legacy_not_adhesion config rows with a Pfam on the locus (dystrophin, vimentin, ph_domain); informational, never confirm |
+| `pfam_architecture` | str | text (160 distinct); 247 empty | evid | GA-passing clan-resolved Pfam-A 39.0 domains on the locus protein (names, `;`) |
 | `clean` | bool | True/False | evid | not low_complexity / mito_contig / self_only / repeat_like |
 | `low_complexity` | bool | True/False | evid | flag: lc_fraction >= 0.4 |
 | `mito_contig` | bool | True/False | evid | flag: locus on a mitochondrial contig |
@@ -255,15 +256,15 @@ Rows of loci_final with `domain_confirmed` True (all of them, hc or not); a colu
 | `frame_shift_or_stop` | bool | True/False | evid | flag: frameshift / in-frame stop evidence in a chain |
 | `partial_at_contig_edge` | bool | True/False | evid | flag: within 2 kb of a contig end and the best target misses > 10 % on that side |
 | `high_confidence` | bool | True/False | **rule** | validate_loci hc_versions() rule v1: not mito_contig/self_only/repeat_like; not low_complexity unless the OLD label is Pfam-confirmed (library_vote_family_domain_confirmed); best_chain_evalue_std <= 1e-20; best_tcov >= 0.30; novel loci also >= 3 support clusters, no te_domain, not antisense (FIXED_RULE.md section 2) |
-| `hc_fail_reasons` | str | text (11 distinct); 485 empty | **rule** | reasons a locus is not high_confidence (empty = hc) |
+| `hc_fail_reasons` | str | text (12 distinct); 947 empty | **rule** | reasons a locus is not high_confidence (empty = hc) |
 | `domain_confirmed_set` | bool | True/False | **rule** | high_confidence AND domain_confirmed: THE adhesion-domain locus set (replaces adhesome_set) |
 | `best_chain_bits` | int | 63 .. 14648 | evid | summed bit score of the best chain (used to pick the best locus per row in module 11) |
-| `best_chain_evalue_std` | float | 0 .. 7.93e-11 | evid | same, standardised to the c50 search space (268,904,741 residues); the hc E criterion (<= 1e-20) |
+| `best_chain_evalue_std` | float | 0 .. 1.742e-10 | evid | same, standardised to the c50 search space (268,904,741 residues); the hc E criterion (<= 1e-20) |
 | `best_tcov` | float | 0.1787 .. 1 | evid | best chained target coverage over ALL chains/targets; the hc coverage criterion (>= 0.30) |
 | `n_nonself_targets` | int | 0 .. 13353 | evid | of these, not T. solium (self set excluded) |
 | `n_nonself_clusters` | int | 0 .. 12999 | evid | distinct support clusters (50 % id / 0.8 cov) among non-self targets; support rule v1 needs >= 3 for novel loci |
-| `best_target` | str | text (257 distinct) | evid | best target by chained bits (accession) |
-| `best_target_description` | str | text (121 distinct) | evid | description of the best target |
+| `best_target` | str | text (290 distinct) | evid | best target by chained bits (accession) |
+| `best_target_description` | str | text (132 distinct) | evid | description of the best target |
 | `library_vote_family` | str | text (18 distinct) | **LEGACY** | OLD score-vote label over the top-10 non-self targets (6.3 % precision): never a family |
 | `library_vote_frac` | float | 0.5022 .. 1 | **LEGACY** | vote fraction of that label |
 | `library_vote_agrees` | bool | True/False | **LEGACY** | domain-confirmed loci: old label == family_locus (empty if unconfirmed) |
@@ -272,12 +273,12 @@ Rows of loci_final with `domain_confirmed` True (all of them, hc or not); a colu
 | `copy_number_50` | int | 0 .. 7 | TE | genomic copies (blastn >= 80 % id over >= 50 % of the exonic query, own site excluded); filter: <= 3 |
 | `orf_intact_over_domain` | bool | True/False | TE | no frameshift/stop over that domain |
 | `novel_locus_filter` | str | `fail` \| `pass` | TE | R1-30 TE/repeat filter verdict (pass/fail), computed for every locus, meaningful for loci without gene model |
-| `te_filter_reasons` | str | `multicopy` \| `multicopy;no_pfam_domain` \| `no_pfam_domain` \| `orf_not_intact_over_domain` \| `te_domain_locus`; 382 empty | TE | failed criteria (`;`), e.g. no_pfam_domain (unit-route loci without a non-TE Pfam always fail it) |
+| `te_filter_reasons` | str | `multicopy` \| `multicopy;no_pfam_domain` \| `no_pfam_domain` \| `orf_not_intact_over_domain` \| `te_domain_locus`; 766 empty | TE | failed criteria (`;`), e.g. no_pfam_domain (unit-route loci without a non-TE Pfam always fail it) |
 | `locus_rule_id` | str | `bits63_43_supportv1_domainfamily_r2` | prov | constant `bits63_43_supportv1_domainfamily_r2` (= fixed_rule.json `locus_rule_id`) |
 
 ### 3.3 `<ds>/<ds>.novel_loci.tsv`
 
-Domain-confirmed loci with `annotation_status == novel` (annotated assemblies only; header-only/empty for unannotated ones), sorted domain_confirmed_set first, then bits; column subset of loci_final. Key `locus_id`. Files: `results/loci_next/tsol_wbps/tsol_wbps.novel_loci.tsv`, `results/loci_next/tsol_mex/tsol_mex.novel_loci.tsv`.
+Domain-confirmed loci with `annotation_status == novel` (annotated assemblies only; header-only/empty for unannotated ones), sorted domain_confirmed_set first, then bits; column subset of loci_final. Key `locus_id`. Files: `results/loci_next/tsol_wbps/tsol_wbps.novel_loci.tsv`, `results/loci_next/tsol_mex/tsol_mex.novel_loci.tsv`, `results/loci_next/tsol_hua/tsol_hua.novel_loci.tsv`, `results/loci_next/tsol_pun/tsol_pun.novel_loci.tsv`.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
@@ -346,88 +347,88 @@ Domain-confirmed loci with `annotation_status == novel` (annotated assemblies on
 
 ### 3.4 `<ds>/<ds>.class_counts.tsv`
 
-One row = one metric (`metric` unique): locus classes of the assembly (loci, clean, flags, annotation classes, hc v0/v1/v2, domain_confirmed, domain_confirmed_set, basis and unit-class counts, TE filter, old-vote agreement, hc-excuse sensitivity). `loci_basis_*`/`loci_fn3_unit_class_*` rows appear only for values present (WBPS 38 rows, Mexico 39). Files: `results/loci_next/tsol_wbps/tsol_wbps.class_counts.tsv`, `results/loci_next/tsol_mex/tsol_mex.class_counts.tsv`.
+One row = one metric (`metric` unique): locus classes of the assembly (loci, clean, flags, annotation classes, hc v0/v1/v2, domain_confirmed, domain_confirmed_set, basis and unit-class counts, TE filter, old-vote agreement, hc-excuse sensitivity). `loci_basis_*`/`loci_fn3_unit_class_*` rows appear only for values present (WBPS 38 rows, Mexico 39). Files: `results/loci_next/tsol_wbps/tsol_wbps.class_counts.tsv`, `results/loci_next/tsol_mex/tsol_mex.class_counts.tsv`, `results/loci_next/tsol_hua/tsol_hua.class_counts.tsv`, `results/loci_next/tsol_pun/tsol_pun.class_counts.tsv`.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `metric` | str | text (39 distinct) | key | metric name (one row each) |
-| `value` | int | 0 .. 6253 | evid | value |
-| `definition` | str | text (39 distinct) | evid | definition of the metric |
+| `metric` | str | text (40 distinct) | key | metric name (one row each) |
+| `value` | str | text (112 distinct) | evid | value |
+| `definition` | str | text (40 distinct) | evid | definition of the metric |
 
 ### 3.5 `<ds>/<ds>.family_counts.tsv`
 
-One row = one `family_locus` value (+ `family_unconfirmed`). Key `dataset,family_locus`. INTERNAL QC: per-family locus counts are not reported in the paper and must not be copied into any summary. Files: `results/loci_next/tsol_wbps/tsol_wbps.family_counts.tsv`, `results/loci_next/tsol_mex/tsol_mex.family_counts.tsv`.
+One row = one `family_locus` value (+ `family_unconfirmed`). Key `dataset,family_locus`. INTERNAL QC: per-family locus counts are not reported in the paper and must not be copied into any summary. Files: `results/loci_next/tsol_wbps/tsol_wbps.family_counts.tsv`, `results/loci_next/tsol_mex/tsol_mex.family_counts.tsv`, `results/loci_next/tsol_hua/tsol_hua.family_counts.tsv`, `results/loci_next/tsol_pun/tsol_pun.family_counts.tsv`.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `dataset` | str | `tsol_mex` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
+| `dataset` | str | `tsol_hua` \| `tsol_mex` \| `tsol_pun` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
 | `family_locus` | str | text (19 distinct) | evid | family_locus of those loci (comma list, same order) |
-| `precedence` | float | 1 .. 26; 2 empty | evid | config precedence (oncA_like_fn3 = fn3 - 0.5; empty for family_unconfirmed) |
+| `precedence` | float | 1 .. 26; 4 empty | evid | config precedence (oncA_like_fn3 = fn3 - 0.5; empty for family_unconfirmed) |
 | `basis` | str | `none` \| `oaf_unit_rule` \| `oncA_like_unit_rule` \| `pfam_domain` | evid | family_locus_basis values of these loci |
 | `n_loci` | int | 1 .. 5952 | evid | loci with this family_locus |
 | `n_clean` | int | 1 .. 3540 | evid | of which clean |
 | `n_hc` | int | 1 .. 1244 | evid | of which high_confidence |
 | `n_domain_confirmed_set` | int | 0 .. 53 | evid | of which domain_confirmed_set |
-| `n_novel` | int | 0 .. 2643 | evid | of which novel (`not_applicable_no_annotation` for unannotated assemblies) |
-| `n_domain_confirmed_set_novel` | int | 0 .. 14 | evid | domain_confirmed_set and novel |
-| `n_domain_confirmed_set_novel_te_pass` | int | 0 .. 8 | evid | ... and passing the TE filter |
-| `n_loci_with_family_on_locus` | int | 1 .. 80; 2 empty | evid | loci with this family anywhere in families_on_locus |
-| `n_hc_with_family_on_locus` | int | 1 .. 67; 2 empty | evid | of which high_confidence |
+| `n_novel` | str | text (13 distinct) | evid | of which novel (`not_applicable_no_annotation` for unannotated assemblies) |
+| `n_domain_confirmed_set_novel` | str | text (8 distinct) | evid | domain_confirmed_set and novel |
+| `n_domain_confirmed_set_novel_te_pass` | str | `0` \| `1` \| `2` \| `3` \| `8` \| `not_applicable_no_annotation` | evid | ... and passing the TE filter |
+| `n_loci_with_family_on_locus` | int | 1 .. 80; 4 empty | evid | loci with this family anywhere in families_on_locus |
+| `n_hc_with_family_on_locus` | int | 1 .. 67; 4 empty | evid | of which high_confidence |
 
 ### 3.6 `<ds>/<ds>.sensitivity_rules.tsv`
 
-One row = one rule (key `dataset,rule`); the row with `is_fixed_rule` True is the fixed rule, all others are SENSITIVITY rows (production E-value anchors + v0 is the round-1 production rule). No `E-value + v1` row (E-value loci have no support clusters). Files: `results/loci_next/tsol_wbps/tsol_wbps.sensitivity_rules.tsv`, `results/loci_next/tsol_mex/tsol_mex.sensitivity_rules.tsv`.
+One row = one rule (key `dataset,rule`); the row with `is_fixed_rule` True is the fixed rule, all others are SENSITIVITY rows (production E-value anchors + v0 is the round-1 production rule). No `E-value + v1` row (E-value loci have no support clusters). Files: `results/loci_next/tsol_wbps/tsol_wbps.sensitivity_rules.tsv`, `results/loci_next/tsol_mex/tsol_mex.sensitivity_rules.tsv`, `results/loci_next/tsol_hua/tsol_hua.sensitivity_rules.tsv`, `results/loci_next/tsol_pun/tsol_pun.sensitivity_rules.tsv`.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `dataset` | str | `tsol_mex` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
+| `dataset` | str | `tsol_hua` \| `tsol_mex` \| `tsol_pun` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
 | `rule` | str | text (5 distinct) | key | rule label (`fixed: bits63/43 + v1` is the fixed rule) |
 | `anchor_mode` | str | `bits` \| `evalue` | evid | bits (fixed) / evalue (production per-ORF E <= 1e-10) |
 | `support_rule` | str | `v0` \| `v1` \| `v2` | evid | v0 / v1 / v2 |
 | `hc_evalue_column` | str | `best_chain_evalue` \| `best_chain_evalue_std` | evid | E-value column of the hc criterion |
 | `is_fixed_rule` | bool | True/False | evid | True only for the fixed rule |
-| `loci` | int | 5715, 5912, 6253, 6486 | evid | loci under that rule |
-| `clean` | int | 3771, 3779, 3817, 3818 | evid | clean loci |
-| `high_confidence` | int | 1427 .. 1500 | evid | high-confidence loci under that rule |
-| `domain_confirmed` | int | 293, 296, 301, 306 | evid | domain-confirmed loci |
-| `domain_confirmed_set` | int | 211 .. 247 | evid | high-confidence AND domain-confirmed loci under that rule |
-| `novel` | int | 1957, 2148, 2731, 2956 | evid | novel loci (not_applicable_no_annotation if unannotated) |
-| `novel_hc` | int | 24 .. 138 | evid | novel high-confidence |
-| `novel_domain_confirmed_set` | int | 5 .. 43 | evid | novel domain_confirmed_set |
+| `loci` | int | 5232 .. 6486 | evid | loci under that rule |
+| `clean` | int | 3742 .. 3818 | evid | clean loci |
+| `high_confidence` | int | 1069 .. 1500 | evid | high-confidence loci under that rule |
+| `domain_confirmed` | int | 273 .. 306 | evid | domain-confirmed loci |
+| `domain_confirmed_set` | int | 136 .. 247 | evid | high-confidence AND domain-confirmed loci under that rule |
+| `novel` | str | `1957` \| `2148` \| `2731` \| `2956` \| `not_applicable_no_annotation` | evid | novel loci (not_applicable_no_annotation if unannotated) |
+| `novel_hc` | str | text (9 distinct) | evid | novel high-confidence |
+| `novel_domain_confirmed_set` | str | `22` \| `23` \| `39` \| `43` \| `5` \| `9` \| `not_applicable_no_annotation` | evid | novel domain_confirmed_set |
 
 ### 3.7 `<ds>/<ds>.saturation.tsv`
 
-Long format, one row = one metric of one search run (key `search,metric`), copied from `data/search/<ds>_{c50,self}/*.saturation.tsv`; `value` is text (numbers and rule strings). Files: `results/loci_next/tsol_wbps/tsol_wbps.saturation.tsv`, `results/loci_next/tsol_mex/tsol_mex.saturation.tsv`.
+Long format, one row = one metric of one search run (key `search,metric`), copied from `data/search/<ds>_{c50,self}/*.saturation.tsv`; `value` is text (numbers and rule strings). Files: `results/loci_next/tsol_wbps/tsol_wbps.saturation.tsv`, `results/loci_next/tsol_mex/tsol_mex.saturation.tsv`, `results/loci_next/tsol_hua/tsol_hua.saturation.tsv`, `results/loci_next/tsol_pun/tsol_pun.saturation.tsv`.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `dataset` | str | `tsol_mex` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
-| `search` | str | `tsol_mex_c50` \| `tsol_mex_self` \| `tsol_wbps_c50` \| `tsol_wbps_self` | key | search run `<ds>_c50` / `<ds>_self` |
+| `dataset` | str | `tsol_hua` \| `tsol_mex` \| `tsol_pun` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
+| `search` | str | text (8 distinct) | key | search run `<ds>_c50` / `<ds>_self` |
 | `metric` | str | text (18 distinct) | key | metric name (one row each) |
-| `value` | str | text (32 distinct) | evid | value |
-| `source_file` | str | text (4 distinct) | prov | file the value was read from |
+| `value` | str | text (54 distinct) | evid | value |
+| `source_file` | str | text (8 distinct) | prov | file the value was read from |
 
 ### 3.8 `<ds>/<ds>.positive_controls.tsv`
 
-One row = one control x method x reference (key `control,method,reference`). Multi-locus cells are comma lists in the order of `loci`. Files: `results/loci_next/tsol_wbps/tsol_wbps.positive_controls.tsv`, `results/loci_next/tsol_mex/tsol_mex.positive_controls.tsv`.
+One row = one control x method x reference (key `control,method,reference`). Multi-locus cells are comma lists in the order of `loci`. Files: `results/loci_next/tsol_wbps/tsol_wbps.positive_controls.tsv`, `results/loci_next/tsol_mex/tsol_mex.positive_controls.tsv`, `results/loci_next/tsol_hua/tsol_hua.positive_controls.tsv`, `results/loci_next/tsol_pun/tsol_pun.positive_controls.tsv`.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `dataset` | str | `tsol_mex` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
+| `dataset` | str | `tsol_hua` \| `tsol_mex` \| `tsol_pun` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
 | `control` | str | `TSOL16` \| `TSOL18` \| `TSOL45 family` \| `Tso31` | key | TSOL18 / TSOL16 / TSOL45 family / Tso31 |
 | `method` | str | `best_self_target` \| `gene_model` \| `module10_locus` | key | gene_model (WBPS gene, validate_loci controls) / module10_locus (curated module-10 locus of this assembly) / best_self_target (best-scoring chain to the control's UniProt entries) |
-| `reference` | str | text (27 distinct) | evid | gene id, module-10 locus (type;completeness) or accession |
-| `reference_coords` | str | text (28 distinct) | evid | coordinates of the reference / chain summary |
+| `reference` | str | text (41 distinct) | evid | gene id, module-10 locus (type;completeness) or accession |
+| `reference_coords` | str | text (49 distinct) | evid | coordinates of the reference / chain summary |
 | `found` | bool | True/False | evid | >= 1 overlapping locus |
-| `loci` | str | text (17 distinct); 1 empty | evid | overlapping loci (comma list) |
+| `loci` | str | text (33 distinct); 1 empty | evid | overlapping loci (comma list) |
 | `family_locus` | str | text (2 distinct); 1 empty | evid | family_locus of those loci (comma list, same order) |
 | `family_locus_basis` | str | `oaf_unit_rule` \| `oaf_unit_rule,oaf_unit_rule`; 1 empty | evid | their basis |
 | `fn3_unit_class` | str | `OAF_member` \| `OAF_member,OAF_member`; 1 empty | evid | their unit class |
-| `high_confidence` | str | `False` \| `True` \| `True,False` \| `True,True`; 1 empty | evid | high_confidence of those loci (comma list) |
+| `high_confidence` | str | `False` \| `False,True` \| `True` \| `True,False` \| `True,True`; 1 empty | evid | high_confidence of those loci (comma list) |
 | `clean` | str | `True` \| `True,True`; 1 empty | evid | clean flag of those loci (comma list) |
-| `annotation_status` | str | `annotated` \| `annotated,annotated` \| `novel` \| `partially_annotated` \| `partially_annotated,annotated`; 1 empty | evid | their annotation_status |
+| `annotation_status` | str | text (7 distinct); 1 empty | evid | their annotation_status |
 | `library_vote_family` | str | text (3 distinct); 1 empty | **LEGACY** | their old vote label (legacy information only) |
-| `n_loci_with_chain` | int | 1, 3, 8, 10; 22 empty | evid | best_self_target rows: loci with any chain to the control |
+| `n_loci_with_chain` | int | 1 .. 10; 35 empty | evid | best_self_target rows: loci with any chain to the control |
 
 ### 3.9 `assembly_summary.tsv`
 
@@ -435,40 +436,40 @@ One row per assembly (key `dataset`; a re-run replaces its row). Not-applicable 
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `dataset` | str | `tsol_mex` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
-| `accession` | str | `GCA_001870725.1` \| `WBPS19 BioProject PRJNA170813` | evid | assembly accession |
-| `assembly` | str | text (2 distinct) | evid | assembly label |
-| `genome_size_bp` | int | 122393951, 129649264 | evid | size of the searched (FCS-cleaned) FASTA |
-| `n_contigs` | int | 11237, 12834 | evid | contigs searched |
-| `orfs_searched` | int | 2488792, 2643628 | evid | ORFs searched (c50) |
-| `orfs_with_hit` | int | 24126, 25701 | evid | ORFs with >= 1 hit (c50) |
-| `hsps_main` | int | 4487312, 4554641 | evid | HSPs vs c50 |
-| `hsps_self` | int | 27461, 28936 | evid | HSPs vs self set |
-| `anchor_hsps` | int | 868081, 890473 | evid | HSPs passing the anchor rule (main+self) |
-| `member_hsps` | int | 4046253, 4109510 | evid | HSPs passing the member rule |
-| `chains` | int | 778527, 797783 | evid | chains |
-| `loci` | int | 5715, 6253 | **rule** | loci under the fixed rule |
-| `loci_clean` | int | 3771, 3818 | **rule** | clean loci |
-| `loci_hc_v1` | int | 1450, 1485 | **rule** | high_confidence loci |
-| `domain_confirmed_loci` | int | 293, 301 | **rule** | domain_confirmed loci |
-| `domain_confirmed_set` | int | 241, 244 | **rule** | domain_confirmed_set loci |
-| `domain_confirmed_set_by_family` | str | text (2 distinct) | evid | `family:n;...` -- per-family counts: internal QC only, NOT for the paper (policy: no per-family locus counts) |
-| `novel_loci` | int | 1957, 2731 | **rule** | loci without gene model (not_applicable_no_annotation if unannotated) |
-| `novel_loci_hc` | int | 47, 128 | **rule** | of which hc |
-| `novel_loci_domain_confirmed_set` | int | 22, 39 | **rule** | of which domain_confirmed_set |
-| `novel_loci_te_pass` | int | 74, 237 | TE | novel loci passing the TE filter |
-| `novel_loci_hc_te_pass` | int | 22, 63 | TE | novel hc loci passing |
-| `novel_loci_domain_confirmed_set_te_pass` | int | 11, 22 | TE | novel domain_confirmed_set loci passing |
-| `orfs_saturated` | int | 1516, 1657 | evid | pass-1 ORFs at the hit cap |
-| `orfs_researched` | int | 1516, 1657 | evid | pass-2 ORFs re-searched uncapped |
+| `dataset` | str | `tsol_hua` \| `tsol_mex` \| `tsol_pun` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
+| `accession` | str | `GCA_001870725.1` \| `GCA_002082475.1` \| `GCA_002221735.1` \| `WBPS19 BioProject PRJNA170813` | evid | assembly accession |
+| `assembly` | str | text (4 distinct) | evid | assembly label |
+| `genome_size_bp` | int | 114435280, 116377769, 122393951, 129649264 | evid | size of the searched (FCS-cleaned) FASTA |
+| `n_contigs` | int | 11237, 12834, 17126, 17275 | evid | contigs searched |
+| `orfs_searched` | int | 2320762, 2362006, 2488792, 2643628 | evid | ORFs searched (c50) |
+| `orfs_with_hit` | int | 22849, 23223, 24126, 25701 | evid | ORFs with >= 1 hit (c50) |
+| `hsps_main` | int | 4423733, 4440344, 4487312, 4554641 | evid | HSPs vs c50 |
+| `hsps_self` | int | 26303, 26811, 27461, 28936 | evid | HSPs vs self set |
+| `anchor_hsps` | int | 850448, 857957, 868081, 890473 | evid | HSPs passing the anchor rule (main+self) |
+| `member_hsps` | int | 3981036, 3997645, 4046253, 4109510 | evid | HSPs passing the member rule |
+| `chains` | int | 763261, 771177, 778527, 797783 | evid | chains |
+| `loci` | int | 5232, 5340, 5715, 6253 | **rule** | loci under the fixed rule |
+| `loci_clean` | int | 3742, 3751, 3771, 3818 | **rule** | clean loci |
+| `loci_hc_v1` | int | 1069, 1098, 1450, 1485 | **rule** | high_confidence loci |
+| `domain_confirmed_loci` | int | 273, 287, 293, 301 | **rule** | domain_confirmed loci |
+| `domain_confirmed_set` | int | 227, 235, 241, 244 | **rule** | domain_confirmed_set loci |
+| `domain_confirmed_set_by_family` | str | text (4 distinct) | evid | `family:n;...` -- per-family counts: internal QC only, NOT for the paper (policy: no per-family locus counts) |
+| `novel_loci` | str | `1957` \| `2731` \| `not_applicable_no_annotation` | **rule** | loci without gene model (not_applicable_no_annotation if unannotated) |
+| `novel_loci_hc` | str | `128` \| `47` \| `not_applicable_no_annotation` | **rule** | of which hc |
+| `novel_loci_domain_confirmed_set` | str | `22` \| `39` \| `not_applicable_no_annotation` | **rule** | of which domain_confirmed_set |
+| `novel_loci_te_pass` | str | `237` \| `74` \| `not_applicable_no_annotation` | TE | novel loci passing the TE filter |
+| `novel_loci_hc_te_pass` | str | `22` \| `63` \| `not_applicable_no_annotation` | TE | novel hc loci passing |
+| `novel_loci_domain_confirmed_set_te_pass` | str | `11` \| `22` \| `not_applicable_no_annotation` | TE | novel domain_confirmed_set loci passing |
+| `orfs_saturated` | int | 1464, 1489, 1516, 1657 | evid | pass-1 ORFs at the hit cap |
+| `orfs_researched` | int | 1464, 1489, 1516, 1657 | evid | pass-2 ORFs re-searched uncapped |
 | `max_hits_among_not_researched` | int | 1492 | evid | max hits of an ORF not re-searched |
 | `deepest_accepted_rank_among_not_researched` | int | 1999 | evid | deepest accepted rank among those |
 | `positive_controls_found` | str | text (1 distinct) | evid | `control:yes|no;...` (any method) |
-| `wall_time_s` | int | 1445, 1664 | prov | re-derivation wall time (s, sum of steps) |
-| `peak_rss_kb` | int | 3787544, 4602448 | prov | peak RSS (kB) |
+| `wall_time_s` | int | 1298, 1355, 1445, 1664 | prov | re-derivation wall time (s, sum of steps) |
+| `peak_rss_kb` | int | 2988636, 3175360, 3787544, 4602448 | prov | peak RSS (kB) |
 | `locus_rule_id` | str | `bits63_43_supportv1_domainfamily_r2` | prov | rule id |
-| `rule_json` | str | `data/loci_next/tsol_mex/RULE.json` \| `data/loci_next/tsol_wbps/RULE.json` | prov | path of RULE.json |
-| `date` | str | `2026-12-12T14:43:12` \| `2026-12-12T14:43:46` | prov | export time |
+| `rule_json` | str | `data/loci_next/tsol_hua/RULE.json` \| `data/loci_next/tsol_mex/RULE.json` \| `data/loci_next/tsol_pun/RULE.json` \| `data/loci_next/tsol_wbps/RULE.json` | prov | path of RULE.json |
+| `date` | str | `2026-12-12T14:43:12` \| `2026-12-12T14:43:46` \| `2026-12-13T07:25:21` \| `2026-12-13T07:47:59` | prov | export time |
 
 ### 3.10 `r2_key_numbers.tsv`
 
@@ -476,10 +477,10 @@ One row per key (`name` unique; upserted by `key_numbers.py`; other writers' row
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `name` | str | text (186 distinct) | key | key `<short>_<metric>` (short = wbps/mex/hua/pun; benchmark keys without prefix are WBPS) |
+| `name` | str | text (465 distinct) | key | key `<short>_<metric>` (short = wbps/mex/hua/pun; benchmark keys without prefix are WBPS) |
 | `value` | float | 0 .. 1.29649e+08 | evid | value |
-| `definition` | str | text (182 distinct) | evid | definition of the metric |
-| `source_file` | str | text (19 distinct) | prov | file the value was read from |
+| `definition` | str | text (461 distinct) | evid | definition of the metric |
+| `source_file` | str | text (40 distinct) | prov | file the value was read from |
 
 ### 3.11 `benchmark/*.tsv` (WBPS only; report tables of `validation/benchmark_*.py`)
 
@@ -655,12 +656,12 @@ Pivot tables: columns named after a group (e.g. `OAF(taeniid_onco_antigen)`) hol
 
 ### 3.12 `crossasm/` and `saturation/` (parallel agent; generated from the files present)
 
-**`crossasm/<A>.locus_presence_matrix.tsv`** -- verified against `results/loci_next/crossasm/tsol_mex.locus_presence_matrix.tsv`, `results/loci_next/crossasm/tsol_wbps.locus_presence_matrix.tsv`. One row per fixed-rule locus of A (key `locus_id`; ids and coordinates = A's loci_final).
+**`crossasm/<A>.locus_presence_matrix.tsv`** -- verified against `results/loci_next/crossasm/tsol_hua.locus_presence_matrix.tsv`, `results/loci_next/crossasm/tsol_mex.locus_presence_matrix.tsv`, `results/loci_next/crossasm/tsol_pun.locus_presence_matrix.tsv`, `results/loci_next/crossasm/tsol_wbps.locus_presence_matrix.tsv`. One row per fixed-rule locus of A (key `locus_id`; ids and coordinates = A's loci_final).
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
 | `locus_id` | str | text (6253 distinct) | key | locus id `L######`, numbered by position within this assembly and THIS rule (not stable across rules/assemblies: join by coordinates) |
-| `contig` | str | text (3486 distinct) | key | contig/scaffold of the assembly |
+| `contig` | str | text (8551 distinct) | key | contig/scaffold of the assembly |
 | `start` | int | 1 .. 1785847 | key | 1-based start of the locus footprint (incl. introns) |
 | `end` | int | 105 .. 1786457 | key | 1-based inclusive end of the footprint |
 | `strand` | str | `+` \| `-` | key | strand |
@@ -670,40 +671,52 @@ Pivot tables: columns named after a group (e.g. `OAF(taeniid_onco_antigen)`) hol
 | `locus_rule_id` | str | `bits63_43_supportv1_domainfamily_r2` | prov | rule id of A's loci (must equal fixed_rule.json) |
 | `crossasm_mode` | str | `reciprocal_wga_r2` | prov | constant `reciprocal_wga_r2` |
 | `state__tsol_wbps` | str | `not_assessable` \| `present` \| `present_degraded` | **rule** | four-state call for assembly `tsol_wbps`: present / present_degraded / absent / not_assessable; only present* and absent are biological statements |
-| `reason__tsol_wbps` | str | text (14 distinct) | evid | reason of the call (CROSS_ASSEMBLY.md decision table; round-2 WGA reasons in cross_assembly.py) |
-| `subtype__tsol_wbps` | str | `locus_in_B_not_reciprocal` \| `multi_copy` \| `reciprocal` \| `sequence_only_no_locus_in_B` \| `sequence_only_no_locus_table`; 604 empty | evid | subtype of present (reciprocal / locus_in_B_not_reciprocal / sequence_only_no_locus_in_B / multi_copy ...) |
+| `reason__tsol_wbps` | str | text (16 distinct) | evid | reason of the call (CROSS_ASSEMBLY.md decision table; round-2 WGA reasons in cross_assembly.py) |
+| `subtype__tsol_wbps` | str | `locus_in_B_not_reciprocal` \| `multi_copy` \| `reciprocal` \| `sequence_only_no_locus_in_B` \| `sequence_only_no_locus_table`; 1170 empty | evid | subtype of present (reciprocal / locus_in_B_not_reciprocal / sequence_only_no_locus_in_B / multi_copy ...) |
 | `reciprocal__tsol_wbps` | bool | True/False | evid | reciprocal best placement with a B locus |
-| `locus_id__tsol_wbps` | str | text (5315 distinct); 344 empty | evid | B's fixed-rule locus id(s) (ids of B's table; empty = none) |
+| `locus_id__tsol_wbps` | str | text (5477 distinct); 648 empty | evid | B's fixed-rule locus id(s) (ids of B's table; empty = none) |
 | `wga__tsol_wbps` | str | text (11 distinct) | evid | whole-assembly-alignment state of the site (wga_spanned_contiguous, wga_spanned_deletion, ..., cross_assembly.WGA_STATES) |
-| `n_present` | int | 0, 1 | evid | assemblies with state present OR present_degraded |
-| `n_present_degraded` | int | 0, 1 | evid | of these, present_degraded |
-| `n_absent` | int | 0 | evid | assemblies with state absent |
-| `n_not_assessable` | int | 0, 1 | evid | assemblies with state not_assessable |
 | `state__tsol_mex` | str | `not_assessable` \| `present` \| `present_degraded` | **rule** | four-state call for assembly `tsol_mex`: present / present_degraded / absent / not_assessable; only present* and absent are biological statements |
 | `reason__tsol_mex` | str | text (11 distinct) | evid | reason of the call (CROSS_ASSEMBLY.md decision table; round-2 WGA reasons in cross_assembly.py) |
-| `subtype__tsol_mex` | str | `locus_in_B_not_reciprocal` \| `multi_copy` \| `reciprocal` \| `sequence_only_no_locus_in_B`; 209 empty | evid | subtype of present (reciprocal / locus_in_B_not_reciprocal / sequence_only_no_locus_in_B / multi_copy ...) |
+| `subtype__tsol_mex` | str | `locus_in_B_not_reciprocal` \| `multi_copy` \| `reciprocal` \| `sequence_only_no_locus_in_B` \| `sequence_only_no_locus_table`; 725 empty | evid | subtype of present (reciprocal / locus_in_B_not_reciprocal / sequence_only_no_locus_in_B / multi_copy ...) |
 | `reciprocal__tsol_mex` | bool | True/False | evid | reciprocal best placement with a B locus |
-| `locus_id__tsol_mex` | str | text (5319 distinct); 52 empty | evid | B's fixed-rule locus id(s) (ids of B's table; empty = none) |
-| `wga__tsol_mex` | str | text (10 distinct) | evid | whole-assembly-alignment state of the site (wga_spanned_contiguous, wga_spanned_deletion, ..., cross_assembly.WGA_STATES) |
+| `locus_id__tsol_mex` | str | text (5548 distinct); 243 empty | evid | B's fixed-rule locus id(s) (ids of B's table; empty = none) |
+| `wga__tsol_mex` | str | text (11 distinct) | evid | whole-assembly-alignment state of the site (wga_spanned_contiguous, wga_spanned_deletion, ..., cross_assembly.WGA_STATES) |
+| `state__tsol_pun` | str | `not_assessable` \| `present` \| `present_degraded` | **rule** | four-state call for assembly `tsol_pun`: present / present_degraded / absent / not_assessable; only present* and absent are biological statements |
+| `reason__tsol_pun` | str | text (15 distinct) | evid | reason of the call (CROSS_ASSEMBLY.md decision table; round-2 WGA reasons in cross_assembly.py) |
+| `subtype__tsol_pun` | str | `locus_in_B_not_reciprocal` \| `multi_copy` \| `reciprocal` \| `sequence_only_no_locus_in_B` \| `sequence_only_no_locus_table`; 1777 empty | evid | subtype of present (reciprocal / locus_in_B_not_reciprocal / sequence_only_no_locus_in_B / multi_copy ...) |
+| `reciprocal__tsol_pun` | bool | True/False | evid | reciprocal best placement with a B locus |
+| `locus_id__tsol_pun` | str | text (5057 distinct); 1396 empty | evid | B's fixed-rule locus id(s) (ids of B's table; empty = none) |
+| `wga__tsol_pun` | str | text (10 distinct) | evid | whole-assembly-alignment state of the site (wga_spanned_contiguous, wga_spanned_deletion, ..., cross_assembly.WGA_STATES) |
+| `n_present` | int | 0, 1, 2, 3 | evid | assemblies with state present OR present_degraded |
+| `n_present_degraded` | int | 0, 1, 2, 3 | evid | of these, present_degraded |
+| `n_absent` | int | 0 | evid | assemblies with state absent |
+| `n_not_assessable` | int | 0, 1, 2, 3 | evid | assemblies with state not_assessable |
+| `state__tsol_hua` | str | `not_assessable` \| `present` \| `present_degraded` | **rule** | four-state call for assembly `tsol_hua`: present / present_degraded / absent / not_assessable; only present* and absent are biological statements |
+| `reason__tsol_hua` | str | text (16 distinct) | evid | reason of the call (CROSS_ASSEMBLY.md decision table; round-2 WGA reasons in cross_assembly.py) |
+| `subtype__tsol_hua` | str | `locus_in_B_not_reciprocal` \| `multi_copy` \| `reciprocal` \| `sequence_only_no_locus_in_B` \| `sequence_only_no_locus_table`; 2001 empty | evid | subtype of present (reciprocal / locus_in_B_not_reciprocal / sequence_only_no_locus_in_B / multi_copy ...) |
+| `reciprocal__tsol_hua` | bool | True/False | evid | reciprocal best placement with a B locus |
+| `locus_id__tsol_hua` | str | text (4952 distinct); 1687 empty | evid | B's fixed-rule locus id(s) (ids of B's table; empty = none) |
+| `wga__tsol_hua` | str | text (10 distinct) | evid | whole-assembly-alignment state of the site (wga_spanned_contiguous, wga_spanned_deletion, ..., cross_assembly.WGA_STATES) |
 
-**`crossasm/<A>__vs__<B>.summary.tsv`** -- verified against `results/loci_next/crossasm/tsol_mex__vs__tsol_wbps.summary.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_mex.summary.tsv`. One row = region x subset x state x reason (key `region,subset,state,reason`).
+**`crossasm/<A>__vs__<B>.summary.tsv`** -- verified against `results/loci_next/crossasm/tsol_hua__vs__tsol_mex.summary.tsv`, `results/loci_next/crossasm/tsol_hua__vs__tsol_pun.summary.tsv`, `results/loci_next/crossasm/tsol_hua__vs__tsol_wbps.summary.tsv`, `results/loci_next/crossasm/tsol_mex__vs__tsol_hua.summary.tsv`, `results/loci_next/crossasm/tsol_mex__vs__tsol_pun.summary.tsv`, `results/loci_next/crossasm/tsol_mex__vs__tsol_wbps.summary.tsv`, `results/loci_next/crossasm/tsol_pun__vs__tsol_hua.summary.tsv`, `results/loci_next/crossasm/tsol_pun__vs__tsol_mex.summary.tsv`, `results/loci_next/crossasm/tsol_pun__vs__tsol_wbps.summary.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_hua.summary.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_mex.summary.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_pun.summary.tsv`. One row = region x subset x state x reason (key `region,subset,state,reason`).
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
 | `region` | str | `all` | key | all / pilot / rest |
 | `subset` | str | `all` \| `clean` \| `domain_confirmed_set` \| `high_confidence` | key | all / clean / high_confidence / domain_confirmed_set (calibration) or the summary subsets |
-| `n_loci` | int | 241 .. 6253 | evid | A loci in the subset |
+| `n_loci` | int | 227 .. 6253 | evid | A loci in the subset |
 | `state` | str | `not_assessable` \| `present` \| `present_degraded` | key | four-state call |
-| `reason` | str | text (16 distinct) | key | reason (`ALL` = state total) |
+| `reason` | str | text (17 distinct) | key | reason (`ALL` = state total) |
 | `n` | int | 1 .. 5606 | evid | loci |
-| `frac` | float | 0.0002 .. 0.9931 | evid | n / n_loci |
+| `frac` | float | 0.0002 .. 1 | evid | n / n_loci |
 
-**`crossasm/<A>__vs__<B>.wga_concordance.tsv` (not in the brief)** -- verified against `results/loci_next/crossasm/tsol_mex__vs__tsol_wbps.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_mex.wga_concordance.tsv`. One row = subset x state x WGA state.
+**`crossasm/<A>__vs__<B>.wga_concordance.tsv` (not in the brief)** -- verified against `results/loci_next/crossasm/tsol_hua__vs__tsol_mex.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_hua__vs__tsol_pun.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_hua__vs__tsol_wbps.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_mex__vs__tsol_hua.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_mex__vs__tsol_pun.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_mex__vs__tsol_wbps.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_pun__vs__tsol_hua.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_pun__vs__tsol_mex.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_pun__vs__tsol_wbps.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_hua.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_mex.wga_concordance.tsv`, `results/loci_next/crossasm/tsol_wbps__vs__tsol_pun.wga_concordance.tsv`. One row = subset x state x WGA state.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
 | `subset` | str | `all` \| `clean` \| `domain_confirmed_set` \| `high_confidence` | key | all / clean / high_confidence / domain_confirmed_set (calibration) or the summary subsets |
-| `n_loci` | int | 241 .. 6253 | evid | A loci in the subset |
+| `n_loci` | int | 227 .. 6253 | evid | A loci in the subset |
 | `state` | str | `not_assessable` \| `present` \| `present_degraded` | key | four-state call |
 | `wga_state` | str | text (11 distinct) | key | WGA site state |
 | `n` | int | 1 .. 4465 | evid | loci |
@@ -785,67 +798,182 @@ Pivot tables: columns named after a group (e.g. `OAF(taeniid_onco_antigen)`) hol
 
 ### 3.13 Round-2 phase-B files (`workflow/03_search_next/run_post_driver.sh`)
 
-**`negctrl/negctrl_summary.tsv`** -- NOT PRESENT when this file was generated (written by run_post_driver.sh).
+**`negctrl/negctrl_summary.tsv`** -- verified against `results/loci_next/negctrl/negctrl_summary.tsv`. One row = control x class (key `control,class`); section 7.
 
-**`negctrl/negctrl_loci.tsv`** -- NOT PRESENT when this file was generated (written by run_post_driver.sh).
+| column | type | values in the files | role | meaning |
+|---|---|---|---|---|
+| `control` | str | `combined` \| `dinuc_shuffled` \| `reversed` | key | reversed | dinuc_shuffled | combined (pooled; same 906 contigs, two randomisations) |
+| `controls` | str | `negctrl_dsh` \| `negctrl_rev` \| `negctrl_rev,negctrl_dsh` | prov | control dataset ids pooled in this row |
+| `class` | str | `all` \| `clean` \| `domain_confirmed` \| `domain_confirmed_set` \| `domain_confirmed_set_te_pass` \| `high_confidence` | key | all | clean | high_confidence | domain_confirmed | domain_confirmed_set | domain_confirmed_set_te_pass |
+| `class_definition` | str | text (6 distinct) | evid | definition of the class |
+| `n_false_loci` | int | 0, 3, 10 | **rule** | loci of the class on the control genome (all are false) |
+| `mb_searched` | float | 10.0207, 20.0414 | evid | control genome size searched (Mb) |
+| `rate_per_mb` | float | 0 .. 0.9979 | evid | n / Mb |
+| `rate_per_mb_lo95` | float | 0 .. 0.4785 | evid | exact two-sided 95 % lower limit / Mb |
+| `rate_per_mb_hi95` | float | 0.1841 .. 1.835 | evid | exact two-sided 95 % upper limit / Mb |
+| `rate_per_mb_ub95_one_sided` | float | 0.1495 .. 1.693 | **rule** | exact one-sided 95 % upper bound / Mb |
+| `per_genome_wbps19` | float | 0 .. 122.1 | evid | rate x WBPS19 size |
+| `per_genome_wbps19_lo95` | float | 0 .. 58.57 | evid | two-sided lower limit x WBPS19 |
+| `per_genome_wbps19_hi95` | float | 22.53 .. 224.6 | evid | two-sided upper limit x WBPS19 |
+| `ub95_one_sided_per_genome_wbps19` | float | 18.3 .. 207.2 | **rule** | THE BOUND TO QUOTE: one-sided 95 % upper bound of false loci per WBPS19 genome |
+| `per_genome_tsol_wbps` | float | 0 .. 122.1 | evid | rate x size of assembly `tsol_wbps` (assembly_summary.tsv) |
+| `ub95_one_sided_per_genome_tsol_wbps` | float | 18.3 .. 207.2 | **rule** | one-sided 95 % upper bound per genome of assembly `tsol_wbps` |
+| `per_genome_tsol_mex` | float | 0 .. 129.4 | evid | rate x size of assembly `tsol_mex` (assembly_summary.tsv) |
+| `ub95_one_sided_per_genome_tsol_mex` | float | 19.38 .. 219.5 | **rule** | one-sided 95 % upper bound per genome of assembly `tsol_mex` |
+| `per_genome_tsol_hua` | float | 0 .. 114.2 | evid | rate x size of assembly `tsol_hua` (assembly_summary.tsv) |
+| `ub95_one_sided_per_genome_tsol_hua` | float | 17.11 .. 193.7 | **rule** | one-sided 95 % upper bound per genome of assembly `tsol_hua` |
+| `per_genome_tsol_pun` | float | 0 .. 116.1 | evid | rate x size of assembly `tsol_pun` (assembly_summary.tsv) |
+| `ub95_one_sided_per_genome_tsol_pun` | float | 17.4 .. 197 | **rule** | one-sided 95 % upper bound per genome of assembly `tsol_pun` |
+| `observed_no_gene_model_tsol_wbps` | int | 11 .. 1957 | evid | same class among loci without gene model (annotation_status novel) in assembly `tsol_wbps`, for scale (not_applicable_no_annotation if unannotated) |
+| `observed_no_gene_model_tsol_mex` | int | 22 .. 2731 | evid | same class among loci without gene model (annotation_status novel) in assembly `tsol_mex`, for scale (not_applicable_no_annotation if unannotated) |
+| `bound_used` | str | text (1 distinct) | prov | which bound the columns report |
 
-**`negctrl/negctrl_search_counts.tsv`** -- NOT PRESENT when this file was generated (written by run_post_driver.sh).
+**`negctrl/negctrl_loci.tsv`** -- verified against `results/loci_next/negctrl/negctrl_loci.tsv`. One row = one false locus of a control (key `control,locus_id`); evidence columns as loci_final.
 
-**`negctrl/negctrl_params_identity.tsv`** -- NOT PRESENT when this file was generated (written by run_post_driver.sh).
+| column | type | values in the files | role | meaning |
+|---|---|---|---|---|
+| `control` | str | `reversed` | key | reversed | dinuc_shuffled | combined (pooled; same 906 contigs, two randomisations) |
+| `control_dataset` | str | `negctrl_rev` | key | control dataset id (negctrl_rev / negctrl_dsh) |
+| `locus_id` | str | text (10 distinct) | key | locus id `L######`, numbered by position within this assembly and THIS rule (not stable across rules/assemblies: join by coordinates) |
+| `contig` | str | text (8 distinct) | key | contig/scaffold of the assembly |
+| `start` | int | 2 .. 39749 | key | 1-based start of the locus footprint (incl. introns) |
+| `end` | int | 162 .. 39991 | key | 1-based inclusive end of the footprint |
+| `strand` | str | `+` \| `-` | key | strand |
+| `length_nt` | int | 150 .. 541 | evid | end - start + 1 |
+| `segments` | str | text (10 distinct) | key | exon segments `s-e,s-e` (union of the HSP segments of the defining chains) |
+| `n_supporting_targets` | int | 1 .. 15 | evid | distinct library targets with a chain in the locus |
+| `n_nonself_targets` | int | 1 .. 15 | evid | of these, not T. solium (self set excluded) |
+| `n_nonself_clusters` | int | 1 .. 15 | evid | distinct support clusters (50 % id / 0.8 cov) among non-self targets; support rule v1 needs >= 3 for novel loci |
+| `best_target` | str | text (9 distinct) | evid | best target by chained bits (accession) |
+| `best_target_description` | str | text (8 distinct) | evid | description of the best target |
+| `best_target_organism` | str | text (5 distinct) | evid | organism of the best target |
+| `best_chain_bits` | int | 63 .. 97 | evid | summed bit score of the best chain (used to pick the best locus per row in module 11) |
+| `best_chain_evalue_std` | float | 5.646e-24 .. 8.654e-12 | evid | same, standardised to the c50 search space (268,904,741 residues); the hc E criterion (<= 1e-20) |
+| `best_chain_tcov` | float | 0.0161 .. 0.3055 | evid | chained target coverage of the best chain (union of target intervals / target length) |
+| `best_tcov` | float | 0.0691 .. 0.3445 | evid | best chained target coverage over ALL chains/targets; the hc coverage criterion (>= 0.30) |
+| `best_pident` | float | 50 .. 88 | evid | best HSP identity over all chains (%) |
+| `lc_fraction` | float | 0 .. 1 | evid | fraction of the best chain's aligned residues in low-complexity windows |
+| `low_complexity` | bool | True/False | evid | flag: lc_fraction >= 0.4 |
+| `self_only` | bool | True/False | evid | flag: supported only by the T. solium self set |
+| `repeat_like` | bool | True/False | evid | flag: best target is best target of >= 10 loci and covered < 20 % |
+| `mito_contig` | bool | True/False | evid | flag: locus on a mitochondrial contig |
+| `partial_at_contig_edge` | bool | True/False | evid | flag: within 2 kb of a contig end and the best target misses > 10 % on that side |
+| `clean` | bool | True/False | evid | not low_complexity / mito_contig / self_only / repeat_like |
+| `pfam_architecture` | str (empty) | (empty); 10 empty | evid | GA-passing clan-resolved Pfam-A 39.0 domains on the locus protein (names, `;`) |
+| `te_domain` | bool | True/False | evid | a transposon Pfam domain on the locus protein (novel loci with it fail hc) |
+| `high_confidence` | bool | True/False | **rule** | validate_loci hc_versions() rule v1: not mito_contig/self_only/repeat_like; not low_complexity unless the OLD label is Pfam-confirmed (library_vote_family_domain_confirmed); best_chain_evalue_std <= 1e-20; best_tcov >= 0.30; novel loci also >= 3 support clusters, no te_domain, not antisense (FIXED_RULE.md section 2) |
+| `hc_fail_reasons` | str | text (7 distinct) | **rule** | reasons a locus is not high_confidence (empty = hc) |
+| `family_locus` | str | `family_unconfirmed` | **rule** | THE family of the locus: confirmed family of highest config precedence (config family id, or `oncA_like_fn3`), else `family_unconfirmed` |
+| `family_locus_basis` | str | `none` | **rule** | route that confirmed family_locus: pfam_domain / oaf_unit_rule / oncA_like_unit_rule / none |
+| `fn3_unit_class` | str | `none` | evid | module-10 protein class of the locus protein (same-species reference units excluded): OAF_member / oncA_like / OAF_oncA_mixed / FnIII_ambiguous / generic_FnIII / family_associated_noFnIII / none |
+| `domain_confirmed` | bool | True/False | **rule** | family_locus != family_unconfirmed |
+| `domain_confirmed_set` | bool | True/False | **rule** | high_confidence AND domain_confirmed: THE adhesion-domain locus set (replaces adhesome_set) |
+| `te_class` | str | `multicopy` \| `none` | TE | none or `+`-joined te_domain_locus / te_domain_flank / te_domain_targets / multicopy |
+| `copy_number_80` | int | 0, 1, 5 | TE | same over >= 80 % of the query |
+| `novel_locus_filter` | str | `fail` | TE | R1-30 TE/repeat filter verdict (pass/fail), computed for every locus, meaningful for loci without gene model |
+| `te_filter_reasons` | str | `multicopy;no_pfam_domain` \| `no_pfam_domain` | TE | failed criteria (`;`), e.g. no_pfam_domain (unit-route loci without a non-TE Pfam always fail it) |
+| `locus_rule_id` | str | `bits63_43_supportv1_domainfamily_r2` | prov | constant `bits63_43_supportv1_domainfamily_r2` (= fixed_rule.json `locus_rule_id`) |
+| `in_class_clean` | bool | True/False | evid | locus belongs to class `clean` |
+| `in_class_high_confidence` | bool | True/False | evid | locus belongs to class `high_confidence` |
+| `in_class_domain_confirmed` | bool | True/False | evid | locus belongs to class `domain_confirmed` |
+| `in_class_domain_confirmed_set` | bool | True/False | evid | locus belongs to class `domain_confirmed_set` |
+| `in_class_domain_confirmed_set_te_pass` | bool | True/False | evid | locus belongs to class `domain_confirmed_set_te_pass` |
 
-**`negctrl/negctrl_rule_identity.tsv`** -- NOT PRESENT when this file was generated (written by run_post_driver.sh).
+**`negctrl/negctrl_search_counts.tsv`** -- verified against `results/loci_next/negctrl/negctrl_search_counts.tsv`. One row = sequence x metric (controls and the same contigs forward).
 
-**`search_params_check.tsv`** -- NOT PRESENT when this file was generated (written by run_post_driver.sh).
+| column | type | values in the files | role | meaning |
+|---|---|---|---|---|
+| `sequence` | str | `dinuc_shuffled` \| `forward_same_contigs` \| `reversed` | key | reversed / dinuc_shuffled / forward_same_contigs (production WBPS restricted to the control contigs) |
+| `dataset` | str | `negctrl_dsh` \| `negctrl_rev` \| `tsol_wbps` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
+| `metric` | str | text (25 distinct) | key | metric name (one row each) |
+| `value` | int | 0 .. 10020689 | evid | value |
+| `source` | str | text (3 distinct) | prov | where the count comes from: the control search + fixed-rule loci of the control view, or the production WBPS search restricted to the control contigs |
+
+**`negctrl/negctrl_params_identity.tsv`** -- verified against `results/loci_next/negctrl/negctrl_params_identity.tsv`. One row = compared field (run.params / versions.txt) of a control run vs production.
+
+| column | type | values in the files | role | meaning |
+|---|---|---|---|---|
+| `group` | str | `ALL` \| `c50` \| `self` | key | c50 / self (searches compared within a library) or a control run id; ALL = verdict row |
+| `source` | str | `logs/versions.txt` \| `run.params` \| `verdict` | key | run.params / logs/versions.txt / summary / verdict |
+| `field` | str | text (40 distinct) | key | compared field |
+| `status` | str | `allowed_to_differ` \| `identical` \| `informational_differs` | **rule** | identical / allowed_to_differ (dataset id, genome sha256) / informational_differs / DIFFERS |
+| `reference` | str | `data/search/tsol_wbps_c50` \| `data/search/tsol_wbps_self`; 1 empty | prov | reference search directory |
+| `reference_value` | str | text (36 distinct) | evid | value in the reference |
+| `runs` | str | text (4 distinct); 1 empty | prov | compared search directories |
+| `run_values` | str | text (39 distinct); 1 empty | evid | their values (`;`) |
+
+**`negctrl/negctrl_rule_identity.tsv`** -- verified against `results/loci_next/negctrl/negctrl_rule_identity.tsv`. One row = rule-defining file of the control view vs fixed_rule.json.
+
+| column | type | values in the files | role | meaning |
+|---|---|---|---|---|
+| `dataset` | str | `negctrl_dsh` \| `negctrl_rev` | key | assembly id (tsol_wbps | tsol_mex | tsol_hua | tsol_pun) |
+| `file` | str | text (32 distinct) | key | rule-defining file (or check) compared |
+| `fixed_rule_sha256` | str | text (30 distinct) | evid | sha256 recorded in fixed_rule.json (or of the repository copy) |
+| `view_sha256_as_run` | str | text (31 distinct) | evid | sha256 as run in the control view (RULE.json code_sha256_as_run) |
+| `status` | str | text (2 distinct) | **rule** | identical / allowed (registry + appended control rows) / DIFFERS |
+
+**`search_params_check.tsv`** -- verified against `results/loci_next/search_params_check.tsv`. One row = compared field of the four assemblies' searches (gate of run_post_driver.sh).
+
+| column | type | values in the files | role | meaning |
+|---|---|---|---|---|
+| `group` | str | `ALL` \| `c50` \| `self` | key | c50 / self (searches compared within a library) or a control run id; ALL = verdict row |
+| `source` | str | `logs/versions.txt` \| `run.params` \| `summary` \| `verdict` | key | run.params / logs/versions.txt / summary / verdict |
+| `field` | str | text (40 distinct) | key | compared field |
+| `status` | str | `allowed_to_differ` \| `identical` \| `informational_differs` | **rule** | identical / allowed_to_differ (dataset id, genome sha256) / informational_differs / DIFFERS |
+| `reference` | str | `data/search/tsol_wbps_c50` \| `data/search/tsol_wbps_self`; 1 empty | prov | reference search directory |
+| `reference_value` | str | text (38 distinct) | evid | value in the reference |
+| `runs` | str | text (3 distinct); 1 empty | prov | compared search directories |
+| `run_values` | str | text (36 distinct); 3 empty | evid | their values (`;`) |
 
 **`table_S_locus_layer.tsv` (paper table)** -- verified against `results/loci_next/table_S_locus_layer.tsv`. One row per assembly (key `assembly`); make_table_s_locus_layer.py.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `assembly` | str | `tsol_mex` \| `tsol_wbps` | key | assembly id |
-| `accession` | str | `GCA_001870725.1` \| `WBPS19 BioProject PRJNA170813` | evid | accession |
-| `assembly_label` | str | text (2 distinct) | evid | assembly label |
-| `genome_size_bp` | int | 122393951, 129649264 | evid | size of the searched FASTA |
-| `n_contigs` | int | 11237, 12834 | evid | contigs |
-| `orfs_searched` | int | 2488792, 2643628 | evid | ORFs searched (c50) |
-| `orfs_with_hit` | int | 24126, 25701 | evid | ORFs with >= 1 hit |
-| `hsps_c50` | int | 4487312, 4554641 | evid | HSPs vs c50 |
-| `hsps_self` | int | 27461, 28936 | evid | HSPs vs self set |
-| `anchor_hsps` | int | 868081, 890473 | evid | fixed-rule anchor HSPs |
-| `loci` | int | 5715, 6253 | **rule** | loci (fixed rule) |
-| `loci_clean` | int | 3771, 3818 | **rule** | clean loci |
-| `loci_high_confidence` | int | 1450, 1485 | **rule** | high-confidence loci (v1) |
-| `domain_confirmed_loci` | int | 293, 301 | **rule** | domain-confirmed loci |
-| `domain_confirmed_set` | int | 241, 244 | **rule** | high_confidence AND domain_confirmed |
-| `domain_confirmed_set_by_family` | str | text (2 distinct) | evid | `family:n;...` (requested for the paper table; CHECK against the no-per-family-counts policy of section 3.9 before publishing) |
-| `loci_without_gene_model` | int | 1957, 2731 | **rule** | novel loci (not_applicable_no_annotation if unannotated) |
-| `loci_without_gene_model_hc` | int | 47, 128 | **rule** | of which hc |
-| `domain_confirmed_set_without_gene_model` | int | 22, 39 | **rule** | novel domain_confirmed_set loci BEFORE the TE filter |
-| `domain_confirmed_set_without_gene_model_te_pass` | int | 11, 22 | **rule** | ... AFTER the TE/repeat filter |
-| `loci_without_gene_model_hc_te_pass` | int | 22, 63 | **rule** | novel hc loci passing the TE filter |
-| `orfs_saturated_pass1` | int | 1516, 1657 | evid | ORFs saturating the pass-1 cap |
-| `orfs_researched_pass2` | int | 1516, 1657 | evid | ORFs re-searched uncapped in pass 2 |
+| `assembly` | str | `tsol_hua` \| `tsol_mex` \| `tsol_pun` \| `tsol_wbps` | key | assembly id |
+| `accession` | str | `GCA_001870725.1` \| `GCA_002082475.1` \| `GCA_002221735.1` \| `WBPS19 BioProject PRJNA170813` | evid | accession |
+| `assembly_label` | str | text (4 distinct) | evid | assembly label |
+| `genome_size_bp` | int | 114435280, 116377769, 122393951, 129649264 | evid | size of the searched FASTA |
+| `n_contigs` | int | 11237, 12834, 17126, 17275 | evid | contigs |
+| `orfs_searched` | int | 2320762, 2362006, 2488792, 2643628 | evid | ORFs searched (c50) |
+| `orfs_with_hit` | int | 22849, 23223, 24126, 25701 | evid | ORFs with >= 1 hit |
+| `hsps_c50` | int | 4423733, 4440344, 4487312, 4554641 | evid | HSPs vs c50 |
+| `hsps_self` | int | 26303, 26811, 27461, 28936 | evid | HSPs vs self set |
+| `anchor_hsps` | int | 850448, 857957, 868081, 890473 | evid | fixed-rule anchor HSPs |
+| `loci` | int | 5232, 5340, 5715, 6253 | **rule** | loci (fixed rule) |
+| `loci_clean` | int | 3742, 3751, 3771, 3818 | **rule** | clean loci |
+| `loci_high_confidence` | int | 1069, 1098, 1450, 1485 | **rule** | high-confidence loci (v1) |
+| `domain_confirmed_loci` | int | 273, 287, 293, 301 | **rule** | domain-confirmed loci |
+| `domain_confirmed_set` | int | 227, 235, 241, 244 | **rule** | high_confidence AND domain_confirmed |
+| `domain_confirmed_set_by_family` | str | text (4 distinct) | evid | `family:n;...` (requested for the paper table; CHECK against the no-per-family-counts policy of section 3.9 before publishing) |
+| `loci_without_gene_model` | str | `1957` \| `2731` \| `not_applicable_no_annotation` | **rule** | novel loci (not_applicable_no_annotation if unannotated) |
+| `loci_without_gene_model_hc` | str | `128` \| `47` \| `not_applicable_no_annotation` | **rule** | of which hc |
+| `domain_confirmed_set_without_gene_model` | str | `22` \| `39` \| `not_applicable_no_annotation` | **rule** | novel domain_confirmed_set loci BEFORE the TE filter |
+| `domain_confirmed_set_without_gene_model_te_pass` | str | `11` \| `22` \| `not_applicable_no_annotation` | **rule** | ... AFTER the TE/repeat filter |
+| `loci_without_gene_model_hc_te_pass` | str | `22` \| `63` \| `not_applicable_no_annotation` | **rule** | novel hc loci passing the TE filter |
+| `orfs_saturated_pass1` | int | 1464, 1489, 1516, 1657 | evid | ORFs saturating the pass-1 cap |
+| `orfs_researched_pass2` | int | 1464, 1489, 1516, 1657 | evid | ORFs re-searched uncapped in pass 2 |
 | `max_hits_among_not_researched` | int | 1492 | evid | production statistic |
 | `deepest_accepted_rank_among_not_researched` | int | 1999 | evid | production statistic |
 | `positive_controls_found` | str | text (1 distinct) | evid | TSOL18/TSOL16/TSOL45/Tso31 found (yes/no) |
 | `locus_rule_id` | str | `bits63_43_supportv1_domainfamily_r2` | **rule** | fixed rule id |
-| `saturation_uncapped_orfs_with_hits_sampled` | int | 874, 1099 | evid | ORFs with hits re-searched uncapped (not_run if no check) |
-| `saturation_uncapped_orfs_lost_fixed_anchor` | int | 0, 19 | evid | of which lost a fixed-rule anchor |
-| `saturation_stratified_ub95_frac_orfs_with_hits` | float | 0.024399, 0.069414 | **rule** | stratified one-sided 95 % bound (fraction of ORFs with hits) |
-| `crossasm_not_assessable_frac_by_target` | str | `tsol_mex:0.0366` \| `tsol_wbps:0.0966` | evid | `target:fraction;...` of this assembly's loci not_assessable in each other assembly |
-| `crossasm_not_assessable_frac_max` | float | 0.0366, 0.0966 | evid | maximum of the above |
-| `negctrl_false_hc_loci_ub95_per_genome` | str | `pending` | **rule** | negative control: one-sided 95 % upper bound of false high-confidence loci per genome of this assembly (pending until run) |
-| `negctrl_false_domain_confirmed_set_ub95_per_genome` | str | `pending` | **rule** | same for domain_confirmed_set |
-| `negctrl_control_used` | str | `pending` | prov | control row used (combined if both controls ran) |
+| `saturation_uncapped_orfs_with_hits_sampled` | str | `1099` \| `874` \| `not_run` | evid | ORFs with hits re-searched uncapped (not_run if no check) |
+| `saturation_uncapped_orfs_lost_fixed_anchor` | str | `0` \| `19` \| `not_run` | evid | of which lost a fixed-rule anchor |
+| `saturation_stratified_ub95_frac_orfs_with_hits` | str | `0.024399` \| `0.069414` \| `not_run` | **rule** | stratified one-sided 95 % bound (fraction of ORFs with hits) |
+| `crossasm_not_assessable_frac_by_target` | str | text (4 distinct) | evid | `target:fraction;...` of this assembly's loci not_assessable in each other assembly |
+| `crossasm_not_assessable_frac_max` | float | 0.0497, 0.0715, 0.1045, 0.1634 | evid | maximum of the above |
+| `negctrl_false_hc_loci_ub95_per_genome` | float | 17.11, 17.4, 18.3, 19.38 | **rule** | negative control: one-sided 95 % upper bound of false high-confidence loci per genome of this assembly (pending until run) |
+| `negctrl_false_domain_confirmed_set_ub95_per_genome` | float | 17.11, 17.4, 18.3, 19.38 | **rule** | same for domain_confirmed_set |
+| `negctrl_control_used` | str | `combined (20.041378 Mb)` | prov | control row used (combined if both controls ran) |
 
 **`migration_preflight.tsv`** -- verified against `results/loci_next/migration_preflight.tsv`. One row = a test whose outcome differs between the preflight runs, or a `__summary__:` row.
 
 | column | type | values in the files | role | meaning |
 |---|---|---|---|---|
-| `test` | str | text (85 distinct) | key | pytest node id, or `__summary__:<key>` |
-| `baseline` | str | `failed` \| `failed 10, passed 246, skipped 60` \| `passed` \| `skipped`; 10 empty | evid | outcome on the unmigrated scratch copy |
-| `migrated` | str | `failed` \| `failed 14, passed 242, skipped 60` \| `skipped`; 10 empty | evid | after path rewrite + MIGRATION.md |
-| `migrated_with_legacy_patch` | str | `failed` \| `failed 11, passed 245, skipped 60` \| `passed` \| `skipped`; 10 empty | evid | + three-assert legacy-test patch |
-| `migrated_with_legacy_patch_and_e2e_retarget` | str | `failed` \| `failed 10, passed 246, skipped 60` \| `passed` \| `skipped`; 10 empty | evid | + test_next_e2e retarget patch |
+| `test` | str | text (54 distinct) | key | pytest node id, or `__summary__:<key>` |
+| `baseline` | str | `failed` \| `failed 11, passed 291, skipped 28` \| `passed` \| `skipped`; 10 empty | evid | outcome on the unmigrated scratch copy |
+| `migrated` | str | `failed` \| `failed 15, passed 287, skipped 28` \| `skipped`; 10 empty | evid | after path rewrite + MIGRATION.md |
+| `migrated_with_legacy_patch` | str | `failed` \| `failed 12, passed 290, skipped 28` \| `passed` \| `skipped`; 10 empty | evid | + three-assert legacy-test patch |
+| `migrated_with_legacy_patch_and_e2e_retarget` | str | `failed` \| `failed 11, passed 291, skipped 28` \| `passed` \| `skipped`; 10 empty | evid | + test_next_e2e retarget patch |
 | `classification` | str | text (10 distinct) | **rule** | attribution of the change (or the summary value) |
 
 ## 4. `data/loci_next/<ds>/RULE.json`

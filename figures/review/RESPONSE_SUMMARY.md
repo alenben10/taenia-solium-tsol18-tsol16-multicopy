@@ -63,3 +63,9 @@ marked `# HANDOVER` in its script; the final rebuild needs the canonical key nam
 - S-029 (sentence under the genome track of Fig 1A): placed beside the track (row height of A); same words.
 - S-044 (criterion sentence inside Fig S15): orchestrator decision, no sentence in the figure; the criterion is in the legend.
 - S-052 is a polish item deferred to the handover (see above), drawn and in the legend now.
+
+## Update at the data handover (2026-12-13)
+The five rows that were "deferred to data handover" (S-002, S-005, S-015, S-025, S-052) are closed as fixed: the
+canonical keys of `results/integrated/FIGURE_INPUTS_HANDOVER.md` were compared with the printed values (notes in
+`RESPONSE.tsv`). Counts now: art 97 fixed, 10 fixed differently; science 46 fixed, 7 fixed differently; 0 deferred.
+The counts in the table above are those before the handover.

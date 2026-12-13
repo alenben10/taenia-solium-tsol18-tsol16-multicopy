@@ -7,7 +7,7 @@
 | `locus_domains.py`, `postprocess_domains.sh` | Pfam-A scan of the translated loci → `data/loci/<ds>/<ds>.locus_domains.tsv` (family_domain_status) |
 | `validate_loci.py` | critical validation of a finished dataset (WBPS): counts per filter, families/tiers, flags, positive controls, Pfam concordance, novel loci, bacterial best hits, `high_confidence` flag → `results/loci/` |
 
-No extra conda environment was needed (everything runs in `adhesome`; mmseqs = `/home/berg/bin/mmseqs`,
+No extra conda environment was needed (everything runs in `adhesome`; mmseqs = `$ADHESOME_TOOL_MMSEQS`,
 commit `ae60ef6964f3de689139bcfe290d9fad18f70b06`).
 
 ## Production library: c50 (decision from the pilot)
@@ -39,7 +39,7 @@ reached at most 548 hits and prefilter rank 1,898 < 0.5·K.
 ## Start / check / stop / resume
 
 ```bash
-cd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2
+cd <REPO>
 # start (or resume) — detached, survives logout
 nohup setsid nice -n 10 bash workflow/07_run/run_all_genomes.sh > data/search/driver.nohup.out 2>&1 < /dev/null &
 

@@ -582,8 +582,28 @@ def main():
             r = t_.iloc[0]
             K(f"locval_saturation__{ds}", f"{int(r.n_orfs_lost_anchor)} of {int(r.n_sampled)} sampled ORFs with hits lost a fixed-rule anchor; stratified one-sided 95 % bound {int(round(r.ub95_orfs)):,} ORFs ({100 * r.ub95_frac:.1f} % of {int(r.N_population):,})",
               f"uncapped re-search of a stratified sample of ORFs not re-searched by the two-pass procedure ({ds})", "results/loci_next/saturation/saturation_stratified_bound.tsv")
-    for k_ in ("locval_negative_control", "locval_negative_control_per_genome"):
-        K(k_, PENDING_B, "production-equivalent negative control of the fixed rule (10.02 Mb reversed + dinucleotide-shuffled, GPU; S3-08): phase B, results/loci_next/negctrl/negctrl_summary.tsv; the round-1 CPU lower bound (E-value rule) is not reported", "results/loci_next/negctrl/negctrl_summary.tsv", PENDING_B)
+    _ncp = LOCN / "negctrl" / "negctrl_summary.tsv"
+    _ncd = ("production-equivalent negative control of the fixed rule (10.02 Mb reversed + the same contigs dinucleotide-shuffled, "
+            "GPU, production search script; S3-08): results/loci_next/negctrl/negctrl_summary.tsv")
+    if _ncp.exists():
+        _nc = pd.read_csv(_ncp, sep="\t").set_index(["control", "class"])
+        def _n(c_, k__):
+            return int(_nc.loc[(c_, k__), "n_false_loci"])
+        _mb1 = float(_nc.loc[("reversed", "all"), "mb_searched"]); _mb2 = float(_nc.loc[("combined", "all"), "mb_searched"])
+        K("locval_negative_control",
+          "false loci (all / clean / high-confidence / domain-confirmed set): reversed "
+          + " / ".join(str(_n("reversed", c_)) for c_ in ("all", "clean", "high_confidence", "domain_confirmed_set"))
+          + "; dinucleotide-shuffled "
+          + " / ".join(str(_n("dinuc_shuffled", c_)) for c_ in ("all", "clean", "high_confidence", "domain_confirmed_set"))
+          + f" ({_mb1:.2f} Mb each)", _ncd + "; counts per control and class", "results/loci_next/negctrl/negctrl_summary.tsv")
+        K("locval_negative_control_per_genome",
+          f"{_n('combined', 'domain_confirmed_set')} false high-confidence domain-confirmed loci in {_mb2:.1f} Mb of control sequence; "
+          f"one-sided 95 % upper bound {float(_nc.loc[('combined', 'domain_confirmed_set'), 'ub95_one_sided_per_genome_wbps19']):.1f} per genome",
+          _ncd + "; exact one-sided 95 % Poisson upper bound for the domain-confirmed set, both controls pooled, scaled to the WBPS19 assembly "
+          "(the bound is set by the size of the control, not by an observed false locus)", "results/loci_next/negctrl/negctrl_summary.tsv")
+    else:
+        for k_ in ("locval_negative_control", "locval_negative_control_per_genome"):
+            K(k_, PENDING_B, _ncd + " (phase B: not yet run)", "results/loci_next/negctrl/negctrl_summary.tsv", PENDING_B)
     be = read_input("loci_bit_effect_summary")
     be = be[be.region == "all"].set_index("metric")
     for m_ in ("loci_total", "loci_clean", "loci_self_only", "loci_novel"):

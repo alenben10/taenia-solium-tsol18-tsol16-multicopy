@@ -250,7 +250,8 @@ def test_real_response_validator_catches_violations():
     j = next(n for n, r in enumerate(bad) if r["final_decision"] == "superseded")
     bad[j]["status"] = "done"                                            # status not allowed for the decision
     bad[0]["evidence"] = "results/does/not/exist.tsv"
-    k = next(n for n, r in enumerate(bad) if r["status"] == "pending_phase_B")
+    k = next(n for n, r in enumerate(bad) if r["id"] == "S3-07")       # a locus-layer row (final status after phase B: done)
+    bad[k]["status"] = "pending_phase_B"
     bad[k]["status_after_phase_B"] = ""
     errs = kd.check_response_r2(head, bad, ROOT, env={})
     assert any("guidance verbatim" in e for e in errs)
@@ -262,8 +263,10 @@ def test_real_response_validator_catches_violations():
 def test_real_response_statuses_true_to_the_rulings():
     head, rows = _response_rows()
     by = {r["id"]: r for r in rows}
-    for i in ("S3-07", "S3-08", "S3-09", "R1-29", "R1-32"):              # locus layer waits for phase B
-        assert by[i]["status"] == "pending_phase_B", i
+    phase_b_done = (ROOT / "results/loci_next/negctrl/negctrl_summary.tsv").exists() and all(
+        (ROOT / f"results/loci_next/{d}/{d}.loci_final.tsv").exists() for d in ("tsol_hua", "tsol_pun"))
+    for i in ("S3-07", "S3-08", "S3-09", "R1-29", "R1-32"):              # locus layer: pending until phase B, then done
+        assert by[i]["status"] == ("done" if phase_b_done else "pending_phase_B"), i
     assert by["S1-24"]["status"] == "writing_stage" and by["R1-19"]["status"] == "limitation"   # ruling 7
     assert by["S3-06"]["status"] == "owner_decision"
 

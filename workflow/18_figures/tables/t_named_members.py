@@ -8,8 +8,8 @@ Three grids with the name repeated as row key (one fact per cell):
   A  gene model and predictions: gene model and locus, named type, selected model, evidence class, protein length,
      fragment flag, predicted topology (one rule: no topology call for a model without a stop codon or a fragment);
   B  evidence from reads and RNA: egg class on the SELECTED model (the stage figure's scale and source,
-     egg_splice_selected_models_classes) with its coding- and UTR-intron counts per library, and the class of the
-     WBPS19 annotation on the genome-wide scale,
+     egg_splice_selected_models_classes) with its coding- and UTR-intron counts per library (HANDOVER: the class of
+     the WBPS19 annotated introns is a superseded basis and is not printed),
      copies by read depth and by k-mers, coding differences between copies, the published variant base on reads
      (counting rule of the read team: base quality >= 20, duplicates excluded; S-008);
   C  published results and conservation: published name, references of immunisation and localisation results (the
@@ -150,8 +150,6 @@ def main():
         coding = f"{A.num(int(sel.egg_spliced_coding_unique_rep1))}/{A.num(int(sel.egg_spliced_coding_unique_rep2))}"
         utr = (f"{A.num(int(sel.egg_spliced_utr_unique_rep1))}/{A.num(int(sel.egg_spliced_utr_unique_rep2))}"
                if int(sel.n_utr_introns) > 0 else NA)
-        egg_wbps = (NS if str(r.egg_rna_evidence_gene).startswith("not_measured") else
-                    A.EGG_EVIDENCE.get(str(r.egg_rna_evidence_gene), str(r.egg_rna_evidence_gene)))
         dep = r.depth_ratio_median_5lib
         dep_cell = A.Fx(dep, 2) if not A.missing(dep) else NS
         if "deletion" in str(r.structural_difference):
@@ -192,7 +190,7 @@ def main():
                         pub = T.Mark(pub, nk)
                         _DIFFERS.append((nk, low, fr))
         rows_b.append(dict(_k=key, locus=locus_key, name=label, egg=egg_sel_cls, coding=coding, utr=utr,
-                           eggw=egg_wbps, depth=dep_cell,
+                           depth=dep_cell,
                            kmer=k_cell, ncod=ncod, pub=pub))
         # C published results and conservation
         c = cons_by.get(str(gene)) or cons_by.get(str(loci[0]))
@@ -215,7 +213,7 @@ def main():
     for rows in (rows_a, rows_b, rows_c):
         rows.sort(key=lambda d: d["_k"])
     df_a = A.frame(rows_a, ["locus", "name", "gm", "ntype", "model", "evid", "aa", "flag", "topo"])
-    df_b = A.frame(rows_b, ["locus", "name", "egg", "coding", "utr", "eggw", "depth", "kmer", "ncod", "pub"])
+    df_b = A.frame(rows_b, ["locus", "name", "egg", "coding", "utr", "depth", "kmer", "ncod", "pub"])
     df_c = A.frame(rows_c, ["locus", "name", "pubname", "imm", "loc", "tsag", "tasi"])
     parts = []
     for df, kw in (
@@ -228,7 +226,7 @@ def main():
                                        "egg": "Egg RNA evidence class, selected model",
                                        "coding": "Spliced egg fragments, coding introns (library 1/2)",
                                        "utr": "Spliced egg fragments, UTR introns (library 1/2)",
-                                       "eggw": "Egg RNA evidence class, WBPS19 annotation (genome-wide scale)",
+                                       
                                        "depth": "Copies by read depth", "kmer": "Copies by k-mers",
                                        "ncod": "Coding differences between copies (n)",
                                        "pub": "Published variant base on reads"})),
@@ -266,9 +264,6 @@ def main():
         T.Note("Class on the selected model, the scale of {ref:stage_tsol.A}: unique spliced fragments in the two "
                "stool-derived egg libraries (mostly genomic DNA) on the coding introns and the UTR introns of the "
                "selected model; a gene without spliced reads is not shown to be silent.", header="egg", part="B"),
-        T.Note("Class of the WBPS19 annotated introns on the genome-wide calibrated scale of {ref:ts_egg_evidence}; it "
-               "differs from the selected-model class where the selected model or its UTR introns differ from the "
-               "annotation.", header="eggw", part="B"),
         T.Note("Introns in the untranslated regions of the selected model, observed in the RNA-seq reads.",
                header="utr", part="B"),
         T.Note("Median of the five interpretable libraries, copies per haploid genome (the locus of TSOL18: 4–5 "

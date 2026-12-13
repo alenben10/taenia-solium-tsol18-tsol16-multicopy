@@ -69,6 +69,17 @@
    "stale_reasons": [],
    "depends_on_freeze": false,
    "producer": "workflow/06_expression/build_manifest.py"
+  },
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
   }
  ],
  "notes": [
@@ -76,7 +87,7 @@
  ],
  "report_gates": [],
  "script": "workflow/18_figures/tables/ts_adhesion_gene_expression.py",
- "time": "2026-12-13T11:20:27-05:00",
+ "time": "2026-12-13T11:25:57-05:00",
  "freeze_id": "freeze2",
  "final_freeze_id": "freeze2",
  "draft_mode": false,

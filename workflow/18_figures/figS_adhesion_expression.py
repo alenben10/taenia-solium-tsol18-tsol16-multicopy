@@ -43,6 +43,27 @@ EGG_CLASSES = ["spliced_replicated_strong", "spliced_replicated", "spliced_one_l
 QUANTITY = "Median TPM"
 
 
+OAF_FAMILY = "taeniid_onco_antigen"
+
+
+def oaf_selected_classes(genes):
+    """HANDOVER (S-006): the egg RNA evidence class of the oncosphere-antigen family is the class of the SELECTED
+    model (coding and UTR introns; family member table); the class counts on the WBPS19 annotation are a superseded
+    basis and are not printed. Returns {gene_id: class} for the given OAF genes; counts asserted against the keys."""
+    fmt = figio.load("family_member_table", usecols=["gene_id", "row_type", "egg_rna_evidence_selected_model"])
+    fmt = fmt[fmt["row_type"] == "gene"].set_index("gene_id")["egg_rna_evidence_selected_model"].astype(str)
+    missing = sorted(set(genes) - set(fmt.index))
+    if missing:
+        raise AssertionError(f"OAF genes without a row in the family member table: {missing[:5]}")
+    out = {g: fmt[g] for g in genes}
+    counts = pd.Series(out).value_counts()
+    for cls in EGG_CLASSES:
+        key = int(float(fs.numbers.value(f"egg_class_oaf42_new_{cls}")))
+        if int(counts.get(cls, 0)) != key:
+            raise AssertionError(f"OAF egg class {cls}: {int(counts.get(cls, 0))} models, key {key}")
+    return out
+
+
 def load():
     master = figio.load("adhesome_master", low_memory=False)
     canon = figio.load("adhesome_counts_canonical")
@@ -61,10 +82,13 @@ def load():
 def per_gene(st, gss, egg, tpm_stages):
     """the per-gene values of ts_adhesion_gene_expression (same rule as tables/ts_adhesion_gene_expression.py)"""
     rows = []
+    oaf_sel = oaf_selected_classes(sorted(st.loc[st.primary_family == OAF_FAMILY, "gene_id"]))
     for r in st.itertuples():
         withheld = UNRELIABLE in str(r.expression_reliability_flag)
         ev = str(egg.loc[r.gene_id, "egg_rna_evidence"])
         ev = "not_assessable_single_exon" if ev == "not_assessable" else ev
+        if r.primary_family == OAF_FAMILY:
+            ev = oaf_sel[r.gene_id]
         for s in tpm_stages:
             rows.append(dict(gene_id=r.gene_id, family_id=r.primary_family, stage_group=s, withheld=withheld,
                              egg_rna_evidence=ev,

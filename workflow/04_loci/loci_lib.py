@@ -1,4 +1,13 @@
-"""Core logic of workflow/04_loci: HSPs -> chains (gene-like alignments) -> non-redundant loci.
+"""Core logic of workflow/04_loci_next (revision copy of workflow/04_loci): HSPs -> chains -> loci.
+
+Changes vs workflow/04_loci/loci_lib.py (all reachable by Params; anchor_mode='evalue' +
+output_columns='legacy' + no support clusters reproduces the original output byte-for-byte):
+  * anchor_mode 'bits' (default): anchor = bits >= min_bits (63) & identity & length; member = bits >=
+    member_min_bits (43). 'evalue' = the original per-ORF E-value rule (E <= 1e-10 / member E <= 1e-3, plus
+    the optional legacy bit filter evalue_mode_min_bits). Derivation: derive_bitscore_thresholds.py.
+  * chains carry best_evalue_std = per-ORF E rescaled to the reference (c50) database size.
+  * loci carry bit scores as primary, source-labelled E-values, support-cluster counts, cluster-level family
+    vote and taxon-diversity counts (annotate_loci, v2 columns appended after the legacy columns).
 
 Pure functions on pandas DataFrames / numpy arrays so they can be unit-tested; the streaming
 driver is hsp_to_loci.py. Dependencies: numpy, pandas (both in the `adhesome` env and the
@@ -25,13 +34,18 @@ import pandas as pd
 
 @dataclass
 class Params:
-    # HSP-level thresholds (published thresholds; E-values are per-ORF MMseqs2 E-values)
-    evalue: float = 1e-10
+    # HSP-level thresholds. anchor_mode 'bits' (default): database-size independent bit scores (63 bits = E 1e-10
+    # per 150-codon ORF vs c50; 43 bits = E 1e-3 idem). 'evalue': original rule on per-ORF, per-database
+    # MMseqs2 E-values (E <= 1e-10; these are NOT the 2024 per-contig BLASTX E-values).
+    anchor_mode: str = "bits"
+    min_bits: float = 63.0                 # bits mode: anchor bit score
+    member_min_bits: float = 43.0          # bits mode: member bit score
+    evalue: float = 1e-10                  # evalue mode: anchor per-ORF E-value
+    evalue_mode_min_bits: float | None = None   # evalue mode: optional extra bit filter (= legacy --min-bits)
     min_pident: float = 30.0
     min_alnlen: int = 50
-    min_bits: float | None = None          # optional bit-score threshold (database-size independent)
     # members: HSPs allowed into a chain besides anchors (a chain needs >=1 anchor HSP)
-    member_evalue: float = 1e-3
+    member_evalue: float = 1e-3            # evalue mode: member per-ORF E-value
     member_min_pident: float = 0.0
     strict_members: bool = False          # True: chains are built from anchor HSPs only
     # chaining
@@ -108,10 +122,16 @@ def normalise_hsps(df: pd.DataFrame, p: Params, source: str = "main") -> pd.Data
     out["pident"] = pid
     out["alnlen"] = df["alnlen"].to_numpy(np.int64)
     out["theader"] = df["theader"].astype(str).values if "theader" in df else ""
-    anchor = (out["evalue"] <= p.evalue) & (out["pident"] >= p.min_pident) & (out["alnlen"] >= p.min_alnlen)
-    if p.min_bits is not None:
-        anchor &= out["bits"] >= p.min_bits
-    member = (out["evalue"] <= p.member_evalue) & (out["pident"] >= p.member_min_pident)
+    if p.anchor_mode == "evalue":
+        anchor = (out["evalue"] <= p.evalue) & (out["pident"] >= p.min_pident) & (out["alnlen"] >= p.min_alnlen)
+        if p.evalue_mode_min_bits is not None:
+            anchor &= out["bits"] >= p.evalue_mode_min_bits
+        member = (out["evalue"] <= p.member_evalue) & (out["pident"] >= p.member_min_pident)
+    elif p.anchor_mode == "bits":
+        anchor = (out["bits"] >= p.min_bits) & (out["pident"] >= p.min_pident) & (out["alnlen"] >= p.min_alnlen)
+        member = (out["bits"] >= p.member_min_bits) & (out["pident"] >= p.member_min_pident)
+    else:
+        raise ValueError(f"anchor_mode must be 'bits' or 'evalue', not {p.anchor_mode!r}")
     if p.strict_members:
         member = anchor.copy()
     out["anchor"] = anchor.to_numpy()
@@ -204,12 +224,15 @@ def _merge_intervals(intervals):
     return [tuple(x) for x in out]
 
 
-def build_chains(h: pd.DataFrame, p: Params) -> pd.DataFrame:
+def build_chains(h: pd.DataFrame, p: Params, with_anchor_bits: bool = False) -> pd.DataFrame:
     """HSPs (normalised, one or more contigs) -> one row per chain. Only member HSPs are used and
-    only chains containing >= 1 anchor HSP are returned."""
+    only chains containing >= 1 anchor HSP are returned. with_anchor_bits (threshold_sweep.py): add
+    column max_anchor_bits = best bit score among the chain's anchor HSPs (the chain survives an anchor
+    bit threshold t iff max_anchor_bits >= t, because chaining itself only uses member HSPs)."""
     h = h[h["member"]]
+    cols_out = CHAIN_COLS + (["max_anchor_bits"] if with_anchor_bits else [])
     if h.empty:
-        return pd.DataFrame(columns=CHAIN_COLS)
+        return pd.DataFrame(columns=cols_out)
     a_all = np.where(h["strand"].to_numpy() == "+", h["gstart"].to_numpy(), -h["gend"].to_numpy())
     h = h.assign(_a=a_all).sort_values(["contig", "strand", "source", "target", "_a", "tstart"], kind="stable")
     key = (h["contig"] + "\t" + h["strand"] + "\t" + h["source"] + "\t" + h["target"]).to_numpy()
@@ -237,9 +260,12 @@ def build_chains(h: pd.DataFrame, p: Params) -> pd.DataFrame:
             idx = [s0 + k for k in g]
             if not cols["anchor"][idx].any():
                 continue
-            rows.append(_chain_record(idx, cols, strand_arr[s0], contig_arr[s0], target_arr[s0], source_arr[s0],
-                                      theader_arr[s0], p))
-    return pd.DataFrame(rows, columns=CHAIN_COLS)
+            rec = _chain_record(idx, cols, strand_arr[s0], contig_arr[s0], target_arr[s0], source_arr[s0],
+                                theader_arr[s0], p)
+            if with_anchor_bits:
+                rec.append(float(cols["bits"][idx][cols["anchor"][idx]].max()))
+            rows.append(rec)
+    return pd.DataFrame(rows, columns=cols_out)
 
 
 CHAIN_COLS = ["contig", "strand", "source", "target", "gstart", "gend", "n_hsps", "n_anchor", "segments",
@@ -629,6 +655,124 @@ def annotate_loci(loci: pd.DataFrame, chains: pd.DataFrame, meta: pd.DataFrame |
     df["n_loci_same_best_target"] = df.groupby("best_target")["locus_id"].transform("size")
     df["repeat_like"] = (df["n_loci_same_best_target"] >= p.repeat_min_loci) & (df["best_chain_tcov"] < p.repeat_max_tcov)
     return df
+
+
+# ------------------------------------------------------------------------------------------------
+# 5. revision (v2) columns: standardised E-values, independent-support counts, cluster-level vote
+# ------------------------------------------------------------------------------------------------
+
+V2_CHAIN_COLS = ["best_evalue_std"]
+V2_LOCUS_COLS = ["best_chain_best_hsp_bits", "best_chain_evalue_db", "best_chain_evalue_std",
+                 "best_nonself_best_hsp_bits", "best_nonself_evalue", "best_nonself_tcov",
+                 "n_nonself_clusters", "n_nonself_taxon_groups", "n_nonself_taxon_groups_platy_merged",
+                 "n_nonself_platy_targets", "n_nonself_nonplaty_targets", "best_nonplaty_target", "best_nonplaty_bits",
+                 "best_nonplaty_taxon_group", "family_cluster", "family_vote_frac_cluster",
+                 "family_distribution_topk_cluster", "region"]
+
+
+def is_platy(taxon_group: pd.Series) -> np.ndarray:
+    return taxon_group.astype(str).str.startswith("Platyhelminthes").to_numpy()
+
+
+def standardise_evalues(chains: pd.DataFrame, db_residues: dict, ref_residues: float | None) -> pd.Series:
+    """Per-ORF E-value rescaled to the reference database size: E_std = E * N_ref / N_source.
+    Exact under the MMseqs2/ALP model, where the database enters the E-value only as the factor N
+    (verified on the real pilot tables, derive_bitscore_thresholds.py). NaN if a source size is unknown."""
+    if not ref_residues or chains.empty:
+        return pd.Series(np.nan, index=chains.index, dtype=float)
+    f = chains["source"].map({k: ref_residues / v for k, v in db_residues.items()}).astype(float)
+    return (chains["best_evalue"].astype(float) * f).map(_sig)
+
+
+def _vote(dd: pd.DataFrame, p: Params):
+    """family vote over rows already reduced to one chain per counting unit (sorted by sum_bits desc)."""
+    top = dd.head(p.top_k)
+    w = top.groupby("primary_family", sort=False)["sum_bits"].sum().sort_values(ascending=False, kind="stable")
+    tot = w.sum()
+    best_fam = top.iloc[0]["primary_family"]
+    win = w.index[0]
+    if len(w) > 1 and math.isclose(w.iloc[0], w.iloc[1]) and best_fam in w.index[:2]:
+        win = best_fam
+    dist_top = ";".join(f"{f}:{v / tot:.3f}" for f, v in w.items())
+    return win, round(float(w.iloc[0] / tot), 4), dist_top
+
+
+def family_vote_cluster(sub: pd.DataFrame, p: Params):
+    """Same rule as family_vote, but one chain per SUPPORT CLUSTER (50 % identity clustering that includes the
+    protected flatworm sequences): redundant orthologues of one cluster cast one vote (their best chain)."""
+    dd = sub.sort_values("sum_bits", ascending=False)
+    ns = dd[~dd["is_self"]]
+    if ns.empty:
+        ns = dd
+    ns = ns.drop_duplicates("support_cluster")
+    return _vote(ns, p)
+
+
+def _sig(x, digits=4):
+    x = float(x)
+    return float(f"{x:.{digits}g}") if x == x else x
+
+
+def annotate_loci_v2(ann: pd.DataFrame, loci: pd.DataFrame, chains: pd.DataFrame, meta: pd.DataFrame | None,
+                     support: pd.Series | None, p: Params, pilot_contigs: set | None = None) -> pd.DataFrame:
+    """Append the revision columns (V2_LOCUS_COLS) to the legacy locus table `ann` (same row order).
+
+    support: Series accession -> support_cluster (build_support_clusters.py); None -> cluster columns NaN and
+    the cluster vote falls back to one vote per target (= legacy vote).
+    n_nonself_taxon_groups counts the library's taxon_group labels (Platyhelminthes-Cestoda and
+    Platyhelminthes-other distinct); *_platy_merged counts all Platyhelminthes as one group.
+    """
+    if ann.empty:
+        return ann
+    ch = chains.copy()
+    if meta is not None and len(meta):
+        ch = ch.merge(meta, how="left", left_on="target", right_index=True)
+    for c, d in [("primary_family", "UNASSIGNED"), ("taxon_group", "NA"), ("is_self_meta", False)]:
+        if c not in ch:
+            ch[c] = d
+        ch[c] = ch[c].fillna(d)
+    ch["is_self"] = (ch["source"] == "self") | ch["is_self_meta"].astype(bool)
+    ch["is_platy"] = is_platy(ch["taxon_group"])
+    ch["taxon_known"] = ~ch["taxon_group"].astype(str).isin(["NA", "", "nan"])
+    if support is not None:
+        ch["support_cluster"] = ch["target"].map(support)
+        ch["support_cluster"] = ch["support_cluster"].fillna("T:" + ch["target"].astype(str))
+    else:
+        ch["support_cluster"] = "T:" + ch["target"].astype(str)
+    ch["tg_merged"] = np.where(ch["is_platy"], "Platyhelminthes", ch["taxon_group"].astype(str))
+    if "best_evalue_std" not in ch:
+        ch["best_evalue_std"] = np.nan
+    by_locus = {k: v for k, v in ch.groupby("locus_id", sort=False)}
+    rows = []
+    assert list(ann["locus_id"]) == list(loci["locus_id"])
+    for r, lr in zip(ann.itertuples(index=False), loci.itertuples(index=False)):
+        sub = by_locus[r.locus_id]
+        best = sub.loc[list(lr.defining_idx)].sort_values("sum_bits", ascending=False).iloc[0]  # = legacy best chain
+        ns = sub[~sub["is_self"]].sort_values("sum_bits", ascending=False)
+        nsd = ns.drop_duplicates("target")
+        np_ = nsd[nsd["taxon_known"] & ~nsd["is_platy"]]
+        bns = ns.iloc[0] if len(ns) else None
+        fam_c, frac_c, dist_c = family_vote_cluster(sub, p)
+        rows.append(dict(
+            best_chain_best_hsp_bits=float(best["best_bits"]),
+            best_chain_evalue_db=best["source"],
+            best_chain_evalue_std=_sig(best["best_evalue_std"]),
+            best_nonself_best_hsp_bits=float(bns["best_bits"]) if bns is not None else np.nan,
+            best_nonself_evalue=float(bns["best_evalue"]) if bns is not None else np.nan,
+            best_nonself_tcov=float(bns["chain_tcov"]) if bns is not None else np.nan,
+            n_nonself_clusters=int(nsd["support_cluster"].nunique()) if support is not None else np.nan,
+            n_nonself_taxon_groups=int(nsd.loc[nsd["taxon_known"], "taxon_group"].nunique()),
+            n_nonself_taxon_groups_platy_merged=int(nsd.loc[nsd["taxon_known"], "tg_merged"].nunique()),
+            n_nonself_platy_targets=int(nsd["is_platy"].sum()),
+            n_nonself_nonplaty_targets=int(len(np_)),
+            best_nonplaty_target=np_.iloc[0]["target"] if len(np_) else "",
+            best_nonplaty_bits=round(float(np_.iloc[0]["sum_bits"]), 1) if len(np_) else np.nan,
+            best_nonplaty_taxon_group=np_.iloc[0]["taxon_group"] if len(np_) else "NA",
+            family_cluster=fam_c, family_vote_frac_cluster=frac_c, family_distribution_topk_cluster=dist_c,
+            region=("pilot" if r.contig in pilot_contigs else "rest") if pilot_contigs is not None else "",
+        ))
+    extra = pd.DataFrame(rows, columns=V2_LOCUS_COLS, index=ann.index)
+    return pd.concat([ann, extra], axis=1)
 
 
 _OS = re.compile(r"\bOS=(.+?)(?:\s+[A-Z]{2}=|$)")

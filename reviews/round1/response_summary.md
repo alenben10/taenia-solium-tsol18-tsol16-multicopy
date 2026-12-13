@@ -173,4 +173,4 @@ deletion of regenerable data.
 
 **Pending genomes.** Fixed-rule loci exist for WBPS and GCA_001870725.1 (6253 loci); the Peruvian
 assemblies GCA_002082475.1 and GCA_002221735.1, the cross-assembly comparison of all
-assemblies and the GPU negative control are phase B (pending_phase_B / pending_phase_B).
+assemblies and the GPU negative control are phase B (5232 / 5340).

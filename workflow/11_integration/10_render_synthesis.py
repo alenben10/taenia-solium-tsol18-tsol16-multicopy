@@ -323,7 +323,7 @@ def t_status(K, side):
         T = tsv(stamp, dtype=str, keep_default_na=False)
         tcol = next((c for c in ("time", "finished", "timestamp", "date") if c in T.columns), None)
         last = T[tcol].max() if tcol else "time column not found"
-        rows.append(("regeneration stamp", f"`manifests/regeneration_stamp.tsv`: {len(T)} steps recorded; latest {last}"))
+        rows.append(("regeneration stamp", f"`manifests/regeneration_stamp.tsv`: {len(T)} steps recorded (times per step in that file; not printed here, so that a re-run renders identical bytes)"))
     else:
         rows.append(("regeneration stamp", "`manifests/regeneration_stamp.tsv` not yet written (the regeneration driver writes it "
                      "on the real run: `workflow/regenerate_all.sh --execute`)"))

@@ -316,3 +316,16 @@ Each entry: source, problem, resolution. Appended by the agents that met the cas
 - FigS23: 8 stage columns (egg has no TPM; the egg column is panel C), 185 mm. FigS24 175 mm (budget 150), FigS25 140 mm (budget 120); Echinococcus blocks at 4-mm columns (T. multiceps 2.2 mm) so that the type heads fit.
 - figstyle/rules.py (additive): registered adhesion-family display names accepted as capitalised row-label starts (pytest test_figstyle 210 passed).
 - 2026-12-13 QA editor (group Fig5-8, S20-S25, GA): Fig7 150 mm (budget 125; was 180): one 23-column block needs 45-degree heads at >= 5.1 mm and short row labels under study head rows. Fig6 180 mm (was 175): panel C marks key on its own line under the last row. Fig8 105 mm (budget 85). FigS20 145 mm (budget 125): the key of the figure. Fig7 C colour ramp starts at 0.001 (was 0.01) so the smallest drawn values are visibly blue against the light-grey zero.
+
+## 2026-12-13 final state (lead)
+- Declutter round withdrawn by the owner; the set is the post-review set of 8 main and 25 supplementary figures.
+  Light pass on the main figures only: gutters ≥ 8 mm (hard rule for main figures; warning for supplementary
+  figures, which were not re-laid out), text reduced in the artwork and moved to the legends. Heights: Fig 1 190,
+  Fig 2 185, Fig 3 185, Fig 4 190, Fig 5 205, Fig 6 195, Fig 7 150, Fig 8 105 mm (limit raised to 215 mm).
+- Fig 6C: tile fill = evidence class of the model on its contig (within-contig class); the key column "OAF models"
+  counts the canonical round-2 classes, fragments once under the outline (handover; S-025).
+- Fig S23C / Table S24: OAF row on the selected-model egg class, the other families on the WBPS19 annotation (they
+  have no curated models); stated in the legend and the table note.
+- Table S28 part D: time and memory per stage of the regeneration from cached intermediate files (the delivered
+  timings table), not of the primary searches and mappings.
+- Table S7 part E: restricted to the loci the read team flags as in the final sets (5 loci of the earlier list left out).

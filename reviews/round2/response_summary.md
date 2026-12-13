@@ -19,49 +19,49 @@ the triage chose), `partly`, `not_done_ruled_out`, `writing_stage`, `figure_stag
 
 By round and referee (rows) and status (columns):
 
-| round / reviewer | done | done_differently | partly | not_done_ruled_out | pending_phase_B | owner_decision | writing_stage | figure_stage | limitation | superseded | rejected | total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2 / R1 | 17 | 1 | 3 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 28 |
-| 2 / R2 | 8 | 0 | 0 | 0 | 0 | 0 | 10 | 2 | 0 | 0 | 0 | 20 |
-| 2 / R3 | 8 | 3 | 10 | 0 | 3 | 1 | 3 | 0 | 0 | 1 | 0 | 29 |
-| 1_carried_over / R1 | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 1 | 5 | 1 | 10 |
-| 1_carried_over / R2 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 4 | 2 | 6 | 1 | 15 |
-| 1_carried_over / R3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 | 12 |
-| all | 33 | 4 | 13 | 1 | 5 | 1 | 22 | 6 | 3 | 24 | 2 | 114 |
+| round / reviewer | done | done_differently | partly | not_done_ruled_out | owner_decision | writing_stage | figure_stage | limitation | superseded | rejected | total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2 / R1 | 17 | 1 | 3 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 28 |
+| 2 / R2 | 8 | 0 | 0 | 0 | 0 | 10 | 2 | 0 | 0 | 0 | 20 |
+| 2 / R3 | 11 | 3 | 10 | 0 | 1 | 3 | 0 | 0 | 1 | 0 | 29 |
+| 1_carried_over / R1 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 5 | 1 | 10 |
+| 1_carried_over / R2 | 0 | 0 | 0 | 1 | 0 | 1 | 4 | 2 | 6 | 1 | 15 |
+| 1_carried_over / R3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 | 12 |
+| all | 38 | 4 | 13 | 1 | 1 | 22 | 6 | 3 | 24 | 2 | 114 |
 
 By triage decision:
 
-| final_decision | done | done_differently | partly | not_done_ruled_out | pending_phase_B | owner_decision | writing_stage | figure_stage | limitation | superseded | rejected | total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| implement_round2 | 33 | 4 | 13 | 1 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 56 |
-| writing_stage | 0 | 0 | 0 | 0 | 0 | 0 | 22 | 0 | 0 | 0 | 0 | 22 |
-| figure_stage | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 6 |
-| owner_decision | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| superseded | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 | 24 |
-| limitation | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 3 |
-| reject | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
-| all | 33 | 4 | 13 | 1 | 5 | 1 | 22 | 6 | 3 | 24 | 2 | 114 |
+| final_decision | done | done_differently | partly | not_done_ruled_out | owner_decision | writing_stage | figure_stage | limitation | superseded | rejected | total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| implement_round2 | 38 | 4 | 13 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 56 |
+| writing_stage | 0 | 0 | 0 | 0 | 0 | 22 | 0 | 0 | 0 | 0 | 22 |
+| figure_stage | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 6 |
+| owner_decision | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
+| superseded | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 | 24 |
+| limitation | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 3 |
+| reject | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+| all | 38 | 4 | 13 | 1 | 1 | 22 | 6 | 3 | 24 | 2 | 114 |
 
 By work package ((none) = no work package: writing, figure, owner and carried-over items):
 
-| work_package | done | done_differently | partly | not_done_ruled_out | pending_phase_B | owner_decision | writing_stage | figure_stage | limitation | superseded | rejected | total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| WP2-B | 13 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
-| (none) | 0 | 0 | 0 | 0 | 0 | 1 | 22 | 6 | 3 | 24 | 2 | 58 |
-| WP2-A | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
-| WP2-C | 4 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| WP2-F | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
-| WP2-D | 3 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
-| WP2-E | 0 | 0 | 0 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| all | 33 | 4 | 13 | 1 | 5 | 1 | 22 | 6 | 3 | 24 | 2 | 114 |
+| work_package | done | done_differently | partly | not_done_ruled_out | owner_decision | writing_stage | figure_stage | limitation | superseded | rejected | total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| WP2-B | 13 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
+| (none) | 0 | 0 | 0 | 0 | 1 | 22 | 6 | 3 | 24 | 2 | 58 |
+| WP2-A | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
+| WP2-C | 4 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+| WP2-F | 4 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| WP2-D | 3 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
+| WP2-E | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| all | 38 | 4 | 13 | 1 | 1 | 22 | 6 | 3 | 24 | 2 | 114 |
 
 Of the 56 points the triage sent to implementation in round 2:
-33 done,
+38 done,
 4 done differently,
 13 partly,
 1 not done by ruling,
 0 with the owner and
-5 pending phase B.
+0 pending phase B.
 
 ## 3. Where the outcome differs from the referee's expectation
 
@@ -132,17 +132,13 @@ rankings; scripting of unrecorded analyses (their sentences are deleted instead)
 ## 5. What is pending
 
 Locus layer, phase B (`workflow/03_search_next/run_post_driver.sh`, running as the unit `adhesome-postdriver` at the
-time of rendering): S3-07, S3-08, S3-09, R1-29, R1-32. After phase B the lead edits the `status` cell of each of
+time of rendering): none. After phase B the lead edits the `status` cell of each of
 these rows in the SOURCE table to the value of `status_after_phase_B` (when its condition holds), re-runs module 11
 without `--loci-allow-pending` and re-renders. Keys that wait for phase B render as `pending (phase B)`.
 
 | id | status_after_phase_B |
 |---|---|
-| S3-07 | done - when `results/loci_next/assembly_summary.tsv` has the four fixed-rule rows, `data/loci_next/<ds>/RULE.json` says code_matches_fixed_rule for all four, and module 11 was re-run WITHOUT --loci-allow-pending, and the migration was APPLIED (STEPS=migrate MIGRATE=apply ...; ruling 14) with the staged test patches green; otherwise partly (migration not applied: the committed code is not the code that produced the loci). |
-| S3-08 | done - when `results/loci_next/negctrl/negctrl_summary.tsv` exists and a reader has checked that it shows no false loci of the domain-confirmed class (the gated keys then carry requires_negctrl_review); partly - if the control shows false loci of that class (then no statement about loci without a gene model). |
-| S3-09 | done - when `results/loci_next/assembly_summary.tsv` has the four fixed-rule rows, `data/loci_next/<ds>/RULE.json` says code_matches_fixed_rule for all four, and module 11 was re-run WITHOUT --loci-allow-pending and `results/loci_next/saturation/saturation_production_stats.tsv` has rows for all four assemblies (leave-taxon-out recall and the GenBank benchmark stay ruled out: say so in the cell). |
-| R1-29 | done - when `results/loci_next/crossasm/tsol_wbps.locus_presence_matrix.tsv` has the four-way columns from phase B and module 11 was re-run without --loci-allow-pending (the four states are reported as a supplementary placement table only). |
-| R1-32 | done - when `results/loci_next/assembly_summary.tsv` has the four fixed-rule rows, `data/loci_next/<ds>/RULE.json` says code_matches_fixed_rule for all four, and module 11 was re-run WITHOUT --loci-allow-pending. |
+| (none) |  |
 
 Figure stage (the figure team is renumbering and rebuilding the figures; data-side state in each row):
 S2-13, S2-14, R2-33, R2-34, R2-36, R2-37.

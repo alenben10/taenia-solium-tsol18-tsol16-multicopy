@@ -19,7 +19,7 @@ gzip, `flock`, Python ≥ 3.8 (stdlib only), CUDA GPU (`GPU=0` runs the same pip
 
 ```bash
 cd taenia-solium-adhesome-v2
-export MMSEQS_BIN=/home/berg/bin/mmseqs THREADS=24
+export MMSEQS_BIN=$ADHESOME_TOOL_MMSEQS THREADS=24
 # 1. target DBs (once per library version)
 workflow/03_search/build_target_db.sh data/library/clusters/library_c50.fasta.gz data/search/targetdb/library_c50
 workflow/03_search/build_target_db.sh data/library/self_set.fasta               data/search/targetdb/self_set

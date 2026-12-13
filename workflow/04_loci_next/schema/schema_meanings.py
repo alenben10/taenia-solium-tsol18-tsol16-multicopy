@@ -362,6 +362,7 @@ NEGCTRL = {
  "bound_used": ("P", "which bound the columns report"),
  "control_dataset": ("K", "control dataset id (negctrl_rev / negctrl_dsh)"),
  "sequence": ("K", "reversed / dinuc_shuffled / forward_same_contigs (production WBPS restricted to the control contigs)"),
+ "source": ("P", "where the count comes from: the control search + fixed-rule loci of the control view, or the production WBPS search restricted to the control contigs"),
  "file": ("K", "rule-defining file (or check) compared"),
  "fixed_rule_sha256": ("E", "sha256 recorded in fixed_rule.json (or of the repository copy)"),
  "view_sha256_as_run": ("E", "sha256 as run in the control view (RULE.json code_sha256_as_run)"),

@@ -688,7 +688,17 @@ def data_c(r2, fmt, mem, keyn, ts21):
     t["n_row"] = t.groupby("row_group").unit_id.transform("size")
     t["n_class_tiles"] = t.groupby("display_level").unit_id.transform("size")
     oaf = t[t.row_group.isin(["OAF_only", "mixed"])]
-    n42 = oaf.display_level.value_counts()
+    # HANDOVER (S-025): the canonical composition of the 42 OAF models is the round-2 evidence class, in which a
+    # fragment of a gene split across contigs is its own class (keys oaf_models_evidence_class_r2__<class>): the
+    # count column 'OAF models' counts every model once -- fragments under the outline, the others under their fill
+    frag = oaf.r2_evidence_class.eq("fragment_of_gene_split_across_contigs")
+    n42 = oaf[~frag].display_level.value_counts()
+    canon = oaf.r2_evidence_class.value_counts()
+    for cls, n in canon.items():
+        k = int(float(fs.numbers.value(f"oaf_models_evidence_class_r2__{cls}")))
+        assert int(n) == k, (cls, int(n), k)
+    assert int(n42.sum()) + int(frag.sum()) == n_oaf, (int(n42.sum()), int(frag.sum()), n_oaf)
+    assert int(frag.sum()) == int(oaf.fragment_flag.isin(FRAGMENT_OUTLINE).sum()), "fragment class vs outline"
     t["n_class_oaf_models"] = t.display_level.map(lambda k: int(n42.get(k, 0)))
     t["n_OAF_annotated_gene_models"] = n_oaf
     t["n_fragment_outline_tiles"] = int(t.fragment_outline.sum())

@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""HSP table (workflow/03_search output) -> chains -> non-redundant genomic loci.
+"""HSP table (workflow/03_search output) -> chains -> non-redundant genomic loci.  [04_loci_next revision copy]
+
+Revision options (see README.md / MIGRATION.md in this directory):
+  --anchor-mode bits|evalue   bits (default): anchor bits >= --min-bits 63, member bits >= --member-min-bits 43
+                              evalue: original per-ORF E-value rule (--evalue 1e-10, --member-evalue 1e-3)
+  --db-residues SRC=N         database residues per hit source (for best_*_evalue_std; defaults c50/self set)
+  --support-clusters FILE     build_support_clusters.py output -> n_nonself_clusters, family_cluster
+  --pilot-contigs FILE        region column (pilot / rest) + <prefix>.summary_region.tsv
+  --output-columns legacy     write exactly the original columns (with --anchor-mode evalue: original output)
 
 Usage (typical):
   hsp_to_loci.py --hits data/search/mexico/mexico.hits.tsv.gz \
@@ -35,6 +43,9 @@ import loci_lib as LL  # noqa: E402
 
 # column name candidates (first present wins); matches data/library/library_metadata.tsv.gz of
 # workflow/02_library (accession, primary_family, taxon_group, organism_name, protein_name, taxid)
+# residues of the production databases (manifests/library_cluster_stats.json; data/library/self_set.fasta)
+DB_RESIDUES_DEFAULT = {"main": 268_904_741, "self": 237_604}
+REF_DB_RESIDUES_DEFAULT = 268_904_741   # E-values are standardised to the c50 search space
 META_DEFAULTS = dict(id="accession", family="primary_family", taxon="taxon_group", organism="organism_name|organism",
                      description="protein_name|description", self="is_self", taxid="taxid")
 
@@ -143,6 +154,40 @@ def stream_contigs(path, chunksize, unsorted=False):
         yield c, pending
 
 
+FLAGS = ["low_complexity", "mito_contig", "self_only", "frame_shift_or_stop", "partial_at_contig_edge", "repeat_like"]
+# columns of loci_lib.annotate_loci() (the legacy locus table), in output order; with LL.V2_LOCUS_COLS they form the
+# header of a header-only <prefix>.loci.tsv when no locus is called (v2 output only; legacy output is unchanged)
+LEGACY_LOCUS_COLS = [
+    "locus_id", "contig", "start", "end", "strand", "length_nt", "contig_len", "n_segments", "n_exons_best_chain",
+    "n_chains", "n_supporting_targets", "n_nonself_targets", "n_bridging_chains", "best_target", "best_target_source",
+    "best_target_description", "best_target_organism", "best_chain_bits", "best_chain_evalue", "best_chain_tcov",
+    "best_chain_pident", "best_pident", "best_tcov", "best_nonself_target", "best_nonself_bits", "family",
+    "family_vote_frac", "family_basis", "best_target_family", "taxon_group_best", "family_distribution_topk",
+    "family_distribution_all", "lc_fraction", "low_complexity", "mito_contig", "self_only", "frame_shift_or_stop",
+    "partial_at_contig_edge", "segments", "best_chain_segments", "dist_prev_same_strand", "dist_next_same_strand",
+    "n_loci_same_best_target", "repeat_like"]
+SUMMARY_EMPTY_COLS = {
+    "summary_family": ["family", "n_loci", "n_clean"] + [f"n_{f}" for f in FLAGS] + ["median_best_tcov",
+                                                                                     "median_best_pident"],
+    "summary_taxon": ["taxon_group_best", "n_loci", "n_clean"],
+    "summary_family_taxon": ["family", "taxon_group_best", "n_loci"],
+    "summary_family_cluster": ["family_cluster", "n_loci", "n_clean"]}
+
+
+def region_summary(ann2: pd.DataFrame) -> pd.DataFrame:
+    """loci counts per region (pilot slice / rest of genome / all): total, clean, each flag."""
+    rows = []
+    groups = [("all", ann2)]
+    if "region" in ann2 and ann2["region"].astype(str).ne("").any():
+        groups += [(g, ann2[ann2["region"] == g]) for g in ("pilot", "rest")]
+    for g, d in groups:
+        r = dict(region=g, n_loci=len(d), n_clean=int(d["clean"].sum()))
+        for f in FLAGS:
+            r[f"n_{f}"] = int(d[f].sum())
+        rows.append(r)
+    return pd.DataFrame(rows)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--hits", action="append", required=True,
@@ -160,6 +205,15 @@ def main(argv=None):
     ap.add_argument("--prefix", default="loci")
     ap.add_argument("--chunksize", type=int, default=500_000)
     ap.add_argument("--unsorted", action="store_true")
+    ap.add_argument("--db-residues", action="append", default=[],
+                    help="SRC=N residues of the database searched for hit source SRC (default main=268904741 [c50], "
+                         "self=237604 [self set]); used only for the standardised E-value columns")
+    ap.add_argument("--ref-db-residues", type=float, default=REF_DB_RESIDUES_DEFAULT,
+                    help="reference database size for best_*_evalue_std (default: c50 = 268,904,741 residues)")
+    ap.add_argument("--support-clusters", help="support_clusters.tsv.gz (build_support_clusters.py)")
+    ap.add_argument("--pilot-contigs", help="contig ids of the 15-contig pilot slice (adds region column/summaries)")
+    ap.add_argument("--output-columns", choices=["v2", "legacy"], default="v2",
+                    help="legacy = exactly the columns of workflow/04_loci (no revision columns/files)")
     P = LL.Params()
     for f, v in vars(P).items():
         t = type(v) if v is not None else float
@@ -169,6 +223,13 @@ def main(argv=None):
             ap.add_argument("--" + f.replace("_", "-"), type=t, default=v)
     a = ap.parse_args(argv)
     p = LL.Params(**{f: getattr(a, f) for f in vars(P)})
+    if p.anchor_mode not in ("bits", "evalue"):
+        raise SystemExit("--anchor-mode must be bits or evalue")
+    db_res = dict(DB_RESIDUES_DEFAULT)
+    for kv in a.db_residues:
+        k, v = kv.split("=", 1)
+        db_res[k] = float(v)
+    v2 = a.output_columns == "v2"
     t0 = time.time()
     out = Path(a.outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -194,6 +255,8 @@ def main(argv=None):
             qc[f"{source}.hsps_anchor"] += int(h["anchor"].sum())
             qc[f"{source}.hsps_member"] += int(h["member"].sum())
             qc[f"{source}.hsps_fail_evalue"] += int((h["evalue"] > p.evalue).sum())
+            if v2:
+                qc[f"{source}.hsps_fail_bits"] += int((h["bits"] < p.min_bits).sum())
             qc[f"{source}.hsps_fail_pident"] += int((h["pident"] < p.min_pident).sum())
             qc[f"{source}.hsps_fail_alnlen"] += int((h["alnlen"] < p.min_alnlen).sum())
             qc[f"{source}.contigs_with_hsps"] += 1
@@ -210,6 +273,18 @@ def main(argv=None):
     for c in mito_ids:
         hdrs[c] = hdrs.get(c, c) + " mitochondrion(listed)"
     ann = LL.annotate_loci(loci, chains, meta, genome, hdrs, p) if len(loci) else pd.DataFrame()
+    pilot = None
+    if v2:
+        chains["best_evalue_std"] = LL.standardise_evalues(chains, db_res, a.ref_db_residues)
+        support = None
+        if a.support_clusters:
+            sc = pd.read_csv(a.support_clusters, sep="\t", usecols=["accession", "support_cluster"], dtype=str)
+            support = sc.set_index("accession")["support_cluster"]
+        pilot = set(l.strip() for l in open(a.pilot_contigs) if l.strip()) if a.pilot_contigs else None
+        if len(ann):
+            ann = LL.annotate_loci_v2(ann, loci, chains, meta, support, p, pilot)
+        else:  # zero loci is a RESULT (e.g. a negative control): header-only table, same columns as a non-empty run
+            ann = pd.DataFrame(columns=LEGACY_LOCUS_COLS + LL.V2_LOCUS_COLS)
     t_loci = time.time()
 
     # ---------------- outputs ----------------
@@ -252,6 +327,18 @@ def main(argv=None):
         write_tsv(tax.sort_values("n_loci", ascending=False), f"{pre}.summary_taxon.tsv")
         ft = ann2.groupby(["family", "taxon_group_best"]).size().rename("n_loci").reset_index()
         write_tsv(ft.sort_values("n_loci", ascending=False), f"{pre}.summary_family_taxon.tsv")
+        if v2:
+            region_summary(ann2).to_csv(f"{pre}.summary_region.tsv", sep="\t", index=False)
+            fc = ann2.groupby("family_cluster").agg(n_loci=("locus_id", "size"), n_clean=("clean", "sum")).reset_index()
+            write_tsv(fc.sort_values("n_loci", ascending=False), f"{pre}.summary_family_cluster.tsv")
+    elif v2:  # zero loci: the same files, empty but schema-correct (bed without rows, gff3 with its version line)
+        open(f"{pre}.loci.bed", "w").close()
+        with open(f"{pre}.loci.gff3", "w") as fh:
+            fh.write("##gff-version 3\n")
+        for name, cols_ in SUMMARY_EMPTY_COLS.items():
+            write_tsv(pd.DataFrame(columns=cols_), f"{pre}.{name}.tsv")
+        region_summary(ann.assign(clean=pd.Series(dtype=bool))).to_csv(f"{pre}.summary_region.tsv", sep="\t",
+                                                                        index=False)
     # QC
     qc["chains_total"] = len(chains)
     qc["loci_total"] = len(ann)
@@ -269,8 +356,32 @@ def main(argv=None):
         for k, v in qc.items():
             fh.write(f"{k}\t{v}\n")
     with open(f"{pre}.params.json", "w") as fh:
+        extra = {}
+        if v2:
+            if p.anchor_mode == "bits":
+                rule = (f"anchor HSP: bits >= {p.min_bits:g} & identity >= {p.min_pident:g} % & alignment >= "
+                        f"{p.min_alnlen} aa; member HSP: bits >= {p.member_min_bits:g}")
+            else:
+                rule = (f"anchor HSP: per-ORF E <= {p.evalue:g} & identity >= {p.min_pident:g} % & alignment >= "
+                        f"{p.min_alnlen} aa; member HSP: per-ORF E <= {p.member_evalue:g}")
+            extra = dict(anchor_mode=p.anchor_mode, anchor_rule=rule,
+                         search_space_statement=(
+                             "MMseqs2 E-values are per ORF (query = stop-to-stop ORF, >= 30 codons) and per database: "
+                             "E = N_db * m_eff(ORF length, score) * 2^-bits (ALP finite-size correction). A bit score "
+                             "of 63 corresponds to per-ORF E = 1.4e-10 against c50 for a 150-codon ORF (2e-12 / 2e-8 "
+                             "for 50 / 1000 codons), 1.2e-13 against the self set, and ~4e-6 for a per-contig BLASTX "
+                             "search (68-kb contig, 2024 library); see "
+                             "results/loci_validation/thresholds_bitscore_derivation.md"),
+                         db_residues=db_res, ref_db_residues=a.ref_db_residues,
+                         evalue_columns=dict(best_chain_evalue="per-ORF E-value of the best chain's best HSP, in the "
+                                             "search space of its own database (best_chain_evalue_db)",
+                                             best_chain_evalue_std="the same rescaled to ref_db_residues: "
+                                             "E * ref_db_residues / db_residues[source]"),
+                         support_clusters=a.support_clusters, pilot_contigs=a.pilot_contigs,
+                         output_columns=a.output_columns)
         json.dump(dict(params=vars(p), hits=a.hits, metadata=a.metadata, genome=a.genome,
-                       meta_cols=cols, self_taxid=a.self_taxid, self_organism_regex=a.self_organism_regex), fh, indent=1)
+                       meta_cols=cols, self_taxid=a.self_taxid, self_organism_regex=a.self_organism_regex, **extra),
+                  fh, indent=1)
     print(f"[hsp_to_loci] {sum(v for k, v in qc.items() if k.endswith('.hsps_total'))} HSPs -> {len(chains)} chains "
           f"-> {len(ann)} loci in {time.time() - t0:.1f}s; outputs {pre}.*", file=sys.stderr)
     return 0

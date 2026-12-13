@@ -35,7 +35,7 @@ EX3 = [(0, 210, 1, 70), (600, 270, 71, 160), (1200, 300, 161, 260)]
 
 def test_different_targets_same_gene_one_locus():
     rows = gene("T1", 1000, EX3, 260) + gene("T2", 1000, EX3, 260, bits=60)
-    ann, _ = run(rows)
+    ann, _ = run(rows, anchor_mode="evalue")
     assert len(ann) == 1 and ann.iloc[0].n_supporting_targets == 2 and ann.iloc[0].best_target == "T1"
 
 

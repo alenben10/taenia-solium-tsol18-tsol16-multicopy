@@ -18,7 +18,7 @@ import validate_synth
 
 REPO = Path(__file__).resolve().parents[2]
 NEXT = REPO / "workflow" / "04_loci_next"
-OLD = REPO / "workflow" / "04_loci"
+OLD = REPO / "workflow" / "04_loci" / "superseded_production_evalue" / "04_loci"  # production code after the migration
 DATA = Path(__file__).parent / "data"
 ENV = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", CUDA_VISIBLE_DEVICES="")
 LEGACY_FILES = ["loci.tsv", "chains.tsv", "loci.bed", "loci.gff3", "summary_family.tsv", "summary_taxon.tsv",

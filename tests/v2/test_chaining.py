@@ -25,13 +25,13 @@ def chains_of(rows, **kw):
 
 
 def test_normalise_minus_strand_and_thresholds():
-    p = LL.Params()
+    p = LL.Params(anchor_mode="evalue")
     h = LL.normalise_hsps(pd.DataFrame([hsp(qstart=2000, qend=1701, evalue=1e-5),
                                         hsp(pident=29.9), hsp(alnlen=49), hsp()]), p)
     assert h.loc[0, "strand"] == "-" and h.loc[0, "gstart"] == 1701 and h.loc[0, "gend"] == 2000
     assert list(h["anchor"]) == [False, False, False, True]   # E, identity, length thresholds
     assert list(h["member"]) == [True, True, True, True]      # all pass the permissive member E
-    p2 = LL.Params(min_bits=250)
+    p2 = LL.Params(anchor_mode="evalue", evalue_mode_min_bits=250)
     assert not LL.normalise_hsps(pd.DataFrame([hsp()]), p2)["anchor"].any()
 
 
@@ -101,13 +101,13 @@ def test_frameshift_and_stop_detection():
 def test_chain_requires_an_anchor():
     weak = [hsp(qstart=1000, qend=1299, evalue=1e-5, tstart=1, tend=100),
             hsp(qstart=1900, qend=2199, evalue=1e-6, tstart=101, tend=200)]
-    assert chains_of(weak).empty
+    assert chains_of(weak, anchor_mode="evalue").empty
     # a strong exon rescues weak exons of the same gene (members)
     rows = weak + [hsp(qstart=2800, qend=3099, tstart=201, tend=300, evalue=1e-40)]
-    c = chains_of(rows)
+    c = chains_of(rows, anchor_mode="evalue")
     assert len(c) == 1 and c.iloc[0].n_hsps == 3 and c.iloc[0].n_anchor == 1
     # strict mode: only anchors are chained
-    c = chains_of(rows, strict_members=True)
+    c = chains_of(rows, anchor_mode="evalue", strict_members=True)
     assert len(c) == 1 and c.iloc[0].n_hsps == 1
 
 

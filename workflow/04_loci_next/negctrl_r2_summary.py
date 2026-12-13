@@ -76,6 +76,11 @@ def poisson_upper_one_sided(n: int, conf: float = 0.95) -> float:
     return float(chi2.ppf(conf, 2 * n + 2) / 2)
 
 
+def portable(s: str) -> str:
+    """no machine path in written results (tests/v2/test_repo_paths.py): repository paths relative to its root."""
+    return str(s).replace(str(REPO) + "/", "").replace(str(Path.home()) + "/", "~/")
+
+
 def as_bool(s: pd.Series) -> pd.Series:
     return s.astype(str).str.lower().isin(["true", "1"])
 
@@ -250,7 +255,7 @@ def summarize(a) -> int:
     for c in ctrls:
         for k, v in control_counts(c).items():
             cnt_rows.append(dict(sequence=c["kind"], dataset=c["ds"], metric=k, value=v,
-                                 source=f"{c['ds']} control search + fixed-rule loci (view {c['view']})"))
+                                 source=portable(f"{c['ds']} control search + fixed-rule loci (view {c['view']})")))
     fwd = forward_reference(Path(a.forward_contigs)) if a.forward_contigs else None
     if fwd:
         src = "production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final"
@@ -393,7 +398,7 @@ def write_readme(out, ctrls, T, fwd, obs, a, wbps_bp, sizes):
              "membership.\n* `negctrl_search_counts.tsv` -- search/locus counts of the controls and the forward "
              "reference.\n* `negctrl_params_identity.tsv` -- search parameter identity with production.\n"
              "* `negctrl_rule_identity.tsv` -- fixed-rule code identity of the control view.\n")
-    (out / "README.md").write_text("\n".join(L) + "\n")
+    (out / "README.md").write_text(portable("\n".join(L) + "\n"))
 
 
 def main(argv=None):

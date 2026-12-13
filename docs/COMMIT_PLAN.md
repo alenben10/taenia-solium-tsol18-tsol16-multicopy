@@ -4,6 +4,29 @@
 Status 2026-12-12 15:45 (WP2-D, `d2_smoke_hygiene`): the owner made the checkpoint commit `db8a989` (12 Dec 13:22,
 branch `redesign`) that tracks the whole v2 tree as it stood before round 2. This plan covers what has changed since.
 
+## State at the close of round 2 (final integration, 2026-12-13) - read this first
+
+* Checkpoint commits exist: `db8a989` (tag `round1-closed`) and `089b61f` (13 Dec 11:23, orchestrator, work in progress).
+  Everything written after 11:23 (final four-assembly join, phase-B outputs, migration, keyed documents, final verify
+  stamp) is uncommitted; refresh the candidate list with `python -B workflow/repo_tools/commit_candidates.py`
+  (the verify pass of `workflow/regenerate_all.sh` already runs it) and check `git add -n -A` against
+  `manifests/repo_commit_candidates.tsv`.
+* The production search has ended and the `_next` locus code is MIGRATED (ruling 14): `workflow/03_search`,
+  `workflow/04_loci`, `workflow/07_run` now carry the path rewrite and the fixed-rule code; the old code is in
+  `workflow/04_loci/superseded_production_evalue/`; `manifests/search_code_manifest.tsv` was rewritten and
+  `write_search_code_manifest.py --check` reports no difference. The section "Safety while the production search
+  runs" below is history.
+* `results/loci_validation/` is back at its tracked path (the 202 deletions are gone); the row "resolve first" of the
+  table below is resolved.
+* RESOLVE BEFORE COMMITTING: `manuscript/sections/01_introduction_refs.tsv` (writing team) contains local attachment
+  paths under the home directory; `manifests/repo_abs_paths_exceptions.tsv` has a TEMPORARY row for it - fix the file,
+  delete the row.
+* Suggested commits (owner / orchestrator; no push): (1) code + tests + config/frozen (freeze 2) + workflow tables;
+  (2) results, manifests (stamp, timings, accessions, deposit manifest, search-code manifest); (3) reviews/round2 and
+  the keyed documents; (4) figures / tables / manuscript by their teams; then tag (e.g. `round2-closed`).
+  Separate later commit: `bash workflow/repo_tools/relocate_legacy_2024.sh --execute --verify` (owner approval).
+* Smoke bundle: see `reviews/round2/implementation/team_final_integration.md` section 9.
+
 ## Safety while the production search runs
 
 * `git add` and `git commit` only read working-tree files and write inside `.git/`; they never touch

@@ -35,7 +35,7 @@
    "key": "B",
    "title": "B. Evidence from reads and RNA",
    "n_rows": 13,
-   "n_columns": 10,
+   "n_columns": 9,
    "printed": "all",
    "excerpt": null,
    "columns": [
@@ -44,22 +44,20 @@
     "egg",
     "coding",
     "utr",
-    "eggw",
     "depth",
     "kmer",
     "ncod",
     "pub"
    ],
    "widths_mm": [
+    26.6,
+    37.4,
+    38.3,
+    38.3,
+    25.9,
     23.9,
-    31.7,
-    33.0,
-    33.0,
-    35.1,
-    22.8,
-    21.7,
-    33.0,
-    32.9
+    38.2,
+    38.4
    ]
   },
   {
@@ -99,7 +97,6 @@
   "gene_models",
   "stage_tsol",
   "t_copy_number",
-  "ts_egg_evidence",
   "ts_gene_models",
   "ts_variant_reads"
  ],
@@ -114,15 +111,14 @@
    "c": "Unnamed model shown because the locus pair of Tsol15 is compared with it ({ref:gene_models}).",
    "d": "Class on the selected model, the scale of {ref:stage_tsol.A}: unique spliced fragments in the two stool-derived egg libraries (mostly genomic DNA) on the coding introns and the UTR introns of the selected model; a gene without spliced reads is not shown to be silent.",
    "e": "Introns in the untranslated regions of the selected model, observed in the RNA-seq reads.",
-   "f": "Class of the WBPS19 annotated introns on the genome-wide calibrated scale of {ref:ts_egg_evidence}; it differs from the selected-model class where the selected model or its UTR introns differ from the annotation.",
-   "g": "Median of the five interpretable libraries, copies per haploid genome (the locus of TSOL18: 4–5 complete units by the joint estimate, {ref:t_copy_number}).",
-   "h": "Range of the two Peruvian genotype 1 libraries (median count of assembly-unique 25-mers over the single-copy baseline); the GA IIx library is not used for locus k-mers.",
-   "i": "Coding published sites of the locus with the published base on at least one read in a library, of the sites counted.",
-   "j": "Reads with the published variant base, range over the five interpretable libraries (three genotypes and the Mexican pool); base quality at least 20, duplicates excluded; counts per library and material in {ref:ts_variant_reads}. Within the genotypes where they are seen these are paralogous sequence variants.",
-   "k": "The published base is at A88V, R87S on 7/129, 3/120 fragments of Mexican genotype A, GA IIx, against 17–44% in the other interpretable libraries at the same sites: copy content differs between the libraries at this locus.",
-   "l": "Deleted in Peruvian genotype 1 (homozygous deletion, read depth and k-mers); the median includes the Mexican libraries.",
-   "m": "Reference of the published result; the quoted results, verified against the papers, are in {ref:ts_gene_models}.",
-   "n": "Identity of the selected T. solium model to the counterpart model; not computed for fragments."
+   "f": "Median of the five interpretable libraries, copies per haploid genome (the locus of TSOL18: 4–5 complete units by the joint estimate, {ref:t_copy_number}).",
+   "g": "Range of the two Peruvian genotype 1 libraries (median count of assembly-unique 25-mers over the single-copy baseline); the GA IIx library is not used for locus k-mers.",
+   "h": "Coding published sites of the locus with the published base on at least one read in a library, of the sites counted.",
+   "i": "Reads with the published variant base, range over the five interpretable libraries (three genotypes and the Mexican pool); base quality at least 20, duplicates excluded; counts per library and material in {ref:ts_variant_reads}. Within the genotypes where they are seen these are paralogous sequence variants.",
+   "j": "The published base is at A88V, R87S on 7/129, 3/120 fragments of Mexican genotype A, GA IIx, against 17–44% in the other interpretable libraries at the same sites: copy content differs between the libraries at this locus.",
+   "k": "Deleted in Peruvian genotype 1 (homozygous deletion, read depth and k-mers); the median includes the Mexican libraries.",
+   "l": "Reference of the published result; the quoted results, verified against the papers, are in {ref:ts_gene_models}.",
+   "m": "Identity of the selected T. solium model to the counterpart model; not computed for fragments."
   },
   "general": [
    "Descriptive; no ranking. Named type: rule-based type of the best OAF unit ('divergent, nearest type X' for units without a named type). All family gene models are in {ref:ts_gene_models}."
@@ -185,7 +181,7 @@
    "producer": "workflow/06_expression/31_egg_splice_selected_models.py"
   }
  ],
- "time": "2026-12-13T11:20:02-05:00",
+ "time": "2026-12-13T11:26:57-05:00",
  "docx": {
   "template": "tables/template/reference.docx",
   "orientation": "landscape",

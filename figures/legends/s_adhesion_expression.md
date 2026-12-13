@@ -6,6 +6,6 @@ Rows: the adhesion-domain families of the strict set and the FnIII-like oncosphe
 
 (B) Share of the family's gene models with TPM ≥ 1.
 
-(C) Gene models per egg RNA evidence class (unique spliced fragments in the two egg libraries, on the genome-wide scale of annotated introns; TPM is not used for eggs). Per-gene values: {ref:ts_adhesion_gene_expression}.
+(C) Gene models per egg RNA evidence class (unique spliced fragments in the two egg libraries; TPM is not used for eggs). OAF row: class of the selected model, over its coding and untranslated-region introns ({ref:ts_gene_models}); other families: on the introns of the WBPS19 annotation, genome-wide scale. Per-gene values: {ref:ts_adhesion_gene_expression}.
 
 TPM, transcripts per million.

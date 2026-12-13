@@ -15,6 +15,7 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import _suppB as B  # noqa: E402
@@ -39,6 +40,27 @@ def _name(n):
     return B.retire(n)
 
 
+OAF_FAMILY = "taeniid_onco_antigen"
+
+
+def oaf_selected_classes(genes):
+    """HANDOVER (S-006): the egg RNA evidence class of the oncosphere-antigen family is the class of the SELECTED
+    model (coding and UTR introns; family member table); the class counts on the WBPS19 annotation are a superseded
+    basis and are not printed. Returns {gene_id: class} for the given OAF genes; counts asserted against the keys."""
+    fmt = figio.load("family_member_table", usecols=["gene_id", "row_type", "egg_rna_evidence_selected_model"])
+    fmt = fmt[fmt["row_type"] == "gene"].set_index("gene_id")["egg_rna_evidence_selected_model"].astype(str)
+    missing = sorted(set(genes) - set(fmt.index))
+    if missing:
+        raise AssertionError(f"OAF genes without a row in the family member table: {missing[:5]}")
+    out = {g: fmt[g] for g in genes}
+    counts = pd.Series(out).value_counts()
+    for cls in list(B.EGG_CLASS):
+        key = int(float(textlib.value(f"egg_class_oaf42_new_{cls}")))
+        if int(counts.get(cls, 0)) != key:
+            raise AssertionError(f"OAF egg class {cls}: {int(counts.get(cls, 0))} models, key {key}")
+    return out
+
+
 def main():
     master = figio.load("adhesome_master", low_memory=False)
     canon = figio.load("adhesome_counts_canonical")
@@ -60,11 +82,14 @@ def main():
     n_lib = lib.groupby("stage_group").run.size()
     fam_rank = {f: i for i, f in enumerate(cfg.family_id)}
     st["_r"] = st.primary_family.map(lambda f: fam_rank.get(f, len(fam_rank)))
+    oaf_sel = oaf_selected_classes(sorted(st.loc[st.primary_family == OAF_FAMILY, "gene_id"]))
     rows = []
     for r in st.sort_values(["_r", "gene_id"]).itertuples():
         fam = N.adhesion_family(r.primary_family) if r.primary_family in N.ADHESION_FAMILIES else str(r.primary_family)
         withheld = UNRELIABLE in str(r.expression_reliability_flag)
         ev = str(e.loc[r.gene_id, "egg_rna_evidence"])
+        if r.primary_family == OAF_FAMILY:
+            ev = oaf_sel[r.gene_id]
         egg_cls = B.EGG_CLASS.get(ev, B.EGG_CLASS.get("not_assessable_single_exon") if ev == "not_assessable" else ev)
         row = dict(family=fam, gene=r.gene_id,
                    name=_name(r.corrected_name),
@@ -80,7 +105,8 @@ def main():
     labels.update({s.value: f"{s.label} (n = {int(n_lib.get(s.value, 0))}), mean TPM" for s in tpm_stages})
     notes = {"family": "primary adhesion-domain family (census order)", "gene": "WBPS19 gene identifier",
              "name": "published name where one exists", "egg": "egg RNA evidence class from unique spliced fragments "
-             "in the two stool-derived egg libraries (TPM is not used for eggs)"}
+             "in the two stool-derived egg libraries (TPM is not used for eggs); oncosphere-antigen family: class of "
+             "the selected model, coding and untranslated-region introns; other families: on the WBPS19 annotation"}
     notes.update({s.value: f"mean TPM over the {int(n_lib.get(s.value, 0))} libraries of the stage group"
                   for s in tpm_stages})
     n_w = int(st.expression_reliability_flag.fillna("").str.contains(UNRELIABLE).sum())
@@ -90,7 +116,10 @@ def main():
                                  "or differs from the selected model; their spliced-read support per stage is in "
                                  "{ref:stage_tsol}.", key="withheld"),),
             footnotes=("TPM: transcripts per million, mean over the libraries of a stage group; rows are not compared "
-                       "between studies.",),
+                       "between studies.",
+                       "Egg RNA evidence class: for the genes of the oncosphere-antigen family, the class of the selected "
+                       "model over its coding and untranslated-region introns ({ref:ts_gene_models}); for all other "
+                       "genes, the class on the introns of the WBPS19 annotation."),
             column_labels=labels, column_notes=notes, group_column="family",
             number_formats={s.value: B.fx_format for s in tpm_stages}, identifier_columns=("gene",))
 

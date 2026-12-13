@@ -1,7 +1,7 @@
 {
  "figure_id": "FigS23",
  "script": "workflow/18_figures/figS_adhesion_expression.py",
- "script_sha256": "efff148c8690c2ff21d8463ef065a3fa34d67155e149f0cb451cbfdb9f7c2596",
+ "script_sha256": "979c905ba0853e556eeab6068254a08296924d9fc3f9fe84320739f25af7d808",
  "width_mm": 170.0,
  "height_mm": 190.0,
  "colour_scale": null,
@@ -66,7 +66,12 @@
   12.0
  ],
  "numbers": {
-  "adhesome_strict": 168
+  "adhesome_strict": 168,
+  "egg_class_oaf42_new_spliced_replicated_strong": 6,
+  "egg_class_oaf42_new_spliced_replicated": 2,
+  "egg_class_oaf42_new_spliced_one_library": 1,
+  "egg_class_oaf42_new_no_spliced_read_multiexon": 29,
+  "egg_class_oaf42_new_not_assessable_single_exon": 4
  },
  "numbers_tables": {
   "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
@@ -104,6 +109,11 @@
    "path": "manifests/rnaseq_samples.tsv",
    "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
    "mtime": 1797050003.0817716
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": 1797177858.7384365
   }
  ],
  "files": {
@@ -113,12 +123,12 @@
   "png": "FigS23.png",
   "tif": "FigS23.tif"
  },
- "data_sha256": "fecf06361c3dad9fab5a54ac7d329d35fb1205aba9c1ad9dd8415f71af5ef939",
+ "data_sha256": "047e093b0c2c2db8b13dec80eee4924bcf25ab1feeb815ca7c46251d4c79195e",
  "tif_dpi": 600,
  "previews": {
   "grey": "previews/FigS23.grey.png",
   "protan": "previews/FigS23.protan.png",
   "deutan": "previews/FigS23.deutan.png"
  },
- "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+ "git_commit": "089b61f6930d0355d3f118dc652ea1e0f75aebec"
 }
