@@ -194,92 +194,92 @@ data/search_validation/negctrl_r2/view/workflow/15_structure/README.md	added	964
 data/search_validation/negctrl_r2/view/workflow/17_conservation/README.md	added	4757	data	WP2-E	commit	
 data/search_validation/negctrl_r2/view/workflow/18_figures/inventory/retired_old_ids/README.md	added	470	data	WP2-E	commit	
 data/search_validation/negctrl_r2/view/workflow/README.md	added	17919	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/README.md	new	17010	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/README.md	new	4846	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/history/freeze1/README.md	new	3326	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/round0_baseline/README.md	new	3012	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/round0_baseline/superseded_round0/README.md	new	3304	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/envs/README.md	new	8980	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/data_fcs_summary.tsv	new	1397	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/data_manifest.tsv	new	42945	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/data_proteome_summary.tsv	new	1475	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/deposit_manifest.tsv	new	1786075	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/outgroup_manifest.tsv	new	7611	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/repo_deposit_manifest.tsv	new	430355	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/repo_deposit_summary.tsv	new	523	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/manifests/search_code_manifest.tsv	new	18522	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/tests/README.md	new	4333	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/01_data/README.md	new	4710	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/02_library/README.md	new	10651	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/03_search/README.md	new	13346	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci/README.md	new	11737	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci_next/README.md	new	27985	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci_next/migration_staging/README.md	new	1200	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci_next/migration_staging/files/workflow/04_loci/superseded_production_evalue/README.md	new	3883	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/05_domains/README.md	new	7026	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/06_expression/README.md	new	40232	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/07_run/README.md	new	6201	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/08_adhesome/README.md	new	37196	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/08_adhesome/outgroups/README.md	new	12213	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/09_orthology/README.md	new	32288	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/10_antigen_family/README.md	new	23722	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/10_antigen_family/superseded_round0/README.md	new	1962	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/README.md	new	31822	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/README.md	new	20822	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/inputs_phase1/README.md	new	923	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/inputs_round0/MANIFEST.tsv	new	920	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/inputs_round2/MANIFEST.tsv	new	2112	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/12_reads/README.md	new	37377	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/13_xspecies_expression/README.md	new	12378	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/14_host_interface/README.md	new	19715	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/15_structure/README.md	new	9642	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/17_conservation/README.md	new	4757	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/18_figures/inventory/retired_old_ids/README.md	new	470	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_baseline/workflow/README.md	new	17919	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/README.md	new	17010	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/README.md	new	4846	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/history/freeze1/README.md	new	3326	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/round0_baseline/README.md	new	3012	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/round0_baseline/superseded_round0/README.md	new	3304	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/envs/README.md	new	8980	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/data_fcs_summary.tsv	new	1397	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/data_manifest.tsv	new	42945	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/data_proteome_summary.tsv	new	1475	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/deposit_manifest.tsv	new	1786075	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/outgroup_manifest.tsv	new	7611	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/repo_deposit_manifest.tsv	new	430355	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/repo_deposit_summary.tsv	new	523	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/manifests/search_code_manifest.tsv	new	18522	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/tests/README.md	new	4333	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/01_data/README.md	new	4710	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/02_library/README.md	new	10651	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/03_search/README.md	new	13346	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci/README.md	new	27985	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci/superseded_production_evalue/04_loci/README.md	new	11737	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci/superseded_production_evalue/README.md	new	3883	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci_next/README.md	new	27985	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci_next/migration_staging/README.md	new	1200	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci_next/migration_staging/files/workflow/04_loci/superseded_production_evalue/README.md	new	3883	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/05_domains/README.md	new	7026	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/06_expression/README.md	new	40232	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/07_run/README.md	new	6133	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/08_adhesome/README.md	new	37196	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/08_adhesome/outgroups/README.md	new	12213	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/09_orthology/README.md	new	32288	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/10_antigen_family/README.md	new	23722	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/10_antigen_family/superseded_round0/README.md	new	1962	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/README.md	new	31822	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/README.md	new	20822	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/inputs_phase1/README.md	new	923	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/inputs_round0/MANIFEST.tsv	new	920	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/inputs_round2/MANIFEST.tsv	new	2112	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/12_reads/README.md	new	37377	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/13_xspecies_expression/README.md	new	12378	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/14_host_interface/README.md	new	19715	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/15_structure/README.md	new	9642	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/17_conservation/README.md	new	4757	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/18_figures/inventory/retired_old_ids/README.md	new	470	data	WP2-E	commit	
-data/search_validation/post_driver/migrate/scratch_migrated/workflow/README.md	new	17919	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/README.md	added	17010	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/README.md	added	4846	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/history/freeze1/README.md	added	3326	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/round0_baseline/README.md	added	3012	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/config/frozen/round0_baseline/superseded_round0/README.md	added	3304	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/envs/README.md	added	8980	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/data_fcs_summary.tsv	added	1397	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/data_manifest.tsv	added	42945	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/data_proteome_summary.tsv	added	1475	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/deposit_manifest.tsv	added	1786075	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/outgroup_manifest.tsv	added	7611	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/repo_deposit_manifest.tsv	added	430355	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/repo_deposit_summary.tsv	added	523	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/manifests/search_code_manifest.tsv	added	18522	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/tests/README.md	added	4333	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/01_data/README.md	added	4710	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/02_library/README.md	added	10651	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/03_search/README.md	added	13346	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci/README.md	added	11737	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci_next/README.md	added	27985	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci_next/migration_staging/README.md	added	1200	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/04_loci_next/migration_staging/files/workflow/04_loci/superseded_production_evalue/README.md	added	3883	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/05_domains/README.md	added	7026	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/06_expression/README.md	added	40232	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/07_run/README.md	added	6201	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/08_adhesome/README.md	added	37196	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/08_adhesome/outgroups/README.md	added	12213	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/09_orthology/README.md	added	32288	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/10_antigen_family/README.md	added	23722	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/10_antigen_family/superseded_round0/README.md	added	1962	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/README.md	added	31822	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/README.md	added	20822	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/inputs_phase1/README.md	added	923	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/inputs_round0/MANIFEST.tsv	added	920	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/11_integration/gene_models/inputs_round2/MANIFEST.tsv	added	2112	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/12_reads/README.md	added	37377	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/13_xspecies_expression/README.md	added	12378	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/14_host_interface/README.md	added	19715	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/15_structure/README.md	added	9642	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/17_conservation/README.md	added	4757	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/18_figures/inventory/retired_old_ids/README.md	added	470	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_baseline/workflow/README.md	added	17919	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/README.md	added	17010	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/README.md	added	4846	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/history/freeze1/README.md	added	3326	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/round0_baseline/README.md	added	3012	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/config/frozen/round0_baseline/superseded_round0/README.md	added	3304	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/envs/README.md	added	8980	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/data_fcs_summary.tsv	added	1397	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/data_manifest.tsv	added	42945	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/data_proteome_summary.tsv	added	1475	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/deposit_manifest.tsv	added	1786075	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/outgroup_manifest.tsv	added	7611	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/repo_deposit_manifest.tsv	added	430355	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/repo_deposit_summary.tsv	added	523	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/manifests/search_code_manifest.tsv	added	18522	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/tests/README.md	added	4333	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/01_data/README.md	added	4710	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/02_library/README.md	added	10651	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/03_search/README.md	added	13346	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci/README.md	added	27985	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci/superseded_production_evalue/04_loci/README.md	added	11737	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci/superseded_production_evalue/README.md	added	3883	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci_next/README.md	added	27985	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci_next/migration_staging/README.md	added	1200	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/04_loci_next/migration_staging/files/workflow/04_loci/superseded_production_evalue/README.md	added	3883	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/05_domains/README.md	added	7026	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/06_expression/README.md	added	40232	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/07_run/README.md	added	6133	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/08_adhesome/README.md	added	37196	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/08_adhesome/outgroups/README.md	added	12213	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/09_orthology/README.md	added	32288	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/10_antigen_family/README.md	added	23722	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/10_antigen_family/superseded_round0/README.md	added	1962	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/README.md	added	31822	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/README.md	added	20822	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/inputs_phase1/README.md	added	923	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/inputs_round0/MANIFEST.tsv	added	920	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/11_integration/gene_models/inputs_round2/MANIFEST.tsv	added	2112	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/12_reads/README.md	added	37377	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/13_xspecies_expression/README.md	added	12378	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/14_host_interface/README.md	added	19715	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/15_structure/README.md	added	9642	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/17_conservation/README.md	added	4757	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/18_figures/inventory/retired_old_ids/README.md	added	470	data	WP2-E	commit	
+data/search_validation/post_driver/migrate/scratch_migrated/workflow/README.md	added	17919	data	WP2-E	commit	
 data/search_validation/post_driver_scratch/migrate_preflight/scratch_baseline/README.md	added	16114	data	WP2-E	commit	
 data/search_validation/post_driver_scratch/migrate_preflight/scratch_baseline/config/frozen/README.md	added	3326	data	WP2-E	commit	
 data/search_validation/post_driver_scratch/migrate_preflight/scratch_baseline/config/frozen/round0_baseline/README.md	added	3012	data	WP2-E	commit	
@@ -559,18 +559,18 @@ figures/final/Fig1.png	added	557300	figures	figures team	commit
 figures/final/Fig1.svg	added	97335	figures	figures team	commit	
 figures/final/Fig1.tif	added	1401292	figures	figures team	commit	
 figures/final/Fig1_data.tsv	added	36812	figures	figures team	commit	
-figures/final/Fig2.lint.json	added	8316	figures	figures team	commit	
-figures/final/Fig2.pdf	added	95407	figures	figures team	commit	
-figures/final/Fig2.png	added	393089	figures	figures team	commit	
-figures/final/Fig2.svg	added	408705	figures	figures team	commit	
-figures/final/Fig2.tif	added	1147706	figures	figures team	commit	
+figures/final/Fig2.lint.json	added	8159	figures	figures team	commit	
+figures/final/Fig2.pdf	added	98251	figures	figures team	commit	
+figures/final/Fig2.png	added	401306	figures	figures team	commit	
+figures/final/Fig2.svg	added	409363	figures	figures team	commit	
+figures/final/Fig2.tif	added	1189974	figures	figures team	commit	
 figures/final/Fig2_data.tsv	added	72645	figures	figures team	commit	
-figures/final/Fig3.lint.json	added	8491	figures	figures team	commit	
-figures/final/Fig3.pdf	added	134104	figures	figures team	commit	
-figures/final/Fig3.png	added	436461	figures	figures team	commit	
-figures/final/Fig3.svg	added	630680	figures	figures team	commit	
-figures/final/Fig3.tif	added	1134270	figures	figures team	commit	
-figures/final/Fig3_data.tsv	added	29862	figures	figures team	commit	
+figures/final/Fig3.lint.json	added	6840	figures	figures team	commit	
+figures/final/Fig3.pdf	added	135766	figures	figures team	commit	
+figures/final/Fig3.png	added	382015	figures	figures team	commit	
+figures/final/Fig3.svg	added	613834	figures	figures team	commit	
+figures/final/Fig3.tif	added	1057036	figures	figures team	commit	
+figures/final/Fig3_data.tsv	added	25017	figures	figures team	commit	
 figures/final/Fig4.lint.json	added	17353	figures	figures team	commit	
 figures/final/Fig4.pdf	added	57357	figures	figures team	commit	
 figures/final/Fig4.png	added	534144	figures	figures team	commit	
@@ -583,11 +583,11 @@ figures/final/Fig5.png	added	598940	figures	figures team	commit
 figures/final/Fig5.svg	added	200214	figures	figures team	commit	
 figures/final/Fig5.tif	added	1507422	figures	figures team	commit	
 figures/final/Fig5_data.tsv	added	71292	figures	figures team	commit	
-figures/final/Fig6.lint.json	added	14194	figures	figures team	commit	
-figures/final/Fig6.pdf	added	46550	figures	figures team	commit	
-figures/final/Fig6.png	added	470739	figures	figures team	commit	
-figures/final/Fig6.svg	added	107920	figures	figures team	commit	
-figures/final/Fig6.tif	added	1278804	figures	figures team	commit	
+figures/final/Fig6.lint.json	added	12754	figures	figures team	commit	
+figures/final/Fig6.pdf	added	45043	figures	figures team	commit	
+figures/final/Fig6.png	added	423910	figures	figures team	commit	
+figures/final/Fig6.svg	added	105589	figures	figures team	commit	
+figures/final/Fig6.tif	added	1225902	figures	figures team	commit	
 figures/final/Fig6_data.tsv	added	32392	figures	figures team	commit	
 figures/final/Fig7.lint.json	added	8156	figures	figures team	commit	
 figures/final/Fig7.pdf	added	59991	figures	figures team	commit	
@@ -755,13 +755,13 @@ figures/final/previews/Fig1.deutan.png	added	355725	figures	figures team	commit
 figures/final/previews/Fig1.grey.png	added	297047	figures	figures team	commit	
 figures/final/previews/Fig1.protan.png	added	355744	figures	figures team	commit	
 figures/final/previews/Fig1.raster.json	added	112	figures	figures team	commit	
-figures/final/previews/Fig2.deutan.png	added	267612	figures	figures team	commit	
-figures/final/previews/Fig2.grey.png	added	204172	figures	figures team	commit	
-figures/final/previews/Fig2.protan.png	added	267656	figures	figures team	commit	
+figures/final/previews/Fig2.deutan.png	added	271591	figures	figures team	commit	
+figures/final/previews/Fig2.grey.png	added	206300	figures	figures team	commit	
+figures/final/previews/Fig2.protan.png	added	271608	figures	figures team	commit	
 figures/final/previews/Fig2.raster.json	added	112	figures	figures team	commit	
-figures/final/previews/Fig3.deutan.png	added	270430	figures	figures team	commit	
-figures/final/previews/Fig3.grey.png	added	226737	figures	figures team	commit	
-figures/final/previews/Fig3.protan.png	added	270511	figures	figures team	commit	
+figures/final/previews/Fig3.deutan.png	added	238964	figures	figures team	commit	
+figures/final/previews/Fig3.grey.png	added	195941	figures	figures team	commit	
+figures/final/previews/Fig3.protan.png	added	239027	figures	figures team	commit	
 figures/final/previews/Fig3.raster.json	added	112	figures	figures team	commit	
 figures/final/previews/Fig4.deutan.png	added	339511	figures	figures team	commit	
 figures/final/previews/Fig4.grey.png	added	280543	figures	figures team	commit	
@@ -771,9 +771,9 @@ figures/final/previews/Fig5.deutan.png	added	374342	figures	figures team	commit
 figures/final/previews/Fig5.grey.png	added	318444	figures	figures team	commit	
 figures/final/previews/Fig5.protan.png	added	374403	figures	figures team	commit	
 figures/final/previews/Fig5.raster.json	added	112	figures	figures team	commit	
-figures/final/previews/Fig6.deutan.png	added	308053	figures	figures team	commit	
-figures/final/previews/Fig6.grey.png	added	244819	figures	figures team	commit	
-figures/final/previews/Fig6.protan.png	added	307901	figures	figures team	commit	
+figures/final/previews/Fig6.deutan.png	added	275348	figures	figures team	commit	
+figures/final/previews/Fig6.grey.png	added	211446	figures	figures team	commit	
+figures/final/previews/Fig6.protan.png	added	275366	figures	figures team	commit	
 figures/final/previews/Fig6.raster.json	added	112	figures	figures team	commit	
 figures/final/previews/Fig7.deutan.png	added	301471	figures	figures team	commit	
 figures/final/previews/Fig7.grey.png	added	263745	figures	figures team	commit	
@@ -883,7 +883,7 @@ figures/final/previews/FigS9.deutan.png	added	356213	figures	figures team	commit
 figures/final/previews/FigS9.grey.png	added	276368	figures	figures team	commit	
 figures/final/previews/FigS9.protan.png	added	356087	figures	figures team	commit	
 figures/final/previews/FigS9.raster.json	added	112	figures	figures team	commit	
-figures/final/validate_report.tsv	added	24285	figures	figures team	commit	
+figures/final/validate_report.tsv	added	29667	figures	figures team	commit	
 figures/graphical_abstract/GraphicalAbstract.lint.json	added	5250	figures	figures team	commit	
 figures/graphical_abstract/GraphicalAbstract.pdf	added	40781	figures	figures team	commit	
 figures/graphical_abstract/GraphicalAbstract.png	added	137770	figures	figures team	commit	
@@ -897,7 +897,7 @@ figures/graphical_abstract/previews/GraphicalAbstract.grey.png	added	70046	figur
 figures/graphical_abstract/previews/GraphicalAbstract.protan.png	added	87201	figures	figures team	commit	
 figures/graphical_abstract/previews/GraphicalAbstract.raster.json	added	112	figures	figures team	commit	
 figures/graphical_abstract/validate_report.tsv	added	1326	figures	figures team	commit	
-figures/legends.md	added	38229	figures	figures team	commit	
+figures/legends.md	added	38061	figures	figures team	commit	
 figures/legends/METHODS_NOTES.md	added	8037	figures	figures team	commit	
 figures/legends/copy_number.md	added	2042	figures	figures team	commit	
 figures/legends/design.md	added	1628	figures	figures team	commit	
@@ -919,7 +919,7 @@ figures/legends/drafts/stage_tsol.md	added	1304	figures	figures team	commit
 figures/legends/family.md	added	2260	figures	figures team	commit	
 figures/legends/gene_models.md	added	1928	figures	figures team	commit	
 figures/legends/graphical_abstract.md	added	394	figures	figures team	commit	
-figures/legends/locus.md	added	1904	figures	figures team	commit	
+figures/legends/locus.md	added	1732	figures	figures team	commit	
 figures/legends/retired/Fig1.md	added	6406	figures	figures team	commit	
 figures/legends/retired/Fig2.md	added	7047	figures	figures team	commit	
 figures/legends/retired/Fig3.md	added	8053	figures	figures team	commit	
@@ -974,7 +974,7 @@ figures/legends/s_synteny_arrays.md	added	1163	figures	figures team	commit
 figures/legends/s_xsp_copy_number.md	added	1195	figures	figures team	commit	
 figures/legends/stage_taeniids.md	added	1499	figures	figures team	commit	
 figures/legends/stage_tsol.md	added	1812	figures	figures team	commit	
-figures/legends/unit_species.md	added	1677	figures	figures team	commit	
+figures/legends/unit_species.md	added	1681	figures	figures team	commit	
 figures/logs/Fig1.log	added	732	figures	figures team	commit	
 figures/logs/Fig2.log	added	341	figures	figures team	commit	
 figures/logs/Fig3.log	added	605	figures	figures team	commit	
@@ -1049,7 +1049,7 @@ figures/logs/derive_figS6_synteny_rows.log	added	5733	figures	figures team	commi
 figures/logs/legends_check.tsv	added	4274	figures	figures team	commit	
 figures/logs/validate_GraphicalAbstract.log	added	1765	figures	figures team	commit	
 figures/logs/validate_draft.log	added	13976	figures	figures team	commit	
-figures/logs/validate_final.log	added	23689	figures	figures team	commit	
+figures/logs/validate_final.log	added	29072	figures	figures team	commit	
 figures/plan/FIGURE_PLAN.md	added	34082	figures	figures team	commit	
 figures/plan/consistency_rules.md	added	22364	figures	figures team	commit	
 figures/plan/existing_figures_verdict.tsv	added	17049	figures	figures team	commit	
@@ -1556,12 +1556,12 @@ manifests/public_data_accessions.tsv	added	185762	manifests	WP2-D	commit
 manifests/reads_r2_outputs.tsv	added	72505	manifests	WP2-B	commit	
 manifests/reads_xspecies_runs.tsv	added	4030	manifests	WP2-B	commit	
 manifests/regeneration_stamp.tsv	added	27414	manifests	WP2-D	commit	
-manifests/regeneration_timings.tsv	added	108594	manifests	WP2-D	commit	
+manifests/regeneration_timings.tsv	added	124157	manifests	WP2-D	commit	
 manifests/repo_abs_paths_counts.tsv	modified	1335	manifests	WP2-D	commit	
 manifests/repo_abs_paths_exceptions.tsv	added	4893	manifests	WP2-D	commit	
 manifests/repo_abs_paths_inventory.tsv	modified	86840	manifests	WP2-D	commit	
 manifests/repo_abs_paths_rewrite_plan.tsv	modified	2852	manifests	WP2-D	commit	
-manifests/repo_commit_candidates.tsv	modified	295816	manifests	WP2-D	commit	
+manifests/repo_commit_candidates.tsv	modified	298202	manifests	WP2-D	commit	
 manifests/repo_env_name_inventory.tsv	added	24468	manifests	WP2-D	commit	
 manifests/repo_ignored_notable.tsv	modified	21535	manifests	WP2-D	commit	
 manifests/repo_search_provenance.md	modified	3633	manifests	WP2-D	commit	
@@ -1569,51 +1569,68 @@ manifests/repo_test_run.txt	modified	2890	manifests	WP2-D	commit
 manifests/search_code_manifest.tsv	modified	22302	manifests	WP2-D	commit	
 manifests/stage_graph_edges.tsv	added	184054	manifests	WP2-D	commit	
 manifests/unscripted_statements.tsv	added	12107	manifests	WP2-D	commit	
-manuscript/checks/CHECK_REPORT.md	new	16790	manuscript	unknown	commit	
-manuscript/checks/CLARITY_EDIT_REPORT.md	new	19009	manuscript	unknown	commit	
-manuscript/checks/OPEN_ITEMS.md	new	12812	manuscript	unknown	commit	
-manuscript/checks/check_numbers.py	new	21771	manuscript	unknown	commit	
-manuscript/checks/check_wording_and_refs.py	new	8411	manuscript	unknown	commit	
-manuscript/checks/clarity_edit_diff.md	new	29552	manuscript	unknown	commit	
-manuscript/checks/number_check.tsv	new	184102	manuscript	unknown	commit	
-manuscript/final/SUBMISSION_FILES.md	new	7926	manuscript	unknown	commit	
-manuscript/final/manuscript.docx	new	60004	manuscript	unknown	commit	
-manuscript/final/manuscript.md	new	113287	manuscript	unknown	commit	
-manuscript/final/manuscript_before_clarity_edit.md	new	100237	manuscript	unknown	commit	
-manuscript/final/references.tsv	new	38737	manuscript	unknown	commit	
-manuscript/final/supplementary_information.docx	new	48805	manuscript	unknown	commit	
-manuscript/final/supplementary_information.md	new	75046	manuscript	unknown	commit	
-manuscript/sections/00_abstract.before_simplify.md	new	4149	manuscript	unknown	commit	
-manuscript/sections/00_abstract.md	new	3628	manuscript	unknown	commit	
-manuscript/sections/00_titles.md	new	1595	manuscript	unknown	commit	
-manuscript/sections/01_introduction.md	added	6595	manuscript	unknown	commit	
+manuscript/checks/CHECK_REPORT.md	added	16790	manuscript	unknown	commit	
+manuscript/checks/CLARITY_EDIT_REPORT.md	added	19009	manuscript	unknown	commit	
+manuscript/checks/DECLUTTER_front_discussion.md	new	14336	manuscript	unknown	commit	
+manuscript/checks/DECLUTTER_methods.md	new	26032	manuscript	unknown	commit	
+manuscript/checks/DECLUTTER_results.md	new	72255	manuscript	unknown	commit	
+manuscript/checks/OPEN_ITEMS.md	added	12812	manuscript	unknown	commit	
+manuscript/checks/REFERENCES_REPORT.md	new	15284	manuscript	unknown	commit	
+manuscript/checks/check_numbers.py	added	21771	manuscript	unknown	commit	
+manuscript/checks/check_wording_and_refs.py	added	8411	manuscript	unknown	commit	
+manuscript/checks/clarity_edit_diff.md	added	29552	manuscript	unknown	commit	
+manuscript/checks/number_check.tsv	added	184102	manuscript	unknown	commit	
+manuscript/final/SUBMISSION_FILES.md	added	7926	manuscript	unknown	commit	
+manuscript/final/manuscript.docx	added	60004	manuscript	unknown	commit	
+manuscript/final/manuscript.md	added	113287	manuscript	unknown	commit	
+manuscript/final/manuscript_before_clarity_edit.md	added	100237	manuscript	unknown	commit	
+manuscript/final/references.tsv	added	38737	manuscript	unknown	commit	
+manuscript/final/references_completed.tsv	new	47523	manuscript	unknown	commit	
+manuscript/final/references_formatted.md	new	26733	manuscript	unknown	commit	
+manuscript/final/supplementary_information.docx	added	48805	manuscript	unknown	commit	
+manuscript/final/supplementary_information.md	added	75046	manuscript	unknown	commit	
+manuscript/sections/00_abstract.before_simplify.md	added	4149	manuscript	unknown	commit	
+manuscript/sections/00_abstract.md	added	1919	manuscript	unknown	commit	
+manuscript/sections/00_highlights_keywords.md	new	1831	manuscript	unknown	commit	
+manuscript/sections/00_titles.md	added	1802	manuscript	unknown	commit	
+manuscript/sections/01_introduction.md	added	5285	manuscript	unknown	commit	
 manuscript/sections/01_introduction_NOTES.md	added	3229	manuscript	unknown	commit	
 manuscript/sections/01_introduction_refs.tsv	added	16534	manuscript	unknown	commit	
-manuscript/sections/02_methods.md	added	29452	manuscript	unknown	commit	
+manuscript/sections/02_methods.md	added	11324	manuscript	unknown	commit	
 manuscript/sections/02_methods_NOTES.md	added	7110	manuscript	unknown	commit	
 manuscript/sections/02_methods_refs.tsv	added	19219	manuscript	unknown	commit	
-manuscript/sections/02_methods_supplementary.md	added	46277	manuscript	unknown	commit	
-manuscript/sections/03_results.md	new	41318	manuscript	unknown	commit	
-manuscript/sections/03_results_NOTES.md	new	12201	manuscript	unknown	commit	
-manuscript/sections/04_discussion.md	new	15221	manuscript	unknown	commit	
-manuscript/sections/04_discussion_NOTES.md	new	6860	manuscript	unknown	commit	
-manuscript/sections/04_discussion_refs.tsv	new	13283	manuscript	unknown	commit	
-manuscript/sections/05_main_figure_legends.md	new	15512	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/00_abstract.md	new	4148	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/00_titles.md	new	1595	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/01_introduction.md	new	6578	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/01_introduction_NOTES.md	new	3229	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/01_introduction_refs.tsv	new	16534	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/02_methods.md	new	24824	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/02_methods_NOTES.md	new	7110	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/02_methods_refs.tsv	new	19219	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/02_methods_supplementary.md	new	46277	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/03_results.md	new	33824	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/03_results_NOTES.md	new	12201	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/04_discussion.md	new	14983	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/04_discussion_NOTES.md	new	6860	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/04_discussion_refs.tsv	new	13283	manuscript	unknown	commit	
-manuscript/sections_before_clarity_edit/05_main_figure_legends.md	new	14048	manuscript	unknown	commit	
+manuscript/sections/02_methods_supplementary.md	added	54318	manuscript	unknown	commit	
+manuscript/sections/03_results.md	added	15924	manuscript	unknown	commit	
+manuscript/sections/03_results_NOTES.md	added	12201	manuscript	unknown	commit	
+manuscript/sections/03_results_supplementary_notes.md	new	31489	manuscript	unknown	commit	
+manuscript/sections/04_discussion.md	added	10549	manuscript	unknown	commit	
+manuscript/sections/04_discussion_NOTES.md	added	6860	manuscript	unknown	commit	
+manuscript/sections/04_discussion_refs.tsv	added	13283	manuscript	unknown	commit	
+manuscript/sections/04_discussion_supplementary_notes.md	new	8444	manuscript	unknown	commit	
+manuscript/sections/05_main_figure_legends.md	added	6260	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/00_abstract.md	added	4148	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/00_titles.md	added	1595	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/01_introduction.md	added	6578	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/01_introduction_NOTES.md	added	3229	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/01_introduction_refs.tsv	added	16534	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/02_methods.md	added	24824	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/02_methods_NOTES.md	added	7110	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/02_methods_refs.tsv	added	19219	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/02_methods_supplementary.md	added	46277	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/03_results.md	added	33824	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/03_results_NOTES.md	added	12201	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/04_discussion.md	added	14983	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/04_discussion_NOTES.md	added	6860	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/04_discussion_refs.tsv	added	13283	manuscript	unknown	commit	
+manuscript/sections_before_clarity_edit/05_main_figure_legends.md	added	14048	manuscript	unknown	commit	
+manuscript/sections_before_declutter/00_abstract.md	new	3628	manuscript	unknown	commit	
+manuscript/sections_before_declutter/00_titles.md	new	1595	manuscript	unknown	commit	
+manuscript/sections_before_declutter/01_introduction.md	new	6595	manuscript	unknown	commit	
+manuscript/sections_before_declutter/02_methods.md	new	29452	manuscript	unknown	commit	
+manuscript/sections_before_declutter/02_methods_supplementary.md	new	46277	manuscript	unknown	commit	
+manuscript/sections_before_declutter/03_results.md	new	41318	manuscript	unknown	commit	
+manuscript/sections_before_declutter/04_discussion.md	new	15221	manuscript	unknown	commit	
+manuscript/sections_before_declutter/05_main_figure_legends.md	new	15512	manuscript	unknown	commit	
 notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb	modified	218767	notebooks	legacy 2024	commit	
 pyproject.toml	modified	1576	(root)	WP2-D (top level)	commit	
 pytest.ini	modified	1981	(root)	WP2-D (top level)	commit	
@@ -1858,27 +1875,27 @@ results/loci_next/benchmark/bench_module10_genes_tsol_wbps.tsv	added	520	results
 results/loci_next/benchmark/bench_unit_route_loci_outside_curated_tsol_wbps.tsv	added	9295	results	WP2-E	commit	
 results/loci_next/crossasm/README.md	added	5992	results	WP2-E	commit	
 results/loci_next/crossasm/calibration_same_isolate.tsv	added	1524	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_hua.locus_presence_matrix.tsv	new	1833066	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_hua__vs__tsol_mex.summary.tsv	new	2378	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_hua__vs__tsol_mex.wga_concordance.tsv	new	2593	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_hua__vs__tsol_pun.summary.tsv	new	2425	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_hua__vs__tsol_pun.wga_concordance.tsv	new	2853	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_hua__vs__tsol_wbps.summary.tsv	new	2550	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_hua__vs__tsol_wbps.wga_concordance.tsv	new	2984	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_hua.locus_presence_matrix.tsv	added	1833066	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_hua__vs__tsol_mex.summary.tsv	added	2378	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_hua__vs__tsol_mex.wga_concordance.tsv	added	2593	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_hua__vs__tsol_pun.summary.tsv	added	2425	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_hua__vs__tsol_pun.wga_concordance.tsv	added	2853	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_hua__vs__tsol_wbps.summary.tsv	added	2550	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_hua__vs__tsol_wbps.wga_concordance.tsv	added	2984	results	WP2-E	commit	
 results/loci_next/crossasm/tsol_mex.locus_presence_matrix.tsv	added	2222897	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_mex__vs__tsol_hua.summary.tsv	new	3746	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_mex__vs__tsol_hua.wga_concordance.tsv	new	4570	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_mex__vs__tsol_pun.summary.tsv	new	3873	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_mex__vs__tsol_pun.wga_concordance.tsv	new	5348	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_mex__vs__tsol_hua.summary.tsv	added	3746	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_mex__vs__tsol_hua.wga_concordance.tsv	added	4570	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_mex__vs__tsol_pun.summary.tsv	added	3873	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_mex__vs__tsol_pun.wga_concordance.tsv	added	5348	results	WP2-E	commit	
 results/loci_next/crossasm/tsol_mex__vs__tsol_wbps.summary.tsv	added	3674	results	WP2-E	commit	
 results/loci_next/crossasm/tsol_mex__vs__tsol_wbps.wga_concordance.tsv	added	4864	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_pun.locus_presence_matrix.tsv	new	1873192	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_pun__vs__tsol_hua.summary.tsv	new	2720	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_pun__vs__tsol_hua.wga_concordance.tsv	new	2925	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_pun__vs__tsol_mex.summary.tsv	new	2427	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_pun__vs__tsol_mex.wga_concordance.tsv	new	3252	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_pun__vs__tsol_wbps.summary.tsv	new	2882	results	WP2-E	commit	
-results/loci_next/crossasm/tsol_pun__vs__tsol_wbps.wga_concordance.tsv	new	3447	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_pun.locus_presence_matrix.tsv	added	1873192	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_pun__vs__tsol_hua.summary.tsv	added	2720	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_pun__vs__tsol_hua.wga_concordance.tsv	added	2925	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_pun__vs__tsol_mex.summary.tsv	added	2427	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_pun__vs__tsol_mex.wga_concordance.tsv	added	3252	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_pun__vs__tsol_wbps.summary.tsv	added	2882	results	WP2-E	commit	
+results/loci_next/crossasm/tsol_pun__vs__tsol_wbps.wga_concordance.tsv	added	3447	results	WP2-E	commit	
 results/loci_next/crossasm/tsol_wbps.locus_presence_matrix.tsv	added	2075065	results	WP2-E	commit	
 results/loci_next/crossasm/tsol_wbps__vs__tsol_hua.summary.tsv	added	3315	results	WP2-E	commit	
 results/loci_next/crossasm/tsol_wbps__vs__tsol_hua.wga_concordance.tsv	added	3866	results	WP2-E	commit	
@@ -1888,7 +1905,7 @@ results/loci_next/crossasm/tsol_wbps__vs__tsol_pun.summary.tsv	added	3482	result
 results/loci_next/crossasm/tsol_wbps__vs__tsol_pun.wga_concordance.tsv	added	4188	results	WP2-E	commit	
 results/loci_next/join_loci_r2.README.md	added	17665	results	WP2-E	commit	
 results/loci_next/join_loci_r2.patch	added	37151	results	WP2-E	commit	
-results/loci_next/migration_apply_verdict.md	new	1551	results	WP2-E	commit	
+results/loci_next/migration_apply_verdict.md	added	1551	results	WP2-E	commit	
 results/loci_next/migration_preflight.tsv	added	8686	results	WP2-E	commit	
 results/loci_next/migration_preflight_verdict.md	added	3967	results	WP2-E	commit	
 results/loci_next/negctrl/README.md	added	6550	results	WP2-E	commit	
@@ -2183,7 +2200,7 @@ reviews/round2/implementation/final_integration_parts/REPORT_C2.md	added	19237	r
 reviews/round2/implementation/final_integration_parts/REPORT_D.md	added	23229	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/REPORT_E.md	added	14749	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/REPORT_F.md	added	5506	reviews	review round 2 (all teams)	commit	
-reviews/round2/implementation/final_integration_parts/REPORT_L.md	new	11539	reviews	review round 2 (all teams)	commit	
+reviews/round2/implementation/final_integration_parts/REPORT_L.md	added	11539	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/REPORT_R.md	added	26440	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/backup_before_template_swap/08_key_numbers.py	added	204265	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/backup_before_template_swap/10_render_synthesis.py	added	23681	reviews	review round 2 (all teams)	commit	
@@ -2194,7 +2211,7 @@ reviews/round2/implementation/final_integration_parts/backup_before_template_swa
 reviews/round2/implementation/final_integration_parts/backup_before_template_swap/test_numbers_lint.py	added	11259	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/backup_before_template_swap/test_synthesis_tables.py	added	4956	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/egg_evidence_old_vs_new.tsv	added	8808	reviews	review round 2 (all teams)	commit	
-reviews/round2/implementation/final_integration_parts/files_changed_outside_integration_dirs.txt	new	33790	reviews	review round 2 (all teams)	commit	
+reviews/round2/implementation/final_integration_parts/files_changed_outside_integration_dirs.txt	added	33790	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/launch_phase_b_when_driver_done.sh	added	1537	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/membership_change_decisions.tsv	added	39720	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/final_integration_parts/read_keys_changes.tsv	added	21408	reviews	review round 2 (all teams)	commit	
@@ -2214,7 +2231,7 @@ reviews/round2/implementation/final_integration_parts/synthesis_template.final.r
 reviews/round2/implementation/final_integration_parts/synthesis_template.final.tests.patch	added	2578	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/team_family_structure.md	added	21973	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/team_figures.md	added	5853	reviews	review round 2 (all teams)	commit	
-reviews/round2/implementation/team_final_integration.md	new	12440	reviews	review round 2 (all teams)	commit	
+reviews/round2/implementation/team_final_integration.md	added	12440	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/team_locus_layer.md	added	29480	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/team_models_comparative.md	added	23275	reviews	review round 2 (all teams)	commit	
 reviews/round2/implementation/team_models_comparative_parts/A_gene_models.md	added	19785	reviews	review round 2 (all teams)	commit	
@@ -2429,12 +2446,12 @@ tables/template/proof/soffice_docx_attempt.log	added	107	tables	figures team	com
 tables/template/reference.docx	added	11131	tables	figures team	commit	
 tests/README.md	modified	4333	tests	WP2-D	commit	
 tests/conftest.py	modified	26363	tests	WP2-D	commit	
-tests/smoke/BUNDLE.tsv	added	628	tests	WP2-D	commit	
-tests/smoke/CLOSURE.tsv	added	73990	tests	WP2-D	commit	
-tests/smoke/CODE.sha256	added	8066	tests	WP2-D	commit	
-tests/smoke/MANIFEST.sha256	added	43968	tests	WP2-D	commit	
-tests/smoke/expected/key_numbers.tsv	added	255689	tests	WP2-D	commit	
-tests/smoke/expected/outcome.tsv	added	397	tests	WP2-D	commit	
+tests/smoke/BUNDLE.tsv	added	535	tests	WP2-D	commit	
+tests/smoke/CLOSURE.tsv	added	171461	tests	WP2-D	commit	
+tests/smoke/CODE.sha256	added	22354	tests	WP2-D	commit	
+tests/smoke/MANIFEST.sha256	added	100936	tests	WP2-D	commit	
+tests/smoke/expected/key_numbers.tsv	added	1414074	tests	WP2-D	commit	
+tests/smoke/expected/outcome.tsv	added	71	tests	WP2-D	commit	
 tests/smoke/expected/outputs.sha256	added	1037	tests	WP2-D	commit	
 tests/smoke/run_smoke.sh	added	653	tests	WP2-D	commit	
 tests/smoke/smoke.py	added	11612	tests	WP2-D	commit	
@@ -2471,14 +2488,14 @@ workflow/04_loci/README.md	modified	27985	workflow	WP2-D	commit
 workflow/04_loci/annotate_loci.py	modified	8141	workflow	WP2-D	commit	
 workflow/04_loci/hsp_to_loci.py	modified	21692	workflow	WP2-D	commit	
 workflow/04_loci/loci_lib.py	modified	39647	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/04_loci/README.md	new	11737	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/04_loci/annotate_loci.py	new	7918	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/04_loci/hsp_to_loci.py	new	13622	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/04_loci/loci_lib.py	new	30731	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/04_loci/validate_synth.py	new	6553	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/07_run/locus_domains.py.superseded	new	8203	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/07_run/validate_loci.py.superseded	new	33386	workflow	WP2-D	commit	
-workflow/04_loci/superseded_production_evalue/README.md	new	3883	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/04_loci/README.md	added	11737	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/04_loci/annotate_loci.py	added	7918	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/04_loci/hsp_to_loci.py	added	13622	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/04_loci/loci_lib.py	added	30731	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/04_loci/validate_synth.py	added	6553	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/07_run/locus_domains.py.superseded	added	8203	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/07_run/validate_loci.py.superseded	added	33386	workflow	WP2-D	commit	
+workflow/04_loci/superseded_production_evalue/README.md	added	3883	workflow	WP2-D	commit	
 workflow/04_loci_next/CROSS_ASSEMBLY.md	modified	15064	workflow	WP2-E	commit	
 workflow/04_loci_next/FIXED_RULE.md	added	9329	workflow	WP2-E	commit	
 workflow/04_loci_next/MIGRATION.md	modified	15521	workflow	WP2-E	commit	
@@ -2821,11 +2838,12 @@ workflow/18_figures/derive/figS5_collapsed_tree.py	added	11487	workflow	figures 
 workflow/18_figures/derive/figS6_synteny_rows.py	added	16837	workflow	figures team	commit	
 workflow/18_figures/extras.tsv	added	850	workflow	figures team	commit	
 workflow/18_figures/fig1_design.py	added	40451	workflow	figures team	commit	
-workflow/18_figures/fig2_tsol18_locus.py	added	37258	workflow	figures team	commit	
-workflow/18_figures/fig3_18k_unit_species.py	added	46550	workflow	figures team	commit	
+workflow/18_figures/fig2_tsol18_locus.py	added	39897	workflow	figures team	commit	
+workflow/18_figures/fig3_18k_unit_species.py	added	45772	workflow	figures team	commit	
 workflow/18_figures/fig4_copy_number.py	added	50768	workflow	figures team	commit	
 workflow/18_figures/fig5_family.py	added	48102	workflow	figures team	commit	
-workflow/18_figures/fig6_gene_models.py	added	55535	workflow	figures team	commit	
+workflow/18_figures/fig67_helpers.py	new	2947	workflow	figures team	commit	
+workflow/18_figures/fig6_gene_models.py	added	55963	workflow	figures team	commit	
 workflow/18_figures/fig7_stage_tsol.py	added	30769	workflow	figures team	commit	
 workflow/18_figures/fig8_stage_taeniids.py	added	9566	workflow	figures team	commit	
 workflow/18_figures/figS_adhesion_census.py	added	24548	workflow	figures team	commit	
@@ -2960,6 +2978,10 @@ workflow/18_figures/redesign/WP-TABLES_requests.md	added	4580	workflow	figures t
 workflow/18_figures/redesign/wp_style_survey.py	added	6802	workflow	figures team	commit	
 workflow/18_figures/renumber.py	added	7863	workflow	figures team	commit	
 workflow/18_figures/reports.tsv	added	624	workflow	figures team	commit	
+workflow/18_figures/retired/before_fig23_fix/fig2_tsol18_locus.py	new	37258	workflow	figures team	commit	
+workflow/18_figures/retired/before_fig23_fix/fig3_18k_unit_species.py	new	46550	workflow	figures team	commit	
+workflow/18_figures/retired/before_fig67_fix/fig6_gene_models.py	new	55535	workflow	figures team	commit	
+workflow/18_figures/retired/before_fig67_fix/fig7_stage_tsol.py	new	30769	workflow	figures team	commit	
 workflow/18_figures/retired/declutter_withdrawn/RESPONSE.declutter.tsv	added	90670	workflow	figures team	commit	
 workflow/18_figures/retired/declutter_withdrawn/budget.strict.py	added	12524	workflow	figures team	commit	
 workflow/18_figures/retired/declutter_withdrawn/build_legends.strict.py	added	15249	workflow	figures team	commit	

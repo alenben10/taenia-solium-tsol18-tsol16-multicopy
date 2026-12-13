@@ -1,9 +1,9 @@
 {
  "figure_id": "Fig6",
  "script": "workflow/18_figures/fig6_gene_models.py",
- "script_sha256": "aee97cff044dcff8541a88615b43c602952354eeb2109b660973995e4c05dbfe",
+ "script_sha256": "9a2dd105d1c296b9aee803f15d0f697434e96ba7a2139771cf27cca129d03851",
  "width_mm": 170.0,
- "height_mm": 195.0,
+ "height_mm": 215.0,
  "colour_scale": "FAMILY",
  "allow_raster": false,
  "strict": true,
@@ -11,12 +11,12 @@
  "budget": {
   "kind": "main",
   "panels": 3,
-  "gutter_mm": 8.8,
+  "gutter_mm": 9.1,
   "smallest_area_mm": [
-   40.7,
-   22.7
+   45.2,
+   23.5
   ],
-  "words": 155,
+  "words": 113,
   "max_annotation_words": 7,
   "counted_texts": [
    {
@@ -50,8 +50,8 @@
     "kind": "text"
    },
    {
-    "text": "Introns with RNA-seq support",
-    "words": 4,
+    "text": "Supported introns",
+    "words": 2,
     "kind": "head"
    },
    {
@@ -75,29 +75,14 @@
     "kind": "head"
    },
    {
-    "text": "WBPS19: 4,010",
+    "text": "stop",
     "words": 1,
     "kind": "text"
    },
    {
-    "text": "no model: 440",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "curated, acceptor 2,951: 3,265",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "WBPS19, acceptor 2,956: 0",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "true stop",
-    "words": 2,
-    "kind": "text"
+    "text": "3\u2032 zoom",
+    "words": 1,
+    "kind": "head"
    },
    {
     "text": "curated",
@@ -110,8 +95,8 @@
     "kind": "text"
    },
    {
-    "text": "3\u2032-UTR introns",
-    "words": 2,
+    "text": "3\u2032-UTR",
+    "words": 1,
     "kind": "text"
    },
    {
@@ -125,48 +110,53 @@
     "kind": "text"
    },
    {
-    "text": "junction, spliced fragments",
+    "text": "curated junction",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "WBPS19 junction",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "no-model junction",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "no spliced read",
     "words": 3,
     "kind": "text"
    },
    {
-    "text": "junction, no spliced read",
-    "words": 4,
-    "kind": "text"
-   },
-   {
-    "text": "TsM_000085200, contig_01079",
-    "words": 2,
+    "text": "TsM_000085200",
+    "words": 1,
     "kind": "head"
    },
    {
-    "text": "TsM_000120000 (Tsol15), contig_02710",
+    "text": "contig_01079",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "No gene model",
     "words": 3,
     "kind": "head"
    },
    {
-    "text": "No gene model, contig_08084",
-    "words": 4,
-    "kind": "head"
+    "text": "contig_08084",
+    "words": 1,
+    "kind": "text"
    },
    {
-    "text": "TsM_000120000, contig_02710",
+    "text": "TsM_000120000 (Tsol15)",
     "words": 2,
     "kind": "head"
    },
    {
-    "text": "probable fragments of the same gene",
-    "words": 6,
-    "kind": "text"
-   },
-   {
-    "text": "no spanning RNA-seq read",
-    "words": 4,
-    "kind": "text"
-   },
-   {
-    "text": "no spanning RNA-seq read",
-    "words": 4,
+    "text": "contig_02710",
+    "words": 1,
     "kind": "text"
    },
    {
@@ -185,9 +175,14 @@
     "kind": "text"
    },
    {
-    "text": "TsM_000334200, contig_01878",
-    "words": 2,
+    "text": "TsM_000334200",
+    "words": 1,
     "kind": "head"
+   },
+   {
+    "text": "contig_01878",
+    "words": 1,
+    "kind": "text"
    },
    {
     "text": "EST GT892284.1",
@@ -195,18 +190,18 @@
     "kind": "text"
    },
    {
-    "text": "selected model, divergent, nearest 45W/Tso31 type",
-    "words": 6,
-    "kind": "text"
-   },
-   {
-    "text": "transcript alignment (mRNA, EST)",
-    "words": 4,
-    "kind": "text"
-   },
-   {
-    "text": "one transcript on two contigs",
+    "text": "selected model, nearest type 45W/Tso31",
     "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "transcript alignment",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "cross-contig link",
+    "words": 2,
     "kind": "text"
    },
    {
@@ -260,53 +255,43 @@
     "kind": "text"
    },
    {
-    "text": "OAF models",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "all tiles",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "RNA-supported",
+    "text": "RNA-supported (10/42)",
     "words": 1,
     "kind": "text"
    },
    {
-    "text": "RNA-supported in part",
+    "text": "RNA-supported in part (6/42)",
     "words": 3,
     "kind": "text"
    },
    {
-    "text": "contradicted by RNA",
+    "text": "contradicted by RNA (6/42)",
     "words": 3,
     "kind": "text"
    },
    {
-    "text": "homology only",
+    "text": "homology only (11/42)",
     "words": 2,
     "kind": "text"
    },
    {
-    "text": "single exon, not assessable",
+    "text": "single exon, not assessable (4/42)",
     "words": 4,
     "kind": "text"
    },
    {
-    "text": "probable fragment of the same gene (15; 5/42)",
-    "words": 6,
+    "text": "probable fragment (5/42)",
+    "words": 2,
     "kind": "text"
    },
    {
-    "text": "parts joined by a transcript (5)",
-    "words": 5,
+    "text": "joined by transcript (5)",
+    "words": 3,
     "kind": "text"
    },
    {
-    "text": "model ends at a contig edge (24)",
-    "words": 6,
+    "text": "ends at contig edge (24)",
+    "words": 4,
     "kind": "text"
    }
   ],
@@ -320,31 +305,13 @@
    "level": "warning",
    "rule": "15 budget-area",
    "artist": "Axes ",
-   "message": "data area 83 x 23 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+   "message": "data area 77 x 24 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
   },
   {
    "level": "warning",
    "rule": "15 budget-area",
    "artist": "Axes ",
-   "message": "data area 41 x 23 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-area",
-   "artist": "Axes ",
-   "message": "data area 136 x 33 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-area",
-   "artist": "Axes ",
-   "message": "data area 140 x 39 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-sentence",
-   "artist": "Text 'Introns with RNA-seq support'",
-   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+   "message": "data area 45 x 24 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
   },
   {
    "level": "warning",
@@ -367,44 +334,38 @@
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text '10/42'",
+   "artist": "Text 'RNA-supported (10/42)'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
   },
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text '6/42'",
+   "artist": "Text 'RNA-supported in part (6/42)'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
   },
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text '6/42'",
+   "artist": "Text 'contradicted by RNA (6/42)'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
   },
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text '11/42'",
+   "artist": "Text 'homology only (11/42)'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
   },
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text '4/42'",
+   "artist": "Text 'single exon, not assessable (4/42)'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
   },
   {
    "level": "warning",
    "rule": "15 budget-numbers",
-   "artist": "Text 'probable fragment of the same gene (15; '",
+   "artist": "Text 'probable fragment (5/42)'",
    "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-sentence",
-   "artist": "Text 'probable fragment of the same gene (15; '",
-   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
   },
   {
    "level": "warning",
@@ -414,15 +375,9 @@
   },
   {
    "level": "warning",
-   "rule": "15 budget-numbers",
-   "artist": "axes",
-   "message": "7 numeric annotations in one axes (main figures: at most 6; the axis conveys the values)"
-  },
-  {
-   "level": "warning",
    "rule": "15 budget-words",
    "artist": "figure",
-   "message": "155 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
+   "message": "113 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
   }
  ],
  "n_errors": 0,
@@ -444,7 +399,7 @@
   "oaf_models_evidence_class_r2__single_exon_not_assessable": 4
  },
  "numbers_tables": {
-  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/integrated/key_numbers.tsv": "be587f2cb54de28dcb6221ea3b65f5c521e572160eb148802cf62dca3a864584",
   "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
   "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
  },
@@ -473,7 +428,7 @@
   {
    "path": "data/proteomes/tsol_gb__tsol_wbps.crosswalk.validated.tsv",
    "sha256": "36617ce0c5420c2dcf482eebf2cadec3c4063b8657f6ce84617c22c83e83a3fb",
-   "mtime": 1797177891.9210632
+   "mtime": 1797185643.768425
   },
   {
    "path": "results/expression/splice_evidence/junctions_genomewide.tsv.gz",
@@ -488,22 +443,22 @@
   {
    "path": "results/integrated/gene_models/model_intron_evidence.tsv",
    "sha256": "1f6e78ec3c5f0c0663633e7337e0d686e2a37f62a0acd175b21cd492c1e068fe",
-   "mtime": 1797177820.0795405
+   "mtime": 1797185345.5565088
   },
   {
    "path": "results/integrated/gene_models/r2_joined_models.tsv",
    "sha256": "a4349e08d8d351dc80a9af0b8f8f41f98d499c4a0730806c5a76af10bea12583",
-   "mtime": 1797177851.6923053
+   "mtime": 1797185375.40796
   },
   {
    "path": "results/integrated/gene_models/r2_cross_contig_evidence.tsv",
    "sha256": "df05decbf611145c31953bf6ba4ff5e88cf66f42974945f866d8881bd0354e70",
-   "mtime": 1797177850.4250288
+   "mtime": 1797185374.398911
   },
   {
    "path": "results/integrated/gene_models/r2_L084_decisions.tsv",
    "sha256": "5d69ce06cdf76e2da591ab7ee486618cb34672c6ed860402c0728375794667d2",
-   "mtime": 1797177853.7951941
+   "mtime": 1797185377.6691246
   },
   {
    "path": "results/expression/splice_evidence/est_alignments.tsv.gz",
@@ -513,17 +468,17 @@
   {
    "path": "results/integrated/gene_models/model_selection.tsv",
    "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
-   "mtime": 1797177860.397518
+   "mtime": 1797185383.4433575
   },
   {
    "path": "results/integrated/gene_models/r2_model_evidence_classes.tsv",
    "sha256": "0a6b87217ed126321a429b7ceb5b16e1d504ac1ac8bc6c33ce322e36803475f9",
-   "mtime": 1797177852.6881397
+   "mtime": 1797185376.5220141
   },
   {
    "path": "results/integrated/gene_models/family_member_table.tsv",
    "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
-   "mtime": 1797177858.7384365
+   "mtime": 1797185381.8462768
   },
   {
    "path": "config/frozen/family_membership.tsv",
@@ -533,12 +488,12 @@
   {
    "path": "results/integrated/gene_models/r2_key_numbers.tsv",
    "sha256": "0fbe7c16e649b06b95e34655d976a1f9fb4a5feb018e8861f006168042b9fced",
-   "mtime": 1797177856.7483444
+   "mtime": 1797185379.8527076
   },
   {
    "path": "results/integrated/gene_models/nomenclature_synonyms.tsv",
    "sha256": "e53fd4850e91126a70aeecd893c8496828e67c74a0f583eb53ab63dd66d4717f",
-   "mtime": 1797177857.318941
+   "mtime": 1797185380.448253
   }
  ],
  "files": {
@@ -555,5 +510,5 @@
   "protan": "previews/Fig6.protan.png",
   "deutan": "previews/Fig6.deutan.png"
  },
- "git_commit": "089b61f6930d0355d3f118dc652ea1e0f75aebec"
+ "git_commit": "955a5ebdf4dadd6e576fb9d324c2607d38aad20b"
 }

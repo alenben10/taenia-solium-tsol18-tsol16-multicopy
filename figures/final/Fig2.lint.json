@@ -1,9 +1,9 @@
 {
  "figure_id": "Fig2",
  "script": "workflow/18_figures/fig2_tsol18_locus.py",
- "script_sha256": "0fac5d431a16045e2b46b73a9480f2cb22f0c80f0e02b6f62274aec817c09cc6",
+ "script_sha256": "4b505cfcb26d5dc7984c9efe22958756810ebed96294f35b075ce211daaea8b1",
  "width_mm": 170.0,
- "height_mm": 185.0,
+ "height_mm": 210.0,
  "colour_scale": "FAMILY",
  "allow_raster": false,
  "strict": true,
@@ -16,7 +16,7 @@
    122.0,
    2.6
   ],
-  "words": 71,
+  "words": 66,
   "max_annotation_words": 6,
   "counted_texts": [
    {
@@ -147,17 +147,7 @@
    {
     "text": "Junction copies per haploid genome (95% interval)",
     "words": 6,
-    "kind": "text"
-   },
-   {
-    "text": "compatible",
-    "words": 1,
-    "kind": "text"
-   },
-   {
-    "text": "excluded by read linkage",
-    "words": 4,
-    "kind": "text"
+    "kind": "head"
    }
   ],
   "keys": [
@@ -228,7 +218,7 @@
    "level": "warning",
    "rule": "15 budget-words",
    "artist": "figure",
-   "message": "71 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
+   "message": "66 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
   },
   {
    "level": "warning",
@@ -254,17 +244,17 @@
   {
    "path": "results/read_based/r2_fig_tsol18_locus_depth.tsv",
    "sha256": "d56f7f03d2204725c3110f2f9688a1ebdba546ed41f04aaafb80543f3552822b",
-   "mtime": 1797176916.6071763
+   "mtime": 1797185116.5873775
   },
   {
    "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
    "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
-   "mtime": 1797176917.8902085
+   "mtime": 1797185117.8927352
   },
   {
    "path": "results/read_based/r2_fig_tsol18_locus_junction_arcs.tsv",
    "sha256": "9054dd5e94e1890afb795f984d5131ba320329ec4ac058677ecd54da05e10add",
-   "mtime": 1797176916.6331778
+   "mtime": 1797185116.6133788
   },
   {
    "path": "results/read_based/r2_tsol18_junction_census.tsv",
@@ -274,17 +264,17 @@
   {
    "path": "results/read_based/r2_fig_tsol18_models_schematic.tsv",
    "sha256": "7ef93e9212862d28de481147872214bec52e0eae409591d9eff048579f2b0657",
-   "mtime": 1797176917.9352407
+   "mtime": 1797185117.9304428
   },
   {
    "path": "results/integrated/gene_models/family_member_table.tsv",
    "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
-   "mtime": 1797177858.7384365
+   "mtime": 1797185381.8462768
   },
   {
    "path": "results/integrated/gene_models/model_selection.tsv",
    "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
-   "mtime": 1797177860.397518
+   "mtime": 1797185383.4433575
   },
   {
    "path": "results/assembly_qc/completeness.tsv",
@@ -309,7 +299,7 @@
   {
    "path": "results/read_based/copy_number_cross_library.tsv",
    "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
-   "mtime": 1797176728.4780655
+   "mtime": 1797184929.7842941
   }
  ],
  "files": {
@@ -326,5 +316,5 @@
   "protan": "previews/Fig2.protan.png",
   "deutan": "previews/Fig2.deutan.png"
  },
- "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+ "git_commit": "955a5ebdf4dadd6e576fb9d324c2607d38aad20b"
 }

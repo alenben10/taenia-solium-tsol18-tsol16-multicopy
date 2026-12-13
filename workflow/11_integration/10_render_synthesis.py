@@ -373,8 +373,8 @@ def t_figure_build_status(K, side):
     B = tsv(p, dtype=str, keep_default_na=False)
     B = B[B.kind.isin(["figure", "table", "extra"])]
     out = pd.DataFrame({"product": B.product_id, "kind": B.kind, "strict status": B.status,
-                        "reason (figure team)": [whole_sentences(x, 140) if x else "" for x in B.reason],
-                        "built": [t[:16].replace("T", " ") for t in B.time]})
+                        "reason (figure team)": [whole_sentences(x, 140) if x else "" for x in B.reason]})
+    # build times are NOT printed: every figure rebuild would change this document although no status changed
     cnt = B.status.value_counts()
     return md(out) + "\n\nStrict status counts: " + ", ".join(f"{k} {n}" for k, n in cnt.items()) + \
         ". Numbering and content follow the figure team's current plan, which is being renumbered and rebuilt."

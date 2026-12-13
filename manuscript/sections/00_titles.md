@@ -1,6 +1,14 @@
-# Title Options
+# Title
 
-1. **Multi-copy *TSOL18* and *TSOL16* genes hidden by collapsed assemblies in the *Taenia solium* oncosphere-antigen family** *(Recommended; 15 words)*
+**Current *Taenia solium* genomes hide multiple copies of the vaccine antigen genes *TSOL18* and *TSOL16***
+
+## Running Title
+
+Multi-copy *TSOL18* and *TSOL16* in *Taenia solium* *(45 characters)*
+
+## Alternative Title Options
+
+1. **Multi-copy *TSOL18* and *TSOL16* genes hidden by collapsed assemblies in the *Taenia solium* oncosphere-antigen family** *(15 words)*
    - Emphasises the central read-based finding (collapsed multi-copy *TSOL18* and *TSOL16* loci) while placing both antigens within the broader *T. solium* oncosphere-antigen gene family.
 
 2. **Collapsed short-read assemblies conceal multi-copy *TSOL18* and *TSOL16* loci and the *Taenia solium* FnIII-like oncosphere-antigen family** *(16 words)*

@@ -83,7 +83,7 @@ data/reads/meta/papers/	851742	10	yes	full-text paper downloads (licence not che
 data/xspecies_expression/meta/papers/	1091210	11	yes	full-text paper downloads (licence not checked)	not redistributed
 results/integrated/work/	55211167	33	yes	regenerable work files (DIAMOND DBs, SAM, FASTA copies)	regenerable (module 11)
 results/integrated/gene_models/work/	33544381	64	yes	gene-model tool caches and logs (DeepSig/PredGPI/TMbed/hmmer; machine paths; ignored since round 2, S3-06)	regenerable (workflow/11_integration/gene_models); cache reused in place
-data/smoke/	139170648	1	partly (whitelisted provenance files tracked)	module-11 smoke-test input bundle (S3-26; tests/smoke/BUNDLE.tsv)	deposit item (Z5); make smoke-bundle
+data/smoke/	150742548	1	partly (whitelisted provenance files tracked)	module-11 smoke-test input bundle (S3-26; tests/smoke/BUNDLE.tsv)	deposit item (Z5); make smoke-bundle
 results/expression/splice_evidence/junctions_genomewide.tsv.gz	30697228	1	yes	> 10 MB table (ignored since round 2)	deposit: expression block
 results/loci_next/r2_key_numbers.tsv.lock	0	1	yes	transient lock file of a concurrent writer	never tracked
 results/domains/ctel.pfam.clansubset.raw.tsv	4872607	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)

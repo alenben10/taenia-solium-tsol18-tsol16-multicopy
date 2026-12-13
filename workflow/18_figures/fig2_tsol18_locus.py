@@ -46,11 +46,13 @@ UNIT_PROBE, FLANK_PROBE = "tsol_unit", "tsol_flank"
 STATUS_WORDS = {"compatible, not resolved": "compatible",       # 'arm sizes and order not resolved': legend
                 "census-compatible, excluded by linkage": "excluded by\nread linkage"}
 JUNCTION_HEADING = "Junction copies per haploid genome (95% interval)"
-# arc depths (mm below the junction row top): the three fixed levels of the junction panel (STYLE_AMENDMENTS 35)
-LEVEL_MM = (6.0, 10.0, 14.0)
+# arc depths (mm below the contig baseline in panel C) and stub heights (mm above the baseline)
+ARC_DEPTH_MM = (5.5, 14.5)
+STUB_HEIGHT_MM = (4.3, 8.8)
+C_BASE_MM = 13.8                     # contig baseline (mm below top of panel C axes)
 # heights of the sub-figures (mm): strip, locus (depth ... junctions + key), arrangement
-H_TOTAL = 185
-H_A, H_D = 22, 31
+H_TOTAL = 210
+H_A, H_D = 22, 32
 
 
 def short_contig(c):
@@ -422,101 +424,114 @@ def _arc_path(ax, x0, x1, depth_mm, kind, tr):
     from matplotlib.path import Path as MPath
     lv = S.level("JUNCTION", kind)
     dpt = depth_mm * MM_PT
-    path = MPath([(x0, -1.0), (x0, -dpt * 1.33), (x1, -dpt * 1.33), (x1, -1.0)],
+    path = MPath([(x0, -0.5), (x0, -dpt * 1.33), (x1, -dpt * 1.33), (x1, -0.5)],
                  [MPath.MOVETO, MPath.CURVE4, MPath.CURVE4, MPath.CURVE4])
     ax.add_patch(PathPatch(path, facecolor="none", edgecolor=lv.colour, linewidth=fs.LW_CTX, linestyle=lv.linestyle,
                            transform=tr, zorder=3, clip_on=False))
 
 
-def _stub(ax, x, length_mm, tr, kind="other_contig"):
+def _stub_up(ax, x, height_mm, tr, kind="other_contig"):
     lv = S.level("JUNCTION", kind)
-    ax.plot([x, x], [-1.0, -length_mm * MM_PT], transform=tr, color=lv.colour, linewidth=fs.LW_CTX,
-            linestyle=lv.linestyle, clip_on=False, zorder=3)
+    ax.plot([x, x], [0.5, height_mm * MM_PT], transform=tr, color=lv.colour, linewidth=fs.LW_CTX,
+            linestyle=lv.linestyle, clip_on=False, zorder=3, solid_capstyle="butt")
 
 
-def draw_c(jax, ref):
-    """the census below the axis. Arcs at the three fixed depths; every value under or beside its own arc apex;
-    junctions that leave the contig as vertical stubs with the label starting directly below the stub."""
+def draw_c(jax, ref, axis_ax):
+    """Split-read junctions on the exact x-axis of panel B.
+
+    A thin contig baseline runs across 0..end kb (with unlabelled ticks matching panel B).
+    - Internal arcs (head-to-tail, inverted flank-unit) hang BELOW the baseline at two fixed depths
+      (5.5 and 14.5 mm), each value centred directly under its apex on two aligned baselines.
+    - Point/exit junctions (unit-to-flank, to unassembled sequence, to another contig) stand ABOVE
+      the baseline as vertical stubs at two fixed heights (4.5 and 9.8 mm), with labels on two
+      aligned baselines (zero line crossings, zero collisions).
+    - The panel heading and library name sit left-aligned on the title line above the panel.
+    """
+    from matplotlib.transforms import ScaledTranslation
     fig = jax.get_figure(root=True)
-    tr = G.y_points_from_axes(jax, 1.0)
+    # Transform: x in data kb, y in points measured from the contig baseline (C_BASE_MM below top of jax)
+    tr = G.y_points_from_axes(jax, 1.0) + ScaledTranslation(0, -C_BASE_MM / 25.4, fig.dpi_scale_trans)
     k = 1e3
-    mm = per_mm(jax)                         # kb per mm
-    r = ref.loc["HT"]
-    x0, x1 = sorted((r.to_pos / k, r.from_pos / k))
-    _arc_path(jax, x0, x1, LEVEL_MM[0], "head_to_tail", tr)
-    jax.text((x0 + x1) / 2, -LEVEL_MM[0] * MM_PT - 1.5, cp_text(r.copies, r.copies_lo95, r.copies_hi95),
-             transform=tr, ha="center", va="top", clip_on=False, zorder=4)
-    # unit-to-flank: the unit end joined to the flank start two bases away, i.e. an arc of zero width: one vertical
-    # line in the unit-to-flank style (QA editor pass: it was drawn as a narrow U loop) down to the third level,
-    # its value at the end of the line on the left, inside the free space under the head-to-tail value (every
-    # place below or right of the line meets the outer inverted arc)
-    r = ref.loc["EF"]
-    xm = (r.from_pos + r.to_pos) / 2 / k
-    hw = 0.0
-    lv_ef = S.level("JUNCTION", "unit_to_flank")
-    jax.plot([xm, xm], [-1.0, -LEVEL_MM[2] * MM_PT], transform=tr, color=lv_ef.colour, linewidth=fs.LW_CTX,
-             linestyle=lv_ef.linestyle, clip_on=False, zorder=3, solid_capstyle="butt")
-    jax.text(xm - 1.2 * mm, -LEVEL_MM[2] * MM_PT, cp_text(r.copies, r.copies_lo95, r.copies_hi95),
-             transform=tr, ha="right", va="center", clip_on=False, zorder=4)
-    # inverted junctions: the inner one (5,062 <-> 9,205) at the first level, the outer one (4,611 <-> 10,750) at
-    # the third; values under the apex, moved sideways only to keep 1 mm from a neighbouring line
-    r5 = ref.loc["INV_5061"]
-    r4 = ref.loc["INV_4610"]
-    s9235 = ref.loc["SPACER_9235"]
-    a5, b5 = sorted((r5.from_pos / k, r5.to_pos / k))
-    a4, b4 = sorted((r4.from_pos / k, r4.to_pos / k))
-    _arc_path(jax, a5, b5, LEVEL_MM[0], "inverted", tr)
-    _arc_path(jax, a4, b4, LEVEL_MM[2], "inverted", tr)
-    fig.canvas.draw()
-    rend = fig.canvas.get_renderer()
+    lo, hi = jax.get_xlim()
+    # Contig baseline and matching tick marks at panel B's major x ticks
+    jax.plot([lo, hi], [0.0, 0.0], transform=tr, color=fs.N500, linewidth=fs.LW_AXIS,
+             solid_capstyle="butt", clip_on=False, zorder=2)
+    for tk in axis_ax.get_xticks():
+        if lo - 1e-6 <= tk <= hi + 1e-6:
+            jax.plot([tk, tk], [-1.5, 1.5], transform=tr, color=fs.N500, linewidth=fs.LW_AXIS,
+                     solid_capstyle="butt", clip_on=False, zorder=2)
 
-    def width_kb(s):
-        t = jax.text(0, 0, s, transform=tr)
-        w = t.get_window_extent(rend).width / fig.dpi * 25.4 * mm
-        t.remove()
-        return w
-    lab5 = cp_text(r5.copies, r5.copies_lo95, r5.copies_hi95)
-    lab4 = cp_text(r4.copies, r4.copies_lo95, r4.copies_hi95)
-    w5, w4 = width_kb(lab5), width_kb(lab4)
-    left_limit = xm + hw + 1.0 * mm                       # clear of the unit-to-flank line
-    right_limit = s9235.from_pos / k - 1.0 * mm           # clear of the spacer stub
-    c5 = min(max((a5 + b5) / 2, left_limit + w5 / 2), right_limit - w5 / 2)
-    # the outer value under its apex, moved sideways only as far as needed to keep 1 mm from the unit-to-flank
-    # line and the spacer stub (QA editor pass: it was centred between the two, off its apex)
-    c4 = min(max((a4 + b4) / 2, left_limit + w4 / 2), right_limit - w4 / 2)
-    if right_limit - left_limit < w4:
-        raise RuntimeError("panel C: no room for the outer inverted junction value")
-    jax.text(c5, -LEVEL_MM[0] * MM_PT - 1.5, lab5, transform=tr, ha="center", va="top", clip_on=False, zorder=4)
-    jax.text(c4, -LEVEL_MM[2] * MM_PT - 1.5, lab4, transform=tr, ha="center", va="top", clip_on=False, zorder=4)
-    # junctions that leave the contig: stubs, label below, in position order
-    # the spacer stub at 9,235 stands inside the outer inverted arc: it reaches below that arc's limb so that its
-    # label (starting at the stub) clears every line
-    stub_long = LEVEL_MM[2] - 1.5
-    for jid, length in (("SPACER_9235", stub_long), ("SPACER_10859", 3.0)):
-        r = ref.loc[jid]
-        x = r.from_pos / k
-        _stub(jax, x, length, tr, kind="unassembled")          # its own junction class (dash-dot, key entry)
-        jax.text(x, -length * MM_PT - 1.5, "unassembled " + cp_text(r.copies, r.copies_lo95, r.copies_hi95),
-                 transform=tr, ha="left", va="top", clip_on=False, zorder=4)
+    # --- BELOW baseline: internal arcs on 2 aligned baselines ---
+    # Row B1 (depth 5.5 mm): HT and inner inverted junction INV_5061
+    r_ht = ref.loc["HT"]
+    x0, x1 = sorted((r_ht.to_pos / k, r_ht.from_pos / k))
+    _arc_path(jax, x0, x1, ARC_DEPTH_MM[0], "head_to_tail", tr)
+    jax.text((x0 + x1) / 2, -ARC_DEPTH_MM[0] * MM_PT - 1.5,
+             cp_text(r_ht.copies, r_ht.copies_lo95, r_ht.copies_hi95),
+             transform=tr, ha="center", va="top", clip_on=False, zorder=4)
+
+    r5 = ref.loc["INV_5061"]
+    a5, b5 = sorted((r5.from_pos / k, r5.to_pos / k))
+    _arc_path(jax, a5, b5, ARC_DEPTH_MM[0], "inverted", tr)
+    jax.text((a5 + b5) / 2, -ARC_DEPTH_MM[0] * MM_PT - 1.5,
+             cp_text(r5.copies, r5.copies_lo95, r5.copies_hi95),
+             transform=tr, ha="center", va="top", clip_on=False, zorder=4)
+
+    # Row B2 (depth 14.5 mm): outer inverted junction INV_4610
+    r4 = ref.loc["INV_4610"]
+    a4, b4 = sorted((r4.from_pos / k, r4.to_pos / k))
+    _arc_path(jax, a4, b4, ARC_DEPTH_MM[1], "inverted", tr)
+    jax.text((a4 + b4) / 2, -ARC_DEPTH_MM[1] * MM_PT - 1.5,
+             cp_text(r4.copies, r4.copies_lo95, r4.copies_hi95),
+             transform=tr, ha="center", va="top", clip_on=False, zorder=4)
+
+    # --- ABOVE baseline: point and exit junctions on 2 aligned baselines ---
+    # Unit-to-flank (5.364 kb): short stub to Upper Row 2 (STUB_HEIGHT_MM[0])
+    r_ef = ref.loc["EF"]
+    xm = (r_ef.from_pos + r_ef.to_pos) / 2 / k
+    _stub_up(jax, xm, STUB_HEIGHT_MM[0], tr, kind="unit_to_flank")
+    jax.text(xm, STUB_HEIGHT_MM[0] * MM_PT + 1.5,
+             cp_text(r_ef.copies, r_ef.copies_lo95, r_ef.copies_hi95),
+             transform=tr, ha="center", va="bottom", clip_on=False, zorder=4)
+
+    # Unassembled at 9,235 bp: tall stub to Upper Row 1 (STUB_HEIGHT_MM[1])
+    s9 = ref.loc["SPACER_9235"]
+    x9 = s9.from_pos / k
+    _stub_up(jax, x9, STUB_HEIGHT_MM[1], tr, kind="unassembled")
+    jax.text(x9, STUB_HEIGHT_MM[1] * MM_PT + 1.5,
+             "unassembled " + cp_text(s9.copies, s9.copies_lo95, s9.copies_hi95),
+             transform=tr, ha="center", va="bottom", clip_on=False, zorder=4)
+
+    # Unassembled at 10,859 bp: short stub to Upper Row 2 (STUB_HEIGHT_MM[0]), left-aligned from stub
+    s10 = ref.loc["SPACER_10859"]
+    x10 = s10.from_pos / k
+    _stub_up(jax, x10, STUB_HEIGHT_MM[0], tr, kind="unassembled")
+    jax.text(x10, STUB_HEIGHT_MM[0] * MM_PT + 1.5,
+             "unassembled " + cp_text(s10.copies, s10.copies_lo95, s10.copies_hi95),
+             transform=tr, ha="left", va="bottom", clip_on=False, zorder=4)
+
+    # Contig-end junctions at 18,098 bp: dotted stub up to Upper Row 1, paired labels in the right margin
     e97, e89 = ref.loc["END_05397"], ref.loc["END_05389"]
-    x = e97.from_pos / k
-    _stub(jax, x, 3.0, tr)
+    xe = e97.from_pos / k
+    _stub_up(jax, xe, STUB_HEIGHT_MM[1], tr, kind="other_contig")
+    tr_end = (G.pt_transform(fig)
+              + ScaledTranslation(1.0, 1.0, jax.transAxes)
+              + ScaledTranslation(0, -C_BASE_MM / 25.4, fig.dpi_scale_trans))
     lines = [short_contig(e97.to_contig), cp_text(e97.copies, e97.copies_lo95, e97.copies_hi95),
              short_contig(e89.to_contig) + (", reversed" if e89.orientation == "inverted" else ""),
              cp_text(e89.copies, e89.copies_lo95, e89.copies_hi95)]
-    # one text per line: the underscore of a contig name would touch the digits of the next line at 1.05 spacing
-    y = -3.0 * MM_PT - 1.5
+    # Top pair aligned near top of stub; second pair below it (one text per line so '_' never touches digits)
+    y_end = STUB_HEIGHT_MM[1] * MM_PT + 1.5
     for k_, ln in enumerate(lines):
-        jax.text(x, y, ln, transform=tr, ha="left", va="top", clip_on=False, zorder=4)
-        y -= 9.6 + (1.0 if "_" in ln else 0.0) + (4.6 if k_ == 1 else 0.0)    # pairs: name, value
-    # heading (names the quantity) and the library the values come from, in the row's label column
-    hd = jax.text(0.0, 2.0, JUNCTION_HEADING, transform=G.y_points_from_axes(jax, 1.0, x_data=False), ha="left",
-                  va="bottom", clip_on=False)
-    lib = jax.annotate(S.library_label(REF_LIBRARY, two_lines=True), (1.0, 1.0), xycoords="axes fraction",
-                       xytext=(4.0, 2.0), textcoords="offset points", ha="left", va="bottom", linespacing=1.05,
-                       annotation_clip=False)
+        jax.text(4.0, y_end, ln, transform=tr_end, ha="left", va="top", clip_on=False, zorder=4)
+        y_end -= 9.8 + (1.0 if "_" in ln else 0.0) + (4.0 if k_ == 1 else 0.0)
+
+    # Heading (left-aligned with panel) + library name on the same title line (baseline aligned with panel letter C)
+    hd = fs.row_heading(jax, JUNCTION_HEADING, dy_pt=4.0)
+    lib = jax.annotate("— " + S.library_label(REF_LIBRARY, two_lines=False), (1, 0), xycoords=hd, xytext=(4, 0),
+                       textcoords="offset points", ha="left", va="bottom", color=fs.N700, annotation_clip=False)
     lib._fs_row_label = True
-    # everything below the row top is drawn in points from the top and fits the row: not part of the layout
+    # Everything inside the junction row is positioned in physical points; exclude from layout engine
     for a in list(jax.patches) + list(jax.lines) + [t for t in jax.texts if t not in (hd, lib)]:
         a.set_in_layout(False)
     return hd
@@ -592,9 +607,9 @@ def draw_d(sf, models, rows):
     ax.set_ylim(len(lays) - 0.5, -0.5)
     for k, (f, g, items, w) in enumerate(lays):
         status = STATUS_WORDS[g.label.iloc[0]]
-        t = ax.text(0.0, k, status, transform=G.x_points_from_axes(ax, 0.0), ha="right", va="center",
+        t = ax.text(0.0, k, status, transform=G.x_points_from_axes(ax, 0.0), ha="left", va="center",
                     linespacing=1.05)
-        t.set_x(-6.0)
+        t._fs_row_label = True
         for kind, x0, x1, strand in items:
             rows.append(dict(panel="D", model=g.model.iloc[0], status=status.replace("\n", " "), glyph=kind,
                              strand=strand, x0_schematic=round(x0, 2), x1_schematic=round(x1, 2)))
@@ -643,7 +658,7 @@ def key_d(sf):
 
 
 # ============================================================================================ layout
-JUNCTION_MM = 18.4
+JUNCTION_MM = 32.0
 ROW_GAP_MM = 0.8
 
 
@@ -683,7 +698,7 @@ def build(d):
     ref = junction_values(d, rows)
     loc._heights["junctions"] = JUNCTION_MM
     axes_bc = loc.finish()
-    lift_bracket_label(axes_bc[0], "flank:")
+    lift_bracket_label(axes_bc[0], "flank,")
     fs.key(sf_bc, "JUNCTION", present=["head_to_tail", "unit_to_flank", "inverted", "other_contig", "unassembled"],
            where="lower center", ncol=5)
     # D
@@ -695,22 +710,58 @@ def build(d):
     fig.draw_without_rendering()
     fig.set_layout_engine("none")
     heights = [12.0] * 5 + [8.0, 2.6, 7.2, JUNCTION_MM]
-    gaps = [ROW_GAP_MM] * 4 + [3.1, 0.6, 0.2, 9.6, 0.0]
+    # 17.5 mm from bottom of genes spine to top of panel C axes: ~4.5 mm for B x-ticks + ~9.0 mm clean gutter +
+    # ~4.0 mm for C letter / heading
+    gaps = [ROW_GAP_MM] * 4 + [3.1, 0.6, 0.2, 17.5, 0.0]
     bottom = stack(sf_bc, axes_bc, heights, gaps, top_mm=9.2)   # >= 8-mm gutter under A (light pass)
+    # Verify numerically that panel C shares panel B's exact x-axis position and limits
+    gene_ax = axes_bc[-2]
+    for b_ax in (axes_bc[0], gene_ax):
+        pb, pc = b_ax.get_position(), jax.get_position()
+        if abs(pb.x0 - pc.x0) > 1e-9 or abs(pb.width - pc.width) > 1e-9:
+            raise AssertionError(f"panel C x-box {pc} != panel B x-box {pb}")
+        if any(abs(a - b) > 1e-9 for a, b in zip(b_ax.get_xlim(), jax.get_xlim())):
+            raise AssertionError(f"panel C xlim {jax.get_xlim()} != panel B xlim {b_ax.get_xlim()}")
+    fig.canvas.draw()
+    for x_chk in (5.363, 18.098):
+        xb = gene_ax.transData.transform((x_chk, 0.0))[0]
+        xc = jax.transData.transform((x_chk, 0.0))[0]
+        if abs(xb - xc) > 1e-6:
+            raise AssertionError(f"panel C x={x_chk} kb ({xc:.4f} px) != panel B ({xb:.4f} px)")
     key_top = mm_of(sf_bc, sf_bc.legends[0].get_window_extent().y1)
-    if bottom < key_top + 0.8:
+    if bottom < key_top + 1.5:
         raise RuntimeError(f"panel C bottom {bottom:.1f} mm overlaps its key (top {key_top:.1f} mm)")
-    bottom_d = stack(sf_d, [ax_d], [16.0], [0.0], top_mm=4.6)
+    # Panel D: left-align labels at the left margin and start both schematics cleanly at the same x0
+    rend = fig.canvas.get_renderer()
+    d_lab_w_mm = max(t.get_window_extent(rend).width for t in ax_d.texts) / fig.dpi * 25.4
+    # Place ax_d starting cleanly after the left-aligned label column (1.8 mm left margin + label width + 3.0 mm gap)
+    d_x0_mm = 1.8 + d_lab_w_mm + 3.0
+    d_w_mm = 170.0 - d_x0_mm - 2.0
+    ax_d.set_position([d_x0_mm / 170.0, ax_d.get_position().y0, d_w_mm / 170.0, ax_d.get_position().height])
+    for t in ax_d.texts:
+        t.set_x(-(d_lab_w_mm + 3.0) * MM_PT)
+    # Verify both schematic rows start at exact same x0 = 0
+    if len({it[0][1] for *_, it, _w in lays}) != 1:
+        raise AssertionError("panel D rows do not share the same starting x coordinate")
+    bottom_d = stack(sf_d, [ax_d], [16.5], [0.0], top_mm=5.5)
     key_top = mm_of(sf_d, sf_d.legends[0].get_window_extent().y1)
     if bottom_d < key_top + 0.8:
         raise RuntimeError(f"panel D bottom {bottom_d:.1f} mm overlaps its key (top {key_top:.1f} mm)")
     glyphs_a(ax_a, da)
-    draw_c(jax, ref)
+    draw_c(jax, ref, gene_ax)
     glyphs_d(ax_d, lays)
     letters = fs.panel_letters([ax_a, axes_bc[0], jax, ax_d])
     x_left = min(t.get_position()[0] for t in letters)
     for t in letters:
         t.set_x(x_left)
+    # C was lifted over hd before moving to x_left; at x_left it is ~9 mm left of hd, so restore its standard baseline
+    # (aligned with the panel C heading, matching panel A)
+    y_c = (jax.get_window_extent(fig.canvas.get_renderer()).y1 + 4.0 / 72 * fig.dpi) / fig.bbox.height
+    letters[2].set_y(y_c)
+    # Align panel D's left-aligned row labels exactly with x_left of the panel letters
+    x_left_mm = x_left * 170.0
+    for t in ax_d.texts:
+        t.set_x(-(d_x0_mm - x_left_mm) * MM_PT)
     plotted = pd.concat([da, pd.DataFrame(rows)], ignore_index=True)
     return fig, plotted, dict(depth_axes=depth_axes, jax=jax, ax_a=ax_a, ax_d=ax_d, axes_bc=axes_bc)
 

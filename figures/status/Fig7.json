@@ -9,7 +9,7 @@
    "path": "results/expression/fig_egg_evidence_spliced_data.tsv",
    "kind": "tsv",
    "sha256": "544b48209206b718c8f22e14804346b8a5c13da1669e68e4a166127ec463bd4e",
-   "mtime": "2026-12-13T10:30:57-05:00",
+   "mtime": "2026-12-13T12:48:01-05:00",
    "fresh": true,
    "stale_reasons": [],
    "depends_on_freeze": false,
@@ -20,7 +20,7 @@
    "path": "results/expression/egg_spliced_support_ladder.tsv",
    "kind": "tsv",
    "sha256": "541d61fc7e6c367a342942b350da07151d56dbf9fe7b326e9e887e1d0510f52c",
-   "mtime": "2026-12-13T10:29:40-05:00",
+   "mtime": "2026-12-13T12:46:46-05:00",
    "fresh": true,
    "stale_reasons": [],
    "depends_on_freeze": false,
@@ -42,7 +42,7 @@
    "path": "results/expression/r2_egg_splice_selected_models_classes.tsv",
    "kind": "tsv",
    "sha256": "bd91d5a54584e2349f7651a48390d723151c6b1b02c0ce9b96ff7f7c83757c0f",
-   "mtime": "2026-12-13T10:30:45-05:00",
+   "mtime": "2026-12-13T12:47:49-05:00",
    "fresh": true,
    "stale_reasons": [],
    "depends_on_freeze": true,
@@ -64,7 +64,7 @@
    "path": "results/integrated/gene_models/family_member_table.tsv",
    "kind": "tsv",
    "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
-   "mtime": "2026-12-13T11:04:18-05:00",
+   "mtime": "2026-12-13T13:09:41-05:00",
    "fresh": true,
    "stale_reasons": [],
    "depends_on_freeze": true,
@@ -75,7 +75,7 @@
    "path": "figures/derived/fig7_selected_model_counts.tsv",
    "kind": "tsv",
    "sha256": "b138fa5c703da868b9efc178e03c6258db42a02a5db225a2a1fb32e346f1a4c2",
-   "mtime": "2026-12-13T11:05:38-05:00",
+   "mtime": "2026-12-13T13:19:24-05:00",
    "fresh": true,
    "stale_reasons": [],
    "depends_on_freeze": true,
@@ -96,7 +96,7 @@
  "notes": [],
  "report_gates": [],
  "script": "workflow/18_figures/fig7_stage_tsol.py",
- "time": "2026-12-13T11:19:39-05:00",
+ "time": "2026-12-13T13:19:33-05:00",
  "freeze_id": "freeze2",
  "final_freeze_id": "freeze2",
  "draft_mode": false,
@@ -109,5 +109,12 @@
   "figures/final/Fig7.tif",
   "figures/final/Fig7_data.tsv"
  ],
- "superseded": []
+ "superseded": [
+  "figures/draft/Fig7.lint.json -> figures/superseded/20261213T131916/figures/draft/Fig7.lint.json",
+  "figures/draft/Fig7.pdf -> figures/superseded/20261213T131916/figures/draft/Fig7.pdf",
+  "figures/draft/Fig7.png -> figures/superseded/20261213T131916/figures/draft/Fig7.png",
+  "figures/draft/Fig7.svg -> figures/superseded/20261213T131916/figures/draft/Fig7.svg",
+  "figures/draft/Fig7.tif -> figures/superseded/20261213T131916/figures/draft/Fig7.tif",
+  "figures/draft/Fig7_data.tsv -> figures/superseded/20261213T131916/figures/draft/Fig7_data.tsv"
+ ]
 }

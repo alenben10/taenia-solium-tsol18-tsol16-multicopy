@@ -1,9 +1,9 @@
 {
  "figure_id": "Fig3",
  "script": "workflow/18_figures/fig3_18k_unit_species.py",
- "script_sha256": "0402207e9ce518d09be87e550c0fa277d2c422acc95df792d559a2c800d8ce1b",
+ "script_sha256": "d4c7d37cba314d529ef78d7027652c3899a70eca4433b4a6868f9041114ae22c",
  "width_mm": 170.0,
- "height_mm": 185.0,
+ "height_mm": 190.0,
  "colour_scale": "FAMILY",
  "allow_raster": false,
  "strict": true,
@@ -11,13 +11,13 @@
  "budget": {
   "kind": "main",
   "panels": 6,
-  "gutter_mm": 8.0,
+  "gutter_mm": 8.1,
   "smallest_area_mm": [
-   17.7,
+   17.2,
    15.6
   ],
-  "words": 95,
-  "max_annotation_words": 7,
+  "words": 69,
+  "max_annotation_words": 6,
   "counted_texts": [
    {
     "text": "complete unit (arrow: orientation)",
@@ -30,8 +30,8 @@
     "kind": "key"
    },
    {
-    "text": "homologue of the T. solium flank",
-    "words": 6,
+    "text": "flank homologue",
+    "words": 2,
     "kind": "key"
    },
    {
@@ -40,53 +40,13 @@
     "kind": "key"
    },
    {
-    "text": "scaffold gap",
-    "words": 2,
-    "kind": "key"
-   },
-   {
-    "text": "end of contig or scaffold",
-    "words": 5,
-    "kind": "key"
-   },
-   {
     "text": "18K-type gene model",
     "words": 3,
     "kind": "key"
    },
    {
-    "text": "arm 2 as assembled",
-    "words": 3,
-    "kind": "text"
-   },
-   {
-    "text": "gap",
-    "words": 1,
-    "kind": "text"
-   },
-   {
-    "text": "gap",
-    "words": 1,
-    "kind": "text"
-   },
-   {
-    "text": "unit 5,363 against 5,366 bp 88% identity over the full length",
-    "words": 7,
-    "kind": "text"
-   },
-   {
-    "text": "flank, inverted",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "flank",
-    "words": 1,
-    "kind": "text"
-   },
-   {
-    "text": "arm 2 as assembled",
-    "words": 3,
+    "text": "assembled array \u2014 see B",
+    "words": 4,
     "kind": "text"
    },
    {
@@ -110,38 +70,23 @@
     "kind": "text"
    },
    {
-    "text": "assembled array",
-    "words": 2,
+    "text": "gap",
+    "words": 1,
     "kind": "text"
    },
    {
-    "text": "long reads per junction",
+    "text": "gap",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unit 5,363 against 5,366 bp, 88% identity",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "solid: direct, dashed: inverted",
     "words": 4,
-    "kind": "text"
-   },
-   {
-    "text": "long reads per J sequence",
-    "words": 5,
-    "kind": "text"
-   },
-   {
-    "text": "short-read 25-mers, copies",
-    "words": 3,
-    "kind": "text"
-   },
-   {
-    "text": "outer J",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "arm-2 sequence",
-    "words": 2,
-    "kind": "text"
-   },
-   {
-    "text": "sequence assembled here",
-    "words": 3,
     "kind": "text"
    },
    {
@@ -160,6 +105,21 @@
     "kind": "head"
    },
    {
+    "text": "Short-read 25-mers (copies)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "inner J as assembled: 0.00",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "inner J, arm-2 sequence: 1.03",
+    "words": 4,
+    "kind": "text"
+   },
+   {
     "text": "Reads typed to each J sequence",
     "words": 6,
     "kind": "head"
@@ -171,36 +131,30 @@
    }
   ],
   "keys": [
-   7
+   5
   ]
  },
  "compact": [
   {
+   "axes": "axes 0",
+   "reason": "schematic"
+  },
+  {
    "axes": "axes 1",
-   "reason": "dot plot at equal scales: 120 kb of T. multiceps LG5 against the 18.1-kb T. solium contig; x shared with panel C"
+   "reason": "track"
+  },
+  {
+   "axes": "axes 2",
+   "reason": "track"
+  },
+  {
+   "axes": "axes 3",
+   "reason": "track"
   }
  ],
  "profile": "plos",
  "main_figure": true,
  "findings": [
-  {
-   "level": "warning",
-   "rule": "15 budget-area",
-   "artist": "Axes ",
-   "message": "data area 123 x 30 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-area",
-   "artist": "Axes ",
-   "message": "data area 123 x 19 mm declared compact with a free-text reason ('dot plot at equal scales: 120 kb of T. multiceps LG5 against the 18.1-kb T. solium contig; x shared with panel C')"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-area",
-   "artist": "Axes ",
-   "message": "data area 123 x 28 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
-  },
   {
    "level": "warning",
    "rule": "15 budget-area",
@@ -211,19 +165,13 @@
    "level": "warning",
    "rule": "15 budget-area",
    "artist": "Axes ",
-   "message": "data area 18 x 16 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+   "message": "data area 17 x 16 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
   },
   {
    "level": "warning",
    "rule": "15 budget-area",
    "artist": "Axes ",
-   "message": "data area 18 x 35 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-numbers",
-   "artist": "axes",
-   "message": "24 numeric annotations in one axes (main figures: at most 6; the axis conveys the values)"
+   "message": "data area 17 x 35 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
   },
   {
    "level": "warning",
@@ -235,13 +183,7 @@
    "level": "warning",
    "rule": "15 budget-words",
    "artist": "figure",
-   "message": "95 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
-  },
-  {
-   "level": "warning",
-   "rule": "15 budget-key",
-   "artist": "key",
-   "message": "7 entries in one key (at most 5; explain the rest in the legend)"
+   "message": "69 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
   },
   {
    "level": "warning",
@@ -302,7 +244,7 @@
   {
    "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
    "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
-   "mtime": 1797176917.8902085
+   "mtime": 1797185117.8927352
   },
   {
    "path": "config/frozen/family_loci_membership.tsv",
@@ -332,12 +274,12 @@
   "png": "Fig3.png",
   "tif": "Fig3.tif"
  },
- "data_sha256": "00644d4d7e2bd529f2723e4e6b1f490fd57766c895678fa4aa5e77125f3e88da",
+ "data_sha256": "ab1fbcf5bfdc57e8bfc8c58abe5168fc26f5a3afba1a1f1c25ae84c801164a92",
  "tif_dpi": 600,
  "previews": {
   "grey": "previews/Fig3.grey.png",
   "protan": "previews/Fig3.protan.png",
   "deutan": "previews/Fig3.deutan.png"
  },
- "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+ "git_commit": "955a5ebdf4dadd6e576fb9d324c2607d38aad20b"
 }

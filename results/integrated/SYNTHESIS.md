@@ -872,73 +872,73 @@ Read at render time from the figure team's strict build record; the figure team 
 figures now, so numbering and status below are theirs and not final. Figure-side input changes are collected in
 `results/integrated/FIGURE_INPUTS_HANDOVER.md`.
 
-| product | kind | strict status | reason (figure team) | built |
-|---|---|---|---|---|
-| Fig1 | figure | FINAL |  | 2026-12-13 11:31 |
-| Fig2 | figure | FINAL |  | 2026-12-13 11:18 |
-| Fig3 | figure | FINAL |  | 2026-12-13 11:18 |
-| Fig4 | figure | FINAL |  | 2026-12-13 11:18 |
-| Fig5 | figure | FINAL |  | 2026-12-13 11:18 |
-| Fig6 | figure | FINAL |  | 2026-12-13 11:29 |
-| Fig7 | figure | FINAL |  | 2026-12-13 11:19 |
-| Fig8 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS1 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS2 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS3 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS4 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS5 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS6 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS7 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS8 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS9 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS10 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS11 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS12 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS13 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS14 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS15 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS16 | figure | FINAL |  | 2026-12-13 11:18 |
-| FigS17 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS18 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS19 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS20 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS21 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS22 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS23 | figure | FINAL |  | 2026-12-13 11:25 |
-| FigS24 | figure | FINAL |  | 2026-12-13 11:19 |
-| FigS25 | figure | FINAL |  | 2026-12-13 11:19 |
-| Table1 | table | FINAL |  | 2026-12-13 11:20 |
-| Table2 | table | FINAL |  | 2026-12-13 11:20 |
-| Table3 | table | FINAL |  | 2026-12-13 11:26 |
-| TableS1 | table | DRAFT | 387 records without a citation in the accession table | 2026-12-13 11:20 |
-| TableS2 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS3 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS4 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS5 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS6 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS7 | table | FINAL |  | 2026-12-13 11:22 |
-| TableS8 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS9 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS10 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS11 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS12 | table | PENDING | key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing | 2026-12-13 11:20 |
-| TableS13 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS14 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS15 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS16 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS17 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS18 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS19 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS20 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS21 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS22 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS23 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS24 | table | FINAL |  | 2026-12-13 11:25 |
-| TableS25 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS26 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS27 | table | FINAL |  | 2026-12-13 11:20 |
-| TableS28 | table | FINAL |  | 2026-12-13 11:20 |
-| GraphicalAbstract | extra | FINAL |  | 2026-12-13 11:19 |
+| product | kind | strict status | reason (figure team) |
+|---|---|---|---|
+| Fig1 | figure | FINAL |  |
+| Fig2 | figure | FINAL |  |
+| Fig3 | figure | FINAL |  |
+| Fig4 | figure | FINAL |  |
+| Fig5 | figure | FINAL |  |
+| Fig6 | figure | FINAL |  |
+| Fig7 | figure | FINAL |  |
+| Fig8 | figure | FINAL |  |
+| FigS1 | figure | FINAL |  |
+| FigS2 | figure | FINAL |  |
+| FigS3 | figure | FINAL |  |
+| FigS4 | figure | FINAL |  |
+| FigS5 | figure | FINAL |  |
+| FigS6 | figure | FINAL |  |
+| FigS7 | figure | FINAL |  |
+| FigS8 | figure | FINAL |  |
+| FigS9 | figure | FINAL |  |
+| FigS10 | figure | FINAL |  |
+| FigS11 | figure | FINAL |  |
+| FigS12 | figure | FINAL |  |
+| FigS13 | figure | FINAL |  |
+| FigS14 | figure | FINAL |  |
+| FigS15 | figure | FINAL |  |
+| FigS16 | figure | FINAL |  |
+| FigS17 | figure | FINAL |  |
+| FigS18 | figure | FINAL |  |
+| FigS19 | figure | FINAL |  |
+| FigS20 | figure | FINAL |  |
+| FigS21 | figure | FINAL |  |
+| FigS22 | figure | FINAL |  |
+| FigS23 | figure | FINAL |  |
+| FigS24 | figure | FINAL |  |
+| FigS25 | figure | FINAL |  |
+| Table1 | table | FINAL |  |
+| Table2 | table | FINAL |  |
+| Table3 | table | FINAL |  |
+| TableS1 | table | DRAFT | 387 records without a citation in the accession table |
+| TableS2 | table | FINAL |  |
+| TableS3 | table | FINAL |  |
+| TableS4 | table | FINAL |  |
+| TableS5 | table | FINAL |  |
+| TableS6 | table | FINAL |  |
+| TableS7 | table | FINAL |  |
+| TableS8 | table | FINAL |  |
+| TableS9 | table | FINAL |  |
+| TableS10 | table | FINAL |  |
+| TableS11 | table | FINAL |  |
+| TableS12 | table | PENDING | key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing |
+| TableS13 | table | FINAL |  |
+| TableS14 | table | FINAL |  |
+| TableS15 | table | FINAL |  |
+| TableS16 | table | FINAL |  |
+| TableS17 | table | FINAL |  |
+| TableS18 | table | FINAL |  |
+| TableS19 | table | FINAL |  |
+| TableS20 | table | FINAL |  |
+| TableS21 | table | FINAL |  |
+| TableS22 | table | FINAL |  |
+| TableS23 | table | FINAL |  |
+| TableS24 | table | FINAL |  |
+| TableS25 | table | FINAL |  |
+| TableS26 | table | FINAL |  |
+| TableS27 | table | FINAL |  |
+| TableS28 | table | FINAL |  |
+| GraphicalAbstract | extra | FINAL |  |
 
 Strict status counts: FINAL 63, DRAFT 1, PENDING 1. Numbering and content follow the figure team's current plan, which is being renumbered and rebuilt.
 

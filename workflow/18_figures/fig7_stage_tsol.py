@@ -32,17 +32,20 @@ from figstyle import geometry as G  # noqa: E402
 from figstyle import semantics as S  # noqa: E402
 from matplotlib.patches import Rectangle  # noqa: E402
 import stage_draw as SD  # noqa: E402
+import fig67_helpers as h67  # noqa: E402
 
 FIG_KEY = "stage_tsol"
 FIG_ID = figio.product_id(FIG_KEY)
 FIG = FIG_ID
-HEIGHT_MM = 150
+HEIGHT_MM = 190
 TAG = "tsol_wbps"
+PAGE_L = 2.0                           # shared left edge for panel letters A, B, C and study/row labels
+INDENT_MM = 3.5                        # clear indent of stage row labels under study headers
 ROW_MM = 3.6
-PITCH_MM = 5.15                        # 45-degree gene heads need >= 5.1 mm
-C_TOP = 64.0                           # top of panel C (bracket heads of the type strip)
-C_HEADS_MM = 8.0                       # bracket heads + type strip above the first head row
-C_NAMES_MM = 17.0                      # 45-degree gene names under the last row
+PITCH_MM = 5.12                        # 45-degree gene heads need >= 5.1 mm
+C_TOP = 104.0                          # top of panel C (single-row type key above the coloured strip)
+C_HEADS_MM = 8.5                       # single-row type key + coloured strip above first study head
+C_NAMES_MM = 10.5                      # short 45-degree column labels under the last row
 CELL_QUANTITY = "Spliced fragments per million"
 
 
@@ -144,6 +147,8 @@ def data_c(cnt, fam, samples):
     cols["column_order"] = range(len(cols))
     cols["display_name"] = cols.gene_id.map(fam.display_name)
     cols["name_italic"] = cols.gene_id.map(fam.name_italic)
+    cols["short_id"] = [nm if it else h67.short_tsm_id(gid)
+                        for gid, nm, it in zip(cols.gene_id, cols.display_name, cols.name_italic)]
     cols["bracket_head"] = cols.strip_class.map(SD.strip_group)
     cell = cell[cell.gene_id.isin(drawn)].copy()
     cell["stage_label"] = [S.stage_label(s, "tsol") for s in cell.stage_group]
@@ -271,20 +276,26 @@ def draw_a(ax, bg, f, K):
             ax.plot([x0, x1], [y0, y1], color=S.family_of(r.strip_class).edge or S.family_of(r.strip_class).colour,
                     linewidth=fs.LW_HAIR, zorder=3.5)
             cl = S.family_of(r.strip_class)
-            fs.dots(ax, x1, y1, colour=cl.edge or cl.colour, filled=False, size=fs.MS_OPEN, zorder=4)
-            marks.append((x1, y1, fs.MS_OPEN / 2))
-        fs.class_dots(ax, x0, y0, r.strip_class, size=fs.MS, zorder=5)
-        marks.append((x0, y0, fs.MS / 2))
+            fs.dots(ax, x1, y1, colour=cl.edge or cl.colour, filled=False, size=3.5, zorder=4)
+            marks.append((x1, y1, 3.5 / 2))
+        fs.class_dots(ax, x0, y0, r.strip_class, size=3.5, zorder=5)
+        marks.append((x0, y0, 3.5 / 2))
         ids = r.mark_id.split("+")
         if len(ids) > 1:
-            text = " and\n".join(ids) + "\n(one joined model)"
-        else:
+            # joined model TsM_000085200 + TsM_000120000 = Tsol15 (Fig 6B, C): one short label
+            text = f"{fs.gene('Tsol15')} (joined)"
+            is_it = False
+        elif bool(r.name_italic):
             text = r.display_name
-        # labelled: the models of the strong class and TSOL16A (map: 'four strong-class models and TSOL16A
-        # labelled'); the two weaker models keep their type mark and are named in C (QA editor: no long leaders
-        # through the density)
-        if r.egg_rna_evidence_selected_model == "spliced_replicated_strong" or r.display_name == "TSOL16A":
-            items.append((x0, y0, text, bool(r.name_italic)))
+            is_it = True
+        else:
+            text = h67.short_tsm_id(r.gene_id)
+            is_it = False
+        # Label only what the message needs: the four coding-strong models (TSOL18, …04067, Tsol15 joined, …03342)
+        # and TSOL16A (spliced on its 3'-UTR intron)
+        if (r.egg_rna_evidence_selected_model == "spliced_replicated_strong" and r.coding_rep2 >= K) \
+                or r.display_name == "TSOL16A":
+            items.append((x0, y0, text, is_it))
     n0 = int((f.state == "no spliced fragment").sum())
     fs.dots(ax, z, z, colour=fs.N700, marker="s", filled=False, size=fs.MS_OPEN, zorder=4.5)
     marks.append((z, z, fs.MS_OPEN / 2))
@@ -342,23 +353,26 @@ def place_labels(ax, items, marks):
 
 
 # ================================================================================================ panel B
-def draw_b(ax, cds):
+def draw_b(ax, cds, *, left_mm):
     groups = ["egg, stool-derived", "metacestode"]
+    tr_left = G.x_points_from_axes(ax, 0.0)
+    dx_left_pt = (PAGE_L - left_mm) / 25.4 * 72
     for gi, g in enumerate(groups):
         v = cds[cds.group == g].spliced_share_pct.to_numpy()
-        fs.range_bar(ax, gi, v.min(), v.max(), width=0.4, orient="h")
+        fs.range_bar(ax, gi, v.min(), v.max(), width=0.38, orient="h")
         o = np.argsort(v)
         dy = np.zeros(len(v))
-        for j in range(1, len(o)):                     # coincident values side by side (A-049: every point visible)
-            if v[o[j]] - v[o[j - 1]] < 2.5 and dy[o[j - 1]] == 0:
-                dy[o[j - 1]], dy[o[j]] = -0.14, 0.14
+        for j in range(1, len(o)):                     # coincident values side by side (every point visible)
+            if v[o[j]] - v[o[j - 1]] < 1.6 and dy[o[j - 1]] == 0:
+                dy[o[j - 1]], dy[o[j]] = -0.15, 0.15
         fs.dots(ax, v, gi + dy, colour=fs.INK)
         n = int(cds[cds.group == g].n_group.iloc[0])
-        ax.annotate(fs.n_label(n), (v.max(), gi), xytext=(5, 0), textcoords="offset points",
+        ax.annotate(fs.n_label(n), (v.max(), gi), xytext=(6, 0), textcoords="offset points",
                     ha="left", va="center")
-    ax.set_yticks(range(len(groups)))
-    ax.set_yticklabels(groups)
-    ax.tick_params(axis="y", length=0)
+        tl = ax.text(dx_left_pt, gi, g, transform=tr_left, ha="left", va="center")
+        tl._fs_row_label = True
+        fs.category_label(tl)
+    ax.set_yticks([])
     ax.set_ylim(len(groups) - 0.45, -0.55)
     ax.set_xlim(-2, 60)
     ax.set_xticks([0, 20, 40, 60])
@@ -388,7 +402,7 @@ def c_blocks(cell, meta):
     return out
 
 
-def draw_c_block(ax, cols, cell, meta, sc, grp, labs, *, first, last):
+def draw_c_block(ax, cols, cell, meta, sc, grp, labs, *, first, last, c_left):
     genes = cols.gene_id.tolist()
     P = cell.pivot_table(index="stage_group", columns="gene_id", values="mean_per_million").reindex(
         index=grp, columns=genes)
@@ -396,8 +410,7 @@ def draw_c_block(ax, cols, cell, meta, sc, grp, labs, *, first, last):
                          aggfunc="first").reindex(index=grp, columns=genes).fillna(False).astype(bool)
     V = P.to_numpy(float)
     fs.heatmap(ax, V, norm=sc, annotate=False)
-    # zero (no spliced fragment in any library of the group) is quiet: an empty light-grey cell, outside the blue
-    # ramp (whose lowest value is the scale minimum), with its key entry (QA editor: no mark in every cell)
+    # zero (no spliced fragment in any library of the group): quiet light-grey cell
     for r, c in zip(*np.where(V == 0)):
         ax.add_patch(Rectangle((c, r), 1, 1, facecolor=fs.N100, edgecolor="none", linewidth=0, zorder=1.5))
     for r in range(V.shape[0]):
@@ -408,18 +421,59 @@ def draw_c_block(ax, cols, cell, meta, sc, grp, labs, *, first, last):
                         markerfacecolor=dc, markeredgecolor=dc, markeredgewidth=0.0)
     if first:
         fs.strip_cells(ax, np.arange(len(genes)) + 0.5, cols.strip_class.tolist(), orient="h", side="top")
-        groups = [(a, b + 1, lab) for a, b, lab in SD.runs(cols.bracket_head.tolist())]
-        SD.bracket_heads_fit(ax, groups, offset_pt=(1.5 + 2.5 + 0.8) / 25.4 * 72)
     heads = None
     if last:
-        heads = fs.column_heads(ax, np.arange(len(genes)) + 0.5, cols.display_name.tolist(), top=False,
-                                rotate=True, italic=[n for n, i in zip(cols.display_name, cols.name_italic) if i])
-    ax.set_yticks(np.arange(len(grp)) + 0.5)
-    ax.set_yticklabels(labs)
+        heads = fs.column_heads(ax, np.arange(len(genes)) + 0.5, cols.short_id.tolist(), top=False,
+                                rotate=True, italic=[n for n, i in zip(cols.short_id, cols.name_italic) if i])
+    # indented stage row labels (left-aligned at PAGE_L + INDENT_MM under the bold study headers)
+    ax.set_yticks([])
+    tr_left = G.x_points_from_axes(ax, 0.0)
+    dx_indent_pt = (PAGE_L + INDENT_MM - c_left) / 25.4 * 72
+    for i, lab in enumerate(labs):
+        tl = ax.text(dx_indent_pt, i + 0.5, lab, transform=tr_left, ha="left", va="center")
+        tl._fs_row_label = True
+        fs.category_label(tl)
     trn = G.x_points_from_axes(ax, 1.0)
     for i, s in enumerate(grp):
         ax.text(3.0, i + 0.5, fs.n_label(int(meta["n_lib"][s])), transform=trn, ha="left", va="center")
     return heads
+
+
+def draw_type_key_row(kax, cols, width_fn):
+    """Single-row horizontal key for Panel C's coloured type strip (no cramped brackets)."""
+    classes = list(cols.strip_class)
+    items = []
+    for k, lab in (("18k", "18K"), ("16k", "16K"), ("45w", "45W/Tso31")):
+        if k in classes or (k == "45w" and "tso31" in classes):
+            items.append(("single", k, lab))
+    tints = []
+    seen = set()
+    for k in ("18k", "16k", "45w", "tso31"):
+        dk = "divergent_" + k
+        if dk in classes and S.family_of(dk).colour not in seen:
+            seen.add(S.family_of(dk).colour)
+            tints.append(dk)
+    if tints:
+        items.append(("multi", tints, "nearest type"))
+    if "oaf" in classes:
+        items.append(("single", "oaf", "unnamed"))
+    if "mixed" in classes:
+        items.append(("single", "mixed", "mixed"))
+    x = 0.0
+    yc = 1.8
+    sw, gap_txt, gap_item = 2.8, 1.2, 4.0
+    for kind, val, lab in items:
+        if kind == "single":
+            fs.family_cell(kax, x, yc - 1.1, sw, 2.2, val, clip_on=False)
+            w_sw = sw
+        else:
+            w_one = 1.6
+            for i, c in enumerate(val):
+                fs.family_cell(kax, x + i * (w_one + 0.3), yc - 1.1, w_one, 2.2, c, clip_on=False)
+            w_sw = len(val) * (w_one + 0.3) - 0.3
+        t = kax.text(x + w_sw + gap_txt, yc, lab, ha="left", va="center")
+        fs.category_label(t)
+        x += w_sw + gap_txt + width_fn(lab) + gap_item
 
 
 # ================================================================================================== main
@@ -442,46 +496,6 @@ def main():
 
     fig, _ = fs.figure(fs.W2, HEIGHT_MM, rows=0)
     pg = SD.Page(fig, HEIGHT_MM)
-    # ---------------- row 1: A (left), B and the key of A (right)
-    a_left, a_top, a_side = 19.0, 7.0, 42.0
-    ax_a = pg.axes(a_left, a_top, a_side, a_side)
-    pc, items, marks, n0, hi = draw_a(ax_a, bg, f, K)
-    b_left, b_top = 125.0, 7.0
-    ax_b = pg.axes(b_left, b_top, 34.0, 11.0)
-    draw_b(ax_b, cds)
-    kx, ky = 99.0, 33.0
-    kax = pg.key_axes(kx, ky, 169.0 - kx, 27.0, of=ax_a)
-    key = SD.Key(kax)
-    present = list(dict.fromkeys(f[f.state == "spliced fragment"].strip_class.map(SD.strip_rank).sort_values().index))
-    classes = f[f.state == "spliced fragment"].strip_class
-    named = [c for c in SD.NAMED_ORDER if c in set(classes)]
-    for c in named:
-        key.class_marker(c, S.family_of(c).key_label)
-    tints, seen = [], set()
-    for c in ["divergent_" + k for k in SD.NAMED_ORDER]:
-        if c in set(classes) and S.family_of(c).colour not in seen:
-            seen.add(S.family_of(c).colour)
-            tints.append(c)
-    if tints:
-        yc = key.y + key.dy / 2
-        for i, c in enumerate(tints):
-            fs.class_dots(kax, key.x + 0.4 + i * 2.2, yc, c, size=fs.MS, clip_on=False)
-        key.y += 0
-        kax.text(key.x + 2.2 * len(tints) + 0.6, yc, "lighter: divergent, nearest type", ha="left",
-                 va="center")
-        key.y += key.dy
-    key.marker("filled: coding introns", colour=fs.INK)
-    key.marker("open: 3′-UTR introns", colour=fs.INK, filled=False)
-    key.marker("other genes, strong class", colour=fs.N700, size=fs.MS_DENSE)
-    key.marker(f"{n0} models, no spliced fragment", colour=fs.N700, marker="s", filled=False, size=fs.MS_OPEN)
-    cb = fs.colourbar(fig, kax, cmap=pc.get_cmap(), norm=pc.norm, label="Other genes per hexagon",
-                      ticks=[1, 10, 100], length_mm=14.0, at_mm=(-14.75, 8.0), at_from=(1.0, 0.0))
-    # ---------------- C: one block of columns (23 models at the 5.1-mm head pitch), the stage groups as rows under
-    # one head row per study (A-053), gene names at 45 degrees under the last row, one colour bar under the n column
-    # the ramp starts at 0.001 so that the smallest values drawn (one fragment over six libraries, about 0.02) are a
-    # visible blue, apart from the light-grey zero cells (QA editor)
-    sc = fs.scale(fig, CELL_QUANTITY, 0.001, 100.0, log=True)
-    blocks = c_blocks(cell, meta)
     r_ = fig.canvas.get_renderer()
 
     def width_mm(s):
@@ -489,55 +503,102 @@ def main():
         w = t_.get_window_extent(r_).width / fig.dpi * 25.4
         t_.remove()
         return w
+
+    # ---------------- Row 1: Panel A (left) + its short labels + its compact key (<= 6 entries) & colour bar (right)
+    a_left, a_top, a_w, a_h = 17.1, 7.0, 48.0, 45.0
+    ax_a = pg.axes(a_left, a_top, a_w, a_h)
+    pc, items, marks, n0, hi = draw_a(ax_a, bg, f, K)
+    kx, ky = 99.0, 14.0
+    kax = pg.key_axes(kx, ky, 168.5 - kx, 30.0, of=ax_a)
+    dy_k = 3.8
+    x_mid, x_txt = 3.0, 7.6             # all 6 key labels aligned on ONE vertical column
+    yk = 0.0
+    classes = f[f.state == "spliced fragment"].strip_class
+    named = [c for c in SD.NAMED_ORDER if c in set(classes)]
+    for c in named:
+        yc = yk + dy_k / 2
+        fs.class_dots(kax, x_mid, yc, c, size=3.5, clip_on=False)
+        kax.text(x_txt, yc, S.family_of(c).key_label, ha="left", va="center")
+        yk += dy_k
+    tints, seen = [], set()
+    for c in ["divergent_" + k for k in SD.NAMED_ORDER]:
+        if c in set(classes) and S.family_of(c).colour not in seen:
+            seen.add(S.family_of(c).colour)
+            tints.append(c)
+    if tints:
+        yc = yk + dy_k / 2
+        xs_t = np.linspace(0.8, 5.2, len(tints)) if len(tints) > 1 else [x_mid]
+        for xt, c in zip(xs_t, tints):
+            fs.class_dots(kax, float(xt), yc, c, size=3.5, clip_on=False)
+        kax.text(x_txt, yc, "lighter: nearest type", ha="left", va="center")
+        yk += dy_k
+    # filled / open explained ONCE on one entry
+    yc = yk + dy_k / 2
+    fs.dots(kax, 1.8, yc, colour=fs.INK, filled=True, size=3.5, clip_on=False)
+    fs.dots(kax, 4.2, yc, colour=fs.INK, filled=False, size=3.5, clip_on=False)
+    kax.text(x_txt, yc, "filled: coding, open: 3\u2032-UTR", ha="left", va="center")
+    yk += dy_k
+    yc = yk + dy_k / 2
+    fs.dots(kax, x_mid, yc, colour=fs.N700, marker="s", filled=False, size=fs.MS_OPEN, clip_on=False)
+    kax.text(x_txt, yc, f"no spliced fragment ({n0})", ha="left", va="center")
+    fs.colourbar(fig, kax, cmap=pc.get_cmap(), norm=pc.norm, label="Other genes\nper hexagon",
+                 ticks=[1, 10, 100], length_mm=20.0, at_mm=(-14.5, 3.0), at_from=(1.0, 0.0))
+
+    # ---------------- Row 2: Panel B (proper small panel of its own below A, aligned to C's grid)
+    blocks = c_blocks(cell, meta)
     lab_w = max(width_mm(lab) for _h, _g, labs in blocks for lab in labs)
-    c_left = 1.3 + lab_w + 1.6
+    c_left = PAGE_L + INDENT_MM + lab_w + 1.5
     c_w = PITCH_MM * len(cols)
-    if c_left + c_w + 9.0 > 169.0:
-        raise RuntimeError(f"panel C does not fit the width: {c_left + c_w + 9.0:.1f} mm")
-    top = C_TOP + C_HEADS_MM                  # first head row (the type strip and its bracket heads stand above)
+    if c_left + c_w + 8.0 > 169.2:
+        raise RuntimeError(f"panel C does not fit the width: {c_left + c_w + 8.0:.1f} mm")
+    b_top, b_h = 73.0, 14.5
+    ax_b = pg.axes(c_left, b_top, c_w, b_h)
+    draw_b(ax_b, cds, left_mm=c_left)
+
+    # ---------------- Row 3: Panel C (type strip + single-row key, indented stage rows, short column labels)
+    sc = fs.scale(fig, CELL_QUANTITY, 0.001, 100.0, log=True)
+    tk = pg.key_axes(c_left, C_TOP, c_w, 4.0)
+    draw_type_key_row(tk, cols, width_mm)
+    top = C_TOP + C_HEADS_MM
     axes_c, head_texts = [], []
     for bi, (head, grp, labs) in enumerate(blocks):
-        top += 1.2 if bi else 0.0             # a little air above each study head: it belongs to the rows below
-        ht = fig.text(1.3 / pg.W, 1 - (top + ROW_MM / 2) / pg.H, head, ha="left", va="center", fontweight="bold")
+        top += 1.4 if bi else 0.0
+        ht = fig.text(PAGE_L / pg.W, 1 - (top + ROW_MM / 2) / pg.H, head, ha="left", va="center", fontweight="bold")
         head_texts.append(ht)
         top += ROW_MM
         ax = pg.axes(c_left, top, c_w, ROW_MM * len(grp))
-        draw_c_block(ax, cols, cell, meta, sc, grp, labs, first=bi == 0, last=bi == len(blocks) - 1)
+        draw_c_block(ax, cols, cell, meta, sc, grp, labs, first=bi == 0, last=bi == len(blocks) - 1, c_left=c_left)
         axes_c.append(ax)
         top += ROW_MM * len(grp)
     c_bottom = top
+    fs.subpanel(tk, of=axes_c[0])
     for ax in axes_c[1:]:
         fs.subpanel(ax, of=axes_c[0])
-    # lead: the bar at the lower LEFT, in the free corner under the stage labels and left of the 45-degree gene
-    # names (they run down to the left from each column), beside the two key lines
-    bar_len = 14.0
+    # colour bar of C in the lower-left corner under the stage labels (clear of the short 45-deg column labels)
+    bar_len = 13.0
     sc.colourbar(fig, axes_c[-1], ticks=[0.001, 0.01, 0.1, 1, 10, 100],
                  tick_labels=["0.001", "0.01", "0.1", "1", "10", "100"],
-                 length_mm=bar_len, at_mm=(2.6 - c_left, -(1.5 + 2 * SD.LINE_MM + 1.1 + bar_len / 2)),
+                 length_mm=bar_len, at_mm=(PAGE_L + 1.0 - c_left, -(1.5 + 2 * SD.LINE_MM + 1.0 + bar_len / 2)),
                  at_from=(0.0, 0.0))
-    # key of C right of the bar, under the gene names
-    ck = pg.key_axes(17.0, c_bottom + C_NAMES_MM, 120.0, 2 * SD.LINE_MM + 0.4, of=axes_c[0])
+    # compact single-row bottom key of C right under the short 45-degree column labels (2-word symbol entries)
+    ck = pg.key_axes(c_left, c_bottom + C_NAMES_MM + 1.5, c_w, SD.LINE_MM + 0.6, of=axes_c[0])
     k2 = SD.Key(ck)
     yc = k2.y + k2.dy / 2
-    ck.add_patch(Rectangle((k2.x, yc - 1.4), k2.sw, 2.8, facecolor=sc.colour(10.0), edgecolor="none"))
+    ck.add_patch(Rectangle((k2.x, yc - 1.3), k2.sw, 2.6, facecolor=sc.colour(10.0), edgecolor="none"))
     ck.plot([k2.x + k2.sw / 2], [yc], marker="o", markersize=2.6, linestyle="none",
             markerfacecolor=fs.text_on(sc.colour(10.0)), markeredgecolor=fs.text_on(sc.colour(10.0)),
             markeredgewidth=0.0)
-    t1 = ck.text(k2.x + k2.sw + k2.gap, yc, "spliced fragment in \u2265 2 libraries of the group", ha="left",
-                 va="center")
+    t1 = ck.text(k2.x + k2.sw + k2.gap, yc, "\u2265 2 libraries", ha="left", va="center")
     fig.draw_without_rendering()
-    x2 = k2.x + k2.sw + k2.gap + width_mm(t1.get_text()) + 5.0
-    ck.add_patch(Rectangle((x2, yc - 1.4), k2.sw, 2.8, facecolor=fs.N100, edgecolor="none"))
-    ck.text(x2 + k2.sw + k2.gap, yc, "0: no spliced fragment", ha="left", va="center")
-    k2.y += k2.dy
-    k2.note(f"not drawn: {len(meta['none'])} models without fragments, {len(meta['single'])} single-exon")
-    cref = pg.key_axes(1.3, C_TOP + 3.0, 10.0, 1.0)         # the letter of C stands above the first study head
-    for ax in axes_c:
-        fs.subpanel(ax, of=cref) if ax is axes_c[0] else None
+    x2 = k2.x + k2.sw + k2.gap + width_mm(t1.get_text()) + 7.0
+    ck.add_patch(Rectangle((x2, yc - 1.3), k2.sw, 2.6, facecolor=fs.N100, edgecolor="none"))
+    ck.text(x2 + k2.sw + k2.gap, yc, "0 fragments", ha="left", va="center")
+    cref = pg.key_axes(PAGE_L, C_TOP + 3.0, 10.0, 1.0)         # panel letter C aligned on PAGE_L above first study head
+    fs.subpanel(axes_c[0], of=cref)
     fs.panel_letters([ax_a, ax_b, cref])
     place_labels(ax_a, items, marks)
 
-    # ---------------- plotted data
+    # ---------------- plotted data (unchanged scientific values; short_id added to C columns for traceability)
     pa_bg = bg.assign(panel="A")[["panel", "gene_id", "x_rep1", "y_rep2", "egg_rna_evidence", "egg_rna_evidence_label",
                                   "mark", "count_basis"]]
     pa_f = f.assign(panel="A", count_basis="selected model: coding and 3'-UTR introns", chosen_k=K,

@@ -114,8 +114,25 @@ Complete list (570 paths since 05:13, without the figure team's directories):
 3. Triage claim 6: "1,165 and 3,114" and "three other OAF models" replaced by the selected-model counts (section 4).
 4. Negative control: the sentence on loci without a gene model is allowed only in the bounded form (section 5).
 
-## 9. Final verification
-(appended at the end of the session)
+## 9. Final verification (final four-assembly state, 13 Dec 12:08-13:20)
+* Fixed point PROVEN by the second full verify pass (run id 20261213T120843): 0 in-place files changed, 0 module-11
+  files differ, 0 key values differ (`data/regeneration/logs/20261213T120843/verify_fixed_point.txt`). Third pass
+  (20261213T124532): 0 in-place files, 0 keys; `SYNTHESIS.md` differed only in the figure team's build times
+  (they rebuilt at 13:09) - the time column was then removed from the rendered table.
+* Strict numbers lint: clean (229 / 229 claims). Strict consistency, data side: PASS in the third pass (known-stale
+  list empty). Default pytest: 1,125 passed, 8 skipped, 1 failed in the third pass (a smoke guard test that expected
+  the old "stopped in module 11" outcome; updated - the re-cut bundle completes all 19 steps); afterwards
+  `tests/v2` + module-11 tests: 563 passed, 1 failed = the stamp check itself.
+* Smoke: bundle re-cut twice from the final tree (150.8 MB, `data/smoke/`), `make smoke` PASS: run_all.sh exit 0,
+  19 steps, 4,442 / 4,442 key values equal, 11 / 11 outputs byte-identical.
+* Regeneration stamp: `manifests/regeneration_stamp.tsv` row `verify.fixed_point` reads FAIL (bookkeeping of the
+  passes above). A fourth pass (unit `adhesome-final-verify4`, started 13:20) was left running by instruction of the
+  coordinator and not waited for; the figure and manuscript teams are changing files, so it may trip on files outside
+  this team's control. Command to re-run after their work ends (env `adhesome`, repository root, ~28 min):
+  `bash workflow/regenerate_all.sh --execute --pass verify --threads 1 --skip 18.build_all --keep-going`
+  Legitimate differences then: figure-layer files only (`figures/`, `tables/`, `workflow/18_figures/`), and through
+  them the figure-status table of `results/integrated/SYNTHESIS.md` section 8 (reads `figures/BUILD_STATUS.tsv`):
+  if it differs, run `--execute --pass 2 --only 11.integration` once and verify again. No key value may differ.
 
 ## 10. Open issues and owner questions
 See `results/integrated/WRITERS_BRIEF.md` section 6 (11 owner questions). In addition:

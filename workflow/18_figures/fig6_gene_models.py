@@ -34,22 +34,25 @@ import re                                       # noqa: E402
 import numpy as np                              # noqa: E402
 import pandas as pd                             # noqa: E402
 from matplotlib.patches import ConnectionPatch, Rectangle   # noqa: E402
+from matplotlib.transforms import ScaledTranslation         # noqa: E402
 
 import figio                                    # noqa: E402
 import figstyle as fs                           # noqa: E402
 from figstyle import semantics as S             # noqa: E402
 import gene_model_draw as gm                    # noqa: E402
+import fig67_helpers as h67                     # noqa: E402
 
 FIG_KEY = "gene_models"
 FIG_ID = figio.product_id(FIG_KEY)
 FIG = FIG_ID
 KEY = "gene_models"
-HEIGHT_MM = 195
+HEIGHT_MM = 215
 W_MM = 170.0
 MM = gm.MM_PT
-PAGE_L = 2.0                 # row labels start here (mm); every panel shares this left edge
-PAGE_R = 168.2              # right end of text (mm; page pad 1.3 mm + 0.5)
-GUTTER_MM = 7.0             # extra white between the panels (gutters >= 8 mm with the head bands)
+PAGE_L = 2.0                 # row labels and panel letters start here (mm); shared left edge
+TRACK_L = 39.5               # tracks and tile strips start here (mm); regular grid across A, B, C
+PAGE_R = 168.2               # right end of text (mm; page pad 1.3 mm + 0.5)
+GUTTER_MM = 8.5              # clear white gutter between panels (>= 8 mm required)
 
 # ------------------------------------------------------------------------------------------- what is drawn
 TSOL18_GENE = "TsM_000390400"
@@ -217,6 +220,16 @@ def data_a(cur_gff, wbps_gff, sam, xwalk, jgw, libs, mie, sel, ts21):
                 gb_rest=[(a, b) for a, b in gb["exons"] if a > hi])
 
 
+def _arc_style(models_str: str) -> str:
+    """Visual arc style matching Panel A's key: curated (selected), other (WBPS19/GenBank), or nomodel."""
+    parts = [p.strip() for p in str(models_str).split(";") if p.strip()]
+    if "curated" in parts:
+        return "curated"
+    if parts and parts != ["no model"]:
+        return "other"
+    return "nomodel"
+
+
 def draw_a(ax, d, *, width_mm, right_mm):
     """stage rows, models, rival-only brackets, x axis; y in pt from the top (0 = axes top); returns the height (pt)"""
     ax.set_xlim(d["lo"], d["hi"])
@@ -229,20 +242,20 @@ def draw_a(ax, d, *, width_mm, right_mm):
         sub = A[A.stage_group == sg.value]
         js = [gm.Junction(r.intron_start, r.intron_end + 1, int(r.unique_spliced_fragments))
               for r in sub.itertuples()]
+        sts = [_arc_style(r.models_with_intron) for r in sub.itertuples()]
         gm.layout_junctions(js, xpp)
         top = gm.row_top(js)
         base = y - max(top, 2 * gm.TEXT_H + 1.0)
         gm.hline(ax, d["lo"], d["hi"], base, lw=fs.LW_HAIR, colour=fs.N300, zorder=1)
-        gm.draw_junctions(ax, js, base)
+        h67.draw_styled_junctions(ax, js, base, styles=sts)
         gm.text_pt(ax, left, base + 1.0, wrap_stage(sg.label), x_data=False, ha="left", va="bottom")
         n = d["nlib"][d["nlib"].stage_group == sg.value].iloc[0]
-        nt = fs.n_label(int(n.n_libraries))          # libraries of the group; depths in the legend (light pass)
+        nt = fs.n_label(int(n.n_libraries))
         gm.text_pt(ax, right, base + 1.0, nt, x_data=False, ha="left", va="bottom", secondary=True)
         y = base - 1.5
-    # models: score column head, then one row per model
-    # the score counts RNA-seq reads only (an EST-supported intron does not count): said in the head (QA editor)
-    gm.text_pt(ax, right, y - 1.0, "Introns with RNA-seq support", x_data=False, ha="left", va="top", bold=True)
-    y -= 1.0 + gm.TEXT_H + 1.0 + gm.EXON_H / 2
+    # models: short aligned column header in the right column, then one row per model
+    gm.text_pt(ax, right, y - 1.0, "Supported introns", x_data=False, ha="left", va="top", bold=True)
+    y -= 1.0 + gm.TEXT_H + 1.2 + gm.EXON_H / 2
     xspan = d["hi"] - d["lo"]
     d["model_y"] = {}
     for md in d["models"]:
@@ -255,9 +268,8 @@ def draw_a(ax, d, *, width_mm, right_mm):
             gm.hline(ax, last + 1, d["hi"], y)
         d["model_y"][md["name"]] = y
         lab = f"{md['name']}, {fs.num(md['aa'])} aa"
-        # the GenBank model's further exons beyond the window: in the legend (light pass)
         gm.text_pt(ax, left, y, lab, x_data=False, ha="left", va="center")
-        sc = fs.frac(md["k"], md["n_introns"])        # the fragments on the unsupported introns: legend
+        sc = fs.frac(md["k"], md["n_introns"])
         gm.text_pt(ax, right, y, sc, x_data=False, ha="left", va="center")
         # junctions of this rival model only, without a read in any library: flat brackets under the model
         rz = [r for r in d["rival_zero"] if r["model"] == md["name"]]
@@ -265,10 +277,15 @@ def draw_a(ax, d, *, width_mm, right_mm):
         if rz:
             js = [gm.Junction(r["intron_start"], min(r["intron_end"] + 1, d["hi"]), 0) for r in rz]
             gm.layout_junctions(js, xpp)
-            gm.draw_junctions(ax, js, y - gm.EXON_H / 2, sign=-1)
+            h67.draw_styled_junctions(ax, js, y - gm.EXON_H / 2, sign=-1)
             step = gm.EXON_H / 2 + gm.ZERO_PT + gm.BASE_DY + gm.LABEL_DY + gm.TEXT_H
         y -= step + 2.5 + gm.EXON_H / 2
     bottom = y + gm.EXON_H / 2
+    # subtle shaded band over the zoomed 3' region across the model rows only
+    tr = gm.ytr(ax)
+    y_band_top = d["model_y"]["curated"] + gm.EXON_H / 2 + 2.0
+    ax.add_patch(Rectangle((d["ilo"], bottom), d["ihi"] - d["ilo"], y_band_top - bottom,
+                           facecolor=fs.N100, edgecolor="none", linewidth=0, transform=tr, zorder=0))
     ax.set_yticks([])
     ax.spines["left"].set_visible(False)
     ticks = [float(t) for t in np.arange(math.ceil(d["lo"] / 500) * 500, d["hi"] + 1, 500)]
@@ -280,7 +297,8 @@ def draw_a(ax, d, *, width_mm, right_mm):
 
 
 def draw_inset(ax, d, *, width_mm):
-    """the window around the corrected acceptor at base scale; y in pt from the top; returns the height (pt)"""
+    """clearly separated 3'-end zoom sub-panel; arcs labelled with NUMBER only, acceptor ticks on own x-axis;
+    y in pt from the top; returns the height (pt)"""
     lo, hi = d["ilo"], d["ihi"]
     gm.bare_axes(ax)
     ax.set_xlim(lo, hi)
@@ -289,42 +307,47 @@ def draw_inset(ax, d, *, width_mm):
     ins = d["inset"]
     cur, wb = d["models"][0], d["models"][1]
     tr = gm.ytr(ax)
-    # junction row: the 3'-UTR junctions inside the window, labelled with the model that has them
+    # 3'-UTR junctions inside the window: NUMBER only, distinguished by arc style/colour
     loc = ins[ins.intron_start >= lo]
-    js = [gm.Junction(r.intron_start, r.intron_end + 1, int(r.pooled_unique_spliced_fragments),
-                      text=f"{r.model}: {fs.num(int(r.pooled_unique_spliced_fragments))}") for r in loc.itertuples()]
+    js = [gm.Junction(r.intron_start, r.intron_end + 1, int(r.pooled_unique_spliced_fragments))
+          for r in loc.itertuples()]
+    sts = [_arc_style(r.model) for r in loc.itertuples()]
     gm.layout_junctions(js, xpp)
     inc = ins[(ins.intron_start < lo) & ins.model.isin(["curated", "WBPS19"])].sort_values(
         "pooled_unique_spliced_fragments", ascending=False)
-    top = max(gm.row_top(js), gm.ARC_LEVELS_PT[0] + gm.BASE_DY + gm.LABEL_DY + gm.TEXT_H)
+    top = max(gm.row_top(js), gm.ARC_LEVELS_PT[0] + gm.BASE_DY + gm.LABEL_DY + gm.TEXT_H) + 1.5
     base = -top
-    gm.draw_junctions(ax, js, base)
+    # top hairline bar framing the zoom sub-panel (connectors from the main zoom bracket land here)
+    gm.hline(ax, lo, hi, 0.0, lw=fs.LW_HAIR, colour=fs.N300, zorder=1)
+    gm.hline(ax, lo, hi, base, lw=fs.LW_HAIR, colour=fs.N300, zorder=1)
+    h67.draw_styled_junctions(ax, js, base, styles=sts)
     b = base + gm.BASE_DY
-    # junctions entering from the donor left of the window: the curated one (an arc's leg), the WBPS19 one (flat, 0)
+    # incoming intron-2 junctions from donor left of the window: NUMBER only
     for r in inc.itertuples():
         x1 = r.intron_end + 1
         n = int(r.pooled_unique_spliced_fragments)
-        txt = f"{r.model}, acceptor {fs.num(r.intron_end)}: {fs.num(n)}"
         if n > 0:
             h = gm.ARC_LEVELS_PT[0]
             k = 3.0
             t_ = np.linspace(0, np.pi / 2, 24)
             xs = np.concatenate([[lo], x1 - k + k * np.sin(t_)])
             ys = np.concatenate([[b + h], b + h * np.cos(t_)])
-            ax.plot(xs, ys, transform=tr, color=fs.INK, linewidth=fs.LW_CTX, zorder=3, solid_capstyle="butt")
-            gm.text_pt(ax, lo + 0.3, b + h + gm.LABEL_DY, txt, ha="left", va="bottom")
+            ax.plot(xs, ys, transform=tr, color=fs.ORANGE, linewidth=fs.LW_DATA, zorder=3.4, solid_capstyle="butt")
+            gm.text_pt(ax, (lo + x1) / 2, b + h + gm.LABEL_DY, fs.num(n), ha="center", va="bottom")
         else:
             h = gm.ZERO_PT
             ax.plot([lo, x1, x1], [b + h, b + h, b], transform=tr, color=fs.INK, linewidth=fs.LW_CTX,
                     linestyle=gm.DASH0, zorder=3)
-            gm.text_pt(ax, lo - 2.0 * xpp, b + h, txt, ha="right", va="center")
-    # the true stop of the selected model: a marker over the end of its CDS, labelled at its left
+            gm.text_pt(ax, lo - 2.5 * xpp, b + h, fs.num(n), ha="right", va="center")
+    # true stop of the selected model: triangle over the CDS end, concise label 'stop'
     xs_ = d["stop"] + 1
-    ys_ = b + 4.0
+    ys_ = b + 4.5
     marker(ax, xs_, ys_, "v", size=fs.MS_DENSE)
-    gm.text_pt(ax, xs_ - 3.0 * xpp, ys_, "true stop", ha="right", va="center")
+    gm.text_pt(ax, xs_ - 3.5 * xpp, ys_, "stop", ha="right", va="center")
+    # left label for the zoom sub-panel, aligned cleanly near the top of the zoom box
+    gm.text_pt(ax, left, -2.0, "3\u2032 zoom", x_data=False, ha="left", va="top", bold=True)
     # models
-    y = base - 2.0 - gm.EXON_H / 2
+    y = base - 2.2 - gm.EXON_H / 2
     for md in (cur, wb):
         m = md["m"]
         ex = [(max(a, lo), min(b_, hi)) for a, b_ in m["exons"] if b_ >= lo and a <= hi]
@@ -334,14 +357,28 @@ def draw_inset(ax, d, *, width_mm):
             gm.hline(ax, max(b_ for _, b_ in ex) + 1, hi, y)
         gm.model(ax, lambda bp: bp, ex, cds, y, style=md["style"], cls="18k", xspan=hi - lo, clip_on=False)
         gm.text_pt(ax, left, y, md["name"], x_data=False, ha="left", va="center")
-        y -= gm.EXON_H + 1.5
-    # the 3'-UTR introns of the selected model's transcript: a bracket under the models, labelled at its left
+        y -= gm.EXON_H + 1.8
+    # 3'-UTR bracket under the models
     u0, u1 = min(a for a, _, _ in d["utr"]), max(b_ for _, b_, _ in d["utr"]) + 1
-    ym = y + gm.EXON_H / 2 + 1.5 - 5.0                     # 5 pt under the lowest model row
+    ym = y + gm.EXON_H / 2 + 1.8 - 4.2
     ax.plot([u0, u0, u1, u1], [ym + 2.0, ym, ym, ym + 2.0], transform=tr, color=fs.INK, linewidth=fs.LW_HAIR,
             zorder=3)
-    gm.text_pt(ax, u0 - 2.0 * xpp, ym, "3′-UTR introns", ha="right", va="center")
-    return -(ym - gm.TEXT_H / 2 - 0.5)
+    gm.text_pt(ax, u0 - 2.5 * xpp, ym, "3\u2032-UTR", ha="right", va="center")
+    # zoom's own x-axis with acceptor positions 2,951 and 2,956 as short tick labels
+    ax.spines["bottom"].set_visible(True)
+    ax.spines["bottom"].set_linewidth(fs.LW_AXIS)
+    ax.spines["bottom"].set_color(fs.INK)
+    ax.xaxis.set_ticks_position("bottom")
+    zticks = [2951, 2956, 3000, 3050, 3090]
+    ax.set_xticks(zticks)
+    ax.set_xticklabels([fs.num(2951), fs.num(2956), fs.num(3000), fs.num(3050), f"{fs.num(3090)} bp"])
+    fig = ax.get_figure(root=True)
+    tls = ax.get_xticklabels()
+    tls[0].set_ha("right")
+    tls[0].set_transform(tls[0].get_transform() + ScaledTranslation(-1.5 / 72, 0, fig.dpi_scale_trans))
+    tls[1].set_ha("left")
+    tls[1].set_transform(tls[1].get_transform() + ScaledTranslation(1.5 / 72, 0, fig.dpi_scale_trans))
+    return -(ym - gm.TEXT_H / 2 - 1.5)
 
 
 # ================================================================================================ panel B
@@ -463,42 +500,45 @@ def data_b(jm, xc, dec, ests, sel, r2, fmt, long, mie, jgw, libs):
 
 
 def draw_b(ax, d, *, width_mm, left_mm):
-    """two rows on ONE bp scale (pseudo-bp windows); y in pt from the axes top (heads stand above it, in the band of
-    the panel letter); returns the height needed below the axes top (pt)"""
+    """Two clean examples on ONE bp scale, each on its own row:
+    (1) the gene split across three contigs (in transcript order, each contig drawn ONCE) with mRNA + two EST tracks;
+    (2) TsM_000334200 with its EST. Single-row key below Row 2. Returns total height needed below axes top (pt)."""
     gm.bare_axes(ax)
     T = d["T"]
     pad = 40
     up, down, part, single = d["up"], d["down"], d["part"], d["single"]
     w_up = (min(a for a, _ in up["exons"]) - pad, max(b for _, b in up["exons"]) + pad)
-    w_down = (min(a for a, _ in down["exons"]) - pad, max(b for _, b in down["exons"]) + pad)
     w_part = (min(a for a, _ in part["exons"] + T["GT892185.1"]["blocks_a"]) - pad,
               max(b for _, b in part["exons"] + T["GT892185.1"]["blocks_a"]) + pad)
+    w_down = (min(a for a, _ in down["exons"]) - pad, max(b for _, b in down["exons"]) + pad)
     w_single = (min(a for a, _ in single["exons"] + d["est"]) - pad, max(b for _, b in single["exons"] + d["est"]) + pad)
-    sum_bp = (w_up[1] - w_up[0]) + 2 * (w_down[1] - w_down[0]) + (w_part[1] - w_part[0])
-    gap_in_mm, col_mid_mm = 15.0, 24.0
-    avail = width_mm - 2 * gap_in_mm - col_mid_mm
-    bp_mm = sum_bp / avail                                  # ONE scale for the whole panel
-    g_in, g_mid = gap_in_mm * bp_mm, col_mid_mm * bp_mm
-    segs = gm.Segments([gm.Seg("up", *w_up), gm.Seg("down1", *w_down, flip=True),
-                        gm.Seg("part", *w_part, flip=True), gm.Seg("down2", *w_down, flip=True)],
-                       [g_in, g_mid, g_in])
+    # ONE bp scale chosen so BOTH row 1 (three contigs + two generous gaps) and row 2 fit comfortably inside width_mm
+    gap_mm = 13.0
+    bp_row1 = (w_up[1] - w_up[0]) + (w_part[1] - w_part[0]) + (w_down[1] - w_down[0])
+    bp_row2 = w_single[1] - w_single[0]
+    bp_mm = max(bp_row1 / (width_mm - 2 * gap_mm), bp_row2 / width_mm)
+    g_bp = gap_mm * bp_mm
+    segs = gm.Segments([gm.Seg("up", *w_up), gm.Seg("part", *w_part, flip=True),
+                        gm.Seg("down", *w_down, flip=True)], [g_bp, g_bp])
     s2 = gm.Segments([gm.Seg("single", *w_single, flip=(single["strand"] == "-"))], [])
-    ax.set_xlim(0, segs.total)
+    total_bp = width_mm * bp_mm
+    ax.set_xlim(0, total_bp)
     xpp = 1 / gm.pt_per_x(ax, width_mm * MM)
-    xspan = segs.total
-    left = -(left_mm - PAGE_L) * MM * xpp                   # x of the page's label column, in data units
-    tr = gm.ytr(ax)
+    xspan = total_bp
+    left = -(left_mm - PAGE_L) * MM * xpp                   # x of PAGE_L in data units
     X = lambda k: (lambda bp: segs.x(k, bp))
     cname = short
-    # heads: gene model and contig, two lines, on one baseline (they stand in the band of the panel letter)
-    head_top = 2 * gm.TEXT_H + 1.0
-    for k, lines in (("up", f"{UP_UNIT},\n{cname(d['c_up'])}"),
-                     ("down1", f"{DOWN_UNIT} ({fs.gene('Tsol15')}),\n{cname(d['c_down'])}"),
-                     ("part", f"No gene model,\n{cname(d['c_part'])}"),
-                     ("down2", f"{DOWN_UNIT},\n{cname(d['c_down'])}")):
-        gm.text_pt(ax, segs.span(k)[0], head_top, lines, ha="left", va="top", bold=True)
-    keymap = [("up", d["c_up"], up), ("down1", d["c_down"], down), ("part", d["c_part"], part),
-              ("down2", d["c_down"], down)]
+    # ---- Row 1: gene split across three contigs (each drawn once)
+    # Short headers: gene name bold ink (line 1), contig regular grey (line 2), standing above the arcs
+    head_y1 = 0.0
+    head_y2 = head_y1 - gm.TEXT_H - 1.4
+    for k, title, ctg in (("up", UP_UNIT, cname(d["c_up"])),
+                          ("part", "No gene model", cname(d["c_part"])),
+                          ("down", f"{DOWN_UNIT} ({fs.gene('Tsol15')})", cname(d["c_down"]))):
+        x0 = segs.span(k)[0]
+        gm.text_pt(ax, x0, head_y1, title, ha="left", va="top", bold=True)
+        gm.text_pt(ax, x0, head_y2, ctg, ha="left", va="top", secondary=True)
+    keymap = [("up", d["c_up"], up), ("part", d["c_part"], part), ("down", d["c_down"], down)]
     all_js = []
     for k, c, p in keymap:
         js = []
@@ -508,12 +548,11 @@ def draw_b(ax, d, *, width_mm, left_mm):
         gm.layout_junctions(js, xpp)
         all_js.append(js)
     top = max([gm.row_top(js) for js in all_js] + [0.0])
-    arc_base = head_top - 2 * gm.TEXT_H - 2.0 - top
-    y_model = arc_base - gm.BASE_DY - gm.EXON_H / 2
+    y_model = head_y2 - gm.TEXT_H - 1.2 - top - gm.BASE_DY - gm.EXON_H / 2
     for (k, c, p), js in zip(keymap, all_js):
         gm.draw_junctions(ax, js, y_model + gm.EXON_H / 2)
         gm.model(ax, X(k), p["exons"], p["cds"], y_model, style="supported", cls=d["cls"][DOWN_UNIT],
-                 direction=1, xspan=xspan)                  # every window reads 5' -> 3' left to right
+                 direction=1, xspan=xspan)
 
     def transcript(q, ka, kb, y_):
         t = T[q]
@@ -531,42 +570,26 @@ def draw_b(ax, d, *, width_mm, left_mm):
         nm = TRANSCRIPT_NAME.get(q)
         return f"{t['word']} {q}" + (f" ({fs.gene(nm)})" if nm else "")
 
-    # the bracket over the aligned block that joins the two fragments (S-024), label to its right
-    xb0, xb1 = float(segs.x("up", d["jb"][0])), float(segs.x("up", d["jb"][1] + 1))
-    yb = y_model - gm.EXON_H / 2 - 4.5 - gm.TEXT_H / 2
-    ax.plot([xb0, xb0, xb1, xb1], [yb - 2.5, yb, yb, yb - 2.5], transform=tr, color=fs.INK, linewidth=fs.LW_HAIR,
-            zorder=3)
-    gm.text_pt(ax, xb1 + 2.0 * xpp, yb, "probable fragments of the same gene", ha="left", va="center")
-    # 'no RNA-seq read spans the join' on the same line: left of the bracket (pair 1), at the start of pair 2
-    for ka, qs in (("up", ("GU338867.1", "GT892870.1")), ("part", ("GT892185.1",))):
-        if all(T[q_]["rnaseq_spanning"] == 0 for q_ in qs):
-            if ka == "up":
-                gm.text_pt(ax, xb0 - 2.0 * xpp, yb, "no spanning RNA-seq read", ha="right", va="center",
-                           secondary=True)
-            else:
-                gm.text_pt(ax, segs.span(ka)[0], yb, "no spanning RNA-seq read", ha="left", va="center",
-                           secondary=True)
-    y = yb - gm.TEXT_H / 2 - 4.0
-    rows_up = []
-    for q in ("GU338867.1", "GT892870.1"):
-        transcript(q, "up", "down1", y)
+    y = y_model - gm.EXON_H / 2 - 4.8
+    for q, ka, kb in (("GU338867.1", "up", "down"),
+                      ("GT892870.1", "up", "down"),
+                      ("GT892185.1", "part", "down")):
+        transcript(q, ka, kb, y)
         gm.text_pt(ax, left, y, tlabel(q), ha="left", va="center")
-        rows_up.append(y)
-        y -= gm.TEXT_H + 1.5
-    q = "GT892185.1"
-    transcript(q, "part", "down2", rows_up[0])
-    gm.text_pt(ax, segs.span("part")[0] - 2.0 * xpp, rows_up[0], tlabel(q), ha="right", va="center")
-    # row 2: the single-domain model (label column holds the model and the transcript)
-    y_end1 = rows_up[-1] - gm.EXON_H / 4 - 1.0
+        y -= gm.TEXT_H + 1.6
+    # ---- Row 2: second gene (TsM_000334200) with its EST, cleanly separated below Row 1
+    y_r2_head1 = y - 2.8
+    y_r2_head2 = y_r2_head1 - gm.TEXT_H - 1.0
+    gm.text_pt(ax, 0.0, y_r2_head1, SINGLE_UNIT, ha="left", va="top", bold=True)
+    gm.text_pt(ax, 0.0, y_r2_head2, cname(d["c_single"]), ha="left", va="top", secondary=True)
     xs2 = lambda bp: s2.x("single", bp)
-    js = [gm.Junction(*sorted((float(xs2(a)), float(xs2(b + 1)))), n) for a, b, n in d["arcs"][d["c_single"]]]
-    gm.layout_junctions(js, xpp)
-    ym2 = y_end1 - 3.0 - gm.row_top(js) - gm.BASE_DY - gm.EXON_H / 2
-    gm.draw_junctions(ax, js, ym2 + gm.EXON_H / 2)
+    js2 = [gm.Junction(*sorted((float(xs2(a)), float(xs2(b + 1)))), n) for a, b, n in d["arcs"][d["c_single"]]]
+    gm.layout_junctions(js2, xpp)
+    ym2 = y_r2_head2 - gm.TEXT_H - 0.8 - gm.row_top(js2) - gm.BASE_DY - gm.EXON_H / 2
+    gm.draw_junctions(ax, js2, ym2 + gm.EXON_H / 2)
     gm.model(ax, xs2, single["exons"], single["cds"], ym2, style="supported", cls=d["cls"][SINGLE_UNIT],
              direction=1, xspan=xspan)
-    gm.text_pt(ax, left, ym2 - 2.0, f"{SINGLE_UNIT},\n{cname(d['c_single'])}", ha="left", va="bottom", bold=True)
-    ye = ym2 - gm.EXON_H / 2 - 5.5
+    ye = ym2 - gm.EXON_H / 2 - 4.5
     pts = sorted(tuple(sorted((float(xs2(a)), float(xs2(b + 1))))) for a, b in d["est"])
     for p0, p1 in pts:
         gm.box(ax, p0, p1, ye, gm.EXON_H / 2, style="ink")
@@ -574,42 +597,46 @@ def draw_b(ax, d, *, width_mm, left_mm):
         gm.hline(ax, p1, q0, ye, lw=fs.LW_HAIR)
     gm.text_pt(ax, left, ye, f"EST {SINGLE_EST}", ha="left", va="center")
     d["bp_per_mm"] = bp_mm
-    d["row2"] = dict(x_end=s2.total, y_top=y_end1, y_model=ym2, y_est=ye)
     d["xpp"] = xpp
-    return -(ye - gm.EXON_H / 4 - 1.0)
+    # ---- single-row key below Row 2, aligned to PAGE_L (clear vertical room below EST label)
+    y_key = ye - gm.TEXT_H / 2 - 8.5
+    y_end = key_b(ax, d, left, y_key)
+    return -(y_end - 0.5)
 
 
-def key_b(ax, d, x0, y_top):
-    """the key of panel B in the free space right of its second row: type colour, transcripts, ONE scale bar"""
+def key_b(ax, d, x0, y_center):
+    """Single compact horizontal key row below Panel B: model swatch, transcript blocks, cross-contig link, scale bar"""
     tr = gm.ytr(ax)
     xpp = d["xpp"]
     sw = 4.0 * MM * xpp
+    gap_txt = 1.5 * MM * xpp
+    gap_item = 6.0 * MM * xpp
     c = d["cls"][DOWN_UNIT]
-    lab = f"divergent,\nnearest {fs.names.key_label('45w')}"     # one colour for 45W and Tso31 (asserted)
-    ent = [("sup", f"selected model, {lab}"), ("ink", "transcript alignment (mRNA, EST)"),
-           ("con", "one transcript on two contigs")]
-    dy = 3.35 * MM
-    y = y_top
-    for i, (kind, txt) in enumerate(ent):
-        nl = txt.count("\n") + 1
-        y -= dy * nl / 2
-        if kind == "sup":
-            fs.family_cell(ax, x0, y - gm.EXON_H / 2, sw, gm.EXON_H, c, transform=tr, zorder=3)
-        elif kind == "ink":
-            gm.box(ax, x0, x0 + sw * 0.45, y, gm.EXON_H / 2, style="ink")
-            gm.hline(ax, x0 + sw * 0.45, x0 + sw * 0.7, y, lw=fs.LW_HAIR)
-            gm.box(ax, x0 + sw * 0.7, x0 + sw, y, gm.EXON_H / 2, style="ink")
-        else:
-            gm.connector(ax, x0, x0 + sw, y)
-        gm.text_pt(ax, x0 + sw + 1.5 * MM * xpp, y, txt, ha="left", va="center")
-        y -= dy * nl / 2
+    lab_cls = "selected model, nearest type 45W/Tso31"
+    x = x0
+    # 1. selected model swatch
+    fs.family_cell(ax, x, y_center - gm.EXON_H / 2, sw, gm.EXON_H, c, transform=tr, zorder=3, clip_on=False)
+    gm.text_pt(ax, x + sw + gap_txt, y_center, lab_cls, ha="left", va="center")
+    x += sw + gap_txt + gm.text_width_pt(lab_cls) * xpp + gap_item
+    # 2. transcript alignment
+    gm.box(ax, x, x + sw * 0.45, y_center, gm.EXON_H / 2, style="ink", clip_on=False)
+    gm.hline(ax, x + sw * 0.45, x + sw * 0.7, y_center, lw=fs.LW_HAIR)
+    gm.box(ax, x + sw * 0.7, x + sw, y_center, gm.EXON_H / 2, style="ink", clip_on=False)
+    t2 = "transcript alignment"
+    gm.text_pt(ax, x + sw + gap_txt, y_center, t2, ha="left", va="center")
+    x += sw + gap_txt + gm.text_width_pt(t2) * xpp + gap_item
+    # 3. cross-contig link
+    gm.connector(ax, x, x + sw, y_center)
+    t3 = "cross-contig link"
+    gm.text_pt(ax, x + sw + gap_txt, y_center, t3, ha="left", va="center")
+    x += sw + gap_txt + gm.text_width_pt(t3) * xpp + gap_item
+    # 4. scale bar
     sb = 200
     fs.declare_number(sb, source="scale-bar length (bp)")
-    y -= dy / 2
-    ax.plot([x0, x0 + sb], [y, y], transform=tr, color=fs.INK, linewidth=fs.LW_DATA, solid_capstyle="butt",
-            zorder=3, clip_on=False)
-    gm.text_pt(ax, x0 + sb + 1.5 * MM * xpp, y, f"{fs.num(sb)} bp", ha="left", va="center")
-    return y - dy / 2
+    ax.plot([x, x + sb], [y_center, y_center], transform=tr, color=fs.INK, linewidth=fs.LW_DATA,
+            solid_capstyle="butt", zorder=3, clip_on=False)
+    gm.text_pt(ax, x + sb + gap_txt, y_center, f"{fs.num(sb)} bp", ha="left", va="center")
+    return y_center - gm.TEXT_H / 2
 
 
 # ================================================================================================ panel C
@@ -713,15 +740,16 @@ TILE_W, TILE_H_MM, PITCH, PITCH_NAMED = 2.4, 3.2, 3.0, 5.1      # mm; named tile
 OUTLINE_PT = 0.9                                             # pt between a tile and its fragment outline
 
 
-def tile(ax, x0, yc, r_level, *, outline=False):
+def tile(ax, x0, yc, r_level, *, outline=False, clip_on=True):
     """one tile (x0 in mm, yc in pt from the top): fill = evidence class, ink outline = probable fragment"""
     tr = gm.ytr(ax)
     h = TILE_H_MM * MM
-    ax.add_patch(Rectangle((x0, yc - h / 2), TILE_W, h, **r_level.patch_kw(), transform=tr, zorder=3))
+    ax.add_patch(Rectangle((x0, yc - h / 2), TILE_W, h, **r_level.patch_kw(), transform=tr, zorder=3,
+                           clip_on=clip_on))
     if outline:
         o = OUTLINE_PT
         ax.add_patch(Rectangle((x0 - o / MM, yc - h / 2 - o), TILE_W + 2 * o / MM, h + 2 * o, facecolor="none",
-                               edgecolor=fs.INK, linewidth=fs.LW_DATA, transform=tr, zorder=4))
+                               edgecolor=fs.INK, linewidth=fs.LW_DATA, transform=tr, zorder=4, clip_on=clip_on))
 
 
 def draw_c(ax, t, *, width_mm, left_mm):
@@ -740,7 +768,8 @@ def draw_c(ax, t, *, width_mm, left_mm):
     for g, title in ROWS_C:
         tt = t[t.row_group == g]
         if tt.name_shown.any() and not first:
-            y -= rise
+            row_rise = max(gm.text_width_pt(n) for n in tt.name[tt.name_shown]) * math.sqrt(0.5) + 3.0
+            y -= row_rise
         yc = y - h / 2 - 1.0
         x = 0.0
         prev = None
@@ -777,83 +806,71 @@ def _pair_next(tt, r):
     return len(sub) > 1 and r.unit_id != sub.unit_id.iloc[-1]
 
 
-def key_c(ax, t, x0, y_top, width):
-    """hand-set key of panel C in the free space right of its short rows: a block of the evidence classes with two
-    count columns (tiles; of the 42 gene models with OAF units) and a block of the marks"""
+def key_c_merged(ax, t, x0, y_top):
+    """ONE compact merged key below Panel C's strips: evidence classes with OAF-model counts (k/42) + structural marks,
+    arranged on a clean 3-column x 3-row grid spanning PAGE_L to PAGE_R."""
     n42 = int(t.n_OAF_annotated_gene_models.iloc[0])
     tr = gm.ytr(ax)
-    dy = 3.2 * MM
+    dy = 3.6 * MM
     lv = [(k, v) for k, v in S.MODEL_EVIDENCE.items() if (t.display_level == k).any()]
-    name_w = max(gm.text_width_pt(v.label) for _, v in lv) / MM
-    xn = x0 + TILE_W + 1.6
-    c1 = xn + name_w + 2.0 + gm.text_width_pt("38") / MM          # right edge of the tile counts
-    c2 = c1 + 2.5 + gm.text_width_pt(f"{n42}/{n42}") / MM        # right edge of the 42-model counts
-    y = y_top - gm.TEXT_H / 2
-    # two count columns with two-line heads on one baseline: 'all tiles' and 'OAF models' (of the 42)
-    gm.text_pt(ax, c2, y + gm.TEXT_H / 2, "OAF\nmodels", ha="right", va="center", secondary=True)
-    gm.text_pt(ax, c1, y + gm.TEXT_H / 2, "all\ntiles", ha="right", va="center", secondary=True)
+    entries = []
     for k, v in lv:
-        y -= dy
         sub = t[t.display_level == k]
-        tile(ax, x0, y, v)
-        gm.text_pt(ax, xn, y, v.label, ha="left", va="center")
-        gm.text_pt(ax, c1, y, fs.num(len(sub)), ha="right", va="center")
-        gm.text_pt(ax, c2, y, fs.frac(int(sub.n_class_oaf_models.iloc[0]), n42), ha="right", va="center")
-    return y - dy / 2
-
-
-def key_marks(ax, t, x0, y_top):
-    """the marks of panel C on one line under its last row (QA editor: not among the names over the first row)"""
-    n42 = int(t.n_OAF_annotated_gene_models.iloc[0])
-    tr = gm.ytr(ax)
-    dy = 3.2 * MM
-    lines = [[("outline", f"probable fragment of the same gene ({fs.num(int(t.fragment_outline.sum()))}; "
-                          f"{fs.frac(int(t.n_fragment_outline_oaf_models.iloc[0]), n42)})"),
-              ("dot", f"parts joined by a transcript ({fs.num(int(t.joined_by_transcript.sum()))})"),
-              ("tri", f"model ends at a contig edge ({fs.num(int(t.contig_edge.sum()))})")]]
+        k42 = int(sub.n_class_oaf_models.iloc[0])
+        entries.append(("tile", v, f"{v.label} ({fs.frac(k42, n42)})"))
+    entries.append(("outline", None, f"probable fragment ({fs.frac(int(t.n_fragment_outline_oaf_models.iloc[0]), n42)})"))
+    entries.append(("dot", None, f"joined by transcript ({fs.num(int(t.joined_by_transcript.sum()))})"))
+    entries.append(("tri", None, f"ends at contig edge ({fs.num(int(t.contig_edge.sum()))})"))
+    col_x = [x0, x0 + 55.0, x0 + 114.0]
     y = y_top - dy / 2
-    for line in lines:
-        x = x0
-        for kind, txt in line:
-            if kind == "outline":
-                ax.add_patch(Rectangle((x - OUTLINE_PT / MM, y - TILE_H_MM * MM / 2 - OUTLINE_PT),
-                                       TILE_W + 2 * OUTLINE_PT / MM, TILE_H_MM * MM + 2 * OUTLINE_PT,
-                                       facecolor="none", edgecolor=fs.INK, linewidth=fs.LW_DATA, transform=tr,
-                                       zorder=4, clip_on=False))
-            elif kind == "dot":
-                marker(ax, x + TILE_W / 2, y, "o", filled=False, size=fs.MS_DENSE)
-            else:
-                marker(ax, x + TILE_W / 2, y, "^", size=fs.MS_DENSE)
-            gm.text_pt(ax, x + TILE_W + 1.6, y, txt, ha="left", va="center")
-            x += TILE_W + 1.6 + gm.text_width_pt(txt) / MM + 5.0
-        y -= dy
-    return y + dy / 2
+    for idx, (kind, val, txt) in enumerate(entries):
+        row, col = divmod(idx, 3)
+        yc = y - row * dy
+        xc = col_x[col]
+        if kind == "tile":
+            tile(ax, xc, yc, val, clip_on=False)
+        elif kind == "outline":
+            ax.add_patch(Rectangle((xc - OUTLINE_PT / MM, yc - TILE_H_MM * MM / 2 - OUTLINE_PT),
+                                   TILE_W + 2 * OUTLINE_PT / MM, TILE_H_MM * MM + 2 * OUTLINE_PT,
+                                   facecolor="none", edgecolor=fs.INK, linewidth=fs.LW_DATA, transform=tr,
+                                   zorder=4, clip_on=False))
+        elif kind == "dot":
+            marker(ax, xc + TILE_W / 2, yc, "o", filled=False, size=fs.MS_DENSE)
+        else:
+            marker(ax, xc + TILE_W / 2, yc, "^", size=fs.MS_DENSE)
+        gm.text_pt(ax, xc + TILE_W + 1.8, yc, txt, ha="left", va="center")
+    n_rows = (len(entries) + 2) // 3
+    return y - (n_rows - 1) * dy - dy / 2
 
 
 def key_a(ax, x0, y_top, xpp_mm):
-    """key of panel A (hand-set, right of the inset): model fills, arcs, brackets, the inset's counts"""
+    """Single key for Panel A, placed cleanly outside the drawing (right of the zoom sub-panel)."""
     tr = gm.ytr(ax)
-    ent = [("sup", f"selected model, {S.family_of('18k').key_label}"), ("riv", "other model"),
-           ("arc", "junction, spliced fragments"), ("zero", "junction, no spliced read")]
-    sw = 4.0 * xpp_mm
-    dy = 3.35 * MM
+    ent = [("sup", f"selected model, {S.family_of('18k').key_label}"),
+           ("riv", "other model"),
+           ("cur", "curated junction"),
+           ("oth", "WBPS19 junction"),
+           ("nom", "no-model junction"),
+           ("zero", "no spliced read")]
+    sw = 4.2 * xpp_mm
+    dy = 3.5 * MM
     for i, (kind, txt) in enumerate(ent):
         y = y_top - dy / 2 - i * dy
         if kind == "sup":
-            fs.family_cell(ax, x0, y - gm.EXON_H / 2, sw, gm.EXON_H, "18k", transform=tr, zorder=3)
+            fs.family_cell(ax, x0, y - gm.EXON_H / 2, sw, gm.EXON_H, "18k", transform=tr, zorder=3, clip_on=False)
         elif kind == "riv":
-            gm.box(ax, x0, x0 + sw, y, gm.EXON_H, style="rival")
-        elif kind == "arc":
+            gm.box(ax, x0, x0 + sw, y, gm.EXON_H, style="rival", clip_on=False)
+        elif kind in ("cur", "oth", "nom"):
+            st = {"cur": "curated", "oth": "other", "nom": "nomodel"}[kind]
             j = gm.Junction(x0, x0 + sw, 1)
-            j.height = gm.ARC_LEVELS_PT[0] * 0.8
-            gm.draw_junctions(ax, [j], y - 4.0, label=False)
+            j.height = gm.ARC_LEVELS_PT[0] * 0.72
+            h67.draw_styled_junctions(ax, [j], y - 3.6, styles=[st], label=False)
         else:
             j = gm.Junction(x0, x0 + sw, 0)
             j.height = gm.ZERO_PT
-            gm.draw_junctions(ax, [j], y - 2.5, label=False)
-        gm.text_pt(ax, x0 + sw + 1.5 * xpp_mm, y, txt, ha="left", va="center")
-    y = y_top - dy / 2 - len(ent) * dy
-    return y + dy / 2                                 # 'inset: all libraries pooled' is in the legend
+            h67.draw_styled_junctions(ax, [j], y - 2.3, label=False)
+        gm.text_pt(ax, x0 + sw + 1.6 * xpp_mm, y, txt, ha="left", va="center")
+    return y_top - len(ent) * dy
 
 
 # ================================================================================================== main
@@ -902,9 +919,9 @@ def main():
     fig, _ = fs.figure(fs.W2, HEIGHT_MM, rows=0)
     fig.set_layout_engine("none")
     BAND = 5.0                                     # mm above a panel's axes for its letter (12 pt, 4 pt above)
-    # ---- A: tracks 35-125 mm, label column at the left, scores at the right
-    a_left, a_w = 35.0, 90.0
-    right_col = a_left + a_w + 2.5
+    # ---- A: tracks at TRACK_L, label column at PAGE_L, aligned right column for n and Supported introns
+    a_left, a_w = TRACK_L, 90.0
+    right_col = a_left + a_w + 5.0
     da["left_mm"] = a_left
     ax_a = fig.add_axes([0.1, 0.5, 0.5, 0.3])
     top = BAND + 0.5
@@ -913,55 +930,58 @@ def main():
     place(ax_a, a_left, top, a_w, hA)
     gm.text_pt(ax_a, 0, 4.0, f"{fs.gene('TSOL18')}, {short(da['contig'])}", x_data=False, ha="left", va="bottom",
                bold=True)
-    top += hA + 4.6                                # tick labels
-    # ---- inset of A (same width as the tracks), joined by two connectors; key of A at its right
+    # visible zoom bracket below the x-axis tick labels of A
+    brk_y_pt = -14.5
+    tr_brk = fs.geometry.y_points_from_axes(ax_a, 0.0)
+    ax_a.plot([da["ilo"], da["ilo"], da["ihi"], da["ihi"]],
+              [brk_y_pt + 2.5, brk_y_pt, brk_y_pt, brk_y_pt + 2.5],
+              transform=tr_brk, color=fs.INK, linewidth=fs.LW_AXIS, clip_on=False, zorder=3)
+    top += hA + 5.0                                # tick labels + zoom bracket
+    # ---- zoom sub-panel of A, clearly separated below A; single key for A at its right
     ax_i = fig.add_axes([0.1, 0.1, 0.3, 0.1])
-    i_top = top + 2.5
-    i_left = 42.0
-    i_w = a_left + a_w - i_left
+    i_top = top + 3.0
+    i_left = TRACK_L
+    i_w = 77.0
     da["left_mm"] = i_left
-    place(ax_i, i_left, i_top, i_w, 20)
+    place(ax_i, i_left, i_top, i_w, 22)
     hI = draw_inset(ax_i, da, width_mm=i_w) / MM
     place(ax_i, i_left, i_top, i_w, hI)
     fs.subpanel(ax_i, of=ax_a)
+    brk_y_ax = brk_y_pt / (hA * MM)
     for xa_, xi_ in ((da["ilo"], 0.0), (da["ihi"], 1.0)):
-        cp = ConnectionPatch(xyA=(xa_, -4.6 / hA), coordsA=ax_a.get_xaxis_transform(), xyB=(xi_, 1),
+        cp = ConnectionPatch(xyA=(xa_, brk_y_ax), coordsA=ax_a.get_xaxis_transform(), xyB=(xi_, 1.0),
                              coordsB="axes fraction",
                              axesA=ax_a, axesB=ax_i, color=fs.N500, linewidth=fs.LW_HAIR, zorder=0)
         fig.add_artist(cp)
     ax_k = fig.add_axes([0.1, 0.1, 0.1, 0.1])
-    place(ax_k, right_col, i_top, PAGE_R - right_col, hI)
+    k_left = i_left + i_w + 6.5
+    place(ax_k, k_left, i_top, PAGE_R - k_left, hI)
     gm.bare_axes(ax_k)
-    ax_k.set_xlim(0, PAGE_R - right_col)
+    ax_k.set_xlim(0, PAGE_R - k_left)
     fs.subpanel(ax_k, of=ax_a)
-    key_a(ax_k, 0.0, 0.0, 1.0)
-    top = i_top + hI + 1.5 + GUTTER_MM                 # light pass: a clear band of white between panels
-    # ---- B (heads stand in the band of the letter)
-    b_left = 32.0
+    key_a(ax_k, 0.0, -1.5, 1.0)
+    top = i_top + hI + 4.5 + GUTTER_MM             # room for zoom x-axis tick labels + >= 8 mm gutter
+    # ---- B: two clean examples on one bp scale, aligned at TRACK_L
+    b_left = TRACK_L
     b_w = PAGE_R - b_left
     ax_b = fig.add_axes([0.1, 0.1, 0.5, 0.1])
-    top += BAND + 2 * gm.TEXT_H / MM - 4.0
     place(ax_b, b_left, top, b_w, 40)
     hB = draw_b(ax_b, db, width_mm=b_w, left_mm=b_left) / MM
-    r2b = db["row2"]
-    key_b(ax_b, db, r2b["x_end"] + 10.0 * MM * db["xpp"], r2b["y_top"] - 1.0)
     place(ax_b, b_left, top, b_w, hB)
-    top += hB + 1.5 + GUTTER_MM + 3.0                  # C's names rise into the band above it
-    # ---- C (the first row's names stand above the axes)
-    c_left = 28.0
+    top += hB + GUTTER_MM
+    # ---- C: all strips start at TRACK_L; one compact merged key below all strips
+    c_left = TRACK_L
     c_w = PAGE_R - c_left
     ax_c = fig.add_axes([0.1, 0.1, 0.5, 0.1])
-    place(ax_c, c_left, top + 20, c_w, 30)
+    place(ax_c, c_left, top + 15, c_w, 30)
     hC, rise, rows_c, row_end, names_end = draw_c(ax_c, dc, width_mm=c_w, left_mm=c_left)
     top += max(BAND, rise / MM + 1.0)
-    kx = max(row_end["mixed"], row_end["oncA_only"]) + 8.0
-    key_c(ax_c, dc, kx, rows_c["mixed"] + TILE_H_MM * MM / 2 + 1.0, c_w - kx)
-    y_marks = rows_c["loci"] - TILE_H_MM * MM / 2 - 6.5 - 1.0
-    y_end = key_marks(ax_c, dc, -(c_left - PAGE_L), y_marks)
-    hC = max(hC, -(y_end - 3.2 * MM / 2))
+    y_key_c = rows_c["loci"] - TILE_H_MM * MM / 2 - 9.5
+    y_end_c = key_c_merged(ax_c, dc, -(c_left - PAGE_L), y_key_c)
+    hC = max(hC, -(y_end_c - 0.5))
     place(ax_c, c_left, top, c_w, hC / MM)
     top += hC / MM
-    print(f"layout: A {hA:.1f} mm, inset {hI:.1f} mm, B {hB:.1f} mm, C {hC / MM:.1f} mm; content ends at "
+    print(f"layout: A {hA:.1f} mm, zoom {hI:.1f} mm, B {hB:.1f} mm, C {hC / MM:.1f} mm; content ends at "
           f"{top:.1f} mm of {HEIGHT_MM}", file=sys.stderr)
     fs.panel_letters([ax_a, ax_b, ax_c])
 

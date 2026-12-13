@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """`unit_species`: the 18K unit across species (W2, FAMILY).
 
-A  every assembled locus that carries the T. solium 18K unit, one row each (T. solium WBPS19 as the reference row,
-   T. saginata, T. asiatica, T. multiceps LG5 = the To18 array as assembled, T. multiceps other unit copies): units
-   with orientation, partial units, flank homologues, J segments, 18K-type gene models, scaffold gaps, contig ends;
-   the assembled second arm of the T. multiceps array in light grey ('assembled, not supported by reads'). Assembled
-   loci, not copy numbers. The LG5 row is drawn in the coordinates and at the scale of B and C.
-B  dot plot of T. solium contig_01408 (y) against T. multiceps LG5 18.15-18.27 Mb (x), equal scales; forward ink,
-   inverted n500 dashed; feature strips 0.8 mm outside the axes; the two unit lengths and the identity over the full
-   unit printed in the panel.
-C  the T. multiceps array as assembled (same x axis as B) with PacBio reads spanning each junction in one alignment
-   (mapping quality >= 20; the any-quality values are in the data table only), reads typed to each J sequence and the
-   short-read 25-mer copies of the two inner J sequences.
+A  assembled loci matching the T. solium 18K unit and its flank across Taenia species (T. solium WBPS19,
+   T. saginata, T. asiatica, T. multiceps other unit copies; the T. multiceps LG5 array is cross-referenced to B
+   so it is drawn once), all on one kb scale, left-aligned, four glyph types, compact two-row key.
+B  shared-axis block on T. multiceps LG5 (18.15-18.27 Mb): top track = assembled LG5 array drawn once (units,
+   flank homologues, J segments, scaffold gaps, 18K-type gene models, arm 2 in light grey labelled 'arm 2 as
+   assembled'); middle = equal-scale dot plot of T. solium contig_01408 (y, with annotated unit/flank schematic)
+   against T. multiceps LG5 (x), with annotations in the margin outside the plotting area.
+C  bottom track of the same shared-axis block: PacBio long reads spanning each assembled array junction in one
+   alignment (mapping quality >= 20) as lollipops directly beneath each junction (zero as an open circle), sharing
+   the single LG5 Mb x-axis with B.
 D  PacBio reads by number of units on one read (unit hits filled, longest head-to-tail run open).
-E  reads typed to each J sequence.  F  reads spanning each tested interval in one alignment.
+E  reads typed to each J sequence, with the short-read 25-mer copy counts of the two inner J sequences below.
+F  reads spanning each tested interval in one alignment.
 Data only through figio (read team tables of results/read_based); drawing through figstyle.
 Run from workflow/18_figures:  FIG_DRAFT=1 nice -n 10 python -B fig3_18k_unit_species.py
 """
@@ -28,7 +28,6 @@ sys.path.insert(0, str(HERE))
 
 import numpy as np                              # noqa: E402
 import pandas as pd                             # noqa: E402
-from matplotlib.lines import Line2D             # noqa: E402
 from matplotlib.patches import Polygon, Rectangle   # noqa: E402
 from matplotlib.transforms import ScaledTranslation   # noqa: E402
 
@@ -48,12 +47,11 @@ UNIT_PROBE, FLANK_PROBE = "tsol_unit", "tsol_flank"
 JOIN_BP, PAD_BP, ROW_GAP_BP = 15_000, 1_000, 4_000       # hits closer than JOIN_BP share a window; padding; gap in a row
 SCALE_BP = 10_000
 NOT_SUPPORTED = "assembled, not supported by reads"
-ARM2 = "arm 2 as assembled"                              # label on the figure (light pass); the rest is legend text      # the read team's words (r2_xspecies_reconcile_thyd_headlines s.2)
+ARM2 = "arm 2 as assembled"
 ARCH_GENOME = {"T. saginata": "tsag", "T. asiatica": "tasi", "T. multiceps": "tmul"}
 J_ALIGN_RE = re.compile(r"(T\. \w+) ([\w.]+):(\d+)-(\d+) \((\d+) bp\): (\d+) bp aligned to the T\. multiceps J at "
                         r"([\d.]+)")
 SPAN_RE = re.compile(r"spanned by (\d+) reads \((\d+) at MAPQ >= 20\)")
-# words for the read team's tested intervals (keys 'reads_spanning:<name> (start-end)' of r2_tmul_pacbio_array_summary)
 INTERVAL_WORDS = {
     "J_left..X4..A1-1..A1-3": "outer J to units",
     "A1-4..A1-5..J_arm1..spacer 2 kb": "units to inner J and spacer",
@@ -69,14 +67,17 @@ J_WORDS = {"J_left": "outer J",
            "J_ambiguous": "J, not decided"}
 
 # ------------------------------------------------------------------------------------------------- page layout (mm)
-W_MM, H_MM = 170, 185
-X0, X1 = 45.0, 168.4          # data columns of A, B and C (A's LG5 row, B and C share one LG5 scale)
-ROW_A_MM = 6.0                # pitch of the rows of A
+W_MM, H_MM = 170, 190
+X0, X1 = 45.0, 168.0          # aligned data column for A, B (array + dot plot) and C (reads per junction)
+ROW_A_MM = 5.6                # uniform pitch of the 5 rows of A (>= 3.6 mm lint minimum)
 TOP_A = 6.0
-KEY_A_H = 10.6
-GAP_AB = 6.5
-GAP_BC = 7.5                  # light pass: >= 8-mm gutters between panels
-GAP_C3 = 9.0
+KEY_A_H = 8.2                 # compact 2-row key (5 entries, ncol=3)
+GAP_AB = 12.0                 # clean gutter (>= 8 mm) from bottom of A's key to top of B's array labels/letter
+H_ARR = 8.5                   # top track of B: assembled T. multiceps LG5 array
+GAP_ARR_B = 5.5               # margin above dot plot (holds unit-length/identity & line-style note)
+GAP_BC = 5.0                  # tight shared-axis gap between dot plot (B) and reads per junction (C)
+H_C = 22.0                    # bottom track (C): long reads per junction
+GAP_C3 = 12.5                 # clean gutter (>= 8 mm) from C x-axis title to D/E/F headings/letters
 D_LEFT, D_W = 13.5, 35.5
 DATA3_H = 35.0
 
@@ -100,12 +101,11 @@ def _kind(segment_type: str) -> str:
         return "gap"
     if t.startswith("scaffold"):
         return "end"
-    return "other"                                           # linker, sequence without T. solium homology
+    return "other"
 
 
 def j_segments(arch: pd.DataFrame) -> dict:
-    """the read team's test (iv) 'J segment between unit end and flank': assembled segments of T. saginata and
-    T. asiatica that align to the T. multiceps J (aligned bp > 0); {(species, contig, start, end): (aligned, identity)}"""
+    """assembled segments of T. saginata and T. asiatica that align to the T. multiceps J (test iv)"""
     t = arch[(arch.species == "comparison") & arch.segment_type.astype(str).str.startswith("(iv)")]
     out = {}
     for note in t.note.astype(str):
@@ -119,9 +119,7 @@ def j_segments(arch: pd.DataFrame) -> dict:
 
 
 def elements_a(hits: pd.DataFrame, arch: pd.DataFrame) -> pd.DataFrame:
-    """one row per drawn element: the architecture table where it describes an assembly (segment types, orientation,
-    read support; J segments of T. saginata / T. asiatica from test iv), the unit-probe hits of r2_xsp_18K_unit_hits
-    for every other contig with a unit hit (T. solium WBPS19; T. multiceps copies outside the To18 array)"""
+    """one row per assembled element across the four Taenia genomes"""
     jseg = j_segments(arch)
     el = []
     a = arch[arch.species.isin(ARCH_GENOME)].copy()
@@ -154,7 +152,7 @@ def elements_a(hits: pd.DataFrame, arch: pd.DataFrame) -> pd.DataFrame:
     for r in h[h.genome.isin(GENOMES)].itertuples():
         span = covered.get((r.genome, r.contig))
         if span and r.t_end >= span[0] - JOIN_BP and r.t_start <= span[1] + JOIN_BP:
-            continue                                         # described by the architecture table
+            continue
         k = ("flank" if r.probe == FLANK_PROBE else
              "unit" if str(r.unit_class).startswith("unit-length") else "partial")
         el.append(dict(genome=r.genome, contig=r.contig, start=int(r.t_start), end=int(r.t_end), strand=r.strand,
@@ -184,8 +182,7 @@ def check_against_figure_data(E: pd.DataFrame, figdata: pd.DataFrame) -> str:
 
 
 def data_a(E: pd.DataFrame, loci: pd.DataFrame, lg5_w0: int):
-    """windows around every unit-carrying cluster, packed into rows per assembly; the T. multiceps LG5 array window
-    starts at the start of the B/C window so that the row stands in B/C coordinates"""
+    """windows around every unit-carrying cluster, packed into rows per assembly"""
     genes = loci[(loci.named_type_call.astype(str) == "18K") & loci.tag.isin(GENOMES)]
     windows = []
     for g in GENOMES:
@@ -214,7 +211,7 @@ def data_a(E: pd.DataFrame, loci: pd.DataFrame, lg5_w0: int):
     W = pd.DataFrame(windows)
     cap = int((W.w1 - W.w0).max())
     lay = []
-    for g in GENOMES:          # pack windows of one assembly into rows (first fit, largest first)
+    for g in GENOMES:
         ws = W[W.genome == g].assign(L=lambda d: d.w1 - d.w0).sort_values("L", ascending=False)
         grows = []
         for w in ws.itertuples():
@@ -230,8 +227,8 @@ def data_a(E: pd.DataFrame, loci: pd.DataFrame, lg5_w0: int):
     return lay, genes
 
 
-def _arrow(ax, x0, x1, y, strand, h, face, *, edge=None, hatch=None, zorder=3, body=0.32):
-    hl = min(0.9, (x1 - x0))
+def _arrow(ax, x0, x1, y, strand, h, face, *, edge=None, hatch=None, zorder=3, body=0.32, hl=0.55):
+    hl = min(hl, (x1 - x0))
     if strand == "+":
         pts = [(x0, y - h * body), (x1 - hl, y - h * body), (x1 - hl, y - h / 2), (x1, y), (x1 - hl, y + h / 2),
                (x1 - hl, y + h * body), (x0, y + h * body)]
@@ -244,26 +241,35 @@ def _arrow(ax, x0, x1, y, strand, h, face, *, edge=None, hatch=None, zorder=3, b
                          hatch=hatch, zorder=zorder))
 
 
-def _gap_mark(ax, x, y, *, transform=None, half_w=0.9, h_pt=7.0):
-    """scaffold gap: two slanted strokes (the key's '//' glyph) over a white break of the backbone; half_w in x data
-    units (kb)"""
+def _gap_mark(ax, x, y, *, transform=None, half_w=0.55, h_pt=7.0):
+    """scaffold gap: two slanted strokes ('//') over a white break of the backbone"""
     tr = transform or ax.transData
-    hb = 0.08 if transform is None else 1.0
+    hb = 0.12 if transform is None else 1.5
     ax.add_patch(Rectangle((x - half_w, y - hb), 2 * half_w, 2 * hb, facecolor=fs.WHITE, edgecolor="none",
-                           linewidth=0, transform=tr, zorder=2.2))
+                           linewidth=0, transform=tr, zorder=2.1))
     ax.plot([x], [y], transform=tr, marker=r"$//$", markersize=h_pt, markerfacecolor=fs.INK, markeredgecolor=fs.INK,
-            markeredgewidth=0, linestyle="none", zorder=2.3)
+            markeredgewidth=0, linestyle="none", zorder=5)
 
 
 def _end_mark(ax, x, y):
-    ax.plot([x], [y], marker="|", markersize=6, markeredgewidth=fs.LW_AXIS, color=fs.INK, linestyle="none", zorder=2)
+    ax.plot([x], [y], marker="|", markersize=5.5, markeredgewidth=fs.LW_AXIS, color=fs.INK, linestyle="none", zorder=2)
 
 
-def draw_a(ax, lay, E, genes, rows, lg5_w0):
+def draw_a(ax, lay, E, genes, rows):
+    """Species comparison on one shared kb scale, all rows left-aligned at x = 0.
+    The T. multiceps LG5 array is NOT duplicated here (it is drawn once in the shared-axis block B);
+    its row carries a pointer 'array on LG5 — see B'.
+    """
     k = 1e3
     labels = []
+    max_kb = 0.0
     for ri, (g, items, is_array) in enumerate(lay):
-        x = (items[0].w0 - lg5_w0) / k if is_array else 0.0
+        if is_array:
+            # Cross-reference only: LG5 array is drawn once at full resolution in the shared-axis block B
+            ax.text(0.0, ri, "assembled array — see B", ha="left", va="center", color=fs.N700)
+            labels.append(fs.species("tmul") + " LG5")
+            continue
+        x = 0.0
         n_cont = len({w.contig for w in items})
         for w in items:
             X = lambda p, _w=w, _x=x: _x + (float(p) - _w.w0) / k          # noqa: E731
@@ -275,74 +281,57 @@ def draw_a(ax, lay, E, genes, rows, lg5_w0):
                     rows.append(dict(panel="A", genome=g, element="contig end", contig=w.contig, start=int(end),
                                      end=int(end), contig_length=int(w.contig_length)))
             ew = E[(E.genome == g) & (E.contig == w.contig) & (E.end >= w.w0) & (E.start <= w.w1)]
-            unsupported = []
             for r in ew.itertuples():
                 x0, x1 = X(max(r.start, w.w0)), X(min(r.end, w.w1))
-                weak = r.support == "not supported"
-                if weak:
-                    unsupported.append((r.start, r.end))
                 if r.kind == "flank":
-                    _arrow(ax, x0, x1, ri, r.strand, 0.26, fs.WHITE, edge=fs.N500 if weak else fs.N700,
-                           hatch="////", zorder=2.5, body=0.5)
+                    _arrow(ax, x0, x1, ri, r.strand, 0.28, fs.WHITE, edge=fs.N700, hatch="////", zorder=2.5,
+                           body=0.5, hl=0.5)
                 elif r.kind == "J":
-                    ax.add_patch(Rectangle((x0, ri - 0.11), x1 - x0, 0.22, facecolor=fs.N100 if weak else fs.WHITE,
-                                           edgecolor=fs.N500 if weak else fs.INK, linewidth=fs.LW_HAIR, hatch="....",
-                                           zorder=2.5))
+                    ax.add_patch(Rectangle((x0, ri - 0.12), x1 - x0, 0.24, facecolor=fs.WHITE, edgecolor=fs.INK,
+                                           linewidth=fs.LW_HAIR, hatch="....", zorder=2.5))
                 elif r.kind in ("unit", "partial"):
-                    face = fs.N100 if weak else (fs.N300 if r.kind == "unit" else fs.WHITE)
-                    _arrow(ax, x0, x1, ri, r.strand, 0.42, face, edge=fs.N500 if weak else fs.INK)
-                elif r.kind == "gap":
-                    _gap_mark(ax, (x0 + x1) / 2, ri)
+                    face = fs.N300 if r.kind == "unit" else fs.WHITE
+                    _arrow(ax, x0, x1, ri, r.strand, 0.44, face, edge=fs.INK, hl=0.5)
                 rows.append(dict(panel="A", genome=g, element=r.kind, segment=r.segment, contig=w.contig,
                                  start=int(r.start), end=int(r.end), strand=r.strand, read_support=r.support,
                                  identity=r.identity, unit_positions=r.unit_positions, j_homology=r.j_homology,
                                  source=r.source))
             gg = genes[(genes.tag == g) & (genes.contig == w.contig) & (genes.end >= w.w0) & (genes.start <= w.w1)]
             for r in gg.itertuples():
-                weak = any(a_ <= r.start and r.end <= b_ for a_, b_ in unsupported)
-                ax.add_patch(Rectangle((X(r.start), ri - 0.085), (r.end - r.start) / k, 0.17, facecolor=ORANGE,
+                ax.add_patch(Rectangle((X(r.start), ri - 0.09), (r.end - r.start) / k, 0.18, facecolor=ORANGE,
                                        edgecolor="none", linewidth=0, zorder=4))
                 rows.append(dict(panel="A", genome=g, element="18K-type gene model", contig=w.contig,
                                  start=int(r.start), end=int(r.end), strand=r.strand, locus=r.locus,
-                                 read_support="not supported" if weak else ""))
+                                 read_support=""))
             rows.append(dict(panel="A", genome=g, element="window", contig=w.contig, start=int(w.w0), end=int(w.w1),
                              contig_length=int(w.contig_length), row=ri, x_offset_kb=x, padding_bp=PAD_BP))
-            if unsupported:   # the assembled second arm: labelled directly above the row (read team's words)
-                a_ = X(min(a for a, _ in unsupported))
-                b_ = X(max(b for _, b in unsupported))
-                t_ = ax.text((a_ + b_) / 2, ri - 0.5, ARM2, ha="center", va="center")   # 'not supported': legend
-                rows.append(dict(panel="A", genome=g, element="label: " + NOT_SUPPORTED, contig=w.contig,
-                                 start=int(min(a for a, _ in unsupported)), end=int(max(b for _, b in unsupported))))
             x = X(w.w1) + ROW_GAP_BP / k
+            max_kb = max(max_kb, X(w.w1))
         if g == "tsol_wbps":
             lab = fs.species("tsol", bold=True) + " WBPS19"
         elif g == "tmul":
-            lab = fs.species("tmul") + (" LG5" if is_array else ", other unit copies")
+            lab = fs.species("tmul") + ", other unit copies"
         else:
             lab = fs.species(g) + (", one scaffold" if n_cont == 1 else f", {n_cont} scaffolds")
             rows.append(dict(panel="A", genome=g, element="scaffolds in the row", value=n_cont))
         labels.append(lab)
-    n = len(lay)
-    return labels, n
+    return labels, len(lay), max_kb
 
 
 def key_a():
+    """Compact 2-row key covering the four glyph types (unit [complete/partial], flank homologue, J segment, 18K gene)"""
     def sw(**kw):
         return Rectangle((0, 0), 1, 1, linewidth=fs.LW_HAIR, **kw)
     return [sw(facecolor=fs.N300, edgecolor=fs.INK, label="complete unit (arrow: orientation)"),
             sw(facecolor=fs.WHITE, edgecolor=fs.INK, label="partial unit"),
             sw(facecolor=fs.WHITE, edgecolor=fs.N700, hatch="////",
-               label="homologue of the " + fs.species("tsol", bold=True) + " flank"),
+               label="flank homologue"),
             sw(facecolor=fs.WHITE, edgecolor=fs.INK, hatch="....", label="J segment"),
-            Line2D([], [], marker=r"$//$", markersize=7, markerfacecolor=fs.INK, markeredgecolor=fs.INK,
-                   markeredgewidth=0, linestyle="none", label="scaffold gap"),
-            Line2D([], [], marker="|", markersize=6, markeredgewidth=fs.LW_AXIS, color=fs.INK, linestyle="none",
-                   label="end of contig or scaffold"),
             Rectangle((0, 0), 1, 1, facecolor=ORANGE, edgecolor="none", linewidth=0, label="18K-type gene model"),
             ]
 
 
-# =============================================================================================== panels B, C
+# =============================================================================================== shared-axis B & C
 def lg5_window(xfig: pd.DataFrame):
     """the read team's alignment window (whole 10 kb around every segment of its figure data)"""
     x = xfig[xfig.tmul_contig == "LG5"]
@@ -357,7 +346,97 @@ def mb_ticks(ax, w0, w1):
     ax.set_xticklabels([f"{v / 1e6:.2f}" for v in t])
 
 
+def _arrow_pt(ax, x0, x1, tr, strand, *, face, edge, hatch=None, h_pt=6.4, body_frac=0.33, hl_kb=1.2, zorder=3):
+    hh, body = h_pt / 2, h_pt * body_frac
+    hl = min(hl_kb, x1 - x0)
+    if strand == "+":
+        pts = [(x0, -body), (x1 - hl, -body), (x1 - hl, -hh), (x1, 0), (x1 - hl, hh), (x1 - hl, body), (x0, body)]
+    elif strand == "-":
+        pts = [(x1, -body), (x0 + hl, -body), (x0 + hl, -hh), (x0, 0), (x0 + hl, hh), (x0 + hl, body), (x1, body)]
+    else:
+        pts = [(x0, -body), (x1, -body), (x1, body), (x0, body)]
+    ax.add_patch(Polygon(pts, closed=True, facecolor=face, edgecolor=edge, linewidth=fs.LW_HAIR, hatch=hatch,
+                         transform=tr, zorder=zorder))
+
+
+def draw_lg5_array(ax, xfig, genes, rows, w0, w1):
+    """Top track of the shared-axis block (B): the assembled T. multiceps LG5 array drawn ONCE on 18.15-18.27 Mb"""
+    _, feats, _, _ = lg5_window(xfig)
+    k = 1e3
+    kbw = (w1 - w0) / k
+    X = lambda p: (float(p) - w0) / k                       # noqa: E731
+    ax.set_xlim(0, kbw)
+    ax.set_ylim(0, 1)
+    ax.set_yticks([])
+    ax.set_xticks([])
+    for s_ in ax.spines.values():
+        s_.set_visible(False)
+    tr = G.y_points_from_axes(ax, 0.34)
+    gaps = feats[feats.tmul_feature == "gap"].sort_values("tmul_start")
+    cuts = [w0] + [v for r in gaps.itertuples() for v in (r.tmul_start, r.tmul_end)] + [w1]
+    for a, b in zip(cuts[0::2], cuts[1::2]):
+        ax.plot([X(a), X(b)], [0, 0], transform=tr, color=fs.INK, linewidth=fs.LW_AXIS, zorder=2,
+                solid_capstyle="butt")
+    gap_xs = []
+    for r in gaps.itertuples():
+        xg = X((r.tmul_start + r.tmul_end) / 2)
+        gap_xs.append(xg)
+        _gap_mark(ax, xg, 0.0, transform=tr)
+        rows.append(dict(panel="B", genome="tmul", element="gap", contig="LG5",
+                         start=int(r.tmul_start), end=int(r.tmul_end)))
+    unsupported = []
+    for r in feats[feats.tmul_feature != "gap"].itertuples():
+        name, a, b = str(r.tmul_feature), int(r.tmul_start), int(r.tmul_end)
+        weak = str(r.read_support).startswith("assembled")
+        if weak:
+            unsupported.append((a, b))
+        edge = fs.N500 if weak else fs.INK
+        if re.search(r"\bunit\b", name):
+            face = fs.N100 if weak else (fs.WHITE if name.startswith("partial") else fs.N300)
+            _arrow_pt(ax, X(a), X(b), tr, r.strand, face=face, edge=edge, h_pt=6.8)
+        elif name.startswith("flank homolog"):
+            _arrow_pt(ax, X(a), X(b), tr, r.strand, face=fs.WHITE, edge=fs.N500 if weak else fs.N700,
+                      hatch="////", h_pt=4.4, body_frac=0.5, zorder=2.5)
+        elif name.startswith("J"):
+            ax.add_patch(Rectangle((X(a), -2.0), X(b) - X(a), 4.0, facecolor=fs.N100 if weak else fs.WHITE,
+                                   edgecolor=edge, linewidth=fs.LW_HAIR, hatch="....", transform=tr, zorder=2.5))
+        rows.append(dict(panel="B", genome="tmul", element="assembly", segment=name, contig="LG5",
+                         start=a, end=b, length_bp=b - a + 1, strand=r.strand, read_support=r.read_support))
+    gg = genes[(genes.tag == "tmul") & (genes.contig == "LG5") & (genes.end >= w0) & (genes.start <= w1)]
+    for r in gg.itertuples():
+        weak = any(a_ <= r.start and r.end <= b_ for a_, b_ in unsupported)
+        ax.add_patch(Rectangle((X(r.start), -1.3), (r.end - r.start) / k, 2.6, facecolor=ORANGE,
+                               edgecolor="none", linewidth=0, transform=tr, zorder=4))
+        rows.append(dict(panel="B", genome="tmul", element="18K-type gene model", contig="LG5",
+                         start=int(r.start), end=int(r.end), strand=r.strand, locus=r.locus,
+                         read_support="not supported" if weak else ""))
+    # Clean single-baseline feature labels ABOVE the array
+    sup = feats[feats.read_support.str.startswith("supported")]
+    arm2 = feats[feats.read_support.str.startswith("assembled")]
+    outer = sup[sup.tmul_feature.str.startswith("flank homolog") & (sup.strand == "-")].iloc[0]
+    inner = sup[sup.tmul_feature.str.startswith("flank homolog") & (sup.strand == "+")].iloc[0]
+    direct = sup[sup.tmul_feature.str.match(r"^(partial )?unit A")]
+    lbls = [("flank homologue", outer.tmul_start, outer.tmul_end),
+            ("direct units", direct.tmul_start.min(), direct.tmul_end.max()),
+            ("flank homologue", inner.tmul_start, inner.tmul_end),
+            (ARM2, arm2.tmul_start.min(), arm2.tmul_end.max())]
+    for txt, a, b in lbls:
+        ax.annotate(txt, (X((a + b) / 2), 0), xycoords=tr, xytext=(0, 5.5), textcoords="offset points",
+                    ha="center", va="bottom", annotation_clip=False)
+    # Row label on the left, right-aligned with Panel A's species labels
+    lab = ax.annotate(fs.species("tmul") + " LG5\nassembled array", (0.0, 0.34), xycoords="axes fraction",
+                      xytext=(-4.0, 0.0), textcoords="offset points", ha="right", va="center",
+                      linespacing=1.05, annotation_clip=False)
+    lab._fs_row_label = True
+    fs.compact(ax, "track")
+    return gap_xs
+
+
 def draw_b(ax, xfig, feat, tsol_len, rows, len_tsol, len_tmul):
+    """Middle track of the shared-axis block (B): equal-scale dot plot of T. solium contig_01408 vs LG5.
+    All text annotations sit in the margins outside the plotting area (zero labels crossing diagonals), and
+    the T. solium y-axis carries a labelled vertical mini-schematic of unit and flank.
+    """
     al, feats, w0, w1 = lg5_window(xfig)
     matches = []
     for r in al.itertuples():
@@ -370,42 +449,48 @@ def draw_b(ax, xfig, feat, tsol_len, rows, len_tsol, len_tmul):
     unit = feat[feat.feature_type == "unit"].iloc[0]
     cds = feat[feat.feature_type == "CDS_exon"]
     flank = feat[feat.feature_type == "flank_segment"]
-    is_unit = feats.tmul_feature.str.contains(r"\bunit\b")
-    units_f = feats[is_unit]
-    flank_f = feats[feats.tmul_feature.str.startswith("flank homolog")]
-    weak_units = units_f.read_support.str.startswith("assembled")
-    xf = [(int(r.tmul_start) - w0, int(r.tmul_end) - w0, "unit") for r in units_f[~weak_units].itertuples()]
-    xf += [(int(r.tmul_start) - w0, int(r.tmul_end) - w0, "flank") for r in flank_f.itertuples()]
-    yf = [(int(unit.start1) - 1, int(unit.end), "unit"), (int(flank.start1.min()) - 1, int(flank.end.max()), "flank")]
-    yf += [(int(r.start1) - 1, int(r.end), "18k") for r in cds.itertuples()]
-    fs.dot_plot(ax, matches, x_label="", y_label=fs.species("tsol", bold=True) + "\ncontig_01408 (kb)",
-                x_features=xf, y_features=yf, x_len_bp=w1 - w0, y_len_bp=tsol_len)
-    # arm 2 as assembled: its unit strip in the colours of 'assembled, not supported by reads' (key of A)
-    h = 0.8 * MM_PT
-    off = 2.5 + 1.0
-    trx = G.y_points_from_axes(ax, 0.0)
-    for r in units_f[weak_units].itertuples():
-        a_, b_ = (int(r.tmul_start) - w0) / 1e3, (int(r.tmul_end) - w0) / 1e3
-        ax.add_patch(Rectangle((a_, -off - h), b_ - a_, h, facecolor=fs.N100, edgecolor=fs.N500,
-                               linewidth=fs.LW_HAIR, transform=trx, zorder=4, clip_on=False))
-        rows.append(dict(panel="B", element="x strip: unit, " + NOT_SUPPORTED, start=int(r.tmul_start),
-                         end=int(r.tmul_end)))
-    for a, b, kind in xf:
-        rows.append(dict(panel="B", element=f"x strip: {kind}", start=a + w0, end=b + w0))
-    for a, b, kind in yf:
-        rows.append(dict(panel="B", element=f"y strip: {kind}", q_start=a + 1, q_end=b))
-    # scaffold gaps of the T. multiceps window
+    # Draw dot plot at equal scales without the unexplained default grey strips (array is directly above in ax_arr;
+    # T. solium unit/flank is drawn below as an explicit labelled vertical mini-schematic beside the y-axis)
+    fs.dot_plot(ax, matches, x_label="", y_label="", x_features=(), y_features=(),
+                x_len_bp=w1 - w0, y_len_bp=tsol_len)
+    # Hide x-tick labels (shared Mb x-axis is drawn once below panel C); keep matching subtle ticks
+    mb_ticks(ax, w0, w1)
+    ax.tick_params(axis="x", labelbottom=False)
+    ax.set_yticks([0, 5, 10, 15])
+    # Annotated vertical mini-schematic of T. solium contig_01408 left of the y-axis tick labels
+    # Geometry (points left of y-spine): ticks 0..16 pt, gap 3 pt, schematic bar 19..25 pt (2.1 mm wide),
+    # 1-word labels ('unit', 'flank') right-aligned at -27.5 pt, rotated axis title at -58 pt
+    try_ = G.x_points_from_axes(ax, 0.0)
+    bar_x0, bar_w = -25.0, 6.0   # 6.0 pt = 2.12 mm wide
+    u0, u1 = (int(unit.start1) - 1) / 1e3, int(unit.end) / 1e3
+    f0, f1 = (int(flank.start1.min()) - 1) / 1e3, int(flank.end.max()) / 1e3
+    ax.add_patch(Rectangle((bar_x0, u0), bar_w, u1 - u0, facecolor=fs.N300, edgecolor=fs.INK,
+                           linewidth=fs.LW_HAIR, transform=try_, zorder=4, clip_on=False))
+    for r in cds.itertuples():
+        e0, e1 = (int(r.start1) - 1) / 1e3, int(r.end) / 1e3
+        ax.add_patch(Rectangle((bar_x0 + 0.6, e0), bar_w - 1.2, max(e1 - e0, 0.25), facecolor=ORANGE,
+                               edgecolor="none", linewidth=0, transform=try_, zorder=5, clip_on=False))
+    ax.add_patch(Rectangle((bar_x0, f0), bar_w, f1 - f0, facecolor=fs.WHITE, edgecolor=fs.N700,
+                           linewidth=fs.LW_HAIR, hatch="////", transform=try_, zorder=4, clip_on=False))
+    t_u = ax.text(bar_x0 - 2.5, (u0 + u1) / 2, "unit", transform=try_, ha="right", va="center",
+                  color=fs.N700, clip_on=False)
+    t_f = ax.text(bar_x0 - 2.5, (f0 + f1) / 2, "flank", transform=try_, ha="right", va="center",
+                  color=fs.N700, clip_on=False)
+    fs.category_label(t_u)
+    fs.category_label(t_f)
+    ax.set_ylabel(fs.species("tsol", bold=True) + "\ncontig_01408 (kb)", labelpad=38.0)
+    rows.append(dict(panel="B", element="y schematic: unit", q_start=int(unit.start1), q_end=int(unit.end)))
+    rows.append(dict(panel="B", element="y schematic: flank", q_start=int(flank.start1.min()), q_end=int(flank.end.max())))
+    for r in cds.itertuples():
+        rows.append(dict(panel="B", element="y schematic: TSOL18 exon", q_start=int(r.start1), q_end=int(r.end)))
+    # Vertical scaffold-gap guide lines across the dot plot (labelled 'gap' in empty top margin beside each line)
     ylen = tsol_len / 1e3
     for r in feats[feats.tmul_feature == "gap"].itertuples():
         xg = (r.tmul_start - w0) / 1e3
         ax.axvline(xg, color=fs.N500, linewidth=fs.LW_AXIS, zorder=1.5)
-        ax.annotate("gap", (xg, ylen), xytext=(2, -1.5), textcoords="offset points", ha="left", va="top",
+        ax.annotate("gap", (xg, ylen), xytext=(2.5, -1.5), textcoords="offset points", ha="left", va="top",
                     color=fs.N700)
-        rows.append(dict(panel="B", element="gap", start=int(r.tmul_start), end=int(r.tmul_end)))
-    ax.set_yticks([0, 5, 10, 15])
-    mb_ticks(ax, w0, w1)
-    ax.set_xlabel("Position on " + fs.species("tmul") + " LG5 (Mb)")
-    # the numbers the panel exists for (S-041): unit lengths and the identity over the full unit, from the data
+    # Unit lengths & full-length identity (S-041) placed in the TOP MARGIN outside the plotting area (zero overlap)
     sup = al.read_support.str.startswith("supported")
     full = al[(al.tsol_part == "unit") & sup & (al.strand == "+") & (al.tsol_end == int(unit.end))
               & (al.aln_columns >= 0.99 * (int(unit.end) - al.tsol_start + 1))]
@@ -418,120 +503,30 @@ def draw_b(ax, xfig, feat, tsol_len, rows, len_tsol, len_tmul):
              dict(panel="B", element="identity of the T. solium unit to read-supported complete T. multiceps "
                                      "units (median of full-length alignments)", value=ident,
                   n=len(full), q_start=int(full.tsol_start.min()), q_end=int(unit.end))]
-    feats_u = units_f[~weak_units & units_f.tmul_feature.str.match(r"^unit A")]
-    xc = float(((feats_u.tmul_start.min() + feats_u.tmul_end.max()) / 2 - w0) / 1e3)
-    ax.text(xc, 0.60 * ylen, f"unit {fs.num(len_tsol)} against {fs.num(len_tmul)} bp\n"
-                             f"{fs.text.pct(ident)} identity over the full length",
-            ha="center", va="bottom", linespacing=1.05)
-    # direct labels of the homology (orientation by line style: dashed = inverted)
-    outer = flank_f[flank_f.strand == "-"].iloc[0]
-    inner = flank_f[flank_f.strand == "+"].iloc[0]
-    xo = (int(outer.tmul_end) - w0) / 1e3
-    ax.annotate("flank, inverted", (xo, int(flank.start1.min()) / 1e3), xytext=(3, 2), textcoords="offset points",
-                ha="left", va="bottom")
-    xi = (int(inner.tmul_start) - w0) / 1e3
-    ax.annotate("flank", (xi, int(flank.start1.min()) / 1e3), xytext=(3, -2), textcoords="offset points",
-                ha="left", va="top")
-    a2 = units_f[weak_units]
-    xa = ((a2.tmul_start.min() + a2.tmul_end.max()) / 2 - w0) / 1e3
-    # the assembled second arm is not established: named as in panel C, never as a result (QA editor, lead's round);
-    # "flank, inverted" stays: the outer flank homologue is read-supported (xsp18k_architecture, long reads)
-    ax.annotate("arm 2 as assembled", (xa, int(unit.end) / 1e3), xytext=(-4, 3), textcoords="offset points",
-                ha="center", va="bottom")
-    fs.compact(ax, "dot plot at equal scales: 120 kb of T. multiceps LG5 against the 18.1-kb T. solium contig; "
-                   "x shared with panel C")
+    fig = ax.get_figure(root=True)
+    tr_top = ax.transAxes + ScaledTranslation(0, 3.0 / 72, fig.dpi_scale_trans)
+    ax.text(0.0, 1.0, f"unit {fs.num(len_tsol)} against {fs.num(len_tmul)} bp, {fs.text.pct(ident)} identity",
+            transform=tr_top, ha="left", va="bottom", color=fs.INK)
+    ax.text(1.0, 1.0, "solid: direct, dashed: inverted", transform=tr_top, ha="right", va="bottom", color=fs.N700)
+    fs.compact(ax, "track")
     return w0, w1
 
 
-C_LABEL_PT, C_ASM_PT, C_COUNT_PT, C_TAG_PT, C_J_PT, C_K_PT, C_BOTTOM_PT = -2.0, -24.0, -39.0, -52.5, -64.5, -74.0, -80.0
-
-
-def _row_tr(ax, y_pt):
-    """(x data, y points) with y = 0 at y_pt points below the top of the axes"""
-    fig = ax.get_figure(root=True)
-    return G.y_points_from_axes(ax, 1.0) + ScaledTranslation(0, y_pt / 72, fig.dpi_scale_trans)
-
-
-def _arrow_c(ax, x0, x1, tr, strand, *, face, edge, h_pt=6.0):
-    hh, body = h_pt / 2, h_pt * 0.34
-    hl = min(1.3, x1 - x0)
-    if strand == "+":
-        pts = [(x0, -body), (x1 - hl, -body), (x1 - hl, -hh), (x1, 0), (x1 - hl, hh), (x1 - hl, body), (x0, body)]
-    else:
-        pts = [(x1, -body), (x0 + hl, -body), (x0 + hl, -hh), (x0, 0), (x0 + hl, hh), (x0 + hl, body), (x1, body)]
-    ax.add_patch(Polygon(pts, closed=True, facecolor=face, edgecolor=edge, linewidth=fs.LW_HAIR, transform=tr,
-                         zorder=3))
-
-
-def _spread(xs, min_gap):
-    """1-D label positions: as close to xs as possible, at least min_gap apart (order kept)"""
-    pos = list(xs)
-    for _ in range(400):
-        moved = False
-        for i in range(1, len(pos)):
-            d_ = pos[i] - pos[i - 1]
-            if d_ < min_gap - 1e-9:
-                sh = (min_gap - d_) / 2
-                pos[i - 1] -= sh
-                pos[i] += sh
-                moved = True
-        if not moved:
-            break
-    return pos
-
-
-def draw_c(ax, xfig, arch, keys, recon, rows, w0, w1):
-    """the To18 array as assembled: read-supported segments in the encoding of A, arm 2 light grey; below, the reads
-    spanning each junction (one alignment, mapping quality >= 20), the reads typed to each J sequence and the
-    short-read 25-mer copies of the two inner J sequences"""
+def draw_c(ax, xfig, arch, rows, w0, w1):
+    """Bottom track (C) of the shared-axis block: PacBio long reads spanning each assembled junction (MAPQ >= 20)
+    as lollipops placed directly under that junction (zero drawn as an open circle on the baseline).
+    """
     _, feats, _, _ = lg5_window(xfig)
     tm = arch[(arch.species == "T. multiceps") & (arch.contig == "LG5")].sort_values("segment_order")
-    kv = keys.set_index("key")["value"]
     k = 1e3
+    kbw = (w1 - w0) / k
     X = lambda p: (float(p) - w0) / k                       # noqa: E731
-    ax.set_xlim(0, (w1 - w0) / k)
-    ax.set_ylim(0, 1)
-    ax.set_yticks([])
-    ax.spines["left"].set_visible(False)
-    tr0 = _row_tr(ax, C_ASM_PT)
-    gaps = feats[feats.tmul_feature == "gap"].sort_values("tmul_start")
-    cuts = [w0] + [v for r in gaps.itertuples() for v in (r.tmul_start, r.tmul_end)] + [w1]
-    for a, b in zip(cuts[0::2], cuts[1::2]):
-        ax.plot([X(a), X(b)], [0, 0], transform=tr0, color=fs.INK, linewidth=fs.LW_AXIS, zorder=2,
-                solid_capstyle="butt")
-    for r in gaps.itertuples():
-        _gap_mark(ax, X((r.tmul_start + r.tmul_end) / 2), 0.0, transform=tr0)
-        rows.append(dict(panel="C", element="gap", start=int(r.tmul_start), end=int(r.tmul_end)))
-    for r in feats[feats.tmul_feature != "gap"].itertuples():
-        name, a, b = str(r.tmul_feature), int(r.tmul_start), int(r.tmul_end)
-        weak = str(r.read_support).startswith("assembled")
-        edge = fs.N500 if weak else fs.INK
-        if re.search(r"\bunit\b", name):
-            face = fs.N100 if weak else (fs.WHITE if name.startswith("partial") else fs.N300)
-            _arrow_c(ax, X(a), X(b), tr0, r.strand, face=face, edge=edge)
-        elif name.startswith("flank homolog"):
-            ax.add_patch(Rectangle((X(a), -2.0), X(b) - X(a), 4.0, facecolor=fs.WHITE,
-                                   edgecolor=fs.N500 if weak else fs.N700, linewidth=fs.LW_HAIR, hatch="////",
-                                   transform=tr0, zorder=3))
-        elif name.startswith("J"):
-            ax.add_patch(Rectangle((X(a), -2.0), X(b) - X(a), 4.0, facecolor=fs.N100 if weak else fs.WHITE,
-                                   edgecolor=edge, linewidth=fs.LW_HAIR, hatch="....", transform=tr0, zorder=3))
-        rows.append(dict(panel="C", element="assembly", segment=name, start=a, end=b, length_bp=b - a + 1,
-                         strand=r.strand, read_support=r.read_support))
-    # segment labels above the row (one line each; arm 2 in two)
-    sup = feats[feats.read_support.str.startswith("supported")]
-    arm2 = feats[feats.read_support.str.startswith("assembled")]
-    outer = sup[sup.tmul_feature.str.startswith("flank homolog") & (sup.strand == "-")].iloc[0]
-    inner = sup[sup.tmul_feature.str.startswith("flank homolog") & (sup.strand == "+")].iloc[0]
-    direct = sup[sup.tmul_feature.str.match(r"^(partial )?unit A")]
-    labels = [("flank homologue", outer.tmul_start, outer.tmul_end),
-              ("direct units", direct.tmul_start.min(), direct.tmul_end.max()),
-              ("flank homologue", inner.tmul_start, inner.tmul_end),
-              (ARM2, arm2.tmul_start.min(), arm2.tmul_end.max())]
-    for txt, a, b in labels:
-        ax.annotate(txt, (X((a + b) / 2), 0), xycoords=tr0, xytext=(0, 4.5), textcoords="offset points",
-                    ha="center", va="bottom", linespacing=1.05)
-    # reads spanning each junction (adjacency to the previous segment), mapping quality >= 20
+    ax.set_xlim(0, kbw)
+    # Matching vertical scaffold-gap lines
+    for r in feats[feats.tmul_feature == "gap"].itertuples():
+        xg = X((r.tmul_start + r.tmul_end) / 2)
+        ax.axvline(xg, color=fs.N500, linewidth=fs.LW_AXIS, zorder=1.5)
+    # Collect junctions and draw lollipops at exact LG5 coordinates
     juncs = []
     for r in tm.itertuples():
         m = SPAN_RE.search(str(r.note))
@@ -542,53 +537,25 @@ def draw_c(ax, xfig, arch, keys, recon, rows, w0, w1):
                          segment=str(r.segment_type), start=int(r.start), reads=int(m.group(1)),
                          reads_mapq20=int(m.group(2)), read_support=str(r.evidence_level)))
     juncs.sort()
-    fig = ax.get_figure(root=True)
-    for txt, y in (("assembled array", C_ASM_PT), ("long reads per junction", C_COUNT_PT),
-                   ("long reads per J sequence", C_J_PT), ("short-read 25-mers, copies", C_K_PT)):
-        ax.text(0, 1, txt, transform=ax.transAxes + ScaledTranslation(-4 / 72, y / 72, fig.dpi_scale_trans),
-                ha="right", va="center")
-    mm_per_kb = (X1 - X0) / ((w1 - w0) / k)
-    pos = _spread([X(j[0]) for j in juncs], 4.6 / mm_per_kb)
-    trc = _row_tr(ax, C_COUNT_PT)
-    for (x_bp, n_all, n20, seg, ev), xl in zip(juncs, pos):
-        ax.annotate(fs.num(n20), (xl, 0), xycoords=trc, ha="center", va="center")
-        ax.plot([X(x_bp), xl], [C_ASM_PT - 4.0, C_COUNT_PT + 4.6], transform=_row_tr(ax, 0), color=fs.N500,
-                linewidth=fs.LW_HAIR, solid_capstyle="butt", zorder=2)
-    # reads typed to each J sequence (long reads) and the J sequences' own 25-mers (short reads), under the J
-    jl = sup[sup.tmul_feature.str.startswith("J (J_left)")].iloc[0]
-    ji = sup[sup.tmul_feature.str.startswith("J (inner")].iloc[0]
-    n_left, n_a1, n_a2 = (int(float(kv[k_])) for k_ in ("jtype_reads_J_left", "jtype_reads_J_arm1",
-                                                       "jtype_reads_J_arm2"))
-    # HANDOVER: J-sequence 25-mer copies have no named key; read from r2_tmul_array_reconciliation.tsv (the table the
-    # science review names for S-016), quantities 'J_arm1/J_arm2: its own (assembly-unique) 25-mers'
-    kq = {}
-    for j in ("J_arm1", "J_arm2"):
-        row = recon[recon.quantity.astype(str).str.startswith(f"{j}: its own")]
-        if len(row) != 1:
-            raise AssertionError(f"reconciliation table: no single row for the 25-mers of {j}")
-        m = re.match(r"\s*([\d.]+)\s*\(n = (\d+)\)", str(row.estimate.iloc[0]))
-        kq[j] = (m.group(1), int(m.group(2)))
-    xl_ = X((jl.tmul_start + jl.tmul_end) / 2)
-    xi = X((ji.tmul_start + ji.tmul_end) / 2)
-    dx = 9.5 / mm_per_kb                   # the two columns under the inner J, 19 mm apart
-    cols = [(xl_, "outer J", fs.num(n_left), None, "J_left"),
-            (xi - dx, "arm-2\nsequence", fs.num(n_a2), kq["J_arm2"], "J_arm2"),
-            (xi + dx, "sequence\nassembled here", fs.num(n_a1), kq["J_arm1"], "J_arm1")]
-    for xx, tag, nr, kmer, j in cols:
-        ax.annotate(tag, (xx, 0), xycoords=_row_tr(ax, C_TAG_PT), ha="center", va="center", color=fs.N700,
-                    linespacing=1.05)
-        ax.annotate(nr, (xx, 0), xycoords=_row_tr(ax, C_J_PT), ha="center", va="center")
-        if kmer is not None:
-            ax.annotate(kmer[0], (xx, 0), xycoords=_row_tr(ax, C_K_PT), ha="center", va="center")
-        rows.append(dict(panel="C", element="J sequence", segment=j, label=tag.replace("\n", " "), reads=int(nr.replace(",", "")),
-                         value=float(kmer[0]) if kmer else np.nan, n=kmer[1] if kmer else np.nan,
-                         start=int(jl.tmul_start if j == "J_left" else ji.tmul_start)))
+    ymax = 90.0
+    for x_bp, _n_all, n20, _seg, ev in juncs:
+        xj = X(x_bp)
+        if n20 == 0:
+            fs.dots(ax, [xj], [0.0], filled=False, size=fs.MS, clip_on=False, zorder=5)
+        else:
+            ax.plot([xj, xj], [0.0, float(n20)], color=fs.N500, linewidth=fs.LW_DATA,
+                    solid_capstyle="butt", zorder=2)
+            fs.dots(ax, [xj], [float(n20)], filled=True, size=fs.MS_DENSE)
+    ax.set_ylim(0, ymax)
+    ax.set_yticks([0, 40, 80])
+    ax.set_ylabel("Long reads\nper junction")
     mb_ticks(ax, w0, w1)
     ax.set_xlabel("Position on " + fs.species("tmul") + " LG5 (Mb)")
+    fs.compact(ax, "track")
 
 
 # =============================================================================================== panels D, E, F
-def data_counts(upr: pd.DataFrame, keys: pd.DataFrame, gap_edges: pd.DataFrame) -> pd.DataFrame:
+def data_counts(upr: pd.DataFrame, keys: pd.DataFrame, gap_edges: pd.DataFrame, recon: pd.DataFrame) -> pd.DataFrame:
     kv = keys.set_index("key")["value"]
     rows = []
     hits = upr.n_unit_hits.value_counts().sort_index()
@@ -604,12 +571,24 @@ def data_counts(upr: pd.DataFrame, keys: pd.DataFrame, gap_edges: pd.DataFrame) 
                          reads=int(hits.get(n, 0)), reads_total=len(upr)))
         rows.append(dict(panel="D", element="units per read", units=int(n), measure="longest head-to-tail run",
                          reads=int(h2t.get(n, 0)), reads_total=len(upr)))
+    # HANDOVER: J-sequence 25-mer copies have no named key; read from r2_tmul_array_reconciliation.tsv (S-016)
+    kq = {}
+    for j in ("J_arm1", "J_arm2"):
+        row = recon[recon.quantity.astype(str).str.startswith(f"{j}: its own")]
+        if len(row) != 1:
+            raise AssertionError(f"reconciliation table: no single row for the 25-mers of {j}")
+        m = re.match(r"\s*([\d.]+)\s*\(n = (\d+)\)", str(row.estimate.iloc[0]))
+        kq[j] = (m.group(1), int(m.group(2)))
     for j, words in J_WORDS.items():
         k = f"jtype_reads_{j}"
         d = str(keys.set_index("key").loc[k, "definition"])
         m = re.search(r"molecules (\d+)", d)
+        km = kq.get(j)
         rows.append(dict(panel="E", element="reads typed to a J sequence", segment=j, label=words,
-                         reads=int(float(kv[k])), molecules=int(m.group(1)) if m else np.nan))
+                         reads=int(float(kv[k])), molecules=int(m.group(1)) if m else np.nan,
+                         kmer25_copies=float(km[0]) if km else np.nan,
+                         kmer25_copies_text=km[0] if km else "",
+                         kmer25_n=km[1] if km else np.nan))
     for k, v in kv.items():
         if not str(k).startswith("reads_spanning:"):
             continue
@@ -644,7 +623,6 @@ def draw_d(ax, bc: pd.DataFrame):
     ax.set_xlabel("Units on one read")
     ax.set_ylabel(f"Reads ({fs.n_label(int(u.reads_total.iloc[0]))})")
     ax.tick_params(axis="x", length=0)
-    # direct labels of the two measures at their first point
     s1 = u[(u.units == u.units.min())]
     yr = float(s1[s1.measure == "longest head-to-tail run"].reads.iloc[0])
     x1 = float(u.units.min())
@@ -654,7 +632,7 @@ def draw_d(ax, bc: pd.DataFrame):
 
 
 def draw_list(ax, sub: pd.DataFrame, *, xpad=1.45):
-    """lollipops, one row per item at the pitch of the axes; value printed right of the axes"""
+    """lollipops, one row per item at the pitch of the axes; value printed right of the dot"""
     for i, r in enumerate(sub.itertuples()):
         if r.reads == 0:
             fs.dots(ax, [0], [i], filled=False, clip_on=False)
@@ -679,7 +657,7 @@ def draw_list(ax, sub: pd.DataFrame, *, xpad=1.45):
 
 # =============================================================================================== main
 def main():
-    figio.require_report("reads_locus")      # read/locus results are provisional until the team report exists
+    figio.require_report("reads_locus")
     fs.use()
     hits = figio.load("xsp18k_unit_hits")
     summ = figio.load("xsp18k_unit_summary")
@@ -701,9 +679,6 @@ def main():
     _, _, w0, w1 = lg5_window(xfig)
     lay, genes = data_a(E, loci, w0)
     tsol_len = int(hits[(hits.genome == "tsol_wbps") & (hits.probe == UNIT_PROBE)].contig_length.iloc[0])
-    # unit lengths from the plotted data (T. solium: the read-defined unit of the locus features; T. multiceps: the
-    # read-supported complete units A1-2..A1-5 of the figure data), cross-checked against the read team's keys
-    # (lookup without recording: figstyle.numbers.stale compares the recorded int with the raw '5,363' and fails)
     unit_f = feat[feat.feature_type == "unit"].iloc[0]
     len_tsol = int(unit_f.end) - int(unit_f.start1) + 1
     tu = xfig[(xfig.track == "tmul_feature") & xfig.tmul_feature.astype(str).str.match(r"^unit A1-")
@@ -712,18 +687,20 @@ def main():
     for key, v in (("r2read_tsol18_unit_length_bp", len_tsol), ("r2read_xsp_unit_length_tmul_bp", len_tmul)):
         if int(str(fs.numbers.lookup(key, record=False)).replace(",", "")) != v:
             raise AssertionError(f"unit length: key {key} and the plotted data differ")
-    bc = data_counts(upr, keys, gap_edges)
+    bc = data_counts(upr, keys, gap_edges, recon)
 
     fig, _ = fs.figure(fs.W2, H_MM, rows=0)
-    fig.set_layout_engine("none")          # panels share one LG5 scale: axes are placed in mm
+    fig.set_layout_engine("none")
     kbw = (w1 - w0) / 1e3
     mmkb = (X1 - X0) / kbw
-    # ---- A
+
+    # ---- A: species comparison (same kb scale, all rows left-aligned at x = 0, LG5 cross-referenced to B)
     ax_a = fig.add_axes([0.1, 0.1, 0.8, 0.1])
-    labels, n = draw_a(ax_a, lay, E, genes, rows, w0)
+    labels, n, max_kb = draw_a(ax_a, lay, E, genes, rows)
     hA = n * ROW_A_MM
     place(ax_a, X0, TOP_A, X1 - X0, hA)
-    ax_a.set_xlim(0, kbw)
+    xmax_a = float(np.ceil(max_kb / 2.0) * 2.0) + 2.0        # clean shared scale (~56 kb)
+    ax_a.set_xlim(0, xmax_a)
     ax_a.set_ylim(n - 0.5, -0.5)
     ax_a.set_yticks(range(n))
     ax_a.set_yticklabels(labels)
@@ -733,45 +710,71 @@ def main():
         s_.set_visible(False)
     fs.declare_number(SCALE_BP / 1e3, source="scale bar of panel A (a drawing constant)")
     ysb = 0.0
-    ax_a.plot([kbw - SCALE_BP / 1e3, kbw], [ysb, ysb], color=fs.INK, linewidth=fs.LW_DATA, solid_capstyle="butt",
-              clip_on=False)
-    ax_a.text(kbw - SCALE_BP / 1e3 - 1.5, ysb, f"{fs.num(SCALE_BP / 1e3)} kb", ha="right", va="center")
-    # key of A below it (a sub-figure band of the page)
-    top_key = TOP_A + hA + 0.6
+    ax_a.plot([xmax_a - SCALE_BP / 1e3, xmax_a], [ysb, ysb], color=fs.INK, linewidth=fs.LW_DATA,
+              solid_capstyle="butt", clip_on=False)
+    ax_a.text(xmax_a - SCALE_BP / 1e3 - 0.8, ysb, f"{fs.num(SCALE_BP / 1e3)} kb", ha="right", va="center")
+    fs.compact(ax_a, "schematic")
+    # Compact 2-row key below A
+    top_key = TOP_A + hA + 0.8
     sf_rows = fig.subfigures(3, 1, height_ratios=[top_key, KEY_A_H, H_MM - top_key - KEY_A_H], hspace=0,
                              facecolor="none")
     fs.legend(sf_rows[1], key_a(), where="lower center", ncol=3)
-    # ---- B
+
+    # ---- B (top track: assembled LG5 array; middle track: dot plot) & C (bottom track: long reads per junction)
+    # All three share ONE exact x-axis (18.15-18.27 Mb on T. multiceps LG5)
+    top_arr = top_key + KEY_A_H + GAP_AB
+    ax_arr = fig.add_axes([0.1, 0.1, 0.8, 0.1])
+    place(ax_arr, X0, top_arr, X1 - X0, H_ARR)
+    draw_lg5_array(ax_arr, xfig, genes, rows, w0, w1)
+
+    hB = (tsol_len / 1e3) * mmkb
+    top_b = top_arr + H_ARR + GAP_ARR_B
     ax_b = fig.add_axes([0.1, 0.1, 0.8, 0.1])
     draw_b(ax_b, xfig, feat, tsol_len, rows, len_tsol, len_tmul)
-    hB = (tsol_len / 1e3) * mmkb
-    top_b = top_key + KEY_A_H + GAP_AB
     place(ax_b, X0, top_b, X1 - X0, hB)
-    # ---- C
+    fs.subpanel(ax_b, of=ax_arr)
+
+    top_c = top_b + hB + GAP_BC
     ax_c = fig.add_axes([0.1, 0.1, 0.8, 0.1])
-    draw_c(ax_c, xfig, arch, keys, recon, rows, w0, w1)
-    hC = -C_BOTTOM_PT / MM_PT
-    top_c = top_b + hB + 10.5 + GAP_BC
-    place(ax_c, X0, top_c, X1 - X0, hC)
-    # ---- D, E, F (one row)
-    top3 = top_c + hC + 8.0 + GAP_C3 + 3.5
+    draw_c(ax_c, xfig, arch, rows, w0, w1)
+    place(ax_c, X0, top_c, X1 - X0, H_C)
+    fs.small_panel(ax_c, shares_axis_with=ax_arr)
+
+    # Verify numerically that ax_arr, ax_b and ax_c share the exact same x-box and x-limits
+    fig.canvas.draw()
+    for other in (ax_b, ax_c):
+        p0, p1 = ax_arr.get_position(), other.get_position()
+        if abs(p0.x0 - p1.x0) > 1e-9 or abs(p0.width - p1.width) > 1e-9:
+            raise AssertionError(f"shared LG5 block x-box mismatch: {p0} vs {p1}")
+        if any(abs(a - b) > 1e-9 for a, b in zip(ax_arr.get_xlim(), other.get_xlim())):
+            raise AssertionError(f"shared LG5 block xlim mismatch: {ax_arr.get_xlim()} vs {other.get_xlim()}")
+        for x_chk in (30.0, 80.0):
+            x0_px = ax_arr.transData.transform((x_chk, 0.0))[0]
+            x1_px = other.transData.transform((x_chk, 0.0))[0]
+            if abs(x0_px - x1_px) > 1e-6:
+                raise AssertionError(f"shared LG5 block pixel mismatch at {x_chk} kb: {x0_px} vs {x1_px}")
+
+    # ---- D, E, F (bottom row, aligned grid)
+    top3 = top_c + H_C + 10.0 + GAP_C3
     ax_d = fig.add_axes([0.1, 0.1, 0.3, 0.1])
     draw_d(ax_d, bc)
     place(ax_d, D_LEFT, top3, D_W, DATA3_H)
+
     ax_e = fig.add_axes([0.1, 0.1, 0.2, 0.1])
     ej = bc[bc.panel == "E"].reset_index(drop=True)
     draw_list(ax_e, ej)
+
     ax_f = fig.add_axes([0.1, 0.1, 0.2, 0.1])
     fl = bc[bc.panel == "F"].reset_index(drop=True)
     draw_list(ax_f, fl)
-    # widths from the measured label columns
+
     fig.canvas.draw()
     r_ = fig.canvas.get_renderer()
 
     def lab_w(ax):
         return max(t.get_window_extent(r_).width for t in ax.get_yticklabels()) / fig.dpi * 25.4
     le, lf = lab_w(ax_e) + 2.0, lab_w(ax_f) + 2.0
-    gde, gef = 7.4, 8.6                    # light pass: >= 8-mm gutters between D, E and F (tight boxes)
+    gde, gef = 8.4, 8.6
     free = (W_MM - 2.0) - (D_LEFT + D_W) - gde - le - gef - lf
     we = wf = free / 2
     xe = D_LEFT + D_W + gde + le
@@ -779,26 +782,41 @@ def main():
     place(ax_e, xe, top3, we, pitch3 * len(ej))
     xf = xe + we + gef + lf
     place(ax_f, xf, top3, wf, DATA3_H)
+
+    # Compact short-read 25-mer note below Panel E (values not otherwise shown in E)
+    e_a1 = ej[ej.segment == "J_arm1"].iloc[0]
+    e_a2 = ej[ej.segment == "J_arm2"].iloc[0]
+    tr_enote = ax_e.transAxes + ScaledTranslation(-le / 25.4, -34.0 / 72, fig.dpi_scale_trans)
+    ax_e.text(0.0, 0.0, "Short-read 25-mers (copies)", transform=tr_enote, ha="left", va="top",
+              color=fs.N700, clip_on=False)
+    ax_e.text(0.0, 0.0, f"inner J as assembled: {e_a1.kmer25_copies_text}",
+              transform=tr_enote + ScaledTranslation(0, -10.5 / 72, fig.dpi_scale_trans),
+              ha="left", va="top", color=fs.N700, clip_on=False)
+    ax_e.text(0.0, 0.0, f"inner J, arm-2 sequence: {e_a2.kmer25_copies_text}",
+              transform=tr_enote + ScaledTranslation(0, -21.0 / 72, fig.dpi_scale_trans),
+              ha="left", va="top", color=fs.N700, clip_on=False)
+
     print(f"row 3: label E {le:.1f}, F {lf:.1f}, data widths {we:.1f} mm; F pitch {DATA3_H / len(fl):.2f} mm",
           file=sys.stderr)
     for ax_, head in ((ax_d, "Units per long read"), (ax_e, "Reads typed to each J sequence"),
                       (ax_f, "Reads spanning in one alignment")):
         ax_.text(1, 1, head, transform=ax_.transAxes + ScaledTranslation(0, 3 / 72, fig.dpi_scale_trans),
                  ha="right", va="bottom", fontweight="bold")
-    letters = fs.panel_letters([ax_a, ax_b, ax_c, ax_d, ax_e, ax_f])
-    # the letters of the left-hand panels on one vertical line (QA editor pass: A, B, C, D stood at four x positions)
+
+    letters = fs.panel_letters([ax_a, ax_arr, ax_c, ax_d, ax_e, ax_f])
     x_left = min(t.get_position()[0] for t in letters[:4])
     for t in letters[:4]:
         t.set_x(x_left)
-    # checks of the acceptance list (D data >= 35 x 35 mm; F rows >= 3.8 mm; B equal scales)
+
+    # Checks of acceptance geometry
     wd, hd = fs.axes_size_mm(ax_d)
     wb, hb = fs.axes_size_mm(ax_b)
     sx, sy = wb / kbw, hb / (tsol_len / 1e3)
     print(f"{FIG_ID}: D data {wd:.1f} x {hd:.1f} mm; B {wb:.1f} x {hb:.1f} mm, x {sx:.4f} / y {sy:.4f} mm per kb; "
-          f"content ends at {top3 + DATA3_H + 8:.1f} mm of {H_MM}", file=sys.stderr)
+          f"content ends at {top3 + DATA3_H + 10:.1f} mm of {H_MM}", file=sys.stderr)
     if min(wd, hd) < 35 - 0.05 or abs(sx - sy) > 1e-3 or DATA3_H / len(fl) < 3.8:
         raise AssertionError("acceptance geometry not met (D >= 35 x 35 mm, B equal scales, F rows >= 3.8 mm)")
-    # genomes searched without an assembled unit (named in the legend through the table, not drawn)
+
     other = summ[~summ.genome.isin(GENOMES + ["tsol_mex", "tsol_hua", "tsol_pun"])][
         ["genome", "species", "unit_hits_minimap2", "unit_length_hits"]]
     other = other.assign(panel="A", element="genome without an assembled unit (not drawn)")

@@ -1,17 +1,17 @@
 $ /home/berg/anaconda3/envs/adhesome/bin/python -B -m figstyle.validate /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/figures/final --manifest /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/figures.tsv --profile plos
 # cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures
-# exit 0 after 2.5 s
+# exit 1 after 4.1 s
 --- stdout
-Fig3	lint	PASS	12 finding(s), none an error
-Fig3	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
-Fig3	fonts	PASS	ERRTBV+LiberationSans-Bold CID TrueType emb=yes; ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; JDXUEV+LiberationSans-Italic CID TrueType emb=yes; GQIPFK+LiberationSans CID TrueType emb=yes
+Fig3	lint	PASS	7 finding(s), none an error
+Fig3	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+Fig3	fonts	PASS	ERRTBV+LiberationSans-Bold CID TrueType emb=yes; ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; JDXUEV+LiberationSans-Italic CID TrueType emb=yes; CARAAN+LiberationSans CID TrueType emb=yes
 Fig3	font-sizes	PASS	sizes [8.0, 12.0]
 Fig3	raster	PASS	0 image(s)
 Fig3	alpha	PASS	none below 1
-Fig3	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4370 px (expected width 4016)
+Fig3	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
 Fig3	file-size	PASS	all <= 10 MB
 Fig3	names	PASS	ok
-Fig3	wording	PASS	230 text lines checked
+Fig3	wording	PASS	188 text lines checked
 Fig3	numbers	PASS	no key numbers used
 Fig3	data-table	PASS	10 input(s) recorded
 Fig3	min-font	PASS	minimum 8 pt
@@ -41,19 +41,19 @@ Fig4	file-size	PASS	all <= 10 MB
 Fig4	names	PASS	ok
 Fig4	wording	PASS	263 text lines checked
 Fig4	numbers	PASS	1 key(s) current
-Fig4	data-table	PASS	13 input(s) recorded
+Fig4	data-table	FAIL	input results/read_based/copy_number_cross_library.tsv newer than the data table; input results/read_based/r2_kmer_copy_number_loci.tsv newer than the data table; input results/read_based/r2_copy_number_supported_sets.tsv newer than the data table; input results/read_based/r2_genomescope_fits.tsv newer than the data table; input results/read_based/r2_key_numbers.tsv newer than the data table
 Fig4	min-font	PASS	minimum 8 pt
 Fig4	collisions	PASS	raster test clean
 Fig2	lint	PASS	11 finding(s), none an error
-Fig2	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
-Fig2	fonts	PASS	FNPMTM+LiberationSans-Bold CID TrueType emb=yes; DKGWLE+LiberationSans-BoldItalic CID TrueType emb=yes; DKGWLE+LiberationSans-Italic CID TrueType emb=yes; XTBRDK+LiberationSans CID TrueType emb=yes
+Fig2	page-size	PASS	170.0 x 210.0 mm, 1 page(s); expected 170.0 x 210.0 mm
+Fig2	fonts	PASS	GSNAEH+LiberationSans-Bold CID TrueType emb=yes; DKGWLE+LiberationSans-BoldItalic CID TrueType emb=yes; DKGWLE+LiberationSans-Italic CID TrueType emb=yes; FABBIH+LiberationSans CID TrueType emb=yes
 Fig2	font-sizes	PASS	sizes [8.0, 12.0]
 Fig2	raster	PASS	0 image(s)
 Fig2	alpha	PASS	none below 1
-Fig2	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4370 px (expected width 4016)
+Fig2	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4960 px (expected width 4016)
 Fig2	file-size	PASS	all <= 10 MB
 Fig2	names	PASS	ok
-Fig2	wording	PASS	162 text lines checked
+Fig2	wording	PASS	159 text lines checked
 Fig2	numbers	PASS	no key numbers used
 Fig2	data-table	PASS	12 input(s) recorded
 Fig2	min-font	PASS	minimum 8 pt
@@ -69,7 +69,7 @@ FigS1	file-size	PASS	all <= 10 MB
 FigS1	names	PASS	ok
 FigS1	wording	PASS	72 text lines checked
 FigS1	numbers	PASS	no key numbers used
-FigS1	data-table	PASS	4 input(s) recorded
+FigS1	data-table	FAIL	input results/integrated/gene_models/family_member_table.tsv newer than the data table
 FigS1	min-font	PASS	minimum 8 pt
 FigS1	collisions	PASS	raster test clean
 FigS2	lint	PASS	0 finding(s), none an error
@@ -83,7 +83,7 @@ FigS2	file-size	PASS	all <= 10 MB
 FigS2	names	PASS	ok
 FigS2	wording	PASS	181 text lines checked
 FigS2	numbers	PASS	no key numbers used
-FigS2	data-table	PASS	5 input(s) recorded
+FigS2	data-table	FAIL	input results/integrated/gene_models/family_member_table.tsv newer than the data table; input results/integrated/gene_models/model_selection.tsv newer than the data table
 FigS2	min-font	PASS	minimum 8 pt
 FigS2	collisions	PASS	raster test clean
 FigS9	lint	PASS	6 finding(s), none an error
@@ -97,7 +97,7 @@ FigS9	file-size	PASS	all <= 10 MB
 FigS9	names	PASS	ok
 FigS9	wording	PASS	617 text lines checked
 FigS9	numbers	PASS	no key numbers used
-FigS9	data-table	PASS	4 input(s) recorded
+FigS9	data-table	FAIL	input results/read_based/r2_key_numbers.tsv newer than the data table
 FigS9	min-font	PASS	minimum 8 pt
 FigS9	collisions	PASS	raster test clean
 FigS10	lint	PASS	4 finding(s), none an error
@@ -111,7 +111,7 @@ FigS10	file-size	PASS	all <= 10 MB
 FigS10	names	PASS	ok
 FigS10	wording	PASS	161 text lines checked
 FigS10	numbers	PASS	no key numbers used
-FigS10	data-table	PASS	8 input(s) recorded
+FigS10	data-table	FAIL	input results/read_based/r2_key_numbers.tsv newer than the data table; input results/read_based/r2_copy_number_supported_sets.tsv newer than the data table
 FigS10	min-font	PASS	minimum 8 pt
 FigS10	collisions	PASS	raster test clean
 Fig1	lint	PASS	8 finding(s), none an error
@@ -125,7 +125,7 @@ Fig1	file-size	PASS	all <= 10 MB
 Fig1	names	PASS	ok
 Fig1	wording	PASS	324 text lines checked
 Fig1	numbers	PASS	no key numbers used
-Fig1	data-table	PASS	17 input(s) recorded
+Fig1	data-table	FAIL	input manifests/public_data_accessions.tsv newer than the data table; input results/read_based/r2_thyd_kmer_qc.tsv newer than the data table; input results/xspecies_expression/qc_summary.tsv newer than the data table; input results/read_based/sample_baselines.tsv newer than the data table; input results/read_based/r2_fig_tsol18_locus_variants.tsv newer than the data table; input results/read_based/published_variant_read_support.tsv newer than the data table
 Fig1	min-font	PASS	minimum 8 pt
 Fig1	collisions	PASS	raster test clean
 Fig5	lint	PASS	11 finding(s), none an error
@@ -139,7 +139,7 @@ Fig5	file-size	PASS	all <= 10 MB
 Fig5	names	PASS	ok
 Fig5	wording	PASS	475 text lines checked
 Fig5	numbers	PASS	4 key(s) current
-Fig5	data-table	PASS	17 input(s) recorded
+Fig5	data-table	FAIL	input results/adhesome/proteome_completeness.tsv newer than the data table; input results/structure/verdict.tsv newer than the data table; input results/conservation/r2_key_numbers.tsv newer than the data table; input results/read_based/r2_family_dosage_kmer_all_species.tsv newer than the data table; input results/read_based/r2_xsp_family_dosage.tsv newer than the data table
 Fig5	min-font	PASS	minimum 8 pt
 Fig5	collisions	PASS	raster test clean
 FigS11	lint	PASS	6 finding(s), none an error
@@ -195,7 +195,7 @@ FigS14	file-size	PASS	all <= 10 MB
 FigS14	names	PASS	ok
 FigS14	wording	PASS	153 text lines checked
 FigS14	numbers	PASS	2 key(s) current
-FigS14	data-table	PASS	5 input(s) recorded
+FigS14	data-table	FAIL	input results/structure/fig_structure_delta_data.tsv newer than the data table; input results/structure/candidate_units.tsv newer than the data table; input results/structure/calibration.tsv newer than the data table; input results/structure/verdict.tsv newer than the data table; input results/structure/plddt_filter_counts.tsv newer than the data table
 FigS14	min-font	PASS	minimum 8 pt
 FigS14	collisions	PASS	raster test clean
 FigS16	lint	PASS	2 finding(s), none an error
@@ -212,16 +212,16 @@ FigS16	numbers	PASS	7 key(s) current
 FigS16	data-table	PASS	4 input(s) recorded
 FigS16	min-font	PASS	minimum 8 pt
 FigS16	collisions	PASS	raster test clean
-Fig6	lint	PASS	18 finding(s), none an error
-Fig6	page-size	PASS	170.0 x 195.0 mm, 1 page(s); expected 170.0 x 195.0 mm
-Fig6	fonts	PASS	GMMFZD+LiberationSans-Bold CID TrueType emb=yes; FKZOMP+LiberationSans-Italic CID TrueType emb=yes; DLBAWW+LiberationSans CID TrueType emb=yes
+Fig6	lint	PASS	13 finding(s), none an error
+Fig6	page-size	PASS	170.0 x 215.0 mm, 1 page(s); expected 170.0 x 215.0 mm
+Fig6	fonts	PASS	GLJTXH+LiberationSans-Bold CID TrueType emb=yes; FKZOMP+LiberationSans-Italic CID TrueType emb=yes; CDGZQF+LiberationSans CID TrueType emb=yes
 Fig6	font-sizes	PASS	sizes [8.0, 12.0]
 Fig6	raster	PASS	0 image(s)
 Fig6	alpha	PASS	none below 1
-Fig6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4606 px (expected width 4016)
+Fig6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 5078 px (expected width 4016)
 Fig6	file-size	PASS	all <= 10 MB
 Fig6	names	PASS	ok
-Fig6	wording	PASS	234 text lines checked
+Fig6	wording	PASS	208 text lines checked
 Fig6	numbers	PASS	7 key(s) current
 Fig6	data-table	PASS	17 input(s) recorded
 Fig6	min-font	PASS	minimum 8 pt
@@ -237,7 +237,7 @@ FigS20	file-size	PASS	all <= 10 MB
 FigS20	names	PASS	ok
 FigS20	wording	PASS	210 text lines checked
 FigS20	numbers	PASS	no key numbers used
-FigS20	data-table	PASS	10 input(s) recorded
+FigS20	data-table	FAIL	input results/integrated/gene_models/model_selection.tsv newer than the data table; input results/integrated/gene_models/r2_model_evidence_classes.tsv newer than the data table; input results/integrated/gene_models/model_intron_evidence.tsv newer than the data table; input results/integrated/gene_models/family_member_table.tsv newer than the data table; input results/integrated/gene_models/r2_joined_models.tsv newer than the data table; input results/integrated/gene_models/nomenclature_synonyms.tsv newer than the data table
 FigS20	min-font	PASS	minimum 8 pt
 FigS20	collisions	PASS	raster test clean
 FigS3	lint	PASS	2 finding(s), none an error
@@ -251,7 +251,7 @@ FigS3	file-size	PASS	all <= 10 MB
 FigS3	names	PASS	ok
 FigS3	wording	PASS	165 text lines checked
 FigS3	numbers	PASS	no key numbers used
-FigS3	data-table	PASS	3 input(s) recorded
+FigS3	data-table	FAIL	input results/read_based/gc_bias_curves.tsv newer than the data table; input results/read_based/library_reproducibility.tsv newer than the data table
 FigS3	min-font	PASS	minimum 8 pt
 FigS3	collisions	PASS	raster test clean
 FigS5	lint	PASS	2 finding(s), none an error
@@ -265,7 +265,7 @@ FigS5	file-size	PASS	all <= 10 MB
 FigS5	names	PASS	ok
 FigS5	wording	PASS	222 text lines checked
 FigS5	numbers	PASS	no key numbers used
-FigS5	data-table	PASS	4 input(s) recorded
+FigS5	data-table	FAIL	input results/read_based/r2_family_loci_depth_summary.tsv newer than the data table; input results/read_based/r2_kmer_copy_number_loci.tsv newer than the data table
 FigS5	min-font	PASS	minimum 8 pt
 FigS5	collisions	PASS	raster test clean
 FigS6	lint	PASS	2 finding(s), none an error
@@ -279,7 +279,7 @@ FigS6	file-size	PASS	all <= 10 MB
 FigS6	names	PASS	ok
 FigS6	wording	PASS	109 text lines checked
 FigS6	numbers	PASS	no key numbers used
-FigS6	data-table	PASS	4 input(s) recorded
+FigS6	data-table	FAIL	input results/read_based/r2_family_loci_depth_summary.tsv newer than the data table; input results/read_based/r2_kmer_copy_number_loci.tsv newer than the data table
 FigS6	min-font	PASS	minimum 8 pt
 FigS6	collisions	PASS	raster test clean
 FigS7	lint	PASS	7 finding(s), none an error
@@ -293,7 +293,7 @@ FigS7	file-size	PASS	all <= 10 MB
 FigS7	names	PASS	ok
 FigS7	wording	PASS	46 text lines checked
 FigS7	numbers	PASS	no key numbers used
-FigS7	data-table	PASS	4 input(s) recorded
+FigS7	data-table	FAIL	input results/read_based/r2_family_dosage_classes.tsv newer than the data table
 FigS7	min-font	PASS	minimum 8 pt
 FigS7	collisions	PASS	raster test clean
 FigS8	lint	PASS	3 finding(s), none an error
@@ -307,7 +307,7 @@ FigS8	file-size	PASS	all <= 10 MB
 FigS8	names	PASS	ok
 FigS8	wording	PASS	184 text lines checked
 FigS8	numbers	PASS	no key numbers used
-FigS8	data-table	PASS	7 input(s) recorded
+FigS8	data-table	FAIL	input results/read_based/fig_window_ratio_hist_data.tsv newer than the data table; input results/read_based/collapsed_summary.tsv newer than the data table; input results/read_based/r2_collapsed_composition.tsv newer than the data table; input results/read_based/r2_kmer_spectrum_histo.tsv newer than the data table; input results/read_based/r2_kmer_spectrum_summary.tsv newer than the data table; input results/read_based/r2_genomescope_fits.tsv newer than the data table; input results/read_based/r2_key_numbers.tsv newer than the data table
 FigS8	min-font	PASS	minimum 8 pt
 FigS8	collisions	PASS	raster test clean
 FigS15	lint	PASS	3 finding(s), none an error
@@ -349,7 +349,7 @@ FigS18	file-size	PASS	all <= 10 MB
 FigS18	names	PASS	ok
 FigS18	wording	PASS	187 text lines checked
 FigS18	numbers	PASS	2 key(s) current
-FigS18	data-table	PASS	3 input(s) recorded
+FigS18	data-table	FAIL	input results/orthology/taeniid_expansion_screen_units.tsv newer than the data table; input results/orthology/taeniid_expansion_screen_focal_summary.tsv newer than the data table; input results/orthology/figures/fig_expansion_screen.data.tsv newer than the data table
 FigS18	min-font	PASS	minimum 8 pt
 FigS18	collisions	PASS	raster test clean
 FigS19	lint	PASS	2 finding(s), none an error
@@ -363,19 +363,19 @@ FigS19	file-size	PASS	all <= 10 MB
 FigS19	names	PASS	ok
 FigS19	wording	PASS	866 text lines checked
 FigS19	numbers	PASS	no key numbers used
-FigS19	data-table	PASS	7 input(s) recorded
+FigS19	data-table	FAIL	input results/integrated/family_counts_by_species_canonical.tsv newer than the data table; input results/host_interface/panel_counts_by_species.tsv newer than the data table; input results/adhesome/proteome_completeness.tsv newer than the data table; input results/integrated/adhesome_counts_canonical.tsv newer than the data table; input results/adhesome/ips_ascertainment.tsv newer than the data table
 FigS19	min-font	PASS	minimum 8 pt
 FigS19	collisions	PASS	raster test clean
 Fig7	lint	PASS	11 finding(s), none an error
-Fig7	page-size	PASS	170.0 x 150.0 mm, 1 page(s); expected 170.0 x 150.0 mm
-Fig7	fonts	PASS	BVJYTT+LiberationSans-Bold CID TrueType emb=yes; FZVPHO+LiberationSans-Italic CID TrueType emb=yes; EVKBUW+LiberationSans CID TrueType emb=yes
+Fig7	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+Fig7	fonts	PASS	BVJYTT+LiberationSans-Bold CID TrueType emb=yes; GNUUFJ+LiberationSans-Italic CID TrueType emb=yes; CTREQW+LiberationSans CID TrueType emb=yes
 Fig7	font-sizes	PASS	sizes [8.0, 12.0]
 Fig7	raster	PASS	0 image(s)
 Fig7	alpha	PASS	none below 1
-Fig7	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3543 px (expected width 4016)
+Fig7	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
 Fig7	file-size	PASS	all <= 10 MB
 Fig7	names	PASS	ok
-Fig7	wording	PASS	472 text lines checked
+Fig7	wording	PASS	311 text lines checked
 Fig7	numbers	PASS	no key numbers used
 Fig7	data-table	PASS	8 input(s) recorded
 Fig7	min-font	PASS	minimum 8 pt
@@ -405,7 +405,7 @@ FigS21	file-size	PASS	all <= 10 MB
 FigS21	names	PASS	ok
 FigS21	wording	PASS	110 text lines checked
 FigS21	numbers	PASS	no key numbers used
-FigS21	data-table	PASS	5 input(s) recorded
+FigS21	data-table	FAIL	input results/expression/fig_egg_evidence_scatter_data.tsv newer than the data table; input results/expression/egg_evidence_genes.tsv newer than the data table; input results/expression/egg_spliced_support_ladder.tsv newer than the data table
 FigS21	min-font	PASS	minimum 8 pt
 FigS21	collisions	PASS	raster test clean
 FigS22	lint	PASS	3 finding(s), none an error
@@ -433,7 +433,7 @@ FigS23	file-size	PASS	all <= 10 MB
 FigS23	names	PASS	ok
 FigS23	wording	PASS	842 text lines checked
 FigS23	numbers	PASS	6 key(s) current
-FigS23	data-table	PASS	7 input(s) recorded
+FigS23	data-table	FAIL	input results/integrated/tsol_adhesome_master.tsv newer than the data table; STALE INPUT results/integrated/tsol_adhesome_master.tsv (checksum changed); input results/integrated/adhesome_counts_canonical.tsv newer than the data table; input results/expression/gene_stage_summary.tsv newer than the data table; input results/expression/egg_evidence_genes.tsv newer than the data table; input results/integrated/gene_models/family_member_table.tsv newer than the data table
 FigS23	min-font	PASS	minimum 8 pt
 FigS23	collisions	PASS	raster test clean
 FigS24	lint	PASS	2 finding(s), none an error
@@ -447,7 +447,7 @@ FigS24	file-size	PASS	all <= 10 MB
 FigS24	names	PASS	ok
 FigS24	wording	PASS	128 text lines checked
 FigS24	numbers	PASS	no key numbers used
-FigS24	data-table	PASS	4 input(s) recorded
+FigS24	data-table	FAIL	input results/xspecies_expression/fig_family_stage_data.tsv newer than the data table; input results/xspecies_expression/family_calls_by_revised_class.tsv newer than the data table
 FigS24	min-font	PASS	minimum 8 pt
 FigS24	collisions	PASS	raster test clean
 FigS25	lint	PASS	0 finding(s), none an error
@@ -461,10 +461,10 @@ FigS25	file-size	PASS	all <= 10 MB
 FigS25	names	PASS	ok
 FigS25	wording	PASS	101 text lines checked
 FigS25	numbers	PASS	no key numbers used
-FigS25	data-table	PASS	4 input(s) recorded
+FigS25	data-table	FAIL	input results/xspecies_expression/fig_family_stage_data.tsv newer than the data table; input results/xspecies_expression/family_calls_by_revised_class.tsv newer than the data table
 FigS25	min-font	PASS	minimum 8 pt
 FigS25	collisions	PASS	raster test clean
-validate: 33 figure(s), 0 failing check(s), 0 not rendered
+validate: 33 figure(s), 20 failing check(s), 0 not rendered
 
 --- stderr
 

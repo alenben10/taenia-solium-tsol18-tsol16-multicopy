@@ -1,16 +1,16 @@
 product_id	kind	status	reason	stale_or_missing_inputs	validator	outdir	script	time	freeze_id	strict_status	strict_reason	strict_time
 fig4b_dosage_ecdf	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig4b_dosage_ecdf.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
-fig7_selected_model_counts	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig7_selected_model_counts.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
+fig7_selected_model_counts	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig7_selected_model_counts.py	2026-12-13T09:34:08-05:00	freeze2	UPDATED	output older than a source	2026-12-13T13:19:16-05:00
 fig8_type_sums	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/fig8_type_sums.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 fig_s5_collapsed_nodes	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS5_collapsed_tree.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 fig_s5_collapsed_tree	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS5_collapsed_tree.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 fig_s6_synteny_rows	derived	CURRENT	up to date		n/a	figures/derived	workflow/18_figures/derive/figS6_synteny_rows.py	2026-12-13T09:34:08-05:00	freeze2	CURRENT	up to date	2026-12-13T11:18:06-05:00
 Fig1	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:31:02-05:00
-Fig2	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:18-05:00
-Fig3	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:06-05:00
+Fig2	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T13:11:27-05:00
+Fig3	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T13:11:23-05:00
 Fig4	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:14-05:00
 Fig5	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:37-05:00
-Fig6	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:29:22-05:00
+Fig6	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T13:19:24-05:00
 FigS1	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:21-05:00
 FigS2	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:18:23-05:00
 FigS3	figure	NOT SCRIPTED	planned in figures/plan/figure_plan.tsv; no row in figures.tsv yet		n/a			2026-12-13T09:35:06-05:00	freeze2	FINAL		2026-12-13T11:19:06-05:00

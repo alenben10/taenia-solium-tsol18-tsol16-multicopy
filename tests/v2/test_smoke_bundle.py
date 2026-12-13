@@ -44,7 +44,10 @@ def test_expected_key_numbers_and_outcome():
     assert len(rows) > 500 and {"name", "value"} <= set(rows[0])
     outcome = bsb.read_kv(SMOKE / "expected" / "outcome.tsv")
     assert outcome["run_all_exit"].lstrip("-").isdigit()
-    assert outcome["last_step"].startswith("workflow/11_integration/")
+    # a run stopped by a failing step records that module-11 script; a complete run (bundle re-cut at the
+    # close of round 2: exit 0, all steps) records the final step `tests`
+    assert outcome["last_step"].startswith("workflow/11_integration/") or (
+        outcome["last_step"] == "tests" and outcome["run_all_exit"] == "0")
     if outcome["run_all_exit"] != "0":
         assert outcome.get("note"), "a non-zero expected exit must carry an explanation (note)"
     outs = bsb.read_sums(SMOKE / "expected" / "outputs.sha256")
