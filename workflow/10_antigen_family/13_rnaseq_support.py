@@ -15,10 +15,13 @@ import os  # added by rewrite_abs_paths.py (path resolution, R3-02)
 import collections, re, subprocess
 from pathlib import Path
 import pandas as pd
+import sys  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 ROOT = Path(__file__).resolve().parents[2]
 R = ROOT / "data/antigen_family/rnaseq"; RES = ROOT / "results/antigen_family"
-SAMTOOLS = (os.environ.get("ADHESOME_TOOL_SAMTOOLS") or os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/samtools"))
+SAMTOOLS = _ap.env_tool("samtools", "adhesome-antigen")
 LIBS = {"SRR14668032": "egg_rep1", "SRR14668033": "egg_rep2", "SRR32203151": "cyst_noncultured_rep1",
         "SRR28956998": "scolex_rep3", "SRR28957002": "vesicular_bladderwall_rep1"}
 

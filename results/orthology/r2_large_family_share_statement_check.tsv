@@ -1,0 +1,19 @@
+focal_family	reference	reference_use	species_group	species	sentence_part	ratio_pooled_min	ratio_pooled_max	ratios_by_species	percentile_min	percentile_max	holds
+OAF	N7_excl_TE_excl_focal	primary	T. solium	tsol_wbps	T. solium OAF count at or above its size-matched expectation	1.6	1.6	tsol_wbps 1.60 (P74)	74	74	True
+OAF	N7_excl_TE_excl_focal	primary	other Taenia	tsag,tasi,tmul	other Taenia at or below expectation	0.66	0.85	tsag 0.66 (P18); tasi 0.85 (P34); tmul 0.78 (P38)	18	38	True
+OAF	N7_excl_TE_excl_focal	primary	Echinococcus and Hydatigera	htae,emul,egra	OAF larger than size-matched families predict in Echinococcus and Hydatigera	1.92	6.12	htae 6.12 (P98); emul 2.69 (P92); egra 1.92 (P90)	90	98	True
+OAF	N7_all_excl_focal	sensitivity	T. solium	tsol_wbps	T. solium OAF count at or above its size-matched expectation	1.48	1.48	tsol_wbps 1.48 (P72)	72	72	True
+OAF	N7_all_excl_focal	sensitivity	other Taenia	tsag,tasi,tmul	other Taenia at or below expectation	0.67	0.86	tsag 0.67 (P18); tasi 0.86 (P34); tmul 0.80 (P42)	18	42	True
+OAF	N7_all_excl_focal	sensitivity	Echinococcus and Hydatigera	htae,emul,egra	OAF larger than size-matched families predict in Echinococcus and Hydatigera	1.66	6.09	htae 6.09 (P98); emul 1.66 (P90); egra 2.17 (P92)	90	98	True
+OAF	rootOG_excl_TE_excl_focal	sensitivity	T. solium	tsol_wbps	T. solium OAF count at or above its size-matched expectation	1.12	1.12	tsol_wbps 1.12 (P44)	44	44	True
+OAF	rootOG_excl_TE_excl_focal	sensitivity	other Taenia	tsag,tasi,tmul	other Taenia at or below expectation	0.77	1.0	tsag 0.77 (P34); tasi 0.99 (P62); tmul 1.00 (P64)	34	64	True
+OAF	rootOG_excl_TE_excl_focal	sensitivity	Echinococcus and Hydatigera	htae,emul,egra	OAF larger than size-matched families predict in Echinococcus and Hydatigera	0.71	1.87	htae 1.87 (P78); emul 0.71 (P40); egra 1.19 (P66)	40	78	False
+oncA_like	N7_excl_TE_excl_focal	primary	T. solium	tsol_wbps	T. solium oncA_like count at or above its size-matched expectation	0.89	0.89	tsol_wbps 0.89 (P54)	54	54	False
+oncA_like	N7_excl_TE_excl_focal	primary	other Taenia	tsag,tasi,tmul	other Taenia at or below expectation	0.73	1.04	tsag 1.01 (P52); tasi 0.73 (P22); tmul 1.04 (P56)	22	56	False
+oncA_like	N7_excl_TE_excl_focal	primary	Echinococcus and Hydatigera	htae,emul,egra	oncA_like larger than size-matched families predict in Echinococcus and Hydatigera	0.43	4.17	htae 4.17 (P96); emul 0.43 (P44); egra 1.40 (P86)	44	96	False
+oncA_like	N7_all_excl_focal	sensitivity	T. solium	tsol_wbps	T. solium oncA_like count at or above its size-matched expectation	0.82	0.82	tsol_wbps 0.82 (P52)	52	52	False
+oncA_like	N7_all_excl_focal	sensitivity	other Taenia	tsag,tasi,tmul	other Taenia at or below expectation	0.73	1.07	tsag 1.02 (P54); tasi 0.73 (P22); tmul 1.07 (P58)	22	58	False
+oncA_like	N7_all_excl_focal	sensitivity	Echinococcus and Hydatigera	htae,emul,egra	oncA_like larger than size-matched families predict in Echinococcus and Hydatigera	0.27	4.15	htae 4.15 (P96); emul 0.27 (P44); egra 1.58 (P88)	44	96	False
+oncA_like	rootOG_excl_TE_excl_focal	sensitivity	T. solium	tsol_wbps	T. solium oncA_like count at or above its size-matched expectation	0.62	0.62	tsol_wbps 0.62 (P28)	28	28	False
+oncA_like	rootOG_excl_TE_excl_focal	sensitivity	other Taenia	tsag,tasi,tmul	other Taenia at or below expectation	0.85	1.33	tsag 1.18 (P72); tasi 0.85 (P44); tmul 1.33 (P84)	44	84	False
+oncA_like	rootOG_excl_TE_excl_focal	sensitivity	Echinococcus and Hydatigera	htae,emul,egra	oncA_like larger than size-matched families predict in Echinococcus and Hydatigera	0.11	1.28	htae 1.28 (P64); emul 0.11 (P2); egra 0.87 (P56)	2	64	False

@@ -1,0 +1,220 @@
+{
+ "product_id": "Fig1",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "fig1_concept_spec",
+   "path": "figures/data/fig1_concept_spec.tsv",
+   "kind": "tsv",
+   "sha256": "efc6d59425de488d3c3ff0e3b3425fb4f783d027466ec3174d8577a35d7d1a3c",
+   "mtime": "2026-12-13T10:58:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "figure team (hand-written specification; plan Fig1 A)"
+  },
+  {
+   "name": "public_data_accessions",
+   "path": "manifests/public_data_accessions.tsv",
+   "kind": "tsv",
+   "sha256": "0fb109caaeea644ac61f8e90302e0b46eab1ef853b964cd1888199eaa361535c",
+   "mtime": "2026-12-13T10:56:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/repo_tools/build_public_data_accessions.py (WP2-D, S3-25)"
+  },
+  {
+   "name": "proteome_summary",
+   "path": "manifests/data_proteome_summary.tsv",
+   "kind": "tsv",
+   "sha256": "01625caf56c1f8805ab425a89d908083cc01dfced9f8fd66dae8ef9f47a3885c",
+   "mtime": "2026-12-11T13:23:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/01_data/build_proteomes.py"
+  },
+  {
+   "name": "outgroup_manifest",
+   "path": "manifests/outgroup_manifest.tsv",
+   "kind": "tsv",
+   "sha256": "07319f2af2752e8d9285fbb42a37c4bf56317053c628ad4d2232eb8df8fcdf9c",
+   "mtime": "2026-12-12T01:52:07-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/08_adhesome/outgroups/03_finalize.py"
+  },
+  {
+   "name": "absence_statement",
+   "path": "results/antigen_family/absence_statement_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "db3b5cb4e03d14c2c56519f1fceee438e49fe0464c8535a1d33e86a93f0800a3",
+   "mtime": "2026-12-12T02:59:50-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/38b_absence_statement.py"
+  },
+  {
+   "name": "synteny_groups",
+   "path": "results/antigen_family/synteny_groups.tsv",
+   "kind": "tsv",
+   "sha256": "bdedbb56c23a81394c4dbad73f46870a9c825781b8c247dd4f6f2232dc03a677",
+   "mtime": "2026-12-12T05:39:22-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/42_synteny.py"
+  },
+  {
+   "name": "positional_absence_summary",
+   "path": "results/antigen_family/r2_synteny_positional_absence.tsv",
+   "kind": "tsv",
+   "sha256": "861db5d2d567fcee089893c60feebbd0af793897e79b4a6a88d1205da83edf4a",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "xsp_kmer_qc",
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "kind": "tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2)"
+  },
+  {
+   "name": "thyd_kmer_qc",
+   "path": "results/read_based/r2_thyd_kmer_qc.tsv",
+   "kind": "tsv",
+   "sha256": "83ee4e690f86fa9a1f7326086581f4ef018fda9229ba9e76b8f3eb94041da146",
+   "mtime": "2026-12-13T10:51:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/78_thyd_kmer.py (WP2-B, S1-17)"
+  },
+  {
+   "name": "tmul_pacbio_read_stats",
+   "path": "results/read_based/r2_tmul_pacbio_read_stats.tsv",
+   "kind": "tsv",
+   "sha256": "99135694ca600c75dd76d487b5bd0aabc5806afd9a2aa0cd3840fcea26b4ac35",
+   "mtime": "2026-12-12T14:52:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py (WP2-B, B2)"
+  },
+  {
+   "name": "xsp_rnaseq_qc",
+   "path": "results/xspecies_expression/qc_summary.tsv",
+   "kind": "tsv",
+   "sha256": "53dc93c2a66bf08d8bbc1de84018677d345d530175bc6e4eb9d7a1b58e2d53b9",
+   "mtime": "2026-12-13T10:35:36-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/13_xspecies_expression"
+  },
+  {
+   "name": "rnaseq_samples",
+   "path": "manifests/rnaseq_samples.tsv",
+   "kind": "tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": "2026-12-11T23:33:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/build_manifest.py"
+  },
+  {
+   "name": "reads_runs",
+   "path": "manifests/reads_runs.tsv",
+   "kind": "tsv",
+   "sha256": "785838d008424f9826e68a5aaeece938f79355b343c21cb32394fe30dba09b97",
+   "mtime": "2026-12-12T03:50:21-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/07_runs_manifest.py"
+  },
+  {
+   "name": "reads_provenance",
+   "path": "results/read_based/reads_provenance.tsv",
+   "kind": "tsv",
+   "sha256": "beb3d1bcb5e053bc948e32fc33b5f3367654572d0707df5ef0bf8a4c9fa63643",
+   "mtime": "2026-12-12T03:50:55-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/01_provenance.py"
+  },
+  {
+   "name": "sample_baselines",
+   "path": "results/read_based/sample_baselines.tsv",
+   "kind": "tsv",
+   "sha256": "87600afb47550a0260ec807f6fd7df4f89ab41a60c199135e4d553147d16fa40",
+   "mtime": "2026-12-13T10:39:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "tsol18_locus_variants",
+   "path": "results/read_based/r2_fig_tsol18_locus_variants.tsv",
+   "kind": "tsv",
+   "sha256": "a0b08ec47e4c7ad0a7e1c075bec472fd02dfa156d8cb8ef773594b2c174ba70e",
+   "mtime": "2026-12-13T10:48:37-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/44_fig_tsol18_locus_data.py"
+  },
+  {
+   "name": "published_variant_read_support",
+   "path": "results/read_based/published_variant_read_support.tsv",
+   "kind": "tsv",
+   "sha256": "3a020da4eecf24b311010d10b13aa60ad6e2813d9ec2f9f4b08106744b94d898",
+   "mtime": "2026-12-13T10:48:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/33_summaries.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/fig1_design.py",
+ "time": "2026-12-13T11:18:37-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/Fig1.lint.json",
+  "figures/final/Fig1.pdf",
+  "figures/final/Fig1.png",
+  "figures/final/Fig1.svg",
+  "figures/final/Fig1.tif",
+  "figures/final/Fig1_data.tsv"
+ ],
+ "superseded": []
+}

@@ -7,12 +7,16 @@ from __future__ import annotations
 
 import csv
 from pathlib import Path
-from typing import Any, Sequence
+from typing import TYPE_CHECKING, Any, Sequence
 from xml.sax.saxutils import escape
 
 import pytest
 
-from src.blast_parser import HspRecord
+# S3-12 (round 2): no module-level import of the legacy package. pytest loads this file as an ancestor conftest
+# of tests/v2 even when the legacy tests are not collected, so a module-level `from src...` made the default v2
+# collection abort when src/ is absent (ModuleNotFoundError). HspRecord is imported where it is used.
+if TYPE_CHECKING:
+    from src.blast_parser import HspRecord
 
 
 def make_hsp(
@@ -56,6 +60,8 @@ def make_hsp_record(
     bit_score: float = 120.5,
 ) -> HspRecord:
     """Build an ``HspRecord`` dataclass instance for unit tests."""
+    from src.blast_parser import HspRecord
+
     return HspRecord(
         align_len=align_len,
         identity=identity,

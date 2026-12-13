@@ -1,0 +1,180 @@
+{
+ "product_id": "Fig4",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "copy_number_inputs_r2",
+   "path": "results/read_based/r2_copy_number_inputs.tsv",
+   "kind": "tsv",
+   "sha256": "e22e6c0c2ce7072529b820fa8320fe2389e9c54e3f16272631891be1d8647fe3",
+   "mtime": "2026-12-12T15:48:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/52_joint_copy_number.py (WP2-B, S1-02)"
+  },
+  {
+   "name": "copy_number_named_loci",
+   "path": "results/read_based/copy_number_cross_library.tsv",
+   "kind": "tsv",
+   "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
+   "mtime": "2026-12-13T10:45:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/16_cross_library.py"
+  },
+  {
+   "name": "kmer_copy_number_loci_tsol",
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "kind": "tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": "2026-12-13T10:48:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/57_tsol_kmer_loci.py (WP2-B, B1; S1-03 a)"
+  },
+  {
+   "name": "joint_copy_number_supported_sets",
+   "path": "results/read_based/r2_copy_number_supported_sets.tsv",
+   "kind": "tsv",
+   "sha256": "edacc49bd3b949efed4171a301296fa0df6e5d115131e26f962445b5dcc05553",
+   "mtime": "2026-12-13T10:51:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/52_joint_copy_number.py (WP2-B, B1; S1-02 with S3-13)"
+  },
+  {
+   "name": "variant_fractions_r2",
+   "path": "results/read_based/r2_fig_variant_fractions.tsv",
+   "kind": "tsv",
+   "sha256": "a0c1d378edb05f6fc12d5d14a4c369064d89e69c3c525f31ff5eef8d469f48ac",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04)"
+  },
+  {
+   "name": "zambia_library_characterisation",
+   "path": "results/read_based/r2_zambia_library_characterisation.tsv",
+   "kind": "tsv",
+   "sha256": "d8823ab2b97309d479a13eb10baca56b849cbf9d9997e9ba51662d5b8bf91cd9",
+   "mtime": "2026-12-12T15:48:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04)"
+  },
+  {
+   "name": "het_vs_depth",
+   "path": "results/read_based/fig_het_vs_depth_data.tsv",
+   "kind": "tsv",
+   "sha256": "90a91c1a819f67f8a82533b7af9e39a403a23b68159c20fffef3e4639a1ff18a",
+   "mtime": "2026-12-12T04:34:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/23_diversity.py"
+  },
+  {
+   "name": "genomescope_fits",
+   "path": "results/read_based/r2_genomescope_fits.tsv",
+   "kind": "tsv",
+   "sha256": "151f00d2ecd95ef8c9e9e113852e12a8dccaabef6480cbbbf70edc54f578b5f5",
+   "mtime": "2026-12-13T10:48:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/58_kmer_spectra_summary.py (WP2-B)"
+  },
+  {
+   "name": "xsp_named_type_copy_number",
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "kind": "tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2; S2-06)"
+  },
+  {
+   "name": "xsp_named_type_depth",
+   "path": "results/read_based/r2_xsp_named_type_depth.tsv",
+   "kind": "tsv",
+   "sha256": "a905aa11a66d1603fca663c34717bede9e9c3cd4ece463a66c0cf62167dbcc75",
+   "mtime": "2026-12-12T17:04:13-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/74_xsp_depth_named.py (WP2-B, B2; S2-06)"
+  },
+  {
+   "name": "xsp_kmer_qc",
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "kind": "tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2)"
+  },
+  {
+   "name": "tmul_pacbio_read_stats",
+   "path": "results/read_based/r2_tmul_pacbio_read_stats.tsv",
+   "kind": "tsv",
+   "sha256": "99135694ca600c75dd76d487b5bd0aabc5806afd9a2aa0cd3840fcea26b4ac35",
+   "mtime": "2026-12-12T14:52:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py (WP2-B, B2)"
+  },
+  {
+   "name": "key_numbers_r2_reads",
+   "path": "results/read_based/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d",
+   "mtime": "2026-12-13T10:51:49-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/90_r2_key_numbers.py"
+  }
+ ],
+ "notes": [
+  "3 joint estimates equal to tables/Table2_A.tsv",
+  "39 per-library values equal to tables/Table2_B.tsv",
+  "36 read counts equal to tables/TableS6_A.tsv (same counting rule)"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/fig4_copy_number.py",
+ "time": "2026-12-13T11:18:17-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/Fig4.lint.json",
+  "figures/final/Fig4.pdf",
+  "figures/final/Fig4.png",
+  "figures/final/Fig4.svg",
+  "figures/final/Fig4.tif",
+  "figures/final/Fig4_data.tsv"
+ ],
+ "superseded": []
+}

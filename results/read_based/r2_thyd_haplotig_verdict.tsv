@@ -1,0 +1,32 @@
+criterion	value	threshold	met
+QC	usable=True (none); baseline 48.0; per-gene null 2.5-97.5 % 0.82-1.22	Q1-Q4 of script 72	True
+H1 OAF loci at half depth, random windows not	OAF 178/715 = 0.249; random windows 369/3000 = 0.123	>= 0.30 and < 0.10	False
+H2 OAF loci and random windows at half depth	OAF 0.249; windows 0.123	>= 0.30 and >= 0.10	False
+H3 OAF-bearing sequence duplicated with flanks (>= 97 %, >= 10 kb, other sequence, >= 5 kb both sides)	0.003	>= 0.30	False
+H4 BUSCO duplicated fraction and duplicated BUSCO genes at half depth	D 0.021 of complete; duplicated genes at half depth 8/37	>= 0.10 and >= 0.50	False
+depth classes: OAF loci	n = 715; 0.65 - null 2.5 %: 109; < 0.35: 3; above the per-gene null: 175; half depth (0.35-0.65): 178; within the per-gene null: 250	descriptive	NA
+depth classes: oncA-like loci	n = 318; 0.65 - null 2.5 %: 40; < 0.35: 1; above the per-gene null: 112; half depth (0.35-0.65): 62; within the per-gene null: 103	descriptive	NA
+depth classes: BUSCO single	n = 463; 0.65 - null 2.5 %: 13; above the per-gene null: 11; half depth (0.35-0.65): 2; within the per-gene null: 437	descriptive	NA
+depth classes: BUSCO duplicated	n = 37; 0.65 - null 2.5 %: 2; half depth (0.35-0.65): 8; within the per-gene null: 27	descriptive	NA
+depth classes: random windows (all)	n = 3000; 0.65 - null 2.5 %: 360; < 0.35: 4; above the per-gene null: 530; half depth (0.35-0.65): 369; within the per-gene null: 1737	descriptive	NA
+depth classes: random windows on sequences < 1 Mb	n = 900; 0.65 - null 2.5 %: 119; < 0.35: 1; above the per-gene null: 294; half depth (0.35-0.65): 157; within the per-gene null: 329	descriptive	NA
+depth classes: OAF loci on sequences < 1 Mb	n = 193; 0.65 - null 2.5 %: 35; above the per-gene null: 25; half depth (0.35-0.65): 62; within the per-gene null: 71	descriptive	NA
+assembly-unique 25-mers: BUSCO single (baseline)	n = 492980; half 0.038; full 0.890	descriptive	NA
+assembly-unique 25-mers: BUSCO duplicated	n = 761; half 0.301; full 0.481	descriptive	NA
+assembly-unique 25-mers: OAF loci	n = 263299; half 0.453; full 0.291	descriptive	NA
+assembly-unique 25-mers: oncA-like loci	n = 110051; half 0.314; full 0.331	descriptive	NA
+assembly-unique 25-mers: random windows (all)	n = 2970837; half 0.190; full 0.645	descriptive	NA
+assembly-unique 25-mers: random windows on sequences < 1 Mb	n = 538260; half 0.382; full 0.315	descriptive	NA
+assembly-unique 25-mers: random windows on sequences >= 1 Mb	n = 2432577; half 0.148; full 0.718	descriptive	NA
+VERDICT	no evidence of haplotig inflation; the 715 loci are not halved by reads	rule in the 78 header (fixed before the counts)	False
+consequence for the paper	the totals may be quoted with the measured sequence dosage beside them: OAF 0.96 x the assembled sequence (null 1.00-1.03), oncA-like 1.21 (null 1.00-1.03)		NA
+POST HOC: targets estimated from their own unique 25-mers: OAF loci	91/190 at half depth = 0.479; estimate histogram (bins 0, 0.35, 0.5, 0.65, 0.8, 0.95, 1.1, 1.25, 1.5, 2, 5, inf): 1,28,63,11,12,25,19,9,6,16,0	descriptive	NA
+POST HOC: targets estimated from their own unique 25-mers: oncA-like loci	39/94 at half depth = 0.415; estimate histogram (bins 0, 0.35, 0.5, 0.65, 0.8, 0.95, 1.1, 1.25, 1.5, 2, 5, inf): 1,14,25,8,5,18,4,4,9,5,1	descriptive	NA
+POST HOC: targets estimated from their own unique 25-mers: BUSCO single	0/458 at half depth = 0.000; estimate histogram (bins 0, 0.35, 0.5, 0.65, 0.8, 0.95, 1.1, 1.25, 1.5, 2, 5, inf): 0,0,0,8,106,264,74,5,0,1,0	descriptive	NA
+POST HOC: targets estimated from their own unique 25-mers: random windows (all)	161/1361 at half depth = 0.118; estimate histogram (bins 0, 0.35, 0.5, 0.65, 0.8, 0.95, 1.1, 1.25, 1.5, 2, 5, inf): 0,49,112,41,310,633,122,24,34,34,2	descriptive	NA
+POST HOC: targets estimated from their own unique 25-mers: random windows on sequences < 1 Mb	85/203 at half depth = 0.419; estimate histogram (bins 0, 0.35, 0.5, 0.65, 0.8, 0.95, 1.1, 1.25, 1.5, 2, 5, inf): 0,26,59,9,25,31,8,9,17,18,1	descriptive	NA
+POST HOC: targets estimated from their own unique 25-mers: random windows on sequences >= 1 Mb	76/1158 at half depth = 0.066; estimate histogram (bins 0, 0.35, 0.5, 0.65, 0.8, 0.95, 1.1, 1.25, 1.5, 2, 5, inf): 0,23,53,32,285,602,114,15,17,16,1	descriptive	NA
+POST HOC: targets estimated from their own unique 25-mers: OAF loci on sequences < 1 Mb	34/55 at half depth = 0.618; estimate histogram (bins 0, 0.35, 0.5, 0.65, 0.8, 0.95, 1.1, 1.25, 1.5, 2, 5, inf): 0,13,21,1,2,9,2,3,1,3,0	descriptive	NA
+POST HOC: H1/H2 thresholds applied to the unique-estimated subset	OAF 0.479; random windows 0.118 -> would read: H2	not the rule fixed before the counts	NA
+POST HOC: half-depth OAF loci vs the self-alignment (allelic-pair signature = both at half depth)	n = 178; categories: no assembled copy: 124; copy without its flanks: 49; duplicated with flanks, same sequence: 4; duplicated with flanks, other sequence: 1 | partner: no partner: 124; partner is a half-depth family locus: 38; partner is a family locus not at half depth: 16	descriptive	NA
+POST HOC: sequences on which every unique-estimated OAF locus (>= 3) is at half depth	JADWOT020000727.1 (149339 bp): 10 loci	descriptive	NA

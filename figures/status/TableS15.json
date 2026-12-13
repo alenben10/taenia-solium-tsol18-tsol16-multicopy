@@ -1,0 +1,48 @@
+{
+ "product_id": "TableS15",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "recall_statement",
+   "path": "results/antigen_family/r2_recall_statement.tsv",
+   "kind": "tsv",
+   "sha256": "574878169c26bf89e563194756dc8d3c027c338e0578019b402345521573ce52",
+   "mtime": "2026-12-12T13:01:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  },
+  {
+   "name": "recall_pairs",
+   "path": "results/antigen_family/r2_recall_pairs.tsv",
+   "kind": "tsv",
+   "sha256": "28cb8fbbe7380be79c93b4a35f780a9b739bfaced8ee617126b87d7096ec33db",
+   "mtime": "2026-12-12T13:01:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  }
+ ],
+ "notes": [
+  "TableS15: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_recall.py",
+ "time": "2026-12-13T11:20:14-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS15.docx",
+  "tables/TableS15.lint.json",
+  "tables/TableS15.md",
+  "tables/TableS15.tsv",
+  "tables/TableS15.xlsx"
+ ],
+ "superseded": []
+}

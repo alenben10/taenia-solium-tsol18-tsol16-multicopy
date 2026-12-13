@@ -1,0 +1,94 @@
+gene_group_id	n_units	units	n_OAF_gene_models	family_classes	merge_basis	links	fragment_flags	partner_status	proven_evidence
+GG001	1	TsM_000058400	0	oncA_like	single_unit	none	TsM_000058400:none	NA	none
+GG002	2	TsM_000085200;TsM_000120000	2	OAF_member	transcript_link_passing_colinearity_test	TsM_000085200+TsM_000120000	TsM_000085200:proven_by_transcript;TsM_000120000:proven_by_transcript	TsM_000085200:partner_model_in_tsol_wbps(TsM_000120000);TsM_000120000:partner_model_in_tsol_wbps(TsM_000085200);partner_contig_in_tsol_wbps_without_model(contig_08084:386-692)	X0021;X0052;X0056
+GG003	1	TsM_000121200	1	OAF_member	single_unit	none	TsM_000121200:possible_contig_edge_only	TsM_000121200:unknown	none
+GG004	1	TsM_000130200	1	OAF_member	single_unit	none	TsM_000130200:none	NA	none
+GG005	1	TsM_000195700	1	OAF_member	single_unit	none	TsM_000195700:none	NA	none
+GG006	1	TsM_000203100	1	OAF_member	single_unit	none	TsM_000203100:none	NA	none
+GG007	1	TsM_000203200	1	OAF_member	single_unit	none	TsM_000203200:none	NA	none
+GG008	1	TsM_000235800	0	family_associated_noFnIII	single_unit	none	TsM_000235800:none	NA	none
+GG009	1	TsM_000303600	1	OAF_member	single_unit	none	TsM_000303600:none	NA	none
+GG010	1	TsM_000308000	0	family_associated_noFnIII	single_unit	none	TsM_000308000:none	NA	none
+GG011	1	TsM_000321800	0	oncA_like	single_unit	none	TsM_000321800:none	NA	none
+GG012	1	TsM_000334200	1	OAF_member	single_unit	none	TsM_000334200:none	NA	none
+GG013	1	TsM_000383800	1	OAF_member	single_unit	none	TsM_000383800:none	NA	none
+GG014	1	TsM_000385700	0	oncA_like	single_unit	none	TsM_000385700:none	NA	none
+GG015	1	TsM_000390400	1	OAF_member	single_unit	none	TsM_000390400:none	NA	none
+GG016	1	TsM_000406700	1	OAF_member	single_unit	none	TsM_000406700:none	NA	none
+GG017	1	TsM_000408700	0	oncA_like	single_unit	none	TsM_000408700:none	NA	none
+GG018	1	TsM_000495600	1	OAF_oncA_mixed	single_unit	none	TsM_000495600:none	NA	none
+GG019	1	TsM_000497000	0	oncA_like	single_unit	none	TsM_000497000:none	NA	none
+GG020	2	TsM_000501100;tsol_wbps:L119	0	OAF_member;family_associated_noFnIII	transcript_link_passing_colinearity_test	TsM_000501100+tsol_wbps:L119	TsM_000501100:proven_by_transcript;tsol_wbps:L119:proven_by_transcript	TsM_000501100:partner_model_in_tsol_wbps(tsol_wbps:L119);tsol_wbps:L119:partner_model_in_tsol_wbps(TsM_000501100)	X0024;X0029;X0075;X0079;X0080;X0100
+GG021	1	TsM_000551300	0	oncA_like	single_unit	none	TsM_000551300:probable	TsM_000551300:partner_not_assembled_in_tsol_wbps(continues_on tsol_mex:MIEF01006931.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG022	1	TsM_000551900	0	oncA_like	single_unit	none	TsM_000551900:possible_contig_edge_only	TsM_000551900:unknown	none
+GG023	1	TsM_000552000	0	oncA_like	single_unit	none	TsM_000552000:none	NA	none
+GG024	1	TsM_000574100	0	oncA_like	single_unit	none	TsM_000574100:possible_contig_edge_only	TsM_000574100:unknown	none
+GG025	1	TsM_000580600	0	oncA_like	single_unit	none	TsM_000580600:none	NA	none
+GG026	1	TsM_000621200	1	OAF_member	single_unit	none	TsM_000621200:none	NA	none
+GG027	1	TsM_000655300	1	OAF_member	single_unit	none	TsM_000655300:none	NA	none
+GG028	1	TsM_000704700	1	OAF_member	single_unit	none	TsM_000704700:none	NA	none
+GG029	1	TsM_000742100	1	OAF_member	single_unit	none	TsM_000742100:none	NA	none
+GG030	1	TsM_000778800	1	OAF_member	single_unit	none	TsM_000778800:none	NA	none
+GG031	1	TsM_000794200	1	OAF_member	single_unit	none	TsM_000794200:none	NA	none
+GG032	1	TsM_000808400	1	OAF_member	single_unit	none	TsM_000808400:none	NA	none
+GG033	1	TsM_000819700	1	OAF_member	single_unit	none	TsM_000819700:proven_by_transcript	TsM_000819700:partner_not_assembled_in_tsol_wbps(complete_on tsol_mex:MIEF01008406.1)	X0049;X0050;X0051;X0060;X0061;X0062;X0063;X0064;X0065;X0066;X0067;X0068;X0069;X0070;X0071
+GG034	1	TsM_000833000	1	OAF_member	single_unit	none	TsM_000833000:none	NA	none
+GG035	1	TsM_000855200	1	OAF_oncA_mixed	single_unit	none	TsM_000855200:none	NA	none
+GG036	1	TsM_000881300	0	oncA_like	single_unit	none	TsM_000881300:none	NA	none
+GG037	1	TsM_000885400	1	OAF_member	single_unit	none	TsM_000885400:none	NA	none
+GG038	1	TsM_000905300	0	oncA_like	single_unit	none	TsM_000905300:none	NA	none
+GG039	1	TsM_000912200	1	OAF_member	single_unit	none	TsM_000912200:none	NA	none
+GG040	1	TsM_000955400	1	OAF_member	single_unit	none	TsM_000955400:none	NA	none
+GG041	1	TsM_000958000	0	oncA_like	single_unit	none	TsM_000958000:none	NA	none
+GG042	1	TsM_001003000	1	OAF_member	single_unit	none	TsM_001003000:none	NA	none
+GG043	1	TsM_001033500	1	OAF_member	single_unit	none	TsM_001033500:none	NA	none
+GG044	1	TsM_001033600	1	OAF_member	single_unit	none	TsM_001033600:probable	TsM_001033600:partner_not_assembled_in_tsol_wbps(complete_on tsol_mex:MIEF01007566.1)	none
+GG045	1	TsM_001064500	1	OAF_member	single_unit	none	TsM_001064500:none	NA	none
+GG046	1	TsM_001066600	1	OAF_member	single_unit	none	TsM_001066600:none	NA	none
+GG047	1	TsM_001069200	1	OAF_member	single_unit	none	TsM_001069200:none	NA	none
+GG048	1	TsM_001083500	1	OAF_member	single_unit	none	TsM_001083500:none	NA	none
+GG049	1	TsM_001089500	1	OAF_member	single_unit	none	TsM_001089500:proven_by_transcript	TsM_001089500:partner_not_assembled_in_tsol_wbps(complete_on tsol_mex:MIEF01007009.1)	X0094;X0095;X0096;X0097
+GG050	1	TsM_001089600	1	OAF_member	single_unit	none	TsM_001089600:none	NA	none
+GG051	1	TsM_001105300	1	OAF_oncA_mixed	single_unit	none	TsM_001105300:none	NA	none
+GG052	1	TsM_001163500	1	OAF_member	single_unit	none	TsM_001163500:none	NA	none
+GG053	1	TsM_001169900	1	OAF_member	single_unit	none	TsM_001169900:none	NA	none
+GG054	1	TsM_001171300	1	OAF_member	single_unit	none	TsM_001171300:none	NA	none
+GG055	1	TsM_001183600	0	oncA_like	single_unit	none	TsM_001183600:none	NA	none
+GG056	1	TsM_001192600	1	OAF_member	single_unit	none	TsM_001192600:none	NA	none
+GG057	1	TsM_001204400	0	oncA_like	single_unit	none	TsM_001204400:none	NA	none
+GG058	1	TsM_001215100	1	OAF_member	single_unit	none	TsM_001215100:possible_contig_edge_only	TsM_001215100:unknown	none
+GG059	1	TsM_001221200	1	OAF_member	single_unit	none	TsM_001221200:none	NA	none
+GG060	1	tsol_wbps:L007	0	OAF_member	single_unit	none	tsol_wbps:L007:probable	tsol_wbps:L007:partner_not_assembled_in_tsol_wbps(continues_on tsol_hua:AOMU01008468.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG061	1	tsol_wbps:L018	0	OAF_member	single_unit	none	tsol_wbps:L018:none	NA	none
+GG062	1	tsol_wbps:L020	0	OAF_member	single_unit	none	tsol_wbps:L020:none	NA	none
+GG063	1	tsol_wbps:L039	0	OAF_member	single_unit	none	tsol_wbps:L039:none	NA	none
+GG064	1	tsol_wbps:L046	0	OAF_member	single_unit	none	tsol_wbps:L046:none	NA	none
+GG065	1	tsol_wbps:L052	0	OAF_member	single_unit	none	tsol_wbps:L052:none	NA	none
+GG066	1	tsol_wbps:L056	0	OAF_member	single_unit	none	tsol_wbps:L056:none	NA	none
+GG067	1	tsol_wbps:L064	0	OAF_member	single_unit	none	tsol_wbps:L064:probable	tsol_wbps:L064:partner_not_assembled_in_tsol_wbps(continues_on tsol_mex:MIEF01012585.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG068	1	tsol_wbps:L065	0	OAF_member	single_unit	none	tsol_wbps:L065:probable	tsol_wbps:L065:partner_contig_in_tsol_wbps_without_model(contig_05482:157-298 via tsol_hua:AOMU01001224.1)	none
+GG069	1	tsol_wbps:L069	0	OAF_member	single_unit	none	tsol_wbps:L069:none	NA	none
+GG070	1	tsol_wbps:L072	0	OAF_member	single_unit	none	tsol_wbps:L072:none	NA	none
+GG071	1	tsol_wbps:L080	0	OAF_member	single_unit	none	tsol_wbps:L080:none	NA	none
+GG072	1	tsol_wbps:L083	0	OAF_member	single_unit	none	tsol_wbps:L083:none	NA	none
+GG073	1	tsol_wbps:L085	0	OAF_member	single_unit	none	tsol_wbps:L085:none	NA	none
+GG074	1	tsol_wbps:L092	0	OAF_member	single_unit	none	tsol_wbps:L092:none	NA	none
+GG075	1	tsol_wbps:L098	0	OAF_member	single_unit	none	tsol_wbps:L098:probable	tsol_wbps:L098:partner_not_assembled_in_tsol_wbps(continues_on tsol_mex:MIEF01004940.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG076	1	tsol_wbps:L099	0	OAF_member	single_unit	none	tsol_wbps:L099:none	NA	none
+GG077	1	tsol_wbps:L100	0	OAF_member	single_unit	none	tsol_wbps:L100:possible_contig_edge_only	tsol_wbps:L100:unknown	none
+GG078	1	tsol_wbps:L104	0	OAF_member	single_unit	none	tsol_wbps:L104:possible_contig_edge_only	tsol_wbps:L104:unknown	none
+GG079	1	tsol_wbps:L105	0	OAF_member	single_unit	none	tsol_wbps:L105:none	NA	none
+GG080	1	tsol_wbps:L106	0	OAF_member	single_unit	none	tsol_wbps:L106:none	NA	none
+GG081	1	tsol_wbps:L107	0	OAF_member	single_unit	none	tsol_wbps:L107:probable	tsol_wbps:L107:partner_not_assembled_in_tsol_wbps(continues_on tsol_mex:MIEF01006147.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG082	1	tsol_wbps:L108	0	OAF_member	single_unit	none	tsol_wbps:L108:none	NA	none
+GG083	1	tsol_wbps:L112	0	OAF_member	single_unit	none	tsol_wbps:L112:possible_contig_edge_only	tsol_wbps:L112:unknown	none
+GG084	1	tsol_wbps:L114	0	OAF_member	single_unit	none	tsol_wbps:L114:none	NA	none
+GG085	1	tsol_wbps:L118	0	OAF_member	single_unit	none	tsol_wbps:L118:probable	tsol_wbps:L118:partner_not_assembled_in_tsol_wbps(continues_on tsol_hua:AOMU01009587.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG086	1	tsol_wbps:L124	0	OAF_member	single_unit	none	tsol_wbps:L124:possible_contig_edge_only	tsol_wbps:L124:unknown	none
+GG087	1	tsol_wbps:L126	0	OAF_member	single_unit	none	tsol_wbps:L126:possible_contig_edge_only	tsol_wbps:L126:unknown	none
+GG088	1	tsol_wbps:L127	0	OAF_member	single_unit	none	tsol_wbps:L127:possible_contig_edge_only	tsol_wbps:L127:unknown	none
+GG089	1	tsol_wbps:L130	0	OAF_member	single_unit	none	tsol_wbps:L130:possible_contig_edge_only	tsol_wbps:L130:unknown	none
+GG090	1	tsol_wbps:L131	0	OAF_member	single_unit	none	tsol_wbps:L131:probable	tsol_wbps:L131:partner_not_assembled_in_tsol_wbps(continues_on tsol_mex:MIEF01006814.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG091	1	tsol_wbps:L134	0	OAF_member	single_unit	none	tsol_wbps:L134:probable	tsol_wbps:L134:partner_not_assembled_in_tsol_wbps(continues_on tsol_hua:AOMU01009163.1; no tsol_wbps contig is placed colinearly (asm10, >= 99 %) in the next 3 kb)	none
+GG092	1	tsol_wbps:L147	0	OAF_member	single_unit	none	tsol_wbps:L147:none	NA	none
+GG093	1	tsol_wbps:L148	0	OAF_member	single_unit	none	tsol_wbps:L148:possible_contig_edge_only	tsol_wbps:L148:unknown	none

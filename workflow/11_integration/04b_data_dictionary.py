@@ -13,7 +13,7 @@ from intlib import MODEL_OVERRIDE_COLUMNS, OUT, write_tsv
 
 M08 = ("08 adhesome", "results/adhesome/tsol_adhesome_genes.tsv; data/interpro/adhesome_work/*")
 M11R = ("11 integration (module-08 rules re-applied, round-1 OAF)", "results/integrated/work/all_species_adhesome_canonical.tsv")
-M10 = ("10 antigen family (round 1)", "results/antigen_family/family_union_genes.tsv; profile_specificity.tsv; locus_membership_r1*.tsv")
+M10 = ("10 antigen family (round 1)", "config/frozen/family_membership.tsv (frozen module-10 membership); results/antigen_family/profile_specificity.tsv; locus_membership_r1*.tsv")
 WPE = ("11a gene models (WP-E, evidence-graded selection, via intlib.load_model_overrides)",
        "results/integrated/gene_models/model_selection.tsv; model_features_all.tsv; model_integrity.tsv; family_member_table.tsv")
 M09 = ("09 orthology", "results/orthology/tsol_gene_orthology.tsv")
@@ -29,8 +29,11 @@ M13 = ("13 cross-species expression", "results/xspecies_expression/tsol_stage_ev
 M14 = ("14 host-interface panel", "results/host_interface/panel_tsol_genes.tsv")
 M11 = ("11 integration", "workflow/11_integration/04_build_master.py")
 M11C = ("11 integration (validated crosswalk)", "data/proteomes/tsol_gb__tsol_wbps.crosswalk.validated.tsv")
-LOC = ("07 loci via 11 join_loci.py", "data/loci/<dataset>/<dataset>.loci_final.tsv (only this file; otherwise pending)")
-XA = ("loci validation (cross-assembly, sequence placement)", "data/search_validation/crossasm/tsol_wbps_production/locus_presence_matrix.tsv")
+LOC = ("04_loci_next fixed rule via 11 join_loci.py",
+       "results/loci_next/<dataset>/<dataset>.loci_final.tsv (rule bits63_43_supportv1_domainfamily_r2; only this file; "
+       "an assembly without it is pending_phase_B in an interim run)")
+XA = ("04_loci_next cross-assembly (reciprocal + whole-genome alignment, four states)",
+      "results/loci_next/crossasm/tsol_wbps.locus_presence_matrix.tsv")
 NE = "NOT evidence of egg expression"
 
 D = {
@@ -89,8 +92,8 @@ D = {
     "protein_length_effective": (M11, "length (aa) of the selected model (WP-E rows: protein_length_selected; other genes: WBPS19 protein_length)"),
     "sp_effective": (M11, "SP call of the selected model: WP-E selected-protein call for family rows whose selected protein differs from WBPS19, for family genes outside the adhesome and for locus rows; module-08 sp_call otherwise; not_applicable_no_model for locus rows without a model"),
     "topology_class_effective": (M11, "module-08 topology class of the selected model (same source rule as sp_effective)"),
-    "secretion_prediction_effective": (M11, "plain-language secretion / anchor prediction of the selected model (predicted secreted / GPI-anchored / membrane / no signal peptide predicted / unknown); a prediction, not localisation"),
-    "surface_candidate_effective": (M11, "LEGACY NAME, meaning 'adhesion-type domain predicted extracellular' on the SELECTED model (prediction, not localisation): for adhesome rows whose selected protein differs from WBPS19, module-08 topo()/surf() on the selected protein with its OAF / oncA-like unit midpoints; otherwise surface_candidate; not_applicable outside the adhesome"),
+    "secretion_prediction_effective": (M11, "plain-language secretion / anchor prediction of the selected model (predicted secreted / GPI-anchored / membrane / no signal peptide predicted / unknown); a prediction, not localisation; for round-2 fragments / unresolved models the gene-model wording (no signal-peptide or anchor call)"),
+    "surface_candidate_effective": (M11, "LEGACY NAME, meaning 'adhesion-type domain predicted extracellular' on the SELECTED model (prediction, not localisation): for adhesome rows whose selected protein differs from WBPS19, module-08 topo()/surf() on the selected protein with its OAF / oncA-like unit midpoints; otherwise surface_candidate; not_applicable outside the adhesome; the marker not_called_fragment / not_presented_unresolved for round-2 fragments and unresolved models (no call)"),
     "wbps19_columns_caveat": (M11, "non-empty when the selected protein differs from the WBPS19 protein: expression (TPM, egg evidence, activation), host-similarity, orthology and cross-species columns of the row were computed on the WBPS19 protein / transcript (with the WP-E reliability statement)"),
     "hog_N0": (M09, "root HOG / orthogroup"), "og": (M09, "orthogroup"), "phyletic_class": (M09, "orthogroup-based phyletic class"),
     "phyletic_support": (M09, "complete / one_missing / patchy"), "phyletic_class_blast": (M09, "DIAMOND presence/absence class"),
@@ -144,7 +147,7 @@ D = {
     "readvar_n_fixed_alt": (M12V, "sites classed fixed_alt in >= 1 Illumina run"),
     "readvar_n_sample_specific_in_collapsed": (M12V, "sites classed sample_specific_in_collapsed in >= 1 Illumina run"),
     "readvar_n_fixed_mex_vs_peru": (M12V, "candidate fixed Mexico-vs-Peru differences (site_fixed_mex_vs_peru)"),
-    "locus_data_status": (LOC, "which assemblies have validated loci (the rest pending)"),
+    "locus_data_status": (LOC, "which assemblies have fixed-rule loci (complete (4/4 assemblies), or partial: the rest pending_phase_B)"),
     "wbps_protein": (("01 data", "data/proteomes/tsol_wbps.longest_isoform.faa"), "WBPS19 protein sequence"),
 }
 PATTERNS = [
@@ -154,19 +157,19 @@ PATTERNS = [
     (r"cds_maps_to__(.+)", ("11 integration (join_loci.py; minimap2 -x splice:hq)", "results/integrated/work/assembly_map/"),
      "WBPS sequence of the row aligns to assembly {0}: yes (>= 50 % of query aligned) / partial / no / not_placed"),
     (r"cds_map_identity__(.+)", ("11 integration (join_loci.py)", "results/integrated/work/assembly_map/"), "alignment identity (1 - NM / aligned length) on assembly {0}"),
-    (r"locus_ids__(.+)", LOC, "all genome-wide loci overlapping the row on assembly {0} (pending until its loci_final exists)"),
+    (r"locus_ids__(.+)", LOC, "all genome-wide loci overlapping the row on assembly {0} (pending_phase_B until its fixed-rule loci_final exists)"),
     (r"locus_best__(.+)", LOC, "best overlapping locus (highest chained bits), assembly {0}"),
-    (r"locus_domain_family__(.+)", LOC, "DOMAIN-CONFIRMED family of the best locus (Pfam on the translated locus; unverified_no_pfam_signature for families without a Pfam signature), assembly {0}; the inherited best-target label is never used (6.3 % precision)"),
-    (r"locus_family_domain_status__(.+)", LOC, "confirmed / not_confirmed / no_pfam_signature, best locus, assembly {0}"),
-    (r"locus_annotation_status__(.+)", LOC, "annotated / partially_annotated / novel, assembly {0}"),
+    (r"locus_family__(.+)", LOC, "family of the best locus = family_locus of the fixed-rule table: the adhesion family whose Pfam domain is found on the translated locus at the gathering threshold, or the module-10 unit rule on the locus protein (taeniid_onco_antigen = OAF; oncA-like FnIII group, raw value oncA_like_fn3); family_unconfirmed otherwise; assembly {0}; the library score-vote label (library_vote_*) is never read"),
+    (r"locus_family_basis__(.+)", LOC, "basis of locus_family: pfam_domain / oaf_unit_rule / oncA_like_unit_rule / none, best locus, assembly {0}"),
+    (r"locus_annotation_status__(.+)", LOC, "annotated / partially_annotated / novel / not_applicable_no_annotation (assembly without gene models), assembly {0}"),
     (r"locus_n_nonself_targets__(.+)", LOC, "supporting non-T. solium library proteins, assembly {0}"),
     (r"locus_best_tcov__(.+)", LOC, "best chained target coverage, assembly {0}"),
     (r"locus_best_evalue__(.+)", LOC, "best chain E-value, assembly {0}"),
-    (r"locus_high_confidence__(.+)", LOC, "07_run/validate_loci.py high_confidence of the best locus (read from loci_final; never recomputed), assembly {0}"),
-    (r"locus_in_adhesome_set__(.+)", LOC, "yes if any overlapping locus is in the operator's adhesome_set (hc AND family domain-confirmed or without Pfam signature), assembly {0}"),
+    (r"locus_high_confidence__(.+)", LOC, "high_confidence of the best locus (validate_loci support rule v1, column of the fixed-rule table; never recomputed), assembly {0}"),
+    (r"locus_in_domain_confirmed_set__(.+)", LOC, "yes if any overlapping locus is in the domain_confirmed_set (high_confidence AND a family domain found on the locus), assembly {0}"),
     (r"locus_flags__(.+)", LOC, "QC flags of the best locus, assembly {0}"),
-    (r"locus_overlap__(.+)", LOC, "yes / no / row_not_placed_on_assembly / pending: a locus overlaps the row on assembly {0}"),
-    (r"locus_presence_seqplacement__(.+)", XA, "presence of the row's best WBPS locus in assembly {0} by sequence placement (validation team): present / present_degraded / not_assessable (absent never observed); tagged sequence_placement_only_reciprocal_pending; no_wbps_locus if the row has none"),
+    (r"locus_overlap__(.+)", LOC, "yes / no / row_not_placed_on_assembly / pending_phase_B: a locus overlaps the row on assembly {0}"),
+    (r"locus_presence__(.+)", XA, "cross-assembly state of the row's best WBPS locus in assembly {0}: present / present_degraded / absent / not_assessable, written '<state> [reciprocal_wga_r2]' (never a boolean; not a statement about isolates); no_wbps_locus if the row has none; pending_phase_B if assembly {0} is not yet in the presence matrix"),
 ]
 
 

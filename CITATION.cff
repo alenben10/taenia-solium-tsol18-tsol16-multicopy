@@ -1,22 +1,35 @@
-# SUPERSEDED - 2024 BLASTX pipeline (citation metadata, v1.0.0), kept for provenance; values unchanged.
-# The v2 study is in workflow/ (environments: workflow/00_env and the module READMEs); see docs/LEGACY.md.
+# Citation metadata of the v2 study (review point S3-12). DRAFT FOR THE OWNER - version 2.0.0 is UNRELEASED.
+# Everything marked TODO(owner) must be supplied or confirmed by the repository owner before the release:
+#   * the author list, order, affiliations and e-mail below are copied unchanged from the 2024 CITATION.cff
+#     (git revision db8a989) and have NOT been confirmed for v2 - TODO(owner): confirm or replace;
+#   * date-released: add when the release is tagged (TODO(owner));
+#   * DOIs: the software DOI (Zenodo record of the tagged release) and the data DOIs (docs/DEPOSIT_PLAN.md) do not
+#     exist yet - add them as `doi:` / `identifiers:` entries when they do (TODO(owner));
+#   * preferred-citation: the article does not exist yet - replace the stub (TODO(owner)).
+# The 2024 BLASTX pipeline (v1.0.0) keeps its own citation metadata in git history (db8a989:CITATION.cff) and, after
+# the relocation of S3-12, in legacy/2024/CITATION.cff.
 cff-version: 1.2.0
-title: "taenia-solium-adhesome: Genome/transcriptome-scale mapping of the Taenia solium adhesome"
-message: "If you use this software or workflow in your research, please cite the accompanying study."
+title: "taenia-solium-adhesome v2: the FnIII-like oncosphere-antigen family (OAF), the oncA-like FnIII group and an adhesion-domain census of Taenia solium from public data"
+message: "If you use this workflow or its data products, please cite it using the metadata from this file (TODO(owner): replace with the article citation once it exists)."
 type: software
-version: "1.0.0"
-date-released: "2025-01-01"
+version: "2.0.0"
 license: MIT
 repository-code: "https://github.com/alenben10/taenia-solium-adhesome"
+abstract: >-
+  Gene- and locus-level study of the FnIII-like oncosphere-antigen family (OAF) and the oncA-like FnIII group of
+  the pork tapeworm Taenia solium, with an adhesion-domain census, built only from public genome, transcriptome and
+  protein data. The workflow (workflow/, stage table workflow/stages.tsv) regenerates every quoted number from module
+  outputs (results/integrated/key_numbers.tsv). UNRELEASED DRAFT.
 keywords:
   - Taenia solium
-  - adhesome
-  - fibronectin
-  - BLASTX
-  - bioinformatics
-  - genomics
-  - transcriptomics
+  - Taeniidae
+  - oncosphere antigens
+  - fibronectin type III
+  - adhesion domains
+  - comparative genomics
+  - reproducible workflow
 authors:
+  # TODO(owner): confirm authors, order and affiliations for v2 (copied from the 2024 CITATION.cff).
   - family-names: Landa
     given-names: Mishell
     affiliation: "Universidad Peruana Cayetano Heredia"
@@ -40,29 +53,18 @@ authors:
     email: "mirko.zimic@upch.pe"
     affiliation: "Universidad Peruana Cayetano Heredia"
 preferred-citation:
+  # TODO(owner): stub - replace with the article (title, journal, year, DOI) when it exists.
   type: article
-  title: "Genome/transcriptome-scale mapping of the Taenia solium adhesome reveals a redundant fibronectin-like arsenal potentially driving early host attachment"
-  year: 2025
+  title: "TODO(owner): title of the v2 article"
   authors:
-    - family-names: Landa
-      given-names: Mishell
-      affiliation: "Universidad Peruana Cayetano Heredia"
-    - family-names: Balta
-      given-names: María B.
-      affiliation: "Universidad Peruana Cayetano Heredia"
-    - family-names: Zimic
-      given-names: Alen
-      affiliation: "Universidad Peruana Cayetano Heredia"
-    - family-names: Sheen
-      given-names: Patricia
-      affiliation: "Universidad Peruana Cayetano Heredia"
-    - family-names: Gilman
-      given-names: Robert H.
-      affiliation: "Johns Hopkins University"
-    - family-names: García
-      given-names: Hector H.
-      affiliation: "Universidad Peruana Cayetano Heredia"
-    - family-names: Zimic
-      given-names: Mirko
-      email: "mirko.zimic@upch.pe"
-      affiliation: "Universidad Peruana Cayetano Heredia"
+    - name: "TODO(owner): article authors"
+references:
+  # Data products of this study (Zenodo records proposed in docs/DEPOSIT_PLAN.md; not yet uploaded).
+  - type: data
+    title: "TODO(owner): UniProt 2026_04 adhesion reference library (deposit record Z1; DOI pending)"
+    authors:
+      - name: "TODO(owner)"
+  - type: data
+    title: "TODO(owner): translated search, loci and derived data products (deposit records Z2-Z4; DOIs pending)"
+    authors:
+      - name: "TODO(owner)"

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 # End-to-end orchestration script for the Taenia solium adhesome pipeline.
 set -euo pipefail
 

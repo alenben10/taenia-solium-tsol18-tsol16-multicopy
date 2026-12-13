@@ -14,7 +14,7 @@ README.md, section "Round-1 genome-wide screens"):
   orthology   root orthogroup (hog_N0/og), Taeniidae-level HOG (N7, OrthoFinder
               Phylogenetic_Hierarchical_Orthogroups/N7.tsv) with per-species N7 copy numbers, root copy numbers,
               phyletic classes and support, host similarity, best host hit, module-09 expansion flags
-  membership  oaf_member / oncA_like (INPUT tables --oaf-members / --onca-like), oaf_canonical_member
+  membership  oaf_member / oncA_like (frozen membership via workflow/lib/family_membership.py, --membership), oaf_canonical_member
               (--reconciliation), adhesome_permissive / strict / primary family (--adhesome-master, fallback
               module-08 table), host_interface_family (--panel-membership; empty until agent A's table exists),
               pfam_host_interface_hint (reviewer-named Pfam families, from the Pfam table)
@@ -23,7 +23,7 @@ README.md, section "Round-1 genome-wide screens"):
               expression_reliability_flag (master table, adhesome genes only), salmon identical-gene collapse
 
 Output: results/orthology/tsol_gene_annotation_genomewide.tsv (+ .run.json with input md5s, versions).
-Run:    python workflow/09_orthology/20_gene_annotation_table.py [--oaf-members ...] [--onca-like ...]
+Run:    python workflow/09_orthology/20_gene_annotation_table.py [--membership current|round0]
 """
 import argparse
 import bisect
@@ -90,8 +90,7 @@ def composition(seq):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--oaf-members", default=str(sl.DEFAULT_OAF))
-    ap.add_argument("--onca-like", default=str(sl.DEFAULT_ONCA))
+    ap.add_argument("--membership", default=sl.DEFAULT_MEMBERSHIP, choices=sl.MEMBERSHIP_VERSIONS)
     ap.add_argument("--reconciliation", default=str(sl.DEFAULT_RECON))
     ap.add_argument("--adhesome-master", default=str(sl.DEFAULT_MASTER))
     ap.add_argument("--panel-membership", default=str(sl.DEFAULT_PANEL))
@@ -211,16 +210,19 @@ def main():
     d = d.drop(columns=["hog_Taeniidae"])
 
     # ---------------- membership (INPUT tables)
-    oaf = sl.load_membership(a.oaf_members, [TAG])
-    onc = sl.load_membership(a.onca_like, [TAG])
+    oaf = sl.load_membership(a.membership, "OAF", [TAG])
+    onc = sl.load_membership(a.membership, "oncA_like", [TAG])
     d["oaf_member"] = [int((TAG, g) in oaf) for g in d.gene_id]
     d["oncA_like"] = [int((TAG, g) in onc) for g in d.gene_id]
-    fc = {**sl.membership_class(a.onca_like), **sl.membership_class(a.oaf_members)}   # OAF table wins on overlap
+    fc = sl.membership_class(a.membership)
     d["antigen_family_class"] = [fc.get((TAG, g), "") for g in d.gene_id]   # r1: OAF_member|OAF_oncA_mixed|oncA_like
     rp = Path(a.reconciliation)
     if rp.exists():
         rc = pd.read_csv(rp, sep="\t", dtype=str)
-        cm = dict(zip(rc.gene_id, rc.canonical_member.map({"True": 1, "False": 0})))
+        if "canonical_member" in rc.columns:      # round-0 layout of module 11's reconciliation table
+            cm = dict(zip(rc.gene_id, rc.canonical_member.map({"True": 1, "False": 0})))
+        else:                                      # round-1 layout: OAF unit-bearing = OAF_only + OAF_oncA_mixed
+            cm = dict(zip(rc.gene_id, rc.count_class.isin(["OAF_only", "OAF_oncA_mixed"]).astype(int)))
         d["oaf_canonical_member"] = d.gene_id.map(cm).fillna(0).astype(int)
     else:
         d["oaf_canonical_member"] = np.nan
@@ -295,7 +297,7 @@ def main():
     run = dict(script="workflow/09_orthology/20_gene_annotation_table.py", output=str(Path(a.out).name),
                n_genes=len(d), versions=sl.tool_versions(),
                adhesome_source=src, panel_membership_present=panel is not None,
-               inputs=sl.membership_inputs_record(oaf_members=a.oaf_members, onca_like=a.onca_like,
+               inputs=sl.membership_inputs_record(membership=a.membership,
                                                   reconciliation=a.reconciliation,
                                                   adhesome_master=a.adhesome_master,
                                                   panel_membership=a.panel_membership,

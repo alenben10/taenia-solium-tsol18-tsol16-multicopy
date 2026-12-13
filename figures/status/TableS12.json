@@ -1,0 +1,43 @@
+{
+ "product_id": "TableS12",
+ "kind": "table",
+ "status": "PENDING",
+ "reasons": [
+  "key_numbers_r2_loci: results/loci_next/r2_key_numbers.tsv.lock exists: the producer is still writing"
+ ],
+ "inputs": [
+  {
+   "name": "key_numbers_r2_loci",
+   "path": "results/loci_next/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "604dda169261026876db182259c718f8c636dca3d530569b259bde224af559fa",
+   "mtime": "2026-12-13T11:19:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/04_loci_next/key_numbers.py"
+  },
+  {
+   "name": "key_numbers_r2_loci",
+   "path": "results/loci_next/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "604dda169261026876db182259c718f8c636dca3d530569b259bde224af559fa",
+   "mtime": "2026-12-13T11:19:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/04_loci_next/key_numbers.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_genome_search.py",
+ "time": "2026-12-13T11:20:13-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "",
+ "outputs": [],
+ "pending_input": "key_numbers_r2_loci",
+ "superseded": []
+}

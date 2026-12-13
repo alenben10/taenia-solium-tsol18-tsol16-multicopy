@@ -1,0 +1,118 @@
+{
+ "figure_id": "FigS905",
+ "script": "workflow/18_figures/tests/demo_misc.py",
+ "script_sha256": "4bc53989bc7e26283740ba2304cde7caaa5e68bc4559fcc63d4b837d6c0be30a",
+ "width_mm": 170.0,
+ "height_mm": 85.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "demo (module gallery; budget recorded, not enforced)",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": null,
+  "words": 37,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "Gene sets of 15 species",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "RNA-seq of four stages",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "Genomic libraries of three genotypes",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "Rule-based family assignment",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Stage expression",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Depth relative to single-copy depth",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "Found only in taeniid gene sets",
+    "words": 6,
+    "kind": "head"
+   },
+   {
+    "text": "Transcribed in eggs",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "4\u20135 complete units per haploid genome",
+    "words": 5,
+    "kind": "head"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text 'Found only in taeniid\\ngene sets'",
+   "message": "a bold head names the object; it never states a result (6 words)"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 15.0,
+   "source": "synthetic: number of gene sets in the design sketch"
+  },
+  {
+   "value": 4.0,
+   "source": "synthetic: lower end of the unit range in the design sketch"
+  },
+  {
+   "value": 5.0,
+   "source": "synthetic: upper end of the unit range in the design sketch"
+  }
+ ],
+ "inputs": [],
+ "files": {
+  "data": "FigS905_data.tsv",
+  "pdf": "FigS905.pdf",
+  "svg": "FigS905.svg",
+  "png": "FigS905.png",
+  "tif": "FigS905.tif"
+ },
+ "data_sha256": "7c9b6ede1906a00a38448a71d8454dd03aad4fabd416c80292d8d48ac52ade2e",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS905.grey.png",
+  "protan": "previews/FigS905.protan.png",
+  "deutan": "previews/FigS905.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

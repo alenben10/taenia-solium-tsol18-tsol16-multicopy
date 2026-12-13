@@ -427,8 +427,8 @@ def focal_summary(focal, gene_unit, Ui, R, factors):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--oaf-members", default=str(sl.DEFAULT_OAF))
-    ap.add_argument("--onca-like", default=str(sl.DEFAULT_ONCA))
+    ap.add_argument("--membership", default=sl.DEFAULT_MEMBERSHIP, choices=sl.MEMBERSHIP_VERSIONS,
+                    help="family membership version (frozen loader; round0 = named baseline)")
     ap.add_argument("--panel-membership", default=str(sl.DEFAULT_PANEL))
     ap.add_argument("--rebuild-links", action="store_true", help="re-read the DIAMOND files (heavy step)")
     ap.add_argument("--links-only", action="store_true", help="only build the cached DIAMOND link table")
@@ -469,8 +469,8 @@ def main():
     ctx["robust"] = dict(zip(go.gene_id, go.phyletic_class_robust))
     ex = pd.read_csv(sl.RES / "expansions.tsv", sep="\t", dtype=str, keep_default_na=False)
     ctx["verdict"] = {h: v for h, v in zip(ex.HOG, ex.artefact_verdict) if v}
-    ctx["oaf"] = sl.load_membership(a.oaf_members)
-    ctx["onc"] = sl.load_membership(a.onca_like)
+    ctx["oaf"] = sl.load_membership(a.membership, "OAF")
+    ctx["onc"] = sl.load_membership(a.membership, "oncA_like")
     panel = sl.load_panel(a.panel_membership)
     pg = defaultdict(set)
     if panel is not None:
@@ -646,7 +646,7 @@ def main():
                classes=CLASSES, filters=FILTERS, n_links=int(len(links)),
                n_units={k: int(v) for k, v in U.level.value_counts().items()},
                versions=sl.tool_versions(),
-               inputs=sl.membership_inputs_record(oaf_members=a.oaf_members, onca_like=a.onca_like,
+               inputs=sl.membership_inputs_record(membership=a.membership,
                                                   panel_membership=a.panel_membership,
                                                   te_pfam_accessions=sl.TE_TABLE, links_cache=LINKS,
                                                   annotation=sl.RES / "tsol_gene_annotation_genomewide.tsv",

@@ -1,0 +1,220 @@
+panel	feature	column	order	node_ids	n_tips	type	genera	has_tsol	antigens	antigen_units	stem_depth_subs_per_site	median_tip_depth_subs_per_site	composition_class	min_sh	min_ufb	runs_recovered	n_runs	runs_meeting_threshold	label	criterion_min_sh	criterion_min_ufb	length_subs_per_site	n_root_children	n_stable_maximal	n_single_units	n_tips_total	n_stable_splits
+A	stable bipartition (collapsed)	1.0	1.0	S105	2.0	18K type	Taenia	False	TPO18		2.9595	2.9643	within_Taenia_ge2_species	90.6	100.0												
+A	single unit outside every stable bipartition	1.0	2.0	Tsol__tsol_wbps_L050_22-118	1.0	18K type	Taenia	True	TSOL18		2.7287	2.7287															
+A	single unit outside every stable bipartition	1.0	3.0	PUB_To18_O01361	1.0	18K type	Taenia	False	To18		2.899	2.899															
+A	single unit outside every stable bipartition	1.0	4.0	PUB_TSA-18_O76992	1.0	18K type	Taenia	False	TSA-18		2.9844	2.9844															
+A	single unit outside every stable bipartition	1.0	5.0	Tasi__TASs00375g10205_23-119	1.0	18K type	Taenia	False			2.9741	2.9741															
+A	stable bipartition (collapsed)	1.0	6.0	S017	7.0	16K type	Taenia	True	TSOL16A;TSOL16B;To16		2.3503	2.4566	within_Taenia_ge2_species	99.7	99.0												
+A	stable bipartition (collapsed)	1.0	7.0	S001	35.0	45W type	Taenia	True	TSA-9;TSO45-4 product;TSOL45-1A;To45W	d2	2.1202	2.7492	within_Taenia_ge2_species	98.0	99.0												
+A	stable bipartition (collapsed)	1.0	8.0	S010	11.0	45W type	Taenia	False	TSA-9;To45W	d1	2.602	2.9156	within_Taenia_ge2_species	95.4	98.0												
+A	stable bipartition (collapsed)	1.0	9.0	S075	3.0	45W type	Taenia	False			2.5585	2.5896	within_Taenia_ge2_species	96.0	95.0												
+A	stable bipartition (collapsed)	1.0	10.0	S126	2.0	45W type	Taenia	False			2.8684	3.0149	within_Taenia_ge2_species	95.1	100.0												
+A	stable bipartition (collapsed)	1.0	11.0	S131	2.0	45W type	Taenia	False			2.9488	2.9537	within_Taenia_ge2_species	99.5	100.0												
+A	single unit outside every stable bipartition	1.0	12.0	Tsol__tsol_wbps_L011_27-122	1.0	45W type	Taenia	True	TSO45-4 product	d1	2.47	2.47															
+A	single unit outside every stable bipartition	1.0	13.0	Tsol__tsol_wbps_L119_27-123	1.0	45W type	Taenia	True	TSOL45-1A	d1	2.7467	2.7467															
+A	single unit outside every stable bipartition	1.0	14.0	Tsol__tsol_wbps_L014_3-99	1.0	45W type	Taenia	True			2.5031	2.5031															
+A	single unit outside every stable bipartition	1.0	15.0	Tmul__Tm1G000155_28-124	1.0	45W type	Taenia	False			2.5684	2.5684															
+A	single unit outside every stable bipartition	1.0	16.0	Tsol__tsol_mex_L056_27-123	1.0	45W type	Taenia	True			2.7544	2.7544															
+A	single unit outside every stable bipartition	1.0	17.0	Tasi__TASs00245g09413_28-126	1.0	45W type	Taenia	False			2.8399	2.8399															
+A	single unit outside every stable bipartition	1.0	18.0	Tsag__TSAs00073g07697_27-123	1.0	45W type	Taenia	False			2.9374	2.9374															
+A	single unit outside every stable bipartition	1.0	19.0	Tsag__TSAs00073g07691_26-126	1.0	45W type	Taenia	False			2.9627	2.9627															
+A	stable bipartition (collapsed)	1.0	20.0	S037	5.0	Tso31 type	Taenia	True	Tso31a	d1	2.1774	2.2875	within_Taenia_ge2_species	99.9	100.0												
+A	stable bipartition (collapsed)	1.0	21.0	S049	4.0	Tso31 type	Taenia	True	Tso31a	d2	2.4504	2.5963	within_Taenia_ge2_species	100.0	100.0												
+A	single unit outside every stable bipartition	1.0	22.0	Tmul__Tm1G000158_19-113	1.0	Tso31 type	Taenia	False			2.0729	2.0729															
+A	single unit outside every stable bipartition	1.0	23.0	PUB_EG95_Q24797	1.0	EG95 type	Echinococcus	False	EG95		1.789	1.789															
+A	single unit outside every stable bipartition	1.0	24.0	PUB_EM95_Q8MLX6	1.0	EG95 type	Echinococcus	False	EM95		1.9063	1.9063															
+A	single unit outside every stable bipartition	1.0	25.0	Egra__EG95_5_28-124	1.0	EG95 type	Echinococcus	False			1.9645	1.9645															
+A	single unit outside every stable bipartition	1.0	26.0	Emul__EmuJ_000328500_28-124	1.0	EG95 type	Echinococcus	False			1.9795	1.9795															
+A	single unit outside every stable bipartition	1.0	27.0	Emul__EmuJ_000368610_23-119	1.0	EG95 type	Echinococcus	False			1.9804	1.9804															
+A	stable bipartition (collapsed)	1.0	28.0	S096	2.0	oncB type	Hydatigera	False	oncB		2.0762	2.1339	species_specific	96.2	100.0												
+A	stable bipartition (collapsed)	1.0	29.0	S004	26.0	OAF, unnamed	Echinococcus;Hydatigera;Taenia	True			1.6879	2.3102	Taenia+Echinococcus+Hydatigera	99.5	99.0												
+A	stable bipartition (collapsed)	1.0	30.0	S005	21.0	OAF, unnamed	Echinococcus;Hydatigera;Taenia	True			1.3976	2.1533	Taenia+Echinococcus+Hydatigera	97.4	96.0												
+A	stable bipartition (collapsed)	1.0	31.0	S014	9.0	OAF, unnamed	Hydatigera;Taenia	True			1.6542	2.2482	Taenia+Hydatigera	95.9	99.0												
+A	stable bipartition (collapsed)	1.0	32.0	S028	5.0	OAF, unnamed	Hydatigera;Taenia	True			1.3711	1.8381	Taenia+Hydatigera	98.6	100.0												
+A	stable bipartition (collapsed)	1.0	33.0	S029	5.0	OAF, unnamed	Hydatigera;Taenia	True			2.1123	2.3535	Taenia+Hydatigera	98.1	100.0												
+A	stable bipartition (collapsed)	1.0	34.0	S003	32.0	OAF, unnamed	Taenia	True			2.0852	2.9208	within_Taenia_ge2_species	95.5	99.0												
+A	stable bipartition (collapsed)	1.0	35.0	S007	17.0	OAF, unnamed	Taenia	True			1.8031	2.2002	within_Taenia_ge2_species	99.6	100.0												
+A	stable bipartition (collapsed)	1.0	36.0	S008	14.0	OAF, unnamed	Taenia	True			1.56	2.3568	within_Taenia_ge2_species	95.4	98.0												
+A	stable bipartition (collapsed)	1.0	37.0	S009	12.0	OAF, unnamed	Taenia	True			1.6912	1.8653	within_Taenia_ge2_species	97.1	98.0												
+A	stable bipartition (collapsed)	1.0	38.0	S015	8.0	OAF, unnamed	Taenia	True			2.2616	2.666	within_Taenia_ge2_species	89.6	95.0												
+A	stable bipartition (collapsed)	1.0	39.0	S016	8.0	OAF, unnamed	Taenia	True			1.7252	2.0735	within_Taenia_ge2_species	87.9	97.0												
+A	stable bipartition (collapsed)	2.0	1.0	S021	6.0	OAF, unnamed	Taenia	True			2.4989	2.8347	within_Taenia_ge2_species	100.0	100.0												
+A	stable bipartition (collapsed)	2.0	2.0	S022	6.0	OAF, unnamed	Taenia	False			2.5049	2.5803	within_Taenia_ge2_species	99.7	100.0												
+A	stable bipartition (collapsed)	2.0	3.0	S023	6.0	OAF, unnamed	Taenia	True			1.891	2.0191	within_Taenia_ge2_species	97.0	100.0												
+A	stable bipartition (collapsed)	2.0	4.0	S025	6.0	OAF, unnamed	Taenia	True			2.8002	2.957	within_Taenia_ge2_species	99.2	99.0												
+A	stable bipartition (collapsed)	2.0	5.0	S031	5.0	OAF, unnamed	Taenia	True			1.6855	1.9414	within_Taenia_ge2_species	97.9	99.0												
+A	stable bipartition (collapsed)	2.0	6.0	S032	5.0	OAF, unnamed	Taenia	True			1.6444	1.7117	within_Taenia_ge2_species	99.9	100.0												
+A	stable bipartition (collapsed)	2.0	7.0	S036	5.0	OAF, unnamed	Taenia	True			2.2642	2.3687	within_Taenia_ge2_species	99.6	100.0												
+A	stable bipartition (collapsed)	2.0	8.0	S040	5.0	OAF, unnamed	Taenia	True			2.5189	2.6651	within_Taenia_ge2_species	100.0	100.0												
+A	stable bipartition (collapsed)	2.0	9.0	S042	4.0	OAF, unnamed	Taenia	True			1.3983	1.5695	within_Taenia_ge2_species	99.4	99.0												
+A	stable bipartition (collapsed)	2.0	10.0	S052	4.0	OAF, unnamed	Taenia	True			1.3295	1.4945	within_Taenia_ge2_species	93.4	99.0												
+A	stable bipartition (collapsed)	2.0	11.0	S065	3.0	OAF, unnamed	Taenia	False			2.42	2.5611	within_Taenia_ge2_species	99.6	100.0												
+A	stable bipartition (collapsed)	2.0	12.0	S068	3.0	OAF, unnamed	Taenia	True			2.0204	2.1009	within_Taenia_ge2_species	93.5	99.0												
+A	stable bipartition (collapsed)	2.0	13.0	S076	3.0	OAF, unnamed	Taenia	True			2.5264	2.6328	within_Taenia_ge2_species	99.9	100.0												
+A	stable bipartition (collapsed)	2.0	14.0	S085	3.0	OAF, unnamed	Taenia	True			1.4665	1.6916	within_Taenia_ge2_species	98.4	98.0												
+A	stable bipartition (collapsed)	2.0	15.0	S114	2.0	OAF, unnamed	Taenia	True			2.3076	2.3909	within_Taenia_ge2_species	99.6	100.0												
+A	stable bipartition (collapsed)	2.0	16.0	S135	2.0	OAF, unnamed	Taenia	True			2.0917	2.2019	within_Taenia_ge2_species	100.0	100.0												
+A	stable bipartition (collapsed)	2.0	17.0	S136	2.0	OAF, unnamed	Taenia	True			2.1916	2.301	within_Taenia_ge2_species	99.4	100.0												
+A	stable bipartition (collapsed)	2.0	18.0	S140	2.0	OAF, unnamed	Taenia	True			1.5989	1.7151	within_Taenia_ge2_species	98.9	100.0												
+A	stable bipartition (collapsed)	2.0	19.0	S141	2.0	OAF, unnamed	Taenia	True			2.0104	2.1394	within_Taenia_ge2_species	93.2	98.0												
+A	stable bipartition (collapsed)	2.0	20.0	S142	2.0	OAF, unnamed	Taenia	True			2.5486	2.5765	within_Taenia_ge2_species	99.1	100.0												
+A	stable bipartition (collapsed)	2.0	21.0	S143	2.0	OAF, unnamed	Taenia	True			2.3179	2.4618	within_Taenia_ge2_species	99.1	100.0												
+A	stable bipartition (collapsed)	2.0	22.0	S146	2.0	OAF, unnamed	Taenia	True			1.7051	1.7492	species_specific	99.9	100.0												
+A	stable bipartition (collapsed)	2.0	23.0	S148	2.0	OAF, unnamed	Taenia	True			1.5097	1.5463	species_specific	99.5	100.0												
+A	stable bipartition (collapsed)	2.0	24.0	S149	2.0	OAF, unnamed	Taenia	True			2.4485	2.5721	species_specific	99.5	100.0												
+A	stable bipartition (collapsed)	2.0	25.0	S151	2.0	OAF, unnamed	Taenia	True			2.2045	2.7103	species_specific	96.0	99.0												
+A	stable bipartition (collapsed)	2.0	26.0	S152	2.0	OAF, unnamed	Taenia	True			2.2242	2.4912	species_specific	98.4	100.0												
+A	stable bipartition (collapsed)	2.0	27.0	S020	6.0	OAF, unnamed	Hydatigera	False			2.2368	2.4425	species_specific	94.0	97.0												
+A	stable bipartition (collapsed)	2.0	28.0	S060	3.0	OAF, unnamed	Hydatigera	False			2.0988	2.174	species_specific	100.0	100.0												
+A	stable bipartition (collapsed)	2.0	29.0	S094	2.0	OAF, unnamed	Hydatigera	False			2.4842	2.5126	species_specific	99.8	100.0												
+A	stable bipartition (collapsed)	2.0	30.0	S095	2.0	OAF, unnamed	Hydatigera	False			2.4769	2.5426	species_specific	99.7	100.0												
+A	stable bipartition (collapsed)	2.0	31.0	S097	2.0	OAF, unnamed	Hydatigera	False			2.4802	3.031	species_specific	93.3	97.0												
+A	stable bipartition (collapsed)	2.0	32.0	S101	2.0	OAF, unnamed	Hydatigera	False			2.4563	2.8117	species_specific	98.1	99.0												
+A	stable bipartition (collapsed)	2.0	33.0	S102	2.0	OAF, unnamed	Hydatigera	False			2.3816	2.512	species_specific	99.8	100.0												
+A	stable bipartition (collapsed)	2.0	34.0	S104	2.0	OAF, unnamed	Hydatigera	False			2.2173	2.2444	species_specific	100.0	100.0												
+A	stable bipartition (collapsed)	3.0	1.0	S027	5.0	OAF, unnamed	Echinococcus	False			2.1466	2.805	species_specific	93.4	97.0												
+A	stable bipartition (collapsed)	3.0	2.0	S057	3.0	OAF, unnamed	Echinococcus	False			1.7082	1.8198	Echinococcus_ge2_species	99.7	100.0												
+A	stable bipartition (collapsed)	3.0	3.0	S058	3.0	OAF, unnamed	Echinococcus	False			2.0582	2.1808	species_specific	100.0	100.0												
+A	stable bipartition (collapsed)	3.0	4.0	S088	2.0	OAF, unnamed	Echinococcus	False			1.6988	1.7979	Echinococcus_ge2_species	99.9	100.0												
+A	stable bipartition (collapsed)	3.0	5.0	S092	2.0	OAF, unnamed	Echinococcus	False			2.5663	2.7228	species_specific	96.6	100.0												
+A	single unit outside every stable bipartition	3.0	6.0	Tsol__tsol_wbps_L134_1-96	1.0	OAF, unnamed	Taenia	True			1.429	1.429															
+A	single unit outside every stable bipartition	3.0	7.0	Tsol__tsol_wbps_L056_9-104	1.0	OAF, unnamed	Taenia	True			1.482	1.482															
+A	single unit outside every stable bipartition	3.0	8.0	Tsol__tsol_wbps_O163_20-116	1.0	OAF, unnamed	Taenia	True			2.1944	2.1944															
+A	single unit outside every stable bipartition	3.0	9.0	Tsol__tsol_wbps_L105_1-94	1.0	OAF, unnamed	Taenia	True			2.2339	2.2339															
+A	single unit outside every stable bipartition	3.0	10.0	Tsag__TSAs00030g04716_55-150	1.0	OAF, unnamed	Taenia	False			2.3562	2.3562															
+A	single unit outside every stable bipartition	3.0	11.0	Tasi__TASs00095g07265_55-150	1.0	OAF, unnamed	Taenia	False			2.3562	2.3562															
+A	single unit outside every stable bipartition	3.0	12.0	Tsol__tsol_wbps_O178_1-85	1.0	OAF, unnamed	Taenia	True			2.3623	2.3623															
+A	single unit outside every stable bipartition	3.0	13.0	Tmul__Tm5G011857_55-150	1.0	OAF, unnamed	Taenia	False			2.3659	2.3659															
+A	single unit outside every stable bipartition	3.0	14.0	Tsag__TSAs00073g07692_29-125	1.0	OAF, unnamed	Taenia	False			2.3839	2.3839															
+A	single unit outside every stable bipartition	3.0	15.0	Tsol__tsol_wbps_O175_11-108	1.0	OAF, unnamed	Taenia	True			2.4642	2.4642															
+A	single unit outside every stable bipartition	3.0	16.0	Tsol__tsol_wbps_O162_41-137	1.0	OAF, unnamed	Taenia	True			2.5955	2.5955															
+A	single unit outside every stable bipartition	3.0	17.0	Tasi__TASs00161g08623_31-119	1.0	OAF, unnamed	Taenia	False			2.6369	2.6369															
+A	single unit outside every stable bipartition	3.0	18.0	Tmul__Tm5G011448_36-126	1.0	OAF, unnamed	Taenia	False			2.6379	2.6379															
+A	single unit outside every stable bipartition	3.0	19.0	Htae__TTAC_0000846701_25-119	1.0	OAF, unnamed	Hydatigera	False			1.9785	1.9785															
+A	single unit outside every stable bipartition	3.0	20.0	Htae__TTAC_0000973601_16-109	1.0	OAF, unnamed	Hydatigera	False			2.1861	2.1861															
+A	single unit outside every stable bipartition	3.0	21.0	Htae__TTAC_0000972401_1-91	1.0	OAF, unnamed	Hydatigera	False			2.2923	2.2923															
+A	single unit outside every stable bipartition	3.0	22.0	Htae__TTAC_0000972401_210-305	1.0	OAF, unnamed	Hydatigera	False			2.3306	2.3306															
+A	single unit outside every stable bipartition	3.0	23.0	Htae__TTAC_0000196601_125-207	1.0	OAF, unnamed	Hydatigera	False			2.3359	2.3359															
+A	single unit outside every stable bipartition	3.0	24.0	Htae__TTAC_0000962501_124-220	1.0	OAF, unnamed	Hydatigera	False			2.4166	2.4166															
+A	single unit outside every stable bipartition	3.0	25.0	Htae__TTAC_0001053901_86-182	1.0	OAF, unnamed	Hydatigera	False			2.4267	2.4267															
+A	single unit outside every stable bipartition	3.0	26.0	Htae__TTAC_0000972401_103-198	1.0	OAF, unnamed	Hydatigera	False			2.4832	2.4832															
+A	single unit outside every stable bipartition	3.0	27.0	Htae__TTAC_0001102501_27-123	1.0	OAF, unnamed	Hydatigera	False			2.5917	2.5917															
+A	single unit outside every stable bipartition	3.0	28.0	Htae__TTAC_0001062501_145-231	1.0	OAF, unnamed	Hydatigera	False			2.6492	2.6492															
+A	single unit outside every stable bipartition	3.0	29.0	Htae__TTAC_0000565701_47-139	1.0	OAF, unnamed	Hydatigera	False			3.0588	3.0588															
+A	single unit outside every stable bipartition	3.0	30.0	Htae__TTAC_0000299401_43-136	1.0	OAF, unnamed	Hydatigera	False			3.1916	3.1916															
+A	single unit outside every stable bipartition	3.0	31.0	Htae__TTAC_0000226801_34-125	1.0	OAF, unnamed	Hydatigera	False			3.2387	3.2387															
+A	single unit outside every stable bipartition	3.0	32.0	Htae__TTAC_0000465101_48-132	1.0	OAF, unnamed	Hydatigera	False			3.251	3.251															
+A	single unit outside every stable bipartition	3.0	33.0	Htae__TTAC_0001119601_2-98	1.0	OAF, unnamed	Hydatigera	False			3.5661	3.5661															
+A	single unit outside every stable bipartition	3.0	34.0	Emul__EmuJ_000940200_29-125	1.0	OAF, unnamed	Echinococcus	False			1.9451	1.9451															
+A	single unit outside every stable bipartition	3.0	35.0	Emul__EmuJ_000375200_30-126	1.0	OAF, unnamed	Echinococcus	False			2.3224	2.3224															
+A	single unit outside every stable bipartition	3.0	36.0	Egra__ECG_09681_36-131	1.0	OAF, unnamed	Echinococcus	False			2.5797	2.5797															
+A	single unit outside every stable bipartition	3.0	37.0	Egra__ECG_09674_20-115	1.0	OAF, unnamed	Echinococcus	False			2.9483	2.9483															
+A	single unit outside every stable bipartition	3.0	38.0	Egra__ECG_09675_20-113	1.0	OAF, unnamed	Echinococcus	False			3.1626	3.1626															
+A	stable bipartition (collapsed)	3.0	39.0	S030	5.0	oncA-like	Taenia	True			2.081	2.6911	within_Taenia_ge2_species	94.2	96.0												
+A	stable bipartition (collapsed)	3.0	40.0	S054	4.0	oncA-like	Taenia	False			2.9008	3.4058	within_Taenia_ge2_species	93.2	99.0												
+A	stable bipartition (collapsed)	3.0	41.0	S062	3.0	oncA-like	Taenia	True			2.1219	2.6075	within_Taenia_ge2_species	97.2	99.0												
+A	stable bipartition (collapsed)	3.0	42.0	S066	3.0	oncA-like	Taenia	False			1.8755	2.5076	within_Taenia_ge2_species	99.5	100.0												
+A	stable bipartition (collapsed)	3.0	43.0	S109	2.0	oncA-like	Taenia	False			2.428	2.6887	within_Taenia_ge2_species	93.0	95.0												
+A	stable bipartition (collapsed)	3.0	44.0	S111	2.0	oncA-like	Taenia	False			2.3565	2.773	within_Taenia_ge2_species	96.6	100.0												
+A	stable bipartition (collapsed)	3.0	45.0	S120	2.0	oncA-like	Taenia	True			2.2284	2.5426	within_Taenia_ge2_species	94.5	96.0												
+A	stable bipartition (collapsed)	3.0	46.0	S122	2.0	oncA-like	Taenia	False			2.0681	2.4036	within_Taenia_ge2_species	90.9	96.0												
+A	stable bipartition (collapsed)	3.0	47.0	S134	2.0	oncA-like	Taenia	True			2.5413	2.586	within_Taenia_ge2_species	99.9	100.0												
+A	stable bipartition (collapsed)	3.0	48.0	S099	2.0	oncA-like	Hydatigera	False			2.5808	2.9732	species_specific	96.0	100.0												
+A	single unit outside every stable bipartition	3.0	49.0	Egra__ECG_08382_109-201	1.0	oncA-like	Echinococcus;Taenia	True			2.1871	2.1871															
+A	single unit outside every stable bipartition	3.0	50.0	Htae__TTAC_0000573301_139-231	1.0	oncA-like	Hydatigera;Taenia	True			2.2802	2.2802															
+A	single unit outside every stable bipartition	3.0	51.0	Tasi__TASs00073g06523_30-120	1.0	oncA-like	Taenia	True			1.6524	1.6524															
+A	single unit outside every stable bipartition	3.0	52.0	Tsol__tsol_wbps_O182_5-97	1.0	oncA-like	Taenia	True			1.7627	1.7627															
+A	single unit outside every stable bipartition	3.0	53.0	Tmul__Tm5G010950_230-321	1.0	oncA-like	Taenia	False			1.8945	1.8945															
+A	single unit outside every stable bipartition	3.0	54.0	Tmul__Tm3G007930_30-121	1.0	oncA-like	Taenia	True			1.9287	1.9287															
+A	single unit outside every stable bipartition	3.0	55.0	Tasi__TASs00209g09138_237-324	1.0	oncA-like	Taenia	True			2.0127	2.0127															
+A	single unit outside every stable bipartition	3.0	56.0	Tasi__TASs00032g04369_8-99	1.0	oncA-like	Taenia	True			2.0399	2.0399															
+A	single unit outside every stable bipartition	3.0	57.0	Tmul__Tm5G010826_569-649	1.0	oncA-like	Taenia	False			2.0581	2.0581															
+A	single unit outside every stable bipartition	3.0	58.0	Tsol__tsol_wbps_L015_100-192	1.0	oncA-like	Taenia	True			2.0855	2.0855															
+A	single unit outside every stable bipartition	3.0	59.0	Tasi__TASs00170g08753_22-110	1.0	oncA-like	Taenia	False			2.0876	2.0876															
+A	single unit outside every stable bipartition	3.0	60.0	Tasi__TASs00584g10925_330-422	1.0	oncA-like	Taenia	True			2.1102	2.1102															
+A	single unit outside every stable bipartition	3.0	61.0	Tasi__TASs00445g10510_264-353	1.0	oncA-like	Taenia	True			2.1547	2.1547															
+A	single unit outside every stable bipartition	3.0	62.0	Tasi__TASs00584g10924_522-614	1.0	oncA-like	Taenia	False			2.1609	2.1609															
+A	single unit outside every stable bipartition	3.0	63.0	Tmul__Tm3G008444_26-143	1.0	oncA-like	Taenia	True			2.1613	2.1613															
+A	single unit outside every stable bipartition	3.0	64.0	Tsag__TSAs00068g07500_4-94	1.0	oncA-like	Taenia	True			2.169	2.169															
+A	single unit outside every stable bipartition	3.0	65.0	Tasi__TASs00209g09139_158-224	1.0	oncA-like	Taenia	False			2.2032	2.2032															
+A	single unit outside every stable bipartition	3.0	66.0	Tsol__tsol_wbps_L073_44-97	1.0	oncA-like	Taenia	True			2.2134	2.2134															
+A	single unit outside every stable bipartition	3.0	67.0	Tasi__TASs00226g09271_85-175	1.0	oncA-like	Taenia	False			2.2205	2.2205															
+A	single unit outside every stable bipartition	3.0	68.0	Tmul__Tm3G007931_54-146	1.0	oncA-like	Taenia	True			2.2364	2.2364															
+A	single unit outside every stable bipartition	3.0	69.0	Tasi__TASs00445g10510_359-451	1.0	oncA-like	Taenia	False			2.2555	2.2555															
+A	single unit outside every stable bipartition	3.0	70.0	Tasi__TASs00209g09140_125-216	1.0	oncA-like	Taenia	True			2.2678	2.2678															
+A	single unit outside every stable bipartition	3.0	71.0	Tmul__Tm7G012508_53-145	1.0	oncA-like	Taenia	True			2.2902	2.2902															
+A	single unit outside every stable bipartition	3.0	72.0	Tasi__TASs02846g12955_304-396	1.0	oncA-like	Taenia	True			2.3032	2.3032															
+A	single unit outside every stable bipartition	3.0	73.0	Tmul__Tm3G009284_78-165	1.0	oncA-like	Taenia	False			2.3437	2.3437															
+A	single unit outside every stable bipartition	3.0	74.0	Tasi__TASs00445g10510_155-247	1.0	oncA-like	Taenia	False			2.3446	2.3446															
+A	single unit outside every stable bipartition	3.0	75.0	Tmul__Tm4G010476_335-397	1.0	oncA-like	Taenia	False			2.345	2.345															
+A	single unit outside every stable bipartition	3.0	76.0	Tmul__Tm7G012512_22-115	1.0	oncA-like	Taenia	True			2.346	2.346															
+A	single unit outside every stable bipartition	3.0	77.0	Tmul__Tm7G012548_26-113	1.0	oncA-like	Taenia	True			2.3641	2.3641															
+A	single unit outside every stable bipartition	3.0	78.0	Tsol__tsol_wbps_L009_2-93	1.0	oncA-like	Taenia	True			2.367	2.367															
+A	single unit outside every stable bipartition	3.0	79.0	Tmul__Tm2G007515_30-123	1.0	oncA-like	Taenia	True			2.3714	2.3714															
+A	single unit outside every stable bipartition	3.0	80.0	Tasi__TASs00073g06523_126-217	1.0	oncA-like	Taenia	True			2.3758	2.3758															
+A	single unit outside every stable bipartition	3.0	81.0	Tasi__TASs00209g09140_22-114	1.0	oncA-like	Taenia	True			2.3974	2.3974															
+A	single unit outside every stable bipartition	3.0	82.0	Tmul__Tm4G010482_96-188	1.0	oncA-like	Taenia	True			2.437	2.437															
+A	single unit outside every stable bipartition	3.0	83.0	Tasi__TASs00209g09138_535-627	1.0	oncA-like	Taenia	True			2.4624	2.4624															
+A	single unit outside every stable bipartition	3.0	84.0	Tasi__TASs00300g09772_40-123	1.0	oncA-like	Taenia	False			2.5229	2.5229															
+A	single unit outside every stable bipartition	3.0	85.0	Tasi__TASs00030g04211_215-306	1.0	oncA-like	Taenia	True			2.5716	2.5716															
+A	single unit outside every stable bipartition	3.0	86.0	Tasi__TASs00127g08047_103-194	1.0	oncA-like	Taenia	True			2.7336	2.7336															
+A	single unit outside every stable bipartition	3.0	87.0	Tasi__TASs00209g09139_429-520	1.0	oncA-like	Taenia	False			2.7944	2.7944															
+A	single unit outside every stable bipartition	3.0	88.0	Tmul__Tm7G012551_26-115	1.0	oncA-like	Taenia	False			2.8153	2.8153															
+A	single unit outside every stable bipartition	3.0	89.0	Tasi__TASs00056g05809_601-687	1.0	oncA-like	Taenia	True			2.8888	2.8888															
+A	single unit outside every stable bipartition	3.0	90.0	Htae__TTAC_0001137801_4-95	1.0	oncA-like	Hydatigera	False			1.6473	1.6473															
+A	single unit outside every stable bipartition	3.0	91.0	Htae__TTAC_0000597101_4-94	1.0	oncA-like	Hydatigera	False			1.6583	1.6583															
+A	single unit outside every stable bipartition	3.0	92.0	Htae__TTAC_0000096401_22-114	1.0	oncA-like	Hydatigera	False			1.9894	1.9894															
+A	single unit outside every stable bipartition	3.0	93.0	Htae__TTAC_0001153401_22-114	1.0	oncA-like	Hydatigera	False			2.0097	2.0097															
+A	single unit outside every stable bipartition	3.0	94.0	Htae__TTAC_0000282701_4-94	1.0	oncA-like	Hydatigera	False			2.0261	2.0261															
+A	single unit outside every stable bipartition	3.0	95.0	Htae__TTAC_0000384101_22-110	1.0	oncA-like	Hydatigera	False			2.0783	2.0783															
+A	single unit outside every stable bipartition	3.0	96.0	Htae__TTAC_0001152501_160-251	1.0	oncA-like	Hydatigera	False			2.0934	2.0934															
+A	single unit outside every stable bipartition	3.0	97.0	Htae__TTAC_0000556401_99-191	1.0	oncA-like	Hydatigera	False			2.1282	2.1282															
+A	single unit outside every stable bipartition	3.0	98.0	Htae__TTAC_0000556401_4-93	1.0	oncA-like	Hydatigera	False			2.1559	2.1559															
+A	single unit outside every stable bipartition	3.0	99.0	Htae__TTAC_0000330101_326-417	1.0	oncA-like	Hydatigera	False			2.2681	2.2681															
+A	single unit outside every stable bipartition	3.0	100.0	Htae__TTAC_0000481301_6-98	1.0	oncA-like	Hydatigera	False			2.2788	2.2788															
+A	single unit outside every stable bipartition	3.0	101.0	Htae__TTAC_0000533401_25-116	1.0	oncA-like	Hydatigera	False			2.3393	2.3393															
+A	single unit outside every stable bipartition	3.0	102.0	Htae__TTAC_0000330101_123-215	1.0	oncA-like	Hydatigera	False			2.495	2.495															
+A	single unit outside every stable bipartition	3.0	103.0	Htae__TTAC_0000282701_99-191	1.0	oncA-like	Hydatigera	False			2.512	2.512															
+A	single unit outside every stable bipartition	3.0	104.0	Htae__TTAC_0001036501_304-393	1.0	oncA-like	Hydatigera	False			2.6345	2.6345															
+A	single unit outside every stable bipartition	3.0	105.0	Htae__TTAC_0000578401_123-235	1.0	oncA-like	Hydatigera	False			2.6542	2.6542															
+A	single unit outside every stable bipartition	3.0	106.0	Htae__TTAC_0000221601_85-174	1.0	oncA-like	Hydatigera	False			2.7782	2.7782															
+A	single unit outside every stable bipartition	3.0	107.0	Egra__ECG_09531_68-130	1.0	oncA-like	Echinococcus	False			1.9002	1.9002															
+A	single unit outside every stable bipartition	3.0	108.0	Emul__EmuJ_000411000_231-320	1.0	oncA-like	Echinococcus	False			1.9751	1.9751															
+A	single unit outside every stable bipartition	3.0	109.0	Egra__ECG_09395_6-96	1.0	oncA-like	Echinococcus	False			2.0243	2.0243															
+A	single unit outside every stable bipartition	3.0	110.0	Egra__ECG_08135_127-219	1.0	oncA-like	Echinococcus	False			2.2418	2.2418															
+A	single unit outside every stable bipartition	3.0	111.0	Egra__ECG_08131_89-178	1.0	oncA-like	Echinococcus	False			2.247	2.247															
+A	single unit outside every stable bipartition	3.0	112.0	Egra__ECG_08140_180-272	1.0	oncA-like	Echinococcus	False			2.2675	2.2675															
+A	single unit outside every stable bipartition	3.0	113.0	Egra__ECG_09395_101-193	1.0	oncA-like	Echinococcus	False			2.3114	2.3114															
+A	single unit outside every stable bipartition	3.0	114.0	Egra__ECG_08131_184-276	1.0	oncA-like	Echinococcus	False			2.3265	2.3265															
+A	single unit outside every stable bipartition	3.0	115.0	Egra__ECG_09531_137-228	1.0	oncA-like	Echinococcus	False			2.5247	2.5247															
+A	stable bipartition (collapsed)	3.0	116.0	S059	3.0	generic FnIII	Homo	False			2.5515	3.1123	other_with_non_taeniid	96.8	100.0												
+A	stable bipartition (collapsed)	3.0	117.0	S093	2.0	generic FnIII	Homo	False			1.8827	2.0882	other_with_non_taeniid	88.8	96.0												
+A	single unit outside every stable bipartition	3.0	118.0	GEN_hsap_HGNC9670_917-1006	1.0	generic FnIII	Homo	False			0.8471	0.8471															
+A	single unit outside every stable bipartition	3.0	119.0	GEN_hsap_HGNC2191_536-621	1.0	generic FnIII	Homo	False			1.8036	1.8036															
+A	single unit outside every stable bipartition	3.0	120.0	GEN_hsap_HGNC13770_849-938	1.0	generic FnIII	Homo	False			1.8157	1.8157															
+A	single unit outside every stable bipartition	3.0	121.0	GEN_hsap_HGNC3778_1995-2079	1.0	generic FnIII	Homo	False			1.8176	1.8176															
+A	single unit outside every stable bipartition	3.0	122.0	GEN_hsap_HGNC12403_14018-14106	1.0	generic FnIII	Homo	False			1.9056	1.9056															
+A	single unit outside every stable bipartition	3.0	123.0	GEN_hsap_HGNC26373_420-511	1.0	generic FnIII	Homo	False			2.0292	2.0292															
+A	single unit outside every stable bipartition	3.0	124.0	GEN_hsap_HGNC19308_896-986	1.0	generic FnIII	Homo	False			2.0668	2.0668															
+A	single unit outside every stable bipartition	3.0	125.0	GEN_hsap_HGNC12403_20118-20211	1.0	generic FnIII	Homo	False			2.1205	2.1205															
+A	single unit outside every stable bipartition	3.0	126.0	GEN_hsap_HGNC9672_120-207	1.0	generic FnIII	Homo	False			2.1553	2.1553															
+A	single unit outside every stable bipartition	3.0	127.0	GEN_hsap_HGNC2701_624-714	1.0	generic FnIII	Homo	False			2.1605	2.1605															
+A	single unit outside every stable bipartition	3.0	128.0	GEN_hsap_HGNC5318_624-709	1.0	generic FnIII	Homo	False			2.1724	2.1724															
+A	single unit outside every stable bipartition	3.0	129.0	GEN_hsap_HGNC19307_972-1064	1.0	generic FnIII	Homo	False			2.3531	2.3531															
+A	single unit outside every stable bipartition	3.0	130.0	GEN_hsap_HGNC1939_917-1011	1.0	generic FnIII	Homo	False			2.4036	2.4036															
+A	single unit outside every stable bipartition	3.0	131.0	GEN_hsap_HGNC3778_1450-1534	1.0	generic FnIII	Homo	False			2.4456	2.4456															
+A	18K group (bracket; not a stable bipartition)			S105;Tsol__tsol_wbps_L050_22-118;PUB_To18_O01361;PUB_TSA-18_O76992;Tasi__TASs00375g10205_23-119					TSOL18, TPO18, TSA-18, To18					93.8	92.0	7.0	7.0	6.0									
+A	type and named antigens at a stable bipartition			S017															16K type: TSOL16A, TSOL16B, To16								
+A	type and named antigens at a stable bipartition			S001															45W type: TSOL45-1A, TSO45-4 product, TSA-9, To45W (d2)								
+A	type and named antigens at a stable bipartition			S010															45W type: TSA-9, To45W (d1)								
+A	type and named antigens at a stable bipartition			S075															45W type								
+A	type and named antigens at a stable bipartition			S126															45W type								
+A	type and named antigens at a stable bipartition			S131															45W type								
+A	named antigens of single units			Tsol__tsol_wbps_L011_27-122;Tsol__tsol_wbps_L119_27-123															TSOL45-1A, TSO45-4 product (d1)								
+A	type and named antigens at a stable bipartition			S037															Tso31 type: Tso31a (d1)								
+A	type and named antigens at a stable bipartition			S049															Tso31 type: Tso31a (d2)								
+A	named antigens of single units			PUB_EG95_Q24797;PUB_EM95_Q8MLX6															EG95, EM95								
+A	type and named antigens at a stable bipartition			S096															oncB type: oncB								
+A	stability criterion																7.0			80.0	95.0						
+A	scale bar																					1.0					
+A	tree summary																						204.0	72.0	132.0	518.0	152.0

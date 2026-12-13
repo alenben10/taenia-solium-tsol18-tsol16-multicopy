@@ -1,0 +1,116 @@
+--- a/workflow/11_integration/gene_models/gmlib.py	2026-12-12 13:43:35.744527185 -0500
++++ b/workflow/11_integration/gene_models/gmlib.py	2026-12-12 13:43:35.744638443 -0500
+@@ -75,6 +75,16 @@
+     return pd.read_csv(p, sep="\t", low_memory=False, **kw)
+ 
+ 
++def family_union(**kw):
++    """frozen family membership (S3-04): config/frozen/family_membership.tsv = module-10 family_union_genes.tsv (all
++    classes, same columns) + count_class / in_OAF / in_oncA_like / in_union / freeze_id; SHA256SUMS verified first"""
++    import sys
++    sys.path.insert(0, str(ROOT / "workflow" / "lib"))
++    import family_membership as fm
++    fm.freeze_id()
++    return read_tsv(ROOT / "config" / "frozen" / "family_membership.tsv", **kw)
++
++
+ def _fmt(v):
+     if v is None:
+         return "NA"
+--- a/workflow/11_integration/gene_models/e01_models.py	2026-12-12 13:43:35.745574713 -0500
++++ b/workflow/11_integration/gene_models/e01_models.py	2026-12-12 13:43:35.745621355 -0500
+@@ -36,7 +36,7 @@
+ def main():
+     (G.OUT / "intermediate").mkdir(parents=True, exist_ok=True)
+     genome = G.Genome()
+-    U = G.read_tsv(G.AF / "family_union_genes.tsv")
++    U = G.family_union()
+     U = U[U.tag == "tsol_wbps"].copy()
+     genes = sorted(U.gene_id)
+     prot = G.read_fasta(G.PROTEOME, key=lambda h: h.split()[0].split("|")[1])
+--- a/workflow/11_integration/gene_models/e04_features.py	2026-12-12 13:43:35.746397780 -0500
++++ b/workflow/11_integration/gene_models/e04_features.py	2026-12-12 13:43:35.746446186 -0500
+@@ -263,7 +263,7 @@
+     # ---- old (round-0 model) vs new (selected model), all units
+     snap = G.read_tsv(G.SNAP / "master_round0_model_columns.tsv", dtype=str)
+     snap = snap[snap.gene_id.astype(str).str.startswith("TsM_")].drop_duplicates("gene_id").set_index("gene_id")
+-    FU = G.read_tsv(G.AF / "family_union_genes.tsv")
++    FU = G.family_union()
+     FU = FU[FU.tag == "tsol_wbps"].set_index("gene_id")
+     out = []
+     for r in S.sort_values(["row_type", "unit_id"]).itertuples():
+--- a/workflow/11_integration/gene_models/e05_integrity.py	2026-12-12 13:43:35.747058548 -0500
++++ b/workflow/11_integration/gene_models/e05_integrity.py	2026-12-12 13:43:35.747093190 -0500
+@@ -43,7 +43,7 @@
+     LM = LM[LM.tag == "tsol_wbps"].set_index("locus")
+     SUP = G.read_tsv(G.AF / "locus_membership_r1_supplement.tsv")
+     SUP = SUP[SUP.tag == "tsol_wbps"].set_index("locus")
+-    FU = G.read_tsv(G.AF / "family_union_genes.tsv")
++    FU = G.family_union()
+     FU = FU[FU.tag == "tsol_wbps"].set_index("gene_id")
+     genome = G.Genome()
+     RULE = dict(pd.read_csv(G.MOD10 / "r1_family_rule.tsv", sep="\t").iloc[:, :2].values)
+--- a/workflow/11_integration/gene_models/e08_member_table.py	2026-12-12 13:43:35.747789520 -0500
++++ b/workflow/11_integration/gene_models/e08_member_table.py	2026-12-12 13:43:35.747840237 -0500
+@@ -46,7 +46,7 @@
+     ME = G.read_tsv(G.OUT / "model_evidence.tsv")
+     IE = G.read_tsv(G.OUT / "model_intron_evidence.tsv")
+     MA = G.read_tsv(G.OUT / "intermediate/models_all.tsv").set_index("model_id")
+-    FU = G.read_tsv(G.AF / "family_union_genes.tsv")
++    FU = G.family_union()
+     FU = FU[FU.tag == "tsol_wbps"].set_index("gene_id")
+     LM = G.read_tsv(G.AF / "locus_membership_r1.tsv")
+     LM = LM[LM.tag == "tsol_wbps"].set_index("locus")
+--- a/workflow/11_integration/gene_models/e08_dictionary.py	2026-12-12 13:43:35.748537037 -0500
++++ b/workflow/11_integration/gene_models/e08_dictionary.py	2026-12-12 13:43:35.748566175 -0500
+@@ -6,22 +6,22 @@
+ RB = "results/read_based/"
+ DICT = {
+     # 1 identity
+-    "row_type": ("1_identity", GM + "intermediate/units.tsv", "gene = WBPS19 gene of family_union_genes.tsv (tag tsol_wbps); locus_without_gene_model = final-family module-10 locus with a curated or locus model and no WBPS family gene"),
+-    "gene_id": ("1_identity", AF + "family_union_genes.tsv", "WBPS19 gene id (empty for locus rows); primary key with module10_loci"),
++    "row_type": ("1_identity", GM + "intermediate/units.tsv", "gene = WBPS19 gene of the frozen membership config/frozen/family_membership.tsv (tag tsol_wbps); locus_without_gene_model = final-family module-10 locus with a curated or locus model and no WBPS family gene"),
++    "gene_id": ("1_identity", "config/frozen/family_membership.tsv", "WBPS19 gene id (empty for locus rows); primary key with module10_loci"),
+     "module10_loci": ("1_identity", GM + "intermediate/gene_locus_links.tsv", "module-10 locus id(s) linked to the gene (module-10 self-mapping and same-strand overlap) or the locus of a locus row"),
+     "contig": ("1_identity", GM + "revised_models.gff3", "WBPS19 contig of the selected model"),
+     "start": ("1_identity", GM + "revised_models.gff3", "first CDS base of the selected model (1-based, without a stop codon outside the CDS)"),
+     "end": ("1_identity", GM + "revised_models.gff3", "last CDS base of the selected model"),
+     "strand": ("1_identity", GM + "revised_models.gff3", "strand of the selected model"),
+-    "family_class": ("1_identity", AF + "family_union_genes.tsv; locus_membership_r1.tsv", "final round-1 class under the frozen unit-level rule (OAF_member, OAF_oncA_mixed, oncA_like, family_associated_noFnIII)"),
+-    "named_type": ("1_identity", AF + "family_union_genes.tsv named_type_call; locus_membership_r1.tsv", "named OAF type under the unit rule (18K, 16K, 45W_d1/d2, Tso31_d1/d2, EG95, oncB) or divergent_unnamed; not_applicable_no_OAF_unit for oncA-like / no-FnIII rows"),
+-    "nearest_named_type": ("1_identity", AF + "family_union_genes.tsv", "nearest named type of the best OAF unit (similarity label, not a clade)"),
++    "family_class": ("1_identity", "config/frozen/family_membership.tsv; " + AF + "locus_membership_r1.tsv", "final round-1 class under the frozen unit-level rule (OAF_member, OAF_oncA_mixed, oncA_like, family_associated_noFnIII)"),
++    "named_type": ("1_identity", "config/frozen/family_membership.tsv named_type_call; " + AF + "locus_membership_r1.tsv", "named OAF type under the unit rule (18K, 16K, 45W_d1/d2, Tso31_d1/d2, EG95, oncB) or divergent_unnamed; not_applicable_no_OAF_unit for oncA-like / no-FnIII rows"),
++    "nearest_named_type": ("1_identity", "config/frozen/family_membership.tsv", "nearest named type of the best OAF unit (similarity label, not a clade)"),
+     "corrected_name": ("1_identity", GM + "nomenclature_synonyms.tsv", "name under the adopted convention (protein names TSOL18/TSOL16A, Tso31 as published, TSO45 gene names); 'unnamed' otherwise. TsM_001089500 = TSO45-4-type two-FnIII product (contig-edge model)"),
+     "synonyms_and_records": ("1_identity", GM + "nomenclature_synonyms.tsv", "synonyms and GenBank / UniProt records supporting the name"),
+     "round0_label": ("1_identity", "workflow/11_integration/gene_models/inputs_round0/candidate_tiers.tsv", "label used in round 0 where it was wrong (TSO45-4B for TsM_001089500); NA otherwise"),
+-    "architecture": ("1_identity", AF + "family_union_genes.tsv; locus_membership_r1.tsv", "module-10 architecture of the WBPS19 protein / locus protein"),
+-    "unit_order": ("1_identity", AF + "family_union_genes.tsv; locus_membership_r1.tsv", "FnIII unit order N->C of the WBPS19 protein / locus protein (module 10)"),
+-    "canonical_small_antigen": ("1_identity", AF + "family_union_genes.tsv; locus_membership_r1.tsv", "module 10: all FnIII units OAF, 1-2 units, <= 300 aa"),
++    "architecture": ("1_identity", "config/frozen/family_membership.tsv; " + AF + "locus_membership_r1.tsv", "module-10 architecture of the WBPS19 protein / locus protein"),
++    "unit_order": ("1_identity", "config/frozen/family_membership.tsv; " + AF + "locus_membership_r1.tsv", "FnIII unit order N->C of the WBPS19 protein / locus protein (module 10)"),
++    "canonical_small_antigen": ("1_identity", "config/frozen/family_membership.tsv; " + AF + "locus_membership_r1.tsv", "module 10: all FnIII units OAF, 1-2 units, <= 300 aa"),
+     # 2 model
+     "model_selected": ("2_model", GM + "model_selection.tsv", "selected model (WBPS:<gene>, curated:<locus>, locus_model:<locus>, revised:<unit>:<construction>)"),
+     "model_selected_source": ("2_model", GM + "model_selection.tsv", "WBPS (WBPS19 annotation) / curated (module-10 homology model) / locus_model (module-10 miniprot model) / read_corrected_automatic (built by code from spliced junctions) / hybrid_automatic (curated 5' part + WBPS 3' part, built by code); the two *_automatic values are automatic constructions, not manual curation"),
+@@ -43,7 +43,7 @@
+     # 3 integrity
+     "integrity_pass": ("3_integrity", GM + "model_integrity.tsv", "complete ORF (Met, stop, no internal stop, frame), no module-10 frameshift/stop at the locus, defining FnIII unit present and not truncated, not contig-edge partial, not a probable pseudogene"),
+     "integrity_fail_reasons": ("3_integrity", GM + "model_integrity.tsv", "reasons for failing integrity_pass"),
+-    "integrity_flags_module10": ("3_integrity", AF + "family_union_genes.tsv; locus_membership_r1.tsv", "module-10 integrity_flags of the WBPS protein / locus protein"),
++    "integrity_flags_module10": ("3_integrity", "config/frozen/family_membership.tsv; " + AF + "locus_membership_r1.tsv", "module-10 integrity_flags of the WBPS protein / locus protein"),
+     # 4 prediction
+     "secretion_prediction": ("4_prediction", GM + "model_features_all.tsv", "plain-language prediction for the selected protein (predicted secreted / predicted GPI-anchored / predicted membrane / no signal peptide predicted / unknown (N-terminally incomplete model)); localisation wording is not used (nomenclature_wording_rules.tsv W1, W2)"),
+     "sp_call": ("4_prediction", GM + "model_features_all.tsv", "module-08 SP call (DeepSig or TMbed; unknown if the model lacks an initiator Met)"),
+--- a/workflow/11_integration/gene_models/e09_report.py	2026-12-12 13:43:35.749190495 -0500
++++ b/workflow/11_integration/gene_models/e09_report.py	2026-12-12 13:43:35.749227755 -0500
+@@ -12,7 +12,7 @@
+ import gmlib as G  # noqa: E402
+ 
+ DEF = [
+-    ("unit", "row", "A gene (WBPS19 gene of family_union_genes.tsv, tag tsol_wbps) or a final-family module-10 locus of the WBPS assembly that has a curated or locus model and is not linked to a family gene (row_type locus_without_gene_model). A linked locus gets its own row only if its class differs from the gene's, < 50 % of its model CDS is covered by the gene's CDS and the gene is not family_associated_noFnIII (case: L072 inside oncA-like TsM_000552000)."),
++    ("unit", "row", "A gene (WBPS19 gene of the frozen membership config/frozen/family_membership.tsv, tag tsol_wbps) or a final-family module-10 locus of the WBPS assembly that has a curated or locus model and is not linked to a family gene (row_type locus_without_gene_model). A linked locus gets its own row only if its class differs from the gene's, < 50 % of its model CDS is covered by the gene's CDS and the gene is not family_associated_noFnIII (case: L072 inside oncA-like TsM_000552000)."),
+     ("intron_source", "RNA-seq", "Unique (NH:i:1) spliced fragments with exactly the intron coordinates, pass-1 HISAT2 junction table of the expression team (junctions_genomewide.tsv.gz; 33 libraries x 10 M pairs + 2 full-depth egg BAMs). Pool = all libraries except the 10 M egg BAMs (subsets of the full-depth egg BAMs)."),
+     ("intron_source", "EST", "ESTs splicing the intron exactly (est_junctions.tsv.gz, anchor_ok); counted with and without the caveat library SAMN00168559 (structure evidence only, not stage evidence)."),
+     ("intron_source", "published cDNA", "T. solium GenBank mRNA records spliced exactly at the intron in module 10's minimap2 alignments (data/antigen_family/published_map/rec_vs_tsol_wbps.paf; primary alignment, identity >= 0.95). Reported separately; model_evidence_class_rnaseq_est_only gives the class without this source."),

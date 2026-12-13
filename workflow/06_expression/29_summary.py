@@ -568,9 +568,9 @@ SCHEMA = """
   locus_key (contig:start-end; the stable key), strands, window_start/window_end (span incl. all tested models), sources
   (explicit source names: family_loci, family_loci_r1_additions, family_union_genes, prerevision_v1_locus,
   prerevision_v1_WBPS_OAF_gene, prerevision_v1_WBPS_oncA_like_gene), oaf_loci (family_loci.tsv loci), r1_addition_loci,
-  wbps_oaf_genes / wbps_oncA_like_genes (CHANGED meaning: now the current membership of family_union_genes.tsv, class
-  OAF_member or OAF_oncA_mixed / oncA_like or OAF_oncA_mixed; v1: proteome_family_members / proteome_oncA_like before the
-  revision), wbps_noFnIII_genes, union_genes_family_class (gene:family_class), family_class_r1, in_final_OAF_set,
+  wbps_oaf_genes / wbps_oncA_like_genes (CHANGED meaning: now the frozen membership config/frozen/family_membership.tsv
+  (S3-04; module-10 round-1 classes), class OAF_member or OAF_oncA_mixed / oncA_like or OAF_oncA_mixed; v1: the module-10
+  OAF / oncA-like member lists before the revision), wbps_noFnIII_genes, union_genes_family_class (gene:family_class), family_class_r1, in_final_OAF_set,
   in_final_oncA_like_set (family_loci.tsv), r1_additions_family_class, current_OAF_locus, current_oncA_like_locus,
   current_family_classes, in_current_membership, prerevision_only, prerevision_v1_locus_keys,
   prerevision_wbps_oaf_genes, prerevision_wbps_oncA_like_genes, prerevision_only_genes, wbps_models_tested (every WBPS

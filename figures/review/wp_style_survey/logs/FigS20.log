@@ -1,0 +1,5 @@
+
+--- stderr ---
+WARNING stale input adhesome_master: results/integrated/tsol_adhesome_master.tsv modified 2026-12-12T11:33:07-05:00, older than freeze freeze2 (created 2026-12-13T05:44:03-05:00) (FIG_DRAFT=1: loaded; the product goes to draft)
+WARNING stale input adhesome_counts_canonical: results/integrated/adhesome_counts_canonical.tsv modified 2026-12-12T11:32:54-05:00, older than freeze freeze2 (created 2026-12-13T05:44:03-05:00) (FIG_DRAFT=1: loaded; the product goes to draft)
+WARNING FigS20: adhesome_master flags 21 adhesion-domain genes with unreliable salmon TPM; key number genes_expression_unreliable_model = 20

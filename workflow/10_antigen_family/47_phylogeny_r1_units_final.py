@@ -42,12 +42,12 @@ PUB = {"O01361": ("tovi", "To18"), "M4QSH9": ("tpis", "T. pisiformis 18 kDa"), "
        "Q24797": ("egra", "EG95"), "Q8MLX6": ("emul", "EM95"), "O76992": ("tsag", "TSA-18"), "O76993": ("tsag", "TSA-9"),
        "P22081": ("htae", "oncB"), "O96346": ("tsol", "TSOL18"), "Q867R3": ("tsol", "TSOL16A"),
        "AY147842.1_cds1": ("tsol", "TSOL16B"), "Q9BH49": ("tsol", "TSO45-1A"), "Q9BKD7": ("tsol", "TSO45-4B"),
-       "AF267124.1_cds1": ("tsol", "TSO45-4B"), "Q08EV8": ("tsol", "Tso31a")}
+       "AF267124.1_cds1": ("tsol", "TSO45-4 (AF267124 CDS)"), "Q08EV8": ("tsol", "Tso31a")}
 GENERIC_EXTRA = ["hsap|HGNC:2191|Q05707/536-621", "hsap|HGNC:3778|P02751/1450-1534", "hsap|HGNC:3778|P02751/1995-2079",
                  "hsap|HGNC:12403|Q8WZ42/14018-14106", "hsap|HGNC:12403|Q8WZ42/20118-20211"]
 PUBTYPE = {"To18": "18K", "T. pisiformis 18 kDa": "18K", "TSA-18": "18K", "TSOL18": "18K", "To16": "16K",
            "TSOL16A": "16K", "TSOL16B": "16K", "To45W": "45W/Tso31", "45W-6": "45W/Tso31", "45W-4": "45W/Tso31",
-           "45W-5/7": "45W/Tso31", "TSA-9": "45W/Tso31", "TSO45-1A": "45W/Tso31", "TSO45-4B": "45W/Tso31",
+           "45W-5/7": "45W/Tso31", "TSA-9": "45W/Tso31", "TSO45-1A": "45W/Tso31", "TSO45-4B": "45W/Tso31", "TSO45-4 (AF267124 CDS)": "45W/Tso31",
            "Tso31a": "45W/Tso31", "EG95": "EG95", "EM95": "EG95", "oncB": "oncB"}
 REF_CLADES = [
     ("18K", "18K;OAF_divergent", "units with named_type_call 18K", "NA"),

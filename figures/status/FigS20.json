@@ -1,0 +1,135 @@
+{
+ "product_id": "FigS20",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "wbps19_gff_tsol",
+   "path": "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz",
+   "kind": "text",
+   "sha256": "a1f33bff6893c69affa75659cf2caa320a003e55d41d53589799bf5c99a774e5",
+   "mtime": "2026-12-11T11:35:05-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "WormBase ParaSite release 19 (download, data/annotation)"
+  },
+  {
+   "name": "tsol_curated_gff",
+   "path": "results/antigen_family/tsol_curated.gff3",
+   "kind": "text",
+   "sha256": "966c4b7ec299046e0f17668583ddcd181d3b1c097748ee62552ed21a602a45b7",
+   "mtime": "2026-12-13T05:40:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/08_curate_tsol.py"
+  },
+  {
+   "name": "junctions_genomewide",
+   "path": "results/expression/splice_evidence/junctions_genomewide.tsv.gz",
+   "kind": "tsv",
+   "sha256": "24195f46c7c547ffbd87d25a320a41093be5756cf1d793204fe591edcf3615ed",
+   "mtime": "2026-12-12T06:45:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/24_collect_pass1.py (22_junctions.py per library)"
+  },
+  {
+   "name": "splice_libraries",
+   "path": "results/expression/splice_evidence/libraries.tsv",
+   "kind": "tsv",
+   "sha256": "e29b8ed1111e08dfee89289baca4344e6def03a51dbcd3f4dcddf1305652166f",
+   "mtime": "2026-12-12T06:45:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/24_collect_pass1.py"
+  },
+  {
+   "name": "model_selection",
+   "path": "results/integrated/gene_models/model_selection.tsv",
+   "kind": "tsv",
+   "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
+   "mtime": "2026-12-13T11:04:20-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e03_select_models.py"
+  },
+  {
+   "name": "model_evidence_classes_r2",
+   "path": "results/integrated/gene_models/r2_model_evidence_classes.tsv",
+   "kind": "tsv",
+   "sha256": "0a6b87217ed126321a429b7ceb5b16e1d504ac1ac8bc6c33ce322e36803475f9",
+   "mtime": "2026-12-13T11:04:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e13_r2_grade.py (WP2-C, S2-03/S2-04; re-run 15:14)"
+  },
+  {
+   "name": "model_intron_evidence",
+   "path": "results/integrated/gene_models/model_intron_evidence.tsv",
+   "kind": "tsv",
+   "sha256": "1f6e78ec3c5f0c0663633e7337e0d686e2a37f62a0acd175b21cd492c1e068fe",
+   "mtime": "2026-12-13T11:03:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e02_intron_evidence.py"
+  },
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
+  },
+  {
+   "name": "joined_models",
+   "path": "results/integrated/gene_models/r2_joined_models.tsv",
+   "kind": "tsv",
+   "sha256": "a4349e08d8d351dc80a9af0b8f8f41f98d499c4a0730806c5a76af10bea12583",
+   "mtime": "2026-12-13T11:04:11-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e11_r2_joined_models.py (WP2-C, S2-03)"
+  },
+  {
+   "name": "nomenclature_synonyms",
+   "path": "results/integrated/gene_models/nomenclature_synonyms.tsv",
+   "kind": "tsv",
+   "sha256": "e53fd4850e91126a70aeecd893c8496828e67c74a0f583eb53ab63dd66d4717f",
+   "mtime": "2026-12-13T11:04:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/11_integration/gene_models/e07_nomenclature.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_other_gene_structures.py",
+ "time": "2026-12-13T11:19:06-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS20.lint.json",
+  "figures/final/FigS20.pdf",
+  "figures/final/FigS20.png",
+  "figures/final/FigS20.svg",
+  "figures/final/FigS20.tif",
+  "figures/final/FigS20_data.tsv"
+ ],
+ "superseded": []
+}

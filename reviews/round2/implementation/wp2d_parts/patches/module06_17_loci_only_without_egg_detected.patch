@@ -1,0 +1,12 @@
+--- a/workflow/06_expression/17_egg_evidence_classes.py	2026-12-12 15:15:40.715237008 -0500
++++ b/workflow/06_expression/17_egg_evidence_classes.py	2026-12-12 15:15:40.726055210 -0500
+@@ -1104,7 +1104,8 @@
+         r["old_egg_detected_tpm1_either"] = int((d.egg_detected_old_tpm1_any == "yes").sum())
+         r["old_egg_detected_tpm1_both"] = int(((d.salmon_tpm_rep1 >= 1) & (d.salmon_tpm_rep2 >= 1)).sum())
+         if name == "adhesome_genes_356":
+-            r["old_egg_detected_module08_join"] = int((join.egg_detected == "yes").sum())
++            # module 08 dropped the withdrawn egg_detected column from its expression join (round 1): record "" then
++            r["old_egg_detected_module08_join"] = int((join.egg_detected == "yes").sum()) if "egg_detected" in join.columns else ""
+         for c in EVIDENCE_ORDER:
+             r[f"class_{c}"] = int((d.egg_evidence_class == c).sum())
+         r["any_class_above_e"] = int(d.egg_evidence_class.isin(EVIDENCE_ORDER[1:7]).sum())

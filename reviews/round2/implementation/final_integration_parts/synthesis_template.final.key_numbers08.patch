@@ -1,0 +1,29 @@
+--- a/workflow/11_integration/08_key_numbers.py
++++ b/workflow/11_integration/08_key_numbers.py
+@@ -1307,6 +1307,26 @@
+     r_ = gc[(gc.table_part == "per_set_summary") & gc.set.str.startswith("OAF unit-bearing WBPS19 gene models")].iloc[0]
+     assert int(r_.n_models_or_loci) == n, f"r2_gene_complement_statement.tsv: {r_.n_models_or_loci} OAF models vs freeze {n}"
+     K("oaf_distinct_genes_range", f"{r_.distinct_genes_lower_bound}-{r_.distinct_genes_upper_bound}", f"distinct genes represented by the {n} annotated gene models carrying OAF units (some are fragments of one gene on different contigs; a lower bound for copies)", "results/integrated/gene_models/r2_gene_complement_statement.tsv", dset="membership")
++    # final integration, agent F (synthesis template): keys the final synthesis needs that no table key states
++    can_any = oaf.canonical_small_antigen.astype(str).eq("True")
++    can_r2 = oaf.canonical_small_antigen_r2.astype(str).eq("True")
++    completed = can_any & ~can_r2 & oaf.gene_level_protein_status_r2.astype(str).eq("complete_protein")
++    K("oaf_canonical_small_antigen_incl_completed__tsol_wbps", int((can_r2 | completed).sum()),
++      "OAF unit-bearing T. solium WBPS gene models with the canonical small-antigen architecture if fragments whose gene-level protein is complete after completion from another assembly are counted (frozen columns: canonical_small_antigen_r2 True, or canonical_small_antigen True with gene_level_protein_status_r2 complete_protein); OWNER QUESTION (REPORT_B 13.3): report beside oaf_canonical_small_antigen__tsol_wbps (by annotated architecture) and oaf_canonical_small_antigen_excl_fragments__tsol_wbps", msrc, dset="membership")
++    es = tsv(REPO / "results/expression/r2_egg_splice_selected_models_summary.tsv", keep_default_na=False)
++    esrc = "results/expression/r2_egg_splice_selected_models_summary.tsv"
++    eco = es[(es.unit_set == "OAF_42_annotated_gene_models") & (es.scale == "new_selected_model_coding_only")]
++    n_genes = int(pd.to_numeric(eco.n_distinct_genes_at_level).sum())
++    for lev in ("spliced_replicated_strong", "spliced_replicated", "spliced_one_library"):
++        r_ = eco[eco.level == lev]
++        assert len(r_) == 1, lev
++        K(f"oaf_egg_rna_evidence_coding_only__{lev}", f"{int(float(r_.n_distinct_genes_at_level.iloc[0]))} / {n_genes}",
++          f"distinct GENES among the annotated OAF gene models whose egg class on the selected gene model, counted on CODING introns only (the conservative reading beside the class basis coding + UTR introns; S-006), is {lev}; a joined model and its 3' fragment (TsM_000085200 + TsM_000120000) are one gene; per-model tallies: egg_class_oaf42_new_coding_only_{lev}", esrc, dset="membership")
++    afk = tsv(REPO / "results/antigen_family/r2_key_numbers.tsv", keep_default_na=False).set_index("name").value
++    lv = [float(x) for x in str(afk["r2_successive_removal_noncestode_bits"]).split(";")] + [float(afk["r2_L_mcorti_without_bridge"])]
++    K("r2_boundary_band_bits", f"{int(np.floor(min(lv)))}-{int(np.ceil(max(lv)))}",
++      "sensitivity band of the family boundary (bits): lowest and highest level at which the first unit outside the taeniid prototypes joins the OAF single-linkage component (successive removal of the joining units, r2_successive_removal_noncestode_bits, and the M. corti join without the bridging unit, r2_L_mcorti_without_bridge), rounded outward to whole bits; the frozen floor unit_rule_min_bits_OAF lies at its top (S1-08, ruling 6)",
++      "results/antigen_family/r2_key_numbers.tsv", dset="membership")
+     # S1-14: mixed-architecture verification (frozen column, every tag; NA for non-mixed genes)
+     al = FM.load()
+     mx = al[al.mixed_architecture_verification_r2.notna() & (al.mixed_architecture_verification_r2.astype(str) != "")]

@@ -16,7 +16,7 @@ R = Path(__file__).resolve().parents[2]
 W = R / "data/interpro/adhesome_work"; O = R / "results/adhesome"
 TAGS = "tsol_wbps tsol_gb tsag tasi tmul htae emul egra hmic mcor sman smed mlig hsap sscr".split()
 EVLAB = {"pfam_ga": "Pfam-GA", "ipr_other": "InterPro-other-member-DB",
-         "antigen_hom_strong": "homology-to-validated-antigen only", "antigen_hom_weak": "homology-to-validated-antigen only (weak)",
+         "oaf_canonical": "OAF unit rule (module 10 round 1) only",     # frozen membership (S3-04); module-11 wording
          "pfam_subga": "Pfam-sub-GA only"}
 g = pd.read_csv(W / "all_species_adhesome_genes.tsv", sep="\t", dtype={"gene_id": str})
 g["evidence_level"] = g.best_evidence.map(EVLAB)
@@ -98,7 +98,7 @@ cols = ["gene_id", "seq_id", "protein_length", "nterm_complete", "starts_with_me
         "contig", "gene_start", "gene_end", "strand", "adjacent_same_family_genes",
         "positive_control", "in_strict", "in_permissive", "in_strict_uniform", "architecture_class_uniform", "topology_class_uniform", "families", "family_evidence", "primary_family", "primary_tier",
         "primary_evidence", "evidence_level", "high_conf_families", "legacy_families",
-        "onco_best_control", "onco_full_evalue", "onco_control_cov",
+        "family_count_class", "onco_homology_label", "onco_best_control", "onco_full_evalue", "onco_control_cov",
         "architecture", "architecture_class", "uncertain_reason", "catalytic_domains",
         "sp_deepsig", "sp_deepsig_end", "sp_tmbed", "n_sp_tools", "sp_call", "n_tm", "tm_segments", "tm_source",
         "predgpi_score", "predgpi_omega", "gpi_call", "topology_class", "surface_candidate",
@@ -113,7 +113,7 @@ core = ["species_tag", "gene_id", "seq_id", "protein_length", "starts_with_met",
         "in_strict_uniform", "architecture_class_uniform", "topology_class_uniform", "families",
         "family_evidence", "primary_family", "primary_tier", "evidence_level", "high_conf_families", "architecture",
         "architecture_class", "sp_deepsig", "sp_tmbed", "sp_call", "n_tm", "tm_source", "gpi_call", "topology_class",
-        "surface_candidate", "ips_available", "uniform_pipeline"]
+        "surface_candidate", "ips_available", "uniform_pipeline", "family_count_class"]
 g[core].to_csv(O / "all_species_adhesome_genes.tsv", sep="\t", index=False)
 
 # ---- positive controls table

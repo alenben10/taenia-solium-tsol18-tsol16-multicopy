@@ -49,7 +49,7 @@ def main():
                  md(rc[["species_tag", "grouping", "group", "n_members", "n_expressed", "n_oncosphere_enriched", "n_oncosphere_expressed_not_enriched",
                         "n_other_stage_max", "n_not_expressed", "frac_enriched_of_expressed", "genome_frac_enriched_of_expressed", "ratio_to_genome",
                         "n_enriched_excl_egg_libs", "genome_frac_enriched_excl_egg_libs", "ratio_to_genome_excl_egg_libs"]]))
-    # 4. baseline (counts and ratios; the Fisher p of family_vs_baseline.tsv is not rendered here)
+    # 4. baseline (counts and ratios; family_vs_baseline.tsv carries no p-value since round 2, S3-18)
     b = pd.read_csv(OUT / "family_vs_baseline.tsv", sep="\t")
     keep = b.gene_set.isin(["genome_expressed_genes", "OAF_all", "OAF_oncA_mixed_all", "oncA_like_all", "adhesome_all"]) | b.gene_set.str.startswith("hmic_in")
     parts.append("## T4. Fraction oncosphere-enriched among expressed genes: gene sets vs genome (family_vs_baseline.tsv; counts and "
@@ -132,10 +132,11 @@ def write_summary(parts, b, lf, ls, rc, lr, oc, eg):
                 f"{e.frac_enriched_of_expressed * 100:.1f} % of {int(e.n_expressed)} expressed genes ({r.ratio_to_genome}x)")
     def famub(t, s="OAF_all", thr="2-fold", what="expressed OAF unit-bearing genes enriched"):
         # counting rule of the integration (round 1): unit-bearing = the group's own genes + the OAF_oncA_mixed genes,
-        # each gene once (OAF_all and oncA_like_all of family_vs_baseline.tsv exclude the mixed genes)
+        # each gene once. Since the frozen-membership switch (S3-04) OAF_all / oncA_like_all of family_vs_baseline.tsv
+        # ALREADY include the mixed genes (exclusive rows *_only_all exist): add the mixed row only to an older table.
         r = g.loc[(t, thr, s)]; e = g.loc[(t, thr, "genome_expressed_genes")]
         k, n = int(r.n_enriched_expressed), int(r.n_expressed)
-        if (t, thr, "OAF_oncA_mixed_all") in g.index:
+        if (t, thr, s.replace("_all", "_only_all")) not in g.index and (t, thr, "OAF_oncA_mixed_all") in g.index:
             mx = g.loc[(t, thr, "OAF_oncA_mixed_all")]; k += int(mx.n_enriched_expressed); n += int(mx.n_expressed)
         base = e.n_enriched_expressed / e.n_expressed
         return (f"{k}/{n} {what} ({100 * k / n:.0f} %) vs {e.frac_enriched_of_expressed * 100:.1f} % of {int(e.n_expressed)} "
@@ -162,7 +163,9 @@ def write_summary(parts, b, lf, ls, rc, lr, oc, eg):
         if (t, gr, gp) not in lg.index:
             return "none"
         r = lg.loc[(t, gr, gp)]
-        txt = f"{int(r.n_oncosphere_enriched)}/{int(r.n_detected)} detected loci enriched (of {int(r.n_loci)})"
+        # egra: 'expressed in activated oncospheres' (single egg-containing comparator), never 'enriched' (S3-18)
+        word = "higher in the activated oncosphere library" if t == "egra" else "enriched"
+        txt = f"{int(r.n_oncosphere_enriched)}/{int(r.n_detected)} detected loci {word} (of {int(r.n_loci)})"
         if with_base:
             txt += f" vs {r.genome_genes_frac_enriched_of_detected * 100:.1f} % of {int(r.genome_genes_n_detected)} detected genes"
         return txt
@@ -218,6 +221,12 @@ module 06, compared with a genome-wide baseline, complemented by gene-model-inde
 emul). Only hmic (n = 4 per stage) has an inferential test (DESeq2, `hmic_deseq2.tsv`), and hmic has no OAF member.
 No p-value is used in this text.
 
+**Term (defined once; also `definitions.tsv`, call `oncosphere_enriched`).** *Oncosphere-enriched*: two-fold over every
+other stage (stage mean TPM, pseudocount 1, oncosphere stage >= 1 TPM); one library per stage (emul: two non-activated
+oncosphere libraries); descriptive, not a tested difference. For egra the same rule compares the activated-oncosphere
+library with its only comparator, an egg-containing adult library, and is written "expressed in activated
+oncospheres". The tmul oncosphere library is *hatched* oncospheres (activation not stated).
+
 ## Findings
 
 1. **Data and labels.** All 26 runs (the 18 of the brief + the 8 cysticercoid/adult runs of the hmic BioProject)
@@ -242,8 +251,8 @@ No p-value is used in this text.
    EmuJ_000328500 and EmuJ_000710400 at the top of all oncosphere libraries, EmuJ_000368620 induced on activation,
    EmuJ_000368610 silent.
 4. **Family vs genome (T4, T5; counts and ratios, 2-fold rule; OAF unit-bearing = OAF_member + OAF_oncA_mixed, each
-   gene once, as in `results/integrated/key_numbers.tsv`; the T4 rows `OAF_all` / `oncA_like_all` exclude the mixed
-   genes).** tmul, all 7 libraries: {famub("tmul")} (OAF_member only: {fam("tmul")}). The tmul
+   gene once, as in `results/integrated/key_numbers.tsv`; the T4 rows `OAF_all` / `oncA_like_all` include the mixed
+   genes, `OAF_only_all` / `oncA_like_only_all` exclude them).** tmul, all 7 libraries: {famub("tmul")} (OAF_member only: {fam("tmul", "OAF_only_all" if ("tmul", "2-fold", "OAF_only_all") in g.index else "OAF_all")}). The tmul
    gravid-proglottid and whole-adult libraries contain eggs, and an oncosphere-specific gene is expected there too;
    without these two libraries (`call_excl_egg_libs`): {famub("tmul", thr="2-fold_excl_egg_libs")}. emul: {famub("emul")}.
    egra: {famub("egra", what="expressed OAF unit-bearing genes higher in activated oncospheres")} {EG}.
@@ -295,9 +304,8 @@ No p-value is used in this text.
    the starting point for the clade-based transfer planned for round 2.
 
 ## Limitations
-* No p-values on per-gene or per-locus stage calls and none in this text. `family_vs_baseline.tsv` keeps a one-sided Fisher
-  p (column `fisher_p_greater_vs_rest_of_expressed_genome`) that tests gene-set composition conditional on the
-  descriptive calls and does not model replication.
+* No p-values on per-gene or per-locus stage calls, none in the tables and none in this text (round 2, S3-18: the one-sided
+  Fisher column of `family_vs_baseline.tsv` was removed; pre-change copy `superseded/r2_family_vs_baseline.tsv`).
 * egra has a single comparator library that contains eggs and maps poorly: egra supports "expressed in activated
   oncospheres", not "oncosphere-enriched". In tmul the egg-containing libraries are kept in the main calls and removed in
   `call_excl_egg_libs`.

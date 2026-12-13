@@ -1,0 +1,895 @@
+{
+ "figure_id": "FigS9",
+ "script": "workflow/18_figures/figS9_copy_number_all_loci.py",
+ "script_sha256": "bbb27d17d7a1f9cafa47c6b2323e9e0a72fb0b52c9ef53a8eeae4ae598dcb4c7",
+ "width_mm": 170.0,
+ "height_mm": 215.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'Copies relative to single-copy depth'",
+   "message": "names: \"Copies relative to single-copy depth\" in \"Copies relative to single-copy depth\": write \"Copies per haploid genome / Depth relative to single-copy depth\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L119 (TSO45-type)'",
+   "message": "internal_id: \"L119\" in \"L119 (TSO45-type)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L050 (TSOL18)'",
+   "message": "internal_id: \"L050\" in \"L050 (TSOL18)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L079 (TSOL16)'",
+   "message": "internal_id: \"L079\" in \"L079 (TSOL16)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L011 (TSO45-type)'",
+   "message": "internal_id: \"L011\" in \"L011 (TSO45-type)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L111 (Tso31-like)'",
+   "message": "internal_id: \"L111\" in \"L111 (Tso31-like)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L014 (TSO45-type)'",
+   "message": "internal_id: \"L014\" in \"L014 (TSO45-type)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L047 (TSO45-type)'",
+   "message": "internal_id: \"L047\" in \"L047 (TSO45-type)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L012 (Tso31)'",
+   "message": "internal_id: \"L012\" in \"L012 (Tso31)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L013 (Tso31-like)'",
+   "message": "internal_id: \"L013\" in \"L013 (Tso31-like)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O185 (TSO45-type)'",
+   "message": "internal_id: \"O185\" in \"O185 (TSO45-type)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O188'",
+   "message": "internal_id: \"O188\" in \"O188\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L078'",
+   "message": "internal_id: \"L078\" in \"L078\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L148'",
+   "message": "internal_id: \"L148\" in \"L148\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L098'",
+   "message": "internal_id: \"L098\" in \"L098\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L022'",
+   "message": "internal_id: \"L022\" in \"L022\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L105'",
+   "message": "internal_id: \"L105\" in \"L105\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L106'",
+   "message": "internal_id: \"L106\" in \"L106\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L147'",
+   "message": "internal_id: \"L147\" in \"L147\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L107'",
+   "message": "internal_id: \"L107\" in \"L107\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L080'",
+   "message": "internal_id: \"L080\" in \"L080\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L004'",
+   "message": "internal_id: \"L004\" in \"L004\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L100'",
+   "message": "internal_id: \"L100\" in \"L100\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O159'",
+   "message": "internal_id: \"O159\" in \"O159\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L023'",
+   "message": "internal_id: \"L023\" in \"L023\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L071'",
+   "message": "internal_id: \"L071\" in \"L071\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L065'",
+   "message": "internal_id: \"L065\" in \"L065\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L038'",
+   "message": "internal_id: \"L038\" in \"L038\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O181'",
+   "message": "internal_id: \"O181\" in \"O181\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O178'",
+   "message": "internal_id: \"O178\" in \"O178\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L029'",
+   "message": "internal_id: \"L029\" in \"L029\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L092'",
+   "message": "internal_id: \"L092\" in \"L092\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L130'",
+   "message": "internal_id: \"L130\" in \"L130\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L034'",
+   "message": "internal_id: \"L034\" in \"L034\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O167'",
+   "message": "internal_id: \"O167\" in \"O167\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L064'",
+   "message": "internal_id: \"L064\" in \"L064\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L069'",
+   "message": "internal_id: \"L069\" in \"L069\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L134'",
+   "message": "internal_id: \"L134\" in \"L134\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L046'",
+   "message": "internal_id: \"L046\" in \"L046\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O184'",
+   "message": "internal_id: \"O184\" in \"O184\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L114'",
+   "message": "internal_id: \"L114\" in \"L114\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L062'",
+   "message": "internal_id: \"L062\" in \"L062\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L030'",
+   "message": "internal_id: \"L030\" in \"L030\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O175'",
+   "message": "internal_id: \"O175\" in \"O175\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L033'",
+   "message": "internal_id: \"L033\" in \"L033\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O172 (mixed gene)'",
+   "message": "internal_id: \"O172\" in \"O172 (mixed gene)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L056'",
+   "message": "internal_id: \"L056\" in \"L056\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L084'",
+   "message": "internal_id: \"L084\" in \"L084\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L131'",
+   "message": "internal_id: \"L131\" in \"L131\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L141'",
+   "message": "internal_id: \"L141\" in \"L141\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L104'",
+   "message": "internal_id: \"L104\" in \"L104\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L007'",
+   "message": "internal_id: \"L007\" in \"L007\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L028'",
+   "message": "internal_id: \"L028\" in \"L028\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L093'",
+   "message": "internal_id: \"L093\" in \"L093\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O164'",
+   "message": "internal_id: \"O164\" in \"O164\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L077'",
+   "message": "internal_id: \"L077\" in \"L077\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L066'",
+   "message": "internal_id: \"L066\" in \"L066\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O173'",
+   "message": "internal_id: \"O173\" in \"O173\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L086'",
+   "message": "internal_id: \"L086\" in \"L086\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O156'",
+   "message": "internal_id: \"O156\" in \"O156\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L099'",
+   "message": "internal_id: \"L099\" in \"L099\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L021'",
+   "message": "internal_id: \"L021\" in \"L021\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L083'",
+   "message": "internal_id: \"L083\" in \"L083\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L019'",
+   "message": "internal_id: \"L019\" in \"L019\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'Copies relative to single-copy depth'",
+   "message": "names: \"Copies relative to single-copy depth\" in \"Copies relative to single-copy depth\": write \"Copies per haploid genome / Depth relative to single-copy depth\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L096 (mixed gene)'",
+   "message": "internal_id: \"L096\" in \"L096 (mixed gene)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O158'",
+   "message": "internal_id: \"O158\" in \"O158\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L039'",
+   "message": "internal_id: \"L039\" in \"L039\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L001'",
+   "message": "internal_id: \"L001\" in \"L001\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L108'",
+   "message": "internal_id: \"L108\" in \"L108\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L072'",
+   "message": "internal_id: \"L072\" in \"L072\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O163'",
+   "message": "internal_id: \"O163\" in \"O163\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L112'",
+   "message": "internal_id: \"L112\" in \"L112\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L060'",
+   "message": "internal_id: \"L060\" in \"L060\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L027'",
+   "message": "internal_id: \"L027\" in \"L027\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O155'",
+   "message": "internal_id: \"O155\" in \"O155\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L048'",
+   "message": "internal_id: \"L048\" in \"L048\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L076'",
+   "message": "internal_id: \"L076\" in \"L076\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O170'",
+   "message": "internal_id: \"O170\" in \"O170\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L127'",
+   "message": "internal_id: \"L127\" in \"L127\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L085'",
+   "message": "internal_id: \"L085\" in \"L085\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L052'",
+   "message": "internal_id: \"L052\" in \"L052\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L124'",
+   "message": "internal_id: \"L124\" in \"L124\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L122'",
+   "message": "internal_id: \"L122\" in \"L122\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O162'",
+   "message": "internal_id: \"O162\" in \"O162\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L118'",
+   "message": "internal_id: \"L118\" in \"L118\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L020'",
+   "message": "internal_id: \"L020\" in \"L020\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L018'",
+   "message": "internal_id: \"L018\" in \"L018\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L126'",
+   "message": "internal_id: \"L126\" in \"L126\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L088'",
+   "message": "internal_id: \"L088\" in \"L088\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L150'",
+   "message": "internal_id: \"L150\" in \"L150\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L015'",
+   "message": "internal_id: \"L015\" in \"L015\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L016'",
+   "message": "internal_id: \"L016\" in \"L016\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L115'",
+   "message": "internal_id: \"L115\" in \"L115\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L054'",
+   "message": "internal_id: \"L054\" in \"L054\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L152'",
+   "message": "internal_id: \"L152\" in \"L152\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L087'",
+   "message": "internal_id: \"L087\" in \"L087\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L067'",
+   "message": "internal_id: \"L067\" in \"L067\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L101'",
+   "message": "internal_id: \"L101\" in \"L101\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L091'",
+   "message": "internal_id: \"L091\" in \"L091\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O182'",
+   "message": "internal_id: \"O182\" in \"O182\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O183'",
+   "message": "internal_id: \"O183\" in \"O183\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O177'",
+   "message": "internal_id: \"O177\" in \"O177\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L082'",
+   "message": "internal_id: \"L082\" in \"L082\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L145'",
+   "message": "internal_id: \"L145\" in \"L145\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L053 (mixed gene)'",
+   "message": "internal_id: \"L053\" in \"L053 (mixed gene)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L049'",
+   "message": "internal_id: \"L049\" in \"L049\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L121'",
+   "message": "internal_id: \"L121\" in \"L121\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O169'",
+   "message": "internal_id: \"O169\" in \"O169\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'O166'",
+   "message": "internal_id: \"O166\" in \"O166\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L063'",
+   "message": "internal_id: \"L063\" in \"L063\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L008'",
+   "message": "internal_id: \"L008\" in \"L008\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L074'",
+   "message": "internal_id: \"L074\" in \"L074\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L025'",
+   "message": "internal_id: \"L025\" in \"L025\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L045'",
+   "message": "internal_id: \"L045\" in \"L045\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L113'",
+   "message": "internal_id: \"L113\" in \"L113\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L010'",
+   "message": "internal_id: \"L010\" in \"L010\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L044'",
+   "message": "internal_id: \"L044\" in \"L044\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L003'",
+   "message": "internal_id: \"L003\" in \"L003\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L097 (mixed gene)'",
+   "message": "internal_id: \"L097\" in \"L097 (mixed gene)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L073'",
+   "message": "internal_id: \"L073\" in \"L073\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L043'",
+   "message": "internal_id: \"L043\" in \"L043\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L026'",
+   "message": "internal_id: \"L026\" in \"L026\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L009'",
+   "message": "internal_id: \"L009\" in \"L009\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L042 (mixed gene)'",
+   "message": "internal_id: \"L042\" in \"L042 (mixed gene)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L041'",
+   "message": "internal_id: \"L041\" in \"L041\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L075'",
+   "message": "internal_id: \"L075\" in \"L075\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L006'",
+   "message": "internal_id: \"L006\" in \"L006\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 copy-axis",
+   "artist": "Text 'Copies relative to single-copy depth'",
+   "message": "copy-number axis title 'Copies relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'Named loci (n = 10)'",
+   "message": "key entries and row / column labels start in lower case unless they begin with a proper noun or a registered name (data/proper_nouns.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 copy-axis",
+   "artist": "Text 'Copies relative to single-copy depth'",
+   "message": "copy-number axis title 'Copies relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 2.7 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 2.7 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "7 labelled ticks on a log axis (at most six)"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "7 labelled ticks on a log axis (at most six)"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  }
+ ],
+ "n_errors": 137,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.5,
+   "source": "collapse threshold of the study (consistency_rules section 4)"
+  },
+  {
+   "value": 1.5,
+   "source": "collapse threshold of the study (consistency_rules section 4)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_family_loci_depth_summary.tsv",
+   "sha256": "d43d564a15d35fa54956b92ca55a920ab8c335a86dcaf328798152169b1984f2",
+   "mtime": 1797159523.0715234
+  },
+  {
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": 1797159520.484397
+  },
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  }
+ ],
+ "files": {
+  "data": "FigS9_data.tsv",
+  "pdf": "FigS9.pdf",
+  "svg": "FigS9.svg",
+  "png": "FigS9.png",
+  "tif": "FigS9.tif"
+ },
+ "data_sha256": "e17826fe03f4f8e9e8fae1967af32e092c603f0769a8a4ff439ffdd8bab0c076",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS9.grey.png",
+  "protan": "previews/FigS9.protan.png",
+  "deutan": "previews/FigS9.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

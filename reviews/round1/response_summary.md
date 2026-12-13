@@ -1,8 +1,8 @@
 # Response to the referees, revision round 1: summary for the authors (draft)
 
 Rendered from `workflow/11_integration/response_summary_template.md` by `workflow/11_integration/12_render_response.py`.
-Every number below is a key of `results/integrated/key_numbers.tsv` (round-0 values: `withdrawn_r0__*` keys, or the
-`old_value` of `key_numbers_changes.tsv` / `key_numbers_removed.tsv`) or a count of the point-by-point table
+Every number below is a key of `results/integrated/key_numbers.tsv` (round-0 values: the `old_value` of
+`key_numbers_changes_round0.tsv` / `key_numbers_removed_round0.tsv`) or a count of the point-by-point table
 `reviews/round1/response_to_reviewers.tsv`. This is the authors' working summary, not the response letter.
 Decisions only the owner can take are in `reviews/round1/owner_decisions.md`.
 
@@ -32,7 +32,7 @@ Decisions only the owner can take are in `reviews/round1/owner_decisions.md`.
   the candidate tiers are replaced by a descriptive member table (R2-11, R2-12, R1-33, R1-34).
 * **Statistics policy.** No significance test across species: counts, ranges, rank among Taeniidae and gains and
   losses on the species tree. A depletion or expansion call must hold under every denominator, comparator set and
-  definition, and be polarised by outgroups. A single pre-specified like-for-like comparison replaces the
+  definition, and be polarised by outgroups. A single like-for-like comparison, defined in response to review, replaces the
   enrichment tests (R1-26, R3-12, R3-13, R3-14, R3-15, R1-22, R1-25, R1-27).
 * **Repository and reproducibility.** Numbers lint and key-based rendering, render-then-manifest order, distinct
   issue counts, named definitions (R3-27, R3-28, R3-30, R3-31); entry point and stage table, environment locks,
@@ -47,20 +47,20 @@ Decisions only the owner can take are in `reviews/round1/owner_decisions.md`.
 | OAF genes, *T. solium* WBPS19 | 34 | 42 (OAF-only 39, mixed 3); oncA-like unit-bearing 18; union 57 | R1-04, R1-05 |
 | OAF genes, *T. multiceps* | 67 | 86; Taeniidae range 16-86; non-taeniid gene sets with a member 0 | R1-04, R2-22 |
 | OAF genome loci, WBPS assembly (complete) | 52 (15) | 71 (19) | R1-04 |
-| TSOL18 / TSOL16 copies per haploid genome | "single loci" (assembled loci per assembly 1,1,1,1) | read depth 4.5 (4.0-6.5) / 4.1 (3.5-5.1) | R1-08, R2-17 |
+| TSOL18 / TSOL16 copies per haploid genome | "single loci" (assembled loci per assembly 1,1,1,1) | reads (round 2, joint estimates): TSOL18 4-5 complete units per haploid genome by the joint estimate from read depth and the Y69 read fraction across five libraries (4.3, 3.6-5.2); the mapping-free 25-mer estimate from the three Illumina libraries taken alone gives 5-7 (4-7 without the GC-biased GA IIx library); TSOL16 3.9 [3.3-4.9] | R1-08, R2-17 |
 | Strict adhesome, *T. solium*, gene-level topology | 163 | 168 (permissive 356, unchanged) | R3-31 |
-| Strict adhesome, uniform cross-species topology | 155 | 161 | R3-31 |
-| OAF genes with egg evidence | 16 / 34 (TPM / exon-RPM) | spliced, strong 4 / 42; replicated 1 / 42; single library 3 / 42 | R2-08 |
+| Strict adhesome, uniform cross-species topology | 155 | 161 (supplement only in round 2) | R3-31 |
+| OAF genes with egg evidence | 16 / 34 (TPM / exon-RPM) | spliced, strong 5 / 41; replicated 2 / 41; single library 1 / 41 | R2-08 |
 | Extracellular adhesome genes with egg evidence | 96 / 217 "detected" | 13 / 217 with spliced reads | R2-07 |
-| Egg-specific genes, calibrated (secreted or GPI; OAF among them) | 64 (unspliced classes counted) | 16 (8; 5) | R2-05 |
-| Activation-responsive: genome / adhesome / extracellular adhesome | 1,128 / 38 / 29 | 276 / 11 / 8 | R3-18 |
-| Lineage-specificity enrichment | circular test, OR 9.24 | pre-specified, OR 0.552 (95 % CI 0.066-2.062) | R3-15 |
+| Egg-specific genes, calibrated (secreted or GPI; OAF among them) | unspliced classes counted (withdrawn) | 18 (8; 5) | R2-05 |
+| Activation-responsive: genome / adhesome / extracellular adhesome | hard-coded contrasts (withdrawn) | 276 / 11 / 8 | R3-18 |
+| Lineage-specificity enrichment | circular test (withdrawn) | the comparison defined in response to review, OR 0.552 (95 % CI 0.066-2.062) | R3-15 |
 | *T. solium* among Taeniidae | "not an outlier" (standardised score, withdrawn) | OAF rank 4/7 | R1-15, R3-13 |
-| Candidate Tier 1 | 14 genes (OAF 14/14) | withdrawn; member table of 95 units | R1-33 |
+| Candidate Tier 1 | 14 genes | withdrawn; member table of 95 units | R1-33 |
 | WBPS19 models "with wrong exon boundaries" | 9 of 15 | correction supported by RNA at 2; WBPS19 supported against the curated model at 3 | R2-12 |
 | Depleted families (strict) | adhesion_gpcr, claudin, lectin_ctype, tsp1, cub, ldla | call: lectin_ctype; descriptive: adhesion_gpcr, galectin, lectin_any, tsp1, vwa | R1-22, R3-14 |
-| Genome-wide loci, WBPS assembly | not available | 5912 loci, 1467 high-confidence, adhesome set 281 (novel 15) | R1-31 |
-| Locus caller on real genes | synthetic set only | recall 240/249; family-label precision 6.3 % (196/3108) | R1-31, R1-32 |
+| Genome-wide loci, WBPS assembly | not available | 5715 loci, 1450 high-confidence, domain-confirmed set 244 (fixed round-2 rule) | R1-31 |
+| Locus caller on real genes | synthetic set only | recall 240/249; family-label precision 96.3 % (155/161) (domain on the locus; inherited vote label 6.3 % (196/3108)) | R1-31, R1-32 |
 
 ## 3. What was withdrawn
 
@@ -68,11 +68,11 @@ The same items, in the same order, as section 5 of `results/integrated/SYNTHESIS
 
 * "The OAF is the only Taeniidae-specific expansion" and "the sole lineage-specific innovation" (R1-05, R1-06, R2-03).
 * "Taeniidae-restricted", "absent outside Taeniidae"; it becomes "not detected", with its detection limit (R1-03, R2-22).
-* The candidate tiers (first tier 14 genes, OAF 14/14), the
+* The candidate tiers (first tier 14 genes), the
   prioritisation headline claim and "priority vaccine or drug targets" (R1-33, R2-25, R3-16, R2-27).
 * Cross-species rank tests, BH-adjusted values, standardised scores, Cliff's delta and the outlier flag (R1-15, R1-26,
   R3-12, R3-13).
-* The lineage-enrichment test battery, including the circular test (OR 9.24)
+* The lineage-enrichment test battery, including the circular test
   and the wrong-background tests (R3-15).
 * "A single TSOL18-type gene per *Taenia* genome"; "TSOL18 and TSOL16 are single-copy / single loci" (R1-13, R1-14, R2-17).
 * Assembly-based isolate variation; read-backed differences replace it (R2-18, R2-24).
@@ -138,7 +138,7 @@ their canonical point.
 * WP-D (expression): figures (R2-33, R2-37); transfer of stage calls through supported clades; full depth for
   marginal introns.
 * WP-E (gene models): descriptor columns for the member table (R2-26, R2-44); manual review of
-  28 automatic, marginal or unresolved models; curated incumbents without RNA support
+  30 automatic, marginal or unresolved models; curated incumbents without RNA support
   (consistency C42).
 * WP-F / WP-H (scope, statistics): heat map with the comparator rows (R2-36); targeted search of the host-interface
   families (R2-49); TMbed on the remaining species (R3-24); host-similarity sensitivity (R3-39).
@@ -148,8 +148,8 @@ their canonical point.
   recorded commands (R3-02, R3-03, R3-34, R3-36, R3-41). Done in this round: the synthesis template under the numbers
   lint (R3-27) and the module summaries corrected at source (R3-29; `manifests/integration_summary_fixes.tsv`:
   152 fixed, 8 not editable, 6
-  unchanged). Summary lint of this run: 217 of 222 registered
-  claims agree with the key table, 0 disagree, 5
+  unchanged). Summary lint of this run: 229 of 229 registered
+  claims agree with the key table, 0 disagree, 0
   known mismatches sit in read-module notes the integration may not edit.
 
 **Inconsistencies the integration could not remove** (`manifests/integration_round2_observations.tsv`): module 08's
@@ -157,10 +157,10 @@ per-gene outputs and figure data keep the round-0 family call and module 09's ad
 (canonical recounts in `results/integrated/`); the read module's dosage tiers use the round-0 locus list (C36) and it
 has no summary document; module 13's family gene sets omit the mixed genes (C32); module 14's calibrated egg table is
 not its script default, and on the selected gene models its secreted-or-GPI count is
-10, not 8; the Pfam
+9, not 8; the Pfam
 tables predate the nested-family fix (no adhesion or panel family affected); the withdrawn label of TsM_001089500
-remains in notes, code, tables and figure data outside module 11 (1 /
-8 / 44 lines; C38).
+remains in notes, code, tables and figure data outside module 11 (2 /
+1 / 31 lines; C38).
 
 **Writing stage** (27 points, WP-J): vocabulary and framing (R2-01, R2-02,
 R3-25), prior work and novelty (R2-21, R2-14, R2-16, R2-46), localisation (R2-15), sample and stage descriptions
@@ -171,5 +171,6 @@ assemblies; SignalP 6 and NetGPI by hand; letters to the depositors of the cyst 
 whether the 2024 draft was ever public; anchor rule and locus-code migration; deposit and licence; family naming;
 deletion of regenerable data.
 
-**Pending genomes.** The production search of GCA_001870725.1, GCA_002082475.1 and GCA_002221735.1 is still running; their
-loci, saturation checks and reciprocal presence calls are pending (GCA_001870725.1: pending).
+**Pending genomes.** Fixed-rule loci exist for WBPS and GCA_001870725.1 (6253 loci); the Peruvian
+assemblies GCA_002082475.1 and GCA_002221735.1, the cross-assembly comparison of all
+assemblies and the GPU negative control are phase B (pending_phase_B / pending_phase_B).

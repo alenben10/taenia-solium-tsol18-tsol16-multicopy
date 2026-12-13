@@ -1,0 +1,127 @@
+{
+ "table_id": "TableS27",
+ "title": "The claims of this study and where their evidence is shown",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 7,
+   "n_columns": 4,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "no",
+    "topic",
+    "claim",
+    "shown_in"
+   ],
+   "widths_mm": [
+    13.3,
+    46.7,
+    59.7,
+    50.4
+   ]
+  }
+ ],
+ "n_rows": 7,
+ "orientation": "portrait",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "copy_number",
+  "family",
+  "gene_models",
+  "locus",
+  "s_adhesion_census",
+  "s_boundary",
+  "s_comparator_onca_genes",
+  "s_contigs",
+  "s_egg_calibration",
+  "s_genome_collapse",
+  "s_longread",
+  "s_other_gene_structures",
+  "s_read_variants",
+  "s_xsp_copy_number",
+  "stage_taeniids",
+  "stage_tsol",
+  "t_copy_number",
+  "t_named_members",
+  "ts_adhesion_gene_expression",
+  "ts_comparator_calls",
+  "ts_egg_evidence",
+  "ts_gene_models",
+  "ts_genotypes",
+  "ts_host_panel",
+  "ts_junctions",
+  "ts_locus_copy_number",
+  "ts_membership",
+  "ts_mixed_architecture",
+  "ts_unit_species",
+  "ts_variant_reads",
+  "unit_species"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Claims as worded for the paper; each is descriptive and rests on the analyses shown in the listed figures and tables. OAF, FnIII-like oncosphere-antigen family; FnIII, fibronectin type III.",
+   "Copy numbers are per haploid genome from read depth and k-mers in the libraries usable for depth; 'not detected' means that no gene model or locus passed the family rule in that gene set or assembly."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "triage_claims",
+   "path": "reviews/round2/triage/triage_value.md",
+   "kind": "text",
+   "sha256": "8fcb3aa469db60e9da483289614554c63ced93d9bd9fc7b5f1246fb28e2a4bdf",
+   "mtime": "2026-12-12T12:27:42-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "reviews/round2/triage (orchestrator)"
+  },
+  {
+   "name": "structure_verdict",
+   "path": "results/structure/verdict.tsv",
+   "kind": "tsv",
+   "sha256": "8847820a7932ae524553c2fa949d0cb5c41c658e0a89b2cb7146a9c28b8fba28",
+   "mtime": "2026-12-13T10:52:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/15_structure/06_calibrate_verdict.py"
+  },
+  {
+   "name": "key_numbers_r2_gene_models",
+   "path": "results/integrated/gene_models/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "0fbe7c16e649b06b95e34655d976a1f9fb4a5feb018e8861f006168042b9fced",
+   "mtime": "2026-12-13T11:04:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e13_r2_grade.py (WP2-C)"
+  }
+ ],
+ "time": "2026-12-13T11:20:32-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "portrait",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

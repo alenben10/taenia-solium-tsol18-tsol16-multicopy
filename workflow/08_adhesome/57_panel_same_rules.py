@@ -202,7 +202,7 @@ def main():
                                                    "results/adhesome/outgroups/species_tree_20taxa.nwk",
                                                    "results/orthology/species_tree_inferred.nwk",
                                                    "workflow/08_adhesome/species_policy.tsv"]},
-                   panel_membership_run_json=json.load(open(HI / "panel_membership.run.json")).get("oaf_members", {}),
+                   panel_membership_run_json=json.load(open(HI / "panel_membership.run.json")).get("family_membership", {}),
                    rules="51_comparative_effects.py --extra-only: identical library, species policy and stability rule "
                          "as the adhesion families (expansion: every Taeniidae value > max other flatworm and log2 >= 1; "
                          "retained only if it holds under all 4 denominators, M. lignano collapsed and excluded, every "

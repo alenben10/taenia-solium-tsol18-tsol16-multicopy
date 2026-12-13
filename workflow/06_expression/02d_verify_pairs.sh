@@ -6,7 +6,7 @@
 # Usage: 02d_verify_pairs.sh RUN
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 run="$1"; d="$ROOT/data/rnaseq/fastq/$run"; FR="$ROOT/manifests/rnaseq_ena_filereport.tsv"
 expect=$(awk -F'\t' -v r="$run" 'NR==1{for(i=1;i<=NF;i++)h[$i]=i;next} $1==r{print $h["read_count"]}' "$FR")
 sdl=$(cat "$ROOT/data/rnaseq/tmp_sra/$run/sdl.json" 2>/dev/null || true)

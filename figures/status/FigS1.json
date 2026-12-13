@@ -1,0 +1,69 @@
+{
+ "product_id": "FigS1",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "locus_map_tracks",
+   "path": "results/antigen_family/figB_tracks_data.tsv",
+   "kind": "tsv",
+   "sha256": "1aec238fc8a57fad392eb09e93deb3f8668833adccf074e193de87b5c9d0c90f",
+   "mtime": "2026-12-13T05:40:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/fig_maps.py"
+  },
+  {
+   "name": "type18_16_copies",
+   "path": "results/antigen_family/type18_type16_copies_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "b886a9cc08f317dd8b5136d497214f0026a265fbb0d1a9dd2cc6895f62d22756",
+   "mtime": "2026-12-12T05:23:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/41_tip_loci.py"
+  },
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_contigs.py",
+ "time": "2026-12-13T11:18:23-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS1.lint.json",
+  "figures/final/FigS1.pdf",
+  "figures/final/FigS1.png",
+  "figures/final/FigS1.svg",
+  "figures/final/FigS1.tif",
+  "figures/final/FigS1_data.tsv"
+ ],
+ "superseded": []
+}

@@ -16,10 +16,18 @@ from pathlib import Path
 
 import pandas as pd
 
-KEYS = Path(__file__).resolve().parents[2] / "results" / "integrated" / "key_numbers.tsv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import outroot  # noqa: E402
+
+KEYS = outroot.path("results/integrated/key_numbers.tsv")     # follows ADHESOME_INTEGRATED_OUT
 TOPICS = [  # (topic, regex on the key name, what it covers)
-    ("withdrawn", r"^withdrawn_r0__", "round-0 values of claims withdrawn in round 1 (status withdrawn; quoted only in SYNTHESIS sections 5-6)"),
-    ("gene_models", r"^wpe_", "WP-E gene models: member table, evidence classes, support strength / sources, 15-loci comparison, TSOL18, restored genes, integrity, old Tier 1, nomenclature"),
+    # round 2: the module key tables imported by reference (column key_table) come first, by their own prefixes
+    ("module_reads", r"^r2read_", "module 12 key table (results/read_based/r2_key_numbers.tsv; imported by reference)"),
+    ("module_structure", r"^struct_", "module 15 key table (results/structure/r2_key_numbers.tsv; imported)"),
+    ("module_conservation", r"^(dcan_|taenia_cons_|tmul_vs_tsag_)", "module 17 key table (results/conservation/r2_key_numbers.tsv; imported)"),
+    ("module_loci_next", r"^(wbps_|mex_|crossasm_|saturation_)", "locus-team key table (results/loci_next/r2_key_numbers.tsv; imported)"),
+    ("gene_models", r"^(wpe_|r2_units_|round1_units_|r2_fragment_flag|r2_protein_prediction|distinct_genes_range|n_OAF_annotated|n_records_|n_ESTs|n_tsol_genbank|n_family_relevant|junction_spanning|L060_hybrid|seven_contradicted|n_withdrawn_models|n_joined_or|n_gene_groups|n_membership_change|mixed_)",
+     "gene models: member table, evidence classes, support strength / sources, 15-loci comparison, TSOL18, L060 hybrid / L084 fragment, integrity, nomenclature (+ the gene-model team's r2 key table)"),
     ("review", r"^(review_points|response_status)", "referee points (triage) and response status"),
     ("consistency", r"^consistency", "cross-module consistency audit"),
     ("loci", r"^(loci_|locval_|loci__)", "genome-wide locus search, join and validation"),
@@ -31,7 +39,7 @@ TOPICS = [  # (topic, regex on the key name, what it covers)
     ("adhesome", r"^(adhesome|strict_|permissive_|evidence__|integrins|lectins|agpcr|fn3_|ctype_|expanded_|depletion_|lineage_|surface_|curated_models|genes_expression)",
      "adhesome sizes, classes, topology predictions, cross-species rates"),
     ("orthology_host", r"^(orthofinder|genome_no_host|genome_lineage|parasite_specific|screen_|panel_|largefam_)", "orthology, host similarity, screens, host-interface panel"),
-    ("data", r"^(genes_|n_|assembly_|proteome_|flatworm_core|species_policy|library_|draft2024|integrin_pfam|crosswalk|master_rows)",
+    ("data", r"^(genes_|n_|assembly_|proteome_|flatworm_core|species_policy|library_|draft2024|crosswalk|master_rows|membership_freeze)",
      "data sets, completeness, library, crosswalk, master-table size"),
 ]
 

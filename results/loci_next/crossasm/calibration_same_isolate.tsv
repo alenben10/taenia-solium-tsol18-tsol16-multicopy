@@ -1,0 +1,9 @@
+direction	assembly_a	assembly_b	subset	n_loci	present	present_degraded	absent	not_assessable	assessable	false_absent_rate	false_absent_ub95	frac_not_assessable	absent_flank_rule_only	absent_if_wga_asm10	n_present_any	reciprocal	locus_in_b_not_reciprocal	sequence_only_no_locus_in_b	present_no_placement_coords	reciprocal_frac_of_present	wga_spanned_contiguous	present_and_wga_present	present_and_wga_deletion
+tsol_wbps__vs__tsol_mex	tsol_wbps	tsol_mex	all	5715	5482	24	0	209	5506	0.0	0.000544	0.03657	0	0	5506	5191	299	16	0	0.94279	4487	4469	1
+tsol_wbps__vs__tsol_mex	tsol_wbps	tsol_mex	clean	3771	3734	14	0	23	3748	0.0	0.000799	0.006099	0	0	3748	3552	189	7	0	0.947705	3201	3203	1
+tsol_wbps__vs__tsol_mex	tsol_wbps	tsol_mex	high_confidence	1450	1440	8	0	2	1448	0.0	0.002067	0.001379	0	0	1448	1391	56	1	0	0.960635	1239	1240	1
+tsol_wbps__vs__tsol_mex	tsol_wbps	tsol_mex	domain_confirmed_set	244	242	2	0	0	244	0.0	0.012203	0.0	0	0	244	219	25	0	0	0.897541	179	179	0
+tsol_mex__vs__tsol_wbps	tsol_mex	tsol_wbps	all	6253	5606	43	0	604	5649	0.0	0.00053	0.096594	0	0	5649	5217	352	79	1	0.923526	4391	4375	1
+tsol_mex__vs__tsol_wbps	tsol_mex	tsol_wbps	clean	3818	3751	35	0	32	3786	0.0	0.000791	0.008381	0	0	3786	3542	206	37	1	0.935552	3108	3109	1
+tsol_mex__vs__tsol_wbps	tsol_mex	tsol_wbps	high_confidence	1485	1457	16	0	12	1473	0.0	0.002032	0.008081	0	0	1473	1394	71	8	0	0.946368	1180	1181	1
+tsol_mex__vs__tsol_wbps	tsol_mex	tsol_wbps	domain_confirmed_set	241	232	4	0	5	236	0.0	0.012614	0.020747	0	0	236	223	12	1	0	0.944915	165	165	0

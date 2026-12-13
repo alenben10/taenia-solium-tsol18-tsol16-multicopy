@@ -17,7 +17,12 @@ Outputs: results/read_based/library_reproducibility.tsv     pair x set x ratio t
          results/read_based/library_offset_checks.tsv       Illumina-vs-454 offset vs candidate technical causes
          results/read_based/read_level_checks.tsv           read-level (pysam) mismatch / MAPQ / pair checks
          results/read_based/copy_number_cross_library.tsv   one row per locus / array / contig / unit / control
-         results/read_based/af_depth_compatibility.tsv      integer copy numbers compatible with depth + PSV AF
+         results/read_based/af_depth_compatibility.tsv      per library: PSV read counts / fraction and depth ratio at the
+                                                            TSOL18 / TSOL16 sites (the round-1 integer-compatibility
+                                                            columns and rows were removed in the final integration,
+                                                            2026-12-13 - ruling 10, no integer copy number; round-1 copy:
+                                                            superseded_round1/af_depth_compatibility.round1_integer_columns.tsv;
+                                                            joint estimates: r2_copy_number_supported_sets.tsv)
          results/read_based/family_dosage.tsv               tiered dosage, per library + across libraries
 Usage  : nice -n 10 python workflow/12_reads/16_cross_library.py      (1 thread; ~5 min)
 """
@@ -140,11 +145,11 @@ def offset_checks(pts, T, A):
             rows.append(dict(base_, check="overall", stat="median log2(A/B)", value=Q.d.median(),
                              extra=f"frac A<B {np.mean(Q.d < 0):.3f}"))
             # slope over the ratio: Spearman of d with log2 gm
-            rho, p = spearmanr(np.log2(Q.gm), Q.d)
-            rows.append(dict(base_, check="ratio dependence", stat="Spearman rho(d, log2 gm)", value=rho, extra=f"p={p:.2g}"))
+            rho = spearmanr(np.log2(Q.gm), Q.d)[0]  # rank correlation as an effect size; no p (round 2, S3-14)
+            rows.append(dict(base_, check="ratio dependence", stat="Spearman rho(d, log2 gm)", value=rho, extra=""))  # round 2 (S3-14): no p
             # GC
-            rho, p = spearmanr(Q.gc, Q.d)
-            rows.append(dict(base_, check="GC", stat="Spearman rho(d, GC)", value=rho, extra=f"p={p:.2g}"))
+            rho = spearmanr(Q.gc, Q.d)[0]
+            rows.append(dict(base_, check="GC", stat="Spearman rho(d, GC)", value=rho, extra=""))
             terc = pd.qcut(Q.gc, 3, labels=["GC low", "GC mid", "GC high"])
             for t_, g in Q.groupby(terc, observed=True):
                 rows.append(dict(base_, check="GC", stat=f"median d, {t_} tercile (GC {g.gc.min():.2f}-{g.gc.max():.2f})",
@@ -271,6 +276,14 @@ def region_ratio(run, contig, a, b, fai, base, curves, codes):
     return d / B / fac, d / B, gc
 
 
+# The ref_reads / alt_reads of af_depth_compatibility.tsv are READS of a pysam pileup, not the canonical fragment counts
+# of round 2 (r2_variant_counts_summary.tsv; r2_variant_count_definition.tsv); the table is superseded for copy number
+# (r2_superseded_files.tsv). Labelled on every row (final integration, 2026-12-13).
+AF_COUNT_DEFINITION = ("reads of a pysam pileup (overlapping mates of one pair masked to one by pileup's overlap "
+                       "detection), base quality >= 13, MAPQ >= 0, duplicate / secondary / QC-fail records excluded, "
+                       "supplementary records INCLUDED; NOT the canonical fragment count (r2_variant_count_definition.tsv)")
+
+
 def af_counts(run, contig, pos1, ref, alt):
     bam = pysam.AlignmentFile(str(dc.BAMDIR / f"{run}.bam"))
     n_ref = n_alt = n_oth = 0
@@ -357,7 +370,8 @@ def main():
     # extra rows: TSOL18 tandem unit and the rest of contig_01408 (computed from the depth arrays)
     codes, _ = dc.load_concat(dc.REF)
     extra = []
-    for tid, c, a, b, note in (("UNIT|TSOL18_tandem_unit|pathogen_TSM_contig_01408:1-5363", "pathogen_TSM_contig_01408", 0, 5363,
+    # target identifier without "tandem" (review S-050, final integration 2026-12-13; was UNIT|TSOL18_tandem_unit|...)
+    for tid, c, a, b, note in (("UNIT|TSOL18_unit|pathogen_TSM_contig_01408:1-5363", "pathogen_TSM_contig_01408", 0, 5363,
                                 "5,363-bp head-to-tail tandem repeat unit carrying TSOL18 (L050); ratio = copies of the unit per haploid genome"),
                                ("UNIT|TSOL18_downstream|pathogen_TSM_contig_01408:5364-18098", "pathogen_TSM_contig_01408", 5363, 18098,
                                 "rest of contig_01408 after the tandem unit")):
@@ -457,7 +471,7 @@ def main():
     log("cross-library rows", len(X))
 
     # ---------------- 3. depth x allele fraction ----------------
-    sites = [("TSOL18", "tsol_wbps:L050", "UNIT|TSOL18_tandem_unit|pathogen_TSM_contig_01408:1-5363", "pathogen_TSM_contig_01408", 2240, "C", "T",
+    sites = [("TSOL18", "tsol_wbps:L050", "UNIT|TSOL18_unit|pathogen_TSM_contig_01408:1-5363", "pathogen_TSM_contig_01408", 2240, "C", "T",
               "H69Y (AF017788 Y69)"),
              ("TSOL18", "tsol_wbps:L050", "OAF|tsol_wbps:L050|CDS_union", "pathogen_TSM_contig_01408", 2240, "C", "T", "H69Y (AF017788 Y69)"),
              ("TSOL16", "tsol_wbps:L079", "CONTIG|pathogen_TSM_contig_02541", "pathogen_TSM_contig_02541", 4602, "C", "T", "T37M (TSOL16B-type)"),
@@ -475,51 +489,19 @@ def main():
             t = tech_for(st, r_obs)
             sd_tech = t.hw_single_log2 / 1.96 if t is not None else 0.0
             sd = float(np.sqrt(sd_null ** 2 + sd_tech ** 2))
-            res = compat(na, n, r_obs, sd)
-            ll = np.array([x[2] for x in res])
-            mx = ll.max()
-            okN = [x for x in res if x[2] >= mx - 1.92]
-            bestN = res[int(np.argmax(ll))]
             arows.append(dict(antigen=ant, locus=loc, depth_target=tid, site=f"{c}:{p}", variant=lab, sample_id=run,
                               genotype_group=dc.LIBRARIES[run]["genotype_group"], ref_reads=nr, alt_reads=na, other_reads=no,
                               alt_fraction=na / n if n else np.nan, depth_ratio=r_obs, sd_log2_used=sd,
-                              best_N=bestN[0], best_j=bestN[1],
-                              compatible_N=",".join(str(x[0]) for x in okN),
-                              compatible_N_j=";".join(f"{x[0]}:{x[1]}" for x in okN),
-                              depth_only_compatible_N=",".join(str(x[0]) for x in res if x[3] >= max(y[3] for y in res) - 1.92),
-                              assumptions=("copies per haploid genome = depth ratio (homozygous genotype; violated for the SRR522868 pool); "
-                                           "log2 ratio ~ Normal(log2 N, sd) with sd = matched-null spread (+) Peru-pair technical spread; "
-                                           "alt reads ~ Binomial(n, j/N), 1 <= j <= N-1; reads from all copies mapped and sampled equally; "
-                                           "compatible = profile log-likelihood within 1.92 of the maximum (~95 %)")))
+                              assumptions=("depth_ratio = copy_number_cross_library.tsv ratio of the depth target; sd_log2_used = "
+                                           "matched-null spread (+) Peru-pair technical spread on the log2 scale; ref / alt / other = "
+                                           "pileup READS (count_definition). No integer copy number is derived here (final "
+                                           "integration 2026-12-13, ruling 10): the joint estimates are in r2_copy_number_supported_sets.tsv"),
+                              count_definition=AF_COUNT_DEFINITION))
     AF = pd.DataFrame(arows)
-    # joint / intersection rows: Peru genotype 1 = one genotype in two libraries (log-likelihoods summed,
-    # same N and j); "every library" = N compatible in each of the five interpretable libraries separately
-    jrows = []
-    for (ant, tid, lab), g in AF.groupby(["antigen", "depth_target", "variant"], sort=False):
-        per = {}
-        for r in g.itertuples():
-            nr, na = r.ref_reads, r.alt_reads
-            per[r.sample_id] = (na, nr + na, r.depth_ratio, r.sd_log2_used)
-        for jlab, libs in (("joint Peru genotype 1 (SRR646564 + SRR650708; same N and j)", ["SRR646564", "SRR650708"]),):
-            tot = {}
-            for N in range(1, 21):
-                best, bj = -np.inf, None
-                for j in range(0, N + 1):
-                    v = sum(binom.logpmf(per[x][0], per[x][1], min(max(j / N, ERR), 1 - ERR)) +
-                            norm.logpdf(np.log2(per[x][2]), np.log2(N), per[x][3]) for x in libs)
-                    if v > best:
-                        best, bj = v, j
-                tot[N] = (best, bj)
-            mx = max(v[0] for v in tot.values())
-            okN = [N for N, v in tot.items() if v[0] >= mx - 1.92]
-            bN = max(tot, key=lambda N: tot[N][0])
-            jrows.append(dict(antigen=ant, depth_target=tid, variant=lab, sample_id=jlab, best_N=bN, best_j=tot[bN][1],
-                              compatible_N=",".join(map(str, okN)), compatible_N_j=";".join(f"{N}:{tot[N][1]}" for N in okN)))
-        sets_ = [set(map(int, str(x).split(","))) for x in g[g.sample_id.isin(R5)].compatible_N]
-        inter = sorted(set.intersection(*sets_)) if sets_ else []
-        jrows.append(dict(antigen=ant, depth_target=tid, variant=lab, sample_id="N compatible in each of the five interpretable libraries",
-                          compatible_N=",".join(map(str, inter)) if inter else "none (libraries/genotypes differ)"))
-    AF = pd.concat([AF, pd.DataFrame(jrows)], ignore_index=True)
+    # final integration (R, 2026-12-13; C2 open issue 5): the round-1 joint-genotype / every-library integer rows
+    # ('joint Peru genotype 1', 'N compatible in each of the five interpretable libraries') and the columns best_N, best_j,
+    # compatible_N, compatible_N_j, depth_only_compatible_N are no longer written (an integer copy number for TSOL18 /
+    # TSOL16 is not reported: ruling 10); replaced by 52_joint_copy_number.py (r2_copy_number_supported_sets.tsv)
     AF.to_csv(RES / "af_depth_compatibility.tsv", sep="\t", index=False, float_format="%.4f")
     log("AF compatibility done")
 
@@ -635,6 +617,12 @@ def verbal(r):
         s = f"absent/deleted in Peru genotype 1 (both HiSeq libraries < 0.3); {np.median(others):.1f} in the Mexican libraries"
     elif r["single_copy_in_all"]:
         s = f"single copy: inside the single-copy null in all five libraries ({rng_})"
+    elif mn >= 1.5 and str(r.get("named_antigen", "")) in ("TSOL18", "TSOL16"):
+        # ruling 10 (final integration, 2026-12-13): no single copy number and no range ending at the GA IIx raw value for
+        # TSOL18 / TSOL16; the per-library ratios stay in the ratio_* columns
+        lo = np.floor(mn * 2) / 2
+        s = (f"collapsed: >= {lo:g}x single-copy depth in every library; per-library ratios in the ratio_* columns (GA IIx "
+             "raw value only beside its GC diagnostic); copy number: joint likelihood, r2_copy_number_supported_sets.tsv")
     elif mn >= 1.5:
         lo = np.floor(mn * 2) / 2
         s = f"collapsed: >= {lo:g}x single-copy depth in every library; best estimate ~{med:.1f} ({rng_})"

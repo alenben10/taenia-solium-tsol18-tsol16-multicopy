@@ -1,0 +1,108 @@
+{
+ "table_id": "TableS15",
+ "title": "Predicted recall of a diverged homologue under every rate basis",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 252,
+   "n_columns": 12,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "split",
+    "basis",
+    "level",
+    "curve",
+    "n",
+    "ratio",
+    "div",
+    "kind",
+    "div_i",
+    "rec",
+    "rec_i",
+    "mc"
+   ],
+   "widths_mm": [
+    8.5,
+    12.7,
+    20.8,
+    14.4,
+    22.5,
+    31.9,
+    31.8,
+    15.2,
+    30.0,
+    21.0,
+    28.6,
+    29.6
+   ]
+  }
+ ],
+ "n_rows": 252,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Predicted recall: share of homologues diverged by the expected number of substitutions per site that the family rule used in this study would still call, read from the recall curve of simulated sequences (isotonic fit). Expected divergence: genome-wide distance of the split times the rate ratio of the family.",
+   "Interval kinds: inter-quartile range of the pair rates carried through the curve (a range of rates, not a confidence interval); bootstrap interval of the median rate (species-pair cluster bootstrap); prediction interval for a single pair rate; 'sources' names the variance components included. The point value is never quoted without its interval.",
+   "FnIII, fibronectin type III; OAF, FnIII-like oncosphere-antigen family."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "recall_statement",
+   "path": "results/antigen_family/r2_recall_statement.tsv",
+   "kind": "tsv",
+   "sha256": "574878169c26bf89e563194756dc8d3c027c338e0578019b402345521573ce52",
+   "mtime": "2026-12-12T13:01:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  },
+  {
+   "name": "recall_pairs",
+   "path": "results/antigen_family/r2_recall_pairs.tsv",
+   "kind": "tsv",
+   "sha256": "28cb8fbbe7380be79c93b4a35f780a9b739bfaced8ee617126b87d7096ec33db",
+   "mtime": "2026-12-12T13:01:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:14-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS15.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

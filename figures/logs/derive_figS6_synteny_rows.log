@@ -1,0 +1,53 @@
+$ /home/berg/anaconda3/envs/adhesome/bin/python -B /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/derive/figS6_synteny_rows.py
+# cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2
+# exit 0 after 0.5 s
+--- stdout
+           panel  row       tag           row_kind        sequence  window_kb reversed            evidence  shared_anchors
+0          SG001  0.0  tsol_mex              array  MIEF01008989.1      124.1     True              strong             5.0
+9          SG001  1.0      tsag              array   Scaffold00073      392.9    False              strong             6.0
+45         SG001  2.0      tmul              array             LG1      781.4    False           reference             6.0
+83         SG001  3.0      emul           interval     scaffold 03      210.5     True  bracketed interval            16.0
+94         SG001  4.0      egra           interval    chromosome 5      201.5     True  bracketed interval            16.0
+103        SG001  5.0      hmic  outgroup interval    HMN_02_pilon     1123.9     True  bracketed interval            15.0
+174        SG023  0.0  tsol_mex              array  MIEF01001578.1      142.7    False              strong             7.0
+187        SG023  1.0      tsag              array   Scaffold00035      203.6     True              strong             8.0
+202        SG023  2.0      tmul              array             LG1      791.9    False           reference            14.0
+230        SG023  3.0      emul              array     scaffold 02      554.8    False              strong            14.0
+248        SG023  4.0      egra              array    chromosome 3      586.8     True              strong            12.0
+264        SG023  5.0      hmic  outgroup interval    HMN_04_pilon      391.6     True  bracketed interval            12.0
+286        SG129  0.0      tsag              array   Scaffold00078      324.8     True              strong             7.0
+298        SG129  1.0      tasi              array   Scaffold00079      394.9    False              strong             8.0
+307        SG129  2.0      tmul              array             LG5     1208.9    False           reference            14.0
+346        SG129  3.0      emul           interval     scaffold 08      241.5     True  bracketed interval            18.0
+354        SG129  4.0      egra              array    chromosome 9      748.8     True              strong            14.0
+376        SG129  5.0      hmic  outgroup interval    HMN_01_pilon      591.7    False  bracketed interval            10.0
+416        SG133  0.0      tmul              array             LG5      897.1    False           reference             0.0
+439  SG138–SG140  0.0      tmul              array             LG6      790.9    False           reference             0.0
+449  SG014–SG015  0.0      egra              array    chromosome 2      752.5    False     projection_only             0.0
+462        SG078  0.0      emul              array     scaffold 07      627.6    False     projection_only             0.0
+473        SG078  1.0      egra              array    chromosome 7      447.9    False     projection_only             0.0
+           panel        tag                                                                              reason
+171        SG001  tsol_wbps                                                  T. solium drawn by GCA_001870725.1
+172        SG001       tasi                                  evidence class 'inherited': no positional evidence
+173        SG001       htae                                  evidence class 'inherited': no positional evidence
+282        SG023  tsol_wbps                                  evidence class 'inherited': no positional evidence
+283        SG023   tsol_hua                                                  T. solium drawn by GCA_001870725.1
+284        SG023   tsol_pun                                                  T. solium drawn by GCA_001870725.1
+285        SG023       tasi                     more than six rows qualify; sister species T. saginata is drawn
+415        SG129       htae                                  evidence class 'inherited': no positional evidence
+435        SG133       tsag   no array of the group: module 10 placed an anchor interval (bracketed, 8 anchors)
+436        SG133       egra  no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)
+437        SG133       emul  no array of the group: module 10 placed an anchor interval (bracketed, 13 anchors)
+438        SG133       hmic  no array of the group: module 10 placed an anchor interval (bracketed, 10 anchors)
+446  SG138–SG140       egra  no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)
+447  SG138–SG140       emul  no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)
+448  SG138–SG140       hmic   no array of the group: module 10 placed an anchor interval (bracketed, 9 anchors)
+459  SG014–SG015       tmul   no array of the group: module 10 placed an anchor interval (one_sided, 5 anchors)
+460  SG014–SG015       tsag   no array of the group: module 10 placed an anchor interval (one_sided, 9 anchors)
+461  SG014–SG015       emul  no array of the group: module 10 placed an anchor interval (one_sided, 10 anchors)
+492        SG078       tmul   no array of the group: module 10 placed an anchor interval (one_sided, 7 anchors)
+493        SG078       tsag   no array of the group: module 10 placed an anchor interval (one_sided, 7 anchors)
+494        SG078       hmic   no array of the group: module 10 placed an anchor interval (one_sided, 7 anchors)
+
+--- stderr
+

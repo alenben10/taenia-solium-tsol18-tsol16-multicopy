@@ -25,36 +25,67 @@ data/library/library_metadata.tsv.gz	167922786	1	yes	library metadata	deposit: l
 data/library/clusters/	849852881	6	partly (whitelisted provenance files tracked)	c90/c70/c50 representatives and members	deposit: library block
 data/library/records/	903057157	12	partly (whitelisted provenance files tracked)	UniProt records per query	deposit: library block (or regenerable only until UniProt 2027_01)
 data/library/mmseqs/	1720961806	32	partly (whitelisted provenance files tracked)	clustering work files	regenerable
+data/search/tsol_hua_c50/tsol_hua_c50.hits.tsv.gz	354212602	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_hua_self/tsol_hua_self.hits.tsv.gz	1498506	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_mex_c50/tsol_mex_c50.hits.tsv.gz	363124145	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_mex_self/tsol_mex_self.hits.tsv.gz	1548092	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_pun_c50/tsol_pun_c50.hits.tsv.gz	351758598	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_pun_self/tsol_pun_self.hits.tsv.gz	1466995	1	yes	production search hit tables	deposit: search-results block
 data/search/tsol_wbps_c50/tsol_wbps_c50.hits.tsv.gz	349789952	1	yes	production search hit tables	deposit: search-results block
 data/search/tsol_wbps_self/tsol_wbps_self.hits.tsv.gz	1481537	1	yes	production search hit tables	deposit: search-results block
+data/search/tsol_hua_c50/tsol_hua_c50.alnseq.tsv.gz	407537184	1	yes	production search alignment strings	deposit: search-results block
+data/search/tsol_hua_self/tsol_hua_self.alnseq.tsv.gz	2034909	1	yes	production search alignment strings	deposit: search-results block
+data/search/tsol_mex_c50/tsol_mex_c50.alnseq.tsv.gz	424977552	1	yes	production search alignment strings	deposit: search-results block
+data/search/tsol_mex_self/tsol_mex_self.alnseq.tsv.gz	2174706	1	yes	production search alignment strings	deposit: search-results block
+data/search/tsol_pun_c50/tsol_pun_c50.alnseq.tsv.gz	409201861	1	yes	production search alignment strings	deposit: search-results block
+data/search/tsol_pun_self/tsol_pun_self.alnseq.tsv.gz	2063873	1	yes	production search alignment strings	deposit: search-results block
 data/search/tsol_wbps_c50/tsol_wbps_c50.alnseq.tsv.gz	416563026	1	yes	production search alignment strings	deposit: search-results block
 data/search/tsol_wbps_self/tsol_wbps_self.alnseq.tsv.gz	2138024	1	yes	production search alignment strings	deposit: search-results block
-data/search/tsol_mex_c50/result/	0	0	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_hua_c50/result/	436319375	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_hua_self/result/	2531756	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_mex_c50/result/	461899591	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_mex_self/result/	2749264	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_pun_c50/result/	437980311	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
+data/search/tsol_pun_self/result/	2579238	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
 data/search/tsol_wbps_c50/result/	449575648	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
 data/search/tsol_wbps_self/result/	2572933	3	partly (whitelisted provenance files tracked)	mmseqs resultDB	deposit if size allows (re-extraction without GPU)
-data/search/tsol_mex_c50/aln/	152291	6	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_hua_c50/aln/	926014484	36	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_hua_self/aln/	88202871	31	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_mex_c50/aln/	967860963	39	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_mex_self/aln/	100840676	34	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_pun_c50/aln/	933732751	36	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_pun_self/aln/	89991919	31	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
 data/search/tsol_wbps_c50/aln/	949126960	37	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
 data/search/tsol_wbps_self/aln/	94923470	32	partly (whitelisted provenance files tracked)	mmseqs alignment DBs	regenerable
+data/search/tsol_hua_c50/db/	365346366	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
+data/search/tsol_hua_self/db/	365346367	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
 data/search/tsol_mex_c50/db/	416586829	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
+data/search/tsol_mex_self/db/	416586830	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
+data/search/tsol_pun_c50/db/	369848420	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
+data/search/tsol_pun_self/db/	369848421	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
 data/search/tsol_wbps_c50/db/	388555369	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
 data/search/tsol_wbps_self/db/	388555370	15	partly (whitelisted provenance files tracked)	mmseqs query/ORF DBs	regenerable
 data/search/targetdb/	857891658	33	partly (whitelisted provenance files tracked)	mmseqs target DBs (manifests tracked)	regenerable from the library
-data/search_validation/	8820443850	2603	partly (whitelisted provenance files tracked)	validation search/locus runs (summaries, params, run records tracked)	regenerable; summaries tracked
+data/search_validation/	11122113238	9152	partly (whitelisted provenance files tracked)	validation search/locus runs (summaries, params, run records tracked)	regenerable; summaries tracked
 data/genomes/	279009100	23	partly (whitelisted provenance files tracked)	assemblies (checksums tracked)	public (WBPS19/NCBI); FCS-cleaned FASTA to deposit
 data/annotation/	389450099	37	partly (whitelisted provenance files tracked)	gene models (checksums tracked)	public (WBPS19/NCBI)
 data/proteomes/	183812830	54	partly (whitelisted provenance files tracked)	proteomes (checksums tracked)	public (UniProt/WBPS)
 data/outgroups/	923639343	4122	partly (whitelisted provenance files tracked)	outgroup proteomes (checksums tracked)	public
 data/pfam/	4307361684	8	partly (whitelisted provenance files tracked)	Pfam 39.0 HMMs (checksums tracked)	public
-data/orthology/	1709563761	127564	partly (whitelisted provenance files tracked)	OrthoFinder working directories	deposit: Orthogroups/ and trees only
-data/antigen_family/	22416915223	2014	partly (whitelisted provenance files tracked)	antigen-family searches and alignments	deposit: OAF block (HMMs, trees); rest regenerable
+data/orthology/	1709564023	127564	partly (whitelisted provenance files tracked)	OrthoFinder working directories	deposit: Orthogroups/ and trees only
+data/antigen_family/	22721917744	2104	partly (whitelisted provenance files tracked)	antigen-family searches and alignments	deposit: OAF block (HMMs, trees); rest regenerable
 data/topology/	4949322000	143	partly (whitelisted provenance files tracked)	DeepSig/TMbed/PredGPI predictions	deposit: gene-level tables (predictions only)
-data/rnaseq/	158538423605	3331	partly (whitelisted provenance files tracked)	RNA-seq reads, salmon outputs (meta tracked)	reads: SRA/ENA; quant.sf to deposit (expression block)
-data/reads/	75687648346	945	partly (whitelisted provenance files tracked)	genomic reads and BAMs (meta tracked)	SRA/ENA; BAMs regenerable
-data/xspecies_expression/	47667966032	851	partly (whitelisted provenance files tracked)	cross-species RNA-seq (meta tracked)	SRA/ENA; quant to deposit
+data/rnaseq/	160998477120	4053	partly (whitelisted provenance files tracked)	RNA-seq reads, salmon outputs (meta tracked)	reads: SRA/ENA; quant.sf to deposit (expression block)
+data/reads/	89805912247	1933	partly (whitelisted provenance files tracked)	genomic reads and BAMs (meta tracked)	SRA/ENA; BAMs regenerable
+data/xspecies_expression/	50915978558	1067	partly (whitelisted provenance files tracked)	cross-species RNA-seq (meta tracked)	SRA/ENA; quant to deposit
 data/assembly_qc/	4291661841	8575	partly (whitelisted provenance files tracked)	compleasm runs	regenerable; summary in results/assembly_qc
 data/reads/meta/papers/	851742	10	yes	full-text paper downloads (licence not checked)	not redistributed
 data/xspecies_expression/meta/papers/	1091210	11	yes	full-text paper downloads (licence not checked)	not redistributed
-results/integrated/work/	53537098	15	yes	regenerable work files (DIAMOND DBs, SAM, FASTA copies)	regenerable (module 11)
+results/integrated/work/	55204866	31	yes	regenerable work files (DIAMOND DBs, SAM, FASTA copies)	regenerable (module 11)
+results/integrated/gene_models/work/	33544381	64	yes	gene-model tool caches and logs (DeepSig/PredGPI/TMbed/hmmer; machine paths; ignored since round 2, S3-06)	regenerable (workflow/11_integration/gene_models); cache reused in place
+data/smoke/	139170648	1	partly (whitelisted provenance files tracked)	module-11 smoke-test input bundle (S3-26; tests/smoke/BUNDLE.tsv)	deposit item (Z5); make smoke-bundle
+results/expression/splice_evidence/junctions_genomewide.tsv.gz	30697228	1	yes	> 10 MB table (ignored since round 2)	deposit: expression block
+results/loci_next/r2_key_numbers.tsv.lock	0	1	yes	transient lock file of a concurrent writer	never tracked
 results/domains/ctel.pfam.clansubset.raw.tsv	4872607	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
 results/domains/ctel.pfam.clansubset.tsv	3358330	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
 results/domains/egra.pfam.raw.tsv	3587232	1	yes	Pfam per-domain tables	deposit: gene-level tables; regenerable (05_domains)
@@ -124,9 +155,10 @@ results/expression/salmon_gene_counts.tsv	3205123	1	yes	salmon count/TPM matrice
 results/expression/salmon_gene_tpm.tsv	2887681	1	yes	salmon count/TPM matrices	deposit: expression block
 results/expression/salmon_transcript_counts.tsv	3204923	1	yes	salmon count/TPM matrices	deposit: expression block
 results/expression/salmon_transcript_tpm.tsv	2887687	1	yes	salmon count/TPM matrices	deposit: expression block
-results/read_based/targets.tsv	30049571	1	yes	> 10 MB table	deposit: gene-level tables
-results/read_based/locus_depth_copy_number.tsv	32180400	1	yes	> 10 MB table	deposit: gene-level tables
-results/orthology/taeniid_expansion_screen_units.tsv	21429670	1	yes	> 10 MB table	deposit: orthology block
+results/read_based/targets.tsv	30049430	1	yes	> 10 MB table	deposit: gene-level tables
+results/read_based/locus_depth_copy_number.tsv	61907982	1	yes	> 10 MB table	deposit: gene-level tables
+results/orthology/taeniid_expansion_screen_units.tsv	21429707	1	yes	> 10 MB table	deposit: orthology block
 results/antigen_family/blast_presence_bitscore_rethreshold.tsv	18041159	1	yes	> 10 MB table	deposit: OAF block
-manifests/rnaseq_est_records.tsv	22794506	1	yes	22.8 MB per-record EST table	deposit: expression block
+manifests/rnaseq_est_records.tsv	24395194	1	yes	22.8 MB per-record EST table	deposit: expression block
 reviews/round1/reviewer3/scratch/	16574997	314	yes	reviewer scratch (reviewer3/scratch/repo is a full repository copy)	not tracked
+reviews/round2/reviewer3/scratch/	692840	25	yes	reviewer scratch (reviewer3/scratch/repo is a full repository copy)	not tracked

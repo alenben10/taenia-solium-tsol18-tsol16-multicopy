@@ -1,0 +1,2777 @@
+LOCUS       AF017788                 579 bp    mRNA    linear   INV 15-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSOL18 mRNA, complete cds.
+ACCESSION   AF017788
+VERSION     AF017788.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 579)
+  AUTHORS   Gauci,C.G., Flisser,A. and Lightowlers,M.W.
+  TITLE     A Taenia solium oncosphere protein homologous to host-protective
+            Taenia ovis and Taenia saginata 18 kDa antigens
+  JOURNAL   Int. J. Parasitol. 28 (5), 757-760 (1998)
+   PUBMED   9650055
+REFERENCE   2  (bases 1 to 579)
+  AUTHORS   Lightowlers,M.W., Flisser,A., Gauci,C.G., Heath,D.D., Jensen,O. and
+            Rolfe,R.
+  TITLE     Vaccination against cysticercosis and hydatid disease
+  JOURNAL   Parasitol. Today (Regul. Ed.) 16 (5), 191-196 (2000)
+   PUBMED   10782077
+REFERENCE   3  (bases 1 to 579)
+  AUTHORS   Gauci,C.G., Lightowlers,M.W. and Flisser,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-AUG-1997) Veterinary Science, The University of
+            Melbourne, 250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..579
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /note="common names: Human tapeworm; porcine
+                     cysticercosis."
+     CDS             20..412
+                     /note="contains putative N-terminal secretory signal and
+                     one fibronectin type III domain; similar to host-protective
+                     T. ovis (To18) and T. saginata (TSA-18) 18 kDa antigens"
+                     /codon_start=1
+                     /product="activated oncosphere TSOL18"
+                     /protein_id="AAD09326.1"
+                     /translation="MVCRFALIFLVAVVLASGDRTFGDDIFVPYLRCFALSATEIGVFW
+                     DAGEMVGHGVEEIKVKVEKAIHPYKIWNATVSANNGKVIIRDLKAKTIYRVDVDGYRNE
+                     IMVFGSQRFATTLPKKQIKHKKVRRS"
+ORIGIN
+        1 gacgttcacg acgacgaaga tggtgtgtcg gtttgctctc atcttcttgg tggccgtcgt
+       61 tttggcgagc ggtgaccgaa cattcggcga cgatattttc gtgccatacc ttcgctgctt
+      121 cgcccttagc gctaccgaaa ttggggtgtt ttgggatgct ggagagatgg ttggccatgg
+      181 cgtagaggag atcaaagtga aagtagaaaa agcaatacac ccatacaaga tctggaatgc
+      241 aacagtcagc gcgaacaatg gaaaagtcat catcagagac ttgaaggcga agacaattta
+      301 cagagtggac gtagacggtt atcgaaacga aatcatggtg tttggttcgc agcgtttcgc
+      361 gacaacactt ccgaaaaagc agatcaagca caagaaggtc cgaagatcgt agacgctagc
+      421 atcgaaccta aagtttgcgc ggagcaggca atgcacctgt cgtcaatcat ttgcaagtaa
+      481 acaagtataa tgagaccttt catgttaacg aataaatctt cgattacaaa tacagggtgt
+      541 tagtaatgct aaaaaaaaaa aaaaaaaaaa aaaaaaaaa
+//
+LOCUS       AF267115                 772 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-1A mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267115
+VERSION     AF267115.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 772)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 772)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..772
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             1..762
+                     /note="contains putative N terminal secretory signal, two
+                     putative fibronectin type III domains, and hydrophobic C
+                     terminus; similar to Taenia ovis 45W and Taenia saginata
+                     TSA9 host-protective antigens; alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-1A"
+                     /protein_id="AAK31940.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSREVGREQPLHSLFLWGPPFSTK
+                     IGLSWDRGAFSEDGDKVLTLKAALTSDPNNTKTTYQILGYGRATLKGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTPLDDTNPMENYFHWGPVTNQSIQVSWDQLDPEDARSMIVTLT
+                     AEMASNPSVERSESAIPSVGRITVDGLMPDTLYIATLTVLENGRQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatccc gggaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 ccgttttcta cgaaaattgg cctaagttgg gacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 cagattcttg gctatggacg tgccactctt aaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acaccgctcg acgacacaaa tcctatggaa aactacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcta gacccggagg acgcacgttc tatgatagtc
+      481 acattgacgg cagagatggc ttctaacccc agtgtggaaa gatcggagtc tgcaatcccc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgacattg
+      601 accgtattgg aaaatggacg gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ct
+//
+LOCUS       AF267116                 772 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-2A mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267116
+VERSION     AF267116.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 772)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 772)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..772
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             1..762
+                     /note="contains putative N terminal secretory signal, two
+                     putative fibronectin type III domains, and hydrophobic C
+                     terminus; similar to Taenia ovis 45W and Taenia saginata
+                     TSA9 host-protective antigens; alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-2A"
+                     /protein_id="AAK31941.1"
+                     /translation="MASQFHLILLLTSILAGNHEATSWKVGREQPLHSFFHWVPPFSTA
+                     IGLSWDRGAFSEDGDKVLTLKAALTSDPNNTKATYQILGYGRATLEGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTPLDDEYDKKNYFHWGPVTNQSIQVSWDQEIPVEASGMIVTLT
+                     AEMASKPSVERSESARFSVGRITVDGLMPDTLYIATLKVLKDGRQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacgag
+       61 gcaacatcct ggaaagtggg aagagagcaa ccactacaca gcttctttca ttgggttcct
+      121 ccgttttcta cggcaattgg cctaagttgg gacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa ggcaacatat
+      241 cagattcttg gctatggacg tgccactctt gaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acaccgctcg acgatgaata tgataagaaa aattacttcc actggggtcc tgtgactaat
+      421 caatccattc aagtaagttg ggatcaggaa atcccggtgg aagcaagcgg tatgatagtc
+      481 acattgacgg cagagatggc ttccaagccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgacattg
+      601 aaagtattga aagatggacg gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ct
+//
+LOCUS       AF267117                 772 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-3A mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267117
+VERSION     AF267117.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 772)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 772)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..772
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             1..762
+                     /note="contains putative N terminal secretory signal, two
+                     putative fibronectin type III domains, and hydrophobic C
+                     terminus; similar to Taenia ovis 45W and Taenia saginata
+                     TSA9 host-protective antigens; alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-3A"
+                     /protein_id="AAK31942.1"
+                     /translation="MASQFHLILLLTSILAGNHEATSRKVGREQPLHSLFLWGPAFSTE
+                     IGLSWYRGAFSEDGDKVLTLKAALTSDPNNTKTTYAKLSRGSVTLEGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTSLDDEDPMENYFHWGPVTNQSIQVSWDQQIPGEESSMIVTLT
+                     AEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATLTVLKYGQQFLNSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacgag
+       61 gcaacatccc ggaaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 gcgttttcta cggaaattgg cctaagttgg tacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattga gcagaggaag tgtcactctt gaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acatcgctcg acgacgaaga tcctatggaa aactacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcaa ataccggggg aagaaagttc tatgatagtc
+      481 acattgacgg cagagatggt ttccaagccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgatggactg atgcccgaca cactatatat tgcgacattg
+      601 acagtattga aatatggaca gcaattcctc aactccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ct
+//
+LOCUS       AF267118                 772 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-5A mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267118
+VERSION     AF267118.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 772)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 772)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..772
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             1..762
+                     /note="contains putative N terminal secretory signal, two
+                     putative fibronectin type III domains, and hydrophobic C
+                     terminus; similar to Taenia ovis 45W and Taenia saginata
+                     TSA9 host-protective antigens; alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-5A"
+                     /protein_id="AAK31943.1"
+                     /translation="MASQFHLILLLTSILAGNHEATSRKVGREQPLHSLFLWGPAFSTE
+                     IGLSWYRGAFSEDGDKVLTLKAALTSDPNNTKTTYAKLSRGSVTLEGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTSLDDEDPMENYFHWGPVTNQSIQVSWDQQIPGEESSMIVTLT
+                     AEMASNPSVERSESARFSVGRITVDGLMPDTLYIATVTALEDGQQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacgag
+       61 gcaacatccc ggaaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 gcgttttcta cggaaattgg cctaagttgg tacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattga gcagaggaag tgtcactctt gaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acatcgctcg acgacgaaga tcctatggaa aactacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcaa ataccggggg aagaaagttc tatgatagtc
+      481 acattgacgg cagagatggc ttctaacccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgactgtg
+      601 accgcattgg aagatggaca gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc gt
+//
+LOCUS       AF267119                 548 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-4B mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267119
+VERSION     AF267119.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 548)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 548)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..548
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             1..459
+                     /note="contains putative N terminal secretory signal, two
+                     putative fibronectin type III domains, and hydrophobic C
+                     terminus; similar to Taenia ovis 45W and Taenia saginata
+                     TSA9 host-protective antigens; alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-4B"
+                     /protein_id="AAK31944.1"
+                     /translation="MASQLCLILLVTSVLALDYRESISTEPPLFYFYWGPVTNQSIQVS
+                     WDQLDPEETRNAIITLTAEMASNPSVERSESARVDVGEVTVDGLTPGTLYIATVTVLQE
+                     GRQFFNSKRYIRTLESGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtccc aattgtgcct cattctgttg gtgacttcag ttttagcttt ggactacaga
+       61 gaatccatca gcacggaacc tccgctattc tacttctatt ggggtcctgt gactaatcaa
+      121 tccattcaag taagttggga tcagctagat ccggaggaaa cacgcaatgc gataatcaca
+      181 ctgacggcag agatggcttc aaaccccagt gtggaaagat cggagtctgc gcgcgtcgat
+      241 gtgggagagg tcactgttga cggactgacg cccggcacac tatatattgc gactgtgaca
+      301 gtattgcaag agggacggca attcttcaac tccaaaagat acattcgaac actggaaagt
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcgtc ggtcaatgcc
+      481 catttccaaa ccacctatct tgatccaatc tcacgtccca tgacttgcct gtttgcacca
+      541 cctccttc
+//
+LOCUS       AF267120                 469 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-5B mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267120
+VERSION     AF267120.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 469)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 469)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..469
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             1..459
+                     /note="contains putative N terminal secretory signal, two
+                     putative fibronectin type III domains, and hydrophobic C
+                     terminus; similar to Taenia ovis 45W and Taenia saginata
+                     TSA9 host-protective antigens; alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-5B"
+                     /protein_id="AAK31945.1"
+                     /translation="MASQFHLILLLTSILAGNHEATSHEDPMENYFHWGPVTNQSIQVS
+                     WDQQIPGEESSMIVTLTAEMASNPSVERSESARFSVGRITVDGLMPDTLYIATVTALED
+                     GQQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacgag
+       61 gcaacatccc acgaagatcc tatggaaaac tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagcaaata ccgggggaag aaagttctat gatagtcaca
+      181 ttgacggcag agatggcttc taaccccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgttga cggactgatg cccgacacac tatatattgc gactgtgacc
+      301 gcattggaag atggacagca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcct
+//
+LOCUS       AF267121                 684 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-1B mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267121
+VERSION     AF267121.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 684)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 684)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..684
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             21..479
+                     /note="contains putative N terminal secretory signal, two
+                     putative fibronectin type III domains, and hydrophobic C
+                     terminus; similar to Taenia ovis 45W and Taenia saginata
+                     TSA9 host-protective antigens; alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-1B"
+                     /protein_id="AAK31946.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSHTNPMENYFHWGPVTNQSIQVS
+                     WDQLDPEDARSMIVTLTAEMASNPSVERSESAIPSVGRITVDGLMPDTLYIATLTVLEN
+                     GRQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 gaaacattgg tcgtgtagag atggcgtctc agttccactt gattctattg ctgacttcaa
+       61 ttttggctgg aaaccacaag gcaacatccc acacaaatcc tatggaaaac tacttccact
+      121 ggggtcccgt gactaatcaa tccattcaag taagttggga tcagctagac ccggaggacg
+      181 cacgttctat gatagtcaca ttgacggcag agatggcttc taaccccagt gtggaaagat
+      241 cggagtctgc aatccccagt gtaggaagga tcactgttga cggactgatg cccgacacac
+      301 tatatattgc gacattgacc gtattggaaa atggacggca attcctcact tccaccagag
+      361 acattcgaac actgaaaact ggccatggcg gagtaacagt cgtgacgact agtggatctg
+      421 gtatagcctc cgcaatactt ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa
+      481 cactcgcctc ggtcaatgcc catttccaaa ccacctatct tgatccaatc tcacgtccca
+      541 tgacttgcct gtttgcacca cctccttcta ccttgcacgc attcatggtg tggggaatgc
+      601 cccactccct actcattctt gcacaactaa tattggtttg acacctcttg atggataacc
+      661 actgaatgac aagtaaacga attc
+//
+LOCUS       AF267122                 178 bp    mRNA    linear   INV 19-OCT-2001
+DEFINITION  Taenia solium activated oncosphere TSO45-1C mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AF267122
+VERSION     AF267122.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="Mexico"
+     CDS             1..168
+                     /note="variant of TSO45-1A lacking exon II and III;
+                     alternatively spliced"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45-1C"
+                     /protein_id="AAK31947.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSRHGGVTVVTTSGSGIASAILGL
+                     LFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatccc gccatggcgg agtaacagtc gtgacgacta gtggatctgg tatagcctcc
+      121 gcaatacttg gactcctctt cacttgcacg gtgctagtcc tcgcttgaac actcgcct
+//
+LOCUS       AF267123                1735 bp    DNA     linear   INV 12-APR-2001
+DEFINITION  Taenia solium TSO45-1A (TS045-1) gene, complete cds; alternatively
+            spliced.
+ACCESSION   AF267123
+VERSION     AF267123.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 1735)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 1735)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..1735
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="adult"
+                     /geo_loc_name="Mexico"
+                     /note="causes neurocysticercosis in humans and porcine
+                     cysticercosis"
+     gene            1..1735
+                     /gene="TS045-1"
+     mRNA            join(<1..70,252..554,1103..1393,1610..>1707)
+                     /gene="TS045-1"
+                     /product="TSO45-1A"
+     CDS             join(1..70,252..554,1103..1393,1610..1707)
+                     /gene="TS045-1"
+                     /note="alternatively spliced; similar to Taenia ovis 45W
+                     antigen"
+                     /codon_start=1
+                     /product="TSO45-1A"
+                     /protein_id="AAK31938.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSREVGREQPLHSLFLWGPPFSTK
+                     IGLSWDRGAFSEDGDKVLTLKAALTSDPNNTKTTYQILGYGRATLKGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTPLDDTNPMENYFHWGPVTNQSIQVSWDQLDPEDARSMIVTLT
+                     AEMASNPSVERSESAIPSVGRITVDGLMPDTLYIATLTVLENGRQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatccc gtaagttgta ctttctcctt caaatcttga caatatgggt gttggatcat
+      121 ttgttcaatt ctctattctg cttaaagcag gccataagca cttgcaatgt agtacattcc
+      181 ctgagttaga agacaccaca caccactgga aaactgtttc ggtctgattt gcactttgta
+      241 ttcttttaaa ggggaagtgg gaagagagca accactacac agcctctttc tttggggtcc
+      301 tccgttttct acgaaaattg gcctaagttg ggacaggggt gcatttagtg aggatgggga
+      361 caaagttcta acattaaagg cagcgctgac ttctgacccc aataacacaa agacaacata
+      421 tcagattctt ggctatggac gtgccactct taaaggactg acgcccaata cctcatacat
+      481 tgtgactgcg acggcaaatt taagtggaaa cacaattctg gtattgagaa aacatattca
+      541 tacaccgctc gacggtaagc taatgcttat gaatttacgg ttaaatgcta caccgcatta
+      601 agccattcat tggccctcat cagaagaaac agcgactgtc tttcttacac taatgcattc
+      661 tttgacttcc cactgcgtgc caatacttag caaacaaccg ctaagcgttt cctctgtaac
+      721 gcacaattac aaggagcagt ttggtcattc tcacaggtgg gagtgtgtgg tccacatgtc
+      781 cactaatcca tcatcatcgg tcaccttcat cttggcatgc agacttgact cttcttaatg
+      841 aacaacattt gtactcccac acacaccaca ttctgtgaaa gtgtggcctg cttgcaaagc
+      901 acgtagaaga ggcattgttc aggacgctta ctctgcatag tcgctttcac tcactttgaa
+      961 ctcaccagag tctcgtttcg tggagaagta gtaacctcac acttcatcgg ttgcaacagt
+     1021 gtaggcagat gtggggagca ccactgagca gttgcctcgg ctaattaaca ctaatcctat
+     1081 tttgctaatt atacaattgc agacacaaat cctatggaaa actacttcca ctggggtccc
+     1141 gtgactaatc aatccattca agtaagttgg gatcagctag acccggagga cgcacgttct
+     1201 atgatagtca cattgacggc agagatggct tctaacccca gtgtggaaag atcggagtct
+     1261 gcaatcccca gtgtaggaag gatcactgtt gacggactga tgcccgacac actatatatt
+     1321 gcgacattga ccgtattgga aaatggacgg caattcctca cttccaccag agacattcga
+     1381 acactgaaaa ctggtaagct agtccacgtg gttatgctct caatgtcaca tcgcggtgta
+     1441 ttattcaccg acatctgtca gaagaggcat cgactgcact tcttacacaa gcgcactgtt
+     1501 tgtgtttacc actgggcgcc tattttgagt gctcattact aaacacttca ttgtcgagtg
+     1561 acgtgcatgc cttgcatgac acaattacca gaatatttcc tctacacagg ccatggcgga
+     1621 gtaacagtcg tgacgactag tggatctggt atagcctccg caatacttgg actcctcttc
+     1681 acttgcacgg tgctagtcct cgcttgaaca ctcgcctcgg tcaatgccca tttcc
+//
+LOCUS       AF267124                1815 bp    DNA     linear   INV 12-APR-2001
+DEFINITION  Taenia solium TSO45-4B (TSO45-4) gene, complete cds; alternatively
+            spliced.
+ACCESSION   AF267124
+VERSION     AF267124.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 1815)
+  AUTHORS   Gauci,C.G. and Lightowlers,M.W.
+  TITLE     Alternative splicing and sequence diversity of transcripts from the
+            oncosphere stage of Taenia solium with homology to the 45W antigen
+            of Taenia ovis
+  JOURNAL   Mol. Biochem. Parasitol. 112 (2), 173-181 (2001)
+   PUBMED   11223124
+REFERENCE   2  (bases 1 to 1815)
+  AUTHORS   Gauci,C. and Lightowlers,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAY-2000) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..1815
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="adult"
+                     /geo_loc_name="Mexico"
+                     /note="causes neurocysticercosis in humans and porcine
+                     cysticercosis"
+     gene            1..1815
+                     /gene="TSO45-4"
+     mRNA            join(<1..70,279..578,1122..1412,1629..>1726)
+                     /gene="TSO45-4"
+                     /product="TSO45-4B"
+     CDS             join(1..70,279..578,1122..1412,1629..1726)
+                     /gene="TSO45-4"
+                     /note="alternatively spliced; similar to Taenia ovis 45W
+                     antigen"
+                     /codon_start=1
+                     /product="TSO45-4B"
+                     /protein_id="AAK31939.1"
+                     /translation="MASQLCLILLVTSVLALDYRESIRTVAVERPLRDIFHWGPLFPDG
+                     IGLRWDQEVFDLSHRDLTLTAVATSGSKSEVTESANLNEGGVTLKGLTPNSSYIVTATA
+                     NLGENTTIVLRKTIHTPANGTEPPLFYFYWGPVTNQSIQVSWDQLDPEETRNAIITLTA
+                     EMASNPSVERSESARVDVGEVTVDGLTPGTLYIATVTVLQEGRQFFNSKRYIRTLESGH
+                     GGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtccc aattgtgcct cattctgttg gtgacttcag ttttagcttt ggactacaga
+       61 gaatccatca gtaagttgta tctttacctt tagatcttat gagaatgtgc gcgaaatcat
+      121 ttgttgaatg caaactttgc atcaaagcag gctataagca gttgcgttgt attgcaatca
+      181 ctcatcttgg gggacttgtg ctctcaggtc gaagataaat gtgattggca ccactgaata
+      241 gccgcttagg ctgattagca ctttcgtatt tttaagaggg acagtggcag tggagcgacc
+      301 actgcgtgac atcttccact ggggtcctct gtttcctgac ggcattggcc taagatggga
+      361 ccaggaagta tttgatttgt cccatagaga tctcacatta acggcagtgg caacttctgg
+      421 ctcaaaatcc gaagtgacag aaagtgcgaa cctcaatgaa ggaggcgtca ctcttaaagg
+      481 actaacgccc aatagctcat acattgtgac tgcgacggca aatctaggtg aaaacacgac
+      541 tattgtattg agaaaaacta ttcatacacc ggccaacggt aagctgatcc gtatgaatgt
+      601 acagttaaat gccacaccgg atgatgctat gcattagcat ttatcagaag ggagagccac
+      661 tgcctttctt acgcaaaagt attgtttaag ctcaccactg tgtaccaata cttagcactc
+      721 aatgctgaac gtttcctctg taacgcacaa atacaaggag caatgtggtc attcttatga
+      781 gtggaagagt gtagtcgaca tgtccactaa tacgtcatca tcggtcatct tcatcttgtt
+      841 atgcaggctt gtatcttgtt gataaacatc aattttgctc ccacccccat ccctttccga
+      901 agaagtgtgg tctgcttcaa agtaagtagg agaggtatat tttggatagt acctttcact
+      961 caccttgaac tcactaaagg ttcgtgtcgt atcgtgtagt ggagaagagg aaacctcaca
+     1021 cttcgtcgga tgcaacagta tagacaaatg caatgggtat tactgagtag tcacacttgc
+     1081 tggttaacac tattcctatt ttgtaaaacg tacaattcca ggcacggaac ctccgctatt
+     1141 ctacttctat tggggtcctg tgactaatca atccattcaa gtaagttggg atcagctaga
+     1201 tccggaggaa acacgcaatg cgataatcac actgacggca gagatggctt caaaccccag
+     1261 tgtggaaaga tcggagtctg cgcgcgtcga tgtgggagag gtcactgttg acggactgac
+     1321 gcccggcaca ctatatattg cgactgtgac agtattgcaa gagggacggc aattcttcaa
+     1381 ctccaaaaga tacattcgaa cactggaaag tggtaagcta tttcacgaga ttaggctctc
+     1441 aatgtcacat cgaggtgtat tcttcacaga catttgtcag aagaggcatc gactgcactt
+     1501 cttacacaag cgcactgttt gtgtttacca ctgggcgcct attttgagtg ctcattacta
+     1561 aacacttcgt tgtcgagtga cgtgcatgcc ttgcatgaca caattaccag aatatttcct
+     1621 ctacacaggc catggcggag taacagtcgt gacgactagt ggatctggta tagcctccgc
+     1681 aatacttgga ctcctcttca cttgcacggt gctagtcctc gcttgaacac tcgcgtcggt
+     1741 caatgcccat ttccaaacca cctatcttga tccaatctca cgtcccatga cttgcctgtt
+     1801 tgcaccacct ccttc
+//
+LOCUS       AF523825                 795 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-A1 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523825
+VERSION     AF523825.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Cai,X.P., Jia,W.Z. and Zheng,Y.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Reseach
+            Institute, CAAS, 11 Xujiaping, Yanchangbu, Lanzhou, Gansu 730046,
+            China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-A1"
+                     /protein_id="AAM88216.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSWKVGREQPLHSLFLWGPAFSTE
+                     IGLSWYRGAFSEDGDKVLTLKAALTSDPNNTKTTYAKLSRGSVTLKGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTSLDDTNPMKNYFHWGPVTNQSIQVSWDQQIPGEESSMIVTLT
+                     AEMASNPSVERSESARFSVGRITVDGLMPDTLYIATVTALEDGQQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct ggaaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 gcgttttcta cggaaattgg cctaagttgg tacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattga gcagaggaag tgtcactctt aaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acatcgctcg acgacacaaa tcctatgaaa aactacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcaa ataccggggg aagaaagttc tatgatagtc
+      481 acattgacgg cagagatggc ttctaacccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgactgtg
+      601 accgcattgg aagatggaca gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AF523826                 795 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-A3 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523826
+VERSION     AF523826.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Zheng,Y.D., Jia,W.Z. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Reseach
+            Institute, CAAS, 11 Xujiaping, Yanchangbu, Lanzhou, Gansu 730046,
+            China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-A3"
+                     /protein_id="AAM88217.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSWKVGREQPLHSLFLWGPAFSTE
+                     IGLSWYRGAFSEDGDKVLTLKAALTSDPNNTKTTYAKLSRGSVTLKGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTSLDDTNPMKNYFHWGPVTNQSIQVSWDQQIPGEESSMIVTLT
+                     AEMASNPSVERSESARFSVGRITVDGLMPDTLYIATLKVLKDGRQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct ggaaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 gcgttttcta cggaaattgg cctaagttgg tacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattga gcagaggaag tgtcactctt aaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acatcgctcg acgacacaaa tcctatgaaa aactacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcaa ataccggggg aagaaagttc tatgatagtc
+      481 acattgacgg cagagatggc ttctaacccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgacattg
+      601 aaagtattga aagatggacg gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AF523827                 795 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-A7 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523827
+VERSION     AF523827.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Zheng,Y.D., Jia,W.Z. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Reseach
+            Institute, CAAS, 11 Xujiaping, Yanchangbu, Lanzhou, Gansu 730046,
+            China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-A7"
+                     /protein_id="AAM88218.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSWKVGREQPLHSLFLWGPAFSTE
+                     IGLSWYRGAFSEDGDKVLTLKAALTSDPNNTKTTYAKLSRGSVTLKGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTPLDDEDAKKNFFHWGPVTNQSIQVSWDQQTPGEESSLIVTLT
+                     AEMASKPSVERSESARFSVGRITVDGLMPDTLYIATLTVLEDGRQFLNSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct ggaaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 gcgttttcta cggaaattgg cctaagttgg tacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattga gcagaggaag tgtcactctt aaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acaccgctcg acgatgaaga tgctaagaaa aatttcttcc actggggtcc tgtgactaat
+      421 caatccattc aagtaagttg ggatcagcaa acaccggggg aagaaagttc tttgatagtc
+      481 acattaacgg cagagatggc ttccaagccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgacattg
+      601 acagtattgg aagatggacg gcaattcctc aactccacca gagatattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AF523828                 795 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-A6 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523828
+VERSION     AF523828.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Cai,X.P., Jia,W.Z. and Zheng,Y.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Reseach
+            Institute, CAAS, 11 Xujiaping, Yanchangbu, Lanzhou, Gansu 730046,
+            China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-A6"
+                     /protein_id="AAM88219.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSRKEAREQPLHSLFLWGPPFSTK
+                     IGLSWDRGAFSEDGDKVLTLKAALTSDPNNTKATYQILGYGRATLEGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTPLDDEDPMENYFHWGPVTNQSIQVSWDQLDPEDARSMIVTLT
+                     AEMASKPSVERSESAIPSLGRITVDGLMPDTLYIATLTVLKYGRQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatccc ggaaagaggc aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 ccgttttcta cgaaaattgg cctaagttgg gacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa ggcaacatat
+      241 cagattcttg gctatggacg tgccactctt gaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acaccgctcg acgacgaaga tcctatggaa aactacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcta gacccggagg acgcacgttc tatgatagtc
+      481 acattgacgg cagagatggc ttccaagccc agtgtggaaa gatcggagtc tgcaatcccc
+      541 agtttaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgacattg
+      601 acagtattga aatatggacg gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AF523829                 492 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-B1 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523829
+VERSION     AF523829.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Cai,X.P., Jia,W.Z. and Zheng,Y.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Reseach
+            Institute, CAAS, 11 Xujiaping, Yanchangbu, Lanzhou, Gansu 730046,
+            China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..459
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-B1"
+                     /protein_id="AAM88220.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSYTNPMKNYFHWGPVTNQSIQVS
+                     WDQQIPGEESSMIVTLTAEMASNPSVERSESARFSVGRITVDGLMPDTLYIATVTALED
+                     GQQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct acacaaatcc tatgaaaaac tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagcaaata ccgggggaag aaagttctat gatagtcaca
+      181 ttgacggcag agatggcttc taaccccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgttga cggactgatg cccgacacac tatatattgc gactgtgacc
+      301 gcattggaag atggacagca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcctc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AF523830                 492 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-B3 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523830
+VERSION     AF523830.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Zheng,Y.D., Jia,W.Z. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Reseach
+            Institute, CAAS, 11 Xujiaping, Yanchangbu, Lanzhou, Gansu 730046,
+            China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..459
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-B3"
+                     /protein_id="AAM88221.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSYTNPMKNYFHWGPVTNQSIQVS
+                     WDQQIPGEESSMIVTLTAEMASNPSVERSESARFSVGRITVDGLMPDTLYIATLKVLKD
+                     GRQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct acacaaatcc tatgaaaaac tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagcaaata ccgggggaag aaagttctat gatagtcaca
+      181 ttgacggcag agatggcttc taaccccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgttga cggactgatg cccgacacac tatatattgc gacattgaaa
+      301 gtattgaaag atggacggca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcctc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AF523831                 492 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-B11 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523831
+VERSION     AF523831.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Zheng,Y.D., Jia,W.Z. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Reseach
+            Institute, CAAS, 11 Xujiaping, Yanchangbu, Lanzhou, Gansu 730046,
+            China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..459
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-B11"
+                     /protein_id="AAM88222.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSYTNPMKNYFHWGPVTNQSIQVS
+                     WDQLDPVEASGRIVTLTAEMASNPSVERSESARFSVGRITVDGLMPDTLYIATVTALED
+                     GQQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct acacaaatcc tatgaaaaac tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagctagac ccggtggaag caagcggtag gatagtcaca
+      181 ttgacggcag agatggcttc taaccccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgtcga cggactgatg cccgacacac tatatattgc gactgtgacc
+      301 gcattggaag atggacagca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcctc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AF523865                 795 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-A2 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523865
+VERSION     AF523865.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-A2"
+                     /protein_id="AAM88223.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSWEVGREQPLHSLFLWGPPFSTK
+                     IGLSWYRGAFSEDGDNVLTLKAALTSDPNNTKTTYAKLSRGSVTLKGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTPLDDEDAKKNYFHWGPVTNQSIQVSWDQLDPVEASGRIVTLT
+                     AEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATLKVLKDGRQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct gggaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 ccgttttcta cgaaaattgg cctaagttgg tacaggggtg catttagtga ggatggggac
+      181 aacgttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattga gcagaggaag tgtcactctt aaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acaccgctcg acgatgaaga tgctaagaaa aattacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcta gacccggtgg aagcaagcgg taggatagtc
+      481 acattgacgg cagagatggt ttccaagccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgacattg
+      601 aaagtattga aagatggacg gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AF523866                 795 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-A4 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523866
+VERSION     AF523866.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-A4"
+                     /protein_id="AAM88224.1"
+                     /translation="MASQFHLILLLTSILAGNHEATSWKEAREQPLHSFFLWDPPFSTK
+                     IGLKWCRGAFSEDGDKVLTLKAALTSDPNNTKTTYAKLRRGSVTLEGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTPLDDEDPMENYFHWGLVTNQSIQVSWDQEIPVEASGMIVTLT
+                     AEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATVTALEDGQQFLTSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacgag
+       61 gcaacatcct ggaaagaggc aagagagcaa ccactacaca gcttctttct ttgggatcct
+      121 ccgttttcta cgaaaattgg cctaaaatgg tgcaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattgc gcagaggaag tgtcactctt gaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acaccgctcg acgacgaaga tcctatggaa aactacttcc actggggtct cgtgactaat
+      421 caatccattc aagtaagttg ggatcaggaa atcccggtgg aagcaagcgg tatgatagtc
+      481 acattaacgg cagagatggt ttccaagccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgactgtg
+      601 accgcattgg aagatggaca gcaattcctc acttccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AF523867                 795 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-A5 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523867
+VERSION     AF523867.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-A5"
+                     /protein_id="AAM88225.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSWKVGREQPLHSFFLWDPPFSTK
+                     IGLKWYRGAFSEDGDKVLTLKAALTSDPNNTKTTYAKLRRGSVTLEGLTPNTSYIVTAT
+                     ANLSGNTIMVLRKHIHTPLDDEDAKKNFFHWGPVTNQSIQVSWDQQTPGEESSLIVTLT
+                     AEMASKPSVERSESARFSVGRITVDGLMPDTLYIATLTVLEDGRQFLNSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct ggaaagtggg aagagagcaa ccactacaca gcttctttct ttgggatcct
+      121 ccgttttcta cgaaaattgg cctaaaatgg tacaggggtg catttagtga ggatggggac
+      181 aaagttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattgc gcagaggaag tgtcactctt gaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattatgg tattgagaaa acatattcat
+      361 acaccgctcg acgatgaaga tgctaagaaa aatttcttcc actggggtcc tgtgactaat
+      421 caatccattc aagtaagttg ggatcagcaa acaccggggg aagaaagttc tttgatagtc
+      481 acattaacgg cagagatggc ttccaagccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgacggactg atgcccgaca cactatatat tgcgacattg
+      601 acagtattgg aagatggacg gcaattcctc aactccacca gagatattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AF523868                 492 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-B2 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523868
+VERSION     AF523868.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..459
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-B2"
+                     /protein_id="AAM88226.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSYEDAKKNYFHWGPVTNQSIQVS
+                     WDQLDPVEASGRIVTLTAEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATLKVLKD
+                     GRQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct atgaagatgc taagaaaaat tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagctagac ccggtggaag caagcggtag gatagtcaca
+      181 ttgacggcag agatggtttc caagcccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgttga cggactgatg cccgacacac tatatattgc gacattgaaa
+      301 gtattgaaag atggacggca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcctc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AF523869                 492 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-B8 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523869
+VERSION     AF523869.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..459
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-B8"
+                     /protein_id="AAM88227.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSYEDAKKNYFHWGPVTNQSIQVS
+                     WDQLDPVEASGRIVTLTAEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATVTALED
+                     GQQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct atgaagatgc taagaaaaat tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagctagac ccggtggaag caagcggtag gatagtcaca
+      181 ttgacggcag agatggtttc caagcccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgttga cggactgatg cccgacacac tatatattgc gactgtgacc
+      301 gcattggaag atggacagca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcctc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AF523870                 492 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-B9 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523870
+VERSION     AF523870.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..459
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-B9"
+                     /protein_id="AAM88228.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSYTNPMKNYFHWGPVTNQSIQVS
+                     WDQLDPVEASGRIVTLTAEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATLKVLKD
+                     GRQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct acacaaatcc tatgaaaaac tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagctagac ccggtggaag caagcggtag gatagtcaca
+      181 ttgacggcag agatggtttc caagcccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgttga cggactgatg cccgacacac tatatattgc gacattgaaa
+      301 gtattgaaag atggacggca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcctc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AF523871                 492 bp    mRNA    linear   INV 28-JUL-2002
+DEFINITION  Taenia solium TSO45-B10 mRNA, complete cds, alternatively spliced.
+ACCESSION   AF523871
+VERSION     AF523871.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Cai,X.P., Jia,W.Z. and Zheng,Y.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="activated oncosphere"
+                     /geo_loc_name="China"
+     CDS             1..459
+                     /note="glucoprotein; 45W; alternatively spliced"
+                     /codon_start=1
+                     /product="TSO45-B10"
+                     /protein_id="AAM88229.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSYTDAMKNYFHWGPVTNQSIQVS
+                     WDQQVPGEASARIVTLTAEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATLKVLKD
+                     GRQFLTSTRDIRTLKTGHGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct atacagatgc tatgaaaaat tacttccact ggggtcccgt gactaatcaa
+      121 tccattcaag taagttggga tcagcaagtc ccgggggaag caagtgctag gatagtcaca
+      181 ttgacggcag agatggtttc caagcccagt gtggaaagat cggagtctgc acgcttcagt
+      241 gtaggaagga tcactgttga cggactgatg cccgacacac tatatattgc gacattgaaa
+      301 gtattgaaag atggacggca attcctcact tccaccagag acattcgaac actgaaaact
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctct tcacttgcac ggtgctagtc ctcgcttgaa cactcgcctc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AF525461                 201 bp    mRNA    linear   INV 29-JUL-2002
+DEFINITION  Taenia solium activated oncosphere TSO45W-C1 mRNA, complete cds.
+ACCESSION   AF525461
+VERSION     AF525461.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 201)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (28-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..201
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="China"
+     CDS             1..168
+                     /note="glucoprotein"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45W-C1"
+                     /protein_id="AAM88384.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSCHGGVTVVTTSGSGIASAILGL
+                     LFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct gccatggcgg agtaacagtc gtgacgacta gtggatctgg tatagcctcc
+      121 gcaatacttg gactcctctt cacttgcacg gtgctagtcc tcgcttgaac actcgcctcg
+      181 gtcaatgccc atttccaaac c
+//
+LOCUS       AF525462                 795 bp    mRNA    linear   INV 29-JUL-2002
+DEFINITION  Taenia solium activated oncosphere TSO45W-A12 mRNA, complete cds.
+ACCESSION   AF525462
+VERSION     AF525462.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 795)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (28-JUN-2002) Parasitology, Lanzhou Veterinary Research
+            Institute, CAAS, Xujiaping, Yanchangbu, Lanzhou, Gansu 730046, China
+FEATURES             Location/Qualifiers
+     source          1..795
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="China"
+     CDS             1..762
+                     /note="glucoprotein"
+                     /codon_start=1
+                     /product="activated oncosphere TSO45W-A12"
+                     /protein_id="AAM88385.1"
+                     /translation="MASQFHLILLLTSILAGNHKATSWEVGREQPLHSLFLWGPPFSTE
+                     IGLSWYRGAFSEDGDNVLTLKAALTSDPNNTKTTYAKLSRGSVTLEGLTPNTSYIVTAT
+                     ANLSGNTILVLRKHIHTSLDDEDPMENYFHWGPVTNQSIQVSWDQQIPGEESSMIVTLT
+                     AEMVSKPSVERSESARFSVGRITVDGLMPDTLYIATLTVLKYGQQFLNSTRDIRTLKTG
+                     HGGVTVVTTSGSGIASAILGLLFTCTVLVLA"
+ORIGIN
+        1 atggcgtctc agttccactt gattctattg ctgacttcaa ttttggctgg aaaccacaag
+       61 gcaacatcct gggaagtggg aagagagcaa ccactacaca gcctctttct ttggggtcct
+      121 ccgttttcta cggaaattgg cctaagttgg tacaggggtg catttagtga ggatggggac
+      181 aacgttctaa cattaaaggc agcgctgact tctgacccca ataacacaaa gacaacatat
+      241 gcgaaattga gcagaggaag tgtcactctt gaaggactga cgcccaatac ctcatacatt
+      301 gtgactgcga cggcaaattt aagtggaaac acaattctgg tattgagaaa acatattcat
+      361 acatcgctcg acgacgaaga tcctatggaa aactacttcc actggggtcc cgtgactaat
+      421 caatccattc aagtaagttg ggatcagcaa ataccggggg aagaaagttc tatgatagtc
+      481 acattgacgg cagagatggt ttccaagccc agtgtggaaa gatcggagtc tgcacgcttc
+      541 agtgtaggaa ggatcactgt tgatggactg atgcccgaca cactatatat tgcgacattg
+      601 acagtattga aatatggaca gcaattcctc aactccacca gagacattcg aacactgaaa
+      661 actggccatg gcggagtaac agtcgtgacg actagtggat ctggtatagc ctccgcaata
+      721 cttggactcc tcttcacttg cacggtgcta gtcctcgctt gaacactcgc ctcggtcaat
+      781 gcccatttcc aaacc
+//
+LOCUS       AM774400                 393 bp    mRNA    linear   INV 02-APR-2008
+DEFINITION  Taenia solium mRNA for HP6 protein.
+ACCESSION   AM774400
+VERSION     AM774400.1
+KEYWORDS    hp6 gene; HP6 protein.
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1
+  AUTHORS   Parkhouse,R.M., Bonay,P., Gonzalez,L.M., Ferrer,E., Garate,T.,
+            Aguilar,C.M., Cortez A,M.M. and Harrison,L.J.
+  TITLE     TSOL18/HP6-Tsol, an immunogenic Taenia solium oncospheral adhesion
+            protein and potential protective antigen
+  JOURNAL   Parasitol. Res. 102 (5), 921-926 (2008)
+   PUBMED   18214543
+REFERENCE   2  (bases 1 to 393)
+  AUTHORS   Garate,T.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-JUL-2007) Garate T., Parasitologia, C Nacion
+            Microb-Inst. Salud Carlos III, 28220-Majadahonda, Madrid, 28220,
+            SPAIN
+FEATURES             Location/Qualifiers
+     source          1..393
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /host="Sus scrofa domestica"
+                     /db_xref="taxon:6204"
+                     /tissue_type="gravid proglottid"
+                     /geo_loc_name="Venezuela:Maracay"
+     gene            1..393
+                     /gene="hp6"
+     CDS             1..393
+                     /gene="hp6"
+                     /function="secretion antigen"
+                     /codon_start=1
+                     /product="HP6 protein"
+                     /protein_id="CAO82075.1"
+                     /db_xref="InterPro:IPR013783"
+                     /db_xref="UniProtKB/TrEMBL:A8Y989"
+                     /translation="MVCRFALIFLVAVVLASGDRTFGDDIFVPYLRCFALSATEIGVFW
+                     DAGEMVGHGVEEIKVKVEKAIHPHKIWNATVSANNGKVIIRDLKAKTIYRVDVDGYRNE
+                     IMVFGSQRFATTLPKKQIKHKKVRRS"
+     sig_peptide     1..60
+                     /gene="hp6"
+     mat_peptide     61..390
+                     /gene="hp6"
+                     /product="HP6 protein"
+ORIGIN
+        1 atggtgtgtc ggtttgctct catcttcttg gtggccgtcg ttttggcgag cggtgaccga
+       61 acattcggcg acgatatttt cgtgccatac cttcgctgct tcgcccttag cgctaccgaa
+      121 attggggtgt tttgggatgc tggagagatg gttggccatg gcgtagagga gatcaaagtg
+      181 aaagtagaaa aagcaataca cccacacaag atctggaatg caacagtcag cgcgaacaat
+      241 ggaaaagtca tcatcagaga cttgaaggcg aagacaattt acagagtgga cgtagacggt
+      301 tatcgaaacg aaatcatggt gtttggttcg cagcgtttcg cgacaacact tccgaaaaag
+      361 cagatcaagc acaagaaggt ccgaagatcg tag
+//
+LOCUS       AY147841                 566 bp    mRNA    linear   INV 02-APR-2003
+DEFINITION  Taenia solium oncosphere protein TSOL16A mRNA, complete cds.
+ACCESSION   AY147841
+VERSION     AY147841.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 566)
+  AUTHORS   Gauci,C. and Lightowlers,M.W.
+  TITLE     Molecular cloning of genes encoding oncosphere proteins reveals
+            conservation of modular protein structure in cestode antigens
+  JOURNAL   Mol. Biochem. Parasitol. 127 (2), 193-198 (2003)
+   PUBMED   12672528
+REFERENCE   2  (bases 1 to 566)
+  AUTHORS   Gauci,C. and Lightowlers,M.W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-SEP-2002) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..566
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /note="causes neurocysticercosis in humans and porcine
+                     cysticercosis"
+     CDS             1..402
+                     /codon_start=1
+                     /product="oncosphere protein TSOL16A"
+                     /protein_id="AAN74962.1"
+                     /translation="MLLQVCLILLATSALSDGFGEFGESTLSGDTSLRRYTYWSHKGHN
+                     ALLLSWIGSKLAKKGVKYVSVFASPASKPHHIVHKSAGVAKGRILLQGLLANTEYVLTT
+                     QALGNFGPIFVYTLHAKTWQTDANHPQQS"
+ORIGIN
+        1 atgctgcttc aagtttgcct cattttgctg gcgacctccg ccttgtccga tggattcggt
+       61 gaatttggcg aaagtacact ttcgggagac acctcgctga ggagatacac gtattggagt
+      121 cacaagggcc ataatgcact actgctaagt tggattggca gcaagttagc caaaaagggc
+      181 gtcaagtatg tctcagtgtt cgcaagtcca gcctccaaac ctcaccacat cgtgcataaa
+      241 agcgcgggcg tcgcgaaggg acgtatcctt cttcagggat tgctggccaa cacagaatac
+      301 gtgctgacca cacaagcgct aggaaacttc ggtcccattt ttgtttacac acttcacgcc
+      361 aaaacatggc agactgatgc caatcaccct caacaatcat aacttctggg attccattgc
+      421 atgcatccca gcagttctca cttgaatcct ctcgacttca cggagcaggg gatgcatcag
+      481 cagcaatttt ttgtgcccac ttctgcataa tgcaaatcgt cacttgcata actgtcaaat
+      541 gaaaaataca ggtgttgtct cagttg
+//
+LOCUS       AY147842                 568 bp    mRNA    linear   INV 02-APR-2003
+DEFINITION  Taenia solium oncosphere protein TSOL16B mRNA, complete cds.
+ACCESSION   AY147842
+VERSION     AY147842.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 568)
+  AUTHORS   Gauci,C. and Lightowlers,M.W.
+  TITLE     Molecular cloning of genes encoding oncosphere proteins reveals
+            conservation of modular protein structure in cestode antigens
+  JOURNAL   Mol. Biochem. Parasitol. 127 (2), 193-198 (2003)
+   PUBMED   12672528
+REFERENCE   2  (bases 1 to 568)
+  AUTHORS   Gauci,C. and Lightowlers,M.W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-SEP-2002) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..568
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /note="causes neurocysticercosis in humans and porcine
+                     cysticercosis"
+     CDS             1..402
+                     /codon_start=1
+                     /product="oncosphere protein TSOL16B"
+                     /protein_id="AAN74963.1"
+                     /translation="MLLQVCLILLATSALSDGFGEFGESTLSGDTSLRRYMHWSHKGHN
+                     ALLLSWIGSKLAKKGVKYVSVFASPASKPHHIVHKSAGVAKGRILLQGLLANTEYVLTT
+                     QALGNFGPIFVYTLHAKTWQTDANHPQQS"
+ORIGIN
+        1 atgctgcttc aagtttgcct cattttgctg gcgacctccg ccttgtccga tggattcggt
+       61 gaatttggcg aaagtacact ttcgggagac acctcgctga ggagatacat gcattggagt
+      121 cataagggcc ataatgcact actgctaagt tggattggca gcaagttagc caaaaagggc
+      181 gtcaagtatg tctcagtgtt cgcaagtcca gcctccaaac ctcaccacat cgtgcataaa
+      241 agcgcgggcg tcgcgaaggg acgtatcctt cttcagggat tgctggccaa cacagaatac
+      301 gtgctgacca cacaagcgct aggaaacttc ggtcccattt ttgtttacac acttcacgcc
+      361 aaaacatggc agactgatgc caatcaccct caacaatcat aacttctggg attccattgc
+      421 atgcatccca gcagttctca cttgaatcct ctcgacttca cggagcaggg gatgcatcag
+      481 cagcaatttt ttgtgcccac ttctgcataa tgcaaatcgt cacttgcata actgtcaaat
+      541 gaaaaataca ggtgttgtct cagttggc
+//
+LOCUS       AY147843                4388 bp    DNA     linear   INV 02-APR-2003
+DEFINITION  Taenia solium oncosphere protein TSOL16A gene, complete cds.
+ACCESSION   AY147843
+VERSION     AY147843.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 4388)
+  AUTHORS   Gauci,C. and Lightowlers,M.W.
+  TITLE     Molecular cloning of genes encoding oncosphere proteins reveals
+            conservation of modular protein structure in cestode antigens
+  JOURNAL   Mol. Biochem. Parasitol. 127 (2), 193-198 (2003)
+   PUBMED   12672528
+REFERENCE   2  (bases 1 to 4388)
+  AUTHORS   Gauci,C. and Lightowlers,M.W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-SEP-2002) Veterinary Science, University of Melbourne,
+            250 Princes Highway, Werribee, Victoria 3030, Australia
+FEATURES             Location/Qualifiers
+     source          1..4388
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:6204"
+                     /note="causes neurocysticercosis in humans and porcine
+                     cysticercosis"
+     mRNA            join(<347..416,1665..1970,2826..2902,2982..>3094)
+                     /product="oncosphere protein TSOL16A"
+     CDS             join(347..416,1665..1970,2826..2851)
+                     /codon_start=1
+                     /product="oncosphere protein TSOL16A"
+                     /protein_id="AAN74964.1"
+                     /translation="MLLQVCLILLATSALSDGFGEFGESTLSGDTSLRRYTYWSHKGHN
+                     ALLLSWIGSKLAKKGVKYVSVFASPASKPHHIVHKSAGVAKGRILLQGLLANTEYVLTT
+                     QALGNFGPIFVYTLHAKTWQTDANHPQQS"
+ORIGIN
+        1 gtggtgtcta cttagcagca cttaaatcct aaccaacgca aataaacatc caagttggtg
+       61 tcattgtcat cgcgcacctt tgaaataagc gctaacgtta aggtgacatg cacatcacct
+      121 tggggtttca tgacgtgaac tctttttgca tttgcgcctg cagcacagca aaagtgcaaa
+      181 ttggtggtga aatagtccac gcaactcatc gcacagtacg cacgggatac gcatgaagaa
+      241 gtggattagt gggcaaaggt caagccaacc tataggttaa ttgaaatatg catagtttct
+      301 ataaatgctc cattagaggt gaatgcaatg aatttctgct ttcaacatgc tgcttcaagt
+      361 ttgcctcatt ttgctggcga cctccgcctt gtccgatgga ttcggtgaat ttggcggtaa
+      421 gttacctttt catgctcgac tccattaagc gtgcgcgaat gagagtttga caagcagtac
+      481 tatttgtttt gttggtcagt ttctttcact tccctcatga tgcttttgaa gtgtgatgtt
+      541 ggcgctccta gtagaaggca tttactcact ctgtgacccc cagacattgc agtcctcttt
+      601 tcactgtcct gcttgagagt gacgtgcata ttgttcagac cggggaggat atttggtgtt
+      661 aatcggcttc taaacagaaa gtggttgcag ttgttattta aatcggatca gtatcactga
+      721 gcagcacaac cgagtccaca ttttgcccat ttttctgctc ctcttaggtg tcacattgat
+      781 ttccaaggtg ctctcaaaat ggtggccaag attagtgaaa cgatgcacac atttaggttt
+      841 gggcgaccat cagcagtaaa gtggttgccc cttttggcat catggttcac tgtttagccc
+      901 atagggcgcg actgagaatg gttgcgtact ttgtagtgga ataaacgtcg tctcgttggc
+      961 actgcactcc aatgttcgaa cctacgtagg tgtgagtaca aagggaaatg agatggtgca
+     1021 tcgcacctca gatgtaggag gcggtttgtc ataaataggc agtgcattct cagcgtccat
+     1081 gcacatctac tcaagcccat cgtggtttcc tacttgtcaa atgcttcagc tgcaaacagc
+     1141 tccaccactg gcattgctta cctgtccaac ttcaaccatg tcagttgtgg ctgcttattt
+     1201 tgctgttagg tttaaatgaa aagttgatga aatatcatct tcactttaac ctcttgccca
+     1261 tcaaaatcca cgctgcatcc gccttaaagc gggacacaca tttgcattag tcagtggagc
+     1321 tttgacgttc caaagcttca aattgatctc catatttaat cgcagcttca acactaacca
+     1381 ggctgtttaa gtcgacacaa tgctttccgc acagccataa tgtaccttgc atccgttcag
+     1441 tatcacggtg ccttacctaa ttcgactctt gactataatg tgggttgttg ggcattacat
+     1501 ggtaaggcat cctgattgct gtccctagtg caacaaacaa tttaacggtt gcatcgctga
+     1561 attctcttac tctcatcttg tatttttact gcaggaccga acgctccact ctagtggcta
+     1621 ggcgagacga aatgctgaaa acatgcttgc tgtgcctttt ttagaaagta cactttcggg
+     1681 agacacctcg ctgaggagat acacgtattg gagtcacaag ggccataatg cactactgct
+     1741 aagttggatt ggcagcaagt tagccaaaaa gggcgtcaag tatgtctcag tgttcgcaag
+     1801 tccagcctcc aaacctcacc acatcgtgca taaaagcgcg ggcgtcgcga agggacgtat
+     1861 ccttcttcag ggattgctgg ccaacacaga atacgtgctg accacacaag cgctaggaaa
+     1921 cttcggtccc atttttgttt acacacttca cgccaaaaca tggcagactg gcaagtccac
+     1981 tttggccctt atttattgct ttccgttgca cgaattctga gctgacacga gatgatggca
+     2041 taagctggtg agcatggatg aaggagcagg ccacaggctt cgtattgtgt aagtgaggca
+     2101 taaggctacg tcttcaaagc caaagctcat caagttgtga ctgggaaatg agtcaaggat
+     2161 ttcgatttca ctaaccgttt ttcgtcactt acaactccac tgcacgtgtg tacgccctgg
+     2221 tgaggtgaca cgccaaagag ggtaagcaag cttaccgcct gacttgcgca tctacgtcga
+     2281 cagttcaatt agtaagagca tgtaggctaa aagtctgaac gaaatgaact agcctctgtg
+     2341 ggccaaagaa gcttcctgta gctagatgca ttagaatgcc tgtaacacct ttcctgatca
+     2401 acagatattc tgagaccaat catttaagtt catttgaacg ccacggtaag caaaccaaac
+     2461 taatggcagc atcagtctac ctgttcatcc tctacacgtt gagagcgatg aatttagctg
+     2521 ttggagaagt cgagttggac gaatcgaagg caaacggagg taaagtcggt atgtgggcct
+     2581 acgctggata cacagaacta cagcccatca gtaaagtagt gcgcattatc aagctgtgct
+     2641 acttgacttg agggaaccta ctcatgaacg tgcatttgtc acagtatgcc ctacggcata
+     2701 gcatagaacc acgctttgag caaaccacaa tgagatggtc attaatgctc gtcctcatgc
+     2761 atcacacaat taaatggcac aagtctgttg tctggcacca tcactagaat gttttgttca
+     2821 tgcagatgcc aatcaccctc aacaatcata acttctggga ttccattgca tgcatcccag
+     2881 cagttctcac ttgaatcctc tcgtaagttg cattgaatta caaagtgttc atttgtccac
+     2941 cccatatcgt gtagttgcct taaaaatcgc ttcttctgca ggacttcacg gagcagggga
+     3001 tgcatcagca gcaatttttt gtgcccactt ctgcataatg caaatcgtca cttgcataac
+     3061 tgtcaaatga aaaatacagg tgttgtctca gttggcttta cttctttctt ctctgccgac
+     3121 tgtacagaca tcatttagtc gagtcggcaa tgttctaagg cgatttgggg gagacatccc
+     3181 gaaatgctag ataccgaatg gaagacattg cactataaca ttgttacgca gccttgtttg
+     3241 ccgggatccc cttttcgtcc gcgctcagtt ttacaaaagg cagattgaca catgctctga
+     3301 tgccagttta atgcataaat tttccattct caaacactca tttctgatta aagaaattga
+     3361 ttctaaatta gcatttgggg tgagctttag acgcctactt atagaaaatc agtagaggac
+     3421 gaaatatgcg ccactaggtt ttaacattcc aaatgcgtaa ataaagtgca tgagtgtcta
+     3481 gtagccaggt ttctaccaca acaattgcat ttaaaggcaa tcccaaagca caagccttgg
+     3541 gcaaatctat acaagggaaa ttatgacgcc tcggacattt gttgagcaga atttatatat
+     3601 cagcacgttt taaccagttg gtaattacga agaccaactt cgactataag ggacatgtat
+     3661 ccacaccaca caccataagc ggctcctact atgaatggta agctacaaaa aatgctgcca
+     3721 tttgtccacc acaaagatcg aagaaaaatg aaacgcatct tcgggactgc acgggaatcg
+     3781 gcgcctgcgt tgccattgcg gtagccacgg gttgggcgct atctgcgccc ggaagtggaa
+     3841 gtggtgtcgg cgtttattcg aaggaaggct tagtgagagg gagagaaggc gttacgcagt
+     3901 cccctgttat cccgctgtaa aggcggtgtt cgtggcattt gcccgtgcag atttcacgaa
+     3961 acgtgaaata ttgtgcttcg agaattttgt aaaattacct taagagacct gtttgtgggc
+     4021 tttgttcctc cctctgcatc aaggaatgcg gtagcaatgc ctcctcctca ctgtgttagc
+     4081 aagtgaacac tcttgccgtg gactcactgc ttgcatctca cctcgtccgt ctcattccca
+     4141 gtaaacgcca ctcactcact cagcatgctc caacactgac atgtccaaaa gcatcggaga
+     4201 atgtggtggt cgtgcttgaa gctggtcgat gttcacttca tacaaagtgc cagaagtcgt
+     4261 gtagatgagt ggcttctttc taacctttgg caaggagctc atccaagtag cggttaaatt
+     4321 tgttcacgta caaggaaacg gacgggagtc tgattgattc gtgaatctcc agataagcca
+     4381 tcgaattc
+//
+LOCUS       AY379478                 492 bp    mRNA    linear   INV 15-SEP-2003
+DEFINITION  Taenia solium clone 1 glucoprotein TSO45W-4B mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AY379478
+VERSION     AY379478.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-SEP-2003) Parasite Disease, Lanzhou Veterinary
+            Research Institute, CAAS, Xujiaping 11, Yanchangbu, Lanzhou, Gansu
+            730046, PR China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /clone="1"
+                     /dev_stage="activated oncosphere"
+     CDS             1..459
+                     /note="alternatively spliced"
+                     /codon_start=1
+                     /product="glucoprotein TSO45W-4B"
+                     /protein_id="AAQ75028.1"
+                     /translation="MASQLCLILLVTSVLALDYRESISTEPPLFYFYWGPVTNQSIQVS
+                     WDQLNPEETRNAIITLTAEMASNPSVERSESARVDVGEVTVDGLTPGTLYIATVTVLQE
+                     GRQFFNSKRYIRTLESGHGGVTVVTTSGSGIASAILGLLLTCTVLVLA"
+ORIGIN
+        1 atggcgtccc aattgtgcct cattctgttg gtgacttcag ttttagcttt ggactacaga
+       61 gaatccatca gcacggaacc tccgctattc tacttctatt ggggtcctgt gactaatcaa
+      121 tccattcaag taagttggga tcagctaaat ccggaggaaa cacgcaatgc gataatcaca
+      181 ctgacggcag agatggcttc aaaccccagt gtggaaagat cggagtctgc gcgcgtcgat
+      241 gtgggagagg tcactgttga cggactgacg cccggcacac tatatattgc gactgtgaca
+      301 gtattgcaag agggacggca attcttcaac tccaaaagat acattcgaac actggaaagt
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctcc tcacttgcac ggtgctagtc ctcgcttgaa cgctcgcgtc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AY379479                 492 bp    mRNA    linear   INV 15-SEP-2003
+DEFINITION  Taenia solium clone 2 glucoprotein TSO45W-4B mRNA, complete cds;
+            alternatively spliced.
+ACCESSION   AY379479
+VERSION     AY379479.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 492)
+  AUTHORS   Jia,W.Z., Zheng,Y.D. and Cai,X.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-SEP-2003) Parasite Disease, Lanzhou Veterinary
+            Research Institute, CAAS, Xujiaping 11, Yanchangbu, Lanzhou, Gansu
+            730046, PR China
+FEATURES             Location/Qualifiers
+     source          1..492
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /clone="2"
+                     /dev_stage="activated oncosphere"
+     CDS             1..459
+                     /note="alternatively spliced"
+                     /codon_start=1
+                     /product="glucoprotein TSO45W-4B"
+                     /protein_id="AAQ75029.1"
+                     /translation="MASQLCLILLVTSVLALDYRESISTEPPLFYFYWGPVTNQSIQVS
+                     WDQLDPEETRNAIITLTAEMASNPSVERSESARVDVGEVTVDGLTPGTLYIATVTVLQE
+                     GRQFFNSKRYIRTLESGHGGVTVVTTSGSGIASAILGLLLTCTVLVLA"
+ORIGIN
+        1 atggcgtccc aattgtgcct cattctgttg gtgacttcag ttttagcttt ggactacaga
+       61 gaatccatca gcacggaacc tccgctattc tacttctatt ggggtcctgt gactaatcaa
+      121 tccattcaag taagttggga tcagctagat ccggaggaaa cacgcaatgc gataatcaca
+      181 ctgacggcag agatggcttc aaaccccagt gtggaaagat cggagtctgc gcgcgtcgat
+      241 gtgggagagg tcactgttga cggactgacg cccggcacac tatatattgc gactgtgaca
+      301 gtattgcaag agggacggca attcttcaac tccaaaagat acattcgaac actggaaagt
+      361 ggccatggcg gagtaacagt cgtgacgact agtggatctg gtatagcctc cgcaatactt
+      421 ggactcctcc tcacttgcac ggtgctagtc ctcgcttgaa cgctcgcgtc ggtcaatgcc
+      481 catttccaaa cc
+//
+LOCUS       AY752889                 991 bp    mRNA    linear   INV 01-OCT-2006
+DEFINITION  Taenia solium oncosphere protein Tso31a mRNA, complete cds.
+ACCESSION   AY752889
+VERSION     AY752889.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 991)
+  AUTHORS   Mayta,H., Hancock,K., Gilman,R.H., Tsang,V.C.W. and Levine,M.Z.
+  TITLE     Cloning of Taenia solium oncosphere vaccine candidates Tso22 and
+            Tso31
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 991)
+  AUTHORS   Mayta,H., Hancock,K., Gilman,R.H., Tsang,V.C.W. and Levine,M.Z.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-SEP-2004) International Health, Johns Hopkins
+            Bloomberg School of Public Health, 615 N. Wolfe Street Rm W5515,
+            Baltimore, MD 21205, USA
+FEATURES             Location/Qualifiers
+     source          1..991
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="oncosphere"
+                     /geo_loc_name="Peru"
+     CDS             11..772
+                     /codon_start=1
+                     /product="oncosphere protein Tso31a"
+                     /protein_id="AAW88556.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTEPPIGQYFHWGEVDFQS
+                     VSLSWETEKLHSLLDAEITIKAVLTPGPGPERSTIAYLSDGEVTLDGLIPNSSYAVTAA
+                     VVRGKTTILELKKNIQTKVVDKSLIEKFFHWGPITAKSISLRWDLEGQDDLLDGVIQMT
+                     AVRNSDPTSKTTTSEPFSKGKATLDGLVSNSLYAVTVTGLVEGYKYFDFTENIKTLDTG
+                     HGKGGVARTGGFGITSVVVGLLFTCMALVLD"
+     sig_peptide     11..73
+ORIGIN
+        1 accgggatgc atgcgcagtg tgaagatgtc gttccaactg tacctgattc tgttggtaac
+       61 ttcagttttg gctgagaagg acaaagcaac aaccgagccc ccgataggac aatacttcca
+      121 ttggggcgaa gtggatttcc aatccgttag ccttagttgg gaaacagaaa aattgcatag
+      181 tctgcttgat gccgaaatca caataaaggc agtgttgact cctggccccg gacccgagag
+      241 gtcaacaatt gcgtacctca gtgatggaga agttactctt gacggactga ttcccaactc
+      301 atcatacgct gtaactgcgg cagtagtgcg tggcaaaacg acaattctag aactcaagaa
+      361 aaatattcaa acaaaggtcg tcgacaaaag tcttatagaa aagttcttcc attggggtcc
+      421 tatcactgcc aaatcaatta gcctacgttg ggacttggaa ggccaagatg atttactcga
+      481 cggggtaatc caaatgacgg cggtgcggaa ttctgacccc acaagcaaaa cgactacttc
+      541 tgagcccttc agtaaaggga aagcgactct tgacggactg gtgtccaact cattatacgc
+      601 tgtgactgtg acaggactag tagaaggata caaatatttt gatttcacag aaaatattaa
+      661 aactttggac acaggccatg ggaagggagg tgtggcaagg acaggcggat tcggtataac
+      721 ttccgtagtc gttggactcc tcttcacctg catggcacta gtccttgatt aaacccttgc
+      781 gtcgtcaatg ccgatttctc catcatccac tcctacccaa tgtcgagacc aatgatttgc
+      841 agtatttaac acttcattcg acctttcaaa catccttgtc accaggaatt ctccactctc
+      901 tattcattat tctttattta acattaattt aacagcccat gacgggtaga cccgcacgac
+      961 aaatacacga attcgccacc tttaaaaaaa a
+//
+LOCUS       AY752890                 703 bp    mRNA    linear   INV 01-OCT-2006
+DEFINITION  Taenia solium oncosphere protein Tso31b mRNA, complete cds.
+ACCESSION   AY752890
+VERSION     AY752890.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 703)
+  AUTHORS   Mayta,H., Hancock,K., Gilman,R.H., Tsang,V.C.W. and Levine,M.Z.
+  TITLE     Cloning of Taenia solium oncosphere vaccine candidates Tso22 and
+            Tso31
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 703)
+  AUTHORS   Mayta,H., Hancock,K., Gilman,R.H., Tsang,V.C.W. and Levine,M.Z.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-SEP-2004) International Health, Johns Hopkins
+            Bloomberg School of Public Health, 615 N. Wolfe Street Rm W5515,
+            Baltimore, MD 21205, USA
+FEATURES             Location/Qualifiers
+     source          1..703
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="oncosphere"
+                     /geo_loc_name="Peru"
+     CDS             11..484
+                     /codon_start=1
+                     /product="oncosphere protein Tso31b"
+                     /protein_id="AAW88557.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTDKSLIEKFFHWGPITAK
+                     SISLRWDLEGQDDLLDGVIQMTAVRNSDPTSKTTTSEPFSKGKATLDGLVSNSLYAVTV
+                     TGLVEGYKYFDFTENIKTLDTGHGKGGVARTGGFGITSVVVGLLFTCMALVLD"
+     sig_peptide     11..73
+ORIGIN
+        1 accgggatgc atgcgcagtg tgaagatgtc gttccaactg tacctgattc tgttggtaac
+       61 ttcagttttg gctgagaagg acaaagcaac aaccgacaaa agtcttatag aaaagttctt
+      121 ccattggggt cctatcactg ccaaatcaat tagcctacgt tgggacttgg aaggccaaga
+      181 tgatttactc gacggggtaa tccaaatgac ggcggtgcgg aattctgacc ccacaagcaa
+      241 aacgactact tctgagccct tcagtaaagg gaaagcgact cttgacggac tggtgtccaa
+      301 ctcattatac gctgtgactg tgacaggact agtagaagga tacaaatatt ttgatttcac
+      361 agaaaatatt aaaactttgg acacaggcca tgggaaggga ggtgtggcaa ggacaggcgg
+      421 attcggtata acttccgtag tcgttggact cctcttcacc tgcatggcac tagtccttga
+      481 ttaaaccctt gcgtcgtcaa tgccgatttc tccatcatcc actcctaccc aatgtcgaga
+      541 ccaatgattt gcagtattta acacttcatt cgacctttca aacatccttg tcaccaggaa
+      601 ttctccactc tctattcatt attctttatt taacattaat ttaacagccc atgacgggta
+      661 gacccgcacg acaaatacac gaattcgcca cctttaaaaa aaa
+//
+LOCUS       AY752891                 799 bp    mRNA    linear   INV 01-OCT-2006
+DEFINITION  Taenia solium oncosphere protein Tso31c mRNA, complete cds.
+ACCESSION   AY752891
+VERSION     AY752891.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 799)
+  AUTHORS   Mayta,H., Hancock,K., Levine,M.Z., Gilman,R.H. and Tsang,V.C.W.
+  TITLE     Cloning of Taenia solium oncosphere vaccine candidates Tso22 and
+            Tso31
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 799)
+  AUTHORS   Mayta,H., Hancock,K., Levine,M.Z., Gilman,R.H. and Tsang,V.C.W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-SEP-2004) International Health, Johns Hopkins
+            Bloomberg School of Public Health, 615 N. Wolfe Street Rm W5515,
+            Baltimore, MD 21205, USA
+FEATURES             Location/Qualifiers
+     source          1..799
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="oncosphere"
+                     /geo_loc_name="Peru"
+     CDS             11..580
+                     /codon_start=1
+                     /product="oncosphere protein Tso31c"
+                     /protein_id="AAW88558.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTEPPIGQYFHWGEVDFQS
+                     VSLSWETEKLHSLLDAEITIKAVLTPGPGPERSTIAYLSDGEVTLDGLIPNSSYAVTAA
+                     VVRGKTTTSEPFSKGKATLDGLVSNSLYAVTVTGLVEGYKYFDFTENIKTLDTGHGKGG
+                     VARTGGFGITSVVVGLLFTCMALVLD"
+     sig_peptide     11..73
+ORIGIN
+        1 accgggatgc atgcgcagtg tgaagatgtc gttccaactg tacctgattc tgttggtaac
+       61 ttcagttttg gctgagaagg acaaagcaac aaccgagccc ccgataggac aatacttcca
+      121 ttggggcgaa gtggatttcc aatccgttag ccttagttgg gaaacagaaa aattgcatag
+      181 tctgcttgat gccgaaatca caataaaggc agtgttgact cctggccccg gacccgagag
+      241 gtcaacaatt gcgtacctca gtgatggaga agttactctt gacggactga ttcccaactc
+      301 atcatacgct gtaactgcgg cagtagtgcg tggcaaaacg actacttctg agcccttcag
+      361 taaagggaaa gcgactcttg acggactggt gtccaactca ttatacgctg tgactgtgac
+      421 aggactagta gaaggataca aatattttga tttcacagaa aatattaaaa ctttggacac
+      481 aggccatggg aagggaggtg tggcaaggac aggcggattc ggtataactt ccgtagtcgt
+      541 tggactcctc ttcacctgca tggcactagt ccttgattaa acccttgcgt cgtcaatgcc
+      601 gatttctcca tcatccactc ctacccaatg tcgagaccaa tgatttgcag tatttaacac
+      661 ttcattcgac ctttcaaaca tccttgtcac caggaattct ccactctcta ttcattattc
+      721 tttatttaac attaatttaa cagcccatga cgggtagacc cgcacgacaa atacacgaat
+      781 ccgccacctt taaaaaaaa
+//
+LOCUS       AY752892                 700 bp    mRNA    linear   INV 01-OCT-2006
+DEFINITION  Taenia solium oncosphere protein Tso31d mRNA, complete cds.
+ACCESSION   AY752892
+VERSION     AY752892.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 700)
+  AUTHORS   Mayta,H., Hancock,K., Levine,M.Z., Gilman,R.H. and Tsang,V.C.W.
+  TITLE     Cloning of Taenia solium oncosphere vaccine candidates Tso22 and
+            Tso31
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 700)
+  AUTHORS   Mayta,H., Hancock,K., Levine,M.Z., Gilman,R.H. and Tsang,V.C.W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-SEP-2004) International Health, Johns Hopkins
+            Bloomberg School of Public Health, 615 N. Wolfe Street Rm W5515,
+            Baltimore, MD 21205, USA
+FEATURES             Location/Qualifiers
+     source          1..700
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:6204"
+                     /dev_stage="oncosphere"
+                     /geo_loc_name="Peru"
+     CDS             11..481
+                     /codon_start=1
+                     /product="oncosphere protein Tso31d"
+                     /protein_id="AAW88559.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTEPPIGQYFHWGEVDFQS
+                     VSLSWETEKLHSLLDAEITIKAVLTPGPGPERSTIAYLSDGEVTLDGLIPNSSYAVTAA
+                     VVRGKTTILELKKNIQTKVVGHGKGGVARTGGFSITSVVVGLLFTCMALVLD"
+     sig_peptide     11..73
+ORIGIN
+        1 accgggatgc atgcgcagtg tgaagatgtc gttccaactg tacctgattc tgttggtaac
+       61 ttcagttttg gctgagaagg acaaagcaac aaccgagccc ccgataggac aatacttcca
+      121 ttggggcgaa gtggatttcc aatccgttag ccttagttgg gaaacagaaa aattgcatag
+      181 tctgcttgat gccgaaatca caataaaggc agtgttgact cctggccccg gacccgagag
+      241 gtcaacaatt gcgtacctca gtgatggaga agttactctt gacggactga ttcccaactc
+      301 atcatacgct gtaactgcgg cagtagtgcg tggcaaaacg acaattctag aactcaagaa
+      361 aaatattcaa acaaaggtcg tcggccatgg gaagggaggt gtggcaagga caggcggatt
+      421 cagtataact tccgtagtcg ttggactcct cttcacctgc atggcactag tccttgatta
+      481 aacccttgcg tcgtcaatgc cgatttctcc atcatccact cctacccaat gtcgagacca
+      541 atgatttgca gtatttaaca cttcattcga cctttcaaac atccttgtca ccaggaattc
+      601 tccactctct attcattatt ctttatttaa cattaattta acagcccatg acgggtagac
+      661 ccgcacgaca aatacacgaa ttcgccacct ttaaaaaaaa
+//
+LOCUS       DQ861410                2401 bp    DNA     linear   INV 09-JAN-2008
+DEFINITION  Taenia solium oncosphere protein gene, complete cds, alternatively
+            spliced.
+ACCESSION   DQ861410
+VERSION     DQ861410.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 2401)
+  AUTHORS   Mayta,H., Gilman,R.H., Prendergast,E., Castillo,J.P., Tinoco,Y.O.,
+            Garcia,H.H., Gonzalez,A.E. and Sterling,C.R.
+  CONSRTM   Cysticercosis Working Group in Peru
+  TITLE     Nested PCR for specific diagnosis of Taenia solium taeniasis
+  JOURNAL   J. Clin. Microbiol. 46 (1), 286-289 (2008)
+   PUBMED   17989190
+REFERENCE   2  (bases 1 to 2401)
+  AUTHORS   Mayta,H., Gilman,R.H., Garcia,H.H. and Gonzalez,A.E.
+  TITLE     Cloning and characterization of DNA sequences encoding a oncosphere
+            antigen
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 2401)
+  AUTHORS   Mayta,H., Gilman,R.H., Garcia,H.H. and Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-JUL-2006) International Health, Johns Hopkins
+            Bloomberg School of Public Health, 615 N Wolfe Street, Rm W5515,
+            Baltimore, MD 21205, USA
+FEATURES             Location/Qualifiers
+     source          1..2401
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:6204"
+                     /note="PCR_primers=fwd_name: Tso31-F, rev_name: Tso31-R"
+     mRNA            join(<11..95,304..591,1599..1889,2106..>2203)
+                     /product="oncosphere protein Tso31a"
+                     /note="alternatively spliced"
+     mRNA            join(<11..95,304..591,2106..>2203)
+                     /product="oncosphere protein Tso31d"
+                     /note="alternatively spliced"
+     mRNA            join(<11..95,304..540,1740..1889,2106..>2203)
+                     /product="oncosphere protein Tso31c"
+                     /note="alternatively spliced"
+     mRNA            join(<11..95,1599..1889,2106..>2203)
+                     /product="oncosphere protein Tso31b"
+                     /note="alternatively spliced"
+     CDS             join(11..95,304..591,1599..1889,2106..2203)
+                     /note="alternatively spliced"
+                     /codon_start=1
+                     /product="oncosphere protein Tso31a"
+                     /protein_id="ABH07373.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTEPPIGQYFHWGEVDFQS
+                     VSLSWETEKLHSLLDAEITIKAVLTPGPGPERSTIAYLSDGEVTLDGLIPNSSYAVTAA
+                     VVRGKTTILELKKNIQTKVVDKSLIEKFFHWGPITAKSISLRWDLEGQDDLLDGVIQMT
+                     AVRNSDPTSKTTTSEPFSKGKATLDGLVSNSLYAVTVTGLVEGYKYFDFTENIKTLDTG
+                     HGKGGVARTGGFGITSVVVGLLFTCMALVLD"
+     CDS             join(11..95,304..591,2106..2203)
+                     /note="alternatively spliced"
+                     /codon_start=1
+                     /product="oncosphere protein Tso31d"
+                     /protein_id="ABH07376.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTEPPIGQYFHWGEVDFQS
+                     VSLSWETEKLHSLLDAEITIKAVLTPGPGPERSTIAYLSDGEVTLDGLIPNSSYAVTAA
+                     VVRGKTTILELKKNIQTKVVGHGKGGVARTGGFGITSVVVGLLFTCMALVLD"
+     CDS             join(11..95,304..540,1740..1889,2106..2203)
+                     /note="alternatively spliced"
+                     /codon_start=1
+                     /product="oncosphere protein Tso31c"
+                     /protein_id="ABH07375.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTEPPIGQYFHWGEVDFQS
+                     VSLSWETEKLHSLLDAEITIKAVLTPGPGPERSTIAYLSDGEVTLDGLIPNSSYAVTAA
+                     VVRGKTTTSEPFSKGKATLDGLVSNSLYAVTVTGLVEGYKYFDFTENIKTLDTGHGKGG
+                     VARTGGFGITSVVVGLLFTCMALVLD"
+     CDS             join(11..95,1599..1889,2106..2203)
+                     /note="alternatively spliced"
+                     /codon_start=1
+                     /product="oncosphere protein Tso31b"
+                     /protein_id="ABH07374.1"
+                     /translation="MRSVKMSFQLYLILLVTSVLAEKDKATTDKSLIEKFFHWGPITAK
+                     SISLRWDLEGQDDLLDGVIQMTAVRNSDPTSKTTTSEPFSKGKATLDGLVSNSLYAVTV
+                     TGLVEGYKYFDFTENIKTLDTGHGKGGVARTGGFGITSVVVGLLFTCMALVLD"
+ORIGIN
+        1 accgggatgc atgcgcagtg tgaagatgtc gttccaactg tacctgattc tgttggtaac
+       61 ttcagttttg gctgagaagg acaaagcaac aaccggtaag ttgtactttt acatggacgt
+      121 tgaagcattt gttttatcat agcctttgct tcaaggcagg ttacaggcac tttcattcta
+      181 gtgttttcac tcatattgaa cccatcgtat tctcaggcct tagacgaata taacaggtac
+      241 cacctagtag tcattttagc taattaacac ttttcttata ttttaaatgg acaataacaa
+      301 aagagccccc gataggacaa tacttccatt ggggcgaagt ggatttccaa tccgttagcc
+      361 ttagttggga aacagaaaaa ttgcatagtc tgcttgatgc cgaaatcaca ataaaggcag
+      421 tgttgactcc tggccccgga cccgagaggt caacaattgc gtacctcagt gatggagaag
+      481 ttactcttga cggactgatt cccaactcat catacgctgt aactgcggca gtagtgcgtg
+      541 gcaaaacgac aattctagaa ctcaagaaaa atattcaaac aaaggtcgtc ggtaagctaa
+      601 aactattcat tgactttctt tcgaggagat atcgacctcc ttacttacac aagaacattg
+      661 tttacgcaca ctactgggca tctagtatta gcttgcatta ctaacatttg ctctgcaggc
+      721 cactatttcc aaggagtaaa ttagtaatta ttataatgta aggaatgtga tcggcttgtc
+      781 cacaaatcct tcatcgtcag tcattttcat cccggtatac cacctcgaat catgctcata
+      841 aatgttactt acaatcccac tctcgccaag tccctagaag ttgggttttc acaaccgtct
+      901 tgccattagt aatgtttata agaggaggtc aagtaatggg gagtttgaag gactcccaca
+      961 ggcatcattt gtacaatcac cacttcaaaa gtcacaagtt aaacttgtgt caatgaagag
+     1021 ttgtttgaca cttcaatgtt gccaactttt tcttgaactt cttcggccat tcgcagcttc
+     1081 agattcacac ctgcacagca tgacacagtt cgacgtaggg acgaccatag catgcggcca
+     1141 aagaatctgc atcttttaat gggatgctga attctttgac gatcatcacg tcagcatcca
+     1201 caaaactacc gcagttaatg taacgtgctc ttgtttgact gcaataatat cttattattc
+     1261 cgcttcaaat gaatggcatg gaaacccgcg taaatttaat tggagttaac cactggccat
+     1321 gtggcccctg ccactggctc ttttgtcgtt gttgctacaa aaattgggga aaaattactg
+     1381 cttatcacgc acgttgtaga tagtcaattt cgctcatctt gaactcaacc tactgatgtg
+     1441 tgttaggaag gtgggagcct cctacttaaa actactggtt ttaatttatt tacttccttt
+     1501 cacctgttac aacagcctag acaaatgtgc tcggcaccac tgagtagtca ttttggctta
+     1561 ttaacacttt tctcactttg taaatttgac aattttagac aaaagtctta tagaaaagtt
+     1621 cttccattgg ggtcctatca ctgccaaatc aattagccta cgttgggact tggaaggcca
+     1681 agatgattta ctcgacgggg taatccaaat gacggcggtg cggaattctg accccacaag
+     1741 caaaacgact acttctgagc ccttcagtaa agggaaagcg actcttgacg gactggtgtc
+     1801 caactcatta tacgctgtga ctgtgacagg actagtagaa ggatacaaat attttgattt
+     1861 cacagaaaat attaaaactt tggacacagg taagctagta cagatgctca tgctctaaat
+     1921 gccacatcta aggacattct tcatcgacat ttatcagaag aggcattggc tacctttctt
+     1981 acacaattac attgtttaag tccacctctg gacgcctagc attagtgctc gttgctaaac
+     2041 atcttactct tgggagactg gcatgccttg cgtgacataa ttagcagaat gtcttgttta
+     2101 cacaggccat gggaagggag gtgtggcaag gacaggcgga ttcggtataa cttccgtagt
+     2161 cgttggactc ctcttcacct gcatggcact agtccttgat taaacccttg cgtcgtcaat
+     2221 gccgatttct ccatcatcca ctcctaccca atgtcgagac caatgatttg cagtatttaa
+     2281 cacttcattc gacctttcaa acatccttgt caccaggaat tctccactct ctattcatta
+     2341 ttctttattt aacattaatt taacagccca tgacgggtag acccgcacga caaatacacg
+     2401 a
+//
+LOCUS       GU338867                 688 bp    mRNA    linear   INV 13-JUL-2011
+DEFINITION  Taenia solium Tsol15 mRNA, complete cds.
+ACCESSION   GU338867
+VERSION     GU338867.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 688)
+  AUTHORS   Lundstrom,J., Salazar-Anton,F., Sherwood,E., Andersson,B. and
+            Lindh,J.
+  TITLE     Analyses of an expressed sequence tag library from Taenia solium,
+            Cysticerca
+  JOURNAL   PLoS Negl Trop Dis 4 (12), E919 (2010)
+   PUBMED   21200421
+REFERENCE   2  (bases 1 to 688)
+  AUTHORS   Lindh,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-DEC-2009) Parasitology, Swedish Institute for
+            Infectious Disease Control, Solna 17182, Sweden
+FEATURES             Location/Qualifiers
+     source          1..688
+                     /organism="Taenia solium"
+                     /mol_type="mRNA"
+                     /host="pig"
+                     /db_xref="taxon:6204"
+                     /dev_stage="cysticercus"
+     CDS             54..473
+                     /codon_start=1
+                     /product="Tsol15"
+                     /protein_id="ADH29589.1"
+                     /translation="MNASQMLERKETGKTSPLPNFYVSKVGSFFFQLSWNTLSLAESHP
+                     LYINIIATTNRPESKHEQQANFSRGKHDFVGLDSDTLYTVKAEVFGIKGNVFVYNTSVT
+                     TLPLDGKEKLLTTGGSALSSAISMVVFACMAVFFA"
+ORIGIN
+        1 gcacgagggc ggattgcgta aacgtttctg ttctatcgcc tcctattcgc accatgaatg
+       61 caagtcaaat gctagagcgc aaagagacag gaaagacttc accactgcca aacttctacg
+      121 tcagcaaagt gggttcgttc ttctttcagt tgagttggaa taccctcagt ttggctgaat
+      181 cccacccact ttatatcaac ataatcgcaa caactaatcg ccctgaatcc aagcatgaac
+      241 agcaggcaaa cttttcacgg gggaaacatg acttcgtcgg actggattca gacacattgt
+      301 acaccgttaa agcggaagta ttcggaatta aaggcaacgt ttttgtatac aataccagtg
+      361 taacaacact gcccttggac gggaaagaga aactcctaac aactggcggg tctgctttaa
+      421 gttccgcaat ctctatggtc gtgttcgctt gcatggcggt attctttgcg tgactgcaca
+      481 cgtgagtctg tgctaatcac ctgccaaatc atctacatgg gatggtacca cagctacctt
+      541 gcaattttct gacaaatctc ctttccttta cagacttctc tagtgttgag gatgtgcaat
+      601 tcgaaattcc ttcttgttgt aacagtaatc atgtgacttc tgcctgtaga aaacttcgaa
+      661 atggcaaata aaggactttg tcgttttc
+//
+LOCUS       HQ318713                1376 bp    DNA     linear   INV 29-MAR-2011
+DEFINITION  Taenia solium isolate 65 18 kDa oncosphere antigen gene, complete
+            cds.
+ACCESSION   HQ318713
+VERSION     HQ318713.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 1376)
+  AUTHORS   Gonzalez,L.M., Ramiro,R., Garcia,L., Parkhouse,R.M., McManus,D.P.
+            and Garate,T.
+  TITLE     Genetic variability of the 18 kDa/HP6 protective antigen in Taenia
+            saginata and Taenia asiatica: implications for vaccine development
+  JOURNAL   Mol. Biochem. Parasitol. 176 (2), 131-134 (2011)
+   PUBMED   21232558
+REFERENCE   2  (bases 1 to 1376)
+  AUTHORS   Gonzalez,L.M. and Garate,T.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-SEP-2010) Parasitology, Instituto de Salud Carlos III,
+            CNM, Crta. Majadahonda-Pozuelo km 2.2, Majadahonda, Madrid 28220,
+            Spain
+FEATURES             Location/Qualifiers
+     source          1..1376
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="65"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Venezuela"
+     mRNA            join(<24..75,269..574,1133..>1167)
+                     /product="18 kDa oncosphere antigen"
+     CDS             join(24..75,269..574,1133..1167)
+                     /note="TSOL18 protein"
+                     /codon_start=1
+                     /product="18 kDa oncosphere antigen"
+                     /protein_id="ADO86981.1"
+                     /translation="MVCRFALIFLVAVVLASGDRTFGDDIFVPYLRCFALSATEIGVFW
+                     DAGEMVGHGVEEIKVKVEKAIHPHKIWNATVSANNGKVIIRDLKAKTIYRVDVDGYRNE
+                     IMVFGSQRFATTLPKKQIKHKKVRRS"
+ORIGIN
+        1 gcaacacatt cacgacgacg aggatggtgt gtcggtttgc tctcatcttc ttggtggccg
+       61 tcgttttggc gagcggtgag ttgccttttt ttatctccat ctcagacctt tcatgcagtg
+      121 tggatagacg gacactagat gataatggtc tccacctctc acccattgct atcggtgtca
+      181 taacgctagg agtagatgtc ccacattctt agggctttgt gactcgcaat gctcaccaca
+      241 tgcctatcat acaatgcctt tgttttaggt gaccgaacat tcggcgacga tattttcgtg
+      301 ccataccttc gctgcttcgc ccttagcgct accgaaattg gggtgttttg ggatgctgga
+      361 gagatggttg gccatggcgt agaggagatc aaagtgaaag tagaaaaagc aatacaccca
+      421 cacaagatct ggaatgcaac agtcagcgcg aacaatggaa aagtcatcat cagagacttg
+      481 aaggcgaaga caatttacag agtggacgta gacggttatc gaaacgaaat catggtgttt
+      541 ggttcgcagc gtttcgcgac aacacttccg aaaagtgagt tgcatttggc ctacatgcgc
+      601 tgcatctcct agcatgtatt cacacccgtg tcgtcggtgg gagagtttga agtggggagt
+      661 gtggacgtag gtggaggtgg cgtaggatca caggccaccc acgtaggttg gggtgtccca
+      721 agtttggctg caattgcagc agaacacagt ggaccaacgg cagtgtcagc ctcttactca
+      781 gggttctgca caaacgaaat agcatggcag tttgatggaa gtgacactct cgatgcagtg
+      841 aagtccgcct tgtcaaacgg aatgaatggg caagcgagtg gaggtgaagt catcactgcc
+      901 aattgcactg gacagataga aaacactgct tagtggtaaa ctggtgcgtg cgataaggca
+      961 ttttaatggc atgctggatg atacgaacca cacacccccg tcagtagtgg catatgcagc
+     1021 accgtaagtt aggagctata agttggtgct catctctgct catttgcgat ctgagccacc
+     1081 cacatctgcc atgcgccacc atcattggat tgttgttgtt gttattttat agagcagatc
+     1141 aagcacaaga aggtccgaag atcgtagacg ctagcatcga acctaaagta agtcagtaca
+     1201 agttcccact gtttcatggg agtgcaccgg gtttcgtctt tacaaaccac tctttcccac
+     1261 tgcaggtttg cgcggagcag gcaatgcacc tgtcgtcaat catttgcaag taaacaagta
+     1321 taatgagacc tttcatgtta acgaataaat cttcgattac aaatacaggg tgttgg
+//
+LOCUS       KY270461                1379 bp    DNA     linear   INV 27-FEB-2017
+DEFINITION  Taenia solium vaccine antigen (TSOL18) gene, complete cds.
+ACCESSION   KY270461
+VERSION     KY270461.2
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 1379)
+  AUTHORS   Gauci,C.G., Flisser,A. and Lightowlers,M.W.
+  TITLE     A Taenia solium oncosphere protein homologous to host-protective
+            Taenia ovis and Taenia saginata 18 kDa antigens
+  JOURNAL   Int. J. Parasitol. 28 (5), 757-760 (1998)
+   PUBMED   9650055
+REFERENCE   2  (bases 1 to 1379)
+  AUTHORS   Gauci,C. and Lightowlers,M.W.
+  TITLE     Molecular cloning of genes encoding oncosphere proteins reveals
+            conservation of modular protein structure in cestode antigens
+  JOURNAL   Mol. Biochem. Parasitol. 127 (2), 193-198 (2003)
+   PUBMED   12672528
+REFERENCE   3  (bases 1 to 1379)
+  AUTHORS   Gauci,C.G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-NOV-2016) Veterinary and Agricultural Science,
+            University of Melbourne, 250 Princes Hwy, Werribee, Victoria 3030,
+            Australia
+REFERENCE   4  (bases 1 to 1379)
+  AUTHORS   Gauci,C.G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-FEB-2017) Veterinary and Agricultural Science,
+            University of Melbourne, 250 Princes Hwy, Werribee, Victoria 3030,
+            Australia
+  REMARK    Sequence update by submitter
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+            On Feb 27, 2017 this sequence version replaced KY270461.1.
+FEATURES             Location/Qualifiers
+     source          1..1379
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:6204"
+     gene            <20..>1163
+                     /gene="TSOL18"
+     mRNA            join(<20..71,265..570,1129..>1163)
+                     /gene="TSOL18"
+                     /product="vaccine antigen"
+     CDS             join(20..71,265..570,1129..1163)
+                     /gene="TSOL18"
+                     /codon_start=1
+                     /product="vaccine antigen"
+                     /protein_id="AQR06134.2"
+                     /translation="MVCRFALIFLVAVVLASGDRTFGDDIFVPYLRCFALSATEIGVFW
+                     DAGEMVGHGVEEIKVKVEKAIHPHKIWNATVSANNGKVIIRDLKAKTIYRVDVDGYRNE
+                     IMVFGSQRFATTLPKKQIKHKKVRRS"
+ORIGIN
+        1 gacgttcacg acgacgaaga tggtgtgtcg gtttgctctc atcttcttgg tggccgtcgt
+       61 tttggcgagc ggtgagttgc ctttttttat ctccatctca gacctttcat gcagtgtgga
+      121 tagacggaca ctagatgata atggtctcca cctctcaccc attgctatcg gtgtcataac
+      181 gctaggagta gatgtcccac attcttaggg ctttgtgact cgcaatgctc accacatgcc
+      241 tatcatacaa tgcctttgtt ttaggtgacc gaacattcgg cgacgatatt ttcgtgccat
+      301 accttcgctg cttcgccctt agcgctaccg aaattggggt gttttgggat gctggagaga
+      361 tggttggcca tggcgtagag gagatcaaag tgaaagtaga aaaagcaata cacccacaca
+      421 agatctggaa tgcaacagtc agcgcgaaca atggaaaagt catcatcaga gacttgaagg
+      481 cgaagacaat ttacagagtg gacgtagacg gttatcgaaa cgaaatcatg gtgtttggtt
+      541 cgcagcgttt cgcgacaaca cttccgaaaa gtgagttgca tttggcctac atgcgctgca
+      601 tctcctagca tgtattcaca cccgtgtcgt cggtgggaga gtttgaagtg gggagtgtgg
+      661 acgtaggtgg aggtggcgta ggatcacagg ccacccacgt aggttggggt gtcccaagtt
+      721 tggctgcaat tgcagcagaa cacagtggac caacggcagt gtcagcctct tactcagggt
+      781 tctgcacaaa cgaaatagca tggcagtttg atggaagtga cactctcgat gcagtgaagt
+      841 ccgccttgtc aaacggaatg aatgggcaag cgagtggagg tgaagtcatc actgccaatt
+      901 gcactggaca gatagaaaac actgcttagt ggtaaactgg tgcgtgcgat aaggcatttt
+      961 aatggcatgc tggatgatac gaaccacaca cccccgtcag tagtggcata tgcagcaccg
+     1021 taagttagga gctataagtt ggtgctcatc tctgctcatt tgcgatctga gccacccaca
+     1081 tctgccatgc gccaccatca ttggattgtt gttgttgtta ttttatagag cagatcaagc
+     1141 acaagaaggt ccgaagatcg tagacgctag catcgaacct aaagtaagtc agtacaagtt
+     1201 cccactgttt catgggagtg caccgggttt cgtctttaca aaccactctt tcccactgca
+     1261 ggtttgcgcg gagcaggcaa tgcacctgtc gtcaatcatt tgcaagtaaa caagtataat
+     1321 gagacctttc atgttaacga ataaatcttc gattacaaat acagggtgtt agtaatgct
+//
+LOCUS       MK421576                 214 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31a oncosphere protein gene, partial cds.
+ACCESSION   MK421576
+VERSION     MK421576.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 214)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 214)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..214
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31a"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>85
+                     /product="oncosphere protein"
+     CDS             <1..>85
+                     /codon_start=1
+                     /product="oncosphere protein"
+                     /protein_id="QBC88081.1"
+                     /translation="SLYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 tcattatacg ctgtgactgt gacaggacta gtagaaggat acaaatattt tgatttcaca
+       61 gaaaatatta aaactttgga cacaggtaag ctagtacaga tgctcatgct ctaaatgcca
+      121 catctaagga cattcttcat cgacatttat cagaagaggc attggctacc tttcttacac
+      181 aattacattg tttaagtcca cctctggacg ccta
+//
+LOCUS       MK421577                 212 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31b oncosphere protein gene, partial cds.
+ACCESSION   MK421577
+VERSION     MK421577.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..212
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31b"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>83
+                     /product="oncosphere protein"
+     CDS             <1..>83
+                     /codon_start=2
+                     /product="oncosphere protein"
+                     /protein_id="QBC88082.1"
+                     /translation="LYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 attatacgct gtgactgtga caggactagt agaaggatac aaatattttg atttcacaga
+       61 aaatattaaa actttggaca caggtaagct agtacagatg ctcatgctct aaatgccaca
+      121 tctaaggaca ttcttcatcg acatttatca gaagaggcat tggctacctt tcttacacaa
+      181 ttacattgtt taagtccacc tctggacgcc ta
+//
+LOCUS       MK421578                 214 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31c oncosphere protein gene, partial cds.
+ACCESSION   MK421578
+VERSION     MK421578.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 214)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 214)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..214
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31c"
+                     /host="Peru"
+                     /db_xref="taxon:6204"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>85
+                     /product="oncosphere protein"
+     CDS             <1..>85
+                     /codon_start=1
+                     /product="oncosphere protein"
+                     /protein_id="QBC88083.1"
+                     /translation="SLYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 tcattatacg ctgtgactgt gacaggacta gtagaaggat acaaatattt tgatttcaca
+       61 gaaaatatta aaactttgga cacaggtaag ctagtacaga tgctcatgct ctaaatgcca
+      121 catctaagga cattcttcat cgacatttat cagaagaggc attggctacc tttcttacac
+      181 aattacattg tttaagtcca cctctggacg ccta
+//
+LOCUS       MK421579                 212 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31d oncosphere protein gene, partial cds.
+ACCESSION   MK421579
+VERSION     MK421579.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..212
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31d"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>83
+                     /product="oncosphere protein"
+     CDS             <1..>83
+                     /codon_start=2
+                     /product="oncosphere protein"
+                     /protein_id="QBC88084.1"
+                     /translation="LYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 attatacgct gtgactgtga caggactagt agaaggatac aaatattttg atttcacaga
+       61 aaatattaaa actttggaca caggtaagct agtacagatg ctcatgctct aaatgccaca
+      121 tctaaggaca ttcttcatcg acatttatca gaagaggcat tggctacctt tcttacacaa
+      181 ttacattgtt taagtccacc tctggacgcc ta
+//
+LOCUS       MK421580                 212 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31e oncosphere protein gene, partial cds.
+ACCESSION   MK421580
+VERSION     MK421580.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..212
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31e"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>83
+                     /product="oncosphere protein"
+     CDS             <1..>83
+                     /codon_start=2
+                     /product="oncosphere protein"
+                     /protein_id="QBC88085.1"
+                     /translation="LYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 attatacgct gtgactgtga caggactagt agaaggatac aaatattttg atttcacaga
+       61 aaatattaaa actttggaca caggtaagct agtacagatg ctcatgctct aaatgccaca
+      121 tctaaggaca ttcttcatcg acatttatca gaagaggcat tggctacctt tcttacacaa
+      181 ttacattgtt taagtccacc tctggacgcc ta
+//
+LOCUS       MK421581                 212 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31f oncosphere protein gene, partial cds.
+ACCESSION   MK421581
+VERSION     MK421581.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..212
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31f"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>83
+                     /product="oncosphere protein"
+     CDS             <1..>83
+                     /codon_start=2
+                     /product="oncosphere protein"
+                     /protein_id="QBC88086.1"
+                     /translation="LYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 attatacgct gtgactgtga caggactagt agaaggatac aaatattttg atttcacaga
+       61 aaatattaaa actttggaca caggtaagct agtacagatg ctcatgctct aaatgccaca
+      121 tctaaggaca ttcttcatcg acatttatca gaagaggcat tggctacctt tcttacacaa
+      181 ttacattgtt taagtccacc tctggacgcc ta
+//
+LOCUS       MK421582                 213 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31g oncosphere protein gene, partial cds.
+ACCESSION   MK421582
+VERSION     MK421582.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 213)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 213)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..213
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31g"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>84
+                     /product="oncosphere protein"
+     CDS             <1..>84
+                     /codon_start=3
+                     /product="oncosphere protein"
+                     /protein_id="QBC88087.1"
+                     /translation="LYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 cattatacgc tgtgactgtg acaggactag tagaaggata caaatatttt gatttcacag
+       61 aaaatattaa aactttggac acaggtaagc tagtacagat gctcatgctc taaatgccac
+      121 atctaaggac attcttcatc gacatttatc agaagaggca ttggctacct ttcttacaca
+      181 attacattgt ttaagtccac ctctggacgc cta
+//
+LOCUS       MK421583                 214 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31h oncosphere protein gene, partial cds.
+ACCESSION   MK421583
+VERSION     MK421583.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 214)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 214)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..214
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31h"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>85
+                     /product="oncosphere protein"
+     CDS             <1..>85
+                     /codon_start=1
+                     /product="oncosphere protein"
+                     /protein_id="QBC88088.1"
+                     /translation="SLYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 tcattatacg ctgtgactgt gacaggacta gtagaaggat acaaatattt tgatttcaca
+       61 gaaaatatta aaactttgga cacaggtaag ctagtacaga tgctcatgct ctaaatgcca
+      121 catctaagga cattcttcat cgacatttat cagaagaggc attggctacc tttcttacac
+      181 aattacattg tttaagtcca cctctggacg ccta
+//
+LOCUS       MK421584                 212 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31i oncosphere protein gene, partial cds.
+ACCESSION   MK421584
+VERSION     MK421584.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..212
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31i"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>83
+                     /product="oncosphere protein"
+     CDS             <1..>83
+                     /codon_start=2
+                     /product="oncosphere protein"
+                     /protein_id="QBC88089.1"
+                     /translation="LYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 attatacgct gtgactgtga caggactagt agaaggatac aaatattttg atttcacaga
+       61 aaatattaaa actttggaca caggtaagct agtacagatg ctcatgctct aaatgccaca
+      121 tctaaggaca ttcttcatcg acatttatca gaagaggcat tggctacctt tcttacacaa
+      181 ttacattgtt taagtccacc tctggacgcc ta
+//
+LOCUS       MK421585                 212 bp    DNA     linear   INV 20-FEB-2019
+DEFINITION  Taenia solium isolate Tso31j oncosphere protein gene, partial cds.
+ACCESSION   MK421585
+VERSION     MK421585.1
+KEYWORDS    .
+SOURCE      Taenia solium (pork tapeworm)
+  ORGANISM  Taenia solium
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Rhabditophora; Neodermata; Cestoda; Eucestoda; Cyclophyllidea;
+            Taeniidae; Taenia.
+REFERENCE   1  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Molecular characterization of the Taenia solium Tso31 antigen and
+            homologous of other Taenia species from Peru
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30627807
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 212)
+  AUTHORS   Vargas-Calla,A., Gomez-Puerta,L.A., Lopez,M.T., Garcia,H.H. and
+            Gonzalez,A.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JAN-2019) Universidad Nacional Mayor de San Marcos,
+            Av. Circunvalacion 2800, Lima Lima41, Peru
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..212
+                     /organism="Taenia solium"
+                     /mol_type="genomic DNA"
+                     /isolate="Tso31j"
+                     /db_xref="taxon:6204"
+                     /geo_loc_name="Peru"
+                     /PCR_primers="fwd_name: f1, fwd_seq:
+                     atgacggcggtgcggaattctg, rev_name: r1, rev_seq:
+                     tcgtgtatttgtcgtgcgggtctac"
+                     /PCR_primers="fwd_name: f589, fwd_seq:
+                     ggtgtccaactcattatacgctgtg, rev_name: r294, rev_seq:
+                     gcactaatgctaggcgtccagag"
+     mRNA            <1..>83
+                     /product="oncosphere protein"
+     CDS             <1..>83
+                     /codon_start=2
+                     /product="oncosphere protein"
+                     /protein_id="QBC88090.1"
+                     /translation="LYAVTVTGLVEGYKYFDFTENIKTLDT"
+ORIGIN
+        1 attatacgct gtgactgtga caggactagt agaaggatac aaatattttg atttcacaga
+       61 aaatattaaa actttggaca caggtaagct agtacagatg ctcatgctct aaatgccaca
+      121 tctaaggaca ttcttcatcg acatttatca gaagaggcat tggctacctt tcttacacaa
+      181 ttacattgtt taagtccacc tctggacgcc ta
+//

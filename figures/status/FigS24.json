@@ -1,0 +1,69 @@
+{
+ "product_id": "FigS24",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "xsp_family_stage",
+   "path": "results/xspecies_expression/fig_family_stage_data.tsv",
+   "kind": "tsv",
+   "sha256": "f5463e85bc24f3b08259d975c63b60674b8c684bb64da27db3b68f7b1d5c360d",
+   "mtime": "2026-12-13T10:35:55-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/13_xspecies_expression/08_stage_analysis.py"
+  },
+  {
+   "name": "xsp_family_calls",
+   "path": "results/xspecies_expression/family_calls_by_revised_class.tsv",
+   "kind": "tsv",
+   "sha256": "7817c15b6d2dd909ec89510a1e126dc1b615ff38c9f3c7a7e30b1f79893fdd19",
+   "mtime": "2026-12-13T10:35:53-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/13_xspecies_expression/08_stage_analysis.py"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "tree_tips",
+   "path": "results/antigen_family/phylogeny_r1_tips.tsv",
+   "kind": "tsv",
+   "sha256": "845937e488f8ba1e550792de7277dd1ae668b2503b5181d5103c7be389cf2939",
+   "mtime": "2026-12-13T05:40:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/40_phylogeny_r1.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_comparator_oaf_genes.py",
+ "time": "2026-12-13T11:19:55-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS24.lint.json",
+  "figures/final/FigS24.pdf",
+  "figures/final/FigS24.png",
+  "figures/final/FigS24.svg",
+  "figures/final/FigS24.tif",
+  "figures/final/FigS24_data.tsv"
+ ],
+ "superseded": []
+}

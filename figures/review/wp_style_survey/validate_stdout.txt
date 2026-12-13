@@ -1,0 +1,323 @@
+Fig1	lint	FAIL	16 lint error(s) recorded: [10 capitals] axis titles and bold heads are in sentence case with a capital; [10 capitals] axis titles and bold heads are in sentence case with a capital; [10 capitals] axis titles and bold heads are in sentence case with a capital
+Fig1	page-size	PASS	170.0 x 160.0 mm, 1 page(s); expected 170.0 x 160.0 mm
+Fig1	fonts	PASS	CAZAGK+LiberationSans-Bold CID TrueType emb=yes; EICNOQ+LiberationSans-BoldItalic CID TrueType emb=yes; EYWGQZ+LiberationSans-Italic CID TrueType emb=yes; GKWBIM+LiberationSans CID TrueType emb=yes
+Fig1	font-sizes	PASS	sizes [8.0, 12.0]
+Fig1	raster	PASS	0 image(s)
+Fig1	alpha	PASS	none below 1
+Fig1	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3779 px (expected width 4016)
+Fig1	file-size	PASS	all <= 10 MB
+Fig1	names	PASS	ok
+Fig1	wording	PASS	495 text lines checked
+Fig1	numbers	PASS	no key numbers used
+Fig1	data-table	PASS	16 input(s) recorded
+Fig1	min-font	PASS	minimum 8 pt
+Fig1	collisions	FAIL	text 'assembly' touches or crosses non-text ink (14 px; at 133, 70 mm); text 'genotype' touches or crosses non-text ink (14 px; at 134, 73 mm)
+Fig2	lint	FAIL	13 lint error(s) recorded: [9 overlap] overlaps or touches text 'Units in the component\nholding the proto'; [1 size] main figure Fig2 is 205 mm high: main figures are at most 180 mm (split the figure); [10 capitals] axis titles and bold heads are in sentence case with a capital
+Fig2	page-size	PASS	170.0 x 205.0 mm, 1 page(s); expected 170.0 x 205.0 mm
+Fig2	fonts	PASS	HGYBEP+LiberationSans-Bold CID TrueType emb=yes; DJZCDX+LiberationSans-BoldItalic CID TrueType emb=yes; BOLBBA+LiberationSans-Italic CID TrueType emb=yes; EQEROQ+LiberationSans CID TrueType emb=yes
+Fig2	font-sizes	PASS	sizes [8.0, 12.0]
+Fig2	raster	PASS	0 image(s)
+Fig2	alpha	PASS	none below 1
+Fig2	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4842 px (expected width 4016)
+Fig2	file-size	PASS	all <= 10 MB
+Fig2	names	PASS	ok
+Fig2	wording	PASS	527 text lines checked
+Fig2	numbers	PASS	5 key(s) current
+Fig2	data-table	PASS	19 input(s) recorded
+Fig2	min-font	PASS	minimum 8 pt
+Fig2	collisions	FAIL	text 'no' touches or crosses non-text ink (192 px; at 72, 194 mm); text '500' touches or crosses non-text ink (76 px; at 72, 197 mm); text 'no' touches or crosses non-text ink (185 px; at 122, 194 mm); text 'candidate' touches or crosses non-text ink (61 px; at 131, 194 mm) (+1 more)
+Fig3	lint	FAIL	22 lint error(s) recorded: [9 overlap] overlaps or touches text 'contig_05389, reversed\n1.40 (0.81–2.44)'; [9 overlap] overlaps or touches text 'contig_05397\n0.64 (0.30–1.30)'; [1 size] main figure Fig3 is 210 mm high: main figures are at most 180 mm (split the figure)
+Fig3	page-size	PASS	170.0 x 210.0 mm, 1 page(s); expected 170.0 x 210.0 mm
+Fig3	fonts	PASS	GRRZCQ+LiberationSans-Bold CID TrueType emb=yes; GPEXNV+LiberationSans-Italic CID TrueType emb=yes; FKFPWI+LiberationSans CID TrueType emb=yes
+Fig3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig3	raster	PASS	0 image(s)
+Fig3	alpha	PASS	none below 1
+Fig3	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4960 px (expected width 4016)
+Fig3	file-size	PASS	all <= 10 MB
+Fig3	names	PASS	ok
+Fig3	wording	PASS	207 text lines checked
+Fig3	numbers	PASS	no key numbers used
+Fig3	data-table	PASS	12 input(s) recorded
+Fig3	min-font	PASS	minimum 8 pt
+Fig3	collisions	FAIL	non-text ink within 0.5 mm of the page edge; text within 1.0 mm of the page edge; text 'H69Y' touches or crosses non-text ink (30 px; at 19, 81 mm); text '0' touches or crosses non-text ink (34 px; at 78, 200 mm) (+5 more)
+Fig5	lint	FAIL	9 lint error(s) recorded: [8 key-inside] the key stands on the data area of an axes; [4 marker-shape] '^' marker at the nominal size 3 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001); [4 marker-shape] '^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+Fig5	page-size	PASS	170.0 x 180.0 mm, 1 page(s); expected 170.0 x 180.0 mm
+Fig5	fonts	PASS	BEAMFF+LiberationSans-Bold CID TrueType emb=yes; BUQCAV+LiberationSans-Italic CID TrueType emb=yes; CMDUCV+LiberationSans CID TrueType emb=yes
+Fig5	font-sizes	PASS	sizes [8.0, 12.0]
+Fig5	raster	PASS	0 image(s)
+Fig5	alpha	PASS	none below 1
+Fig5	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4251 px (expected width 4016)
+Fig5	file-size	PASS	all <= 10 MB
+Fig5	names	PASS	ok
+Fig5	wording	PASS	155 text lines checked
+Fig5	numbers	PASS	1 key(s) current
+Fig5	data-table	PASS	17 input(s) recorded
+Fig5	min-font	PASS	minimum 8 pt
+Fig5	collisions	FAIL	text 'join' touches or crosses non-text ink (6 px; at 78, 114 mm); text 'join' touches or crosses non-text ink (20 px; at 78, 128 mm); text 'TSOL16A' touches or crosses non-text ink (9 px; at 45, 137 mm); text 'TSO45-4' touches or crosses non-text ink (9 px; at 58, 137 mm) (+1 more)
+FigS1	lint	PASS	1 finding(s), none an error
+FigS1	page-size	PASS	170.0 x 115.0 mm, 1 page(s); expected 170.0 x 115.0 mm
+FigS1	fonts	PASS	CQJXMA+LiberationSans-Bold CID TrueType emb=yes; GSCQPN+LiberationSans-Italic CID TrueType emb=yes; DYMXVZ+LiberationSans CID TrueType emb=yes
+FigS1	font-sizes	PASS	sizes [8.0, 12.0]
+FigS1	raster	PASS	0 image(s)
+FigS1	alpha	PASS	none below 1
+FigS1	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 2716 px (expected width 4016)
+FigS1	file-size	PASS	all <= 10 MB
+FigS1	names	PASS	ok
+FigS1	wording	PASS	67 text lines checked
+FigS1	numbers	PASS	no key numbers used
+FigS1	data-table	PASS	7 input(s) recorded
+FigS1	min-font	PASS	minimum 8 pt
+FigS1	collisions	PASS	raster test clean
+FigS2	lint	FAIL	28 lint error(s) recorded: [10 wording] process_word: "frozen margin" in "margin 10 bits (frozen margin)": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data'); [10 names] names: "frozen margin" in "margin 10 bits (frozen margin)": write "rule used in this study / rule floor" (figstyle.names); [10 wording] internal_id: "frozen rule" in "frozen rule: floor 32, margin 10 bits": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)
+FigS2	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+FigS2	fonts	PASS	CQJXMA+LiberationSans-Bold CID TrueType emb=yes; ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; EVPDGG+LiberationSans-Italic CID TrueType emb=yes; CWMXGC+LiberationSans CID TrueType emb=yes
+FigS2	font-sizes	PASS	sizes [8.0, 12.0]
+FigS2	raster	PASS	0 image(s)
+FigS2	alpha	PASS	none below 1
+FigS2	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
+FigS2	file-size	PASS	all <= 10 MB
+FigS2	names	PASS	ok
+FigS2	wording	FAIL	internal_id: "frozen rule" in "frozen rule: floor 32, margin 10 bits": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); names: "frozen margin" in "margin 10 bits (frozen margin)": write "rule used in this study / rule floor" (figstyle.names); names: "frozen rule
+FigS2	numbers	PASS	no key numbers used
+FigS2	data-table	PASS	3 input(s) recorded
+FigS2	min-font	PASS	minimum 8 pt
+FigS2	collisions	FAIL	text within 1.0 mm of the page edge
+FigS3	lint	FAIL	11 lint error(s) recorded: [10 names] names: "45W d2 and Tso31 type" in "45W d2 and Tso31 type": write "45W/Tso31 type" (figstyle.names); [10 names] names: "EG95 and oncB types" in "EG95 and oncB types": write "EG95/oncB type" (figstyle.names); [10 names] names: "45W d2 and Tso31 types" in "45W d2 and Tso31 types": write "45W/Tso31 type" (figstyle.names)
+FigS3	page-size	PASS	170.0 x 180.0 mm, 1 page(s); expected 170.0 x 180.0 mm
+FigS3	fonts	PASS	EZFRAT+LiberationSans-Bold CID TrueType emb=yes; EEOAOT+LiberationSans-Italic CID TrueType emb=yes; GGTXOV+LiberationSans CID TrueType emb=yes
+FigS3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS3	raster	PASS	0 image(s)
+FigS3	alpha	PASS	none below 1
+FigS3	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4251 px (expected width 4016)
+FigS3	file-size	PASS	all <= 10 MB
+FigS3	names	PASS	ok
+FigS3	wording	FAIL	names: "45W d2 and Tso31 type" in "45W d2 and Tso31 type": write "45W/Tso31 type" (figstyle.names); names: "45W d2 and Tso31 types" in "18K type 16K type 45W d1 45W d2 and Tso31 types": write "45W/Tso31 type" (figstyle.names); names: "45W d2 and Tso31 types" in "45W d2 and Tso31 types": write "45W/Tso31 type" (figstyle.names); names: "EG95 and oncB types" in "EG95 and oncB types": write "EG95/oncB
+FigS3	numbers	PASS	7 key(s) current
+FigS3	data-table	PASS	4 input(s) recorded
+FigS3	min-font	PASS	minimum 8 pt
+FigS3	collisions	FAIL	text within 1.0 mm of the page edge
+FigS4	lint	FAIL	1 lint error(s) recorded: [8 key-position] a key stands below or right of the panel it explains (STYLE_AMENDMENTS 10)
+FigS4	page-size	PASS	170.0 x 140.0 mm, 1 page(s); expected 170.0 x 140.0 mm
+FigS4	fonts	PASS	EKZFVT+LiberationSans-Bold CID TrueType emb=yes; GSCQPN+LiberationSans-Italic CID TrueType emb=yes; BCPXYL+LiberationSans CID TrueType emb=yes
+FigS4	font-sizes	PASS	sizes [8.0, 12.0]
+FigS4	raster	PASS	0 image(s)
+FigS4	alpha	PASS	none below 1
+FigS4	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3307 px (expected width 4016)
+FigS4	file-size	PASS	all <= 10 MB
+FigS4	names	PASS	ok
+FigS4	wording	PASS	150 text lines checked
+FigS4	numbers	PASS	2 key(s) current
+FigS4	data-table	PASS	5 input(s) recorded
+FigS4	min-font	PASS	minimum 8 pt
+FigS4	collisions	PASS	raster test clean
+FigS5	lint	FAIL	1 lint error(s) recorded: [10 wording] fraction_kn: "7 of 7" in "not stable: recovered in 7 of 7 runs, minimum UFBoot 92": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac)
+FigS5	page-size	PASS	170.0 x 155.0 mm, 1 page(s); expected 170.0 x 155.0 mm
+FigS5	fonts	PASS	EICNOQ+LiberationSans-BoldItalic CID TrueType emb=yes; EEOAOT+LiberationSans-Italic CID TrueType emb=yes; BFGPJL+LiberationSans CID TrueType emb=yes
+FigS5	font-sizes	PASS	sizes [8.0]
+FigS5	raster	PASS	0 image(s)
+FigS5	alpha	PASS	none below 1
+FigS5	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3661 px (expected width 4016)
+FigS5	file-size	PASS	all <= 10 MB
+FigS5	names	PASS	ok
+FigS5	wording	FAIL	fraction_kn: "7 of 7" in "7 of 7 runs, minimum UFBoot 92": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac)
+FigS5	numbers	PASS	no key numbers used
+FigS5	data-table	PASS	5 input(s) recorded
+FigS5	min-font	PASS	minimum 8 pt
+FigS5	collisions	PASS	raster test clean
+FigS6	lint	FAIL	14 lint error(s) recorded: [10 wording] internal_id: "HMN_02_pilon" in "Hymenolepis microstoma HMN_02_pilon": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "SG001" in "45W/Tso31 array (SG001), shared among Taenia species": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "HMN_04_pilon" in "Hymenolepis microstoma HMN_04_pilon": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)
+FigS6	page-size	PASS	170.0 x 205.0 mm, 1 page(s); expected 170.0 x 205.0 mm
+FigS6	fonts	PASS	SYSEWN+LiberationSans-Bold CID TrueType emb=yes; CRTWMN+LiberationSans-BoldItalic CID TrueType emb=yes; CSXHRH+LiberationSans-Italic CID TrueType emb=yes; EXZNQO+LiberationSans CID TrueType emb=yes
+FigS6	font-sizes	PASS	sizes [8.0, 12.0]
+FigS6	raster	PASS	0 image(s)
+FigS6	alpha	PASS	none below 1
+FigS6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4842 px (expected width 4016)
+FigS6	file-size	PASS	all <= 10 MB
+FigS6	names	PASS	ok
+FigS6	wording	FAIL	internal_id: "HMN_01_pilon" in "Hymenolepis microstoma HMN_01_pilon": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); internal_id: "HMN_02_pilon" in "Hymenolepis microstoma HMN_02_pilon ←": internal identifiers are not text for readers (a supplementary figure m
+FigS6	numbers	PASS	no key numbers used
+FigS6	data-table	PASS	2 input(s) recorded
+FigS6	min-font	PASS	minimum 8 pt
+FigS6	collisions	PASS	raster test clean
+FigS7	lint	FAIL	1 lint error(s) recorded: [8 key-handles] the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw
+FigS7	page-size	PASS	132.0 x 120.0 mm, 1 page(s); expected 132.0 x 120.0 mm
+FigS7	fonts	PASS	DYECQL+LiberationSans-Bold CID TrueType emb=yes; BZUSVF+LiberationSans-BoldItalic CID TrueType emb=yes; FKXQEK+LiberationSans-Italic CID TrueType emb=yes; CWSQRJ+LiberationSans CID TrueType emb=yes
+FigS7	font-sizes	PASS	sizes [8.0]
+FigS7	raster	PASS	0 image(s)
+FigS7	alpha	PASS	none below 1
+FigS7	tiff	PASS	RGB tiff_lzw 600 dpi 3118 x 2834 px (expected width 3118)
+FigS7	file-size	PASS	all <= 10 MB
+FigS7	names	PASS	ok
+FigS7	wording	PASS	86 text lines checked
+FigS7	numbers	PASS	no key numbers used
+FigS7	data-table	PASS	4 input(s) recorded
+FigS7	min-font	PASS	minimum 8 pt
+FigS7	collisions	PASS	raster test clean
+FigS8	lint	FAIL	11 lint error(s) recorded: [8 key-missing] 'divergent, nearest type Tso31' is drawn (lighter tint) but has no key entry or direct label (LocusFigure.gene_handles); [13 min-size] depth row 9.0 mm high (minimum 12 mm); [13 min-size] depth row 9.0 mm high (minimum 12 mm)
+FigS8	page-size	PASS	170.0 x 200.0 mm, 1 page(s); expected 170.0 x 200.0 mm
+FigS8	fonts	PASS	DWGIHD+LiberationSans-Bold CID TrueType emb=yes; QLVXOA+LiberationSans-Italic CID TrueType emb=yes; FOELIU+LiberationSans CID TrueType emb=yes
+FigS8	font-sizes	PASS	sizes [8.0, 12.0]
+FigS8	raster	PASS	0 image(s)
+FigS8	alpha	PASS	none below 1
+FigS8	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4724 px (expected width 4016)
+FigS8	file-size	PASS	all <= 10 MB
+FigS8	names	PASS	ok
+FigS8	wording	PASS	171 text lines checked
+FigS8	numbers	PASS	no key numbers used
+FigS8	data-table	PASS	5 input(s) recorded
+FigS8	min-font	PASS	minimum 8 pt
+FigS8	collisions	PASS	raster test clean
+FigS9	lint	FAIL	137 lint error(s) recorded: [10 names] names: "Copies relative to single-copy depth" in "Copies relative to single-copy depth": write "Copies per haploid genome / Depth relative to single-copy depth" (figstyle.names); [10 wording] internal_id: "L119" in "L119 (TSO45-type)": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "L050" in "L050 (TSOL18)": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)
+FigS9	page-size	PASS	170.0 x 215.0 mm, 1 page(s); expected 170.0 x 215.0 mm
+FigS9	fonts	PASS	FBXXFB+LiberationSans-Bold CID TrueType emb=yes; EVNFGF+LiberationSans CID TrueType emb=yes
+FigS9	font-sizes	PASS	sizes [8.0]
+FigS9	raster	PASS	0 image(s)
+FigS9	alpha	PASS	none below 1
+FigS9	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 5078 px (expected width 4016)
+FigS9	file-size	PASS	all <= 10 MB
+FigS9	names	PASS	ok
+FigS9	wording	FAIL	internal_id: "L001" in "L001": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); internal_id: "L003" in "L003": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: da
+FigS9	numbers	PASS	no key numbers used
+FigS9	data-table	PASS	4 input(s) recorded
+FigS9	min-font	PASS	minimum 8 pt
+FigS9	collisions	PASS	raster test clean
+FigS10	lint	FAIL	5 lint error(s) recorded: [10 copy-axis] copy-number axis title 'Fitted depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'; [10 copy-axis] copy-number axis title 'Window depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'; [13 min-size] labelled rows 3.2 mm apart (minimum 3.6 mm)
+FigS10	page-size	PASS	170.0 x 205.0 mm, 1 page(s); expected 170.0 x 205.0 mm
+FigS10	fonts	PASS	GRRZCQ+LiberationSans-Bold CID TrueType emb=yes; DHWAGT+LiberationSans CID TrueType emb=yes
+FigS10	font-sizes	PASS	sizes [8.0, 12.0]
+FigS10	raster	PASS	0 image(s)
+FigS10	alpha	PASS	none below 1
+FigS10	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4842 px (expected width 4016)
+FigS10	file-size	PASS	all <= 10 MB
+FigS10	names	PASS	ok
+FigS10	wording	PASS	187 text lines checked
+FigS10	numbers	PASS	no key numbers used
+FigS10	data-table	PASS	6 input(s) recorded
+FigS10	min-font	PASS	minimum 8 pt
+FigS10	collisions	PASS	raster test clean
+FigS11	lint	FAIL	118 lint error(s) recorded: [10 wording] fraction_kn: "0 of at least 20" in "not seen (0 of at least 20 reads)": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac); [10 wording] internal_id: "L011" in "TSO45-4-type L011": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "L014" in "L014": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)
+FigS11	page-size	PASS	170.0 x 205.0 mm, 1 page(s); expected 170.0 x 205.0 mm
+FigS11	fonts	PASS	EKZFVT+LiberationSans-Bold CID TrueType emb=yes; CBEAQO+LiberationSans CID TrueType emb=yes
+FigS11	font-sizes	PASS	sizes [8.0, 12.0]
+FigS11	raster	PASS	0 image(s)
+FigS11	alpha	PASS	none below 1
+FigS11	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4842 px (expected width 4016)
+FigS11	file-size	PASS	all <= 10 MB
+FigS11	names	PASS	ok
+FigS11	wording	FAIL	fraction_kn: "0 of at least 20" in "not seen (0 of at least 20 reads) fewer than 20 reads; dot: variant on a read not assessed (no reads or not analysed)": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac); fraction_kn: "0 of at least 20" in "not seen (0 of at least 20 reads)": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac); inte
+FigS11	numbers	PASS	no key numbers used
+FigS11	data-table	PASS	4 input(s) recorded
+FigS11	min-font	PASS	minimum 8 pt
+FigS11	collisions	PASS	raster test clean
+FigS12	lint	FAIL	51 lint error(s) recorded: [9 overlap] overlaps or touches text '0'; [9 overlap] overlaps or touches text '55'; [9 overlap] overlaps or touches text '102'
+FigS12	page-size	PASS	170.0 x 215.0 mm, 1 page(s); expected 170.0 x 215.0 mm
+FigS12	fonts	PASS	MHOEMA+LiberationSans-Bold CID TrueType emb=yes; EXBPRX+LiberationSans-Italic CID TrueType emb=yes; CRKNNP+LiberationSans CID TrueType emb=yes
+FigS12	font-sizes	PASS	sizes [8.0, 12.0]
+FigS12	raster	PASS	0 image(s)
+FigS12	alpha	PASS	none below 1
+FigS12	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 5078 px (expected width 4016)
+FigS12	file-size	PASS	all <= 10 MB
+FigS12	names	PASS	ok
+FigS12	wording	PASS	218 text lines checked
+FigS12	numbers	PASS	no key numbers used
+FigS12	data-table	PASS	11 input(s) recorded
+FigS12	min-font	PASS	minimum 8 pt
+FigS12	collisions	PASS	raster test clean
+FigS13	lint	FAIL	11 lint error(s) recorded: [2 line-spacing] multi-line text at line spacing 1.0 (1.05 only); [2 line-spacing] multi-line text at line spacing 1.0 (1.05 only); [2 line-spacing] multi-line text at line spacing 1.0 (1.05 only)
+FigS13	page-size	PASS	132.0 x 175.0 mm, 1 page(s); expected 132.0 x 175.0 mm
+FigS13	fonts	PASS	BXNZNQ+LiberationSans-Bold CID TrueType emb=yes; JDXUEV+LiberationSans-Italic CID TrueType emb=yes; CJYHEO+LiberationSans CID TrueType emb=yes
+FigS13	font-sizes	PASS	sizes [8.0]
+FigS13	raster	PASS	0 image(s)
+FigS13	alpha	PASS	none below 1
+FigS13	tiff	PASS	RGB tiff_lzw 600 dpi 3118 x 4133 px (expected width 3118)
+FigS13	file-size	PASS	all <= 10 MB
+FigS13	names	PASS	ok
+FigS13	wording	PASS	135 text lines checked
+FigS13	numbers	PASS	no key numbers used
+FigS13	data-table	PASS	4 input(s) recorded
+FigS13	min-font	PASS	minimum 8 pt
+FigS13	collisions	PASS	raster test clean
+FigS14	lint	FAIL	10 lint error(s) recorded: [10 wording] internal_id: "L079" in "TSOL16A, TsM_000130200, L079; 16K type": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "L014" in "TsM_000794200, L014; 45W type": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "L077" in "TsM_001033600, L077; OAF, unnamed": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)
+FigS14	page-size	PASS	170.0 x 215.0 mm, 1 page(s); expected 170.0 x 215.0 mm
+FigS14	fonts	PASS	OOIAST+LiberationSans-Bold CID TrueType emb=yes; EOSBGS+LiberationSans-BoldItalic CID TrueType emb=yes; CVFCQC+LiberationSans-Italic CID TrueType emb=yes; BVFMOZ+LiberationSans CID TrueType emb=yes
+FigS14	font-sizes	PASS	sizes [8.0, 12.0]
+FigS14	raster	PASS	0 image(s)
+FigS14	alpha	PASS	none below 1
+FigS14	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 5078 px (expected width 4016)
+FigS14	file-size	PASS	all <= 10 MB
+FigS14	names	PASS	ok
+FigS14	wording	FAIL	internal_id: "L014" in "TsM_000794200, L014; 45W type": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); internal_id: "L077" in "TsM_001033600, L077; OAF, unnamed": internal identifiers are not text for readers (a supplementary figure may print an identifier onl
+FigS14	numbers	PASS	no key numbers used
+FigS14	data-table	PASS	12 input(s) recorded
+FigS14	min-font	PASS	minimum 8 pt
+FigS14	collisions	PASS	raster test clean
+FigS15	lint	FAIL	7 lint error(s) recorded: [10 names] names: "non-cultured cyst" in "TPM in a non-cultured cyst library": write "cysticercus, not cultured" (figstyle.names); [10 names] names: "chosen K" in "chosen K": write "chosen k" (figstyle.names); [14 hexagon] gridsize=26 set by the script: the hexagon is 2.2 mm in every figure (drop gridsize=)
+FigS15	page-size	PASS	170.0 x 115.0 mm, 1 page(s); expected 170.0 x 115.0 mm
+FigS15	fonts	PASS	EKZFVT+LiberationSans-Bold CID TrueType emb=yes; IAVIFJ+LiberationSans CID TrueType emb=yes
+FigS15	font-sizes	PASS	sizes [8.0, 12.0]
+FigS15	raster	PASS	0 image(s)
+FigS15	alpha	PASS	none below 1
+FigS15	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 2716 px (expected width 4016)
+FigS15	file-size	PASS	all <= 10 MB
+FigS15	names	PASS	ok
+FigS15	wording	FAIL	names: "chosen K" in "chosen K": write "chosen k" (figstyle.names); names: "non-cultured cyst" in "TPM in a non-cultured cyst library": write "cysticercus, not cultured" (figstyle.names)
+FigS15	numbers	PASS	no key numbers used
+FigS15	data-table	PASS	5 input(s) recorded
+FigS15	min-font	PASS	minimum 8 pt
+FigS15	collisions	FAIL	text 'spliced-matched' touches or crosses non-text ink (37 px; at 144, 46 mm)
+FigS16	lint	FAIL	8 lint error(s) recorded: [9 overlap] text leaves the canvas; [9 overlap] text leaves the canvas; [10 capitals] axis titles and bold heads are in sentence case with a capital
+FigS16	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+FigS16	fonts	PASS	CFFWJG+LiberationSans-Bold CID TrueType emb=yes; MJHWKR+LiberationSans CID TrueType emb=yes
+FigS16	font-sizes	PASS	sizes [8.0, 12.0]
+FigS16	raster	PASS	0 image(s)
+FigS16	alpha	PASS	none below 1
+FigS16	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
+FigS16	file-size	PASS	all <= 10 MB
+FigS16	names	PASS	ok
+FigS16	wording	PASS	148 text lines checked
+FigS16	numbers	PASS	no key numbers used
+FigS16	data-table	PASS	4 input(s) recorded
+FigS16	min-font	PASS	minimum 8 pt
+FigS16	collisions	FAIL	text within 1.0 mm of the page edge
+FigS17	lint	FAIL	17 lint error(s) recorded: [10 names] names: "EG95_1" in "EG95_1": write "the published name with a hyphen (EG95-1)" (figstyle.names); [10 names] names: "EG95_6" in "EG95_6": write "the published name with a hyphen (EG95-1)" (figstyle.names); [10 names] names: "EG95_5" in "EG95_5": write "the published name with a hyphen (EG95-1)" (figstyle.names)
+FigS17	page-size	PASS	170.0 x 150.0 mm, 1 page(s); expected 170.0 x 150.0 mm
+FigS17	fonts	PASS	GLVUUG+LiberationSans-Bold CID TrueType emb=yes; BNVSBH+LiberationSans-BoldItalic CID TrueType emb=yes; EKRZER+LiberationSans-Italic CID TrueType emb=yes; GPGJWM+LiberationSans CID TrueType emb=yes
+FigS17	font-sizes	PASS	sizes [8.0]
+FigS17	raster	PASS	0 image(s)
+FigS17	alpha	PASS	none below 1
+FigS17	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3543 px (expected width 4016)
+FigS17	file-size	PASS	all <= 10 MB
+FigS17	names	PASS	ok
+FigS17	wording	FAIL	names: "45W or Tso31 type" in "45W or Tso31 type": write "45W/Tso31 type" (figstyle.names); names: "EG95_1" in "EG95_1 EG95_6 EG95_5 EG95_4": write "the published name with a hyphen (EG95-1)" (figstyle.names); names: "EG95_1" in "EG95_1": write "the published name with a hyphen (EG95-1)" (figstyle.names); names: "EG95_4" in "EG95_4": write "the published name with a hyphen (EG95-1)" (figstyle.name
+FigS17	numbers	PASS	no key numbers used
+FigS17	data-table	PASS	4 input(s) recorded
+FigS17	min-font	PASS	minimum 8 pt
+FigS17	collisions	FAIL	text within 1.0 mm of the page edge
+FigS19	lint	FAIL	37 lint error(s) recorded: [10 wording] internal_id: "OG0000028" in "OG0000028": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "OG0000050" in "OG0000050": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); [10 wording] internal_id: "OG0000088" in "OG0000088": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)
+FigS19	page-size	PASS	170.0 x 165.0 mm, 1 page(s); expected 170.0 x 165.0 mm
+FigS19	fonts	PASS	CYZUOI+LiberationSans-Bold CID TrueType emb=yes; DVGSBL+LiberationSans CID TrueType emb=yes
+FigS19	font-sizes	PASS	sizes [8.0, 12.0]
+FigS19	raster	PASS	0 image(s)
+FigS19	alpha	PASS	none below 1
+FigS19	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3897 px (expected width 4016)
+FigS19	file-size	PASS	all <= 10 MB
+FigS19	names	PASS	ok
+FigS19	wording	FAIL	internal_id: "OG0000028" in "OG0000028": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv); internal_id: "OG0000050" in "OG0000050": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementa
+FigS19	numbers	PASS	2 key(s) current
+FigS19	data-table	PASS	3 input(s) recorded
+FigS19	min-font	PASS	minimum 8 pt
+FigS19	collisions	PASS	raster test clean
+FigS20	lint	FAIL	24 lint error(s) recorded: [10 names] names: "TSP1 repeat" in "TSP1 repeat (2)": write "TSP1-repeat proteins" (figstyle.names); [10 names] names: "CUB domain" in "CUB domain (1)": write "CUB-domain proteins" (figstyle.names); [10 names] names: "LDL receptor class A" in "LDL receptor class A (3)": write "LDL-receptor class A proteins" (figstyle.names)
+FigS20	page-size	PASS	170.0 x 120.0 mm, 1 page(s); expected 170.0 x 120.0 mm
+FigS20	fonts	PASS	FTXPFO+LiberationSans-Bold CID TrueType emb=yes; FZVPHO+LiberationSans-Italic CID TrueType emb=yes; NWZMUV+LiberationSans CID TrueType emb=yes
+FigS20	font-sizes	PASS	sizes [8.0, 12.0]
+FigS20	raster	PASS	0 image(s)
+FigS20	alpha	PASS	none below 1
+FigS20	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 2834 px (expected width 4016)
+FigS20	file-size	PASS	all <= 10 MB
+FigS20	names	PASS	ok
+FigS20	wording	FAIL	names: "CUB domain" in "CUB domain (1)": write "CUB-domain proteins" (figstyle.names); names: "FnIII domain" in "FnIII domain (6)": write "FnIII-domain proteins" (figstyle.names); names: "Ig superfamily" in "Ig superfamily (22)": write "Ig-superfamily proteins" (figstyle.names); names: "LDL receptor class A" in "LDL receptor class A (3)": write "LDL-receptor class A proteins" (figstyle.names); nam
+FigS20	numbers	PASS	19 key(s) current
+FigS20	data-table	PASS	7 input(s) recorded
+FigS20	min-font	PASS	minimum 8 pt
+FigS20	collisions	PASS	raster test clean
+validate: 23 figure(s), 42 failing check(s), 0 not rendered

@@ -274,12 +274,24 @@ def log2_ratio(a: list[float], b: list[float]) -> float:
     return math.log2((sum(a) / len(a) + PSEUDO) / (sum(b) / len(b) + PSEUDO))
 
 
-def membership_inputs(oaf: Path, onca: Path) -> dict:
-    """OAF / oncA-like membership tables (all gene sets; columns tag, gene_id) -> {name: {tag: set(gene_id)}}."""
+def membership_inputs(version: str = "current") -> dict:
+    """OAF / oncA-like membership from the frozen-membership loader (workflow/lib/family_membership.py; version
+    "current" = config/frozen, "round0" = named baseline) -> {name: {tag: set(gene_id)}}; mixed genes in both."""
+    import sys
+    sys.path.insert(0, str(REPO / "workflow" / "lib"))
+    import family_membership as fm
     out = {}
-    for name, p in (("OAF", oaf), ("oncA_like", onca)):
+    for name in ("OAF", "oncA_like"):
         d = defaultdict(set)
-        for r in read_tsv(p):
-            d[r["tag"]].add(r["gene_id"])
+        for t, g in fm.pairs(name, None, version):
+            d[t].add(g)
         out[name] = d
     return out
+
+
+def membership_provenance(version: str = "current") -> dict:
+    """freeze id + sha256 of the frozen membership table (for run.json records)"""
+    import sys
+    sys.path.insert(0, str(REPO / "workflow" / "lib"))
+    import family_membership as fm
+    return fm.provenance(version)

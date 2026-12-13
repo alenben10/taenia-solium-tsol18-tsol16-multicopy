@@ -2,24 +2,35 @@
 
 Every script in this directory reads other modules' outputs read-only and writes only to
 results/integrated/, manifests/integration_* and (crosswalk fix) data/proteomes/*.validated.tsv.
+Output-root override (S3-01): with ADHESOME_INTEGRATED_OUT=DIR every one of those writes goes into DIR (layout and
+gene-model location in outroot.py); OUT / WORK / MAN_OUT / CROSSWALK_VALID / GENEMODELS below follow it.
 """
 from __future__ import annotations
 
 import ast
 import gzip
+import hashlib
 import json
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import outroot  # noqa: E402
+
 REPO = Path(__file__).resolve().parents[2]
-OUT = REPO / "results" / "integrated"
+OUT = outroot.integrated_dir()                      # results/integrated/ (or the override directory)
 WORK = OUT / "work"
-MAN = REPO / "manifests"
+MAN = REPO / "manifests"                            # INPUT manifests (read-only)
+MAN_OUT = outroot.path("manifests/integration_outputs.tsv").parent   # manifests/integration_{outputs,versions}.tsv
 OUT.mkdir(parents=True, exist_ok=True)
 WORK.mkdir(parents=True, exist_ok=True)
+if outroot.active():                                # DIR/_outside/{manifests,reviews/round1,data/proteomes}/
+    for _rel in outroot.OUTSIDE_OUTPUTS:
+        outroot.path(_rel).parent.mkdir(parents=True, exist_ok=True)
 
 # ---- module outputs (read-only)
 ADH = REPO / "results" / "adhesome"
@@ -35,13 +46,14 @@ AF_R0 = REPO / "data" / "antigen_family" / "round0_snapshot" / "results_antigen_
 READS = REPO / "results" / "read_based"
 HOSTIF = REPO / "results" / "host_interface"
 XSP = REPO / "results" / "xspecies_expression"
-LOCV = REPO / "results" / "loci_validation"
+LOCV = REPO / "results" / "loci_validation"        # round-1 locus validation (tracked; canonical path, read-only here)
 LOCR = REPO / "results" / "loci"
-LOCI = REPO / "data" / "loci"                       # READ-ONLY (production search output)
+LOCN = REPO / "results" / "loci_next"               # fixed round-2 locus rule (join_loci.py reads ONLY this for loci)
 SEARCHVAL = REPO / "data" / "search_validation"      # validation team's per-locus tables (read-only here)
-GENEMODELS = OUT / "gene_models"                     # WP-E (gene-model agent); not written by this module
+# data/loci (production E-value rule, written by the running search driver) is NOT read by module 11 any more
+GENEMODELS = outroot.gene_models_dir()             # WP-E (gene-model agent; stage 11a); not written by this module
 CROSSWALK_ORIG = PROT / "tsol_gb__tsol_wbps.crosswalk.tsv"
-CROSSWALK_VALID = PROT / "tsol_gb__tsol_wbps.crosswalk.validated.tsv"
+CROSSWALK_VALID = outroot.path("data/proteomes/tsol_gb__tsol_wbps.crosswalk.validated.tsv")   # written by step 01
 WBPS_GFF = REPO / "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz"
 WBPS_GENOME = REPO / "data/genomes/raw/wbps/taenia_solium.PRJNA170813.WBPS19.genomic.fa.gz"
 GB_GFF = REPO / "data/annotation/raw/ncbi/GCA_001870725.1/GCA_001870725.1_MEX_genome_complete.1-6-13_genomic.gff.gz"
@@ -201,7 +213,9 @@ def save_json(obj, path):
 # disk, so the next upstream schema change fails loudly instead of silently.
 INPUTS = {
     # module 10 (antigen family), final round-1 membership
-    "family_union": (AF / "family_union_genes.tsv",
+    # frozen membership (S3-04): the module-10 union table, frozen with count_class / in_* columns; read only after
+    # the loader has verified config/frozen/SHA256SUMS (load_family_union)
+    "family_union": (REPO / "config" / "frozen" / "family_membership.tsv",
                      ["gene_id", "tag", "species", "protein", "length", "family_class", "family_class_incl_same_species",
                       "call_depends_on_same_species_exclusion", "architecture", "canonical_small_antigen", "unit_order",
                       "n_units", "n_OAF_units", "n_oncA_like_units", "n_generic_units", "units", "integrity_flags",
@@ -247,6 +261,11 @@ INPUTS = {
                            "expected_orthologue_distance", "predicted_recall_frozen_rule", "contamination_note"]),
     "phylo_stability": (AF / "phylogeny_r1_clade_stability.tsv",
                         ["clade_kind", "clade", "n_runs", "n_runs_recovered", "stable", "verdict", "min_ufb"]),
+    # round-2 key table of module 10 (WP2-A: held-out specificity S1-09, recall statement S1-10 / S3-15)
+    "af_r2_keys": (AF / "r2_key_numbers.tsv", ["name", "value", "definition", "source_file"]),
+    # round-2 positional synteny count (WP2-A, S1-28): genera counted only over rows with positional evidence
+    "synteny_positional_r2": (AF / "r2_synteny_groups_positional.tsv",
+                              ["synteny_group", "genera_positional_OAF", "n_genera_positional_OAF"]),
     "synteny_groups": (AF / "synteny_groups.tsv", ["synteny_group", "tag", "evidence_strength", "genera_with_OAF",
                                                    "genera_with_oncA_like", "n_loci"]),
     "family_loci_r0": (AF / "family_loci.tsv",
@@ -262,8 +281,6 @@ INPUTS = {
                                                    "onco_full_evalue"]),
     "m09_antigen_check": (ORTH / "antigen_family_check.tsv", ["gene_id", "family_member", "phmmer_best_dom_score",
                                                               "familyHMM_best_dom_score", "hog_N0"]),
-    "r0_members": (AF_R0 / "proteome_family_members.tsv", ["tag", "gene_id", "confidence"]),
-    "r0_onca": (AF_R0 / "proteome_oncA_like.tsv", ["tag", "gene_id"]),
     "r0_profile": (AF_R0 / "profile_specificity.tsv", ["tag", "protein", "category", "core_minus_background_bits"]),
     # module 06 (expression), calibrated
     "egg_evidence": (EXPR / "egg_evidence_genes.tsv",
@@ -318,7 +335,7 @@ INPUTS = {
     "collapsed_summary": (READS / "collapsed_summary.tsv",
                           ["sample_id", "genotype_group", "frac_assembly_ge1.5", "noise_floor_frac_busco_windows_ge1.5",
                            "read_implied_nuclear_Mb_gc"]),
-    "af_depth": (READS / "af_depth_compatibility.tsv", ["antigen", "depth_target", "sample_id", "compatible_N", "best_N"]),
+    "af_depth": (READS / "af_depth_compatibility.tsv", ["antigen", "depth_target", "sample_id", "alt_reads", "ref_reads"]),   # integer columns removed (ruling 10, final integration)
     "family_dosage": (READS / "family_dosage.tsv", ["sample_id", "tier", "repeat_set", "group", "n_assembled_loci",
                                                     "dosage_ratio_calibrated_median", "dosage_ratio_calibrated_min",
                                                     "dosage_ratio_calibrated_max", "gene_equivalents_median",
@@ -336,41 +353,24 @@ INPUTS = {
                             ["species_tag", "threshold", "gene_set", "n_genes", "n_expressed", "n_enriched_expressed",
                              "frac_enriched_of_expressed", "genome_frac_enriched_of_expressed", "ratio_to_genome"]),
     "xsp_revised": (XSP / "family_calls_by_revised_class.tsv",
-                    ["species_tag", "grouping", "group", "n_members", "n_expressed", "n_oncosphere_enriched",
+                    ["species_tag", "grouping", "group", "n_members", "n_in_tpm_matrix", "n_expressed", "n_oncosphere_enriched",
                      "genome_frac_enriched_of_expressed"]),
     "est_share": (EXPR / "splice_evidence/est_library_locus_share.tsv",
                   ["clone_lib", "est_stage_caveat", "stage_stated", "n_est", "at_current_OAF_locus_exons",
                    "at_TSOL18_L050_exons", "pct_aligned_current_OAF_locus_exons"]),
-    "family_precision": (LOCV / "bench_family_precision_tsol_wbps_production_evalue.tsv",
-                         ["locus_set", "region", "family", "n_annotated_loci", "gene_has_family_pfam_strict",
-                          "family_precision_strict"]),
+    # family-label precision of genome-wide loci: family_locus (domain on the locus) and, for comparison, the old
+    # library score vote, both on the fixed-rule loci (04_loci_next benchmark)
+    "family_precision": (LOCN / "benchmark/bench_family_precision_tsol_wbps.tsv",
+                         ["loci_rule", "measure", "locus_set", "region", "family", "n_annotated_loci",
+                          "gene_has_family_pfam_strict", "family_precision_strict"]),
     "og11_r1": (AF / "oaf_orthogroup_OG0000011_r1.tsv", ["hog_N0", "tag", "new_family_class"]),
-    "m09_enrich_old": (ORTH / "adhesion_enrichment_tests.tsv", ["comparison", "feature", "status"]),
+    "m09_enrich_old": (ORTH / "superseded/adhesion_enrichment_tests.tsv", ["comparison", "feature", "status"]),
     "withdrawn_stats": (ADH / "withdrawn_statistics.tsv", []),
-    # loci (production search; WBPS only) and their validation
-    "loci_final_wbps": (LOCI / "tsol_wbps" / "tsol_wbps.loci_final.tsv",
-                        ["locus_id", "contig", "start", "end", "strand", "segments", "best_chain_bits",
-                         "best_chain_evalue", "best_chain_tcov", "n_nonself_targets", "family", "family_vote_frac",
-                         "annotation_status", "gene_ids", "clean", "domain_family", "family_domain_status",
-                         "pfam_architecture", "te_domain", "hc_fail_reasons", "high_confidence", "adhesome_set"]),
-    "loci_controls": (LOCR / "wbps_controls.tsv", ["control", "gene", "loci", "locus_high_confidence"]),
-    "loci_classes": (LOCV / "classes_confidence_tsol_wbps.tsv",
-                     ["setting", "region", "loci", "clean", "high_confidence", "novel_high_confidence", "adhesome_set",
-                      "novel_adhesome_set"]),
-    "loci_novel_hc": (LOCV / "classes_novel_hc_tsol_wbps.tsv", ["production_locus", "bits_locus", "hc_v0", "hc_v1",
-                                                               "hc_v2", "outcome_v1", "outcome_v2"]),
-    "loci_v2_evalue": (SEARCHVAL / "rerun_tsol_wbps/loci_evalue/validation/tsol_wbps_loci_final.tsv",
-                       ["locus_id", "high_confidence", "adhesome_set", "high_confidence_v2", "adhesome_set_v2",
-                        "hc_fail_reasons_v2"]),
-    "loci_bit_effect": (LOCV / "thresholds_effect_tsol_wbps_loci.tsv", ["change", "locus_id", "reason"]),
+    # loci: join_loci.py reads the fixed-rule tables of results/loci_next itself (contract results/loci_next/SCHEMA.md);
+    # the round-1 production-rule inputs loci_final_wbps (data/loci), loci_controls, loci_classes, loci_novel_hc,
+    # loci_v2_evalue, loci_bit_effect, te_filter and crossasm_matrix were retired with the round-2 join (2026-12-13)
     "loci_bit_effect_summary": (LOCV / "thresholds_effect_tsol_wbps.tsv", ["region", "metric", "evalue_mode",
                                                                            "bits_mode"]),
-    "te_filter": (LOCV / "te_filter_tsol_wbps_loci.tsv", ["locus_id", "te_class", "copy_number_80",
-                                                          "orf_intact_over_domain", "novel_locus_filter",
-                                                          "filter_reasons", "domain_present"]),
-    "crossasm_matrix": (SEARCHVAL / "crossasm/tsol_wbps_production/locus_presence_matrix.tsv",
-                        ["locus_id", "state__tsol_mex", "reason__tsol_mex", "state__tsol_hua", "reason__tsol_hua",
-                         "state__tsol_pun", "reason__tsol_pun", "n_present", "n_absent", "n_not_assessable"]),
     # WP-E gene models (workflow/11_integration/gene_models; run before step 04)
     "wpe_selection": (GENEMODELS / "model_selection.tsv",
                       ["unit_id", "row_type", "gene_id", "locus_ids", "family_class", "round0_model", "model_selected",
@@ -414,11 +414,110 @@ def read_input(key, usecols=True, **kw):
     return pd.read_csv(path, **kw)
 
 
+logical = outroot.logical       # actual path -> logical repository-relative path (results/integrated/... in every mode)
+
+
+def shadow_root(name, code_dirs, integrated, out_dirs=(), outputs=()):
+    """Override mode (S3-01) only: a temporary repository skeleton WORK/_shadow_<name> from which ANOTHER module's script
+    is run, because such scripts derive their root from Path(__file__).resolve() and read / write fixed paths under it
+    (e.g. <root>/results/integrated/..., <root>/results/orthology/...). Layout:
+      code_dirs   repository-relative directories whose *.py files are COPIED byte for byte (so the script's root is the
+                  shadow); their other entries are symlinks;
+      integrated  logical results/integrated/... paths the script reads: symlinks to THIS run's files (outroot.path);
+      out_dirs    directories the script writes into: real directories whose entries are symlinks to the repository's
+                  entries; none of `outputs` (file names) may exist there (a write could otherwise go through a link);
+      everything else: a symlink to the repository entry (read-only use).
+    Remove it with shutil.rmtree (symlinks are unlinked, never followed)."""
+    import shutil
+    from pathlib import PurePosixPath
+    sh = WORK / f"_shadow_{name}"
+    if sh.exists():
+        shutil.rmtree(sh)
+    special = set(code_dirs) | set(out_dirs) | {outroot.INTEGRATED}
+
+    def build(rel):
+        src, dst = (REPO / rel if rel else REPO), (sh / rel if rel else sh)
+        dst.mkdir(parents=True, exist_ok=True)
+        for e in sorted(src.iterdir()):
+            r = f"{rel}/{e.name}" if rel else e.name
+            if r == outroot.INTEGRATED:
+                continue
+            if r in code_dirs:
+                (dst / e.name).mkdir()
+                for f in sorted(e.iterdir()):
+                    if f.suffix == ".py" and f.is_file():
+                        shutil.copyfile(f, dst / e.name / f.name)
+                    elif f.name != "__pycache__":
+                        (dst / e.name / f.name).symlink_to(f)
+            elif r in out_dirs:
+                (dst / e.name).mkdir()
+                for f in sorted(e.iterdir()):
+                    if f.name in outputs:
+                        raise SystemExit(f"{f}: an output name of the shadowed script exists in the repository")
+                    (dst / e.name / f.name).symlink_to(f)
+            elif any(x.startswith(r + "/") for x in special):
+                build(r)
+            else:
+                (dst / e.name).symlink_to(e)
+
+    build("")
+    for rel in integrated:
+        t = sh / rel
+        t.parent.mkdir(parents=True, exist_ok=True)
+        t.symlink_to(outroot.path(rel))
+    return sh
+
+
 def relpath(p):
     try:
         return str(Path(p).resolve().relative_to(REPO))
     except ValueError:
         return str(p)
+
+
+# ---- frozen, tracked static inputs (S3-02): config/frozen/round0_baseline/ with SHA256SUMS, verified on load ------
+FROZEN = REPO / "config" / "frozen" / "round0_baseline"
+_FROZEN_OK = {}
+
+
+class FrozenInputError(RuntimeError):
+    pass
+
+
+def frozen_sums(root=None):
+    """{relative path: sha256} of root/SHA256SUMS (sha256sum format: '<hex>  <path>')."""
+    root = Path(root) if root else FROZEN
+    sums = {}
+    for ln in (root / "SHA256SUMS").read_text().splitlines():
+        if ln.strip() and not ln.startswith("#"):
+            h, name = ln.split(None, 1)
+            sums[name.strip().lstrip("*")] = h.lower()
+    return sums
+
+
+def frozen(name, root=None):
+    """path of a frozen static input after checking its sha256 against SHA256SUMS; fails loudly on any mismatch."""
+    root = Path(root) if root else FROZEN
+    key = (str(root), name)
+    if key not in _FROZEN_OK:
+        if not (root / "SHA256SUMS").exists():
+            raise FrozenInputError(f"{root}/SHA256SUMS missing: the frozen inputs of module 11 are not available")
+        sums = frozen_sums(root)
+        if name not in sums:
+            raise FrozenInputError(f"{name} is not listed in {root}/SHA256SUMS")
+        p = root / name
+        if not p.is_file():
+            raise FrozenInputError(f"frozen input missing: {p}")
+        h = hashlib.sha256(p.read_bytes()).hexdigest()
+        if h != sums[name]:
+            raise FrozenInputError(f"frozen input {p} has sha256 {h}, SHA256SUMS says {sums[name]}: the frozen "
+                                   "baseline was modified; restore it from git (never edit it)")
+        _FROZEN_OK[key] = p
+    return _FROZEN_OK[key]
+
+
+R0_KEYS = "key_numbers.tsv"                 # frozen round-0 key table (was reviews/round1/reviewer3/scratch/...)
+R0_CONSISTENCY = "consistency_issues.tsv"   # frozen round-0 consistency audit
 
 
 # ---- the counting rule (one gene = one class) -------------------------------------------------------------------
@@ -427,7 +526,7 @@ COUNT_CLASS = {"OAF_member": "OAF_only", "OAF_oncA_mixed": "OAF_oncA_mixed", "on
 MEMBER_CLASSES = ("OAF_only", "OAF_oncA_mixed", "oncA_like_only")
 COUNTING_RULE = (
     "counting rule (module 11, round 1): every gene is counted once, in one of three mutually exclusive classes of the "
-    "module-10 unit-level rule (family_union_genes.tsv): OAF_only (>= 1 OAF unit, no oncA-like unit; family_class "
+    "module-10 unit-level rule (frozen: config/frozen/family_membership.tsv): OAF_only (>= 1 OAF unit, no oncA-like unit; family_class "
     "OAF_member), OAF_oncA_mixed (both unit types), oncA_like_only (family_class oncA_like). 'OAF unit-bearing genes' "
     "= OAF_only + OAF_oncA_mixed (the family's gene count); 'oncA-like unit-bearing genes' = oncA_like_only + "
     "OAF_oncA_mixed; the two overlap by the mixed genes and are never added; union = OAF_only + OAF_oncA_mixed + "
@@ -438,15 +537,19 @@ COUNTING_RULE = (
 def load_family_union(tags=None):
     """Final round-1 membership with the exclusive counting class (`count_class`). Fails on duplicate genes or an
     unknown family_class."""
+    import sys as _sys
+    _sys.path.insert(0, str(REPO / "workflow" / "lib"))
+    import family_membership as _fm
+    _fm.freeze_id()                                  # verifies SHA256SUMS of the freeze; raises on mismatch
     u = read_input("family_union", dtype={"gene_id": str})
     if tags is not None:
         u = u[u.tag.isin(tags)]
     bad = sorted(set(u.family_class) - set(COUNT_CLASS))
     if bad:
-        raise ValueError(f"family_union_genes.tsv: unknown family_class {bad}")
+        raise ValueError(f"frozen membership: unknown family_class {bad}")
     dup = u[u.duplicated(["tag", "gene_id"], keep=False)]
     if len(dup):
-        raise ValueError(f"family_union_genes.tsv: genes listed twice: {dup[['tag', 'gene_id']].values.tolist()[:5]}")
+        raise ValueError(f"frozen membership: genes listed twice: {dup[['tag', 'gene_id']].values.tolist()[:5]}")
     u = u.copy()
     u["count_class"] = u.family_class.map(COUNT_CLASS)
     u["canonical_small_antigen"] = u.canonical_small_antigen.astype(str).str.lower().eq("true")
@@ -511,6 +614,19 @@ def fix_ids_for(file, phrase):
 TSO45_4B = "TSO45-4B"
 # a line that names the 152-aa transcript AF267119, or quotes the GenBank record title, uses the label correctly
 TSO45_4B_CORRECT = re.compile(r"AF267119|152-aa|transcript|GenBank title|TSO45-4B \(TSO45-4\)")
+# final integration (R, 2026-12-13): a line that is about the PUBLISHED RECORD itself - UniProt Q9BKD7 (the TSO45-4B
+# protein; its UniProt name / description) or GenBank AF267124 (product / title field 'TSO45-4B') - quotes the record's
+# own name and is a correct use, UNLESS the same line also names the misuse target (the gene model TsM_001089500 or its
+# locus L011): config/nomenclature_synonyms_curated.tsv rows TSO45-4B / TSO45-4 gene
+TSO45_4B_PUBLISHED_RECORD = re.compile(r"\bQ9BKD7\b|\bAF267124(?:\.1)?\b")
+TSO45_4B_MISUSE_TARGET = re.compile(r"TsM_001089500|\bL011\b")
+
+
+def tso45_4b_correct_use(line):
+    """True if a line carrying 'TSO45-4B' uses it correctly (152-aa transcript / record title, or a line about the
+    published record Q9BKD7 / AF267124 that does not name TsM_001089500 / L011)."""
+    return bool(TSO45_4B_CORRECT.search(line) or
+                (TSO45_4B_PUBLISHED_RECORD.search(line) and not TSO45_4B_MISUSE_TARGET.search(line)))
 LABEL_SCAN_GLOBS = ("README.md", "docs/*.md", "results/*/*.md", "results/*/*/*.md", "workflow/*/README*.md",
                     "workflow/*/*/README*.md", "workflow/*/docs/*.md")
 LABEL_SCAN_EXCLUDE = ("results/integrated/", "workflow/11_integration/", "reviews/")
@@ -534,7 +650,7 @@ def tso45_4b_occurrences():
         with open(p, encoding="utf-8", errors="replace") as fh:
             for i, ln in enumerate(fh, 1):
                 if TSO45_4B in ln:
-                    rows.append(dict(file=f, line=i, kind=kind, use="correct" if TSO45_4B_CORRECT.search(ln) else "wrong"))
+                    rows.append(dict(file=f, line=i, kind=kind, use="correct" if tso45_4b_correct_use(ln) else "wrong"))
     return pd.DataFrame(rows, columns=["file", "line", "kind", "use"])
 
 
@@ -564,9 +680,13 @@ MODEL_OVERRIDE_COLUMNS = {
     "model_used": "selected model id of the WP-E evidence-graded rule (WBPS:<gene> | curated:<locus> | locus_model:<locus> | "
                   "revised:<unit>:<construction>); results/integrated/gene_models/model_selection.tsv model_selected",
     "model_selected_source": "WBPS | curated | locus_model | read_corrected_automatic | hybrid_automatic (automatic = built "
-                             "by code, not manual curation)",
+                             "by code, not manual curation) | round 2 (gene-model plug-in e17, 7 units): round2_joined "
+                             "(gene joined across a contig split; 5' end unresolved, not a protein prediction) | "
+                             "round2_fragment (proven fragment of a gene split across contigs) | "
+                             "round2_completed_from_other_assembly (completed from the Mexican assembly)",
     "model_evidence_class": "RNA_supported | RNA_partially_supported | homology_only | contradicted_by_RNA | "
-                            "not_assessable_single_exon (intron evidence of the selected model)",
+                            "not_assessable_single_exon (intron evidence of the selected model) | round2:<class> for the "
+                            "round-2 units (r2_model_evidence_classes.tsv, e.g. round2:fragment_of_gene_split_across_contigs)",
     "model_support_strength": "robust | includes_marginal | marginal_only | none | not_assessable",
     "model_evidence_sources": "sources supporting >= 1 intron: RNAseq / EST / EST_caveat_library_only / published_cDNA "
                               "('+'-joined); none; not_assessable_single_exon",
@@ -578,7 +698,8 @@ MODEL_OVERRIDE_COLUMNS = {
     "selected_protein_differs_from_wbps19": "yes / no / no_WBPS19_model",
     "sp_call_selected": "module-08 SP call on the selected protein (DeepSig / TMbed; unknown without initiator Met)",
     "gpi_call_selected": "PredGPI >= 0.70 and SP on the selected protein",
-    "n_tm_selected": "TMbed TM segments after the SP on the selected protein",
+    "n_tm_selected": "TMbed TM segments after the SP on the selected protein; the marker not_called_fragment / "
+                     "not_presented_unresolved for round-2 fragments and unresolved joined models (no call made)",
     "tm_segments_selected": "TM segments start-end + orientation on the selected protein",
     "topology_class_selected": "module-08 topology class of the selected protein",
     "secretion_prediction_selected": "plain-language secretion / anchor prediction of the selected protein (prediction, not localisation)",
@@ -649,7 +770,7 @@ def load_model_overrides():
             manual_review_reasons=r.manual_review_reasons if r.manual_review_reasons != "NA" else "",
             model_unresolved=r.model_unresolved, model_selection_basis=r.selection_reason,
             protein_length_selected=int(r.protein_length_selected), selected_protein_differs_from_wbps19=differs,
-            sp_call_selected=f.sp_call, gpi_call_selected=f.gpi_call, n_tm_selected=int(float(f.n_tm)),
+            sp_call_selected=f.sp_call, gpi_call_selected=f.gpi_call, n_tm_selected=(int(float(f.n_tm)) if re.fullmatch(r"\d+(\.\d+)?", str(f.n_tm)) else f.n_tm),
             tm_segments_selected=f.tm_segments if f.tm_segments != "NA" else "",
             topology_class_selected=f.topology_class, secretion_prediction_selected=f.prediction_wording,
             fn3_units_selected=f.fn3_units, family_class_of_selected_protein=f.family_class,

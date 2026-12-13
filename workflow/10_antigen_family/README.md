@@ -6,8 +6,9 @@ proteomes and 13 genome assemblies (+ 7 extra cestode genomes in round 1), curat
 variation, RNA-seq support, recall/detection limits, array synteny, unit phylogeny. Results and numbers:
 `results/antigen_family/SUMMARY.md`. Methods of revision round 1 (details live there, not here):
 `docs/r1_membership.md` (rule, 20-29), `docs/r1_recall_absence.md` (30-39), `docs/r1_synteny_phylogeny.md` (40-47).
-Revision round 2: `docs/r2_boundary_specificity_recall.md` (50-54); predicted-structure test in module 15
-(`workflow/15_structure/README.md`).
+Revision round 2: `docs/r2_boundary_specificity_recall.md` (50-54); `docs/r2_synteny_phylogeny.md` (55, 56,
+`fig_r2_positional_absence.py`: synteny count, positional absence in the outgroup, stable bipartitions);
+predicted-structure test in module 15 (`workflow/15_structure/README.md`).
 Round-0 state (scripts, results): `data/antigen_family/round0_snapshot/` (read-only). Superseded round-0 scripts:
 `superseded_round0/`; superseded round-0 result files: `results/antigen_family/superseded_round0/` (README in each). Schema changes for downstream modules: `results/antigen_family/r1_schema_changes.tsv`.
 
@@ -117,13 +118,20 @@ nice -n 10 python3 -I $W/50_r2_boundary_graph.py        # join levels, leave-one
 nice -n 10 python3 -I $W/51_r2_boundary_grid.py         # floor x margin grid, member robustness, low-scoring members, M. corti (~7 s; needs 50)
 nice -n 10 python3 -I $W/52_r2_heldout_specificity.py   # held-out specificity (i)-(iv)                                (~35 s; needs 53)
 nice -n 10 python3 -I $W/54_r2_recall_statement.py      # recall statement with uncertainty                             (~40 s)
+# --- round 2: synteny count, positional absence in the outgroup, stable bipartitions (docs/r2_synteny_phylogeny.md;
+#     env adhesome, 1 thread, deterministic, no network; tabulation of existing outputs of 42/44/46, 40/43/47 and
+#     module 15 only; writes results/antigen_family/r2_synteny_*.tsv, r2_phylogeny_*.tsv, figH_positional_absence.*
+#     and data/antigen_family/r2/{synteny,phylogeny}/)
+nice -n 10 python3 -I $W/55_r2_synteny_positional.py      # Task 1 + 2 (~45 s)
+nice -n 10 python3 -I $W/56_r2_stable_bipartitions.py     # Task 3 (~5 s)
+nice -n 10 python3 -I $W/fig_r2_positional_absence.py     # figure H (needs the output of 55)
 # --- round 2: predicted-structure test of the M. corti candidates and oncA-like units = module 15
 #     (env adhesome-structure, one GPU burst, network for weights and AlphaFold DB): see workflow/15_structure/README.md
 # --- figures (round 0 kept) and tests
 $N python3 -I $W/fig_maps.py                     # B (final classes; needs 28), C, D                        [m] b: 1 s
 $N python3 -I -m pytest -q -p no:cacheprovider $W/tests/test_r1_family_rule.py   # 19 rule cases       [m] 56 s
 $N python3 -I -m pytest -q -p no:cacheprovider $W/tests/test_r1_tables.py        # 9 table checks      [m] < 1 s
-$N python3 -I $W/tests/check_summary_numbers.py   # SUMMARY.md numbers vs the result tables (174 checks)   [m] ~5 s
+$N python3 -I $W/tests/check_summary_numbers.py   # SUMMARY.md numbers vs the result tables (270 checks; optional arg: another SUMMARY.md copy)   [m] < 2 s
 ```
 Never run plain `pytest` at the repository root (a legacy test starts a GPU search). Reusable classifier for a
 new proteome: `22_classify_units.py --faa <faa> --tag <tag> --out <prefix> [--species ...] [--cpu 2]` (needs 20-24).
@@ -143,6 +151,8 @@ Alternative working roots for 20-29: `R1_WORKDIR`, `R1_RESULTS` (docs/r1_members
 * 41-47, figure G and the tree matrix after 28 (they read `locus_membership_r1.tsv`, `family_union_genes.tsv`,
   `oaf_unit_named_types.tsv` and `data/antigen_family/r1/classify/`); 47 before 40; 40 `--stage summary` after 43.
 * Round 2: 51 after 50; 52 after 53; 50-54 read round-1 outputs (20-36, 31c, 34b, 35) and modify none of them.
+  `fig_r2_positional_absence.py` after 55; 55 reads the outputs of 42, 44, 46 and module 15 (`results/structure/`),
+  56 those of 40/43/47 and 42; neither modifies them.
 * 41 and 45 read round-0 tree outputs whose producers (12, fig_tree) are superseded: `data/antigen_family/phylogeny/
   fn3_units.faa`, `results/antigen_family/tree_supported_clades.tsv` and `phylogeny_tip_duplicates.tsv`. These stay
   in place as frozen inputs (the other round-0 tree/figure files were moved to `results/antigen_family/superseded_round0/`).
@@ -173,6 +183,9 @@ Alternative working roots for 20-29: `R1_WORKDIR`, `R1_RESULTS` (docs/r1_members
 | 52 (round 2) | `r2_heldout_specificity.tsv`, `r2_heldout_specificity_units.tsv`; `data/antigen_family/r2/specificity/` |
 | 53 (round 2) | `data/antigen_family/r2/outgroups/` (units and proteins of the 5 outgroup gene sets, phmmer work directories, runtimes) |
 | 54 (round 2) | `r2_recall_statement.tsv`, `r2_recall_pairs.tsv`, `r2_recall_curve.tsv`; `data/antigen_family/r2/recall/` |
+| 55 (round 2) | `r2_synteny_groups_positional.tsv`, `r2_synteny_key_numbers.tsv`, `r2_synteny_positional_absence.tsv`, `r2_synteny_interval_genes.tsv`, `r2_synteny_outgroup_summary.tsv`, `r2_synteny_mcorti_gene_positions.tsv`, `figH_positional_absence_data.tsv`; `data/antigen_family/r2/synteny/` |
+| 56 (round 2) | `r2_phylogeny_stable_bipartitions.tsv`, `r2_phylogeny_stable_bipartition_counts.tsv`, `r2_phylogeny_reference_clade_checks.tsv`, `r2_phylogeny_key_numbers.tsv`; `data/antigen_family/r2/phylogeny/` |
+| fig_r2_positional_absence (round 2) | `figH_positional_absence.{pdf,png}` (from `figH_positional_absence_data.tsv` of 55) |
 | module 15 (round 2) | `results/structure/` (`workflow/15_structure/README.md`) |
 | record_versions.sh | `VERSIONS.txt` |
 
@@ -200,3 +213,14 @@ Alternative working roots for 20-29: `R1_WORKDIR`, `R1_RESULTS` (docs/r1_members
   named types and a full (non-PMSF) LG+C20 mixture tree are left for round 2; no structure-based test of the
   M. corti candidates (done in round 2 as module 15); no shuffled-genome null for the 15-22-bit ORF fragments; PAML installed but not used;
   round-0 tree (12/fig_tree) and figure S retired to `superseded_round0/`.
+
+## Final integration (membership freeze 2): retired label in the current outputs
+
+`module10_tso45_labels.patch` stops `08_curate_tsol.py`, `47_phylogeny_r1_units_final.py` and `fig_maps.py` from writing
+the name of the 152-aa B-type transcript (AF267119 / Q9BKD7, "TSO45-4B" transcript) for the TSO45-4 gene record
+AF267124 / Q9BKD3, for TsM_001089500 / L011 or for its counterparts. Module 10 is not re-run; the existing outputs were
+relabelled cell by cell by `python -B workflow/10_antigen_family/r2_relabel_tso45.py` (22 cells in 10 files; log with
+old / new values and md5 in `results/antigen_family/superseded_r2_labels/`; `--check` exits 0 when no old label is left;
+idempotent). Verbatim database names (UniProt protein names, GenBank CDS products) are kept and qualified with their
+record; phylogeny tip identifiers built from the AF267124 record title are not renamed (keys of the IQ-TREE outputs in
+`data/`). Which published record keeps the transcript name (module 11: AF267119 / Q9BKD7) is an open owner question.

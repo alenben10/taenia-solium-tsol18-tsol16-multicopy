@@ -4,20 +4,17 @@
 # Decision rule (spec R3-27): a number derived from data that could change is a key_numbers.tsv key, never a row here. Rows below
 # are method constants fixed in code/config, names, dates of documents and quoted wording of the 2024 draft / withdrawn rules.
 # class: closed vocabulary, no `result`; pattern: regex with context; every row must match the template (unused rows are errors).
-# Removed in phase 3 (template no longer needs them): A05, A06, A10, A11, A13, A18, A19, A21-A24, A28-A30.
+# Removed in phase 3 (template no longer needs them): A05, A06, A10, A11, A13, A18, A19, A21-A24, A28-A30. Removed in round 2 (A2): A09 (host E-value classes no longer quoted, S3-10).
 # Changes need review like code.
 id	class	pattern	reason
-A01	section_ref	§\d+	cross-reference to a section of this document
+A01	section_ref	§\d+(?:\.\d+)?	cross-reference to a section of this document
 A02	section_ref	\bTier[ -][123]\b	name of a withdrawn round-0 candidate tier (quoted in the claims-withdrawn table), not a count
 A03	section_ref	\b[Mm]odules?[- ]\d{2}\b	module number = directory name workflow/NN_*
 A04	date	\b2024 (?:draft|claim)\b	year of the 2024 draft (fixed historical document)
 A07	software_version	\b(?:Pfam|InterProScan|DeepSig|TMbed|OrthoFinder|salmon|DESeq2|SignalP)\s+\d+(?:[.-]\d+)*\b	software / database version; must equal the environment lock (envs/)
-A09	method_threshold	\bE ≤ 1e-5\b	E-value cut-off of the host-similarity search (module-09 constant); also in the wording rule W3
 A16	unit	\bper 10k\b	rate unit (genes per 10,000 gene models)
 A17	unit	\b3'-UTR\b	transcript end, not a number
 A20	study_design	\b[Aa]ll four\b|\bother three assemblies\b|\b[Tt]hree further \*T\. solium\* assemblies\b	the four T. solium assemblies chosen by design (data section); not a result
-A26	legacy_parameter	\"Three assemblies and one larval transcriptome	wording of the 2024 draft (quoted)
-A27	legacy_parameter	\bqcovhsp & scovhsp ≥ 70 %|\bdefault E = 10 with 500 targets per contig\b	parameters of the archived 2024 scripts (legacy/notion_2024), quoted
 A31	date	\b[Rr]ound[- ][012]\b	name of a review round (process stage), not a count
 A32	date	\bet al\. (?:19|20)\d{2}\b	year of a cited publication (literature statement)
 A33	method_threshold	≥ 1\.5x	collapse threshold of the read-depth analysis (module-12 constant: >= 1.5x single-copy depth)
@@ -26,6 +23,16 @@ A35	method_parameter	\b95 % upper bounds per library\b	detection probability at 
 A36	method_threshold	\bwithin 30 nt\b|\bbelow 90 nt\b	tolerance and exon-length class of the locus benchmark (validation-code constants); the rates are keys
 A37	structural_word	\bleave-one-(?:type-|genus-)?out\b	name of a cross-validation design, not a count
 A38	identifier	\bTSO45-4-type two-FnIII product\b	corrected gene label of TsM_001089500 (gene_models/nomenclature_synonyms.tsv)
-A39	identifier	\b8-kDa (?:antigen|family|model)\b|\bTSA-18\b	name of the 8-kDa (Taeniidae antigen, PF05596) family and of the T. saginata 18K antigen TSA-18
 A40	method_threshold	\bSH-aLRT ≥ 80 and UFBoot ≥ 95\b	clade-stability thresholds of the round-1 phylogeny (module-10 constants: 40_phylogeny_r1.py --stable-sh 80 / --stable-ufb 95, defaults)
-A41	method_threshold	≥ 50 % of exonic bp	RepeatMasker coverage threshold of the module-09 secretory-group assessment (24_restricted_secretory_families.py, rules R1 / R1any: >= 50 % of exonic bp under RepeatMasker features); the member counts are keys
+A42	method_threshold	Oncosphere-enriched\*: two-fold over every other stage; one library per stage	definition of the module-13 call 'oncosphere-enriched' (constant of workflow/13_xspecies_expression/08_stage_analysis.py: >= 2-fold over every other stage; study design of one public library per stage); added in round 2 for S3-18, not a result
+A43	structural_word	\b[35]' (?:fragment|part|end)\b	transcript or protein end (5' / 3'), not a number; same kind as A17 (3'-UTR)
+A44	section_ref	\b[Rr]ulings? \d+(?: and \d+)?\b	number of an orchestrator ruling (reviews/round2/triage/orchestrator_rulings.md), not a count; added for the final synthesis (agent F)
+A45	method_parameter	\b2[15]-mers?\b	k-mer length of the read module (25-mer copy number, 21-mer spectrum; workflow/12_reads constants), not a result
+A46	date	\bGauci & Lightowlers 2003\b	year of a cited publication (two-author form; A32 covers "et al. YYYY")
+A47	method_parameter	\b95 % profile-likelihood interval\b	coverage of the interval quoted with the joint copy-number estimates (workflow/12_reads/52_joint_copy_number.py constant: 1.92 log-likelihood units); the values are keys
+A48	method_threshold	anchors ≥ 63 bits, members ≥ 43 bits, ≥ 3 support clusters	thresholds of the fixed locus rule bits63_43_supportv1_domainfamily_r2 (workflow/04_loci_next/fixed_rule.json; ruling 1), not results
+A49	method_threshold	\bmargin 10 bits\b	margin of the unit-level family rule (module-10 constant; ruling 6: not re-tuned); the floor is a key (unit_rule_min_bits_OAF)
+A50	method_parameter	\bat 35, 40 and 50 bits\b|\bthe 40-bit level\b|\bthe 40-50-bit floors\b	evaluation levels of the boundary tables (results/antigen_family/r2_boundary_linkage.tsv, r2_boundary_floor_margin_grid.tsv: fixed grid points); the counts at these levels are keys
+A51	identifier	\b5-contrast activation analysis\b	name of the withdrawn activation analysis (quoted in the withdrawn / must-not lists of section 5), not a count
+A52	legacy_parameter	\b42 genes" without "annotated	retired wording quoted once in the must-not list of section 5 (COMMON_RULES retired list), not a result
+A53	structural_word	\bsix-frame\b	name of a search mode (translation in all six reading frames), not a count

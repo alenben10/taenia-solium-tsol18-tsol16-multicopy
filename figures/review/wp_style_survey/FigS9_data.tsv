@@ -1,0 +1,1135 @@
+panel	target_id	locus	group	family_class	mixed_gene	median_five	discordant	not_assessable_reason	library	method	value	interval_lo	interval_hi	interval_kind	kmer_run_usable
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR522869	depth	20.3753				
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR524725	depth	23.5442				
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR522868	depth	20.756				
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR646564	depth	31.0345				
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR650708	depth	27.0425				
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		20.3753	31.0345	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR524725	kmer	10.59	7.281	15.53	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR646564	kmer	8.438	6.136	11.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O188|CDS_union	O188	OAF	OAF	False	23.5442	False		SRR650708	kmer	7.364	5.4	10.12	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR522869	depth	20.6869				
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR524725	depth	27.8537				
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR522868	depth	18.3081				
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR646564	depth	20.464				
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR650708	depth	22.977				
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		18.3081	22.977	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR524725	kmer	31.5	21.66	46.2	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR646564	kmer	19.12	13.91	25.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L078|CDS_union	L078	OAF	OAF	False	20.6869	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR650708	kmer	23.91	17.53	32.88	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869	depth	17.5778				
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	depth	19.3497				
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522868	depth	13.6824				
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	depth	18.246				
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	depth	16.9953				
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		13.6824	18.246	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	kmer	19.45	13.37	28.53	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	kmer	17.06	12.41	22.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L148|CDS_union	L148	OAF	OAF	False	17.5778	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	kmer	17.36	12.73	23.88	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR522869	depth	13.9406				
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR524725	depth	9.3702				
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR522868	depth	13.1009				
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR646564	depth	8.7213				
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR650708	depth	8.8052				
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		8.7213	13.9406	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR524725	kmer	8.773	6.031	12.87	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR646564	kmer	7.438	5.409	9.917	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L098|CDS_union	L098	OAF	OAF	False	9.3702	False		SRR650708	kmer	7.727	5.667	10.62	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR522869	depth	8.3435				
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR524725	depth	11.8388				
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR522868	depth	6.6386				
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR646564	depth	9.3626				
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR650708	depth	10.9776				
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		6.6386	10.9776	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR524725	kmer	12.18	8.375	17.87	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR646564	kmer	9.438	6.864	12.58	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L022|CDS_union	L022	OAF	OAF	False	9.3626	False		SRR650708	kmer	10.55	7.733	14.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR522869	depth	9.3424				
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR524725	depth	12.8091				
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR522868	depth	6.9755				
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR646564	depth	9.1796				
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR650708	depth	9.4856				
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		6.9755	9.4856	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR524725	kmer	9.591	6.594	14.07	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR646564	kmer	6.625	4.818	8.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L105|CDS_union	L105	OAF	OAF	False	9.3424	False		SRR650708	kmer	6.636	4.867	9.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR522869	depth	7.7853				
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR524725	depth	9.2143				
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR522868	depth	7.5795				
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR646564	depth	8.8978				
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR650708	depth	10.0236				
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		7.5795	10.0236	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR524725	kmer	9.182	6.312	13.47	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR646564	kmer	8.781	6.386	11.71	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L106|CDS_union	L106	OAF	OAF	False	8.8978	False		SRR650708	kmer	10.0	7.333	13.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869	depth	8.7731				
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	depth	6.5212				
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522868	depth	6.204				
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	depth	9.2485				
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	depth	9.2243				
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		6.204	9.2485	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	kmer	6.5	4.469	9.533	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	kmer	9.531	6.932	12.71	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L147|CDS_union	L147	OAF	OAF	False	8.7731	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	kmer	8.977	6.583	12.34	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869	depth	8.3637				
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	depth	8.9324				
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522868	depth	8.4588				
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	depth	8.2519				
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	depth	9.1564				
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		8.2519	9.1564	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	kmer	9.091	6.25	13.33	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	kmer	9.25	6.727	12.33	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L107|CDS_union	L107	OAF	OAF	False	8.4588	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	kmer	9.5	6.967	13.06	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869	depth	8.25				
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	depth	7.0513				
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522868	depth	7.0826				
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	depth	8.1073				
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	depth	7.2982				
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		7.0826	8.25	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	kmer	5.78	3.974	8.478	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	kmer	5.641	4.102	7.521	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L080|CDS_union	L080	OAF	OAF	False	7.2982	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	kmer	5.455	4.0	7.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR522869	depth	5.1897				
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR524725	depth	8.0464				
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR522868	depth	5.5157				
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR646564	depth	5.5281				
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR650708	depth	6.3787				
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		5.1897	6.3787	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR524725	kmer	7.682	5.281	11.27	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR646564	kmer	5.062	3.682	6.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L004|CDS_union	L004	OAF	OAF	False	5.5281	False	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR650708	kmer	6.182	4.533	8.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869	depth	5.3851				
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	depth	5.0315				
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522868	depth	2.9929				
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	depth	5.3341				
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	depth	5.4694				
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.9929	5.4694	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	kmer	3.241	2.228	4.753	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	kmer	3.776	2.746	5.035	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L100|CDS_union	L100	OAF	OAF	False	5.3341	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	kmer	3.485	2.556	4.792	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR522869	depth	5.0719				
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR524725	depth	5.5616				
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR522868	depth	2.6342				
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR646564	depth	5.9049				
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR650708	depth	5.2521				
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.6342	5.9049	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR524725	kmer	5.0	3.438	7.333	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR646564	kmer	6.312	4.591	8.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O159|CDS_union	O159	OAF	OAF	False	5.2521	True		SRR650708	kmer	4.682	3.433	6.438	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR522869	depth	4.1617				
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR524725	depth	6.3416				
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR522868	depth	4.7874				
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR646564	depth	4.975				
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR650708	depth	6.169				
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		4.1617	6.169	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR524725	kmer	7.5	5.156	11.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR646564	kmer	5.0	3.636	6.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L023|CDS_union	L023	OAF	OAF	False	4.975	False		SRR650708	kmer	6.455	4.733	8.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR522869	depth	4.1476				
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR524725	depth	7.6646				
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR522868	depth	3.7518				
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR646564	depth	4.845				
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR650708	depth	6.424				
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		3.7518	6.424	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR524725	kmer	7.5	5.156	11.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR646564	kmer	4.688	3.409	6.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L071|CDS_union	L071	OAF	OAF	False	4.845	False		SRR650708	kmer	6.273	4.6	8.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR522869	depth	2.0065				
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR524725	depth	2.9912				
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR522868	depth	4.6992				
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR646564	depth	5.0635				
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR650708	depth	5.9505				
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.0065	5.9505	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR524725	kmer	3.682	2.531	5.4	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR646564	kmer	5.062	3.682	6.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L065|CDS_union	L065	OAF	OAF	False	4.6992	True		SRR650708	kmer	6.636	4.867	9.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR522869	depth	3.1946				
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR524725	depth	7.0264				
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR522868	depth	3.6131				
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR646564	depth	4.6537				
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR650708	depth	5.7883				
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		3.1946	5.7883	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR524725	kmer	7.455	5.125	10.93	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR646564	kmer	4.75	3.455	6.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L038|CDS_union	L038	OAF	OAF	False	4.6537	False		SRR650708	kmer	6.545	4.8	9.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR522869	depth	4.3326				
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR524725	depth	5.8799				
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR522868	depth	4.3454				
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR646564	depth	4.3684				
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR650708	depth	4.8747				
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		4.3326	4.8747	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR524725	kmer	4.5	3.094	6.6	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR646564	kmer	3.625	2.636	4.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L119|CDS_union	L119 (TSO45-type)	named	OAF	False	4.3684	False	member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR650708	kmer	4.364	3.2	6.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR522869	depth	3.8125				
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR524725	depth	7.9522				
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR522868	depth	3.3104				
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR646564	depth	4.2034				
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR650708	depth	5.7778				
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		3.3104	5.7778	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR524725	kmer	7.818	5.375	11.47	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR646564	kmer	4.312	3.136	5.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L050|CDS_union	L050 (TSOL18)	named	OAF	False	4.2034	True		SRR650708	kmer	6.273	4.6	8.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR522869	depth	3.7391				
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR524725	depth	5.2252				
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR522868	depth	4.0045				
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR646564	depth	4.062				
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR650708	depth	4.6912				
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		3.7391	4.6912	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR524725	kmer	5.591	3.844	8.2	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR646564	kmer	4.25	3.091	5.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L079|CDS_union	L079 (TSOL16)	named	OAF	False	4.062	False		SRR650708	kmer	4.727	3.467	6.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR522869	depth	3.4435				
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR524725	depth	4.3667				
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR522868	depth	2.6167				
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR646564	depth	4.37				
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR650708	depth	3.849				
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.6167	4.37	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR524725	kmer	3.455	2.375	5.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR646564	kmer	3.25	2.364	4.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O181|CDS_union	O181	OAF	OAF	False	3.849	False		SRR650708	kmer	2.455	1.8	3.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR522869	depth	2.8178				
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR524725	depth	3.1195				
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR522868	depth	3.0467				
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR646564	depth	3.0318				
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR650708	depth	4.0424				
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.8178	4.0424	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR524725	kmer	3.25	2.234	4.767	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR646564	kmer	3.375	2.455	4.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O178|CDS_union	O178	OAF	OAF	False	3.0467	False		SRR650708	kmer	4.045	2.967	5.562	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR522869	depth	3.7233				
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR524725	depth	3.0398				
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR522868	depth	3.5465				
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR646564	depth	2.3744				
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR650708	depth	2.5101				
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.3744	3.7233	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR524725	kmer	2.727	1.875	4.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR646564	kmer	2.375	1.727	3.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L029|CDS_union	L029	OAF	OAF	False	3.0398	False		SRR650708	kmer	2.545	1.867	3.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869	depth	3.2614				
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	depth	4.9816				
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522868	depth	2.5495				
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	depth	3.0093				
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	depth	2.8654				
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.5495	3.2614	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	kmer	3.17	2.18	4.65	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	kmer	2.594	1.886	3.458	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L092|CDS_union	L092	OAF	OAF	False	3.0093	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	kmer	2.364	1.733	3.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869	depth	3.6277				
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	depth	2.6992				
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522868	depth	1.8068				
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	depth	2.4131				
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	depth	1.934				
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.8068	3.6277	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	kmer	3.864	2.656	5.667	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	kmer	3.271	2.379	4.361	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L130|CDS_union	L130	OAF	OAF	False	2.4131	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	kmer	3.182	2.333	4.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR522869	depth	1.4733				
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR524725	depth	3.2582				
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR522868	depth	1.9809				
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR646564	depth	2.306				
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR650708	depth	2.685				
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.4733	2.685	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR524725	kmer	2.909	2.0	4.267	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR646564	kmer	2.5	1.818	3.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L034|CDS_union	L034	OAF	OAF	False	2.306	True	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR650708	kmer	2.545	1.867	3.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR522869	depth	1.6175				
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR524725	depth	3.9665				
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR522868	depth	2.306				
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR646564	depth	2.2804				
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR650708	depth	2.9487				
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.6175	2.9487	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR524725	kmer	3.955	2.719	5.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR646564	kmer	2.375	1.727	3.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O167|CDS_union	O167	OAF	OAF	False	2.306	False		SRR650708	kmer	3.091	2.267	4.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR522869	depth	2.0784				
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR524725	depth	2.2522				
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR522868	depth	2.2838				
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR646564	depth	2.8635				
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR650708	depth	2.4698				
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.0784	2.8635	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR524725	kmer	2.159	1.484	3.167	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR646564	kmer	2.375	1.727	3.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L064|CDS_union	L064	OAF	OAF	False	2.2838	False		SRR650708	kmer	2.0	1.467	2.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869	depth	1.5796				
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	depth	4.4661				
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522868	depth	2.2697				
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	depth	2.2636				
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	depth	2.5957				
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.5796	2.5957	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	kmer	3.636	2.5	5.333	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	kmer	2.062	1.5	2.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L069|CDS_union	L069	OAF	OAF	False	2.2697	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	kmer	2.091	1.533	2.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR522869	depth	3.2018				
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR524725	depth	2.2517				
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR522868	depth	3.1566				
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR646564	depth	1.9009				
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR650708	depth	1.9168				
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.9009	3.2018	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR524725	kmer	2.136	1.469	3.133	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR646564	kmer	1.938	1.409	2.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L134|CDS_union	L134	OAF	OAF	False	2.2517	False		SRR650708	kmer	1.955	1.433	2.688	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR522869	depth	2.2504				
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR524725	depth	2.8393				
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR522868	depth	2.1366				
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR646564	depth	1.9638				
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR650708	depth	2.3407				
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.9638	2.3407	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR524725	kmer	1.591	1.094	2.333	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L011|CDS_union	L011 (TSO45-type)	named	OAF	False	2.2504	False		SRR650708	kmer	1.545	1.133	2.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869	depth	2.5361				
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	depth	2.2926				
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522868	depth	1.4722				
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	depth	2.0093				
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	depth	2.2395				
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.4722	2.5361	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	kmer	2.136	1.469	3.133	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	kmer	2.188	1.591	2.917	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L046|CDS_union	L046	OAF	OAF	False	2.2395	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	kmer	2.091	1.533	2.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869	depth	1.5541				
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	depth	2.2779				
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522868	depth	2.298				
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	depth	2.2321				
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	depth	2.0107				
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.5541	2.298	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	kmer	1.807	1.242	2.65	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	kmer	1.656	1.205	2.208	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O184|CDS_union	O184	OAF	OAF	False	2.2321	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	kmer	1.758	1.289	2.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869	depth	1.8702				
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	depth	2.5278				
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522868	depth	2.2695				
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	depth	2.1803				
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	depth	2.1046				
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.8702	2.2695	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	kmer	2.091	1.438	3.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	kmer	1.688	1.227	2.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L114|CDS_union	L114	OAF	OAF	False	2.1803	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	kmer	1.909	1.4	2.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR522869	depth	2.1086				
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR524725	depth	2.9849				
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR522868	depth	1.6257				
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR646564	depth	2.2479				
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR650708	depth	2.1639				
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.6257	2.2479	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR524725	kmer	3.091	2.125	4.533	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR646564	kmer	2.375	1.727	3.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L062|CDS_union	L062	OAF	OAF	False	2.1639	False		SRR650708	kmer	2.364	1.733	3.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR522869	depth	4.0638				
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR524725	depth	1.9682				
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR522868	depth	2.1587				
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR646564	depth	2.0386				
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR650708	depth	2.2697				
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.0386	4.0638	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR524725	kmer	1.955	1.344	2.867	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR646564	kmer	2.0	1.455	2.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L030|CDS_union	L030	OAF	OAF	False	2.1587	False		SRR650708	kmer	2.273	1.667	3.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR522869	depth	1.4187				
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR524725	depth	2.0422				
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR522868	depth	2.4392				
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR646564	depth	2.4793				
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR650708	depth	2.1584				
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.4187	2.4793	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR524725	kmer	1.955	1.344	2.867	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR646564	kmer	2.438	1.773	3.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O175|CDS_union	O175	OAF	OAF	False	2.1584	False		SRR650708	kmer	2.182	1.6	3.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR522869	depth	1.4579				
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR524725	depth	2.7469				
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR522868	depth	2.121				
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR646564	depth	2.1084				
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR650708	depth	2.6435				
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.4579	2.6435	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR524725	kmer	2.682	1.844	3.933	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR646564	kmer	2.062	1.5	2.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L033|CDS_union	L033	OAF	OAF	False	2.121	False	member of multi-mapping group r2mmg90_09: only the group sum is identifiable	SRR650708	kmer	2.545	1.867	3.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR522869	depth	2.0557				
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR524725	depth	2.5046				
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR522868	depth	2.0905				
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR646564	depth	2.0702				
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR650708	depth	2.1611				
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.0557	2.1611	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR524725	kmer	2.364	1.625	3.467	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR646564	kmer	2.125	1.545	2.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O172|CDS_union	O172 (mixed gene)	OAF	OAF	True	2.0905	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR650708	kmer	2.091	1.533	2.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR522869	depth	2.0851				
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR524725	depth	3.4043				
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR522868	depth	1.7526				
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR646564	depth	1.6933				
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR650708	depth	2.9651				
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.6933	2.9651	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR524725	kmer	3.636	2.5	5.333	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR646564	kmer	1.875	1.364	2.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L111|CDS_union	L111 (Tso31-like)	named	OAF	False	2.0851	False		SRR650708	kmer	3.273	2.4	4.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR522869	depth	0.8386				
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR524725	depth	2.8479				
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR522868	depth	1.4718				
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR646564	depth	2.0964				
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR650708	depth	2.0271				
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8386	2.0964	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR524725	kmer	2.864	1.969	4.2	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR646564	kmer	2.188	1.591	2.917	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L056|CDS_union	L056	OAF	OAF	False	2.0271	True		SRR650708	kmer	2.0	1.467	2.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR522869	depth	1.6121				
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR524725	depth	2.7518				
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR522868	depth	2.1234				
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR646564	depth	1.8824				
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR650708	depth	2.0234				
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.6121	2.1234	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR524725	kmer	2.545	1.75	3.733	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR646564	kmer	2.0	1.455	2.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L084|CDS_union	L084	OAF	OAF	False	2.0234	False		SRR650708	kmer	1.909	1.4	2.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR522869	depth	2.6726				
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR524725	depth	2.4623				
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR522868	depth	1.1885				
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR646564	depth	1.8895				
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR650708	depth	1.657				
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.1885	2.6726	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR524725	kmer	3.136	2.156	4.6	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR646564	kmer	1.688	1.227	2.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L131|CDS_union	L131	OAF	OAF	False	1.8895	False		SRR650708	kmer	1.909	1.4	2.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR522869	depth	1.5771				
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR524725	depth	2.621				
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR522868	depth	1.6965				
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR646564	depth	1.8828				
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR650708	depth	2.2972				
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.5771	2.2972	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR524725	kmer	3.273	2.25	4.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR646564	kmer	1.875	1.364	2.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L141|CDS_union	L141	OAF	OAF	False	1.8828	False		SRR650708	kmer	2.364	1.733	3.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869	depth	1.8413				
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	depth	1.657				
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522868	depth	1.8821				
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	depth	2.0643				
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	depth	1.9085				
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.8413	2.0643	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	kmer	1.409	0.9688	2.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	kmer	2.125	1.545	2.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L104|CDS_union	L104	OAF	OAF	False	1.8821	False	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	kmer	1.682	1.233	2.312	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR522869	depth	1.7455				
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR524725	depth	2.2065				
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR522868	depth	1.62				
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR646564	depth	1.8278				
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR650708	depth	1.8297				
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.62	1.8297	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR524725	kmer	1.909	1.312	2.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR646564	kmer	1.812	1.318	2.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L007|CDS_union	L007	OAF	OAF	False	1.8278	False		SRR650708	kmer	1.727	1.267	2.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR522869	depth	1.1579				
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR524725	depth	2.3893				
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR522868	depth	1.101				
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR646564	depth	1.5519				
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR650708	depth	1.6447				
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.101	1.6447	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR524725	kmer	1.818	1.25	2.667	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR646564	kmer	1.375	1.0	1.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L014|CDS_union	L014 (TSO45-type)	named	OAF	False	1.5519	True	member of multi-mapping group r2mmg90_07: only the group sum is identifiable	SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR522869	depth	1.143				
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR524725	depth	1.4045				
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR522868	depth	1.2935				
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR646564	depth	1.3821				
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR650708	depth	1.5518				
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.143	1.5518	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR524725	kmer	0.7273	0.5	1.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR646564	kmer	0.9375	0.6818	1.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L028|CDS_union	L028	OAF	OAF	False	1.3821	False		SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR522869	depth	1.1945				
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR524725	depth	1.4184				
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR522868	depth	1.3279				
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR646564	depth	1.0388				
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR650708	depth	1.3826				
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.0388	1.3826	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR524725	kmer	1.182	0.8125	1.733	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L093|CDS_union	L093	OAF	OAF	False	1.3279	False		SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR522869	depth	1.4411				
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR524725	depth	1.3028				
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR522868	depth	1.0359				
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR646564	depth	1.2948				
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR650708	depth	0.9383				
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9383	1.4411	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR524725	kmer	1.227	0.8438	1.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O164|CDS_union	O164	OAF	OAF	False	1.2948	False		SRR650708	kmer	0.8182	0.6	1.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR522869	depth	1.6247				
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR524725	depth	1.2876				
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR522868	depth	1.6678				
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR646564	depth	1.2118				
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR650708	depth	1.2527				
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.2118	1.6678	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR524725	kmer	1.409	0.9688	2.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR646564	kmer	1.375	1.0	1.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L077|CDS_union	L077	OAF	OAF	False	1.2876	False		SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR522869	depth	0.9819				
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR524725	depth	1.5701				
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR522868	depth	1.3431				
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR646564	depth	0.8936				
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR650708	depth	1.2846				
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8936	1.3431	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR524725	kmer	1.727	1.188	2.533	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR646564	kmer	0.875	0.6364	1.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L066|CDS_union	L066	OAF	OAF	False	1.2846	False		SRR650708	kmer	1.364	1.0	1.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR522869	depth	1.0621				
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR524725	depth	1.8775				
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR522868	depth	0.7647				
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR646564	depth	1.4585				
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR650708	depth	1.2568				
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7647	1.4585	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR524725	kmer	1.818	1.25	2.667	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR646564	kmer	1.5	1.091	2.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O173|CDS_union	O173	OAF	OAF	False	1.2568	True		SRR650708	kmer	1.364	1.0	1.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR522869	depth	0.9694				
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR524725	depth	1.7187				
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR522868	depth	0.8723				
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR646564	depth	1.2606				
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR650708	depth	1.2475				
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8723	1.2606	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR524725	kmer	1.5	1.031	2.2	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR646564	kmer	1.438	1.045	1.917	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L086|CDS_union	L086	OAF	OAF	False	1.2475	False		SRR650708	kmer	1.182	0.8667	1.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR522869	depth	1.217				
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR524725	depth	1.2556				
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR522868	depth	1.2245				
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR646564	depth	1.033				
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR650708	depth	2.1009				
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.033	2.1009	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR524725	kmer	13.51	9.289	19.82	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR646564	kmer	9.656	7.023	12.88	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O156|CDS_union	O156	OAF	OAF	False	1.2245	False	member of multi-mapping group r2mmg90_11: only the group sum is identifiable	SRR650708	kmer	10.95	8.033	15.06	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869	depth	1.136				
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	depth	1.2194				
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522868	depth	1.341				
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	depth	1.1062				
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	depth	1.5359				
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.1062	1.5359	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	kmer	2.091	1.438	3.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	kmer	2.042	1.485	2.722	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L099|CDS_union	L099	OAF	OAF	False	1.2194	False	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	kmer	1.545	1.133	2.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR522869	depth	0.5954				
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR524725	depth	1.5686				
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR522868	depth	0.8706				
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR646564	depth	1.2315				
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR650708	depth	1.2117				
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.5954	1.2315	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR524725	kmer	1.591	1.094	2.333	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L021|CDS_union	L021	OAF	OAF	False	1.2117	True		SRR650708	kmer	1.364	1.0	1.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869	depth	1.4331				
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	depth	1.0291				
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522868	depth	1.2078				
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	depth	1.0006				
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	depth	1.3946				
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.0006	1.4331	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	kmer	1.545	1.062	2.267	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	kmer	1.422	1.034	1.896	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L083|CDS_union	L083	OAF	OAF	False	1.2078	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	kmer	1.727	1.267	2.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR522869	depth	0.822				
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR524725	depth	2.0757				
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR522868	depth	1.2495				
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR646564	depth	1.188				
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR650708	depth	1.1644				
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.822	1.2495	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR524725	kmer	1.909	1.312	2.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR646564	kmer	1.188	0.8636	1.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L047|CDS_union	L047 (TSO45-type)	named	OAF	False	1.188	True		SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR522869	depth	1.0687				
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR524725	depth	1.2613				
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR522868	depth	1.3018				
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR646564	depth	1.1815				
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR650708	depth	0.8278				
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8278	1.3018	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR524725	kmer	1.273	0.875	1.867	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR646564	kmer	1.312	0.9545	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L019|CDS_union	L019	OAF	OAF	False	1.1815	False		SRR650708	kmer	0.8182	0.6	1.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR522869	depth	1.0851				
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR524725	depth	1.7639				
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR522868	depth	0.8742				
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR646564	depth	1.1766				
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR650708	depth	1.5976				
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8742	1.5976	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR524725	kmer	1.864	1.281	2.733	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR646564	kmer	1.188	0.8636	1.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L096|CDS_union	L096 (mixed gene)	OAF	OAF	True	1.1766	True		SRR650708	kmer	1.727	1.267	2.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR522869	depth	0.8709				
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR524725	depth	1.3881				
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR522868	depth	1.1732				
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR646564	depth	1.0164				
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR650708	depth	1.4574				
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8709	1.4574	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR524725	kmer	1.318	0.9062	1.933	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR646564	kmer	1.062	0.7727	1.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O158|CDS_union	O158	OAF	OAF	False	1.1732	False		SRR650708	kmer	1.545	1.133	2.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR522869	depth	1.1543				
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR524725	depth	1.743				
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR522868	depth	1.1361				
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR646564	depth	0.967				
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR650708	depth	1.3668				
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.967	1.3668	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR524725	kmer	1.455	1.0	2.133	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR646564	kmer	1.062	0.7727	1.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L039|CDS_union	L039	OAF	OAF	False	1.1543	False		SRR650708	kmer	1.091	0.8	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR522869	depth	0.9783				
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR524725	depth	1.1611				
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR522868	depth	1.0602				
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR646564	depth	1.2604				
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR650708	depth	1.1541				
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9783	1.2604	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR524725	kmer	1.091	0.75	1.6	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L001|CDS_union	L001	OAF	OAF	False	1.1541	False		SRR650708	kmer	1.091	0.8	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869	depth	0.7118				
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	depth	1.4363				
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522868	depth	1.1472				
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	depth	1.0189				
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	depth	1.3516				
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7118	1.3516	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR524725	kmer	1.485	1.021	2.178	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR646564	kmer	1.542	1.121	2.056	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L108|CDS_union	L108	OAF	OAF	False	1.1472	False	member of multi-mapping group r2mmg90_03: only the group sum is identifiable	SRR650708	kmer	1.727	1.267	2.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR522869	depth	1.0414				
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR524725	depth	1.2263				
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR522868	depth	0.9453				
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR646564	depth	1.1371				
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR650708	depth	1.1302				
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9453	1.1371	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR524725	kmer	1.227	0.8438	1.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L072|CDS_union	L072	OAF	OAF	False	1.1302	False		SRR650708	kmer	1.182	0.8667	1.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR522869	depth	1.0153				
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR524725	depth	1.4321				
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR522868	depth	0.7218				
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR646564	depth	1.1637				
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR650708	depth	1.1276				
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7218	1.1637	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR524725	kmer	1.227	0.8438	1.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O163|CDS_union	O163	OAF	OAF	False	1.1276	False		SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR522869	depth	1.0926				
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR524725	depth	1.4154				
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR522868	depth	0.8509				
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR646564	depth	0.6506				
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR650708	depth	1.1486				
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.6506	1.1486	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR524725	kmer	1.364	0.9375	2.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR646564	kmer	0.625	0.4545	0.8333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L112|CDS_union	L112	OAF	OAF	False	1.0926	True		SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR522869	depth	1.0387				
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR524725	depth	1.2834				
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR522868	depth	1.2353				
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR646564	depth	1.0904				
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR650708	depth	1.0904				
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.0387	1.2353	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR524725	kmer	1.182	0.8125	1.733	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L060|CDS_union	L060	OAF	OAF	False	1.0904	False		SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR522869	depth	1.0875				
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR524725	depth	1.0517				
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR522868	depth	1.1375				
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR646564	depth	1.038				
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR650708	depth	1.2155				
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.038	1.2155	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR524725	kmer	1.045	0.7188	1.533	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR646564	kmer	1.0	0.7273	1.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L012|CDS_union	L012 (Tso31)	named	OAF	False	1.0875	False		SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR522869	depth	1.042				
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR524725	depth	1.2526				
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR522868	depth	1.2666				
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR646564	depth	0.9584				
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR650708	depth	1.0781				
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9584	1.2666	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR524725	kmer	1.318	0.9062	1.933	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR646564	kmer	1.0	0.7273	1.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L027|CDS_union	L027	OAF	OAF	False	1.0781	False		SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR522869	depth	0.8546				
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR524725	depth	0.8388				
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR522868	depth	1.3339				
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR646564	depth	1.0743				
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR650708	depth	1.0717				
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8546	1.3339	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR524725	kmer	0.9545	0.6562	1.4	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O155|CDS_union	O155	OAF	OAF	False	1.0717	False		SRR650708	kmer	1.091	0.8	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869	depth	0.8228				
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	depth	1.1815				
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522868	depth	1.0667				
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	depth	0.8698				
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	depth	1.0978				
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8228	1.0978	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR524725	kmer	1.045	0.7188	1.533	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR646564	kmer	0.875	0.6364	1.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L048|CDS_union	L048	OAF	OAF	False	1.0667	False	member of multi-mapping group r2mmg90_04: only the group sum is identifiable	SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR522869	depth	1.0354				
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR524725	depth	1.0904				
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR522868	depth	0.9238				
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR646564	depth	1.228				
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR650708	depth	0.9206				
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9206	1.228	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR524725	kmer	0.9545	0.6562	1.4	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR646564	kmer	1.25	0.9091	1.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L076|CDS_union	L076	OAF	OAF	False	1.0354	False		SRR650708	kmer	0.9091	0.6667	1.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR522869	depth	0.8998				
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR524725	depth	1.5052				
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR522868	depth	0.8012				
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR646564	depth	1.2985				
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR650708	depth	1.0299				
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8012	1.2985	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR524725	kmer	1.318	0.9062	1.933	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR646564	kmer	1.375	1.0	1.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O170|CDS_union	O170	OAF	OAF	False	1.0299	False		SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869	depth	0.9766				
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	depth	1.6997				
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522868	depth	1.0246				
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	depth	0.7471				
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	depth	1.1257				
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7471	1.1257	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR524725	kmer	2.733	1.879	4.008	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR646564	kmer	1.906	1.386	2.542	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L127|CDS_union	L127	OAF	OAF	False	1.0246	True	member of multi-mapping group r2mmg90_02: only the group sum is identifiable	SRR650708	kmer	2.045	1.5	2.812	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR522869	depth	1.4867				
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR524725	depth	1.015				
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR522868	depth	1.1409				
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR646564	depth	1.0002				
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR650708	depth	0.9946				
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9946	1.4867	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR524725	kmer	0.8636	0.5938	1.267	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR646564	kmer	1.0	0.7273	1.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L085|CDS_union	L085	OAF	OAF	False	1.015	False		SRR650708	kmer	0.9091	0.6667	1.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR522869	depth	1.0				
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR524725	depth	1.4757				
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR522868	depth	0.9366				
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR646564	depth	0.8374				
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR650708	depth	1.2693				
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8374	1.2693	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR524725	kmer	1.409	0.9688	2.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR646564	kmer	0.875	0.6364	1.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L052|CDS_union	L052	OAF	OAF	False	1.0	False		SRR650708	kmer	1.182	0.8667	1.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR522869	depth	0.3218				
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR524725	depth	1.1139				
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR522868	depth	0.8768				
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR646564	depth	0.9968				
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR650708	depth	1.2428				
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.3218	1.2428	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR524725	kmer	1.227	0.8438	1.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR646564	kmer	1.188	0.8636	1.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L124|CDS_union	L124	OAF	OAF	False	0.9968	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR650708	kmer	1.364	1.0	1.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR522869	depth	0.8495				
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR524725	depth	1.0881				
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR522868	depth	1.1329				
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR646564	depth	0.9917				
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR650708	depth	0.9821				
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8495	1.1329	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR524725	kmer	1.023	0.7031	1.5	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR646564	kmer	1.062	0.7727	1.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L122|CDS_union	L122	OAF	OAF	False	0.9917	False		SRR650708	kmer	0.9091	0.6667	1.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR522869	depth	1.2987				
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR524725	depth	1.7169				
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR522868	depth	0.9812				
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR646564	depth	0.1726				
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR650708	depth	0.1955				
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.1726	1.2987	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR524725	kmer	1.636	1.125	2.4	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR646564	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L013|CDS_union	L013 (Tso31-like)	named	OAF	False	0.9812	True		SRR650708	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR522869	depth	0.9023				
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR524725	depth	1.0631				
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR522868	depth	1.32				
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR646564	depth	0.9559				
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR650708	depth	0.7436				
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7436	1.32	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR524725	kmer	1.0	0.6875	1.467	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR646564	kmer	1.062	0.7727	1.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O162|CDS_union	O162	OAF	OAF	False	0.9559	False		SRR650708	kmer	0.7273	0.5333	1.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR522869	depth	0.1413				
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR524725	depth	1.7276				
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR522868	depth	0.8403				
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR646564	depth	0.8707				
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR650708	depth	1.9164				
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.1413	1.9164	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR524725	kmer	2.606	1.792	3.822	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR646564	kmer	1.844	1.341	2.458	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O185|CDS_union	O185 (TSO45-type)	named	OAF	False	0.8707	True	contig edge: > 50 % of the bases within 100 bp of a contig end; mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_13: only the group sum is identifiable	SRR650708	kmer	2.364	1.733	3.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869	depth	0.634				
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	depth	1.7404				
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522868	depth	1.0166				
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	depth	0.6815				
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	depth	0.8533				
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.634	1.0166	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR524725	kmer	2.227	1.531	3.267	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR646564	kmer	1.375	1.0	1.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L118|CDS_union	L118	OAF	OAF	False	0.8533	True	member of multi-mapping group r2mmg90_01: only the group sum is identifiable	SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR522869	depth	0.6287				
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR524725	depth	0.5782				
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR522868	depth	0.4499				
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR646564	depth	0.5771				
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR650708	depth	0.5918				
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.4499	0.6287	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR524725	kmer	0.4545	0.3125	0.6667	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR646564	kmer	0.5625	0.4091	0.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L020|CDS_union	L020	OAF	OAF	False	0.5782	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR650708	kmer	0.5455	0.4	0.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR522869	depth	0.745				
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR524725	depth	0.4701				
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR522868	depth	0.6188				
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR646564	depth	0.497				
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR650708	depth	0.5003				
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.497	0.745	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR524725	kmer	0.4545	0.3125	0.6667	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR646564	kmer	0.5625	0.4091	0.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L018|CDS_union	L018	OAF	OAF	False	0.5003	False	mean mappability < 0.1 for the library read length (no unique placement); member of multi-mapping group r2mmg90_08: only the group sum is identifiable	SRR650708	kmer	0.5455	0.4	0.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR522869	depth	1.336				
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR524725	depth	0.2122				
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR522868	depth	0.0715				
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR646564	depth	0.1412				
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR650708	depth	0.113				
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.0715	1.336	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR524725	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR646564	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L126|CDS_union	L126	OAF	OAF	False	0.1412	True	member of multi-mapping group r2mmg90_14: only the group sum is identifiable	SRR650708	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR522869	depth	1.0219				
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR524725	depth	0.0				
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR522868	depth	0.0				
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR646564	depth	0.0				
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR650708	depth	0.0				
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.0	1.0219	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR524725	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR646564	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L088|CDS_union	L088	OAF	OAF	False	0.0	True		SRR650708	kmer	0.0	0.0	0.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522869	depth	20.9583				
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR524725	depth	49.4367				
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522868	depth	19.4472				
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR646564	depth	28.0706				
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR650708	depth	37.4516				
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		19.4472	37.4516	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR524725	kmer	37.66	25.89	55.23	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR646564	kmer	16.94	12.32	22.58	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L150|CDS_union	L150	oncA_like	oncA_like	False	28.0706	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR650708	kmer	25.41	18.63	34.94	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR522869	depth	12.1634				
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR524725	depth	20.0344				
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR522868	depth	11.8564				
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR646564	depth	15.1923				
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR650708	depth	18.5859				
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		11.8564	18.5859	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR524725	kmer	22.05	15.16	32.33	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR646564	kmer	15.5	11.27	20.67	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L015|CDS_union	L015	oncA_like	oncA_like	False	15.1923	False		SRR650708	kmer	18.86	13.83	25.94	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR522869	depth	9.9544				
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR524725	depth	13.5604				
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR522868	depth	8.529				
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR646564	depth	11.6415				
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR650708	depth	13.5066				
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		8.529	13.5066	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR524725	kmer	15.18	10.44	22.27	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR646564	kmer	12.38	9.0	16.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L016|CDS_union	L016	oncA_like	oncA_like	False	11.6415	False		SRR650708	kmer	14.73	10.8	20.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522869	depth	9.6355				
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR524725	depth	4.7604				
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522868	depth	9.8816				
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR646564	depth	10.9735				
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR650708	depth	11.1406				
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		9.6355	11.1406	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR524725	kmer	7.811	5.37	11.46	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR646564	kmer	6.047	4.398	8.062	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L115|CDS_union	L115	oncA_like	oncA_like	False	9.8816	True	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR650708	kmer	6.136	4.5	8.438	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR522869	depth	8.7395				
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR524725	depth	15.6753				
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR522868	depth	8.2966				
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR646564	depth	9.4368				
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR650708	depth	12.5576				
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		8.2966	12.5576	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR524725	kmer	16.18	11.12	23.73	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR646564	kmer	8.5	6.182	11.33	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L054|CDS_union	L054	oncA_like	oncA_like	False	9.4368	False		SRR650708	kmer	12.0	8.8	16.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522869	depth	2.7528				
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR524725	depth	11.5358				
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522868	depth	8.7987				
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR646564	depth	3.2086				
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR650708	depth	6.823				
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.7528	8.7987	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR524725	kmer	30.13	20.71	44.19	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR646564	kmer	9.948	7.235	13.26	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L152|CDS_union	L152	oncA_like	oncA_like	False	6.823	True	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR650708	kmer	15.58	11.43	21.43	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR522869	depth	5.8027				
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR524725	depth	6.6409				
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR522868	depth	6.0224				
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR646564	depth	4.4099				
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR650708	depth	5.7562				
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		4.4099	6.0224	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR524725	kmer	6.318	4.344	9.267	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR646564	kmer	4.312	3.136	5.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L087|CDS_union	L087	oncA_like	oncA_like	False	5.8027	False		SRR650708	kmer	5.636	4.133	7.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR522869	depth	3.4691				
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR524725	depth	7.6609				
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR522868	depth	4.6345				
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR646564	depth	4.6115				
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR650708	depth	6.6123				
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		3.4691	6.6123	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR524725	kmer	7.227	4.969	10.6	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR646564	kmer	3.75	2.727	5.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L067|CDS_union	L067	oncA_like	oncA_like	False	4.6345	False		SRR650708	kmer	6.091	4.467	8.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR522869	depth	5.4109				
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR524725	depth	5.0631				
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR522868	depth	2.6398				
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR646564	depth	3.831				
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR650708	depth	4.612				
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.6398	5.4109	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR524725	kmer	4.682	3.219	6.867	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR646564	kmer	3.75	2.727	5.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L101|CDS_union	L101	oncA_like	oncA_like	False	4.612	False		SRR650708	kmer	4.091	3.0	5.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR522869	depth	1.9623				
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR524725	depth	5.5134				
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR522868	depth	2.4024				
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR646564	depth	3.6981				
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR650708	depth	4.9587				
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.9623	4.9587	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR524725	kmer	4.227	2.906	6.2	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR646564	kmer	3.25	2.364	4.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L091|CDS_union	L091	oncA_like	oncA_like	False	3.6981	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR650708	kmer	4.0	2.933	5.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522869	depth	3.8082				
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR524725	depth	3.758				
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522868	depth	3.3756				
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR646564	depth	2.6096				
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR650708	depth	2.782				
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.6096	3.8082	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR524725	kmer	1.364	0.9375	2.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR646564	kmer	1.062	0.7727	1.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O182|CDS_union	O182	oncA_like	oncA_like	False	3.3756	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR650708	kmer	1.455	1.067	2.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522869	depth	2.4901				
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR524725	depth	5.6043				
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522868	depth	2.2715				
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR646564	depth	3.2587				
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR650708	depth	3.8521				
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.2715	3.8521	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR524725	kmer	4.364	3.0	6.4	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR646564	kmer	3.562	2.591	4.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O183|CDS_union	O183	oncA_like	oncA_like	False	3.2587	False	member of multi-mapping group r2mmg90_06: only the group sum is identifiable	SRR650708	kmer	4.182	3.067	5.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR522869	depth	2.3456				
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR524725	depth	3.131				
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR522868	depth	2.641				
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR646564	depth	4.7139				
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR650708	depth	5.0399				
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.3456	5.0399	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR524725	kmer	2.0	1.375	2.933	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR646564	kmer	4.25	3.091	5.667	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O177|CDS_union	O177	oncA_like	oncA_like	False	3.131	False		SRR650708	kmer	4.455	3.267	6.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR522869	depth	2.0515				
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR524725	depth	7.1685				
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR522868	depth	2.7954				
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR646564	depth	3.1248				
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR650708	depth	3.8503				
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.0515	3.8503	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR524725	kmer	6.155	4.232	9.028	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR646564	kmer	2.625	1.909	3.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L082|CDS_union	L082	oncA_like	oncA_like	False	3.1248	True	member of multi-mapping group r2mmg90_12: only the group sum is identifiable	SRR650708	kmer	3.409	2.5	4.688	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR522869	depth	1.5854				
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR524725	depth	5.9812				
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR522868	depth	2.492				
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR646564	depth	2.001				
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR650708	depth	2.7387				
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.5854	2.7387	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR524725	kmer	6.136	4.219	9.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR646564	kmer	2.125	1.545	2.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L145|CDS_union	L145	oncA_like	oncA_like	False	2.492	True		SRR650708	kmer	2.909	2.133	4.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR522869	depth	1.4476				
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR524725	depth	2.8925				
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR522868	depth	2.2418				
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR646564	depth	2.1885				
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR650708	depth	2.6691				
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.4476	2.6691	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR524725	kmer	2.909	2.0	4.267	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR646564	kmer	2.25	1.636	3.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L053|CDS_union	L053 (mixed gene)	oncA_like	oncA_like	True	2.2418	False		SRR650708	kmer	2.818	2.067	3.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR522869	depth	2.0327				
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR524725	depth	3.3853				
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR522868	depth	2.0751				
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR646564	depth	2.2007				
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR650708	depth	3.1613				
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		2.0327	3.1613	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR524725	kmer	3.409	2.344	5.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR646564	kmer	2.125	1.545	2.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L049|CDS_union	L049	oncA_like	oncA_like	False	2.2007	False		SRR650708	kmer	3.091	2.267	4.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR522869	depth	1.857				
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR524725	depth	1.5699				
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR522868	depth	1.6152				
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR646564	depth	1.8241				
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR650708	depth	3.8504				
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.6152	3.8504	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR524725	kmer	2.182	1.5	3.2	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR646564	kmer	2.125	1.545	2.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L121|CDS_union	L121	oncA_like	oncA_like	False	1.8241	True		SRR650708	kmer	3.455	2.533	4.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR522869	depth	1.0927				
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR524725	depth	1.8222				
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR522868	depth	0.917				
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR646564	depth	1.2708				
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR650708	depth	1.3601				
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.917	1.3601	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR524725	kmer	1.727	1.188	2.533	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR646564	kmer	1.312	0.9545	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O169|CDS_union	O169	oncA_like	oncA_like	False	1.2708	False		SRR650708	kmer	1.455	1.067	2.0	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR522869	depth	0.4907				
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR524725	depth	1.3498				
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR522868	depth	1.237				
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR646564	depth	0.9609				
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR650708	depth	1.4704				
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.4907	1.4704	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR524725	kmer	1.364	0.9375	2.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR646564	kmer	1.062	0.7727	1.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:O166|CDS_union	O166	oncA_like	oncA_like	False	1.237	True		SRR650708	kmer	1.636	1.2	2.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR522869	depth	1.004				
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR524725	depth	1.2413				
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR522868	depth	1.3103				
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR646564	depth	1.0752				
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR650708	depth	1.2345				
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		1.004	1.3103	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR524725	kmer	1.227	0.8438	1.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L063|CDS_union	L063	oncA_like	oncA_like	False	1.2345	False		SRR650708	kmer	1.182	0.8667	1.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR522869	depth	0.9152				
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR524725	depth	1.3237				
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR522868	depth	0.7277				
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR646564	depth	1.314				
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR650708	depth	1.2314				
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7277	1.314	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR524725	kmer	1.227	0.8438	1.8	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR646564	kmer	1.375	1.0	1.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L008|CDS_union	L008	oncA_like	oncA_like	False	1.2314	False		SRR650708	kmer	1.182	0.8667	1.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR522869	depth	0.9085				
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR524725	depth	1.5146				
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR522868	depth	1.2307				
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR646564	depth	1.1143				
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR650708	depth	1.4629				
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9085	1.4629	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR524725	kmer	1.636	1.125	2.4	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR646564	kmer	1.188	0.8636	1.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L074|CDS_union	L074	oncA_like	oncA_like	False	1.2307	False		SRR650708	kmer	1.545	1.133	2.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR522869	depth	0.7668				
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR524725	depth	1.2474				
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR522868	depth	1.2877				
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR646564	depth	1.0548				
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR650708	depth	1.2123				
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7668	1.2877	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR524725	kmer	1.409	0.9688	2.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L025|CDS_union	L025	oncA_like	oncA_like	False	1.2123	False		SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR522869	depth	0.7401				
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR524725	depth	1.3834				
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR522868	depth	1.4194				
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR646564	depth	1.2065				
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR650708	depth	1.1751				
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7401	1.4194	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR524725	kmer	1.364	0.9375	2.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR646564	kmer	1.188	0.8636	1.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L045|CDS_union	L045	oncA_like	oncA_like	False	1.2065	False		SRR650708	kmer	1.091	0.8	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR522869	depth	0.9068				
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR524725	depth	1.0376				
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR522868	depth	1.1879				
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR646564	depth	1.8235				
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR650708	depth	1.9459				
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9068	1.9459	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR524725	kmer	1.068	0.7344	1.567	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR646564	kmer	2.125	1.545	2.833	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L113|CDS_union	L113	oncA_like	oncA_like	False	1.1879	True		SRR650708	kmer	2.364	1.733	3.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR522869	depth	0.6792				
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR524725	depth	1.6526				
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR522868	depth	1.0493				
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR646564	depth	1.168				
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR650708	depth	1.2883				
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.6792	1.2883	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR524725	kmer	1.682	1.156	2.467	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR646564	kmer	1.188	0.8636	1.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L010|CDS_union	L010	oncA_like	oncA_like	False	1.168	True		SRR650708	kmer	1.364	1.0	1.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR522869	depth	0.8894				
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR524725	depth	1.4839				
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR522868	depth	0.8109				
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR646564	depth	1.1448				
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR650708	depth	1.455				
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8109	1.455	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR524725	kmer	1.409	0.9688	2.067	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L044|CDS_union	L044	oncA_like	oncA_like	False	1.1448	False		SRR650708	kmer	1.364	1.0	1.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522869	depth	0.8534				
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR524725	depth	1.5334				
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522868	depth	1.1391				
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR646564	depth	1.0753				
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR650708	depth	1.5247				
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8534	1.5247	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR524725	kmer	1.727	1.188	2.533	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR646564	kmer	1.188	0.8636	1.583	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L003|CDS_union	L003	oncA_like	oncA_like	False	1.1391	False	member of multi-mapping group r2mmg90_05: only the group sum is identifiable	SRR650708	kmer	1.636	1.2	2.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR522869	depth	0.9399				
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR524725	depth	1.207				
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR522868	depth	1.0442				
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR646564	depth	1.0637				
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR650708	depth	1.154				
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9399	1.154	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR524725	kmer	1.136	0.7812	1.667	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L097|CDS_union	L097 (mixed gene)	oncA_like	oncA_like	True	1.0637	False		SRR650708	kmer	1.182	0.8667	1.625	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR522869	depth	0.7808				
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR524725	depth	1.3436				
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR522868	depth	1.0592				
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR646564	depth	0.908				
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR650708	depth	1.078				
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7808	1.078	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR524725	kmer	1.364	0.9375	2.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR646564	kmer	0.875	0.6364	1.167	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L073|CDS_union	L073	oncA_like	oncA_like	False	1.0592	False		SRR650708	kmer	1.0	0.7333	1.375	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR522869	depth	0.7384				
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR524725	depth	1.4158				
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR522868	depth	0.8145				
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR646564	depth	1.0558				
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR650708	depth	1.187				
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7384	1.187	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR524725	kmer	1.318	0.9062	1.933	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR646564	kmer	1.062	0.7727	1.417	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L043|CDS_union	L043	oncA_like	oncA_like	False	1.0558	False		SRR650708	kmer	1.364	1.0	1.875	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR522869	depth	1.2446				
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR524725	depth	1.047				
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR522868	depth	0.98				
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR646564	depth	1.1311				
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR650708	depth	0.9455				
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.9455	1.2446	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR524725	kmer	1.136	0.7812	1.667	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L026|CDS_union	L026	oncA_like	oncA_like	False	1.047	False		SRR650708	kmer	0.9091	0.6667	1.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR522869	depth	0.7319				
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR524725	depth	1.4402				
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR522868	depth	0.9943				
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR646564	depth	0.952				
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR650708	depth	1.2416				
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7319	1.2416	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR524725	kmer	1.364	0.9375	2.0	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR646564	kmer	1.0	0.7273	1.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L009|CDS_union	L009	oncA_like	oncA_like	False	0.9943	False		SRR650708	kmer	1.273	0.9333	1.75	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR522869	depth	0.8904				
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR524725	depth	1.1732				
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR522868	depth	1.0986				
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR646564	depth	0.8892				
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR650708	depth	0.9911				
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.8892	1.0986	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR524725	kmer	1.0	0.6875	1.467	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR646564	kmer	1.0	0.7273	1.333	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L042|CDS_union	L042 (mixed gene)	oncA_like	oncA_like	True	0.9911	False	member of multi-mapping group r2mmg90_10: only the group sum is identifiable	SRR650708	kmer	0.9091	0.6667	1.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR522869	depth	0.6987				
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR524725	depth	0.9545				
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR522868	depth	0.8683				
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR646564	depth	1.0768				
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR650708	depth	1.0998				
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.6987	1.0998	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR524725	kmer	0.9545	0.6562	1.4	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR646564	kmer	1.125	0.8182	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L041|CDS_union	L041	oncA_like	oncA_like	False	0.9545	False		SRR650708	kmer	1.091	0.8	1.5	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR522869	depth	0.6305				
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR524725	depth	1.3729				
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR522868	depth	0.9445				
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR646564	depth	0.9141				
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR650708	depth	1.4116				
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.6305	1.4116	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR524725	kmer	1.455	1.0	2.133	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR646564	kmer	0.9375	0.6818	1.25	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L075|CDS_union	L075	oncA_like	oncA_like	False	0.9445	True		SRR650708	kmer	1.545	1.133	2.125	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR522869	depth	0.7267				
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR524725	depth	1.5323				
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR522868	depth	0.7517				
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR646564	depth	0.8235				
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR650708	depth	1.1866				
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR522869;SRR522868;SRR646564;SRR650708	range_depth		0.7267	1.1866	range across the four interpretable libraries other than GA IIx	
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR524725	kmer	1.545	1.062	2.267	estimate / per-gene null 97.5 and 2.5 %	False
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR646564	kmer	0.8125	0.5909	1.083	estimate / per-gene null 97.5 and 2.5 %	True
+A	R2FAM|tsol_wbps:L006|CDS_union	L006	oncA_like	oncA_like	False	0.8235	True		SRR650708	kmer	1.182	0.8667	1.625	estimate / per-gene null 97.5 and 2.5 %	True

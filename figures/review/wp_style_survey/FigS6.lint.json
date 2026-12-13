@@ -1,0 +1,270 @@
+{
+ "figure_id": "FigS6",
+ "script": "workflow/18_figures/figS6_synteny_arrays.py",
+ "script_sha256": "8ec4f513b5dca0de76d140b323f5f324f55dc739e16486e1dee7e33385aa1f2d",
+ "width_mm": 170.0,
+ "height_mm": 205.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Annotation '$\\\\mathit{Hymenolepis\\\\ microstoma}$ HMN_0'",
+   "message": "internal_id: \"HMN_02_pilon\" in \"Hymenolepis microstoma HMN_02_pilon\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text '45W/Tso31 array (SG001), shared among $\\\\'",
+   "message": "internal_id: \"SG001\" in \"45W/Tso31 array (SG001), shared among Taenia species\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Annotation '$\\\\mathit{Hymenolepis\\\\ microstoma}$ HMN_0'",
+   "message": "internal_id: \"HMN_04_pilon\" in \"Hymenolepis microstoma HMN_04_pilon\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'array of unnamed OAF loci (SG023), share'",
+   "message": "internal_id: \"SG023\" in \"array of unnamed OAF loci (SG023), shared by Taenia and Echinococcus\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Annotation '$\\\\mathit{Hymenolepis\\\\ microstoma}$ HMN_0'",
+   "message": "internal_id: \"HMN_01_pilon\" in \"Hymenolepis microstoma HMN_01_pilon\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'unnamed OAF and 18K type loci (SG129), s'",
+   "message": "internal_id: \"SG129\" in \"unnamed OAF and 18K type loci (SG129), shared by Taenia and Echinococcus\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text '18K type, unnamed OAF loci (SG133); posi'",
+   "message": "internal_id: \"SG133\" in \"18K type, unnamed OAF loci (SG133); positional evidence in T. multiceps only\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text '16K type loci (SG138\u2013SG140); positional '",
+   "message": "internal_id: \"SG138\" in \"16K type loci (SG138\u2013SG140); positional evidence in T. multiceps only\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'EG95 type loci (SG014\u2013SG015); projection'",
+   "message": "internal_id: \"SG014\" in \"EG95 type loci (SG014\u2013SG015); projection only, no positional evidence\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'unnamed OAF loci (SG078); projection onl'",
+   "message": "internal_id: \"SG078\" in \"unnamed OAF loci (SG078); projection only, no positional evidence\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text '45W/Tso31 array (SG001), shared among $\\\\'",
+   "message": "a bold head names the object; it never states a result (7 words)"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'array of unnamed OAF loci (SG023), share'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text 'array of unnamed OAF loci (SG023), share'",
+   "message": "a bold head names the object; it never states a result (11 words)"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'unnamed OAF and 18K type loci (SG129), s'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text 'unnamed OAF and 18K type loci (SG129), s'",
+   "message": "a bold head names the object; it never states a result (12 words)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text '18K type, unnamed OAF loci (SG133); posi'",
+   "message": "a bold head names the object; it never states a result (12 words)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text '16K type loci (SG138\u2013SG140); positional '",
+   "message": "a bold head names the object; it never states a result (10 words)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text 'EG95 type loci (SG014\u2013SG015); projection'",
+   "message": "a bold head names the object; it never states a result (9 words)"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'unnamed OAF loci (SG078); projection onl'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text 'unnamed OAF loci (SG078); projection onl'",
+   "message": "a bold head names the object; it never states a result (9 words)"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'anchor gene'",
+   "message": "the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'freeze_id'",
+   "message": "value 'freeze2': process_word: \"freeze2\" in \"freeze2\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 8 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 13 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 10 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 9 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 5 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 9 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 10 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 7 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  }
+ ],
+ "n_errors": 14,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 250000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 100000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 250000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 200000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 100000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 100000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 100000.0,
+   "source": "scale-bar length (bp)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "figures/derived/figS6_synteny_rows.tsv",
+   "sha256": "969e307749bad4e8b51ee1d2c3c286b084e68d38d82637993bd7584f47b623d2",
+   "mtime": 1797160907.886826
+  },
+  {
+   "path": "results/antigen_family/r2_synteny_groups_positional.tsv",
+   "sha256": "21f2b3d85719997b92bc6304fc99ca321c0f5cf8bb15645587903ce28401c5d7",
+   "mtime": 1797100043.013446
+  }
+ ],
+ "files": {
+  "data": "FigS6_data.tsv",
+  "pdf": "FigS6.pdf",
+  "svg": "FigS6.svg",
+  "png": "FigS6.png",
+  "tif": "FigS6.tif"
+ },
+ "data_sha256": "1ac51cb923d0af9d828764c3d62b434e87588d852f7c49a43d6895e4e57f1722",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS6.grey.png",
+  "protan": "previews/FigS6.protan.png",
+  "deutan": "previews/FigS6.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

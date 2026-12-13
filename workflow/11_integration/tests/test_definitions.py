@@ -1,11 +1,14 @@
 """R3-31: every count/rate carries its definition; a T. solium value quoted next to a cross-species range comes from
 the same definition as the range; withdrawn statistics do not come back."""
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
 
-OUT = Path(__file__).resolve().parents[3] / "results/integrated"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import outroot  # noqa: E402
+OUT = outroot.integrated_dir()       # results/integrated, or the --outdir / ADHESOME_INTEGRATED_OUT tree of this run
 K = pd.read_csv(OUT / "key_numbers.tsv", sep="\t", dtype=str, keep_default_na=False).set_index("name")
 
 

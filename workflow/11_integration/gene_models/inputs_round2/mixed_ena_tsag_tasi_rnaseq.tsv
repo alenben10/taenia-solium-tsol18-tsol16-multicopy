@@ -1,0 +1,4 @@
+run_accession	scientific_name	tax_id	library_strategy	library_source	study_accession	instrument_platform	query	retrieved_utc	uniprot_retrieved_utc
+SRR1563157	Taenia saginata	6206	RNA-Seq	TRANSCRIPTOMIC	PRJNA260140	ILLUMINA	(tax_tree(6206) OR tax_tree(60517)) AND library_source="TRANSCRIPTOMIC" (ENA portal API, read_run)	2026-12-12T20:25:01Z	2026-12-12T20:24:27Z
+SRR2895068	Taenia asiatica	60517	RNA-Seq	TRANSCRIPTOMIC	PRJNA299871	ILLUMINA	(tax_tree(6206) OR tax_tree(60517)) AND library_source="TRANSCRIPTOMIC" (ENA portal API, read_run)	2026-12-12T20:25:01Z	2026-12-12T20:24:27Z
+SRR2895139	Taenia saginata	6206	RNA-Seq	TRANSCRIPTOMIC	PRJNA71493	ILLUMINA	(tax_tree(6206) OR tax_tree(60517)) AND library_source="TRANSCRIPTOMIC" (ENA portal API, read_run)	2026-12-12T20:25:01Z	2026-12-12T20:24:27Z

@@ -55,14 +55,14 @@ PFAM_HOST_INTERFACE_HINT = {"PF00335": "tetraspanin", "PF05596": "Taeniidae_anti
                             "PF00014": "Kunitz", "PF00112": "Peptidase_C1_cathepsin",
                             "PF00188": "CAP"}
 
-# PRIMARY membership = the antigen team's round-1 tables frozen by the team lead (2026-12-12 00:26);
-# round 0 (pre-revision) is kept as a compact sensitivity (suffix .membership_round0)
-MEMBERSHIP_R1 = REPO / "data/orthology/membership_inputs/r1_20261212T0026"
-MEMBERSHIP_R0 = REPO / "data/antigen_family/round0_snapshot/results_antigen_family"
-DEFAULT_OAF = MEMBERSHIP_R1 / "proteome_family_members.tsv"
-DEFAULT_ONCA = MEMBERSHIP_R1 / "proteome_oncA_like.tsv"
-ROUND0_OAF = MEMBERSHIP_R0 / "proteome_family_members.tsv"
-ROUND0_ONCA = MEMBERSHIP_R0 / "proteome_oncA_like.tsv"
+# Family membership: ONLY through the frozen-membership loader (workflow/lib/family_membership.py, S3-04).
+# PRIMARY = "current" (config/frozen, the freeze of the module-10 round-1 tables); "round0" (pre-revision) is the
+# named baseline of the compact sensitivity runs (suffix .membership_round0). Scripts take --membership {current,round0}.
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(REPO / "workflow" / "lib"))
+import family_membership as fm  # noqa: E402
+MEMBERSHIP_VERSIONS = fm.VERSIONS
+DEFAULT_MEMBERSHIP = "current"
 DEFAULT_RECON = REPO / "results/integrated/antigen_family_reconciliation.tsv"
 DEFAULT_PANEL = REPO / "results/host_interface/panel_membership_all_species.tsv"
 DEFAULT_MASTER = REPO / "results/integrated/tsol_adhesome_master.tsv"
@@ -559,17 +559,13 @@ def tandem_clusters(genes: pd.DataFrame, max_gap=20000):
 
 
 # ------------------------------------------------------------------ membership inputs
-def load_membership(path, tags=None):
-    """gene sets of a membership table (columns tag, gene_id); returns set of (tag, gene_id).
-    Genes listed in both the OAF and the oncA-like table (round 1: family_class OAF_oncA_mixed) are counted in
-    both groups (multi-label)."""
-    p = Path(path)
-    if not p.exists():
-        return set()
-    d = pd.read_csv(p, sep="\t", dtype=str)
-    if tags is not None:
-        d = d[d.tag.isin(tags)]
-    return set(zip(d.tag, d.gene_id))
+def load_membership(version, group, tags=None):
+    """set of (tag, gene_id) of one membership group from the frozen-membership loader.
+    version: "current" (the freeze) or "round0" (named baseline); group: "OAF" (OAF_only + OAF_oncA_mixed) or
+    "oncA_like" (oncA_like_only + OAF_oncA_mixed). The mixed genes are in both groups (multi-label), as before."""
+    if group not in ("OAF", "oncA_like"):
+        raise ValueError(f"membership group {group!r}")
+    return fm.pairs(group, tags, version)
 
 
 def load_panel(path=DEFAULT_PANEL):
@@ -590,20 +586,23 @@ def load_panel(path=DEFAULT_PANEL):
     return d[["tag", "gene_id", "panel_family"]].drop_duplicates()
 
 
-def membership_class(path):
-    """(tag, gene_id) -> family_class (round-1 schema), empty dict if the column is absent"""
-    p = Path(path)
-    if not p.exists():
+def membership_class(version):
+    """(tag, gene_id) -> family_class of the OAF / oncA-like members (round-1 schema); {} for the round-0 baseline
+    (no family_class there, as before)"""
+    if version == "round0":
         return {}
-    d = pd.read_csv(p, sep="\t", dtype=str)
-    if "family_class" not in d.columns:
-        return {}
+    d = fm.load(version=version)
+    d = d[d.in_union]
     return dict(zip(zip(d.tag, d.gene_id), d.family_class.fillna("")))
 
 
-def membership_inputs_record(**paths):
-    return {k: {"path": str(Path(v).resolve().relative_to(REPO)) if str(Path(v).resolve()).startswith(str(REPO))
-                else str(v), "md5": md5(v), "exists": Path(v).exists()} for k, v in paths.items()}
+def membership_inputs_record(membership=None, **paths):
+    """provenance of the inputs; membership = version name -> freeze id + sha256 of the frozen table"""
+    rec = {k: {"path": str(Path(v).resolve().relative_to(REPO)) if str(Path(v).resolve()).startswith(str(REPO))
+               else str(v), "md5": md5(v), "exists": Path(v).exists()} for k, v in paths.items()}
+    if membership is not None:
+        rec["family_membership"] = fm.provenance(membership)
+    return rec
 
 
 # ------------------------------------------------------------------ GFF

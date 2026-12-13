@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 # Download public Taenia solium genome assemblies and larval transcriptome FASTAs
 # used in Landa et al. (2025) into data/raw/.
 set -euo pipefail

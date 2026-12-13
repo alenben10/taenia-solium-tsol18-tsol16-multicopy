@@ -1,0 +1,91 @@
+{
+ "table_id": "TableS17",
+ "title": "Family-agnostic screen: rank of the family at every level, filter and ordering",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 78,
+   "n_columns": 9,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "family",
+    "level",
+    "unit",
+    "share",
+    "ranking_class",
+    "filter",
+    "ordering",
+    "rank",
+    "n_units"
+   ],
+   "widths_mm": [
+    21.7,
+    30.4,
+    47.7,
+    51.5,
+    38.4,
+    10.1,
+    15.5,
+    25.7,
+    26.1
+   ]
+  }
+ ],
+ "n_rows": 78,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Screen of every gene family of the orthology analysis for multi-copy families found only in taeniid gene sets or with more gene models in Taenia or taeniid gene sets; units are ranked within each level and ranking class. Ordering: by total taeniid gene models in the unit, or by T. solium gene models in the unit. Rank 1 is the unit with the most gene models; ties share the lowest rank.",
+   "Family gene models over the seven taeniid gene sets: FnIII-like oncosphere-antigen family (OAF) 333; oncA-like FnIII group 263 (the membership list of the screen). Share: fraction of these gene models in the unit.",
+   "Units are orthogroup identifiers of the orthology analysis (hierarchical orthogroups without their node prefix; the level gives the node). A dash: the unit is not ranked under that filter."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "expansion_screen_summary",
+   "path": "results/orthology/taeniid_expansion_screen_focal_summary.tsv",
+   "kind": "tsv",
+   "sha256": "5251964d38936ca8cfe3364109d8a67638695fc18a4c38534e62f96e840ab042",
+   "mtime": "2026-12-13T10:33:50-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/22_family_agnostic_screen.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:15-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS17.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

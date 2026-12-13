@@ -29,8 +29,12 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "workflow/09_orthology"))
 import screenlib as sl  # noqa: E402
+sys.path.insert(0, str(REPO / "workflow/lib"))
+import adhesome_paths as _ap  # noqa: E402
 
-SAMTOOLS = (os.environ.get("ADHESOME_TOOL_SAMTOOLS") or os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/samtools"))
+# ADHESOME_TOOL_SAMTOOLS > tool_samtools (config/paths*.yml) > <conda base>/envs/<env_adhesome_antigen>/bin/samtools;
+# resolved without raising, so importing this module never needs CONDA_EXE (S3-23)
+SAMTOOLS = _ap.env_tool("samtools", "adhesome-antigen")
 OUTDIR = REPO / "data/orthology/egg_evidence"
 BAMS = [REPO / f"data/antigen_family/rnaseq/{r}.tsol_wbps.bam" for r in sl.EGG_LIBS]
 CIG = re.compile(r"(\d+)([MIDNSHP=X])")

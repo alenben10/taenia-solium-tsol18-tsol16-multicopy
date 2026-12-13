@@ -164,8 +164,8 @@ Class a differs from b1 only by exon coverage above the DNA background, which ad
 | OAF_WBPS_genes_34_prerevision_master | 34 | 15 | 8 | 1 | 4 | 2 | 1 | 26 | 0 | 4 | 1 | 2 | 22 | 5 | 0 |
 | OAF_WBPS_genes_current_proteome_file | 42 | 14 | 8 | 1 | 4 | 3 | 1 | 33 | 0 | 4 | 1 | 3 | 28 | 6 | 0 |
 | oncA_like_WBPS_genes_current_proteome_file | 18 | 6 | 2 | 0 | 0 | 1 | 0 | 17 | 0 | 0 | 0 | 1 | 16 | 1 | 0 |
-| adhesome_genes_356 | 356 | 168 | 59 | 1 | 6 | 13 | 14 | 318 | 4 | 5 | 2 | 13 | 292 | 40 | 4 |
-| surface_candidates_217 | 217 | 96 | 33 | 1 | 5 | 7 | 8 | 196 | 0 | 4 | 2 | 7 | 173 | 31 | 0 |
+| adhesome_genes_356 | 356 | 166 | 58 | 1 | 6 | 13 | 14 | 318 | 4 | 5 | 2 | 13 | 292 | 40 | 4 |
+| surface_candidates_217 | 217 | 95 | 33 | 1 | 5 | 7 | 8 | 196 | 0 | 4 | 2 | 7 | 173 | 31 | 0 |
 | candidate_tiers_Tier1 (withdrawn round-0 list) | 14 | 12 | 7 | 1 | 4 | 2 | 1 | 6 | 0 | 4 | 1 | 2 | 7 | 0 | 0 |
 | candidate_tiers_Tier2 (withdrawn round-0 list) | 21 | 9 | 2 | 0 | 0 | 0 | 1 | 20 | 0 | 0 | 0 | 0 | 17 | 4 | 0 |
 | candidate_tiers_Tier3 (withdrawn round-0 list) | 32 | 19 | 2 | 0 | 1 | 2 | 1 | 28 | 0 | 1 | 0 | 2 | 27 | 2 | 0 |
@@ -182,6 +182,8 @@ The former Tier-1 genes (the round-0 candidate tiers are withdrawn as a finding 
 Contamination (`egg_contamination_summary.tsv`): the competitive re-mapping covered the 1,275 genes of classes a-d only (3,492,131 unique exon read pairs; 0 scored at least as well on a pig/human target as on any parasite target). Of these 1,275 screened genes 147 carry a descriptive flag; over all 12,467 genes 673 carry one, 526 of them unscreened genes flagged only by the criteria that need no re-mapping (mismatch excess over the cyst libraries, high-identity host homologue). Flags never change a class.
 
 ## 5. OAF and oncA-like loci and genes (R2-08; `egg_evidence_family_loci.tsv`, `egg_family_evidence_by_class.tsv`)
+
+**Family statements use the class on the selected gene models (section 5b).** The tables of this section count spliced fragments on the introns of the WBPS19 models (and of the curated / locus models of step 17); they are the genome-wide scale and are kept for comparison.
 
 By `egg_rna_evidence`:
 
@@ -225,7 +227,7 @@ By `egg_evidence_class`:
 | coordinate_cluster_best_model | current | family_coordinate_clusters_current | 108 | 0 | 1 | 5 | 4 | 0 | 0 | 2 | 0 | 96 |
 | coordinate_cluster_best_model | prerevision | family_coordinate_clusters_prerevision | 90 | 0 | 1 | 5 | 3 | 0 | 0 | 2 | 0 | 79 |
 
-Membership: current = revised family definition of 2026-12-12 (`results/antigen_family/family_union_genes.tsv`, tsol_wbps; `proteome_family_members.tsv` lists the OAF_member + OAF_oncA_mixed genes, `proteome_oncA_like.tsv` the oncA_like + OAF_oncA_mixed genes); pre-revision = master column `oaf_member` (34 OAF genes) and `old_class` oncA_like (union + `membership_old_vs_new.tsv`). Counting rule of the integration (`results/integrated/key_numbers.tsv`): each gene once; OAF unit-bearing = OAF_member + OAF_oncA_mixed (42), oncA-like unit-bearing = oncA_like + OAF_oncA_mixed (18), union 57; the 60-gene set `family_union_genes_all_classes` also holds the 3 family-associated genes without an FnIII unit, which are not members. Loci: curated model (`tsol_curated.gff3`) or the locus model; coordinate clusters take the best model of overlapping rows.
+Membership: current = revised family definition of 2026-12-12, frozen (`config/frozen/family_membership.tsv`, freeze id in `config/frozen/VERSION`, read through `workflow/lib/family_membership.py`; tsol_wbps; OAF = OAF_member + OAF_oncA_mixed genes, oncA-like = oncA_like + OAF_oncA_mixed genes); pre-revision = master column `oaf_member` (34 OAF genes) and `old_class` oncA_like (union + `membership_old_vs_new.tsv`). Counting rule of the integration (`results/integrated/key_numbers.tsv`): each gene once; OAF unit-bearing = OAF_member + OAF_oncA_mixed (42), oncA-like unit-bearing = oncA_like + OAF_oncA_mixed (18), union 57; the 60-gene set `family_union_genes_all_classes` also holds the 3 family-associated genes without an FnIII unit, which are not members. Loci: curated model (`tsol_curated.gff3`) or the locus model; coordinate clusters take the best model of overlapping rows.
 
 Rows with spliced egg reads on the model's introns or a 3' / novel junction on the gene strand:
 
@@ -251,7 +253,79 @@ Rows with spliced egg reads on the model's introns or a 3' / novel junction on t
 
 Tso31 (TsM_000203200, locus tsol_wbps:L012): exon fragments 0 / 0, intron fragments 0 / 0, 3'-flank fragments 0 / 0 (rep1 / rep2): no read of any kind; this is not evidence of absence (section 6).
 
-Cross-check with the union locus list of the splice-evidence analysis (`splice_evidence/loci.tsv`, file time 2026-12-12 06:40; sources family_loci, family_loci_r1_additions, family_union_genes, prerevision_v1_WBPS_OAF_gene, prerevision_v1_WBPS_oncA_like_gene, prerevision_v1_locus): 110 of 110 of its intervals overlap a row here; 110 of 110 coordinate clusters here overlap one of its intervals (`egg_family_loci_vs_splice_evidence.tsv`).
+Cross-check with the union locus list of the splice-evidence analysis (`splice_evidence/loci.tsv`, version sha256:194c068f92d6; sources family_loci, family_loci_r1_additions, family_union_genes, prerevision_v1_WBPS_OAF_gene, prerevision_v1_WBPS_oncA_like_gene, prerevision_v1_locus): 110 of 110 of its intervals overlap a row here; 110 of 110 coordinate clusters here overlap one of its intervals (`egg_family_loci_vs_splice_evidence.tsv`).
+
+## 5b. Family units counted on their SELECTED gene models (final integration, review S-006; `r2_egg_splice_selected_models*.tsv`)
+
+Rule written and hashed before counting: `workflow/06_expression/docs/r2_egg_splice_rule.md` (sha256 1206e9cf4188adf93fc30cde4ce6c3a8b470522a56a97db7d1f7dcf264f0de89 (as fixed before counting: f2c081a0904d6b6d94dd6574fbd5916a36da6fc013e3b1c43a6e6fcf5f4b8321, 2026-12-13T06:23:19-05:00)); parameters S=1, K=5, window=2000, min_support=2. Units: the 95 rows of the gene-model team's round-2 table (60 WBPS19 genes, 35 loci without a gene model); selected model = curated where curated, round-2 fragments / completed / joined models as graded. Per unit and egg library: (a) unique spliced fragments on the CODING introns of the selected model; (b) on UTR introns of the same transcript (annotated UTR introns of a round-2 model, and junctions inside 2-kb windows beyond the stop / before the start codon, truncated at the next same-strand gene, canonical on the gene strand, >= 2 unique fragments in >= 1 library, one per overlapping set); (c) other junctions in the gene span, listed in the intron table and never classed. **The class (`egg_rna_evidence_selected_model`) is assigned on the distinct fragments over (a) + (b)**, with the unchanged rule of section 3.1 (same S and K); `class_coding_introns_only` gives the class on (a) alone. A spliced fragment is RNA of the gene in the egg sample; it says nothing about protein. Single-exon models are not scored.
+
+**TSOL18 (TsM_000390400; selected model `curated:tsol_wbps:L050`).** Unique spliced egg fragments per junction:
+
+| junction | category | egg library 1 | egg library 2 | both |
+|---|---|---|---|---|
+| 1895-2087 | coding | 26 | 245 | 271 |
+| 2394-2951 | coding | 1,175 | 2,089 | 3,264 |
+| 3007-3084 | utr_3p | 1,139 | 2,869 | 4,008 |
+| 3011-3084 | other (alternative_utr_junction) | 314 | 126 | 440 |
+
+Old headline basis (WBPS19 introns): 1,165 and 3,114. Coding introns of the selected model: 1,200 and 2,334 distinct fragments (per-intron sums 1,201 and 2,334; a fragment spanning two coding introns is counted once). UTR introns: 1,139 and 2,869. Coding + UTR introns: 1,798 and 3,856 distinct fragments. Class strong (WBPS19 introns) -> **strong** (coding + UTR); strong on coding introns only.
+
+**TSOL16A (TsM_000130200; selected model `WBPS:TsM_000130200`).** Unique spliced egg fragments per junction:
+
+| junction | category | egg library 1 | egg library 2 | both |
+|---|---|---|---|---|
+| 3315-4562 | coding | 0 | 0 | 0 |
+| 4869-5723 | coding | 1 | 0 | 1 |
+| 5801-5879 | utr_3p | 2 | 183 | 185 |
+
+Old headline basis (WBPS19 introns): 1 and 0. Coding introns of the selected model: 1 and 0 distinct fragments (per-intron sums 1 and 0; a fragment spanning two coding introns is counted once). UTR introns: 2 and 183. Coding + UTR introns: 3 and 183 distinct fragments. Class one library (WBPS19 introns) -> **replicated** (coding + UTR); one library on coding introns only.
+
+Counts at collapsed loci are sums over the collapsed copies (TSOL18: 4-5 units, `results/read_based/`); they are not per-copy counts.
+
+Class counts, old (WBPS19 introns) -> new (selected model, coding + UTR introns) and coding introns only (`r2_egg_splice_selected_models_summary.tsv`; units, with distinct genes in brackets where a joined model makes two units one gene):
+
+| set | old: strong / replicated / one library | new: strong / replicated / one library | coding introns only: strong / replicated / one library |
+|---|---|---|---|
+| 42 OAF annotated gene models | 4 / 1 / 3 | 6 (5) / 2 / 1 | 5 (4) / 1 / 3 |
+| 60 WBPS19 family genes (incl. 3 noFnIII, not members) | 4 / 2 / 4 | 7 (6) / 3 / 2 | 5 (4) / 3 / 4 |
+| 35 loci without a gene model | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| all 95 units | 4 / 2 / 4 | 7 (6) / 3 / 2 | 5 (4) / 3 / 4 |
+
+Units with spliced egg fragments on either scale (library 1 / library 2):
+
+| unit | set | selected model | fragment flag | WBPS19 introns | coding introns | UTR introns | coding + UTR (distinct) | old class | new class | coding only | same fragments as |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| TsM_000085200 | OAF | r2:joined:TsM_000085200+TsM_000120000:GU338867_type | proven_by_transcript | 0 / 0 | 8 / 356 | 11 / 485 | 16 / 611 | no spliced read | strong | strong | TsM_000120000 |
+| TsM_000120000 | OAF | r2:TsM_000120000:3prime_fragment_FnIII_tail | proven_by_transcript | 8 / 356 | 8 / 356 | 11 / 485 | 16 / 611 | strong | strong | strong | TsM_000085200 |
+| TsM_000130200 | OAF | WBPS:TsM_000130200 | none | 1 / 0 | 1 / 0 | 2 / 183 | 3 / 183 | one library | replicated | one library | none |
+| TsM_000235800 | family_associated_noFnIII | WBPS:TsM_000235800 | none | 4 / 12 | 4 / 12 | 6 / 41 | 10 / 47 | replicated | strong | replicated | none |
+| TsM_000334200 | OAF | revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060 | none | 5 / 275 | 5 / 275 | 0 / 0 | 5 / 275 | strong | strong | strong | none |
+| TsM_000390400 | OAF | curated:tsol_wbps:L050 | none | 1,165 / 3,114 | 1,200 / 2,334 | 1,139 / 2,869 | 1,798 / 3,856 | strong | strong | strong | none |
+| TsM_000406700 | OAF | WBPS:TsM_000406700 | none | 52 / 1,354 | 52 / 1,354 | 216 / 3,047 | 248 / 3,887 | strong | strong | strong | none |
+| TsM_000501100 | family_associated_noFnIII | r2:TsM_000501100:3prime_fragment | proven_by_transcript | 0 / 0 | 8 / 2 | 0 / 0 | 8 / 2 | no spliced read | replicated | replicated | none |
+| TsM_000580600 | oncA_like | WBPS:TsM_000580600 | none | 4 / 0 | 4 / 0 | 0 / 0 | 4 / 0 | one library | one library | one library | none |
+| TsM_000621200 | OAF | WBPS:TsM_000621200 | none | 2 / 1 | 2 / 1 | 4 / 103 | 5 / 104 | replicated | strong | replicated | none |
+| TsM_000794200 | OAF | WBPS:TsM_000794200 | none | 4 / 0 | 4 / 0 | 0 / 0 | 4 / 0 | one library | one library | one library | none |
+| TsM_000955400 | OAF | WBPS:TsM_000955400 | none | 0 / 1 | 0 / 1 | 3 / 180 | 3 / 181 | one library | replicated | one library | none |
+
+Class changes (8 of 60 WBPS19 family genes; the 35 loci without a gene model had no gene-level class before and now have one: no spliced read 24, single exon (not scored) 11):
+
+- TsM_000085200: no_spliced_read_multiexon -> spliced_replicated_strong: selected model r2:joined:TsM_000085200+TsM_000120000:GU338867_type differs from the WBPS19 model (WBPS19 introns 0/0; coding introns of the selected model 8/356); UTR introns counted: 3p:1810-1901:11/485; fragments shared with TsM_000120000 (same gene through a joined model); coding introns only: spliced_replicated_strong.
+- TsM_000130200: spliced_one_library -> spliced_replicated: UTR introns counted: 3p:5801-5879:2/183; coding introns only: spliced_one_library.
+- TsM_000235800: spliced_replicated -> spliced_replicated_strong: UTR introns counted: 3p:2009-2098:6/41; coding introns only: spliced_replicated.
+- TsM_000501100: no_spliced_read_multiexon -> spliced_replicated: selected model r2:TsM_000501100:3prime_fragment differs from the WBPS19 model (WBPS19 introns 0/0; coding introns of the selected model 8/2); coding introns only: spliced_replicated.
+- TsM_000621200: spliced_replicated -> spliced_replicated_strong: UTR introns counted: 3p:5509-5598:4/103; coding introns only: spliced_replicated.
+- TsM_000833000: not_assessable_single_exon -> no_spliced_read_multiexon: selected model revised:TsM_000833000:read_corrected:WBPS:TsM_000833000 differs from the WBPS19 model (WBPS19 introns 0/0; coding introns of the selected model 0/0); coding introns only: no_spliced_read_multiexon.
+- TsM_000955400: spliced_one_library -> spliced_replicated: UTR introns counted: 3p:15183-15259:3/180; coding introns only: spliced_one_library.
+- TsM_001169900: not_assessable_single_exon -> no_spliced_read_multiexon: selected model revised:TsM_001169900:read_corrected:locus_model:tsol_wbps:L078 differs from the WBPS19 model (WBPS19 introns 0/0; coding introns of the selected model 0/0); coding introns only: no_spliced_read_multiexon.
+
+Coverage scale for consumers that use it (module 14; `egg_evidence_class_selected_model` = step-17 `combine` with the spliced flag on coding + UTR introns, exon coverage of the WBPS19 gene unchanged): 4 genes change: TsM_000085200 e -> b1; TsM_000130200 b2 -> b1; TsM_000501100 e -> b1; TsM_000955400 b2 -> b1. Genes that fall back to class e1 (quirk Q2): 0. Exon coverage is DNA-dominated; no statement rests on it.
+
+Background check (declared in the rule, R8): 589 junctions meeting the UTR criteria with egg support lie in 47.2 Mb of WBPS19 space >= 2 kb from every gene (12.4792 per Mb), which predicts 2.868 such junctions in the 229,821 bp of UTR windows. They are spliced RNA of unannotated transcripts, not DNA background, so this bounds mis-assignment to the wrong transcript, not false RNA evidence. Every UTR intron with egg fragments starts or ends within 51 bp of the gene's stop codon (`distance_from_cds_end_bp`).
+
+Cysticercus and scolex / bladder-wall libraries (same assignment; `junctions_genomewide.tsv.gz`, 10 M pairs per library, sums over introns; descriptive, no class): 26 units have >= 1 unique spliced fragment on a coding intron of the selected model, 27 on a coding or UTR intron (per stage group: columns `cyst_coding__*`, `cyst_utr__*` of the classes table).
+
+**Supported wording** (numbers from the tables above): "In the two egg libraries, which are mostly genomic DNA, unique fragments spliced at the two coding introns of the curated 130-aa TSOL18 model number 1,200 and 2,334 (1,798 and 3,856 including its 3'-UTR intron; sums over the collapsed copies). Spliced egg fragments also place 4 other OAF genes in the strong class (TsM_000085200 + TsM_000120000; TsM_000334200; TsM_000406700; TsM_000621200; mostly in the second library) and TSOL16A in the replicated class, through its 3'-UTR intron (2 and 183 fragments; 1 and 0 on its coding introns)." Never "only TSOL18 is expressed in eggs"; no stage call for members without spliced reads (section 6: absence of reads is not evidence of absence); nothing about protein.
 
 ## 6. Detection power and how to read "not detected" (`egg_detection_power.tsv`)
 
@@ -267,14 +341,14 @@ mRNA-equivalent depth matched on spliced fragments (spliced_matched egg_rep1=758
 **Reading "not detected" for a typical 300–500-nt family member:** no spliced read in a library bounds its egg abundance only below 92.5–157 TPM under Poisson sampling, and below 5,916–10,093 TPM with the over-dispersion observed between the two libraries (95 % upper bounds; multi-exon gene with the cyst spliced fraction of exon fragments; a single-intron 300-nt model has fewer junction-spanning positions, so its bound is higher): absence of egg evidence is not evidence of absence.
 Thinning the clean non-cultured cyst library to the egg spliced-matched depth (multi-exon genes): spliced in the rep1-depth copy for [0.0, 1.0) TPM 0 %; [1.0, 2.0) TPM 7 %; [2.0, 5.0) TPM 12 %; [5.0, 10.0) TPM 26 %; [10.0, 20.0) TPM 43 %; [20.0, 50.0) TPM 60 %; [50.0, 100.0) TPM 75 %; [100.0, 200.0) TPM 84 %; [200.0, 500.0) TPM 88 %; [500.0, 1000.0) TPM 93 %; [1000.0, inf) TPM 94 %.
 - Single-exon models (`not_assessable_single_exon`) cannot be detected by splicing at all; their coverage is not evidence (section 3.1).
-- UTR introns are not on the CDS-only models: TSOL16A (L079) has 1 / 0 unique spliced fragments on the model but a 3'-UTR junction on the gene strand with 5801-5879:2 / 5801-5879:183 (start-end:fragments, rep1 / rep2), which neither gene-level salmon nor the classes count.
+- UTR introns are not on the CDS-only models: TSOL16A (L079) has 1 / 0 unique spliced fragments on the model but a 3'-UTR junction on the gene strand with 5801-5879:2 / 5801-5879:183 (start-end:fragments, rep1 / rep2), which gene-level salmon and the WBPS19-intron classes do not count; the class on the selected model counts it as a UTR intron (section 5b).
 - Caveats: 2 eggs per library (few cells sampled), 3' bias of SMART-Seq2, CDS-only models, non-activated stool eggs of unknown maturity.
 
 ## 7. Withdrawn statements
 
-- **R2-42, "96 / 217 surface candidates are egg-detected, no enrichment"**: withdrawn. The flag behind it (salmon TPM >= 1 in >= 1 library; 96 / 217 surface candidates) has a false-positive rate of 31.1 % (either library) on intergenic DNA (`egg_null_fpr.tsv`), so no enrichment test on it is meaningful. Now: 13 of the 217 genes whose adhesion-type domain is predicted extracellular have spliced egg RNA evidence, 4 at the strong level.
+- **R2-42, "96 / 217 surface candidates are egg-detected, no enrichment"**: withdrawn. The flag behind it (salmon TPM >= 1 in >= 1 library; 95 / 217 surface candidates) has a false-positive rate of 31.1 % (either library) on intergenic DNA (`egg_null_fpr.tsv`), so no enrichment test on it is meaningful. Now: 13 of the 217 genes whose adhesion-type domain is predicted extracellular have spliced egg RNA evidence, 4 at the strong level.
 - **"About 3.5k genes are detected in eggs"** (3,506 / 3,557 genes with TPM >= 1 per library, `qc_summary.tsv`): withdrawn; the old flag passes 19.6 % / 19.5 % of null placements per library. Genes with spliced egg RNA: 886 in >= 1 library, 263 in both, 32 at >= 5 in each.
-- **"These antigen loci are transcribed specifically in eggs"** (`06_antigen_locus_check.sh`): withdrawn; unspliced locus coverage is DNA-like background. What remains is in section 5 (TSOL18 replicated and strong; other family members as listed). Specificity to eggs cannot be assessed: no oncosphere-only or adult RNA-seq exists.
+- **"These antigen loci are transcribed specifically in eggs"** (`06_antigen_locus_check.sh`): withdrawn; unspliced locus coverage is DNA-like background. What remains is in section 5b (TSOL18 replicated and strong on the coding introns of the curated model; other family members as listed there). Specificity to eggs cannot be assessed: no oncosphere-only or adult RNA-seq exists.
 
 ## 8. Differential expression (R3-18, R3-19, R3-20, R3-21)
 
@@ -311,8 +385,8 @@ Flag: activation_responsive = yes if padj_union < 0.05 in >= 1 of the 6 successi
 | gene set | n in set | tested | old rule, 5 contrasts | old rule, 15 contrasts | new: activation_responsive | up | down | mixed | taurocholate_responsive | LRT padj < 0.05 (companion) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | genome | 9,986 | 9,986 | 1,128 | 2,193 | 276 | 155 | 103 | 18 | 12 | 7,678 |
-| adhesome_356 | 356 | 272 | 38 | 74 | 11 | 2 | 8 | 1 | 1 | 214 |
-| surface_candidates_217 | 217 | 172 | 29 | 51 | 8 | 2 | 6 | 0 | 0 | 139 |
+| adhesome_356 | 356 | 273 | 38 | 74 | 11 | 2 | 8 | 1 | 1 | 214 |
+| surface_candidates_217 | 217 | 173 | 29 | 51 | 8 | 2 | 6 | 0 | 0 | 139 |
 
 Descriptive of an in-vitro culture series of pooled cysts, not a stage call in a host. integration (module 08/11) should read results/expression/activation_response.tsv columns activation_responsive (+ activation_direction) and taurocholate_responsive, keyed on gene_id, instead of recomputing from de_results.tsv.
 
@@ -348,7 +422,7 @@ The re-fit of the original quantification (rows `original_index`, all replicates
 ## 9. Limitations
 
 1. No oncosphere-only, activated-oncosphere or adult/proglottid RNA-seq exists; eggs n = 2 libraries of 2 stool eggs each, dominated by a DNA-like background; mRNA-equivalent depth ~75807 / 89874 fragments.
-2. Only spliced reads on annotated introns are evidence of egg transcription; single-exon models and UTR-only splicing are invisible to the classes.
+2. Only spliced reads are evidence of egg transcription. On the genome-wide WBPS19 scale only annotated (CDS-only) introns are counted, so UTR splicing is invisible there; for the family units the class on the selected model also counts UTR introns by a rule fixed before counting (section 5b; `workflow/06_expression/docs/r2_egg_splice_rule.md`). Single-exon models cannot be scored on either scale.
 3. K = 5 was chosen after inspecting the ladder (rule stated in section 3); the ladder is reported in full.
 4. Cross-sample contamination between the two egg libraries is not covered by the spliced background estimate.
 5. Activation study: n = 3 pools of 4 cysts per group, source animals not recorded; descriptive of in-vitro culture.
@@ -367,7 +441,8 @@ New files (all in `results/expression/`): `egg_evidence_genes.tsv`, `egg_evidenc
 - `egg_evidence_class_definitions.tsv`: `evidence_strength` reworded (the classes whose strength is exactly `none` are unchanged: e1, e, f); new columns `recommended_use`, `n_genes_expected_under_null`.
 - `egg_evidence_family_loci.tsv`: rows appended for the revised family (22 added loci with overlapping WBPS models, family genes without a row); new columns `row_added_fixback_wave2`, `family_class_current`, `family_class_prerevision`, `in_current_family_membership`, `in_prerevision_family_membership`, `model_start`, `model_end`, `overlapping_wbps_genes`, `locus_union_id`, `locus_union_key`, `splicing_assessable`, `egg_spliced_min_unique`, `egg_spliced_max_unique`, `egg_rna_evidence`.
 - `egg_evidence_summary_counts.tsv`: new gene-set rows (revised family sets) and columns `rna_*`, `genes_by_rna_evidence`.
-- Read instead of recomputing: egg evidence -> `egg_evidence_genes.tsv` `egg_rna_evidence` (or `recommended_use` of the class definitions), not `egg_detected` / TPM >= 1; activation -> `activation_response.tsv` `activation_responsive`, `activation_direction`, `taurocholate_responsive` (module 08 `60_expression_join.py` currently recomputes an old 5-contrast rule).
+- Final integration (review S-006, step 31 `31_egg_splice_selected_models.py`): new files `r2_egg_splice_selected_models.tsv`, `r2_egg_splice_selected_models_introns.tsv`, `r2_egg_splice_selected_models_classes.tsv`, `r2_egg_splice_selected_models_summary.tsv`, `r2_egg_splice_key_numbers.tsv`, `fig_egg_evidence_selected_models_data.tsv`; APPENDED columns (existing columns unchanged) in `gene_stage_summary.tsv` (`egg_splice_selected_model`, `egg_spliced_selected_{coding,utr,coding_plus_utr}_unique_rep1/2`, `egg_rna_evidence_selected_model`, `egg_rna_evidence_selected_model_coding_introns_only`; `not_family_unit` outside the 60 family genes) and `egg_evidence_family_loci.tsv` (`selected_model_unit_id`, `selected_model_of_unit`, `egg_rna_evidence_selected_model_of_unit`, `egg_rna_evidence_selected_model_coding_introns_only_of_unit`, `egg_spliced_selected_coding_plus_utr_unique_rep1/2_of_unit`); APPENDED rows (scales `egg_rna_evidence_selected_model`, `egg_rna_evidence_selected_model_coding_introns_only`) in `egg_family_evidence_by_class.tsv`. `egg_rna_evidence` / `egg_evidence_class` everywhere keep their meaning (WBPS19 introns, genome-wide).
+- Read instead of recomputing: egg evidence of a FAMILY gene or locus -> `r2_egg_splice_selected_models_classes.tsv` `egg_rna_evidence_selected_model` (with `class_coding_introns_only` beside it); genome-wide egg evidence -> `egg_evidence_genes.tsv` `egg_rna_evidence` (or `recommended_use` of the class definitions), not `egg_detected` / TPM >= 1; activation -> `activation_response.tsv` `activation_responsive`, `activation_direction`, `taurocholate_responsive` (module 08 `60_expression_join.py` currently recomputes an old 5-contrast rule).
 
 ## 11. Related summaries
 

@@ -1,0 +1,69 @@
+{
+ "product_id": "FigS22",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "rnaseq_pca",
+   "path": "results/expression/sample_pca.tsv",
+   "kind": "tsv",
+   "sha256": "bd7d03c5375ed7b8132f9488a5e56378536ca5fb150f6b855376482369051186",
+   "mtime": "2026-12-12T01:34:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/05_summarise.py"
+  },
+  {
+   "name": "rnaseq_pca_variance",
+   "path": "results/expression/sample_pca_variance_explained.tsv",
+   "kind": "tsv",
+   "sha256": "5aaa8a9ee22f2493512e94febbc648eb65f199a317213b5487966641a40f21df",
+   "mtime": "2026-12-12T01:34:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/05_summarise.py"
+  },
+  {
+   "name": "rnaseq_correlation",
+   "path": "results/expression/sample_correlation_spearman.tsv",
+   "kind": "tsv",
+   "sha256": "3d748ec358db24c425bc64d27fc32382a54d0bfdee74b283e0e01c75bf6a674b",
+   "mtime": "2026-12-12T01:34:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/05_summarise.py"
+  },
+  {
+   "name": "rnaseq_samples",
+   "path": "manifests/rnaseq_samples.tsv",
+   "kind": "tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": "2026-12-11T23:33:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/build_manifest.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_rnaseq_qc.py",
+ "time": "2026-12-13T11:19:47-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS22.lint.json",
+  "figures/final/FigS22.pdf",
+  "figures/final/FigS22.png",
+  "figures/final/FigS22.svg",
+  "figures/final/FigS22.tif",
+  "figures/final/FigS22_data.tsv"
+ ],
+ "superseded": []
+}

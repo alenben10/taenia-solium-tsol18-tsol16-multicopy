@@ -1,0 +1,132 @@
+dimension	group	status	n
+overall	all	done	33
+overall	all	done_differently	4
+overall	all	partly	13
+overall	all	not_done_ruled_out	1
+overall	all	writing_stage	22
+overall	all	figure_stage	6
+overall	all	limitation	3
+overall	all	owner_decision	1
+overall	all	superseded	24
+overall	all	rejected	2
+overall	all	pending_phase_B	5
+overall	all	total	114
+round	2	done	33
+round	2	done_differently	4
+round	2	partly	13
+round	2	writing_stage	20
+round	2	figure_stage	2
+round	2	owner_decision	1
+round	2	superseded	1
+round	2	pending_phase_B	3
+round	2	total	77
+round	1_carried_over	not_done_ruled_out	1
+round	1_carried_over	writing_stage	2
+round	1_carried_over	figure_stage	4
+round	1_carried_over	limitation	3
+round	1_carried_over	superseded	23
+round	1_carried_over	rejected	2
+round	1_carried_over	pending_phase_B	2
+round	1_carried_over	total	37
+reviewer	R1	done	17
+reviewer	R1	done_differently	1
+reviewer	R1	partly	3
+reviewer	R1	writing_stage	8
+reviewer	R1	limitation	1
+reviewer	R1	superseded	5
+reviewer	R1	rejected	1
+reviewer	R1	pending_phase_B	2
+reviewer	R1	total	38
+reviewer	R2	done	8
+reviewer	R2	not_done_ruled_out	1
+reviewer	R2	writing_stage	11
+reviewer	R2	figure_stage	6
+reviewer	R2	limitation	2
+reviewer	R2	superseded	6
+reviewer	R2	rejected	1
+reviewer	R2	total	35
+reviewer	R3	done	8
+reviewer	R3	done_differently	3
+reviewer	R3	partly	10
+reviewer	R3	writing_stage	3
+reviewer	R3	owner_decision	1
+reviewer	R3	superseded	13
+reviewer	R3	pending_phase_B	3
+reviewer	R3	total	41
+round+reviewer	2 / R1	done	17
+round+reviewer	2 / R1	done_differently	1
+round+reviewer	2 / R1	partly	3
+round+reviewer	2 / R1	writing_stage	7
+round+reviewer	2 / R1	total	28
+round+reviewer	2 / R2	done	8
+round+reviewer	2 / R2	writing_stage	10
+round+reviewer	2 / R2	figure_stage	2
+round+reviewer	2 / R2	total	20
+round+reviewer	2 / R3	done	8
+round+reviewer	2 / R3	done_differently	3
+round+reviewer	2 / R3	partly	10
+round+reviewer	2 / R3	writing_stage	3
+round+reviewer	2 / R3	owner_decision	1
+round+reviewer	2 / R3	superseded	1
+round+reviewer	2 / R3	pending_phase_B	3
+round+reviewer	2 / R3	total	29
+round+reviewer	1_carried_over / R1	writing_stage	1
+round+reviewer	1_carried_over / R1	limitation	1
+round+reviewer	1_carried_over / R1	superseded	5
+round+reviewer	1_carried_over / R1	rejected	1
+round+reviewer	1_carried_over / R1	pending_phase_B	2
+round+reviewer	1_carried_over / R1	total	10
+round+reviewer	1_carried_over / R2	not_done_ruled_out	1
+round+reviewer	1_carried_over / R2	writing_stage	1
+round+reviewer	1_carried_over / R2	figure_stage	4
+round+reviewer	1_carried_over / R2	limitation	2
+round+reviewer	1_carried_over / R2	superseded	6
+round+reviewer	1_carried_over / R2	rejected	1
+round+reviewer	1_carried_over / R2	total	15
+round+reviewer	1_carried_over / R3	superseded	12
+round+reviewer	1_carried_over / R3	total	12
+final_decision	implement_round2	done	33
+final_decision	implement_round2	done_differently	4
+final_decision	implement_round2	partly	13
+final_decision	implement_round2	not_done_ruled_out	1
+final_decision	implement_round2	pending_phase_B	5
+final_decision	implement_round2	total	56
+final_decision	writing_stage	writing_stage	22
+final_decision	writing_stage	total	22
+final_decision	figure_stage	figure_stage	6
+final_decision	figure_stage	total	6
+final_decision	owner_decision	owner_decision	1
+final_decision	owner_decision	total	1
+final_decision	superseded	superseded	24
+final_decision	superseded	total	24
+final_decision	limitation	limitation	3
+final_decision	limitation	total	3
+final_decision	reject	rejected	2
+final_decision	reject	total	2
+work_package	WP2-B	done	13
+work_package	WP2-B	done_differently	1
+work_package	WP2-B	partly	1
+work_package	WP2-B	total	15
+work_package		writing_stage	22
+work_package		figure_stage	6
+work_package		limitation	3
+work_package		owner_decision	1
+work_package		superseded	24
+work_package		rejected	2
+work_package		total	58
+work_package	WP2-A	done	9
+work_package	WP2-A	total	9
+work_package	WP2-C	done	4
+work_package	WP2-C	partly	1
+work_package	WP2-C	not_done_ruled_out	1
+work_package	WP2-C	total	6
+work_package	WP2-F	done	4
+work_package	WP2-F	done_differently	2
+work_package	WP2-F	partly	1
+work_package	WP2-F	total	7
+work_package	WP2-D	done	3
+work_package	WP2-D	done_differently	1
+work_package	WP2-D	partly	10
+work_package	WP2-D	total	14
+work_package	WP2-E	pending_phase_B	5
+work_package	WP2-E	total	5

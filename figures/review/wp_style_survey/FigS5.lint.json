@@ -1,0 +1,375 @@
+{
+ "figure_id": "FigS5",
+ "script": "workflow/18_figures/figS5_collapsed_tree.py",
+ "script_sha256": "12723db24581a3018f3d88ee1f174424e44fa4757b2ca21811dfd3463027129f",
+ "width_mm": 170.0,
+ "height_mm": 155.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'not stable: recovered in\\n7 of 7 runs, mi'",
+   "message": "fraction_kn: \"7 of 7\" in \"not stable: recovered in\n7 of 7 runs, minimum UFBoot 92\": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac)"
+  },
+  {
+   "level": "warning",
+   "rule": "8 key-handles",
+   "artist": "key entry 'units of a stable bipartition'",
+   "message": "the key shows a '<' marker (face #d9d9d9, edge #1a1a1a) that the figure does not draw"
+  }
+ ],
+ "n_errors": 1,
+ "fonts": [
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 7.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 35.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 11.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 4.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 26.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 21.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 9.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 32.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 17.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 14.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 12.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 8.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 8.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 1.0,
+   "source": "tree scale-bar length"
+  },
+  {
+   "value": 6.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 6.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 6.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 6.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 4.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 4.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 6.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 4.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 3.0,
+   "source": "tip count of clade unnamed in the tree"
+  },
+  {
+   "value": 2.0,
+   "source": "tip count of clade unnamed in the tree"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "figures/derived/figS5_collapsed_nodes.tsv",
+   "sha256": "e0c6c0f3edd315a58edabd0f74abac46917a9611048f38194ce4e49ccd4a3e6a",
+   "mtime": 1797117210.9871256
+  },
+  {
+   "path": "figures/derived/figS5_collapsed_tree.nwk",
+   "sha256": "fe23b387afcb430b000042d8287cfdae45a31566ee68c0adad9ecb557af3a442",
+   "mtime": 1797117210.9831254
+  },
+  {
+   "path": "results/antigen_family/r2_phylogeny_stable_bipartitions.tsv",
+   "sha256": "370c9cb60d40bff784db1caed6c1681ec61925569e4a258f53609537cff53628",
+   "mtime": 1797100094.5389786
+  },
+  {
+   "path": "results/antigen_family/r2_phylogeny_reference_clade_checks.tsv",
+   "sha256": "bd70f5fbd3c32c46436dad6948a787584fefe6911837fe2ba62bd31d21d6a34e",
+   "mtime": 1797100094.7049866
+  },
+  {
+   "path": "results/antigen_family/r2_key_numbers.tsv",
+   "sha256": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+   "mtime": 1797158425.1474214
+  }
+ ],
+ "files": {
+  "data": "FigS5_data.tsv",
+  "pdf": "FigS5.pdf",
+  "svg": "FigS5.svg",
+  "png": "FigS5.png",
+  "tif": "FigS5.tif"
+ },
+ "data_sha256": "e7009390f4dea6465d4e8e8f7bc0a8556e22ec1cf12e0e5c5e00dc7371dd2eff",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS5.grey.png",
+  "protan": "previews/FigS5.protan.png",
+  "deutan": "previews/FigS5.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

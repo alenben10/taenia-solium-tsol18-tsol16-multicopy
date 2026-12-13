@@ -19,10 +19,14 @@ GEN_STRATUM = {**{t: "taeniid" for t in TAENIID}, **{t: "nontaeniid_cestode" for
                **{t: "other_flatworm" for t in OTHER_FLATWORM}, **{t: "host" for t in HOST}}
 PRIMARY_GENES = ["MCU_013283", "MCU_000941", "MCU_014664", "MCU_005639", "MCU_013220", "MCU_005641"]
 
-# Executables of the adhesome-structure env (resolved from the active env, fallback to the known prefix)
-_ENV = Path(os.environ.get("CONDA_PREFIX", "/home/berg/anaconda3/envs/adhesome-structure"))
+# Executables of the adhesome-structure env: the active env if it has foldseek, else <conda base>/envs/<env name>
+# from config/paths.yml via workflow/lib/adhesome_paths.py (no hard-coded prefix; S3-23)
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(R / "workflow" / "lib"))
+import adhesome_paths as _ap  # noqa: E402
+_ENV = Path(os.environ.get("CONDA_PREFIX", ""))
 if not (_ENV / "bin/foldseek").exists():
-    _ENV = Path("/home/berg/anaconda3/envs/adhesome-structure")
+    _ENV = Path(_ap.env_prefix("adhesome-structure", required=False) or "")
 TMALIGN = str(_ENV / "bin/TMalign")
 FOLDSEEK = str(_ENV / "bin/foldseek")
 MMSEQS = str(_ENV / "bin/mmseqs")

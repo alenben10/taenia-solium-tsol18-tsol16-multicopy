@@ -1,0 +1,5 @@
+species	run	family_class	subset	n_loci	n_merged_intervals	assembled_bp	sequence_dosage_rel_assembly	sequence_dosage_mean_based	read_based_bp_equivalent	dosage_null_q2_5	dosage_null_q97_5	frac_assembled_bp_at_ge1_5	n_loci_above_null_run	n_loci_below_null_run	run_usable	n_loci_half_depth	read_based_locus_equivalents
+thyd	SRR13396652	OAF_member	all loci	715	710	830766	0.9602	0.9989	7.977e+05	1.001	1.027	0.1089	175	290	True	178	729.8
+thyd	SRR13396652	OAF_member	excluding loci within 2 kb of a scaffold end or flagged contig_edge	695	690	805527	0.9674	1.007	7.792e+05	1.001	1.028	0.1124	173	279	True	173	713
+thyd	SRR13396652	oncA_like	all loci	318	311	333907	1.211	1.231	4.044e+05	0.9976	1.032	0.2396	112	103	True	62	362
+thyd	SRR13396652	oncA_like	excluding loci within 2 kb of a scaffold end or flagged contig_edge	302	295	322536	1.219	1.239	3.932e+05	0.997	1.032	0.2401	108	95	True	58	346

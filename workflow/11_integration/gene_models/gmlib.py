@@ -75,6 +75,46 @@ def read_tsv(p, **kw):
     return pd.read_csv(p, sep="\t", low_memory=False, **kw)
 
 
+# Module-11 plug-in tables (intlib.load_model_overrides reads them). e03 / e04 / e05 / e02 write their ROUND-1 version;
+# e17_r2_plugin_tables.py (last step of run_all.sh) keeps a byte copy of that version as intermediate/round1__<name>
+# and rewrites the table with the round-2 selection (column PLUGIN_COL marks the rewritten table). Every script of this
+# directory that needs the round-1 selection / features reads them through read_round1(), so a single script re-run
+# after a full run still sees the round-1 version.
+PLUGIN_TABLES = ("model_selection.tsv", "model_integrity.tsv", "model_features_all.tsv", "intermediate/models_all.tsv")
+PLUGIN_COL = "plugin_round"
+
+
+def round1_copy(name) -> Path:
+    return OUT / "intermediate" / ("round1__" + str(name).replace("/", "__"))
+
+
+def read_round1(name, **kw):
+    """round-1 version of a plug-in table (see PLUGIN_TABLES): the table itself unless e17 has rewritten it (column
+    PLUGIN_COL present), then the byte copy e17 kept in intermediate/round1__<name>"""
+    if name not in PLUGIN_TABLES:
+        raise ValueError(f"read_round1: {name} is not a plug-in table {PLUGIN_TABLES}")
+    p = OUT / name
+    with open(p) as fh:
+        head = fh.readline().rstrip("\n").split("\t")
+    if PLUGIN_COL in head:
+        c = round1_copy(name)
+        if not c.exists():
+            raise FileNotFoundError(f"{p} is the round-2 plug-in version but its round-1 copy {c} is missing: "
+                                    f"re-run bash workflow/11_integration/gene_models/run_all.sh")
+        p = c
+    return read_tsv(p, **kw)
+
+
+def family_union(**kw):
+    """frozen family membership (S3-04): config/frozen/family_membership.tsv = module-10 family_union_genes.tsv (all
+    classes, same columns) + count_class / in_OAF / in_oncA_like / in_union / freeze_id; SHA256SUMS verified first"""
+    import sys
+    sys.path.insert(0, str(ROOT / "workflow" / "lib"))
+    import family_membership as fm
+    fm.freeze_id()
+    return read_tsv(ROOT / "config" / "frozen" / "family_membership.tsv", **kw)
+
+
 def _fmt(v):
     if v is None:
         return "NA"
@@ -695,7 +735,7 @@ def run_in_env(env, cmd, cwd=None, extra_env=None, log=None):
     base = conda_base()
     full = f"source '{base}/etc/profile.d/conda.sh' && conda activate {env} && {cmd}"
     e = dict(os.environ)
-    e.update({"CUDA_VISIBLE_DEVICES": "", "OMP_NUM_THREADS": "2", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1",
+    e.update({"CUDA_VISIBLE_DEVICES": "", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1",
               "PYTHONHASHSEED": "0"})
     if extra_env:
         e.update(extra_env)

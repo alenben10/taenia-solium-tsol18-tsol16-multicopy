@@ -1,0 +1,126 @@
+{
+ "figure_id": "FigS10",
+ "script": "workflow/18_figures/figS10_library_diagnostics.py",
+ "script_sha256": "7a5cc28019e2b24020040b552ee5abf926579676eb616b97a16f6de7fe6e09e2",
+ "width_mm": 170.0,
+ "height_mm": 205.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 copy-axis",
+   "artist": "Text 'Fitted depth relative to\\nsingle-copy dep'",
+   "message": "copy-number axis title 'Fitted depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'"
+  },
+  {
+   "level": "error",
+   "rule": "10 copy-axis",
+   "artist": "Text 'Window depth relative to single-copy dep'",
+   "message": "copy-number axis title 'Window depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.2 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "4 marker-shape",
+   "artist": "Line2D [gene coding sequences]",
+   "message": "'s' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)"
+  },
+  {
+   "level": "error",
+   "rule": "4 marker-shape",
+   "artist": "Line2D [family-locus coding sequences]",
+   "message": "'^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)"
+  }
+ ],
+ "n_errors": 5,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.0,
+   "source": "window size (1 kb) of the read team's genome-wide windows"
+  },
+  {
+   "value": 2.5,
+   "source": "quantile levels of library_reproducibility (q2_5, q97_5)"
+  },
+  {
+   "value": 97.5,
+   "source": "quantile levels of library_reproducibility (q2_5, q97_5)"
+  },
+  {
+   "value": 1.5,
+   "source": "collapse threshold of the study"
+  },
+  {
+   "value": 5.0,
+   "source": "upper bin edge of the read team's window histogram (last bin = ratio >= 5)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/gc_bias_curves.tsv",
+   "sha256": "da1ad5905e486c55d1216bfbfc7647a8c87b25ea20bf99fbf2d226f9f1034ed4",
+   "mtime": 1797159006.9402556
+  },
+  {
+   "path": "results/read_based/r2_gc_diagnostic_windows.tsv",
+   "sha256": "1f80afcfacd75b8c17a9de7a6d3717cb36a69f7529c84f99f2d4d64e1ee8825e",
+   "mtime": 1797104035.8461595
+  },
+  {
+   "path": "results/read_based/library_reproducibility.tsv",
+   "sha256": "a3b04fc5177c0ff108c5d5ede27a572c5ef21c86aef16a9ef7c1789c2304c334",
+   "mtime": 1797159429.3489447
+  },
+  {
+   "path": "results/read_based/fig_window_ratio_hist_data.tsv",
+   "sha256": "f7ae5701f5225d5e62929c3db0a4bcec5bad37543e0b8b344316742bbe5ae2a3",
+   "mtime": 1797159424.259696
+  },
+  {
+   "path": "results/read_based/collapsed_summary.tsv",
+   "sha256": "2d262a563d9c5a28818505d37276d60f23fa12d37ab244516283f4d485bfa1fe",
+   "mtime": 1797159424.2466955
+  },
+  {
+   "path": "results/read_based/r2_collapsed_composition.tsv",
+   "sha256": "7052a6143782ad86b38a9dc0df60b49825fa1cdb3883d0624187954a689ea0e4",
+   "mtime": 1797159544.3015602
+  }
+ ],
+ "files": {
+  "data": "FigS10_data.tsv",
+  "pdf": "FigS10.pdf",
+  "svg": "FigS10.svg",
+  "png": "FigS10.png",
+  "tif": "FigS10.tif"
+ },
+ "data_sha256": "16339e41ecf13b172296b20d025d6b5a1c90e19f4af2fd34da79ec03d72c0480",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS10.grey.png",
+  "protan": "previews/FigS10.protan.png",
+  "deutan": "previews/FigS10.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

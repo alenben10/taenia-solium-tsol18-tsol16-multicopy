@@ -1,0 +1,5 @@
+**Stable groups of FnIII-like units in the unit tree**
+
+The 72 stable groups of the unit tree, one row each, by rule-based named type (colour strip; genus rule), then the unnamed units of the FnIII-like oncosphere-antigen family (OAF), the oncA-like FnIII group and the generic FnIII context; units outside every stable group as one row per type (single units). A bipartition is stable when it is recovered in each of the 7 alignment and tree runs with SH-aLRT ≥ 80 and UFBoot ≥ 95; a stable group is a stable bipartition inside no larger one. No split above the groups is stable, so their order is not a relationship. n, units (tips of the tree). Published names: proteins whose units are in the row; d1, d2, first and second unit of a two-unit protein. The 18K-type units form no stable group: their row gives the runs in which they are recovered together. The tree with branch lengths and support values: {ref:ts_stable_bipartitions}.
+
+SH-aLRT, Shimodaira–Hasegawa-like approximate likelihood-ratio support; UFBoot, ultrafast bootstrap support.

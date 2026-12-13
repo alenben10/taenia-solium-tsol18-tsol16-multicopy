@@ -1,0 +1,239 @@
+{
+ "figure_id": "FigS22",
+ "script": "workflow/18_figures/figS_rnaseq_qc.py",
+ "script_sha256": "3bae7d4eca7b85bf6297fbd1c54b1ae2db66312b437135060726a1799c1beb5c",
+ "width_mm": 170.0,
+ "height_mm": 190.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 4,
+  "gutter_mm": 1.1,
+  "smallest_area_mm": [
+   35.2,
+   71.1
+  ],
+  "words": 104,
+  "max_annotation_words": 7,
+  "counted_texts": [
+   {
+    "text": "egg",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "metacestode",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "All runs, n = 33",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "Castaneda-Carpio et al. 2025, n = 21",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "Orrego et al. 2024 n = 9",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "Sadlowski et al. 2021, n = 2",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "Wang et al. 2021 n = 1",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "Castaneda-Carpio et al. 2025, n = 21",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "6 h in culture, not evaginated",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 120 h",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 120 h",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 24\u201348 h, without taurocholate",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 24\u201348 h, with taurocholate",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "not cultured",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Orrego et al. 2024, n = 9",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "racemose cyst, bladder wall",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "racemose cyst and vesicular cyst, bladder wall",
+    "words": 7,
+    "kind": "text"
+   },
+   {
+    "text": "scolex",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "vesicular cyst, bladder wall",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "egg, stool-derived, n = 2",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, not cultured, n = 3",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, 6 h in culture, not evaginated, n = 6",
+    "words": 7,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, evaginated, 24\u201348 h, n = 6",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, evaginated, 120 h, n = 6",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "vesicular cyst, bladder wall, n = 3",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "scolex, n = 3",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "racemose cyst, bladder wall, n = 3",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, not cultured, second study, n = 1",
+    "words": 6,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   2
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 2 are 1.1 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 2 and 3 are 2.8 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "104 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/expression/sample_pca.tsv",
+   "sha256": "bd7d03c5375ed7b8132f9488a5e56378536ca5fb150f6b855376482369051186",
+   "mtime": 1797057278.0006218
+  },
+  {
+   "path": "results/expression/sample_pca_variance_explained.tsv",
+   "sha256": "5aaa8a9ee22f2493512e94febbc648eb65f199a317213b5487966641a40f21df",
+   "mtime": 1797057278.001208
+  },
+  {
+   "path": "results/expression/sample_correlation_spearman.tsv",
+   "sha256": "3d748ec358db24c425bc64d27fc32382a54d0bfdee74b283e0e01c75bf6a674b",
+   "mtime": 1797057278.0259206
+  },
+  {
+   "path": "manifests/rnaseq_samples.tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": 1797050003.0817716
+  }
+ ],
+ "files": {
+  "data": "FigS22_data.tsv",
+  "pdf": "FigS22.pdf",
+  "svg": "FigS22.svg",
+  "png": "FigS22.png",
+  "tif": "FigS22.tif"
+ },
+ "data_sha256": "de26f8504ac3ae5f56b6cc281f6360b36b6b639d446897d101d43d98d5281aa2",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS22.grey.png",
+  "protan": "previews/FigS22.protan.png",
+  "deutan": "previews/FigS22.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

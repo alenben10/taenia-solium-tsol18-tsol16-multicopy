@@ -1,0 +1,61 @@
+tag	gene_id	canonical_small_antigen_r2	canonical_small_antigen_r2_basis	gene_level_model_r2	gene_level_architecture_r2	gene_level_unit_order_r2	gene_level_n_OAF_units_r2	gene_level_protein_status_r2	sp_gpi_topology_call_r2
+tsol_wbps	TsM_000058400	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA-oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000085200	False	module-10 value (already False)	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	OAF_plus_generic_FnIII	OAF-gen-OAF	2	unresolved	not_called_fragment
+tsol_wbps	TsM_000120000	False	module-10 value True on the annotated protein; set False: round-2 evidence class fragment_of_gene_split_across_contigs (fragment_flag proven_by_transcript), the annotated protein is not the whole gene	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	OAF_plus_generic_FnIII	OAF-gen-OAF	2	unresolved	not_called_fragment
+tsol_wbps	TsM_000121200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_000130200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000195700	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000203100	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000203200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF-OAF	2	complete_protein	annotated_model_call
+tsol_wbps	TsM_000235800	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	noFnIII	NA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000303600	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_000308000	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	noFnIII	NA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000321800	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000334200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000383800	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_000385700	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	unresolved	annotated_model_call
+tsol_wbps	TsM_000390400	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000406700	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000408700	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000495600	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_oncA_plus_generic_FnIII	OAF-gen-oncA-oncA	1	unresolved	annotated_model_call
+tsol_wbps	TsM_000497000	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000501100	False	module-10 value (already False)	annotated_protein (module-10 columns)	noFnIII	NA	0	fragment_no_protein_prediction	not_called_fragment
+tsol_wbps	TsM_000551300	False	module-10 value (already False)	annotated_protein (module-10 columns)	oncA_only	oncA-oncA	0	fragment_no_protein_prediction	not_called_fragment
+tsol_wbps	TsM_000551900	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	unresolved	annotated_model_call
+tsol_wbps	TsM_000552000	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA-oncA-oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000574100	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA-oncA-oncA	0	unresolved	annotated_model_call
+tsol_wbps	TsM_000580600	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000621200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000655300	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_generic_FnIII	OAF-gen	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000704700	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000742100	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_generic_FnIII	OAF-gen	1	unresolved	annotated_model_call
+tsol_wbps	TsM_000778800	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000794200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF-OAF	2	complete_protein	annotated_model_call
+tsol_wbps	TsM_000808400	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000819700	False	module-10 value True on the annotated protein; set False: round-2 evidence class fragment_of_gene_split_across_contigs (fragment_flag proven_by_transcript), the annotated protein is not the whole gene	r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000833000	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000855200	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_oncA_plus_generic_FnIII	OAF-gen-oncA-oncA	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000881300	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_000885400	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000905300	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA-oncA-oncA-oncA	0	unresolved	annotated_model_call
+tsol_wbps	TsM_000912200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF-OAF	2	unresolved	annotated_model_call
+tsol_wbps	TsM_000955400	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_generic_FnIII	OAF-gen-gen	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_000958000	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_001003000	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_001033500	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_001033600	False	module-10 value True on the annotated protein; set False: round-2 evidence class fragment_of_gene_split_across_contigs (fragment_flag probable), the annotated protein is not the whole gene	r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_001064500	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_001066600	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_generic_FnIII	OAF-gen	1	unresolved	annotated_model_call
+tsol_wbps	TsM_001069200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF-OAF	2	complete_protein	annotated_model_call
+tsol_wbps	TsM_001083500	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_001089500	False	module-10 value True on the annotated protein; set False: round-2 evidence class fragment_of_gene_split_across_contigs (fragment_flag proven_by_transcript), the annotated protein is not the whole gene	r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	OAF_only	OAF-OAF	2	complete_protein	annotated_model_call
+tsol_wbps	TsM_001089600	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF-OAF	2	complete_protein	annotated_model_call
+tsol_wbps	TsM_001105300	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_oncA_plus_generic_FnIII	OAF-gen-oncA-oncA-oncA-oncA	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_001163500	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_001169900	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_plus_generic_FnIII	OAF-gen	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_001171300	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	unresolved	annotated_model_call
+tsol_wbps	TsM_001183600	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_001192600	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF-OAF	2	complete_protein	annotated_model_call
+tsol_wbps	TsM_001204400	False	module-10 value (annotated protein)	annotated_protein (module-10 columns)	oncA_only	oncA-oncA	0	complete_protein	annotated_model_call
+tsol_wbps	TsM_001215100	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call
+tsol_wbps	TsM_001221200	True	module-10 value (annotated protein)	annotated_protein (module-10 columns)	OAF_only	OAF	1	complete_protein	annotated_model_call

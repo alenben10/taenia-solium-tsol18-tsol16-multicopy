@@ -16,15 +16,17 @@ sys.path.insert(0, str(Path(__file__).parent))
 import figstyle as fs
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrow, Rectangle
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 ROOT = Path(__file__).resolve().parents[2]; RES = ROOT / "results/antigen_family"; D = ROOT / "data/antigen_family"
-SAM = (os.environ.get("ADHESOME_TOOL_SAMTOOLS") or os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/samtools"))
+SAM = _ap.env_tool("samtools", "adhesome-antigen")
 fs.setup()
 F = pd.read_csv(RES / "family_loci.tsv", sep="\t")
 ASM = ["tsol_wbps", "tsol_mex", "tsol_hua", "tsol_pun"]
 ASM_LAB = {"tsol_wbps": "WBPS19 TsM (Mexico)", "tsol_mex": "GCA_001870725.1 TsM (Mexico)",
            "tsol_hua": "GCA_002082475.1 Huancayo (Peru)", "tsol_pun": "GCA_002221735.1 pooled Peru"}
-NAMES = {"OG020": "TSOL18", "OG030": "TSOL16", "OG004": "Tso31", "OG003": "TSO45-4B", "OG045": "TSO45-1A-like",
+NAMES = {"OG020": "TSOL18", "OG030": "TSOL16", "OG004": "Tso31", "OG003": "TSO45-4-type", "OG045": "TSO45-1A-like",
          "OG006": "TSO45-like (TsM_000794200)", "OG018": "TSO45-like (TsM_001089600)", "OG005": "Tso31-like"}
 COMP_COL = {"complete": "#257de0", "partial_contig_edge": "#f2a600", "disrupted": "#ec4647",
             "incomplete_alignment": "#9c9c9c", "ORF_fragment": "#cfcfcf"}
@@ -218,7 +220,7 @@ def fig_d():
     iv = pd.read_csv(RES / "isolate_variation.tsv", sep="\t")
     cur = pd.read_csv(D / "curation/tsol_models.tsv", sep="\t").set_index("locus")
     ft = pd.read_csv(D / "curation/tsol_protein_features.tsv", sep="\t").set_index("id")
-    prots = [("tsol_wbps:L050", "TSOL18"), ("tsol_wbps:L079", "TSOL16A"), ("tsol_wbps:L012", "Tso31a"), ("tsol_mex:L094", "TSO45-4B (mex; WBPS copy at contig edge)")]
+    prots = [("tsol_wbps:L050", "TSOL18"), ("tsol_wbps:L079", "TSOL16A"), ("tsol_wbps:L012", "Tso31a"), ("tsol_mex:L094", "TSO45-4-type two-FnIII product (mex; WBPS copy at contig edge)")]
     fig, axes = plt.subplots(len(prots), 1, figsize=(9, 1.25 * len(prots)))
     rows = []
     for ax, (lid, nm) in zip(axes, prots):

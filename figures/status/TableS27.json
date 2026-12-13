@@ -1,0 +1,58 @@
+{
+ "product_id": "TableS27",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "triage_claims",
+   "path": "reviews/round2/triage/triage_value.md",
+   "kind": "text",
+   "sha256": "8fcb3aa469db60e9da483289614554c63ced93d9bd9fc7b5f1246fb28e2a4bdf",
+   "mtime": "2026-12-12T12:27:42-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "reviews/round2/triage (orchestrator)"
+  },
+  {
+   "name": "structure_verdict",
+   "path": "results/structure/verdict.tsv",
+   "kind": "tsv",
+   "sha256": "8847820a7932ae524553c2fa949d0cb5c41c658e0a89b2cb7146a9c28b8fba28",
+   "mtime": "2026-12-13T10:52:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/15_structure/06_calibrate_verdict.py"
+  },
+  {
+   "name": "key_numbers_r2_gene_models",
+   "path": "results/integrated/gene_models/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "0fbe7c16e649b06b95e34655d976a1f9fb4a5feb018e8861f006168042b9fced",
+   "mtime": "2026-12-13T11:04:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e13_r2_grade.py (WP2-C)"
+  }
+ ],
+ "notes": [
+  "TableS27: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_claims.py",
+ "time": "2026-12-13T11:20:33-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS27.docx",
+  "tables/TableS27.lint.json",
+  "tables/TableS27.md",
+  "tables/TableS27.tsv"
+ ],
+ "superseded": []
+}

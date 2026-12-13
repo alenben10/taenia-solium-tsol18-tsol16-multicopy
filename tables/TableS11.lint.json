@@ -1,0 +1,119 @@
+{
+ "table_id": "TableS11",
+ "title": "Species in which no member was called, with data level and best candidate",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 15,
+   "n_columns": 14,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "species",
+    "family",
+    "level",
+    "assembly",
+    "oaf",
+    "onca",
+    "loci_oaf",
+    "loci_onca",
+    "cand",
+    "cand_oaf",
+    "cand_other",
+    "dist",
+    "recall",
+    "note"
+   ],
+   "widths_mm": [
+    13.4,
+    15.5,
+    8.4,
+    16.3,
+    8.3,
+    8.7,
+    8.3,
+    8.7,
+    23.0,
+    7.8,
+    10.9,
+    14.1,
+    14.6,
+    12.1
+   ]
+  }
+ ],
+ "n_rows": 15,
+ "orientation": "portrait",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "ts_recall",
+  "ts_structure"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "No OAF gene model or locus was called in the 12 non-taeniid species ('0 (not detected)'); this does not show that the family is missing: the rule recovers few homologues diverged at the family's rate ({ref:ts_recall}). The Taenia genomes at the end are searched for comparison (presence expected).",
+   "Best OAF-like unit: the unit with the highest OAF score in the species; membership needs at least 32 bits and a margin of 10 bits over every other class. Predicted recall: point value with the inter-quartile range of rates (not a confidence interval).",
+   "OAF, FnIII-like oncosphere-antigen family; N50, length such that sequences of at least this length hold half of the assembly."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "absence_statement",
+   "path": "results/antigen_family/absence_statement_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "db3b5cb4e03d14c2c56519f1fceee438e49fe0464c8535a1d33e86a93f0800a3",
+   "mtime": "2026-12-12T02:59:50-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/38b_absence_statement.py"
+  },
+  {
+   "name": "dcan_contamination",
+   "path": "results/conservation/dcaninum_contamination/dcan_contamination_summary.tsv",
+   "kind": "tsv",
+   "sha256": "a1ee59180a8b7cfa5c12546fdb01be2de071c5fbe46ba0ee2a6d415025fc50b8",
+   "mtime": "2026-12-13T11:04:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/17_conservation/10_dcaninum_contamination.py"
+  },
+  {
+   "name": "mcorti_candidates",
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "kind": "tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:12-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "portrait",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

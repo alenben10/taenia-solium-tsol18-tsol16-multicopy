@@ -1,0 +1,77 @@
+--- a/workflow/18_figures/CONTRIBUTING.md
++++ b/workflow/18_figures/CONTRIBUTING.md
+@@ -1,7 +1,7 @@
+ # Rules for everyone who writes code in `workflow/18_figures/`
+ 
+ Written by the figure production lead. Binding for every coding agent and every later contributor.
+-REPO = `/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2` (always use absolute paths).
++REPO = the repository root (`git rev-parse --show-toplevel`) (always use absolute paths).
+ 
+ ## 0. Hard constraints
+ - A production search is running (PID in `data/search/driver.pid`). `data/search/` and `data/loci/` are READ-ONLY. No GPU.
+@@ -10,7 +10,7 @@
+   (`export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1`).
+ - Writable: `workflow/18_figures/`, `figures/` (but NOT `figures/plan/` and NOT `figures/style/`: read-only inputs), `tables/`.
+   Everything else in the repository is read-only. If a module's data look wrong, report it; do not fix science here.
+-- Environment: `source /home/berg/anaconda3/etc/profile.d/conda.sh && conda activate adhesome`
++- Environment: `source "$(conda info --base)/etc/profile.d/conda.sh" && conda activate adhesome`
+   (matplotlib 3.11, pandas 3.1, numpy 2.4, Pillow, biopython; poppler tools `pdffonts`, `pdfimages`, `pdfinfo`; pandoc). Do not
+   install system packages or fonts. Trees: Bio.Phylo + matplotlib primitives.
+ - Do not start further agents. Do not write report `.md` files other than those named in your brief.
+--- a/workflow/18_figures/FIGURE_CODER_GUIDE.md
++++ b/workflow/18_figures/FIGURE_CODER_GUIDE.md
+@@ -1,6 +1,6 @@
+ # Guide for the coder of one figure (read after CONTRIBUTING.md)
+ 
+-REPO = /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2
++REPO = <REPO>
+ 
+ ## Read first (in this order)
+ 1. `workflow/18_figures/CONTRIBUTING.md` — hard constraints, layout, contract, the lead's rulings (binding).
+--- a/workflow/18_figures/build_all.sh
++++ b/workflow/18_figures/build_all.sh
+@@ -14,8 +14,9 @@
+ 
+ if [[ "${CONDA_DEFAULT_ENV:-}" != "adhesome" ]]; then
+     # shellcheck disable=SC1091
+-    if [[ -f /home/berg/anaconda3/etc/profile.d/conda.sh ]]; then
+-        source /home/berg/anaconda3/etc/profile.d/conda.sh && conda activate adhesome \
++    _cb="${ADHESOME_CONDA_BASE:-$(conda info --base 2>/dev/null || true)}"
++    if [[ -n "$_cb" && -f "$_cb/etc/profile.d/conda.sh" ]]; then
++        source "$_cb/etc/profile.d/conda.sh" && conda activate adhesome \
+             || { echo "build_all.sh: cannot activate conda env adhesome" >&2; exit 1; }
+     else
+         echo "build_all.sh: conda.sh not found; running with $(command -v python)" >&2
+--- a/workflow/18_figures/figstyle/API.md
++++ b/workflow/18_figures/figstyle/API.md
+@@ -16,7 +16,7 @@
+ #!/usr/bin/env python3
+ """Fig2: TSOL18 locus. Reads the depth windows and gene models; writes Fig2.* via figstyle."""
+ import sys
+-sys.path.insert(0, "/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures")
++sys.path.insert(0, "<REPO>/workflow/18_figures")
+ import pandas as pd
+ import figio
+ import figstyle as fs
+--- a/workflow/18_figures/inventory/check_inputs_tsv.py
++++ b/workflow/18_figures/inventory/check_inputs_tsv.py
+@@ -16,7 +16,7 @@
+ import datetime, glob, json, os, re, sys
+ import pandas as pd
+ 
+-REPO = os.environ.get("FIG_REPO", "/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2")
++REPO = os.environ.get("FIG_REPO", os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")))
+ REG = os.path.join(REPO, "workflow/18_figures/inputs.tsv")
+ COLS = ["name", "path", "kind", "required_columns", "depends_on_freeze", "not_before", "producer", "status", "used_by", "note"]
+ KINDS = {"tsv", "csv", "newick", "fasta", "json", "text", "glob"}
+--- a/workflow/18_figures/Makefile
++++ b/workflow/18_figures/Makefile
+@@ -5,7 +5,7 @@
+ .SHELLFLAGS := -o pipefail -c
+ HERE := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
+ REPO := $(abspath $(HERE)/../..)
+-CONDA := source /home/berg/anaconda3/etc/profile.d/conda.sh && { [[ "$${CONDA_DEFAULT_ENV:-}" == adhesome ]] || conda activate adhesome; }
++CONDA := source "$${ADHESOME_CONDA_BASE:-$$(conda info --base)}/etc/profile.d/conda.sh" && { [[ "$${CONDA_DEFAULT_ENV:-}" == adhesome ]] || conda activate adhesome; }
+ ENVV := OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg CUDA_VISIBLE_DEVICES= PYTHONPATH=$(HERE)
+ RUN := $(CONDA) && cd $(HERE) && $(ENVV) nice -n 10 python -B
+ PROFILE := $(shell awk -F'\t' '$$1=="profile"{print $$2}' $(HERE)/build_config.tsv 2>/dev/null)

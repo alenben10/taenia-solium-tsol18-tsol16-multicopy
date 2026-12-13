@@ -113,6 +113,17 @@ for d in ("permissive", "strict"):
                          count_mode="genes", n_genes=len(s), proteome_genes=NG[t],
                          per_10k_genes=round(1e4 * len(s) / NG[t], 3),
                          per_10k_complete_adj=(round(1e4 * len(s) / NG[t] / CF[t], 3) if CF.get(t) else "")))
+# oncA-like UNIT-BEARING genes per gene set (oncA_like_only + OAF_oncA_mixed of the frozen membership; S3-04): not an
+# adhesome family (no family label), a membership-table count; overlaps the OAF row by the mixed genes (never added).
+# Same row as workflow/11_integration/03_recompute_adhesome.py (family_counts_by_species_canonical.tsv).
+sys.path.insert(0, str(R / "workflow" / "lib"))
+import family_membership as fm  # noqa: E402
+for t in TAGS:
+    n = len(fm.gene_sets(t)["oncA_like"])
+    for d in ("permissive", "strict"):
+        rows.append(dict(family_id="oncA_like_FnIII_group", tier="derived", species_tag=t, group=GROUP[t], definition=d,
+                         count_mode="multilabel", n_genes=n, proteome_genes=NG[t], per_10k_genes=round(1e4 * n / NG[t], 3),
+                         per_10k_complete_adj=(round(1e4 * n / NG[t] / CF[t], 3) if CF.get(t) else "")))
 cnt = pd.DataFrame(rows)
 cnt.to_csv(O / "family_counts_by_species.tsv", sep="\t", index=False)
 
@@ -120,7 +131,7 @@ cnt.to_csv(O / "family_counts_by_species.tsv", sep="\t", index=False)
 st = []
 for d in ("permissive", "strict"):
     c = cnt[(cnt.definition == d) & (cnt.count_mode.isin(["multilabel", "genes"]))]
-    for f in FAMS + ["fn3_excl_onco_antigen", "ALL_ADHESOME"]:
+    for f in FAMS + ["fn3_excl_onco_antigen", "oncA_like_FnIII_group", "ALL_ADHESOME"]:
         x = c[c.family_id == f].set_index("species_tag")
         rate = x.per_10k_genes.astype(float).to_dict(); n = x.n_genes.to_dict()
         tv = [rate[t] for t in TAEN]; ov = [rate[t] for t in OTHERFLAT]
@@ -129,7 +140,7 @@ for d in ("permissive", "strict"):
         lr_nm = np.log2((np.mean(tv) + 0.5) / (np.mean(ov_nm) + 0.5))
         lr_host = np.log2((np.mean(tv) + 0.5) / (np.mean([rate[h] for h in HOSTS]) + 0.5))
         lr_free = np.log2((np.mean(tv) + 0.5) / (np.mean([rate[h] for h in ("smed", "mlig")]) + 0.5))
-        st.append(dict(definition=d, family_id=f, tier=TIER.get(f, "derived" if f.startswith("fn3_") else "all"),
+        st.append(dict(definition=d, family_id=f, tier=TIER.get(f, "all" if f == "ALL_ADHESOME" else "derived"),
                        n_tsol_wbps=n["tsol_wbps"], n_tsol_gb=n["tsol_gb"],
                        **{f"n_{t}": n[t] for t in TAGS if t not in ("tsol_wbps", "tsol_gb")},
                        rate_tsol=rate["tsol_wbps"], mean_rate_taeniidae=round(np.mean(tv), 3),

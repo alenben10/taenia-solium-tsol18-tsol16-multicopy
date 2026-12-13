@@ -1,0 +1,8 @@
+clone_lib	dev_stage	tissue_type	strain	bioproject	stage_group_est	stage_source	n_est	median_length	est_end_values	first_created	est_stage_caveat	est_stage_caveat_note
+SAMN00152688 Taenia solium UNAM-cd2_larva	Larva	Whole cysticercus	NA	NA	cysticercus	tissue_type	9157	362	NA	12-MAR-2007	NA	NA
+SAMN00152689 Taenia solium UNAM-cd1_adult	Adult	Whole tape-worm	NA	NA	adult	dev_stage	14113	483	NA	12-MAR-2007	NA	NA
+SAMN00153491 Cysti	Larval (Cysticercus)	NA	NA	NA	cysticercus	dev_stage	1180	364	NA	01-MAY-2008	NA	NA
+SAMN00153492 Cysti-host	Larval (Cysticercus)	NA	NA	NA	cysticercus	dev_stage	340	396	NA	01-SEP-2008	NA	NA
+SAMN00168303 Taenia solium adult full-length cDNA library	Adult	NA	NA	NA	adult	dev_stage	1070	401	NA	22-OCT-2009	NA	NA
+SAMN00168559 Taenia solium cysticerca cDNA library	Cysticerca	NA	NA	NA	cysticercus	dev_stage	4727	396	NA	01-FEB-2010	stage_label_conflicts_with_rnaseq	dbEST dev_stage Cysticerca, but the library contains TSOL18 and other oncosphere-antigen ESTs at a frequency not seen in the 31 cyst RNA-seq libraries; the label cannot be verified from dbEST; use these ESTs as evidence for splice structure only, not for stage of expression
+SAMN01125803 Taenia solium cysticerci full-length cDNA	cysticerci	NA	NA	PRJNA16816	cysticercus	dev_stage	44143	675	3',5'	22-AUG-2012	NA	NA

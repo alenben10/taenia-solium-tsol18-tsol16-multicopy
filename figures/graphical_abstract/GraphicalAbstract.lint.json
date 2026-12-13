@@ -1,0 +1,200 @@
+{
+ "figure_id": "GraphicalAbstract",
+ "script": "workflow/18_figures/graphical_abstract.py",
+ "script_sha256": "d87302b154f4d4c7e127fa7149deb2e996e80d7cf90caf0f695dd683a521f6d8",
+ "width_mm": 170.0,
+ "height_mm": 60.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "extra",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   69.0,
+   4.2
+  ],
+  "words": 50,
+  "max_annotation_words": 10,
+  "counted_texts": [
+   {
+    "text": "TSOL18, T. solium",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "4\u20135 complete units per haploid genome (joint estimate, five libraries: 4.3, 3.6\u2013",
+    "words": 9,
+    "kind": "text"
+   },
+   {
+    "text": "the three Illumina libraries alone give 5\u20137 (4\u20137 without GC-biased GA IIx)",
+    "words": 10,
+    "kind": "text"
+   },
+   {
+    "text": "Generic case",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "Genome",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "Assembly",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "Reads",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "n near-identical copies",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "n \u00d7",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "read joined head to tail",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "5.36-kb unit",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "flank: about two copies",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL18",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Y69 on about one read in four (22/78)",
+    "words": 7,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text '4\u20135 complete units per haploid genome (j'",
+   "message": "9 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text '4\u20135 complete units per haploid genome (j'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'the three Illumina libraries alone give '",
+   "message": "10 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'the three Illumina libraries alone give '",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "50 counted words (extra figures: at most 25); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {
+  "r2read_jl__TSOL18_unit_body__depth_allele_fraction_five_libraries__continuous_N": "4.3 [3.6-5.2]"
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
+ },
+ "declared_numbers": [
+  {
+   "value": 1.0,
+   "source": "single-copy level of the generic schematic ('1 x', beside 'n x')"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "figures/data/ga_concept_spec.tsv",
+   "sha256": "284f2be109aeaf7c79a1e2d5f29dc97929df51fa498029c19e63c0c0c5ba83cf",
+   "mtime": 1797176096.8763447
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_depth.tsv",
+   "sha256": "d56f7f03d2204725c3110f2f9688a1ebdba546ed41f04aaafb80543f3552822b",
+   "mtime": 1797176916.6071763
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
+   "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
+   "mtime": 1797176917.8902085
+  },
+  {
+   "path": "results/read_based/copy_number_cross_library.tsv",
+   "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
+   "mtime": 1797176728.4780655
+  },
+  {
+   "path": "results/read_based/r2_fig_variant_fractions.tsv",
+   "sha256": "a0c1d378edb05f6fc12d5d14a4c369064d89e69c3c525f31ff5eef8d469f48ac",
+   "mtime": 1797108497.315871
+  },
+  {
+   "path": "results/read_based/r2_copy_number_supported_sets.tsv",
+   "sha256": "edacc49bd3b949efed4171a301296fa0df6e5d115131e26f962445b5dcc05553",
+   "mtime": 1797177066.0734189
+  }
+ ],
+ "files": {
+  "data": "GraphicalAbstract_data.tsv",
+  "pdf": "GraphicalAbstract.pdf",
+  "svg": "GraphicalAbstract.svg",
+  "png": "GraphicalAbstract.png",
+  "tif": "GraphicalAbstract.tif"
+ },
+ "data_sha256": "e990cd1408066bd85dcd7e6fd324b9d34d40d82d9d7e5cdecccf15a8b4ec31c8",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/GraphicalAbstract.grey.png",
+  "protan": "previews/GraphicalAbstract.protan.png",
+  "deutan": "previews/GraphicalAbstract.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

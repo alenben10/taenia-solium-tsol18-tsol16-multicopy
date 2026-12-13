@@ -3,7 +3,7 @@
 scope/stats team's code (workflow/08_adhesome/51_comparative_effects.py; nothing is re-implemented here).
 
     python workflow/08_adhesome/51_comparative_effects.py --genes-table results/integrated/work/all_species_adhesome_canonical.tsv \
-        --oaf-members results/antigen_family/proteome_family_members.tsv --onca-like results/antigen_family/proteome_oncA_like.tsv \
+        --membership current \
         --main-prefix integrated_canonical.
 
 51 writes into results/adhesome/ (its output directory is fixed); the prefixed files are MOVED to
@@ -25,13 +25,23 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from intlib import ADH, AF, OUT, REPO, WORK, relpath, write_tsv  # noqa: E402
+from intlib import ADH, AF, OUT, REPO, WORK, relpath, shadow_root, write_tsv  # noqa: E402
+import outroot  # noqa: E402
 
 PREFIX = "integrated_canonical."
 NAMES = ["membership_changes.tsv", "family_counts_by_species_v2.tsv", "family_counts_v2_regression.tsv",
          "comparative_effects.tsv", "call_stability.tsv", "call_stability_conditions.tsv",
          "tree_count_reconstruction.tsv", "comparative_effects.run.json"]
 DEST = WORK / "m08_51_canonical"
+M08_51 = "workflow/08_adhesome/51_comparative_effects.py"
+CANON_REL = "results/integrated/work/all_species_adhesome_canonical.tsv"
+# Output-root override (S3-01): 51 derives its root from its own file and reads <root>/results/integrated/
+# family_counts_by_species_canonical.tsv (its regression table) besides the canonical table; in override mode it runs
+# from a byte copy of workflow/08_adhesome/*.py in a shadow root (intlib.shadow_root) whose results/integrated/ links
+# THIS run's two tables, with an ABSOLUTE --main-prefix inside DEST (pathlib then drops results/adhesome/), so nothing
+# is written into module 08's directory; inputs are passed as repository-relative paths, as in a normal run, so the run
+# json records the same paths.
+SHADOW_READS = (CANON_REL, "results/integrated/family_counts_by_species_canonical.tsv")
 
 
 def md5(p):
@@ -41,17 +51,24 @@ def md5(p):
 def main():
     DEST.mkdir(parents=True, exist_ok=True)
     canon = WORK / "all_species_adhesome_canonical.tsv"
-    cmd = ["nice", "-n", "10", sys.executable, "-B", str(REPO / "workflow/08_adhesome/51_comparative_effects.py"),
-           "--genes-table", relpath(canon), "--oaf-members", relpath(AF / "proteome_family_members.tsv"),
-           "--onca-like", relpath(AF / "proteome_oncA_like.tsv"), "--main-prefix", PREFIX]
+    override = outroot.active()
+    root = shadow_root("m08_51", ["workflow/08_adhesome"], SHADOW_READS) if override else REPO
+    prefix = str(DEST / PREFIX) if override else PREFIX
+    cmd = ["nice", "-n", "10", sys.executable, "-B", str(root / M08_51),
+           "--genes-table", CANON_REL if override else relpath(canon),
+           "--membership", "current", "--main-prefix", prefix]
+    if override:      # the default tree path would be recorded as an absolute shadow path
+        cmd += ["--tree", "results/orthology/species_tree_inferred.nwk"]
     env = dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1", PYTHONHASHSEED="0")
     print("+", " ".join(cmd), file=sys.stderr)
-    subprocess.run(cmd, check=True, cwd=REPO, env=env)
+    subprocess.run(cmd, check=True, cwd=root, env=env)
     for n in NAMES:
-        src = ADH / f"{PREFIX}{n}"
+        src = Path(f"{prefix}{n}") if override else ADH / f"{PREFIX}{n}"
         if not src.exists():
             raise SystemExit(f"51_comparative_effects.py did not write {src}")
         shutil.move(str(src), str(DEST / n))
+    if override:
+        shutil.rmtree(root)
     shutil.copyfile(DEST / "comparative_effects.tsv", OUT / "comparative_effects_canonical.tsv")
     chg = pd.read_csv(DEST / "membership_changes.tsv", sep="\t")
     real = chg[~chg.change.isin(["OAF_oncA_mixed (in both tables)", "oncA_like_member_missing_from_per_gene_table"])]

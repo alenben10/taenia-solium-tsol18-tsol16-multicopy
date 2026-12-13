@@ -1,0 +1,40 @@
+{
+ "script": "workflow/09_orthology/13_enrichment_prespecified.py",
+ "adhesome_table": "results/integrated/work/all_species_adhesome_canonical.tsv",
+ "adhesome_table_md5": "0513c950bb77dcd7399173705eed2a32",
+ "oaf_members": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_family_members.tsv",
+ "oaf_members_md5": "069a833e4a65fa58b8bb783ee5ed0916",
+ "onca_like": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_oncA_like.tsv",
+ "onca_like_md5": "a968cac64e602c9578e7b355af98be6e",
+ "n_oaf_tsol": 34,
+ "n_onca_tsol": 18,
+ "n_oaf_and_onca_overlap": 0,
+ "reviewer_variant_permissive_adhesome_restricted_to_pfam_ga_genes": {
+  "excl_OAF": {
+   "table": [
+    [
+     11,
+     261
+    ],
+    [
+     120,
+     7290
+    ]
+   ],
+   "odds_ratio_sample": 2.56
+  },
+  "excl_OAF_and_oncA_like": {
+   "table": [
+    [
+     4,
+     254
+    ],
+    [
+     120,
+     7290
+    ]
+   ],
+   "odds_ratio_sample": 0.957
+  }
+ }
+}

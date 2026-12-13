@@ -1,0 +1,81 @@
+{
+ "product_id": "FigS6",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "family_loci_depth_summary",
+   "path": "results/read_based/r2_family_loci_depth_summary.tsv",
+   "kind": "tsv",
+   "sha256": "f62857ace7e911c54c2798d0e5baecca56213b6fa747ec19318bbe34614e69a6",
+   "mtime": "2026-12-13T10:48:02-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/55_dosage_final_loci.py (WP2-B, B1; S1-18)"
+  },
+  {
+   "name": "kmer_copy_number_loci_tsol",
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "kind": "tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": "2026-12-13T10:48:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/57_tsol_kmer_loci.py (WP2-B, B1; S1-03 a)"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  }
+ ],
+ "notes": [
+  "FigS5: loci 88 OAF-only, 38 oncA-like; membership equal to workflow/lib/family_membership.py",
+  "304 per-library values equal to tables/TableS5.tsv",
+  "FigS6: row pitch 3.84 mm"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_copy_number_onca.py",
+ "time": "2026-12-13T11:19:16-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS6.lint.json",
+  "figures/final/FigS6.pdf",
+  "figures/final/FigS6.png",
+  "figures/final/FigS6.svg",
+  "figures/final/FigS6.tif",
+  "figures/final/FigS6_data.tsv"
+ ],
+ "superseded": []
+}

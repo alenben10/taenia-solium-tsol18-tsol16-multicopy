@@ -1,0 +1,23 @@
+file	line	column	old_value	new_value
+results/antigen_family/family_loci.tsv	96	model_basis	T. solium cDNA TSO45-4B(gene) (Q9BKD3)	T. solium cDNA TSO45-4(gene record AF267124) (Q9BKD3)
+results/antigen_family/family_loci.tsv	208	model_basis	T. solium cDNA TSO45-4B(gene) (Q9BKD3)	T. solium cDNA TSO45-4(gene record AF267124) (Q9BKD3)
+results/antigen_family/tsol_curated.gff3	316	attributes	basis=T. solium cDNA TSO45-4B(gene) (Q9BKD3)	basis=T. solium cDNA TSO45-4(gene record AF267124) (Q9BKD3)
+results/antigen_family/tsol_curated.gff3	657	attributes	basis=T. solium cDNA TSO45-4B(gene) (Q9BKD3)	basis=T. solium cDNA TSO45-4(gene record AF267124) (Q9BKD3)
+results/antigen_family/family_seed_set.tsv	149	protein_name	TSO45-4B	TSO45-4B [UniProt name of Q9BKD3 = TSO45-4 gene record AF267124, GenBank title 'TSO45-4B (TSO45-4) gene']
+results/antigen_family/family_seed_set.tsv	153	protein_name	Activated oncosphere TSO45-4B	Activated oncosphere TSO45-4B [UniProt name of Q9BKD7 = the 152-aa transcript AF267119]
+results/antigen_family/fn3_units.tsv	2708	ref_name	TSO45-4B	TSO45-4 gene record AF267124 (GenBank title 'TSO45-4B (TSO45-4) gene')
+results/antigen_family/fn3_units.tsv	2709	ref_name	TSO45-4B	TSO45-4 gene record AF267124 (GenBank title 'TSO45-4B (TSO45-4) gene')
+results/antigen_family/fn3_units.tsv	2971	ref_name	TSO45-4B	TSO45-4B [UniProt name of Q9BKD3 = TSO45-4 gene record AF267124, GenBank title 'TSO45-4B (TSO45-4) gene']
+results/antigen_family/fn3_units.tsv	2972	ref_name	TSO45-4B	TSO45-4B [UniProt name of Q9BKD3 = TSO45-4 gene record AF267124, GenBank title 'TSO45-4B (TSO45-4) gene']
+results/antigen_family/fn3_units.tsv	2975	ref_name	Activated oncosphere TSO45-4B	Activated oncosphere TSO45-4B [UniProt name of Q9BKD7 = the 152-aa transcript AF267119]
+results/antigen_family/isolate_variation.tsv	135	compared	AF267124.1 TSO45-4B	AF267124.1 TSO45-4 gene record AF267124 (GenBank title 'TSO45-4B (TSO45-4) gene')
+results/antigen_family/figB_tracks_data.tsv	14	label	TSO45-4B	TSO45-4-type
+results/antigen_family/figB_tracks_data.tsv	25	label	TSO45-4B	TSO45-4-type
+results/antigen_family/figB_tracks_data.tsv	2	label	TSO45-4B (edge)	TSO45-4-type (edge)
+results/antigen_family/figB_tracks_data.tsv	19	label	TSO45-4B (edge)	TSO45-4-type (edge)
+results/antigen_family/phylogeny_r1_tips.tsv	359	labels	TSO45-4B d1	TSO45-4 (AF267124 CDS) d1
+results/antigen_family/phylogeny_r1_tips.tsv	312	labels	TSO45-4B d2	TSO45-4 (AF267124 CDS) d2
+results/antigen_family/phylogeny_r1_tree_figure_data.tsv	305	label	TSO45-4B d1 x5	TSO45-4 (AF267124 CDS) d1 x5
+results/antigen_family/phylogeny_r1_tree_figure_data.tsv	350	label	TSO45-4B d2 x4	TSO45-4 (AF267124 CDS) d2 x4
+results/antigen_family/r2_key_numbers.tsv	347	definition	S001, 45W second units (To45W, TSA-9, TSO45-1A, TSO45-4B + Taenia units): tips (min SH-aLRT 98.0 / UFBoot 99)	S001, 45W second units (To45W, TSA-9, TSO45-1A, TSO45-4 gene AF267124 + Taenia units): tips (min SH-aLRT 98.0 / UFBoot 99)
+results/antigen_family/SUMMARY.md	739	line	  TSA-9, TSO45-1A and TSO45-4B; min 98.0 / 99)	  TSA-9, TSO45-1A and the TSO45-4 gene AF267124; min 98.0 / 99)

@@ -180,3 +180,13 @@ reviews/**/scratch/
 # === config/ (repository-level path convention, config/paths.README.md; added by WP-I part B) ==========
 # machine-specific values; the tracked template is config/paths.local.yml.example
 config/paths.local.yml
+
+# === round 2 (WP2-D, S3-06; docs/COMMIT_PLAN.md) ==========================================================
+# gene-model tool caches and logs (DeepSig / PredGPI / TMbed / hmmer work files, logs with machine paths; 64 files,
+# 34 MB; regenerable by workflow/11_integration/gene_models, kept in place for its cache; deposit block B12)
+results/integrated/gene_models/work/
+# transient lock files of concurrent writers (e.g. results/loci_next/*.tsv.lock); no lock file is tracked
+*.lock
+# > 10 MB table (policy at the top of this file): data deposit, read in place
+results/expression/splice_evidence/junctions_genomewide.tsv.gz
+# the module-11 smoke-test bundle data/smoke/*.tar.xz is a deposit item (ignored by data/** above; tests/smoke/ tracked)

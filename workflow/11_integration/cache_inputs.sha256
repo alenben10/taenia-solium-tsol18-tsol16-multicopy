@@ -1,0 +1,11 @@
+# sha256 of the tool caches a clean (override-mode) run may seed instead of recomputing them
+# (00_static_inputs.py --seed-cache diamond|mapping); re-declare with --write-cache-sums
+4f7640289682db39920fddf4ded875c67c2b8b4d2698004194a4fc9700107c9f  results/integrated/work/crosswalk/gb2wb.tsv
+4aff5139a06398bb2240bea0c75fc99b8c307bac97246cbaf14634a53b11539f  results/integrated/work/crosswalk/wb2gb.tsv
+8bc7e9b0bf5edd89af2d04ca050be7eb4a79288008ab168d87bca030b4880345  results/integrated/work/crosswalk/gb_cds_vs_wbps.sam
+89aaa6539f58d65babbad8782684e0f344d09260e3106c56408be2ce860e8f8d  results/integrated/work/assembly_map/tsol_hua.sam
+a52eade8f2cb977fc3d68a5aacc855dda6d2726a893ae028307b77eb295f07ac  results/integrated/work/assembly_map/tsol_hua.sam.query_sha256
+ad048243d7805cc33b2de642557afb48966fcb4c9210779d209a836cd0921b6b  results/integrated/work/assembly_map/tsol_mex.sam
+a52eade8f2cb977fc3d68a5aacc855dda6d2726a893ae028307b77eb295f07ac  results/integrated/work/assembly_map/tsol_mex.sam.query_sha256
+f71d21ed136fdd6b6e521e932cdbf83b8bd1fbe717f6ce0782b915fc7e3ad892  results/integrated/work/assembly_map/tsol_pun.sam
+a52eade8f2cb977fc3d68a5aacc855dda6d2726a893ae028307b77eb295f07ac  results/integrated/work/assembly_map/tsol_pun.sam.query_sha256

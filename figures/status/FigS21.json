@@ -1,0 +1,80 @@
+{
+ "product_id": "FigS21",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "egg_scatter",
+   "path": "results/expression/fig_egg_evidence_scatter_data.tsv",
+   "kind": "tsv",
+   "sha256": "758f6892307db0051fe52ee0d1ef862a37fa79924bfad2cd7f758d7d91d19476",
+   "mtime": "2026-12-13T10:30:57-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/fig_egg_evidence.py"
+  },
+  {
+   "name": "egg_evidence_genes",
+   "path": "results/expression/egg_evidence_genes.tsv",
+   "kind": "tsv",
+   "sha256": "80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583",
+   "mtime": "2026-12-13T10:29:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/17_egg_evidence_classes.py"
+  },
+  {
+   "name": "egg_null_thresholds",
+   "path": "results/expression/egg_null_thresholds.tsv",
+   "kind": "tsv",
+   "sha256": "ba6d91e13885fbcb7dc1f4f263081dac54082bacbbd4a061f298b9d2a1b3d87b",
+   "mtime": "2026-12-12T00:28:50-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/13_egg_background_null.py"
+  },
+  {
+   "name": "egg_detection_power",
+   "path": "results/expression/egg_detection_power.tsv",
+   "kind": "tsv",
+   "sha256": "7e81d1acbf4527ae658a803639f81a71de63df695168bff161bac489db17c1dd",
+   "mtime": "2026-12-12T06:27:30-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/18_egg_detection_power.py"
+  },
+  {
+   "name": "egg_spliced_ladder",
+   "path": "results/expression/egg_spliced_support_ladder.tsv",
+   "kind": "tsv",
+   "sha256": "541d61fc7e6c367a342942b350da07151d56dbf9fe7b326e9e887e1d0510f52c",
+   "mtime": "2026-12-13T10:29:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/17_egg_evidence_classes.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_egg_calibration.py",
+ "time": "2026-12-13T11:19:44-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS21.lint.json",
+  "figures/final/FigS21.pdf",
+  "figures/final/FigS21.png",
+  "figures/final/FigS21.svg",
+  "figures/final/FigS21.tif",
+  "figures/final/FigS21_data.tsv"
+ ],
+ "superseded": []
+}

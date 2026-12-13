@@ -1,0 +1,488 @@
+panel	genome	element	contig	start	end	contig_length	segment	strand	read_support	identity	unit_positions	source	locus	row	x_offset_kb	padding_bp	value	species	unit_hits_minimap2	unit_hits_blastn_dcmegablast	dcmegablast_identity_range	dcmegablast_columns_range	track	read	read_rank	read_len	turned	seg_type	group	detail	units	measure	reads	reads_total	item	label	molecules	reads_spanning_left_edge	reads_spanning_right_edge	reads_ending_near_edges	section	quantity	technology	method	estimate	null_or_interval	definition	enzyme	cuts	fragment_bp	cds_bp_on_fragment	unit_length	cds_span_bp	site	array_end_fragment_bp
+A	tsol_wbps	contig end	pathogen_TSM_contig_01408	1.0	1.0	18098.0																																																	
+A	tsol_wbps	contig end	pathogen_TSM_contig_01408	18098.0	18098.0	18098.0																																																	
+A	tsol_wbps	unit	pathogen_TSM_contig_01408	1.0	5363.0		tsol_unit hit (unit-length (>= 90 % of probe))	+	assembly only	1.0	1-5363	unit-probe hits																																											
+A	tsol_wbps	flank	pathogen_TSM_contig_01408	5365.0	18098.0		tsol_flank hit (flank segment)	+	assembly only	1.0	2-12735	unit-probe hits																																											
+A	tsol_wbps	18K-type gene model	pathogen_TSM_contig_01408	1843.0	2986.0			+					tsol_wbps:L050																																										
+A	tsol_wbps	window	pathogen_TSM_contig_01408	1.0	18098.0	18098.0								0.0	0.0	1000.0																																							
+A	tsol_mex	contig end	MIEF01007865.1	1.0	1.0	26440.0																																																	
+A	tsol_mex	partial	MIEF01007865.1	38.0	338.0		partial unit	-	assembly only	1.0	T. solium 5063-5363; T. multiceps frame 5070-5366 (id 0.943 to the T. multiceps unit)	architecture table																																											
+A	tsol_mex	other	MIEF01007865.1	339.0	586.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tsol_mex	unit	MIEF01007865.1	587.0	5947.0		unit	+	assembly only	1.0	T. solium 1-5363; T. multiceps frame 37-5366 (id 0.881 to the T. multiceps unit)	architecture table																																											
+A	tsol_mex	flank	MIEF01007865.1	5948.0	18538.0		flank homolog	+	assembly only	1.0		architecture table																																											
+A	tsol_mex	18K-type gene model	MIEF01007865.1	2429.0	3572.0			+					tsol_mex:L115																																										
+A	tsol_mex	window	MIEF01007865.1	1.0	19538.0	26440.0								1.0	0.0	1000.0																																							
+A	tsol_hua	contig end	AOMU01001494.1	1.0	1.0	4721.0																																																	
+A	tsol_hua	contig end	AOMU01001494.1	4721.0	4721.0	4721.0																																																	
+A	tsol_hua	partial	AOMU01001494.1	57.0	4721.0		tsol_unit hit (partial)	+	assembly only	1.0	1-4666	unit-probe hits																																											
+A	tsol_hua	18K-type gene model	AOMU01001494.1	1899.0	3042.0			+					tsol_hua:L021																																										
+A	tsol_hua	window	AOMU01001494.1	1.0	4721.0	4721.0								2.0	0.0	1000.0																																							
+A	tsol_hua	contig end	AOMU01015853.1	1.0	1.0	507.0																																																	
+A	tsol_hua	contig end	AOMU01015853.1	507.0	507.0	507.0																																																	
+A	tsol_hua	partial	AOMU01015853.1	1.0	507.0		tsol_unit hit (partial)	-	assembly only	1.0	4611-5118	unit-probe hits																																											
+A	tsol_hua	window	AOMU01015853.1	1.0	507.0	507.0								2.0	8.719999999999999	1000.0																																							
+A	tsol_pun	contig end	JSUL01003484.1	1.0	1.0	4721.0																																																	
+A	tsol_pun	contig end	JSUL01003484.1	4721.0	4721.0	4721.0																																																	
+A	tsol_pun	partial	JSUL01003484.1	1.0	4665.0		tsol_unit hit (partial)	-	assembly only	1.0	1-4666	unit-probe hits																																											
+A	tsol_pun	18K-type gene model	JSUL01003484.1	1680.0	2823.0			-					tsol_pun:L059																																										
+A	tsol_pun	window	JSUL01003484.1	1.0	4721.0	4721.0								3.0	0.0	1000.0																																							
+A	tsol_pun	contig end	JSUL01014035.1	1.0	1.0	507.0																																																	
+A	tsol_pun	contig end	JSUL01014035.1	507.0	507.0	507.0																																																	
+A	tsol_pun	partial	JSUL01014035.1	1.0	507.0		tsol_unit hit (partial)	-	assembly only	1.0	4611-5118	unit-probe hits																																											
+A	tsol_pun	window	JSUL01014035.1	1.0	507.0	507.0								3.0	8.719999999999999	1000.0																																							
+A	tsag	contig end	Scaffold00136	189305.0	189305.0	189305.0																																																	
+A	tsag	partial	Scaffold00136	188097.0	189113.0		partial unit	-	assembly only	0.8989	T. solium 4336-5354; T. multiceps frame 4323-5357 (id 0.968 to the T. multiceps unit)	architecture table																																											
+A	tsag	other	Scaffold00136	188055.0	188096.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tsag	unit	Scaffold00136	182593.0	188054.0		unit	-	assembly only	0.8668	T. solium 2-5360; T. multiceps frame 1-5363 (id 0.946 to the T. multiceps unit)	architecture table																																											
+A	tsag	other	Scaffold00136	177824.0	182592.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tsag	flank	Scaffold00136	164690.0	177823.0		flank homolog	-	assembly only	0.7727		architecture table																																											
+A	tsag	other	Scaffold00136	159714.0	164689.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tsag	flank	Scaffold00136	158937.0	159713.0		flank homolog	-	assembly only	0.8483		architecture table																																											
+A	tsag	18K-type gene model	Scaffold00136	184845.0	186252.0			-					tsag:L115																																										
+A	tsag	window	Scaffold00136	157937.0	189305.0	189305.0								4.0	0.0	1000.0																																							
+A	tsag	scaffolds in the row															1.0																																						
+A	tasi	contig end	Scaffold01640	1.0	1.0	10330.0																																																	
+A	tasi	partial	Scaffold01640	1.0	910.0		partial unit	-	assembly only	0.8925	T. solium 3815-4725; T. multiceps frame 3756-4728 (id 0.962 to the T. multiceps unit)	architecture table																																											
+A	tasi	other	Scaffold01640	911.0	1062.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tasi	unit	Scaffold01640	1063.0	6274.0		unit	+	assembly only	0.8779	T. solium 174-5360; T. multiceps frame 169-5363 (id 0.961 to the T. multiceps unit)	architecture table																																											
+A	tasi	18K-type gene model	Scaffold01640	2661.0	4068.0			+					tasi:L294																																										
+A	tasi	window	Scaffold01640	1.0	7274.0	10330.0								5.0	0.0	1000.0																																							
+A	tasi	contig end	Scaffold00375	68369.0	68369.0	68369.0																																																	
+A	tasi	partial	Scaffold00375	67890.0	68369.0		partial unit	-	assembly only	0.9208	T. solium 4883-5363; T. multiceps frame 4887-5366 (id 0.977 to the T. multiceps unit)	architecture table																																											
+A	tasi	other	Scaffold00375	67889.0	67889.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tasi	partial	Scaffold00375	62899.0	67888.0		partial unit	-	assembly only	0.8344	T. solium 2-4725; T. multiceps frame 1-4728 (id 0.913 to the T. multiceps unit)	architecture table																																											
+A	tasi	other	Scaffold00375	62892.0	62898.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tasi	partial	Scaffold00375	61523.0	62891.0		partial unit	-	assembly only	0.8899	T. solium 3815-5184	architecture table																																											
+A	tasi	other	Scaffold00375	56706.0	61522.0		other (no T. solium unit/flank homology)		assembly only			architecture table																																											
+A	tasi	flank	Scaffold00375	43965.0	56705.0		flank homolog	-	assembly only	0.787		architecture table																																											
+A	tasi	18K-type gene model	Scaffold00375	64491.0	65898.0			-					tasi:L195																																										
+A	tasi	window	Scaffold00375	42965.0	68369.0	68369.0								5.0	11.273	1000.0																																							
+A	tasi	contig end	Scaffold03730	1.0	1.0	2040.0																																																	
+A	tasi	contig end	Scaffold03730	2040.0	2040.0	2040.0																																																	
+A	tasi	partial	Scaffold03730	68.0	2035.0		tsol_unit hit (partial)	-	assembly only	0.88333	174-2146	unit-probe hits																																											
+A	tasi	window	Scaffold03730	1.0	2040.0	2040.0								5.0	40.677	1000.0																																							
+A	tasi	contig end	Scaffold05081	1.0	1.0	1087.0																																																	
+A	tasi	contig end	Scaffold05081	1087.0	1087.0	1087.0																																																	
+A	tasi	partial	Scaffold05081	49.0	1087.0		tsol_unit hit (partial)	+	assembly only	0.8875	3687-4725	unit-probe hits																																											
+A	tasi	window	Scaffold05081	1.0	1087.0	1087.0								5.0	46.716	1000.0																																							
+A	tasi	scaffolds in the row															4.0																																						
+A	tmul	other	LG5	18152076.0	18159674.0		other (no T. solium homology; outer-copy homolog of the spacer end next to gap 1, >= 0.99)	-	long reads			architecture table																																											
+A	tmul	flank	LG5	18159675.0	18172344.0		flank homolog R (outer copy)	-	long reads	0.7801		architecture table																																											
+A	tmul	J	LG5	18172345.0	18177140.0		J (J_left)	-	long reads			architecture table																																											
+A	tmul	partial	LG5	18177141.0	18178752.0		partial unit X4	-	long reads	0.8949	T. multiceps frame 3755-5366; T. solium frame 3751-5363	architecture table																																											
+A	tmul	other	LG5	18178753.0	18178838.0		linker		long reads			architecture table																																											
+A	tmul	partial	LG5	18178839.0	18184032.0		partial unit A1-1 (first array unit)	+	long reads	0.88	T. multiceps frame 173-5366; T. solium frame 173-5363	architecture table																																											
+A	tmul	unit	LG5	18184033.0	18189398.0		unit A1-2	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	unit	LG5	18189399.0	18194764.0		unit A1-3	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	unit	LG5	18194765.0	18200130.0		unit A1-4	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	unit	LG5	18200131.0	18205496.0		unit A1-5	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	J	LG5	18205497.0	18210258.0		J (inner; reads carry the J_arm2 allele here)	+	long reads			architecture table																																											
+A	tmul	flank	LG5	18210259.0	18221957.0		flank homolog R (inner copy = spacer)	+	long reads	0.8564		architecture table																																											
+A	tmul	other	LG5	18221958.0	18229559.0		spacer: other (no T. solium homology; >= 0.99 to the outer R / tig00000413_pilon)	+	long reads			architecture table																																											
+A	tmul	gap	LG5	18229560.0	18229659.0		gap		gap			architecture table																																											
+A	tmul	J	LG5	18229660.0	18234753.0		J (J_arm2, assembled)	-	not supported			architecture table																																											
+A	tmul	unit	LG5	18234754.0	18240119.0		unit A2-5 (assembled)	-	not supported	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	unit	LG5	18240120.0	18245485.0		unit A2-4 (assembled)	-	not supported	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	unit	LG5	18245486.0	18250850.0		unit A2-3 (assembled)	-	not supported	0.8802	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	unit	LG5	18250851.0	18256213.0		unit A2-2 (assembled)	-	not supported	0.8801	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363	architecture table																																											
+A	tmul	unit	LG5	18256214.0	18260103.0		unit A2-1 (assembled)	-	not supported	0.8801	T. multiceps frame 1476-5366; T. solium frame 1487-5363	architecture table																																											
+A	tmul	gap	LG5	18260104.0	18260203.0		gap		gap			architecture table																																											
+A	tmul	18K-type gene model	LG5	18180498.0	18181642.0			+					tmul:L363																																										
+A	tmul	18K-type gene model	LG5	18185864.0	18187008.0			+					tmul:L364																																										
+A	tmul	18K-type gene model	LG5	18191230.0	18192374.0			+					tmul:L365																																										
+A	tmul	18K-type gene model	LG5	18196596.0	18197740.0			+					tmul:L366																																										
+A	tmul	18K-type gene model	LG5	18201962.0	18203106.0			+					tmul:L367																																										
+A	tmul	18K-type gene model	LG5	18237144.0	18238288.0			-	not supported				tmul:L369																																										
+A	tmul	18K-type gene model	LG5	18242510.0	18243654.0			-	not supported				tmul:L370																																										
+A	tmul	18K-type gene model	LG5	18247876.0	18249020.0			-	not supported				tmul:L371																																										
+A	tmul	18K-type gene model	LG5	18253239.0	18254383.0			-	not supported				tmul:L372																																										
+A	tmul	18K-type gene model	LG5	18258603.0	18259747.0			-	not supported				tmul:L373																																										
+A	tmul	window	LG5	18151076.0	18261203.0	21577917.0								6.0	0.0	1000.0																																							
+A	tmul	partial	LG5	15442303.0	15446415.0		tsol_unit hit (partial)	+	assembly only	0.87966	1265-5363	unit-probe hits																																											
+A	tmul	flank	LG5	15451212.0	15458954.0		tsol_flank hit (flank segment)	+	assembly only	0.85262	954-8846	unit-probe hits																																											
+A	tmul	flank	LG5	15459524.0	15463829.0		tsol_flank hit (flank segment)	+	assembly only	0.83156	8359-12726	unit-probe hits																																											
+A	tmul	18K-type gene model	LG5	15442881.0	15444025.0			+					tmul:L357																																										
+A	tmul	window	LG5	15441303.0	15464829.0	21577917.0								7.0	0.0	1000.0																																							
+A	tmul	unit	LG5	18103005.0	18108202.0		tsol_unit hit (unit-length (>= 90 % of probe))	+	assembly only	0.85777	174-5363	unit-probe hits																																											
+A	tmul	partial	LG5	18101300.0	18102931.0		tsol_unit hit (partial)	-	assembly only	0.88685	3736-5363	unit-probe hits																																											
+A	tmul	flank	LG5	18097651.0	18099499.0		tsol_flank hit (flank segment)	-	assembly only	0.84097	7848-9668	unit-probe hits																																											
+A	tmul	flank	LG5	18110003.0	18111851.0		tsol_flank hit (flank segment)	+	assembly only	0.84097	7848-9668	unit-probe hits																																											
+A	tmul	flank	LG5	18099555.0	18101075.0		tsol_flank hit (flank segment)	-	assembly only	0.7865	185-1774	unit-probe hits																																											
+A	tmul	flank	LG5	18108427.0	18109947.0		tsol_flank hit (flank segment)	+	assembly only	0.7865	185-1774	unit-probe hits																																											
+A	tmul	window	LG5	18096651.0	18112851.0	21577917.0								7.0	27.526	1000.0																																							
+A	tmul	partial	tig00000413_pilon	61602.0	65668.0		tsol_unit hit (partial)	+	assembly only	0.8783	1308-5363	unit-probe hits																																											
+A	tmul	18K-type gene model	tig00000413_pilon	62136.0	63278.0			+					tmul:L423																																										
+A	tmul	window	tig00000413_pilon	60602.0	66668.0	67323.0								7.0	47.726	1000.0																																							
+A	tcra	genome without a unit-length hit (not drawn)																Taenia crassiceps	0.0	3.0	0.6811-0.6868	831-862																																	
+A	tpis	genome without a unit-length hit (not drawn)																Taenia pisiformis	0.0	14.0	0.6550-0.7421	252-1019																																	
+A	thyd	genome without a unit-length hit (not drawn)																Taenia hydatigena	0.0	16.0	0.6597-0.7585	222-3803																																	
+A	htae	genome without a unit-length hit (not drawn)																Hydatigera taeniaeformis	0.0	0.0																																			
+A	egra	genome without a unit-length hit (not drawn)																Echinococcus granulosus	0.0	0.0																																			
+A	emul	genome without a unit-length hit (not drawn)																Echinococcus multilocularis	0.0	0.0																																			
+B				26356.0	27653.0																		selected reads	SRR6902696.583354	1.0	27656.0	True	unit+	30 most informative molecules	probe 1-1282 id 0.846																									
+B				20743.0	26356.0																		selected reads	SRR6902696.583354	1.0	27656.0	True	unit+	30 most informative molecules	probe 4-5366 id 0.839																									
+B				15189.0	20724.0																		selected reads	SRR6902696.583354	1.0	27656.0	True	unit+	30 most informative molecules	probe 1-5353 id 0.849																									
+B				9647.0	15186.0																		selected reads	SRR6902696.583354	1.0	27656.0	True	unit+	30 most informative molecules	probe 39-5366 id 0.841																									
+B				4046.0	9583.0																		selected reads	SRR6902696.583354	1.0	27656.0	True	unit+	30 most informative molecules	probe 1-5360 id 0.841																									
+B				0.0	4046.0																		selected reads	SRR6902696.583354	1.0	27656.0	True	unit+	30 most informative molecules	probe 1402-5366 id 0.865																									
+B				24380.0	26899.0																		selected reads	SRR6902696.104158	2.0	26899.0	True	unit+	30 most informative molecules	probe 2-2509 id 0.887																									
+B				18985.0	24366.0																		selected reads	SRR6902696.104158	2.0	26899.0	True	unit+	30 most informative molecules	probe 8-5357 id 0.891																									
+B				13571.0	18975.0																		selected reads	SRR6902696.104158	2.0	26899.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.900																									
+B				8157.0	13570.0																		selected reads	SRR6902696.104158	2.0	26899.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.893																									
+B				1915.0	8157.0																		selected reads	SRR6902696.104158	2.0	26899.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.776																									
+B				0.0	1914.0																		selected reads	SRR6902696.104158	2.0	26899.0	True	unit+	30 most informative molecules	probe 3484-5366 id 0.873																									
+B				12386.0	14017.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	unit-	30 most informative molecules	probe 3755-5366 id 0.878																									
+B				14108.0	19324.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	unit+	30 most informative molecules	probe 176-5366 id 0.881																									
+B				19327.0	24690.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	unit+	30 most informative molecules	probe 3-5366 id 0.884																									
+B				24695.0	30126.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	unit+	30 most informative molecules	probe 4-5366 id 0.875																									
+B				30126.0	35522.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.885																									
+B				35526.0	38070.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	unit+	30 most informative molecules	probe 5-2514 id 0.861																									
+B				7384.0	12386.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	J_left	30 most informative molecules	strand + margin 292																									
+B				0.0	12386.0																		selected reads	SRR6902696.180632	3.0	38071.0	False	non-unit	30 most informative molecules	inverted flank copy left of arm 1 LG5:18171013(+,mq60)																									
+B				388.0	2130.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	unit-	30 most informative molecules	probe 3755-5366 id 0.835																									
+B				2436.0	7598.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	unit+	30 most informative molecules	probe 299-5364 id 0.897																									
+B				7605.0	13127.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	unit+	30 most informative molecules	probe 3-5364 id 0.892																									
+B				13128.0	18539.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.897																									
+B				18539.0	24020.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.900																									
+B				24021.0	24734.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	unit+	30 most informative molecules	probe 1-639 id 0.827																									
+B				45.0	388.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	J_ambiguous	30 most informative molecules	strand + margin 0																									
+B				0.0	388.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	non-unit	30 most informative molecules	J_left LG5:18177012(+,mq60)																									
+B				2130.0	2436.0																		selected reads	SRR6902697.36229	4.0	24735.0	False	non-unit	30 most informative molecules	arm 1 units LG5:18179015(+,mq60)																									
+B				2.0	4405.0																		selected reads	SRR6902696.363269	5.0	31374.0	False	unit+	30 most informative molecules	probe 985-5353 id 0.881																									
+B				4415.0	9844.0																		selected reads	SRR6902696.363269	5.0	31374.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.886																									
+B				9848.0	15272.0																		selected reads	SRR6902696.363269	5.0	31374.0	False	unit+	30 most informative molecules	probe 4-5366 id 0.888																									
+B				15274.0	20785.0																		selected reads	SRR6902696.363269	5.0	31374.0	False	unit+	30 most informative molecules	probe 2-5366 id 0.877																									
+B				20791.0	24489.0																		selected reads	SRR6902696.363269	5.0	31374.0	False	unit+	30 most informative molecules	probe 5-3659 id 0.870																									
+B				26589.0	31374.0																		selected reads	SRR6902696.363269	5.0	31374.0	False	J_arm2	30 most informative molecules	strand - margin 464																									
+B				24489.0	31374.0																		selected reads	SRR6902696.363269	5.0	31374.0	False	non-unit	30 most informative molecules	J_arm2 LG5:18233327(-,mq28)																									
+B				17948.0	23407.0																		selected reads	SRR6902696.315185	6.0	28607.0	True	unit+	30 most informative molecules	probe 2-5353 id 0.880																									
+B				12524.0	17945.0																		selected reads	SRR6902696.315185	6.0	28607.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.890																									
+B				7110.0	12524.0																		selected reads	SRR6902696.315185	6.0	28607.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.891																									
+B				1739.0	7110.0																		selected reads	SRR6902696.315185	6.0	28607.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.893																									
+B				16.0	1739.0																		selected reads	SRR6902696.315185	6.0	28607.0	True	unit+	30 most informative molecules	probe 3642-5366 id 0.886																									
+B				23419.0	28562.0																		selected reads	SRR6902696.315185	6.0	28607.0	True	J_arm2	30 most informative molecules	strand + margin 528																									
+B				23407.0	28607.0																		selected reads	SRR6902696.315185	6.0	28607.0	True	non-unit	30 most informative molecules	J_arm2 LG5:18232212(+,mq50)																									
+B				26325.0	30795.0																		selected reads	SRR6902697.205700	7.0	30796.0	True	unit+	30 most informative molecules	probe 1-4282 id 0.857																									
+B				20695.0	26325.0																		selected reads	SRR6902697.205700	7.0	30796.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.864																									
+B				15109.0	20694.0																		selected reads	SRR6902697.205700	7.0	30796.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.871																									
+B				9756.0	15109.0																		selected reads	SRR6902697.205700	7.0	30796.0	True	unit+	30 most informative molecules	probe 173-5366 id 0.882																									
+B				8058.0	9659.0																		selected reads	SRR6902697.205700	7.0	30796.0	True	unit-	30 most informative molecules	probe 3760-5366 id 0.890																									
+B				2874.0	8058.0																		selected reads	SRR6902697.205700	7.0	30796.0	True	J_left	30 most informative molecules	strand - margin 312																									
+B				0.0	8058.0																		selected reads	SRR6902697.205700	7.0	30796.0	True	non-unit	30 most informative molecules	J_left LG5:18173258(-,mq60)																									
+B				4727.0	6360.0																		selected reads	SRR6902696.132942	8.0	26022.0	False	unit-	30 most informative molecules	probe 3755-5366 id 0.890																									
+B				6449.0	11711.0																		selected reads	SRR6902696.132942	8.0	26022.0	False	unit+	30 most informative molecules	probe 173-5366 id 0.887																									
+B				11711.0	17137.0																		selected reads	SRR6902696.132942	8.0	26022.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.884																									
+B				17160.0	22679.0																		selected reads	SRR6902696.132942	8.0	26022.0	False	unit+	30 most informative molecules	probe 18-5363 id 0.868																									
+B				22681.0	26022.0																		selected reads	SRR6902696.132942	8.0	26022.0	False	unit+	30 most informative molecules	probe 1-3253 id 0.876																									
+B				0.0	4727.0																		selected reads	SRR6902696.132942	8.0	26022.0	False	J_left	30 most informative molecules	strand + margin 214																									
+B				0.0	4727.0																		selected reads	SRR6902696.132942	8.0	26022.0	False	non-unit	30 most informative molecules	J_left LG5:18174758(+,mq60)																									
+B				21373.0	25045.0																		selected reads	SRR6902695.548512	9.0	25118.0	True	unit+	30 most informative molecules	probe 1-3681 id 0.875																									
+B				15982.0	21372.0																		selected reads	SRR6902695.548512	9.0	25118.0	True	unit+	30 most informative molecules	probe 8-5366 id 0.873																									
+B				10601.0	15975.0																		selected reads	SRR6902695.548512	9.0	25118.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.877																									
+B				5419.0	10591.0																		selected reads	SRR6902695.548512	9.0	25118.0	True	unit+	30 most informative molecules	probe 183-5361 id 0.869																									
+B				3742.0	5326.0																		selected reads	SRR6902695.548512	9.0	25118.0	True	unit-	30 most informative molecules	probe 3755-5366 id 0.877																									
+B				0.0	3742.0																		selected reads	SRR6902695.548512	9.0	25118.0	True	J_left	30 most informative molecules	strand - margin 140																									
+B				0.0	3742.0																		selected reads	SRR6902695.548512	9.0	25118.0	True	non-unit	30 most informative molecules	J_left LG5:18175250(-,mq60)																									
+B				880.0	2435.0																		selected reads	SRR6902695.102221	10.0	20428.0	False	unit-	30 most informative molecules	probe 3756-5366 id 0.856																									
+B				2507.0	7686.0																		selected reads	SRR6902695.102221	10.0	20428.0	False	unit+	30 most informative molecules	probe 156-5366 id 0.887																									
+B				7686.0	13089.0																		selected reads	SRR6902695.102221	10.0	20428.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.885																									
+B				13090.0	18456.0																		selected reads	SRR6902695.102221	10.0	20428.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.883																									
+B				18456.0	20428.0																		selected reads	SRR6902695.102221	10.0	20428.0	False	unit+	30 most informative molecules	probe 1-1969 id 0.877																									
+B				0.0	880.0																		selected reads	SRR6902695.102221	10.0	20428.0	False	J_ambiguous	30 most informative molecules	strand - margin 0																									
+B				0.0	880.0																		selected reads	SRR6902695.102221	10.0	20428.0	False	non-unit	30 most informative molecules	J_left LG5:18176667(+,mq60)																									
+B				18881.0	19358.0																		selected reads	SRR6902696.645484	11.0	19360.0	True	unit+	30 most informative molecules	probe 3-481 id 0.876																									
+B				13507.0	18877.0																		selected reads	SRR6902696.645484	11.0	19360.0	True	unit+	30 most informative molecules	probe 1-5364 id 0.893																									
+B				8125.0	13507.0																		selected reads	SRR6902696.645484	11.0	19360.0	True	unit+	30 most informative molecules	probe 4-5366 id 0.887																									
+B				2928.0	8123.0																		selected reads	SRR6902696.645484	11.0	19360.0	True	unit+	30 most informative molecules	probe 173-5366 id 0.881																									
+B				1255.0	2841.0																		selected reads	SRR6902696.645484	11.0	19360.0	True	unit-	30 most informative molecules	probe 3760-5365 id 0.880																									
+B				1.0	1248.0																		selected reads	SRR6902696.645484	11.0	19360.0	True	J_ambiguous	30 most informative molecules	strand - margin 4																									
+B				0.0	1255.0																		selected reads	SRR6902696.645484	11.0	19360.0	True	non-unit	30 most informative molecules	J_left LG5:18176528(-,mq60)																									
+B				2.0	2651.0																		selected reads	SRR6902695.48523	12.0	26503.0	False	unit+	30 most informative molecules	probe 2830-5364 id 0.863																									
+B				2658.0	8020.0																		selected reads	SRR6902695.48523	12.0	26503.0	False	unit+	30 most informative molecules	probe 9-5366 id 0.874																									
+B				8022.0	13993.0																		selected reads	SRR6902695.48523	12.0	26503.0	False	unit+	30 most informative molecules	probe 4-5360 id 0.787																									
+B				14006.0	18864.0																		selected reads	SRR6902695.48523	12.0	26503.0	False	unit+	30 most informative molecules	probe 1-4589 id 0.837																									
+B				20825.0	25523.0																		selected reads	SRR6902695.48523	12.0	26503.0	False	unit+	30 most informative molecules	probe 711-5365 id 0.864																									
+B				18864.0	20825.0																		selected reads	SRR6902695.48523	12.0	26503.0	False	non-unit	30 most informative molecules	unaligned																									
+B				25523.0	26503.0																		selected reads	SRR6902695.48523	12.0	26503.0	False	non-unit	30 most informative molecules	unaligned																									
+B				11456.0	16867.0																		selected reads	SRR6902695.33995	13.0	33757.0	True	unit+	30 most informative molecules	probe 1-5364 id 0.877																									
+B				6136.0	11456.0																		selected reads	SRR6902695.33995	13.0	33757.0	True	unit+	30 most informative molecules	probe 4-5366 id 0.887																									
+B				777.0	6132.0																		selected reads	SRR6902695.33995	13.0	33757.0	True	unit+	30 most informative molecules	probe 1-5364 id 0.876																									
+B				0.0	777.0																		selected reads	SRR6902695.33995	13.0	33757.0	True	unit+	30 most informative molecules	probe 4573-5366 id 0.897																									
+B				16871.0	21916.0																		selected reads	SRR6902695.33995	13.0	33757.0	True	J_arm2	30 most informative molecules	strand + margin 452																									
+B				16867.0	33757.0																		selected reads	SRR6902695.33995	13.0	33757.0	True	non-unit	30 most informative molecules	spacer unique part LG5:18213974(-,mq60)																									
+B				13262.0	18684.0																		selected reads	SRR6902697.446129	14.0	32138.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.905																									
+B				7659.0	13261.0																		selected reads	SRR6902697.446129	14.0	32138.0	True	unit+	30 most informative molecules	probe 1-5364 id 0.875																									
+B				2258.0	7659.0																		selected reads	SRR6902697.446129	14.0	32138.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.898																									
+B				2.0	2257.0																		selected reads	SRR6902697.446129	14.0	32138.0	True	unit+	30 most informative molecules	probe 3123-5364 id 0.898																									
+B				18684.0	23765.0																		selected reads	SRR6902697.446129	14.0	32138.0	True	J_arm2	30 most informative molecules	strand + margin 390																									
+B				18684.0	32138.0																		selected reads	SRR6902697.446129	14.0	32138.0	True	non-unit	30 most informative molecules	spacer unique part LG5:18212101(-,mq60)																									
+B				16330.0	20729.0																		selected reads	SRR6902696.308436	15.0	20737.0	True	unit+	30 most informative molecules	probe 1-3970 id 0.789																									
+B				10586.0	16326.0																		selected reads	SRR6902696.308436	15.0	20737.0	True	unit+	30 most informative molecules	probe 1-5362 id 0.831																									
+B				4980.0	10586.0																		selected reads	SRR6902696.308436	15.0	20737.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.844																									
+B				0.0	4980.0																		selected reads	SRR6902696.308436	15.0	20737.0	True	unit+	30 most informative molecules	probe 602-5366 id 0.857																									
+B				2.0	4437.0																		selected reads	SRR6902695.92309	16.0	19357.0	False	unit+	30 most informative molecules	probe 863-5339 id 0.828																									
+B				4465.0	9980.0																		selected reads	SRR6902695.92309	16.0	19357.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.846																									
+B				9980.0	15561.0																		selected reads	SRR6902695.92309	16.0	19357.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.842																									
+B				15561.0	19357.0																		selected reads	SRR6902695.92309	16.0	19357.0	False	unit+	30 most informative molecules	probe 2-3804 id 0.865																									
+B				0.0	5060.0																		selected reads	SRR6902697.477607	17.0	17766.0	False	unit+	30 most informative molecules	probe 454-5366 id 0.863																									
+B				5060.0	10463.0																		selected reads	SRR6902697.477607	17.0	17766.0	False	unit+	30 most informative molecules	probe 1-5364 id 0.889																									
+B				10464.0	17020.0																		selected reads	SRR6902697.477607	17.0	17766.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.743																									
+B				17020.0	17747.0																		selected reads	SRR6902697.477607	17.0	17766.0	False	unit+	30 most informative molecules	probe 1-700 id 0.893																									
+B				31.0	3996.0																		selected reads	SRR6902697.36555	18.0	17258.0	False	unit+	30 most informative molecules	probe 1624-5364 id 0.824																									
+B				3998.0	9479.0																		selected reads	SRR6902697.36555	18.0	17258.0	False	unit+	30 most informative molecules	probe 1-5363 id 0.865																									
+B				9483.0	14909.0																		selected reads	SRR6902697.36555	18.0	17258.0	False	unit+	30 most informative molecules	probe 1-5364 id 0.879																									
+B				14913.0	17258.0																		selected reads	SRR6902697.36555	18.0	17258.0	False	unit+	30 most informative molecules	probe 5-2307 id 0.878																									
+B				3.0	2164.0																		selected reads	SRR6902696.598322	19.0	15681.0	False	unit+	30 most informative molecules	probe 3256-5366 id 0.850																									
+B				2169.0	7569.0																		selected reads	SRR6902696.598322	19.0	15681.0	False	unit+	30 most informative molecules	probe 6-5361 id 0.879																									
+B				7575.0	12932.0																		selected reads	SRR6902696.598322	19.0	15681.0	False	unit+	30 most informative molecules	probe 1-5364 id 0.876																									
+B				12933.0	15680.0																		selected reads	SRR6902696.598322	19.0	15681.0	False	unit+	30 most informative molecules	probe 1-2726 id 0.893																									
+B				0.0	2631.0																		selected reads	SRR6902696.627274	20.0	14755.0	False	unit+	30 most informative molecules	probe 2771-5366 id 0.884																									
+B				2694.0	7932.0																		selected reads	SRR6902696.627274	20.0	14755.0	False	unit+	30 most informative molecules	probe 28-5234 id 0.885																									
+B				8146.0	13431.0																		selected reads	SRR6902696.627274	20.0	14755.0	False	unit+	30 most informative molecules	probe 7-5365 id 0.894																									
+B				13433.0	14744.0																		selected reads	SRR6902696.627274	20.0	14755.0	False	unit+	30 most informative molecules	probe 1-1325 id 0.911																									
+B				46324.0	49347.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	unit+	30 most informative molecules	probe 1-2947 id 0.881																									
+B				40930.0	46324.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.894																									
+B				34950.0	39515.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	unit+	30 most informative molecules	probe 4-4540 id 0.885																									
+B				29253.0	34944.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	unit+	30 most informative molecules	probe 1-5362 id 0.843																									
+B				24047.0	29253.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	unit+	30 most informative molecules	probe 156-5366 id 0.898																									
+B				22391.0	23971.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	unit-	30 most informative molecules	probe 3755-5366 id 0.904																									
+B				17422.0	22391.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	J_left	30 most informative molecules	strand - margin 322																									
+B				39515.0	40930.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	non-unit	30 most informative molecules	arm 1 units LG5:18194158(-,mq60)																									
+B				0.0	22391.0																		selected reads	SRR6902696.424073	21.0	49347.0	True	non-unit	30 most informative molecules	inverted flank copy left of arm 1 LG5:18165786(-,mq60)																									
+B				3.0	1551.0																		selected reads	SRR6902696.257360	22.0	20136.0	False	unit-	30 most informative molecules	probe 3755-5265 id 0.853																									
+B				1642.0	6910.0																		selected reads	SRR6902696.257360	22.0	20136.0	False	unit+	30 most informative molecules	probe 173-5366 id 0.873																									
+B				6918.0	8623.0																		selected reads	SRR6902696.257360	22.0	20136.0	False	unit+	30 most informative molecules	probe 8-1497 id 0.798																									
+B				10580.0	13531.0																		selected reads	SRR6902696.257360	22.0	20136.0	False	unit+	30 most informative molecules	probe 2446-5365 id 0.890																									
+B				13533.0	18929.0																		selected reads	SRR6902696.257360	22.0	20136.0	False	unit+	30 most informative molecules	probe 1-5350 id 0.885																									
+B				18989.0	20094.0																		selected reads	SRR6902696.257360	22.0	20136.0	False	unit+	30 most informative molecules	probe 5-932 id 0.795																									
+B				8623.0	10580.0																		selected reads	SRR6902696.257360	22.0	20136.0	False	non-unit	30 most informative molecules	arm 1 units LG5:18186057(+,mq60)																									
+B				28989.0	36250.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.682																									
+B				21816.0	28627.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	unit+	30 most informative molecules	probe 67-5148 id 0.692																									
+B				14649.0	21723.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	unit+	30 most informative molecules	probe 28-5365 id 0.693																									
+B				7377.0	14604.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	unit+	30 most informative molecules	probe 1-5366 id 0.687																									
+B				274.0	6864.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	unit+	30 most informative molecules	probe 338-5025 id 0.654																									
+B				36500.0	37799.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	J_ambiguous	30 most informative molecules	strand - margin 18																									
+B				36250.0	38100.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	non-unit	30 most informative molecules	J_arm2 LG5:18234010(+,mq1)																									
+B				28627.0	28989.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	non-unit	30 most informative molecules	arm 2 units LG5:18240119(+,mq1)																									
+B				6864.0	7377.0																		selected reads	SRR6902696.504575	23.0	38100.0	True	non-unit	30 most informative molecules	arm 2 units LG5:18256244(+,mq1)																									
+B				89.0	528.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	unit+	30 most informative molecules	probe 4941-5366 id 0.828																									
+B				528.0	6254.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	unit+	30 most informative molecules	probe 2-5366 id 0.837																									
+B				6261.0	7779.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	unit+	30 most informative molecules	probe 4-1382 id 0.791																									
+B				8673.0	12610.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	unit+	30 most informative molecules	probe 1634-5363 id 0.839																									
+B				12614.0	18033.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	unit+	30 most informative molecules	probe 2-5366 id 0.880																									
+B				18036.0	22941.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	J_arm2	30 most informative molecules	strand - margin 366																									
+B				7779.0	8673.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	non-unit	30 most informative molecules	arm 2 units LG5:18243727(-,mq25)																									
+B				18033.0	22941.0																		selected reads	SRR6902695.447729	24.0	22941.0	False	non-unit	30 most informative molecules	J_arm2 LG5:18232354(-,mq25)																									
+B				7492.0	9070.0																		selected reads	SRR6902696.44961	25.0	27210.0	False	unit-	30 most informative molecules	probe 3755-5314 id 0.862																									
+B				9155.0	14608.0																		selected reads	SRR6902696.44961	25.0	27210.0	False	unit+	30 most informative molecules	probe 176-5366 id 0.825																									
+B				14626.0	21259.0																		selected reads	SRR6902696.44961	25.0	27210.0	False	unit+	30 most informative molecules	probe 11-5361 id 0.726																									
+B				21336.0	27143.0																		selected reads	SRR6902696.44961	25.0	27210.0	False	unit+	30 most informative molecules	probe 44-4895 id 0.755																									
+B				2395.0	7418.0																		selected reads	SRR6902696.44961	25.0	27210.0	False	J_left	30 most informative molecules	strand + margin 276																									
+B				0.0	7492.0																		selected reads	SRR6902696.44961	25.0	27210.0	False	non-unit	30 most informative molecules	J_left LG5:18173418(+,mq60)																									
+B				8997.0	10600.0																		selected reads	SRR6902695.363513	26.0	23975.0	False	unit-	30 most informative molecules	probe 3755-5364 id 0.871																									
+B				10694.0	16466.0																		selected reads	SRR6902695.363513	26.0	23975.0	False	unit+	30 most informative molecules	probe 176-5366 id 0.810																									
+B				16466.0	22627.0																		selected reads	SRR6902695.363513	26.0	23975.0	False	unit+	30 most informative molecules	probe 3-5366 id 0.785																									
+B				22627.0	23973.0																		selected reads	SRR6902695.363513	26.0	23975.0	False	unit+	30 most informative molecules	probe 1-1218 id 0.815																									
+B				3963.0	8994.0																		selected reads	SRR6902695.363513	26.0	23975.0	False	J_left	30 most informative molecules	strand + margin 318																									
+B				0.0	8997.0																		selected reads	SRR6902695.363513	26.0	23975.0	False	non-unit	30 most informative molecules	J_left LG5:18172989(+,mq60)																									
+B				5495.0	7159.0																		selected reads	SRR6902697.78124	27.0	23372.0	False	unit-	30 most informative molecules	probe 3755-5360 id 0.877																									
+B				7229.0	12502.0																		selected reads	SRR6902697.78124	27.0	23372.0	False	unit+	30 most informative molecules	probe 157-5366 id 0.893																									
+B				12502.0	17979.0																		selected reads	SRR6902697.78124	27.0	23372.0	False	unit+	30 most informative molecules	probe 1-5366 id 0.894																									
+B				17979.0	23372.0																		selected reads	SRR6902697.78124	27.0	23372.0	False	unit+	30 most informative molecules	probe 1-5313 id 0.899																									
+B				367.0	5487.0																		selected reads	SRR6902697.78124	27.0	23372.0	False	J_left	30 most informative molecules	strand + margin 370																									
+B				0.0	5495.0																		selected reads	SRR6902697.78124	27.0	23372.0	False	non-unit	30 most informative molecules	J_left LG5:18174468(+,mq60)																									
+B				6136.0	7747.0																		selected reads	SRR6902697.28130	28.0	20029.0	False	unit-	30 most informative molecules	probe 3757-5366 id 0.882																									
+B				7841.0	13476.0																		selected reads	SRR6902697.28130	28.0	20029.0	False	unit+	30 most informative molecules	probe 172-5364 id 0.837																									
+B				13483.0	19578.0																		selected reads	SRR6902697.28130	28.0	20029.0	False	unit+	30 most informative molecules	probe 4-5364 id 0.801																									
+B				19579.0	20026.0																		selected reads	SRR6902697.28130	28.0	20029.0	False	unit+	30 most informative molecules	probe 1-406 id 0.818																									
+B				1037.0	6133.0																		selected reads	SRR6902697.28130	28.0	20029.0	False	J_left	30 most informative molecules	strand + margin 356																									
+B				0.0	6136.0																		selected reads	SRR6902697.28130	28.0	20029.0	False	non-unit	30 most informative molecules	J_left LG5:18173971(+,mq60)																									
+B				3021.0	4618.0																		selected reads	SRR6902696.630076	29.0	17439.0	False	unit-	30 most informative molecules	probe 3759-5366 id 0.878																									
+B				4689.0	9920.0																		selected reads	SRR6902696.630076	29.0	17439.0	False	unit+	30 most informative molecules	probe 155-5366 id 0.876																									
+B				9922.0	15322.0																		selected reads	SRR6902696.630076	29.0	17439.0	False	unit+	30 most informative molecules	probe 4-5366 id 0.882																									
+B				15325.0	17439.0																		selected reads	SRR6902696.630076	29.0	17439.0	False	unit+	30 most informative molecules	probe 5-2121 id 0.888																									
+B				0.0	3021.0																		selected reads	SRR6902696.630076	29.0	17439.0	False	J_left	30 most informative molecules	strand + margin 68																									
+B				0.0	3021.0																		selected reads	SRR6902696.630076	29.0	17439.0	False	non-unit	30 most informative molecules	J_left LG5:18175582(+,mq60)																									
+B				14039.0	16445.0																		selected reads	SRR6902696.265624	30.0	16445.0	True	unit+	30 most informative molecules	probe 5-2388 id 0.867																									
+B				8638.0	14034.0																		selected reads	SRR6902696.265624	30.0	16445.0	True	unit+	30 most informative molecules	probe 5-5366 id 0.876																									
+B				3431.0	8633.0																		selected reads	SRR6902696.265624	30.0	16445.0	True	unit+	30 most informative molecules	probe 173-5366 id 0.886																									
+B				1725.0	3347.0																		selected reads	SRR6902696.265624	30.0	16445.0	True	unit-	30 most informative molecules	probe 3755-5364 id 0.904																									
+B				0.0	1723.0																		selected reads	SRR6902696.265624	30.0	16445.0	True	J_ambiguous	30 most informative molecules	strand - margin 0																									
+B				0.0	1725.0																		selected reads	SRR6902696.265624	30.0	16445.0	True	non-unit	30 most informative molecules	J_left LG5:18176264(-,mq60)																									
+B				8756.0	10399.0																		selected reads	SRR6902695.7824	31.0	17290.0	False	unit-	one read per array-end class	probe 3738-5366 id 0.801																									
+B				10472.0	15643.0																		selected reads	SRR6902695.7824	31.0	17290.0	False	unit+	one read per array-end class	probe 174-5366 id 0.813																									
+B				7985.0	8733.0																		selected reads	SRR6902695.7824	31.0	17290.0	False	J_ambiguous	one read per array-end class	strand - margin 0																									
+B				0.0	8756.0																		selected reads	SRR6902695.7824	31.0	17290.0	False	non-unit	one read per array-end class	LG5 array neighbourhood (17.90-18.46 Mb), other LG5:18096939(+,mq60)																									
+B				15643.0	17290.0																		selected reads	SRR6902695.7824	31.0	17290.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18108996(+,mq60)																									
+B				11982.0	12703.0																		selected reads	SRR6902695.19186	32.0	12710.0	True	unit+	one read per array-end class	probe 1257-2015 id 0.816																									
+B				0.0	11982.0																		selected reads	SRR6902695.19186	32.0	12710.0	True	non-unit	one read per array-end class	X1 locus L357 (unit + flank, LG5:15.44 Mb) LG5:15436890(-,mq9)																									
+B				0.0	6502.0																		selected reads	SRR6902695.21830	33.0	18909.0	True	unit+	one read per array-end class	probe 15-5136 id 0.699																									
+B				7107.0	12983.0																		selected reads	SRR6902695.21830	33.0	18909.0	True	J_arm2	one read per array-end class	strand + margin 420																									
+B				6502.0	18909.0																		selected reads	SRR6902695.21830	33.0	18909.0	True	non-unit	one read per array-end class	spacer unique part LG5:18210574(-,mq60)																									
+B				13516.0	14741.0																		selected reads	SRR6902695.97435	34.0	18028.0	False	unit+	one read per array-end class	probe 8-981 id 0.723																									
+B				0.0	13516.0																		selected reads	SRR6902695.97435	34.0	18028.0	False	non-unit	one read per array-end class	unaligned																									
+B				14741.0	18028.0																		selected reads	SRR6902695.97435	34.0	18028.0	False	non-unit	one read per array-end class	unaligned																									
+B				6103.0	11385.0																		selected reads	SRR6902695.148755	35.0	19723.0	False	unit-	one read per array-end class	probe 174-5344 id 0.795																									
+B				11456.0	13082.0																		selected reads	SRR6902695.148755	35.0	19723.0	False	unit+	one read per array-end class	probe 3737-5365 id 0.794																									
+B				0.0	6103.0																		selected reads	SRR6902695.148755	35.0	19723.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18111272(-,mq60)																									
+B				13082.0	19723.0																		selected reads	SRR6902695.148755	35.0	19723.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18097955(-,mq60)																									
+B				1087.0	7138.0																		selected reads	SRR6902695.161151	36.0	8106.0	True	unit+	one read per array-end class	probe 175-5366 id 0.699																									
+B				7138.0	8106.0																		selected reads	SRR6902695.161151	36.0	8106.0	True	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18108619(-,mq60)																									
+B				0.0	1087.0																		selected reads	SRR6902695.161151	36.0	8106.0	True	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18102521(-,mq60)																									
+B				3118.0	4077.0																		selected reads	SRR6902695.228285	37.0	19373.0	False	unit-	one read per array-end class	probe 4406-5354 id 0.814																									
+B				6515.0	11850.0																		selected reads	SRR6902695.228285	37.0	19373.0	False	unit+	one read per array-end class	probe 155-5364 id 0.796																									
+B				0.0	3118.0																		selected reads	SRR6902695.228285	37.0	19373.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18099562(+,mq60)																									
+B				4077.0	6515.0																		selected reads	SRR6902695.228285	37.0	19373.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18102707(+,mq60)																									
+B				11850.0	19373.0																		selected reads	SRR6902695.228285	37.0	19373.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18111392(+,mq60)																									
+B				28194.0	29633.0																		selected reads	SRR6902695.243885	38.0	29633.0	True	unit+	one read per array-end class	probe 1259-2662 id 0.863																									
+B				0.0	28194.0																		selected reads	SRR6902695.243885	38.0	29633.0	True	non-unit	one read per array-end class	X5 tig00000413_pilon tig00000413_pilon:47641(-,mq60)																									
+B				3212.0	7768.0																		selected reads	SRR6902695.283845	39.0	7792.0	False	unit+	one read per array-end class	probe 764-5299 id 0.790																									
+B				0.0	3212.0																		selected reads	SRR6902695.283845	39.0	7792.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18102403(+,mq60)																									
+B				718.0	2266.0																		selected reads	SRR6902695.288197	40.0	5383.0	True	unit+	one read per array-end class	probe 3737-5249 id 0.777																									
+B				2266.0	5383.0																		selected reads	SRR6902695.288197	40.0	5383.0	True	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18100067(+,mq60)																									
+B				0.0	718.0																		selected reads	SRR6902695.288197	40.0	5383.0	True	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18103271(+,mq60)																									
+B				2007.0	6967.0																		selected reads	SRR6902695.296386	41.0	18393.0	False	unit+	one read per array-end class	probe 845-5364 id 0.809																									
+B				6969.0	12620.0																		selected reads	SRR6902695.296386	41.0	18393.0	False	unit+	one read per array-end class	probe 1-5362 id 0.845																									
+B				12638.0	17700.0																		selected reads	SRR6902695.296386	41.0	18393.0	False	unit+	one read per array-end class	probe 11-4047 id 0.730																									
+B				0.0	2007.0																		selected reads	SRR6902695.296386	41.0	18393.0	False	non-unit	one read per array-end class	unaligned																									
+B				17700.0	18393.0																		selected reads	SRR6902695.296386	41.0	18393.0	False	non-unit	one read per array-end class	unaligned																									
+B				12.0	771.0																		selected reads	SRR6902695.306499	42.0	1911.0	False	unit+	one read per array-end class	probe 4301-5023 id 0.832																									
+B				771.0	1911.0																		selected reads	SRR6902695.306499	42.0	1911.0	False	non-unit	one read per array-end class	X1 locus L357 (unit + flank, LG5:15.44 Mb) LG5:15446476(+,mq1)																									
+B				8141.0	13583.0																		selected reads	SRR6902695.348474	43.0	18687.0	True	unit+	one read per array-end class	probe 4-5320 id 0.866																									
+B				2768.0	8137.0																		selected reads	SRR6902695.348474	43.0	18687.0	True	unit+	one read per array-end class	probe 4-5366 id 0.890																									
+B				0.0	2766.0																		selected reads	SRR6902695.348474	43.0	18687.0	True	unit+	one read per array-end class	probe 2616-5366 id 0.875																									
+B				13718.0	18679.0																		selected reads	SRR6902695.348474	43.0	18687.0	True	J_arm2	one read per array-end class	strand + margin 306																									
+B				13583.0	18687.0																		selected reads	SRR6902695.348474	43.0	18687.0	True	non-unit	one read per array-end class	J_arm2 LG5:18232605(+,mq23)																									
+B				26.0	1457.0																		selected reads	SRR6902695.419187	44.0	3329.0	True	unit+	one read per array-end class	probe 2551-3539 id 0.658																									
+B				1457.0	3329.0																		selected reads	SRR6902695.419187	44.0	3329.0	True	non-unit	one read per array-end class	unaligned																									
+B				104.0	6740.0																		selected reads	SRR6902695.462549	45.0	40920.0	False	unit+	one read per array-end class	probe 1-5087 id 0.691																									
+B				8587.0	14628.0																		selected reads	SRR6902695.462549	45.0	40920.0	False	unit+	one read per array-end class	probe 816-5357 id 0.676																									
+B				15840.0	18008.0																		selected reads	SRR6902695.462549	45.0	40920.0	False	J_arm2	one read per array-end class	strand - margin 434																									
+B				20290.0	21407.0																		selected reads	SRR6902695.462549	45.0	40920.0	False	J_ambiguous	one read per array-end class	strand - margin 330																									
+B				6740.0	8587.0																		selected reads	SRR6902695.462549	45.0	40920.0	False	non-unit	one read per array-end class	arm 1 units LG5:18189395(+,mq0)																									
+B				14628.0	40920.0																		selected reads	SRR6902695.462549	45.0	40920.0	False	non-unit	one read per array-end class	spacer unique part LG5:18219604(+,mq60)																									
+B				3390.0	4918.0																		selected reads	SRR6902695.510364	46.0	15050.0	False	unit+	one read per array-end class	probe 3890-5350 id 0.850																									
+B				4929.0	10040.0																		selected reads	SRR6902695.510364	46.0	15050.0	False	J_left	one read per array-end class	strand - margin 318																									
+B				0.0	3390.0																		selected reads	SRR6902695.510364	46.0	15050.0	False	non-unit	one read per array-end class	elsewhere LG3:23154994(+,mq60)																									
+B				4918.0	15050.0																		selected reads	SRR6902695.510364	46.0	15050.0	False	non-unit	one read per array-end class	J_left LG5:18172150(-,mq2)																									
+B				4.0	1020.0																		selected reads	SRR6902695.529006	47.0	38582.0	False	unit+	one read per array-end class	probe 4467-5366 id 0.769																									
+B				1024.0	6797.0																		selected reads	SRR6902695.529006	47.0	38582.0	False	unit+	one read per array-end class	probe 4-5212 id 0.790																									
+B				8027.0	13957.0																		selected reads	SRR6902695.529006	47.0	38582.0	False	unit+	one read per array-end class	probe 378-5366 id 0.732																									
+B				13958.0	19124.0																		selected reads	SRR6902695.529006	47.0	38582.0	False	J_arm2	one read per array-end class	strand - margin 416																									
+B				6797.0	8027.0																		selected reads	SRR6902695.529006	47.0	38582.0	False	non-unit	one read per array-end class	arm 1 units LG5:18200742(+,mq60)																									
+B				13957.0	38582.0																		selected reads	SRR6902695.529006	47.0	38582.0	False	non-unit	one read per array-end class	spacer unique part LG5:18218188(+,mq60)																									
+B				10801.0	12398.0																		selected reads	SRR6902696.23038	48.0	18503.0	False	unit-	one read per array-end class	probe 3755-5366 id 0.902																									
+B				13687.0	18503.0																		selected reads	SRR6902696.23038	48.0	18503.0	False	unit+	one read per array-end class	probe 207-5083 id 0.904																									
+B				5839.0	10790.0																		selected reads	SRR6902696.23038	48.0	18503.0	False	J_left	one read per array-end class	strand + margin 282																									
+B				0.0	10801.0																		selected reads	SRR6902696.23038	48.0	18503.0	False	non-unit	one read per array-end class	inverted flank copy left of arm 1 LG5:18171399(+,mq60)																									
+B				12398.0	13687.0																		selected reads	SRR6902696.23038	48.0	18503.0	False	non-unit	one read per array-end class	X4 inverted partial unit LG5:18178600(+,mq60)																									
+B				666.0	3316.0																		selected reads	SRR6902696.157963	49.0	10187.0	False	unit+	one read per array-end class	probe 3377-5366 id 0.676																									
+B				3328.0	8703.0																		selected reads	SRR6902696.157963	49.0	10187.0	False	unit+	one read per array-end class	probe 12-4668 id 0.782																									
+B				9876.0	10187.0																		selected reads	SRR6902696.157963	49.0	10187.0	False	unit+	one read per array-end class	probe 1-292 id 0.843																									
+B				0.0	666.0																		selected reads	SRR6902696.157963	49.0	10187.0	False	non-unit	one read per array-end class	unaligned																									
+B				8703.0	9876.0																		selected reads	SRR6902696.157963	49.0	10187.0	False	non-unit	one read per array-end class	arm 1 units LG5:18199701(+,mq0)																									
+B				6791.0	8610.0																		selected reads	SRR6902696.288651	50.0	10129.0	True	unit+	one read per array-end class	probe 1-1778 id 0.881																									
+B				1288.0	6791.0																		selected reads	SRR6902696.288651	50.0	10129.0	True	unit+	one read per array-end class	probe 38-5366 id 0.867																									
+B				1.0	1171.0																		selected reads	SRR6902696.288651	50.0	10129.0	True	unit+	one read per array-end class	probe 4241-5331 id 0.863																									
+B				8610.0	10129.0																		selected reads	SRR6902696.288651	50.0	10129.0	True	non-unit	one read per array-end class	elsewhere LG3:21932446(+,mq60)																									
+B				8158.0	8747.0																		selected reads	SRR6902696.430208	51.0	8747.0	True	unit+	one read per array-end class	probe 619-1185 id 0.870																									
+B				0.0	8158.0																		selected reads	SRR6902696.430208	51.0	8747.0	True	non-unit	one read per array-end class	elsewhere LG2:13680423(+,mq60)																									
+B				1870.0	6519.0																		selected reads	SRR6902696.536881	52.0	8915.0	True	unit+	one read per array-end class	probe 1256-5343 id 0.783																									
+B				6557.0	8915.0																		selected reads	SRR6902696.536881	52.0	8915.0	True	J_ambiguous	one read per array-end class	strand - margin 0																									
+B				6519.0	8915.0																		selected reads	SRR6902696.536881	52.0	8915.0	True	non-unit	one read per array-end class	X1 locus L357 (unit + flank, LG5:15.44 Mb) LG5:15447457(-,mq58)																									
+B				0.0	1870.0																		selected reads	SRR6902696.536881	52.0	8915.0	True	non-unit	one read per array-end class	X1 locus L357 (unit + flank, LG5:15.44 Mb) LG5:15441286(-,mq58)																									
+B				1664.0	2435.0																		selected reads	SRR6902697.239259	53.0	9565.0	False	unit+	one read per array-end class	probe 4689-5344 id 0.791																									
+B				2467.0	9402.0																		selected reads	SRR6902697.239259	53.0	9565.0	False	unit+	one read per array-end class	probe 4-5366 id 0.700																									
+B				0.0	1664.0																		selected reads	SRR6902697.239259	53.0	9565.0	False	non-unit	one read per array-end class	unaligned																									
+B				16731.0	18514.0																		selected reads	SRR6902697.266668	54.0	24505.0	False	unit-	one read per array-end class	probe 3738-5364 id 0.748																									
+B				18574.0	21180.0																		selected reads	SRR6902697.266668	54.0	24505.0	False	unit+	one read per array-end class	probe 155-2504 id 0.768																									
+B				0.0	16731.0																		selected reads	SRR6902697.266668	54.0	24505.0	False	non-unit	one read per array-end class	LG5 array neighbourhood (17.90-18.46 Mb), other LG5:18093584(+,mq60)																									
+B				21180.0	24505.0																		selected reads	SRR6902697.266668	54.0	24505.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18106288(+,mq60)																									
+B				7392.0	8597.0																		selected reads	SRR6902697.367862	55.0	24025.0	False	unit-	one read per array-end class	probe 3737-4928 id 0.804																									
+B				8668.0	14050.0																		selected reads	SRR6902697.367862	55.0	24025.0	False	unit+	one read per array-end class	probe 175-5365 id 0.817																									
+B				0.0	7392.0																		selected reads	SRR6902697.367862	55.0	24025.0	False	non-unit	one read per array-end class	X2/X3 locus (diverged unit + flank pieces) LG5:18098380(+,mq60)																									
+B				14050.0	24025.0																		selected reads	SRR6902697.367862	55.0	24025.0	False	non-unit	one read per array-end class	LG5 array neighbourhood (17.90-18.46 Mb), other LG5:18113207(+,mq60)																									
+B																							units per read								1.0	unit hits on the read	196.0	435.0																					
+B																							units per read								1.0	longest head-to-tail run	283.0	435.0																					
+B																							units per read								2.0	unit hits on the read	142.0	435.0																					
+B																							units per read								2.0	longest head-to-tail run	77.0	435.0																					
+B																							units per read								3.0	unit hits on the read	55.0	435.0																					
+B																							units per read								3.0	longest head-to-tail run	52.0	435.0																					
+B																							units per read								4.0	unit hits on the read	23.0	435.0																					
+B																							units per read								4.0	longest head-to-tail run	15.0	435.0																					
+B																							units per read								5.0	unit hits on the read	11.0	435.0																					
+B																							units per read								5.0	longest head-to-tail run	5.0	435.0																					
+B																							units per read								6.0	unit hits on the read	8.0	435.0																					
+B																							units per read								6.0	longest head-to-tail run	3.0	435.0																					
+B																							reads per J sequence										139.0		J_left	outer J sequence	110.0																		
+B																							reads per J sequence										0.0		J_arm1	inner J, sequence assembled after arm 1	0.0																		
+B																							reads per J sequence										55.0		J_arm2	inner J, sequence assembled at arm 2	46.0																		
+B																							reads per J sequence										102.0		J_ambiguous	J, sequence not decided	92.0																		
+B				18175000.0	18192000.0																		reads spanning an interval										6.0		J_left..X4..A1-1..A1-3	outer end: J, partial unit, units																			
+B				18196000.0	18212500.0																		reads spanning an interval										7.0		A1-4..A1-5..J_arm1..spacer 2 kb	inner end: units, J, spacer																			
+B				18177500.0	18206500.0																		reads spanning an interval										0.0		whole arm 1 from X4 to J_arm1	whole arm 1, end to end																			
+B				18212000.0	18228000.0																		reads spanning an interval										4.0		spacer unique part	spacer, unique part																			
+B				18230000.0	18246000.0																		reads spanning an interval										2.0		J_arm2..A2-5..A2-3	assembled arm 2 (not read-supported): J, units																			
+B				18246000.0	18259000.0																		reads spanning an interval										2.0		A2-3..A2-1	assembled arm 2 (not read-supported): units																			
+B				18261000.0	18270000.0																		reads spanning an interval										12.0		right of gap 2	beyond gap 2																			
+B				18229559.0	18229660.0																		reads spanning an interval										0.0		gap 1 edges	gap 1, either edge		0.0	0.0	4.0															
+B				18260103.0	18260204.0																		reads spanning an interval										0.0		gap 2 edges	gap 2, either edge		0.0	0.0	7.0															
+B												this table											reconciled statement (legend only)																		c. reconciled	array units per haploid genome	PacBio	four definitions	positions 1-172 + 1 5.34; HT junctions + 1 5.33; aligned bases minus non-array 5.81; aligned bases (>= 0.80) minus X1, X4 5.97; assembly-based depth (script 66) 5.42	per definition above									
+B												this table											reconciled statement (legend only)																		c. reconciled	array units per haploid genome	Illumina	four definitions + mapping	positions 1-172 + 1 5.85; HT junction reads + 1 6.77; mean 25-mer g minus X1, X4 7.82; positions 173-1253 7.64; mapping 'both arms' 7.37 (= all unit-like 10.14 x 9.69/12.80)	per definition above									
+B												this table											reconciled statement (legend only)																		c. reconciled	array units, Illumina values re-expressed on a non-coding (random-window) baseline	Illumina	value / 1.077 (Illumina random windows relative to BUSCO CDS); PacBio values / 0.992	Illumina positions 1-172 + 1 5.43; HT junction reads + 1 6.29; mean 25-mer g minus X1, X4 7.26; positions 173-1253 7.10 | PacBio positions 1-172 + 1 5.38; HT junctions + 1 5.38; aligned bases minus non-array 5.85; aligned bases (>= 0.80) minus X1, X4 6.02	as above	tests whether the offset is a baseline-definition effect								
+B												this table											reconciled statement (legend only)																		c. reconciled	array units: reconciled range	both	range over the eight definitions	5.3-7.8; same definition (1-172 + 1): PacBio 5.3, Illumina 5.8; whole unit minus non-array: PacBio 5.8, Illumina 7.8; Illumina/PacBio profile ratio 1.08	each value carries its technology's null (+-25-35 %)	see README / headlines for the statement								
+C																																																EcoRI	0.0			5363.0	1144.0	GAATTC	
+C																																																HindIII	0.0			5363.0	1144.0	AAGCTT	
+C																																																BamHI	1.0	5363.0	1144.0	5363.0	1144.0	GGATCC	8690
+C																																																PstI	1.0	5363.0	1144.0	5363.0	1144.0	CTGCAG	4711
+C																																																XbaI	0.0			5363.0	1144.0	TCTAGA	
+C																																																SacI	0.0			5363.0	1144.0	GAGCTC	
+C																																																KpnI	0.0			5363.0	1144.0	GGTACC	
+C																																																BglII	1.0	5363.0	1144.0	5363.0	1144.0	AGATCT	8463
+C																																																EcoRV	1.0	5363.0	1144.0	5363.0	1144.0	GATATC	10534
+C																																																XhoI	1.0	5363.0	1144.0	5363.0	1144.0	CTCGAG	2357
+C																																																NcoI	1.0	5363.0	1144.0	5363.0	1144.0	CCATGG	4286
+C																																																NdeI	1.0	5363.0	1144.0	5363.0	1144.0	CATATG	7888
+C																																																ClaI	0.0			5363.0	1144.0	ATCGAT	
+C																																																SalI	1.0	5363.0	1144.0	5363.0	1144.0	GTCGAC	5338
+C																																																SphI	3.0	3281.0	950.0	5363.0	1144.0	GCATGC	525
+C																																																SphI	3.0	1198.0	0.0	5363.0	1144.0	GCATGC	525
+C																																																SphI	3.0	884.0	194.0	5363.0	1144.0	GCATGC	525
+C																																																PvuII	3.0	3799.0	1144.0	5363.0	1144.0	CAGCTG	202
+C																																																PvuII	3.0	1113.0	0.0	5363.0	1144.0	CAGCTG	202
+C																																																PvuII	3.0	451.0	0.0	5363.0	1144.0	CAGCTG	202
+C																																																SpeI	1.0	5363.0	1144.0	5363.0	1144.0	ACTAGT	10465
+C																																																NheI	2.0	5039.0	1144.0	5363.0	1144.0	GCTAGC	3113
+C																																																NheI	2.0	324.0	0.0	5363.0	1144.0	GCTAGC	3113
+C																																																ApaI	1.0	5363.0	1144.0	5363.0	1144.0	GGGCCC	5272
+C																																																SmaI	0.0			5363.0	1144.0	CCCGGG	
+C																																																ScaI	1.0	5363.0	1144.0	5363.0	1144.0	AGTACT	6482
+C																																																StuI	2.0	3380.0	1144.0	5363.0	1144.0	AGGCCT	5046
+C																																																StuI	2.0	1983.0	0.0	5363.0	1144.0	AGGCCT	5046
+C																																																DraI	1.0	5363.0	1144.0	5363.0	1144.0	TTTAAA	2539
+C																																																SspI	0.0			5363.0	1144.0	AATATT	
+C																																																AseI	1.0	5363.0	1144.0	5363.0	1144.0	ATTAAT	6288
+C																																																NsiI	3.0	3389.0	1144.0	5363.0	1144.0	ATGCAT	284
+C																																																NsiI	3.0	1150.0	0.0	5363.0	1144.0	ATGCAT	284
+C																																																NsiI	3.0	824.0	0.0	5363.0	1144.0	ATGCAT	284
+C																																																MfeI	4.0	2757.0	708.0	5363.0	1144.0	CAATTG	7210
+C																																																MfeI	4.0	2073.0	267.0	5363.0	1144.0	CAATTG	7210
+C																																																MfeI	4.0	364.0	0.0	5363.0	1144.0	CAATTG	7210
+C																																																MfeI	4.0	169.0	169.0	5363.0	1144.0	CAATTG	7210
+C																																																AflII	0.0			5363.0	1144.0	CTTAAG	
+C																																																BclI	1.0	5363.0	1144.0	5363.0	1144.0	TGATCA	2984
+C																																																PvuI	0.0			5363.0	1144.0	CGATCG	
+C																																																HpaI	3.0	2410.0	0.0	5363.0	1144.0	GTTAAC	2991
+C																																																HpaI	3.0	1867.0	1144.0	5363.0	1144.0	GTTAAC	2991
+C																																																HpaI	3.0	1086.0	0.0	5363.0	1144.0	GTTAAC	2991
+C																																																BsrGI	1.0	5363.0	1144.0	5363.0	1144.0	TGTACA	3624
+C																																																SacII	0.0			5363.0	1144.0	CCGCGG	
+C																																																MluI	0.0			5363.0	1144.0	ACGCGT	
+C																																																AvrII	0.0			5363.0	1144.0	CCTAGG	
+C																																																AgeI	0.0			5363.0	1144.0	ACCGGT	
+C																																																SnaBI	0.0			5363.0	1144.0	TACGTA	
+C																																																NruI	1.0	5363.0	1144.0	5363.0	1144.0	TCGCGA	9760
+C																																																BspHI	2.0	4048.0	1144.0	5363.0	1144.0	TCATGA	6967
+C																																																BspHI	2.0	1315.0	0.0	5363.0	1144.0	TCATGA	6967
+C																																																XmnI	2.0	4493.0	1144.0	5363.0	1144.0	GAANNNNTTC	2049
+C																																																XmnI	2.0	870.0	0.0	5363.0	1144.0	GAANNNNTTC	2049

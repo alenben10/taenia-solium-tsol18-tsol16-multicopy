@@ -1,0 +1,4 @@
+
+--- stderr ---
+WARNING stale input fig_s5_collapsed_nodes: derived table is older than its source tree_tips (results/antigen_family/phylogeny_r1_tips.tsv); re-run workflow/18_figures/derive/figS5_collapsed_tree.py; derived table is older than its source nomenclature_synonyms (results/integrated/gene_models/nomenclature_synonyms.tsv); re-run workflow/18_figures/derive/figS5_collapsed_tree.py (FIG_DRAFT=1: loaded; the product goes to draft)
+WARNING stale input fig_s5_collapsed_tree: derived table is older than its source tree_tips (results/antigen_family/phylogeny_r1_tips.tsv); re-run workflow/18_figures/derive/figS5_collapsed_tree.py; derived table is older than its source nomenclature_synonyms (results/integrated/gene_models/nomenclature_synonyms.tsv); re-run workflow/18_figures/derive/figS5_collapsed_tree.py (FIG_DRAFT=1: loaded; the product goes to draft)

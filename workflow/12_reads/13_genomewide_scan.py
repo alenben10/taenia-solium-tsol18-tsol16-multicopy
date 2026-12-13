@@ -24,7 +24,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import fisher_exact, mannwhitneyu
 
 _spec = importlib.util.spec_from_file_location("dc", Path(__file__).with_name("19_depth_common.py"))
 dc = importlib.util.module_from_spec(_spec)
@@ -187,8 +186,9 @@ def main():
             if cls not in ("all_WBPS_genes", "all_WBPS_genes_map>=0.8") and len(v):
                 a1 = int((v >= 1.5).sum())
                 a2 = int((gv >= 1.5).sum())
-                r["fisher_p_ge1_5_vs_all_genes"] = fisher_exact([[a1, len(v) - a1], [a2, len(gv) - a2]])[1]
-                r["mannwhitney_p_vs_all_genes"] = mannwhitneyu(v, gv).pvalue
+                # round 2 (S3-14): no tests; risk difference and ratio of proportions >= 1.5x vs all genes
+                r["diff_frac_ge1_5_vs_all_genes"] = a1 / len(v) - a2 / len(gv)
+                r["ratio_frac_ge1_5_vs_all_genes"] = (a1 / len(v)) / (a2 / len(gv)) if a2 else np.nan
                 r["median_percentile_in_all_genes"] = float(np.median([(gv < x).mean() * 100 for x in v]))
             ctx.append(r)
         for loc_, cls_, nm_, v in zip(f.parent, f["class"], f.named_antigen, f.norm_all_gc):

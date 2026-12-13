@@ -1,0 +1,42 @@
+element	track	kind	x0	x1	y	h	label	panel
+g_flank_left	genome	flank	4.0	10.0	40.0	0.0		A
+g_copy_1	genome	copy	10.0	24.0	40.0	3.4		A
+g_copy_2	genome	copy	24.0	38.0	40.0	3.4		A
+g_copy_3	genome	copy	38.0	52.0	40.0	3.4		A
+g_variant	genome	variant	31.5	31.5	40.0	3.4		A
+g_ellipsis	genome	ellipsis	52.0	58.0	40.0	0.0	…	A
+g_flank_right	genome	flank	58.0	64.0	40.0	0.0		A
+g_copies	genome	bracket	10.0	58.0	43.6	0.0	n near-identical copies of a unit	A
+c_collapse	genome	connector	34.0	34.0	37.6	5.0		A
+a_flank_left	assembly	flank	13.0	27.0	30.0	0.0		A
+a_locus	assembly	locus	27.0	41.0	30.0	3.4		A
+a_flank_right	assembly	flank	41.0	55.0	30.0	0.0		A
+a_one_locus	assembly	annotation	63.0	63.0	30.0	0.0	one locus in the assembly	A
+r_guide_start	reads	guide	27.0	27.0	28.0	22.6		A
+r_guide_end	reads	guide	41.0	41.0	28.0	22.6		A
+r_depth_left	reads	depth	13.0	27.0	16.5	2.2		A
+r_depth_unit	reads	depth	27.0	41.0	16.5	7.3		A
+r_depth_right	reads	depth	41.0	55.0	16.5	2.2		A
+r_single_copy	reads	reference	13.0	62.0	18.7	0.0	single-copy depth	A
+r_n_copies	reads	reference2	41.0	62.0	23.8	0.0	n × single-copy depth	A
+r_read_01	reads	read	13.5	21.5	15.0	0.0		A
+r_read_02	reads	read	27.5	36.0	15.0	0.0		A
+r_read_03	reads	read	37.0	45.0	15.0	0.0		A
+r_read_04	reads	read	47.0	54.5	15.0	0.0		A
+r_read_05	reads	read	18.0	26.5	13.7	0.0		A
+r_read_06	reads	read	29.0	37.0	13.7	0.0		A
+r_read_07	reads	read	39.5	48.0	13.7	0.0		A
+r_read_08	reads	read	14.5	22.5	12.4	0.0		A
+r_read_09	reads	read	31.0	39.5	12.4	0.0		A
+r_read_10	reads	read	45.5	54.0	12.4	0.0		A
+r_read_11	reads	read	23.0	30.5	11.1	0.0		A
+r_read_12	reads	read	33.0	41.5	11.1	0.0		A
+r_read_13	reads	read	30.0	38.0	9.8	0.0		A
+r_read_14	reads	read	28.0	35.5	8.5	0.0		A
+r_variant_06	reads	read_variant	34.5	34.5	13.7	0.0		A
+r_variant_13	reads	read_variant	34.5	34.5	9.8	0.0		A
+r_split_end	reads	split_read	37.0	41.0	6.8	0.0		A
+r_split_start	reads	split_read	27.0	31.0	6.8	0.0		A
+r_joined	reads	junction_arc	41.0	27.0	6.8	3.0	read joined head to tail	A
+r_variant_key	reads	key	61.8	61.8	11.8	0.0	copy difference on a minority of reads	A
+p_note	panel	note	100.0	100.0	46.0	0.0	schematic, not data	A

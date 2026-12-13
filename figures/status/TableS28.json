@@ -1,0 +1,62 @@
+{
+ "product_id": "TableS28",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "de_results",
+   "path": "results/expression/de_results.tsv",
+   "kind": "tsv",
+   "sha256": "1766a8fe3f565294b48ef52fcdc215df771e3c14d61770b320879e0c6012de7e",
+   "mtime": "2026-12-12T06:23:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/04_tximport_deseq2.R"
+  },
+  {
+   "name": "tsol_gb_crosswalk",
+   "path": "data/proteomes/tsol_gb__tsol_wbps.crosswalk.validated.tsv",
+   "kind": "tsv",
+   "sha256": "36617ce0c5420c2dcf482eebf2cadec3c4063b8657f6ce84617c22c83e83a3fb",
+   "mtime": "2026-12-13T11:04:51-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/11_integration/01_validate_crosswalk.py"
+  },
+  {
+   "name": "stage_timing",
+   "path": "manifests/regeneration_timings.tsv",
+   "kind": "tsv",
+   "sha256": "2c62aee7f248d3d7f41eb089b3516378f54a469036633ca1c142180d7564a7dd",
+   "mtime": "2026-12-13T11:05:13-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "final integration (data handover 2026-12-13)"
+  }
+ ],
+ "notes": [
+  "TableS28: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_methods.py",
+ "time": "2026-12-13T11:21:10-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS28.docx",
+  "tables/TableS28.lint.json",
+  "tables/TableS28.md",
+  "tables/TableS28.xlsx",
+  "tables/TableS28_A.tsv",
+  "tables/TableS28_B.tsv",
+  "tables/TableS28_C.tsv",
+  "tables/TableS28_D.tsv"
+ ],
+ "superseded": []
+}

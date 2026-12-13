@@ -227,6 +227,52 @@ def tool(name: str, required: bool = True):
     return _paths().tool(name, required=required)
 
 
+def conda_base(required: bool = True):
+    """conda installation prefix (S3-23): key conda_base (ADHESOME_CONDA_BASE > config/paths.local.yml > paths.yml),
+    else the prefix of $CONDA_EXE (set by `conda activate`), else `conda info --base` of the conda on PATH.
+    Unresolved: PathKeyError (required=True) or None. Never reads a hard-coded prefix."""
+    val, _ = _paths().lookup("conda_base")
+    if not val:
+        exe = os.environ.get("CONDA_EXE")
+        if exe:
+            val = os.path.dirname(os.path.dirname(exe))
+    if not val:
+        c = shutil.which("conda")
+        if c:
+            try:
+                val = subprocess.run([c, "info", "--base"], capture_output=True, text=True, timeout=60).stdout.strip()
+            except Exception:  # noqa: BLE001
+                val = None
+    if not val and required:
+        raise PathKeyError("conda prefix unknown: export ADHESOME_CONDA_BASE=<conda prefix>, set `conda_base:` in "
+                           "config/paths.local.yml, or activate conda (CONDA_EXE)")
+    return val or None
+
+
+def env_prefix(logical: str, required: bool = True):
+    """<conda base>/envs/<name of env_<logical> in config/paths.yml>, e.g. env_prefix('adhesome-quant')."""
+    base = conda_base(required=required)
+    return os.path.join(base, "envs", _paths().env_name(logical)) if base else None
+
+
+def env_bin(logical: str, required: bool = True):
+    """bin/ directory of a logical conda environment (see env_prefix)."""
+    pre = env_prefix(logical, required=required)
+    return os.path.join(pre, "bin") if pre else None
+
+
+def env_tool(name: str, logical: str) -> str:
+    """Executable `name` of a logical environment, resolved WITHOUT raising (safe at import time, S3-23):
+    ADHESOME_TOOL_<NAME> > tool_<name> of config/paths.local.yml / paths.yml (explicit values only) >
+    <conda base>/envs/<env>/bin/<name> > the bare name (looked up on PATH when it is run)."""
+    key = "tool_" + name
+    val, src = _paths().lookup(key)
+    if val and src in ("env", "local", "config"):
+        return str(val)
+    b = env_bin(logical, required=False)
+    return os.path.join(b, name) if b else name
+
+
 def tool_version(exe: str, timeout: float = 10.0) -> str:
     name = os.path.basename(exe)
     args = TOOL_VERSION_ARGS.get(name, ["--version"])

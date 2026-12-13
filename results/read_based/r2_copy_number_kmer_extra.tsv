@@ -1,0 +1,19 @@
+library	platform	busco_kmer_baseline	feature	contig	n_kmers	n_kmers_unique_in_assembly	frac_kmers_multicopy_in_assembly	median_count_all	copies_all_kmers	copies_iqr_lo	copies_iqr_hi	copies_unique_kmers	kmer_usable
+SRR646564	Illumina HiSeq 2000	16	CDS|tsol_wbps:L119	pathogen_TSM_contig_04413	372	208	0.4409	62	3.875	2.125	5.75	3.688	yes
+SRR646564	Illumina HiSeq 2000	16	CDS|tsol_wbps:O185	pathogen_TSM_contig_09015	144	0	1	91	5.688	2.125	6.188	NA	yes
+SRR646564	Illumina HiSeq 2000	16	CDS|tsol_wbps:O186	pathogen_TSM_contig_09345	117	33	0.7179	94	5.875	4.125	6.312	2.938	yes
+SRR646564	Illumina HiSeq 2000	16	CDS|tsol_wbps:L011	pathogen_TSM_contig_00794	477	473	0.008386	20	1.25	1.125	1.5	1.25	yes
+SRR646564	Illumina HiSeq 2000	16	CDS|tsol_wbps:L014	pathogen_TSM_contig_00794	586	534	0.08874	23	1.438	1.188	1.75	1.375	yes
+SRR646564	Illumina HiSeq 2000	16	CDS|tsol_wbps:L047	pathogen_TSM_contig_01377	666	665	0.001502	19	1.188	1.062	1.438	1.188	yes
+SRR524725	Illumina GA IIx	22	CDS|tsol_wbps:L119	pathogen_TSM_contig_04413	372	208	0.4409	109.5	4.977	2.682	7.466	4.523	yes
+SRR524725	Illumina GA IIx	22	CDS|tsol_wbps:O185	pathogen_TSM_contig_09015	144	0	1	172	7.818	2.852	8.648	NA	yes
+SRR524725	Illumina GA IIx	22	CDS|tsol_wbps:O186	pathogen_TSM_contig_09345	117	33	0.7179	183	8.318	5.364	8.818	4.455	yes
+SRR524725	Illumina GA IIx	22	CDS|tsol_wbps:L011	pathogen_TSM_contig_00794	477	473	0.008386	35	1.591	1.273	2	1.591	yes
+SRR524725	Illumina GA IIx	22	CDS|tsol_wbps:L014	pathogen_TSM_contig_00794	586	534	0.08874	43	1.955	1.455	2.591	1.818	yes
+SRR524725	Illumina GA IIx	22	CDS|tsol_wbps:L047	pathogen_TSM_contig_01377	666	665	0.001502	42	1.909	1.682	2.216	1.909	yes
+SRR650708	Illumina HiSeq 2000	11	CDS|tsol_wbps:L119	pathogen_TSM_contig_04413	372	208	0.4409	48.5	4.409	2.818	6.932	4.273	yes
+SRR650708	Illumina HiSeq 2000	11	CDS|tsol_wbps:O185	pathogen_TSM_contig_09015	144	0	1	76	6.909	3	8	NA	yes
+SRR650708	Illumina HiSeq 2000	11	CDS|tsol_wbps:O186	pathogen_TSM_contig_09345	117	33	0.7179	82	7.455	5.636	8.182	3.636	yes
+SRR650708	Illumina HiSeq 2000	11	CDS|tsol_wbps:L011	pathogen_TSM_contig_00794	477	473	0.008386	17	1.545	1.273	1.727	1.455	yes
+SRR650708	Illumina HiSeq 2000	11	CDS|tsol_wbps:L014	pathogen_TSM_contig_00794	586	534	0.08874	14	1.273	1	1.818	1.273	yes
+SRR650708	Illumina HiSeq 2000	11	CDS|tsol_wbps:L047	pathogen_TSM_contig_01377	666	665	0.001502	11	1	0.7273	1.545	1	yes

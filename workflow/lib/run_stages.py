@@ -10,7 +10,10 @@ outputs, environment, dependencies). Modes (exactly one; default --dry-run):
   --execute      run the selected stages' commands in order inside the stage's conda env (first env listed),
                  stop at the first failure. Refuses: stages without a single command; GPU stages without --gpu;
                  stages 03_*/07_* while the production driver lock is held; stages with an unset required path key.
-Selection: --stage ID (repeatable), --from ID, --to ID (default: all).
+Selection: --stage ID (repeatable), --from ID, --to ID, --pass 1|2 (default: all).
+Two-pass order (S3-03): column `pass` (1, 2, 1+2) and `feedback_inputs` (inputs written by a LATER stage: stage-11
+outputs read by pass-2 steps, and step-level back edges); --list and --dry-run print the pass sequence. The cheap
+regeneration of every table after a membership freeze is workflow/regenerate_all.sh (workflow/REGENERATE.md).
 """
 from __future__ import annotations
 
@@ -45,6 +48,27 @@ def read_stages(path: Path) -> list[dict]:
 
 def split_list(s: str | None) -> list[str]:
     return [x.strip() for x in (s or "").split(";") if x.strip() and x.strip() != "-"]
+
+
+def passes(r: dict) -> set[str]:
+    """{'1'}, {'2'}, {'1', '2'} or set() ('-' / missing column: a stage outside the two-pass sequence)"""
+    return {x for x in (r.get("pass") or "").split("+") if x in ("1", "2")}
+
+
+def two_pass_lines(rows) -> list[str]:
+    p1 = [r["stage_id"] for r in rows if "1" in passes(r)]
+    p2 = [r["stage_id"] for r in rows if "2" in passes(r)]
+    if not p1 and not p2:
+        return []
+    out = [f"# pass 1 (row order; feedback inputs taken from the previous state or skipped): {' -> '.join(p1) or '-'}",
+           f"# pass 2 (after the first 11_integration; re-runs the steps that read stage-11 outputs, then 11 again): "
+           f"{' -> '.join(p2) or '-'}",
+           "# verify: a third pass must change nothing (workflow/regenerate_all.sh --pass verify; workflow/REGENERATE.md)"]
+    fb = [(r["stage_id"], x) for r in rows for x in split_list(r.get("feedback_inputs"))]
+    if fb:
+        out.append(f"# feedback inputs (column feedback_inputs): {len(fb)} in {len({s for s, _ in fb})} stages; "
+                   f"details: --dry-run, manifests/stage_graph_edges.tsv")
+    return out
 
 
 def select(rows, stages, frm, to):
@@ -108,11 +132,13 @@ def driver_guard(P: ap.Paths, probe: bool) -> tuple[bool, str]:
 
 def cmd_list(rows):
     w = [max(len(r["stage_id"]) for r in rows), 22, 6, 4, 18]
-    print(f"{'stage':<{w[0]}}  {'env':<{w[1]}}  {'gpu':<{w[2]}}  {'net':<{w[3]}}  {'status':<{w[4]}}  depends_on")
+    print(f"{'stage':<{w[0]}}  {'pass':<4}  {'env':<{w[1]}}  {'gpu':<{w[2]}}  {'net':<{w[3]}}  {'status':<{w[4]}}  depends_on")
     for r in rows:
-        print(f"{r['stage_id']:<{w[0]}}  {r['conda_env']:<{w[1]}}  {r['needs_gpu']:<{w[2]}}  {r.get('needs_network', ''):<{w[3]}}  "
-              f"{r['status']:<{w[4]}}  {r.get('depends_on', '')}")
+        print(f"{r['stage_id']:<{w[0]}}  {r.get('pass') or '-':<4}  {r['conda_env']:<{w[1]}}  {r['needs_gpu']:<{w[2]}}  "
+              f"{r.get('needs_network', ''):<{w[3]}}  {r['status'][:w[4]]:<{w[4]}}  {r.get('depends_on', '')}")
     print(f"# {len(rows)} stages (workflow/stages.tsv; details: --dry-run)")
+    for ln in two_pass_lines(rows):
+        print(ln)
     return 0
 
 
@@ -131,6 +157,10 @@ def cmd_dry_run(rows, P: ap.Paths, root: Path):
             no_cmd.append(sid)
             print("   NOTE: no single command; --execute refuses this stage")
         print(f"   depends on: {r.get('depends_on') or '-'}")
+        if "pass" in r:
+            print(f"   pass: {r.get('pass') or '-'}")
+            for x in split_list(r.get("feedback_inputs")):
+                print(f"   feedback input: {x}")
         ins = split_list(r["inputs"])
         miss = [p for p in ins if not resolve(p, root)]
         print(f"   inputs: {len(ins) - len(miss)}/{len(ins)} present")
@@ -159,6 +189,8 @@ def cmd_dry_run(rows, P: ap.Paths, root: Path):
     print(f"# dry run: {len(rows)} stage(s); with missing inputs: {len(n_missing_inputs)} "
           f"({' '.join(n_missing_inputs) or '-'}); without a single command: {len(no_cmd)} ({' '.join(no_cmd) or '-'}). "
           f"Nothing was executed.")
+    for ln in two_pass_lines(rows):
+        print(ln)
     return 0
 
 
@@ -223,12 +255,16 @@ def main(argv=None) -> int:
     a.add_argument("--stage", action="append", default=None, metavar="ID")
     a.add_argument("--from", dest="frm", default=None, metavar="ID")
     a.add_argument("--to", default=None, metavar="ID")
+    a.add_argument("--pass", dest="pass_", choices=("1", "2"), default=None,
+                   help="only the stages of this pass (column `pass`; '1+2' is in both)")
     a.add_argument("--gpu", action="store_true", help="allow stages that need a GPU (with --execute)")
     a.add_argument("--stages", type=Path, default=REPO / "workflow" / "stages.tsv",
                    help="stage table (default workflow/stages.tsv; tests use a toy table)")
     a.add_argument("--root", type=Path, default=REPO, help="directory the stage commands run in (default: repo root)")
     args = a.parse_args(argv)
     rows = select(read_stages(args.stages), args.stage, args.frm, args.to)
+    if args.pass_:
+        rows = [r for r in rows if args.pass_ in passes(r)]
     P = ap.Paths(REPO)
     if args.list:
         return cmd_list(rows)

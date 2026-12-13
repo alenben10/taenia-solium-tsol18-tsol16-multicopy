@@ -1,0 +1,168 @@
+--- a/workflow/11_integration/intlib.py	2026-12-12 13:42:39.363564988 -0500
++++ b/workflow/11_integration/intlib.py	2026-12-12 13:42:39.363665199 -0500
+@@ -201,7 +201,9 @@
+ # disk, so the next upstream schema change fails loudly instead of silently.
+ INPUTS = {
+     # module 10 (antigen family), final round-1 membership
+-    "family_union": (AF / "family_union_genes.tsv",
++    # frozen membership (S3-04): the module-10 union table, frozen with count_class / in_* columns; read only after
++    # the loader has verified config/frozen/SHA256SUMS (load_family_union)
++    "family_union": (REPO / "config" / "frozen" / "family_membership.tsv",
+                      ["gene_id", "tag", "species", "protein", "length", "family_class", "family_class_incl_same_species",
+                       "call_depends_on_same_species_exclusion", "architecture", "canonical_small_antigen", "unit_order",
+                       "n_units", "n_OAF_units", "n_oncA_like_units", "n_generic_units", "units", "integrity_flags",
+@@ -262,8 +264,6 @@
+                                                    "onco_full_evalue"]),
+     "m09_antigen_check": (ORTH / "antigen_family_check.tsv", ["gene_id", "family_member", "phmmer_best_dom_score",
+                                                               "familyHMM_best_dom_score", "hog_N0"]),
+-    "r0_members": (AF_R0 / "proteome_family_members.tsv", ["tag", "gene_id", "confidence"]),
+-    "r0_onca": (AF_R0 / "proteome_oncA_like.tsv", ["tag", "gene_id"]),
+     "r0_profile": (AF_R0 / "profile_specificity.tsv", ["tag", "protein", "category", "core_minus_background_bits"]),
+     # module 06 (expression), calibrated
+     "egg_evidence": (EXPR / "egg_evidence_genes.tsv",
+@@ -427,7 +427,7 @@
+ MEMBER_CLASSES = ("OAF_only", "OAF_oncA_mixed", "oncA_like_only")
+ COUNTING_RULE = (
+     "counting rule (module 11, round 1): every gene is counted once, in one of three mutually exclusive classes of the "
+-    "module-10 unit-level rule (family_union_genes.tsv): OAF_only (>= 1 OAF unit, no oncA-like unit; family_class "
++    "module-10 unit-level rule (frozen: config/frozen/family_membership.tsv): OAF_only (>= 1 OAF unit, no oncA-like unit; family_class "
+     "OAF_member), OAF_oncA_mixed (both unit types), oncA_like_only (family_class oncA_like). 'OAF unit-bearing genes' "
+     "= OAF_only + OAF_oncA_mixed (the family's gene count); 'oncA-like unit-bearing genes' = oncA_like_only + "
+     "OAF_oncA_mixed; the two overlap by the mixed genes and are never added; union = OAF_only + OAF_oncA_mixed + "
+@@ -438,15 +438,19 @@
+ def load_family_union(tags=None):
+     """Final round-1 membership with the exclusive counting class (`count_class`). Fails on duplicate genes or an
+     unknown family_class."""
++    import sys as _sys
++    _sys.path.insert(0, str(REPO / "workflow" / "lib"))
++    import family_membership as _fm
++    _fm.freeze_id()                                  # verifies SHA256SUMS of the freeze; raises on mismatch
+     u = read_input("family_union", dtype={"gene_id": str})
+     if tags is not None:
+         u = u[u.tag.isin(tags)]
+     bad = sorted(set(u.family_class) - set(COUNT_CLASS))
+     if bad:
+-        raise ValueError(f"family_union_genes.tsv: unknown family_class {bad}")
++        raise ValueError(f"frozen membership: unknown family_class {bad}")
+     dup = u[u.duplicated(["tag", "gene_id"], keep=False)]
+     if len(dup):
+-        raise ValueError(f"family_union_genes.tsv: genes listed twice: {dup[['tag', 'gene_id']].values.tolist()[:5]}")
++        raise ValueError(f"frozen membership: genes listed twice: {dup[['tag', 'gene_id']].values.tolist()[:5]}")
+     u = u.copy()
+     u["count_class"] = u.family_class.map(COUNT_CLASS)
+     u["canonical_small_antigen"] = u.canonical_small_antigen.astype(str).str.lower().eq("true")
+--- a/workflow/11_integration/02_antigen_reconcile.py	2026-12-12 13:42:39.364697701 -0500
++++ b/workflow/11_integration/02_antigen_reconcile.py	2026-12-12 13:42:39.364749632 -0500
+@@ -68,8 +68,10 @@
+     Uw = U[U.tag == W].set_index("gene_id")
+     prof = read_input("profile_r1", dtype={"gene_id": str})
+     profw = prof[prof.tag == W].set_index("gene_id")
+-    r0m = read_input("r0_members"); r0m = r0m[r0m.tag == W].set_index("gene_id")
+-    r0o = read_input("r0_onca"); r0o = set(r0o[r0o.tag == W].gene_id)
++    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
++    import family_membership as _fm      # round-0 baseline = named version of the frozen-membership loader (S3-04)
++    r0m = _fm.oaf_members_frame(W, version="round0", dtype={"gene_id": str})[["tag", "gene_id", "confidence"]].set_index("gene_id")
++    r0o = _fm.gene_sets(W, version="round0")["oncA_like"]
+     r0p = read_input("r0_profile"); r0p = r0p[r0p.tag == W].copy()
+     r0p["gene_id"] = r0p.protein.str.split("|").str[1]
+     r0p = r0p.set_index("gene_id")
+--- a/workflow/11_integration/03b_comparative_effects.py	2026-12-12 13:42:39.365625941 -0500
++++ b/workflow/11_integration/03b_comparative_effects.py	2026-12-12 13:42:39.365665690 -0500
+@@ -3,7 +3,7 @@
+ scope/stats team's code (workflow/08_adhesome/51_comparative_effects.py; nothing is re-implemented here).
+ 
+     python workflow/08_adhesome/51_comparative_effects.py --genes-table results/integrated/work/all_species_adhesome_canonical.tsv \
+-        --oaf-members results/antigen_family/proteome_family_members.tsv --onca-like results/antigen_family/proteome_oncA_like.tsv \
++        --membership current \
+         --main-prefix integrated_canonical.
+ 
+ 51 writes into results/adhesome/ (its output directory is fixed); the prefixed files are MOVED to
+@@ -42,8 +42,7 @@
+     DEST.mkdir(parents=True, exist_ok=True)
+     canon = WORK / "all_species_adhesome_canonical.tsv"
+     cmd = ["nice", "-n", "10", sys.executable, "-B", str(REPO / "workflow/08_adhesome/51_comparative_effects.py"),
+-           "--genes-table", relpath(canon), "--oaf-members", relpath(AF / "proteome_family_members.tsv"),
+-           "--onca-like", relpath(AF / "proteome_oncA_like.tsv"), "--main-prefix", PREFIX]
++           "--genes-table", relpath(canon), "--membership", "current", "--main-prefix", PREFIX]
+     env = dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1", PYTHONHASHSEED="0")
+     print("+", " ".join(cmd), file=sys.stderr)
+     subprocess.run(cmd, check=True, cwd=REPO, env=env)
+--- a/workflow/11_integration/05_orthology_recompute.py	2026-12-12 13:42:39.366426316 -0500
++++ b/workflow/11_integration/05_orthology_recompute.py	2026-12-12 13:42:39.366471690 -0500
+@@ -98,8 +98,7 @@
+     # ---------------- the ONE pre-specified comparison (module-09 script 13, called; 21 round-0 tests withdrawn)
+     tag = ".integrated_canonical"
+     cmd = ["nice", "-n", "10", sys.executable, "-B", str(REPO / "workflow/09_orthology/13_enrichment_prespecified.py"),
+-           "--oaf-members", relpath(AF / "proteome_family_members.tsv"),
+-           "--onca-like", relpath(AF / "proteome_oncA_like.tsv"), "--out-tag", tag]
++           "--membership", "current", "--out-tag", tag]
+     print("+", " ".join(cmd), file=sys.stderr)
+     subprocess.run(cmd, check=True, cwd=REPO, env=dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1"),
+                    stderr=subprocess.DEVNULL)
+--- a/workflow/11_integration/04b_data_dictionary.py	2026-12-12 13:42:39.367174642 -0500
++++ b/workflow/11_integration/04b_data_dictionary.py	2026-12-12 13:42:39.367221543 -0500
+@@ -13,7 +13,7 @@
+ 
+ M08 = ("08 adhesome", "results/adhesome/tsol_adhesome_genes.tsv; data/interpro/adhesome_work/*")
+ M11R = ("11 integration (module-08 rules re-applied, round-1 OAF)", "results/integrated/work/all_species_adhesome_canonical.tsv")
+-M10 = ("10 antigen family (round 1)", "results/antigen_family/family_union_genes.tsv; profile_specificity.tsv; locus_membership_r1*.tsv")
++M10 = ("10 antigen family (round 1)", "config/frozen/family_membership.tsv (frozen module-10 membership); results/antigen_family/profile_specificity.tsv; locus_membership_r1*.tsv")
+ WPE = ("11a gene models (WP-E, evidence-graded selection, via intlib.load_model_overrides)",
+        "results/integrated/gene_models/model_selection.tsv; model_features_all.tsv; model_integrity.tsv; family_member_table.tsv")
+ M09 = ("09 orthology", "results/orthology/tsol_gene_orthology.tsv")
+--- a/workflow/11_integration/07_consistency_checks.py	2026-12-12 13:42:39.368014387 -0500
++++ b/workflow/11_integration/07_consistency_checks.py	2026-12-12 13:42:39.368071927 -0500
+@@ -92,7 +92,7 @@
+     add("C03", "oncosphere-antigen family (OAF) size, T. solium WBPS",
+         "round 0: results/adhesome/SUMMARY.md; results/orthology/SUMMARY.md; results/antigen_family/SUMMARY.md (round 0)",
+         "55 labelled / 40 strict class (08); 54 (09); 34 proteins (10, whole-protein test)",
+-        "results/antigen_family/family_union_genes.tsv (round-1 unit rule), intlib counting rule",
++        "config/frozen/family_membership.tsv (frozen round-1 unit rule), intlib counting rule",
+         f"OAF unit-bearing {w.OAF_unit_bearing} (OAF_only {w.OAF_only} + OAF_oncA_mixed {w.OAF_oncA_mixed}); oncA-like "
+         f"unit-bearing {w.oncA_like_unit_bearing} (oncA_like_only {w.oncA_like_only} + mixed {w.OAF_oncA_mixed}); union "
+         f"{w.union_members}; family_associated_noFnIII {w.family_associated_noFnIII} (not members); canonical small "
+@@ -106,7 +106,7 @@
+     for t in ["tsag", "tasi", "tmul", "htae", "emul", "egra", "mcor"]:
+         r = fc.loc[t]
+         add(f"C03.{t}", f"OAF size in {t}", "results/adhesome (module-08 homology label)", f"08 label: {int(lab.get(t, 0))}",
+-            "results/antigen_family/family_union_genes.tsv", f"OAF unit-bearing {r.OAF_unit_bearing} (mixed {r.OAF_oncA_mixed}); "
++            "config/frozen/family_membership.tsv", f"OAF unit-bearing {r.OAF_unit_bearing} (mixed {r.OAF_oncA_mixed}); "
+             f"oncA-like unit-bearing {r.oncA_like_unit_bearing}; union {r.union_members}", False, "resolved_round1",
+             "module-08 label counts mixed the two groups; the round-1 counts replace them everywhere in module 11.",
+             "resolved_here", parent="C03")
+@@ -184,7 +184,7 @@
+     pr = ab.predicted_recall_frozen_rule.get("hmic", "")
+     add("C11", "OAF outside Taeniidae", "results/orthology/SUMMARY.md section 5 (M. corti 3 members) / results/adhesome "
+         "(M. corti 2-5 hits); round-0 resolution: 'the vaccine-antigen family is Taeniidae-restricted'", "3 / 5; 'restricted'",
+-        "results/antigen_family/family_union_genes.tsv; absence_statement_by_species.tsv; detection_limit.tsv",
++        "config/frozen/family_membership.tsv; results/antigen_family/absence_statement_by_species.tsv; detection_limit.tsv",
+         f"OAF unit-bearing genes outside Taeniidae: {int(sum(fc.loc[x].OAF_unit_bearing for x in nt))} in {len(nt)} non-taeniid "
+         f"gene sets (+ 0 in the extra genomes after removing the D. caninum contaminant contigs); oncA-like unit-bearing in "
+         f"M. corti: {int(fc.loc['mcor'].oncA_like_unit_bearing)}; predicted recall of an orthologue at the "
+@@ -229,7 +229,7 @@
+     mwl = read_input("members_without_locus")
+     mw = mwl[(mwl.assembly == "tsol_wbps") & mwl.gene_id.str.startswith("TsM_")]
+     nol = mw[mw.has_locus.astype(str) != "True"]
+-    add("C15", "module 10: protein members vs genomic loci (WBPS)", "round 0: proteome_family_members.tsv vs family_loci.tsv",
++    add("C15", "module 10: protein members vs genomic loci (WBPS)", "round 0: module-10 OAF member table vs family_loci.tsv",
+         "34 protein members; 52 core loci; members without locus / loci whose model fails the test",
+         "results/antigen_family/members_without_locus.tsv",
+         f"WBPS genes of the union: {len(mw)}; without a locus: {len(nol)} ("
+@@ -319,7 +319,7 @@
+         "-", "adhesome adds the GenBank re-annotation of the same T. solium genome (record only; species policy)", True,
+         "explained", "consistent", "explained")
+     add("C26", "TsM_000847900 label", "earlier audit ('oncosphere-specific antigen')", "oncosphere-specific",
+-        "workflow/06_expression/README.md; family_union_genes.tsv",
++        "workflow/06_expression/README.md; config/frozen/family_membership.tsv",
+         f"IPR008860 Taeniidae antigen (8-kDa type); in OAF union: {'TsM_000847900' in set(U.gene_id)}", False,
+         "resolved_here", "Not an oncosphere antigen and not in the OAF (8-kDa family: host-interface panel).", "resolved_here")
+     # ---- C27 To18 copy number in T. multiceps (round-0 resolution was in the wrong direction)
+@@ -389,7 +389,7 @@
+     add("C32", "T. multiceps 'OAF_all' in the cross-species stage table", "results/xspecies_expression/family_vs_baseline.tsv "
+         "and SUMMARY.md T4 (gene_set OAF_all)", f"OAF_all n = {int(xb.n_genes)}: "
+         f"{int(xb.n_enriched_expressed)}/{int(xb.n_expressed)} expressed enriched",
+-        "results/xspecies_expression/family_calls_by_revised_class.tsv; family_union_genes.tsv",
++        "results/xspecies_expression/family_calls_by_revised_class.tsv; config/frozen/family_membership.tsv",
+         f"OAF_member {int(tm.n_members['OAF_member'])} genes + OAF_oncA_mixed {int(tm.n_members['OAF_oncA_mixed'])}; "
+         f"OAF unit-bearing enriched/expressed = {int(tm.n_oncosphere_enriched['OAF_member'] + tm.n_oncosphere_enriched['OAF_oncA_mixed'])}/"
+         f"{int(tm.n_expressed['OAF_member'] + tm.n_expressed['OAF_oncA_mixed'])}", False, "explained",

@@ -1,0 +1,34 @@
+model_id	exon_order	assembly	contig	start	end	strand	exon_length	cds_part	gff_phase_of_first_cds_base	evidence_junction_to_next
+r2:TsM_000120000:3prime_fragment_FnIII_tail	1	tsol_wbps	pathogen_TSM_contig_02710	2223	2537	-	315	2223-2535	0	intron 2005-2222: pooled unique RNA-seq 364, EST 1 (round-1 model_intron_evidence.tsv); GU338867.1 block 2223-2537,1695-2004
+r2:TsM_000120000:3prime_fragment_FnIII_tail	2	tsol_wbps	pathogen_TSM_contig_02710	1695	2004	-	310	1910-2004	2	NA (last exon)
+r2:TsM_000501100:3prime_fragment	1	tsol_wbps	pathogen_TSM_contig_00392	75034	75157	-	124	75034-75157	0	intron 74818-75033: RNA-seq 10 pooled unique, EST, 9 published B-form cDNAs (round-1 table)
+r2:TsM_000501100:3prime_fragment	2	tsol_wbps	pathogen_TSM_contig_00392	74710	74817	-	108	74720-74817	2	NA (last exon)
+r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	1	tsol_wbps	pathogen_TSM_contig_03884	2282	2351	+	70	2282-2351	0	tsol_wbps intron of the selected model
+r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	2	tsol_wbps	pathogen_TSM_contig_03884	2636	2937	+	302	2636-2937	2	exon continues on tsol_mex:MIEF01008406.1 (no intron; same exon across the tsol_wbps contig end)
+r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	3	tsol_mex	MIEF01008406.1	2969	2969	+	1	2969-2969	0	NA (last exon)
+r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	4	tsol_mex	MIEF01008406.1	3186	3283	+	98	3186-3283	2	NA (last exon)
+r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	1	tsol_wbps	pathogen_TSM_contig_02359	6954	7023	+	70	6954-7023	0	tsol_wbps intron of the selected model
+r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	2	tsol_wbps	pathogen_TSM_contig_02359	7225	7508	+	284	7225-7508	2	exon continues on tsol_mex:MIEF01007566.1 (no intron; same exon across the tsol_wbps contig end)
+r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	3	tsol_mex	MIEF01007566.1	36753	36792	+	40	36753-36792	0	tsol_mex:MIEF01007566.1 intron (GT890936.1)
+r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	4	tsol_mex	MIEF01007566.1	36973	37046	+	74	36973-37046	2	NA (last exon)
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	1	tsol_wbps	pathogen_TSM_contig_00794	1232	1301	-	70	1232-1301	0	tsol_wbps intron of the selected model
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	2	tsol_wbps	pathogen_TSM_contig_00794	724	1023	-	300	724-1023	2	tsol_wbps intron of the selected model
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	3	tsol_wbps	pathogen_TSM_contig_00794	11	180	-	170	11-180	2	exon continues on tsol_mex:MIEF01007009.1 (no intron; same exon across the tsol_wbps contig end)
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	4	tsol_mex	MIEF01007009.1	41256	41376	+	121	41256-41376	0	NA (last exon)
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	5	tsol_mex	MIEF01007009.1	41593	41690	+	98	41593-41690	2	NA (last exon)
+r2:joined:L028_5prime+TsM_000120000:GU338867_type	1	tsol_wbps	pathogen_TSM_contig_01079	23756	24047	+	292	23756-24047	0	intron 24048-24277: 1 EST (GT893206.1, caveat library)
+r2:joined:L028_5prime+TsM_000120000:GU338867_type	2	tsol_wbps	pathogen_TSM_contig_01079	24278	24580	+	303	24278-24580	2	intron 24581-24803: RNA_supported (pooled unique 0, EST 1 caveat-library only)
+r2:joined:L028_5prime+TsM_000120000:GU338867_type	3	tsol_wbps	pathogen_TSM_contig_01079	24804	25121	+	318	24804-25121	2	cross-contig junction pathogen_TSM_contig_01079:25121+>pathogen_TSM_contig_02710:2537-: X0021;X0056;X0107
+r2:joined:L028_5prime+TsM_000120000:GU338867_type	4	tsol_wbps	pathogen_TSM_contig_02710	2223	2537	-	315	2223-2537	2	intron 2005-2222: pooled unique RNA-seq 364, EST 1 (round-1 model_intron_evidence.tsv); GU338867.1 block 2223-2537,1695-2004
+r2:joined:L028_5prime+TsM_000120000:GU338867_type	5	tsol_wbps	pathogen_TSM_contig_02710	1695	2004	-	310	1910-2004	2	NA (last exon)
+r2:joined:L119+TsM_000501100:TSO45-1C_form	1	tsol_wbps	pathogen_TSM_contig_04413	1034	1103	-	70	1034-1103	0	cross-contig junction pathogen_TSM_contig_04413:1034->pathogen_TSM_contig_00392:74817-: X0024;X0116
+r2:joined:L119+TsM_000501100:TSO45-1C_form	2	tsol_wbps	pathogen_TSM_contig_00392	74720	74817	-	98	74720-74817	2	NA (last exon)
+r2:joined:TsM_000085200+TsM_000120000:GU338867_type	1	tsol_wbps	pathogen_TSM_contig_01079	24328	24580	+	253	24328-24580	0	intron 24581-24803: RNA_supported (pooled unique 0, EST 1 caveat-library only)
+r2:joined:TsM_000085200+TsM_000120000:GU338867_type	2	tsol_wbps	pathogen_TSM_contig_01079	24804	25121	+	318	24804-25121	2	cross-contig junction pathogen_TSM_contig_01079:25121+>pathogen_TSM_contig_02710:2537-: X0021;X0056;X0107
+r2:joined:TsM_000085200+TsM_000120000:GU338867_type	3	tsol_wbps	pathogen_TSM_contig_02710	2223	2537	-	315	2223-2537	2	intron 2005-2222: pooled unique RNA-seq 364, EST 1 (round-1 model_intron_evidence.tsv); GU338867.1 block 2223-2537,1695-2004
+r2:joined:TsM_000085200+TsM_000120000:GU338867_type	4	tsol_wbps	pathogen_TSM_contig_02710	1695	2004	-	310	1910-2004	2	NA (last exon)
+r2:partial:contig_08084+TsM_000120000:GT892185_type	1	tsol_wbps	pathogen_TSM_contig_08084	388	707	-	320	388-706	0	cross-contig junction pathogen_TSM_contig_08084:388->pathogen_TSM_contig_02710:2537-: X0052;X0121
+r2:partial:contig_08084+TsM_000120000:GT892185_type	2	tsol_wbps	pathogen_TSM_contig_02710	2223	2537	-	315	2223-2537	2	intron 2005-2222: pooled unique RNA-seq 364, EST 1 (round-1 model_intron_evidence.tsv); GU338867.1 block 2223-2537,1695-2004
+r2:partial:contig_08084+TsM_000120000:GT892185_type	3	tsol_wbps	pathogen_TSM_contig_02710	1695	2004	-	310	1910-2004	2	NA (last exon)
+r2:tsol_wbps:L119:5prime_fragment_SP_FnIII	1	tsol_wbps	pathogen_TSM_contig_04413	1034	1103	-	70	1034-1103	0	intron 853-1033: published cDNAs AF267115.1 and the A-form TSO45 mRNAs (exact splice)
+r2:tsol_wbps:L119:5prime_fragment_SP_FnIII	2	tsol_wbps	pathogen_TSM_contig_04413	550	852	-	303	550-852	2	NA (last exon)

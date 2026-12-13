@@ -20,7 +20,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from intlib import (ADH, ADHW, AF, EXPR, GENEMODELS, MAN, NAMED_ANTIGENS, ORTH, OUT, REPO, TAGS, WBPS_GFF,  # noqa: E402
+from intlib import (ADH, ADHW, AF, EXPR, GENEMODELS, MAN, NAMED_ANTIGENS, ORTH, OUT, READS, REPO, TAGS, WBPS_GFF,  # noqa: E402
                     family_class_counts, fix_ids_for, load_family_union, read_input, summary_fixes, tso45_4b_occurrences, tsv,
                     whole_sentences, write_tsv)
 
@@ -92,7 +92,7 @@ def main():
     add("C03", "oncosphere-antigen family (OAF) size, T. solium WBPS",
         "round 0: results/adhesome/SUMMARY.md; results/orthology/SUMMARY.md; results/antigen_family/SUMMARY.md (round 0)",
         "55 labelled / 40 strict class (08); 54 (09); 34 proteins (10, whole-protein test)",
-        "results/antigen_family/family_union_genes.tsv (round-1 unit rule), intlib counting rule",
+        "config/frozen/family_membership.tsv (frozen round-1 unit rule), intlib counting rule",
         f"OAF unit-bearing {w.OAF_unit_bearing} (OAF_only {w.OAF_only} + OAF_oncA_mixed {w.OAF_oncA_mixed}); oncA-like "
         f"unit-bearing {w.oncA_like_unit_bearing} (oncA_like_only {w.oncA_like_only} + mixed {w.OAF_oncA_mixed}); union "
         f"{w.union_members}; family_associated_noFnIII {w.family_associated_noFnIII} (not members); canonical small "
@@ -105,10 +105,13 @@ def main():
     lab = m08all[m08all.families.fillna("").str.contains("taeniid_onco_antigen")].groupby("species_tag").size()
     for t in ["tsag", "tasi", "tmul", "htae", "emul", "egra", "mcor"]:
         r = fc.loc[t]
-        add(f"C03.{t}", f"OAF size in {t}", "results/adhesome (module-08 homology label)", f"08 label: {int(lab.get(t, 0))}",
-            "results/antigen_family/family_union_genes.tsv", f"OAF unit-bearing {r.OAF_unit_bearing} (mixed {r.OAF_oncA_mixed}); "
+        add(f"C03.{t}", f"OAF size in {t}", "results/adhesome (module-08 " + ("label: frozen membership, S3-04)"
+            if "family_count_class" in m08all.columns else "homology label)"), f"08 label: {int(lab.get(t, 0))}",
+            "config/frozen/family_membership.tsv", f"OAF unit-bearing {r.OAF_unit_bearing} (mixed {r.OAF_oncA_mixed}); "
             f"oncA-like unit-bearing {r.oncA_like_unit_bearing}; union {r.union_members}", False, "resolved_round1",
-            "module-08 label counts mixed the two groups; the round-1 counts replace them everywhere in module 11.",
+            ("module-08 label = the frozen OAF set since S3-04 (equal to the round-1 count)." if "family_count_class"
+             in m08all.columns else "module-08 label counts mixed the two groups; the round-1 counts replace them "
+             "everywhere in module 11."),
             "resolved_here", parent="C03")
     # ---- C04 / C05 adhesome sizes and predicted-extracellular counts
     adi = ad.copy()
@@ -119,9 +122,12 @@ def main():
         "results/adhesome/tsol_adhesome_genes.tsv (module 08) vs results/integrated/adhesome_counts_canonical.tsv (round 1)",
         f"module 08: {len(adi)}, {adi.in_strict.sum()} ({adi.in_strict_uniform.sum()}); round 1: permissive {t.permissive_new}, "
         f"strict {t.strict_new} (T. solium topology), {t.strict_uniform_new} (uniform cross-species topology)",
-        False, "superseded", "Module-08 numbers reproduce from its own table but use the round-0 family label; the "
-        "canonical round-1 values replace them. Every key number names its topology (key_numbers.tsv: '__tsol_topology' "
-        "vs '__uniform_xspecies').", "superseded")
+        False, "superseded", ("Module 08 assigns the OAF family from the frozen membership (S3-04): its table equals the "
+        "canonical round-1 recount (03_recompute_adhesome.py identity check)." if "family_count_class" in m08all.columns
+        and (len(adi), int(adi.in_strict.sum())) == (int(t.permissive_new), int(t.strict_new)) else
+        "Module-08 numbers reproduce from its own table but use the round-0 family label; the "
+        "canonical round-1 values replace them.") + " Every key number names its topology (key_numbers.tsv: "
+        "'__tsol_topology' vs '__uniform_xspecies').", "superseded")
     surf = G.surface_candidate == "yes"
     nchg = int((G.selected_protein_differs_from_wbps19 == "yes").sum())
     add("C05", "adhesion-type domain predicted extracellular (T. solium)", "results/adhesome/SUMMARY.md section 1",
@@ -184,7 +190,7 @@ def main():
     pr = ab.predicted_recall_frozen_rule.get("hmic", "")
     add("C11", "OAF outside Taeniidae", "results/orthology/SUMMARY.md section 5 (M. corti 3 members) / results/adhesome "
         "(M. corti 2-5 hits); round-0 resolution: 'the vaccine-antigen family is Taeniidae-restricted'", "3 / 5; 'restricted'",
-        "results/antigen_family/family_union_genes.tsv; absence_statement_by_species.tsv; detection_limit.tsv",
+        "config/frozen/family_membership.tsv; results/antigen_family/absence_statement_by_species.tsv; detection_limit.tsv",
         f"OAF unit-bearing genes outside Taeniidae: {int(sum(fc.loc[x].OAF_unit_bearing for x in nt))} in {len(nt)} non-taeniid "
         f"gene sets (+ 0 in the extra genomes after removing the D. caninum contaminant contigs); oncA-like unit-bearing in "
         f"M. corti: {int(fc.loc['mcor'].oncA_like_unit_bearing)}; predicted recall of an orthologue at the "
@@ -229,7 +235,7 @@ def main():
     mwl = read_input("members_without_locus")
     mw = mwl[(mwl.assembly == "tsol_wbps") & mwl.gene_id.str.startswith("TsM_")]
     nol = mw[mw.has_locus.astype(str) != "True"]
-    add("C15", "module 10: protein members vs genomic loci (WBPS)", "round 0: proteome_family_members.tsv vs family_loci.tsv",
+    add("C15", "module 10: protein members vs genomic loci (WBPS)", "round 0: module-10 OAF member table vs family_loci.tsv",
         "34 protein members; 52 core loci; members without locus / loci whose model fails the test",
         "results/antigen_family/members_without_locus.tsv",
         f"WBPS genes of the union: {len(mw)}; without a locus: {len(nol)} ("
@@ -283,11 +289,11 @@ def main():
     add("C21", "orthology enrichment tests", "results/orthology/adhesion_enrichment_tests.tsv (round 0: 21 tests)",
         "'lineage_specific_robust' and 'lineage_specific_robust AND no_host' reported as separate tests",
         "results/integrated/adhesion_enrichment_prespecified_canonical.tsv",
-        f"module-09 table rows all superseded: {sup}; one pre-specified comparison: {int(p0.test_with)}/"
+        f"module-09 table rows all superseded: {sup}; one comparison defined in response to review: {int(p0.test_with)}/"
         f"{int(p0.test_with + p0.test_without)} vs {int(p0.bg_with)}/{int(p0.bg_with + p0.bg_without)}, OR "
         f"{p0.odds_ratio_conditional_mle} (95 % CI {p0.or_ci95_lo}-{p0.or_ci95_hi})", False, "superseded",
         "All 21 tests (incl. the circular and wrong-background ones) are withdrawn (R3-15); module 11 keeps the single "
-        "pre-specified odds ratio with its CI, computed on the canonical table.", "explained")
+        "odds ratio of the one comparison defined in response to review, with its CI, computed on the canonical table (descriptive; S3-17).", "explained")
     sm = tsv(ADH / "comparative_stats.tsv")
     fx = sm[(sm.definition == "permissive") & (sm.family_id == "fn3_excl_onco_antigen")].n_tsol_wbps.iloc[0]
     rr = st[(st.definition == "permissive") & (st.family_id == "fn3_excl_onco_antigen")].iloc[0]
@@ -319,7 +325,7 @@ def main():
         "-", "adhesome adds the GenBank re-annotation of the same T. solium genome (record only; species policy)", True,
         "explained", "consistent", "explained")
     add("C26", "TsM_000847900 label", "earlier audit ('oncosphere-specific antigen')", "oncosphere-specific",
-        "workflow/06_expression/README.md; family_union_genes.tsv",
+        "workflow/06_expression/README.md; config/frozen/family_membership.tsv",
         f"IPR008860 Taeniidae antigen (8-kDa type); in OAF union: {'TsM_000847900' in set(U.gene_id)}", False,
         "resolved_here", "Not an oncosphere antigen and not in the OAF (8-kDa family: host-interface panel).", "resolved_here")
     # ---- C27 To18 copy number in T. multiceps (round-0 resolution was in the wrong direction)
@@ -341,21 +347,21 @@ def main():
         "Taenia genome' statement is made; the 18-kDa clade is recovered in every tree run but below the support threshold.",
         "recorded_over_interpretation")
     # ================================================================== NEW items (round 1)
-    rc = read_input("readcn").set_index("target_id")
-    unit = rc.loc[[i for i in rc.index if "TSOL18_tandem_unit" in i][0]]
-    c16 = rc.loc[[i for i in rc.index if i.startswith("CONTIG|") and "02541" in i] or
-                 [i for i in rc.index if "02541" in i and rc.loc[i, "class"] == "antigen_contig"]].iloc[0]
+    # round 2: copy numbers are the joint estimates of module 12's key table (ruling 10; no integer, no five-library
+    # median ending at the GA IIx value); read at run time from results/read_based/r2_key_numbers.tsv
+    rk = pd.read_csv(READS / "r2_key_numbers.tsv", sep="\t", dtype=str, keep_default_na=False).set_index("name").value
+    u18 = rk["r2read_headline_tsol18_copy_number"]
+    c16 = rk["r2read_jl__TSOL16_contig__depth_allele_fraction_five_libraries__continuous_N"]
     l18 = cp[(cp.assembly_tag.str.startswith("tsol")) & (cp.type == "18K")].n_genome_loci.tolist()
     l16 = cp[(cp.assembly_tag.str.startswith("tsol")) & (cp.type == "16K")].n_genome_loci.tolist()
     add("C28", "TSOL18 / TSOL16 copy number: assemblies vs read depth", "results/antigen_family/type18_type16_copies_by_species.tsv "
         "(module 10)", f"one 18K locus per T. solium assembly ({l18}); one 16K locus ({l16})",
-        "results/read_based/copy_number_cross_library.tsv (module 12)",
-        f"TSOL18 tandem unit {unit.median_5:.1f} ({unit.min_5:.1f}-{unit.max_5:.1f}) copies per haploid genome; TSOL16 "
-        f"contig {c16.median_5:.1f} ({c16.min_5:.1f}-{c16.max_5:.1f}); five-library median (range)", False, "explained",
-        "Both are right: every assembly collapses the TSOL18 and TSOL16 copies onto one locus on a short contig, and read "
-        "depth shows a collapsed multi-copy array (TSOL18 ~5 copies compatible with depth and the Y69 allele fraction; "
-        "TSOL16 ~4 with one B-type copy). Copy numbers come from reads, not from loci; module 10 says the same "
-        "('copy number unknown from assemblies').")
+        "results/read_based/r2_key_numbers.tsv (module 12, round 2)",
+        f"TSOL18 unit: {u18}; TSOL16 contig {c16} copies per haploid genome (joint estimate, depth and TSOL16B read "
+        "fraction)", False, "explained",
+        "Both are right: every assembly collapses the TSOL18 and TSOL16 copies onto one locus on a short contig, and reads "
+        "show collapsed multi-copy loci (joint estimates over libraries; no integer copy number is reported, ruling 10). "
+        "Copy numbers come from reads, not from loci; module 10 says the same ('copy number unknown from assemblies').")
     est = read_input("est_share")
     e = est[est.clone_lib.str.startswith("SAMN00168559")].iloc[0]
     add("C29", "EST 'cysticercus' library vs cyst RNA-seq", "dbEST library SAMN00168559 (stage 'Cysticerca')",
@@ -367,13 +373,18 @@ def main():
         "expression of the antigens. What the library contained is not decidable from dbEST or the paper (owner: ask the "
         "authors; round 2).")
     fp = read_input("family_precision")
-    fpa = fp[(fp.locus_set == "clean") & (fp.region == "all") & (fp.family == "ALL_pfam_defined")].iloc[0]
-    add("C30", "family label of genome-wide loci", "round-0 plan of join_loci.py (raw per-target family vote joined as the "
-        "locus family)", "locus_family__<ds> = best-target family label", "results/loci_validation/bench_family_precision_tsol_wbps_production_evalue.tsv",
-        f"label precision {fpa.family_precision_strict:.3f} ({int(fpa.gene_has_family_pfam_strict)} of {int(fpa.n_annotated_loci)} "
-        "annotated clean loci of Pfam-defined families sit on a gene with that family's domain)", False, "resolved_here",
-        "join_loci.py never emits the inherited label; it joins the domain-confirmed family and the operator's "
-        "adhesome_set flag only (281 loci, 15 novel).")
+    fsel = (fp.locus_set == "clean") & (fp.region == "all") & (fp.family == "ALL_pfam_defined")
+    fpo = fp[fsel & (fp.loci_rule == "production_rule(evalue)") & (fp.measure == "old_library_vote")].iloc[0]
+    fpn = fp[fsel & (fp.loci_rule == "fixed_rule(bits63_43)") & (fp.measure == "domain_family_locus")].iloc[0]
+    add("C30", "family label of genome-wide loci", "round-0 plan of join_loci.py (raw per-target library vote joined as the "
+        "locus family)", f"library-vote label precision {fpo.family_precision_strict:.3f} ({int(fpo.gene_has_family_pfam_strict)} "
+        f"of {int(fpo.n_annotated_loci)} annotated clean loci of Pfam-defined families sit on a gene with that family's domain)",
+        "results/loci_next/benchmark/bench_family_precision_tsol_wbps.tsv",
+        f"family_locus (domain found on the locus) precision {fpn.family_precision_strict:.3f} ({int(fpn.gene_has_family_pfam_strict)} "
+        f"of {int(fpn.n_annotated_loci)})", False, "resolved_here",
+        "join_loci.py (round 2) reads only the fixed-rule tables of results/loci_next and joins family_locus; the "
+        "library_vote_* columns are never read; no per-family locus count is reported. The new figure measures agreement "
+        "between locus and gene model on a small denominator (the locus abstains where no domain is found).")
     act = G.activation_responsive == "yes"
     acnt = read_input("activation").activation_responsive.eq("yes").sum()
     add("C31", "activation-responsive genes", "round 0: results/adhesome/SUMMARY.md; module-11 key numbers",
@@ -389,7 +400,7 @@ def main():
     add("C32", "T. multiceps 'OAF_all' in the cross-species stage table", "results/xspecies_expression/family_vs_baseline.tsv "
         "and SUMMARY.md T4 (gene_set OAF_all)", f"OAF_all n = {int(xb.n_genes)}: "
         f"{int(xb.n_enriched_expressed)}/{int(xb.n_expressed)} expressed enriched",
-        "results/xspecies_expression/family_calls_by_revised_class.tsv; family_union_genes.tsv",
+        "results/xspecies_expression/family_calls_by_revised_class.tsv; config/frozen/family_membership.tsv",
         f"OAF_member {int(tm.n_members['OAF_member'])} genes + OAF_oncA_mixed {int(tm.n_members['OAF_oncA_mixed'])}; "
         f"OAF unit-bearing enriched/expressed = {int(tm.n_oncosphere_enriched['OAF_member'] + tm.n_oncosphere_enriched['OAF_oncA_mixed'])}/"
         f"{int(tm.n_expressed['OAF_member'] + tm.n_expressed['OAF_oncA_mixed'])}", False, "explained",
@@ -411,19 +422,31 @@ def main():
         "threshold; whether these two genes are transcribed in eggs is for team expression (single-exon / unspliced).")
     v2p = INPUTS_V1 = (REPO / "data/search_validation/rerun_tsol_wbps/loci_evalue/validation/tsol_wbps_loci_final.tsv")
     vv = pd.read_csv(v2p, sep="\t", usecols=["adhesome_set_v1", "high_confidence_v1"], low_memory=False) if v2p.exists() else None
+    sr = pd.read_csv(REPO / "results/loci_next/tsol_wbps/tsol_wbps.sensitivity_rules.tsv", sep="\t")
+    srf = sr[sr.is_fixed_rule.astype(str) == "True"].iloc[0]
     add("C35", "support rule v1 on the E-value-anchor loci", str(INPUTS_V1.relative_to(REPO)),
-        ("adhesome_set_v1 " + str(int(vv.adhesome_set_v1.astype(str).eq('True').sum()))) if vv is not None else "n/a",
-        "results/loci_validation/classes_confidence_tsol_wbps.tsv (bits_v1)", "277 adhesome-set loci under v1 (bit-score loci)",
+        ("set under v1 of the E-value rerun: " + str(int(vv.adhesome_set_v1.astype(str).eq('True').sum()))) if vv is not None else "n/a",
+        "results/loci_next/tsol_wbps/tsol_wbps.sensitivity_rules.tsv (fixed rule: bits63/43 + v1)",
+        f"{int(srf.domain_confirmed_set)} domain-confirmed-set loci, {int(srf.high_confidence)} high-confidence loci under the fixed rule",
         False, "explained", "The E-value rerun was validated without support clusters (its log: 'v1 novel support is False "
-        "for every locus'), so its v1 columns are not a result; module 11 takes v1 only from the validation team's "
-        "classes tables.")
-    add("C36", "'71 OAF loci' in read depth vs module 10 round 1", "results/read_based/depth_headlines.md section 4 "
-        "(family_dosage.tsv; frozen locus list targets.tsv)", "all 71 OAF loci = 52 modelled + 19 ORF-only fragments (round-0 list)",
-        "results/antigen_family/family_copy_number.tsv (round 1)", f"round-1 WBPS OAF loci: {int(oa.genome_loci_total['tsol_wbps'])} "
-        f"miniprot + {int(oa.genome_orf_only_fragments['tsol_wbps'])} ORF-only", False, "open_round2",
-        "Same number, different sets: the read-depth dosage tiers are conditional on the round-0 locus list; module 12 "
-        "keyed every table on WBPS coordinates so it can be re-joined to the round-1 loci (round 2). Per-row read-depth "
-        "values in the master are joined by coordinates and are valid for the rows they overlap.")
+        "for every locus'), so its v1 columns are not a result; module 11 takes the fixed rule (bit-score anchors + v1) "
+        "and its sensitivity rows only from results/loci_next.")
+    # round 2 (final integration): the round-1 note depth_headlines.md was moved to results/read_based/superseded_round1/
+    # by module 12 (C2); the current dosage is on the frozen final loci (read SUMMARY section 5, read key table)
+    n88 = int(rk["r2read_dosage__all_OAF_88__all_loci__n_loci"])
+    add("C36", "'71 OAF loci' in read depth vs module 10 round 1", "results/read_based/superseded_round1/"
+        "depth_headlines.round1_note_pvalues_removed.md section 4 (round-1 note; family_dosage on the round-0 list)",
+        "all 71 OAF loci = 52 modelled + 19 ORF-only fragments (round-0 list)",
+        "results/antigen_family/family_copy_number.tsv (round 1); results/read_based/SUMMARY.md section 5 and "
+        "r2_key_numbers.tsv (module 12, round 2)", f"round-1 WBPS OAF loci: {int(oa.genome_loci_total['tsol_wbps'])} "
+        f"miniprot + {int(oa.genome_orf_only_fragments['tsol_wbps'])} ORF-only; round-2 read dosage on {n88} frozen OAF loci",
+        False, "superseded",
+        "Same number, different sets in round 1: the read-depth dosage tiers were conditional on the round-0 locus list. "
+        f"Round 2: module 12 re-joined its tables to the frozen membership and reports dosage on the {n88} final OAF loci "
+        "(results/read_based/SUMMARY.md section 5, key r2read_dosage__all_OAF_88__*); the round-1 note is kept only under "
+        "results/read_based/superseded_round1/. The family variant tables of module 12 still cover the regions of the "
+        "round-0 list (read SUMMARY section 9). Per-row read-depth values in the master are joined by coordinates and "
+        "are valid for the rows they overlap.")
     # ================================================================== WP-E gene-model items (integration phase 2)
     summ10_lines = (AF / "SUMMARY.md").read_text().split("\n")
     shift_txt = [i for i, l_ in enumerate(summ10_lines, 1) if "acceptor by 3 nt" in l_]

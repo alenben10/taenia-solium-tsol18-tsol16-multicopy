@@ -1,0 +1,19 @@
+metric	value
+dataset	negctrl_rev_c50
+n_target_sequences	444769
+n_orfs_searched	196165
+n_orfs_with_hit	211
+n_alignments	1494
+pass1_max_seqs	4000
+pass1_n_orfs_prefilter_full	196151
+pass1_max_hits_per_orf	55
+saturation_rule	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)
+pass1_n_orfs_saturated	2
+pass2_n_orfs_researched	2
+pass2_max_seqs	444769
+pass2_uncapped	yes
+pass2_alignments_gained	6
+max_hits_per_orf_final	55
+n_orfs_full_prefilter_with_hits_not_researched	209
+max_hits_among_not_researched	55
+deepest_accepted_rank_among_not_researched	1913

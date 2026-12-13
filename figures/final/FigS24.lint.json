@@ -1,0 +1,310 @@
+{
+ "figure_id": "FigS24",
+ "script": "workflow/18_figures/figS_comparator_oaf_genes.py",
+ "script_sha256": "9d51bae037b0fef1e4cec8e104878f0f7f30425ae55875afdea81d1500d5d48f",
+ "width_mm": 170.0,
+ "height_mm": 175.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   80.0,
+   7.2
+  ],
+  "words": 78,
+  "max_annotation_words": 11,
+  "counted_texts": [
+   {
+    "text": "T. multiceps, named types and nearest type",
+    "words": 7,
+    "kind": "head"
+   },
+   {
+    "text": "T. multiceps, unnamed and mixed",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "E. multilocularis",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "18K",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "16K",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "45W/Tso31",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "nearest type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "split or disrupted model",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "mixed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "split or disrupted model",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 0",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "EM95",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "EG95",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "nearest type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "mixed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "EG95-1, -6, -5, -4",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "EG95",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "nearest type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "0 TPM",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "excluded run: not assessed",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "split or disrupted gene model: TPM not a reliable per-gene value",
+    "words": 11,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'split or disrupted gene model: TPM not a'",
+   "message": "11 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "78 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/xspecies_expression/fig_family_stage_data.tsv",
+   "sha256": "f5463e85bc24f3b08259d975c63b60674b8c684bb64da27db3b68f7b1d5c360d",
+   "mtime": 1797176155.8153968
+  },
+  {
+   "path": "results/xspecies_expression/family_calls_by_revised_class.tsv",
+   "sha256": "7817c15b6d2dd909ec89510a1e126dc1b615ff38c9f3c7a7e30b1f79893fdd19",
+   "mtime": 1797176153.9643075
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  },
+  {
+   "path": "results/antigen_family/phylogeny_r1_tips.tsv",
+   "sha256": "845937e488f8ba1e550792de7277dd1ae668b2503b5181d5103c7be389cf2939",
+   "mtime": 1797158425.1472719
+  }
+ ],
+ "files": {
+  "data": "FigS24_data.tsv",
+  "pdf": "FigS24.pdf",
+  "svg": "FigS24.svg",
+  "png": "FigS24.png",
+  "tif": "FigS24.tif"
+ },
+ "data_sha256": "ca28417ab128459937fc98b5ed7305b0cf3247ecf422379227e24bfd3c7d1eea",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS24.grey.png",
+  "protan": "previews/FigS24.protan.png",
+  "deutan": "previews/FigS24.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

@@ -1,0 +1,66 @@
+{
+ "product_id": "FigS3",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "gc_bias_curves",
+   "path": "results/read_based/gc_bias_curves.tsv",
+   "kind": "tsv",
+   "sha256": "da1ad5905e486c55d1216bfbfc7647a8c87b25ea20bf99fbf2d226f9f1034ed4",
+   "mtime": "2026-12-13T10:39:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/12_copy_number.py"
+  },
+  {
+   "name": "gc_diagnostic_windows",
+   "path": "results/read_based/r2_gc_diagnostic_windows.tsv",
+   "kind": "tsv",
+   "sha256": "1f80afcfacd75b8c17a9de7a6d3717cb36a69f7529c84f99f2d4d64e1ee8825e",
+   "mtime": "2026-12-12T14:33:55-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/43_gc_diagnostic.py"
+  },
+  {
+   "name": "library_reproducibility",
+   "path": "results/read_based/library_reproducibility.tsv",
+   "kind": "tsv",
+   "sha256": "a3b04fc5177c0ff108c5d5ede27a572c5ef21c86aef16a9ef7c1789c2304c334",
+   "mtime": "2026-12-13T10:45:24-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/16_cross_library.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_library_gc.py",
+ "time": "2026-12-13T11:19:08-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS3.lint.json",
+  "figures/final/FigS3.pdf",
+  "figures/final/FigS3.png",
+  "figures/final/FigS3.svg",
+  "figures/final/FigS3.tif",
+  "figures/final/FigS3_data.tsv"
+ ],
+ "superseded": []
+}

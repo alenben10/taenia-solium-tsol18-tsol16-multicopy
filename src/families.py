@@ -1,3 +1,4 @@
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 """Protein family classification and reference FASTA counting utilities.
 
 Preserves the exact matching modes used across the original scripts:

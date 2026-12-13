@@ -1,0 +1,20 @@
+dataset	family_locus	precedence	basis	n_loci	n_clean	n_hc	n_domain_confirmed_set	n_novel	n_domain_confirmed_set_novel	n_domain_confirmed_set_novel_te_pass	n_loci_with_family_on_locus	n_hc_with_family_on_locus
+tsol_hua	taeniid_onco_antigen	1.0	oaf_unit_rule	54	46	24	24	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	54	24
+tsol_hua	protocadherin	2.0	pfam_domain	12	12	12	12	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	12	12
+tsol_hua	cadherin	3.0	pfam_domain	30	30	30	30	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	41	41
+tsol_hua	integrin	4.0	pfam_domain	4	4	4	4	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	4	4
+tsol_hua	adhesion_gpcr	6.0	pfam_domain	2	2	2	2	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	2	2
+tsol_hua	claudin	8.0	pfam_domain	2	2	2	2	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	2	2
+tsol_hua	laminin	9.0	pfam_domain	5	5	5	5	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	5	5
+tsol_hua	lectin_ctype	13.0	pfam_domain	2	2	2	2	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	2	2
+tsol_hua	collagen	16.0	pfam_domain	11	2	11	11	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	11	11
+tsol_hua	vinculin_talin	19.0	pfam_domain	4	4	4	4	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	4	4
+tsol_hua	tsp1	20.0	pfam_domain	7	7	7	7	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	7	7
+tsol_hua	cub	21.0	pfam_domain	10	10	10	10	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	10	10
+tsol_hua	ldla	22.0	pfam_domain	6	6	6	6	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	7	7
+tsol_hua	vwa	23.0	pfam_domain	2	2	2	2	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	2	2
+tsol_hua	igsf	24.0	pfam_domain	49	49	48	48	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	53	52
+tsol_hua	oncA_like_fn3	24.5	oncA_like_unit_rule	25	25	15	15	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	25	15
+tsol_hua	fn3	25.0	pfam_domain	24	24	22	22	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	67	60
+tsol_hua	egf	26.0	pfam_domain	24	24	21	21	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation	28	25
+tsol_hua	family_unconfirmed		none	4959	3495	842	0	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation		

@@ -1,0 +1,80 @@
+{
+ "product_id": "TableS10",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "heldout_specificity",
+   "path": "results/antigen_family/r2_heldout_specificity.tsv",
+   "kind": "tsv",
+   "sha256": "24926a2a8b54980d830795aef6e8d10520680530803ce6e4cf80f5a713f6b4bf",
+   "mtime": "2026-12-12T13:01:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/52_r2_heldout_specificity.py"
+  },
+  {
+   "name": "boundary_leave_one_out",
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "kind": "tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": "2026-12-12T13:00:19-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "boundary_linkage",
+   "path": "results/antigen_family/r2_boundary_linkage.tsv",
+   "kind": "tsv",
+   "sha256": "47ddcbafeab901e81bb1dab5a23f5e46368cf081592147758c90db49b32da0de",
+   "mtime": "2026-12-12T13:00:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "boundary_grid",
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "kind": "tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  },
+  {
+   "name": "boundary_member_robustness",
+   "path": "results/antigen_family/r2_boundary_member_robustness.tsv",
+   "kind": "tsv",
+   "sha256": "20d6040a3fb7b1cbf4f902e074115ac8e3e1b2c808e13735ea7e963476fd32b6",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  }
+ ],
+ "notes": [
+  "TableS10: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_boundary.py",
+ "time": "2026-12-13T11:20:12-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS10.docx",
+  "tables/TableS10.lint.json",
+  "tables/TableS10.md",
+  "tables/TableS10.tsv"
+ ],
+ "superseded": []
+}

@@ -28,8 +28,8 @@ Task 2 (S1-11) - the bracketed outgroup intervals of the array positions shared 
 Outputs (results/antigen_family/): r2_synteny_groups_positional.tsv, r2_synteny_key_numbers.tsv,
   r2_synteny_positional_absence.tsv, r2_synteny_interval_genes.tsv, r2_synteny_outgroup_summary.tsv,
   r2_synteny_mcorti_gene_positions.tsv, figH_positional_absence_data.tsv;
-  intermediates data/antigen_family/r2/synteny/ (rederived_anchor_hits.tsv, rederived_intervals.tsv,
-  table_mentions.tsv).
+  intermediates data/antigen_family/r2/synteny/ (group_rows_classified.tsv, rederived_anchor_hits.tsv,
+  rederived_intervals.tsv).
 Run (repository root, env adhesome): nice -n 10 python3 -I workflow/10_antigen_family/55_r2_synteny_positional.py
 """
 import collections, gzip, re

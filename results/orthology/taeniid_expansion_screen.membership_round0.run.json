@@ -24,23 +24,23 @@
  "inputs": {
   "annotation": {
    "exists": true,
-   "md5": "7e8d0a41737b7c9831ffc9e5e3e80b69",
+   "md5": "d6805495b96553923902ac2532e4e89d",
    "path": "results/orthology/tsol_gene_annotation_genomewide.tsv"
+  },
+  "family_membership": {
+   "baseline_of": "freeze2",
+   "freeze_id": "round0",
+   "path": "data/antigen_family/round0_snapshot/results_antigen_family",
+   "sha256": {
+    "proteome_family_members.tsv": "bbae3b5894e07250eb6023b96e20c873ecf466fc23b7de4ddb5d0d2affe2557d",
+    "proteome_oncA_like.tsv": "e5a2945924823d4ba83fd94c8f1cc7d94eb3750e359d8e918e9933713e9998e1"
+   },
+   "version": "round0"
   },
   "links_cache": {
    "exists": true,
    "md5": "18445c5845a50d8278c7f11590e09c44",
    "path": "data/orthology/screens/cestode_crossOG_links.tsv.gz"
-  },
-  "oaf_members": {
-   "exists": true,
-   "md5": "069a833e4a65fa58b8bb783ee5ed0916",
-   "path": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_family_members.tsv"
-  },
-  "onca_like": {
-   "exists": true,
-   "md5": "a968cac64e602c9578e7b355af98be6e",
-   "path": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_oncA_like.tsv"
   },
   "panel_membership": {
    "exists": true,

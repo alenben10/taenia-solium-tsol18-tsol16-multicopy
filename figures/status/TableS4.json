@@ -1,0 +1,99 @@
+{
+ "product_id": "TableS4",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "xsp_named_type_copy_number",
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "kind": "tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2; S2-06)"
+  },
+  {
+   "name": "xsp18k_unit_summary",
+   "path": "results/read_based/r2_xsp_18K_unit_summary.tsv",
+   "kind": "tsv",
+   "sha256": "d49b9603b3e3546eaca610a3022b2d65cf81671c61f6eabfe219b2daa59d381a",
+   "mtime": "2026-12-12T14:51:34-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/62_xsp_unit_other_genomes.py (WP2-B, B2)"
+  },
+  {
+   "name": "type18_16_copies",
+   "path": "results/antigen_family/type18_type16_copies_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "b886a9cc08f317dd8b5136d497214f0026a265fbb0d1a9dd2cc6895f62d22756",
+   "mtime": "2026-12-12T05:23:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/41_tip_loci.py"
+  },
+  {
+   "name": "key_numbers_tmul_pacbio",
+   "path": "results/read_based/r2_tmul_pacbio_array_summary.tsv",
+   "kind": "tsv",
+   "sha256": "9abe6bdaa190d1511df193516c351f97abc725f430bc85cb61e1603f3c17d895",
+   "mtime": "2026-12-12T14:52:21-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py"
+  },
+  {
+   "name": "tmul_array_reconciliation",
+   "path": "results/read_based/r2_tmul_array_reconciliation.tsv",
+   "kind": "tsv",
+   "sha256": "c6a68fcf0a85ee555b9d60f04fa3d4627e3d52ad176749d52e60403e5100f4f6",
+   "mtime": "2026-12-12T20:53:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/76_tmul_reconcile.py (WP2-B, B2)"
+  },
+  {
+   "name": "reads_xspecies_runs",
+   "path": "manifests/reads_xspecies_runs.tsv",
+   "kind": "tsv",
+   "sha256": "48d5044ab87fb5b835843b0ab380f28ef45574099b759315f582ddedbd2e3da2",
+   "mtime": "2026-12-12T13:57:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/60_xspecies_download.sh"
+  }
+ ],
+ "notes": [
+  "TableS4: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/tables/ts_unit_species.py",
+ "time": "2026-12-13T11:20:06-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS4.docx",
+  "tables/TableS4.lint.json",
+  "tables/TableS4.md",
+  "tables/TableS4.tsv"
+ ],
+ "superseded": []
+}

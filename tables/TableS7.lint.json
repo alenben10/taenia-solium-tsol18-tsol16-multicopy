@@ -1,0 +1,139 @@
+{
+ "table_id": "TableS7",
+ "title": "Which libraries share a genotype; variation between the sequenced genotypes",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 214,
+   "n_columns": 10,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "part",
+    "libraries",
+    "site_set",
+    "measure",
+    "count",
+    "out_of",
+    "callable_mb",
+    "per_mb",
+    "interval",
+    "fraction"
+   ],
+   "widths_mm": [
+    39.3,
+    47.5,
+    18.0,
+    19.1,
+    19.3,
+    43.3,
+    24.1,
+    39.5,
+    17.0
+   ]
+  }
+ ],
+ "n_rows": 214,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Libraries are named by genotype, platform and run accession; the three Illumina libraries are Mexican genotype A, GA IIx (SRR524725), Peruvian genotype 1, HiSeq paired-end (SRR646564) and Peruvian genotype 1, HiSeq mate-pair (SRR650708). The two Peruvian genotype 1 libraries are one genotype; the homozygous differences between the two sequenced genotypes are the opposite homozygous sites between Mexican genotype A and Peruvian genotype 1.",
+   "WBPS19, the reference assembly and gene set (PRJNA170813; Mexican reference genotype). Other base, a base other than the WBPS19 base. Mb, megabase pairs of callable sequence (jointly callable in both libraries for a pair).",
+   "95 % interval: block-bootstrap interval of the rate per Mb (parts A and B). Fraction = count / out of; Out of is the number of sites (or reads) scored.",
+   "Part C uses sites defined by the Illumina libraries; a 454 library that carries the other base at most sites does not share the genotype that defined them. Part D: assemblies are named by accession only.",
+   "Part E counts variant sites by class at the family loci of the final sets (5 loci of an earlier list that are not in the final sets are left out). Classes come from read fractions and depth relative to single-copy depth; an intermediate read fraction in collapsed sequence can be a difference between copies or a heterozygous site.",
+   "Part F: differences between assemblies at family loci, classified by the reads of the seven genomic libraries."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "diversity_genomewide",
+   "path": "results/read_based/diversity_genomewide.tsv",
+   "kind": "tsv",
+   "sha256": "38c3d0dee53079026b83c8252bd934ebe25e9688184ccd3e1769ae41316f2976",
+   "mtime": "2026-12-12T04:34:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/23_diversity.py"
+  },
+  {
+   "name": "sample_identity",
+   "path": "results/read_based/sample_identity.tsv",
+   "kind": "tsv",
+   "sha256": "25d1ca746d29bb7e937a351033a2304c3f999c2c4039f6b0ed2cea99e5f34459",
+   "mtime": "2026-12-12T04:37:05-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/24_identity.py"
+  },
+  {
+   "name": "variants_family_loci",
+   "path": "results/read_based/variants_family_loci.tsv",
+   "kind": "tsv",
+   "sha256": "5d99b45217d404696a3baabf878d26449f2bc83668da96773dc797448c7df8d7",
+   "mtime": "2026-12-13T10:47:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/32_classify_sites.py"
+  },
+  {
+   "name": "isolate_genotypes",
+   "path": "results/read_based/isolate_genotypes.tsv",
+   "kind": "tsv",
+   "sha256": "e9f3df75bc73955325b705b481840f9a762f9f322133673dc5af71a61d8855c0",
+   "mtime": "2026-12-13T10:47:24-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/33_summaries.py"
+  },
+  {
+   "name": "assembly_snv_read_check",
+   "path": "results/read_based/assembly_snv_read_check.tsv",
+   "kind": "tsv",
+   "sha256": "1bb4f16b99b78c8947b66dbd9261f6a88df4e723d950a63c71989fdb0a40cdc0",
+   "mtime": "2026-12-13T10:47:30-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/33_summaries.py"
+  }
+ ],
+ "time": "2026-12-13T11:22:16-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS7.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

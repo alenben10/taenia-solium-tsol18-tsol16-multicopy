@@ -198,12 +198,17 @@ def test_no_forbidden_columns_and_dictionary_complete():
 
 @needs_out
 def test_forbidden_words_absent_from_values():
-    # the wording-rules table and the list of label occurrences in other teams' files quote the forbidden words by design
-    exempt = {"nomenclature_wording_rules.tsv", "nomenclature_label_occurrences.tsv"}
+    # the wording-rules table, the list of label occurrences in other teams' files and the round-2 nomenclature /
+    # literature tables quote the forbidden words by design (they record what the sources say and what not to write)
+    exempt = {"nomenclature_wording_rules.tsv", "nomenclature_label_occurrences.tsv",
+              "nomenclature_literature_facts.tsv", "nomenclature_synonyms.tsv"}
     for p in sorted(OUT.rglob("*.tsv")):
         if p.name in exempt or "work" in p.relative_to(OUT).parts:
             continue
-        txt = pd.read_csv(p, sep="\t", dtype=str).fillna("").to_csv(sep="\t", index=False, header=False).lower()
+        d = pd.read_csv(p, sep="\t", dtype=str).fillna("")
+        # published_* columns of the member table quote the curated literature file (config/published_experimental_results.tsv)
+        d = d[[c for c in d.columns if not c.startswith("published_")]]
+        txt = d.to_csv(sep="\t", index=False, header=False).lower()
         assert "surface" not in txt, p.name
         assert "no host homologue" not in txt, p.name
 
@@ -217,7 +222,7 @@ def test_selected_models_translate_to_stored_proteins():
 
 @needs_out
 def test_restored_genes_not_curated():
-    S = pd.read_csv(OUT / "model_selection.tsv", sep="\t").set_index("unit_id")
+    S = G.read_round1("model_selection.tsv").set_index("unit_id")
     for g in ("TsM_000120000", "TsM_000334200"):
         assert not S.loc[g, "model_selected"].startswith("curated:")
     assert S.loc["TsM_000390400", "model_selected"] == "curated:tsol_wbps:L050"
@@ -225,7 +230,7 @@ def test_restored_genes_not_curated():
 
 @needs_out
 def test_lead_review_fixbacks_on_outputs():
-    S = pd.read_csv(OUT / "model_selection.tsv", sep="\t").set_index("unit_id")
+    S = G.read_round1("model_selection.tsv").set_index("unit_id")
     assert S.loc["TsM_000085200", "model_selected"] == "WBPS:TsM_000085200"
     assert S.loc["TsM_000085200", "model_support_strength"] == "marginal_only"
     assert S.loc["TsM_000085200", "needs_manual_review"] == "yes"
@@ -249,3 +254,95 @@ def test_lead_review_fixbacks_on_outputs():
     T = pd.read_csv(OUT / "family_member_table.tsv", sep="\t")
     for c in ("model_evidence_sources", "model_support_strength", "needs_manual_review"):
         assert c in T.columns and T[c].notna().all()
+
+
+# ------------------------------------------------------------------ round 2: curated nomenclature / literature tables
+CURATED = G.ROOT / "config/nomenclature_synonyms_curated.tsv"
+LIT_FACTS = G.ROOT / "config/literature_facts.tsv"
+PUB_RESULTS = G.ROOT / "config/published_experimental_results.tsv"
+LEVELS = ("bibliographic_record_checked", "abstract_read", "full_text_read", "quoted_from_referee_not_checked")
+
+
+def _tsv(p):
+    return pd.read_csv(p, sep="\t", dtype=str, keep_default_na=False)
+
+
+def test_curated_synonyms_required_names_and_levels():
+    C = _tsv(CURATED)
+    for n in ("Tsol15", "TAF (Taenia adhesion family)", "ToW3S", "TASI18", "Ts45W, Ts45S, Ts45W/2",
+              "FnIII-like oncosphere-antigen family (OAF)", "oncA-like FnIII group", "TSOL18", "TSOL16A",
+              "TSOL16B", "TSOL45", "TSOL45-1A", "TSO45-4B", "TSO45-4 gene", "Tso31", "EG95", "eg95 gene family",
+              "oncA / oncB", "To18", "To16 (TO16)", "Tm16", "Tm18", "TPO18", "TSA-18 (HP6-Tsag)", "TSA16"):
+        assert n in set(C.name), n
+    assert not C.name.duplicated().any()
+    for r in C.itertuples():
+        assert any(v in r.reference_verification_level for v in LEVELS), r.name
+        assert r.primary_reference.strip() and r.name_used_in_paper.strip(), r.name
+        assert r.name_type in ("protein", "gene", "transcript", "family name", "laboratory synonym"), r.name
+        assert "[" in r.accessions and "]" in r.accessions, r.name      # every accession carries a mark
+
+
+def test_curated_accession_marks_name_an_existing_file():
+    import re
+    C = _tsv(CURATED)
+    for r in C.itertuples():
+        for m in re.finditer(r"\[(verified_locally|verified_online_[0-9-]{8,10}|not_verified)(?::([^\]]+))?\]",
+                             r.accessions):
+            if m.group(1) == "not_verified":
+                continue
+            f = (m.group(2) or "").strip()
+            assert f and (G.ROOT / f).is_file(), f"{r.name}: {f}"
+
+
+def test_literature_facts_have_source_quote_and_level():
+    L = _tsv(LIT_FACTS)
+    assert len(L) >= 20 and not L.fact_id.duplicated().any()
+    for r in L.itertuples():
+        assert any(v in r.verification_level for v in LEVELS), r.fact_id
+        for c in (r.statement, r.must_not_write, r.source, r.what_the_source_says, r.checked_on):
+            assert str(c).strip() and str(c).strip().upper() != "NA", r.fact_id
+        assert "PMID" in r.source or "GenBank" in r.source or "UniProt" in r.source, r.fact_id
+
+
+@needs_out
+def test_published_results_gene_ids_exist_in_member_table():
+    P = _tsv(PUB_RESULTS)
+    T = pd.read_csv(OUT / "family_member_table.tsv", sep="\t", dtype=str, keep_default_na=False)
+    ids = set(T.gene_id) | {l for s in T.module10_loci for l in str(s).split(";")}
+    assert not P.gene_id.duplicated().any()
+    for r in P.itertuples():
+        assert r.gene_id in ids, r.gene_id
+        assert r.published_name.strip() and r.published_name != "NA", r.gene_id
+        assert any(v in r.verification_level for v in LEVELS), r.gene_id
+        assert r.published_immunisation_result.strip(), r.gene_id
+        assert r.published_localisation_stage.strip(), r.gene_id
+        if not r.published_immunisation_result.startswith("none published"):
+            assert "PMID" in r.published_immunisation_reference, r.gene_id
+    # no ranking language anywhere in the table
+    txt = P.to_csv(sep="\t", index=False).lower()
+    for w in ("tier", "best candidate", "most promising", "ranked", "prioriti"):
+        assert w not in txt, w
+    # the three antigens with published trials must be present
+    assert {"TsM_000390400", "TsM_000130200", "tsol_wbps:L119", "TsM_000203200"} <= set(P.gene_id)
+
+
+@needs_out
+def test_merged_synonym_table_keeps_round1_columns_and_adds_curated():
+    S = pd.read_csv(OUT / "nomenclature_synonyms.tsv", sep="\t", dtype=str, keep_default_na=False)
+    for c in ("name", "name_type", "species", "accessions_verified_locally", "wbps_gene_or_module10_locus",
+              "convention_adopted", "note", "name_used_in_paper", "names_to_avoid", "primary_reference",
+              "reference_verification_level", "row_source", "accessions_curated"):
+        assert c in S.columns, c
+    assert set(_tsv(CURATED).name) <= set(S.name)
+    cur = S[S.row_source != "derived_from_local_sequence_files"]
+    for r in cur.itertuples():
+        assert any(v in r.reference_verification_level for v in LEVELS), r.name
+    W = pd.read_csv(OUT / "nomenclature_wording_rules.tsv", sep="\t", dtype=str, keep_default_na=False)
+    rules = dict(zip(W.rule_id, W.write_instead))
+    assert "Martinez-Ocana" in rules["W2"] and "Jabbar" in rules["W2"]              # S2-10: both camps
+    assert "E <= 1e-5" not in rules["W3"] and "full length" in rules["W3"]          # S3-10
+    assert "oncA-like FnIII group" in rules["W10"] and "TAF" in rules["W10"]        # ruling 3
+    assert "predicted GPI-anchor signal" in rules["W11"]
+    assert "two coding differences of TSOL16B" in rules["W13"] and "re-interpreted" in W.set_index("rule_id").loc["W13", "do_not_write"]
+    assert "42 annotated gene models" in rules["W16"]
+    assert "GU338867" in rules["W17"]

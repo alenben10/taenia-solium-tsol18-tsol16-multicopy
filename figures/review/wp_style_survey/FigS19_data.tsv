@@ -1,0 +1,77 @@
+panel	level	level_label	mark	row	unit	unit_label	total_taeniid	total_all	n_oaf_members	n_oncA_like_members	category	secretory_majority	te_derived	te_suspect_no_domain	artefact_flag	clean_strict	screen_rank_a	n_units_class	n_units	q1_total_taeniid	median_total_taeniid	q3_total_taeniid
+A	root_OG	Orthogroups (all species)	ranked unit	0.0	OG0000028	OG0000028	176.0	176.0	0.0	0.0	other	False	False	True	False	False	1.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	1.0	OG0000050	OG0000050	131.0	131.0	0.0	0.0	other	False	False	True	False	False	2.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	2.0	OG0000088	OG0000088	97.0	97.0	0.0	0.0	other, secretory majority	True	False	True	False	False	3.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	3.0	OG0000106	OG0000106	86.0	86.0	1.0	0.0	other	False	False	True	False	False	4.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	4.0	OG0000124	OG0000124	80.0	80.0	0.0	0.0	other	False	False	True	False	False	5.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	5.0	OG0000157	OG0000157	70.0	70.0	0.0	0.0	other	False	False	True	False	False	6.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	6.0	OG0000163	OG0000163	69.0	69.0	0.0	0.0	other	False	False	True	False	False	7.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	7.0	OG0000167	OG0000167	68.0	68.0	0.0	0.0	other	False	False	True	False	False	8.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	8.0	OG0000177	OG0000177	67.0	67.0	66.0	0.0	mostly OAF	True	False	False	False	True	9.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	9.0	OG0000178	OG0000178	67.0	67.0	0.0	0.0	other	False	False	True	False	False	9.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	10.0	OG0000179	OG0000179	67.0	67.0	0.0	2.0	other	False	False	True	False	False	9.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	11.0	OG0000185	OG0000185	66.0	66.0	0.0	0.0	other	False	False	True	False	False	12.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	12.0	OG0000216	OG0000216	62.0	62.0	0.0	0.0	other	False	False	True	False	False	13.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	13.0	OG0000220	OG0000220	61.0	61.0	0.0	0.0	other	False	False	True	False	False	14.0	331				
+A	root_OG	Orthogroups (all species)	ranked unit	14.0	OG0000239	OG0000239	59.0	59.0	0.0	0.0	other	False	False	True	False	False	15.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0000282	OG0000282	55.0	55.0	53.0	0.0	mostly OAF	False	False	False	False	True	16.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0000346	OG0000346	50.0	50.0	49.0	0.0	mostly OAF	True	False	False	False	True	18.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0000673	OG0000673	37.0	37.0	36.0	0.0	mostly OAF	True	False	False	False	True	22.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0002216	OG0002216	22.0	22.0	0.0	15.0	mostly oncA-like	False	False	False	False	True	47.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0004029	OG0004029	17.0	17.0	0.0	15.0	mostly oncA-like	False	False	False	False	True	64.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0004675	OG0004675	16.0	16.0	15.0	0.0	mostly OAF	False	False	False	False	True	70.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0007983	OG0007983	8.0	8.0	8.0	0.0	mostly OAF	False	False	False	False	True	153.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0009501	OG0009501	6.0	6.0	0.0	4.0	mostly oncA-like	True	False	False	False	True	210.0	331				
+A	root_OG	Orthogroups (all species)	focal unit outside the ranked rows		OG0010331	OG0010331	5.0	5.0	0.0	4.0	mostly oncA-like	False	False	False	False	True	246.0	331				
+A	root_OG	Orthogroups (all species)	count of further units, mostly OAF															331	5.0			
+A	root_OG	Orthogroups (all species)	count of further units, mostly oncA-like															331	4.0			
+A	root_OG	Orthogroups (all species)	all units of the class: inter-quartile range and median															331		5.0	8.0	15.0
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	0.0	SF:OG0000177	OG0000177	190.0	190.0	186.0	0.0	mostly OAF	True	False	True	False	False	1.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	1.0	SF:OG0000028	OG0000028	176.0	176.0	0.0	0.0	other	False	False	True	False	False	2.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	2.0	SF:OG0000239	OG0000239	160.0	160.0	0.0	0.0	other	False	False	True	False	False	3.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	3.0	SF:OG0000050	OG0000050	131.0	131.0	0.0	0.0	other	False	False	True	False	False	4.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	4.0	SF:OG0000167	OG0000167	122.0	122.0	0.0	0.0	other	False	False	True	False	False	5.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	5.0	SF:OG0000157	OG0000157	109.0	109.0	0.0	0.0	other	False	False	True	False	False	6.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	6.0	SF:OG0000088	OG0000088	97.0	97.0	0.0	0.0	other, secretory majority	True	False	True	False	False	7.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	7.0	SF:OG0000106	OG0000106	86.0	86.0	1.0	0.0	other	False	False	True	False	False	8.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	8.0	SF:OG0000124	OG0000124	80.0	80.0	0.0	0.0	other	False	False	True	False	False	9.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	9.0	SF:OG0000163	OG0000163	69.0	69.0	0.0	0.0	other	False	False	True	False	False	10.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	10.0	SF:OG0000178	OG0000178	67.0	67.0	0.0	0.0	other	False	False	True	False	False	11.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	11.0	SF:OG0000179	OG0000179	67.0	67.0	0.0	2.0	other	False	False	True	False	False	11.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	12.0	SF:OG0000185	OG0000185	66.0	66.0	0.0	0.0	other	False	False	True	False	False	13.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	13.0	SF:OG0000216	OG0000216	62.0	62.0	0.0	0.0	other	False	False	True	False	False	14.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	ranked unit	14.0	SF:OG0000332	OG0000332	56.0	56.0	0.0	0.0	other	False	False	True	False	False	15.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	focal unit outside the ranked rows		SF:OG0000673	OG0000673	37.0	37.0	36.0	0.0	mostly OAF	True	False	False	False	True	22.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	focal unit outside the ranked rows		SF:OG0004675	OG0004675	16.0	16.0	15.0	0.0	mostly OAF	False	False	False	False	True	66.0	351				
+B	SF_strict	Linked orthogroups (strict linkage)	count of further units, mostly OAF															351	2.0			
+B	SF_strict	Linked orthogroups (strict linkage)	count of further units, mostly oncA-like															351	0.0			
+B	SF_strict	Linked orthogroups (strict linkage)	all units of the class: inter-quartile range and median															351		5.0	7.0	13.0
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	0.0	N7.HOG0000385	HOG0000385	131.0	131.0	0.0	0.0	other	False	False	True	False	False	1.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	1.0	N7.HOG0000225	HOG0000225	126.0	126.0	0.0	0.0	other	False	False	True	False	False	2.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	2.0	N7.HOG0000560	HOG0000560	97.0	97.0	0.0	0.0	other, secretory majority	True	False	True	False	False	3.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	3.0	N7.HOG0000800	HOG0000800	70.0	70.0	0.0	0.0	other	False	False	True	False	False	4.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	4.0	N7.HOG0000818	HOG0000818	69.0	69.0	0.0	0.0	other	False	False	True	False	False	5.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	5.0	N7.HOG0000831	HOG0000831	68.0	68.0	0.0	0.0	other	False	False	True	False	False	6.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	6.0	N7.HOG0000869	HOG0000869	67.0	67.0	66.0	0.0	mostly OAF	True	False	False	False	True	7.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	7.0	N7.HOG0000870	HOG0000870	67.0	67.0	0.0	0.0	other	False	False	True	False	False	7.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	8.0	N7.HOG0000871	HOG0000871	67.0	67.0	0.0	2.0	other	False	False	True	False	False	7.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	9.0	N7.HOG0000893	HOG0000893	66.0	66.0	0.0	0.0	other	False	False	True	False	False	10.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	10.0	N7.HOG0000681	HOG0000681	63.0	63.0	0.0	0.0	other	False	False	True	False	False	11.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	11.0	N7.HOG0000995	HOG0000995	61.0	61.0	0.0	0.0	other	False	False	True	False	False	12.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	12.0	N7.HOG0000989	HOG0000989	59.0	59.0	0.0	0.0	other	False	False	True	False	False	13.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	13.0	N7.HOG0001061	HOG0001061	59.0	59.0	0.0	0.0	other	False	False	True	False	False	13.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	ranked unit	14.0	N7.HOG0001331	HOG0001331	51.0	51.0	0.0	0.0	other	False	False	False	False	True	15.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0002133	HOG0002133	37.0	37.0	36.0	0.0	mostly OAF	True	False	False	False	True	21.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0001377	HOG0001377	34.0	34.0	33.0	0.0	mostly OAF	True	False	False	False	True	24.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0001195	HOG0001195	30.0	30.0	29.0	0.0	mostly OAF	False	False	False	False	True	32.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0001194	HOG0001194	25.0	25.0	24.0	0.0	mostly OAF	True	False	False	False	True	39.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0004427	HOG0004427	22.0	22.0	0.0	15.0	mostly oncA-like	False	False	False	False	True	48.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0006325	HOG0006325	17.0	17.0	0.0	15.0	mostly oncA-like	False	False	False	False	True	67.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0001376	HOG0001376	16.0	16.0	16.0	0.0	mostly OAF	True	False	False	False	True	73.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0006983	HOG0006983	16.0	16.0	15.0	0.0	mostly OAF	False	False	False	False	True	73.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0009193	HOG0009193	8.0	8.0	8.0	0.0	mostly OAF	False	False	False	False	True	156.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0009583	HOG0009583	6.0	6.0	0.0	4.0	mostly oncA-like	True	False	False	False	True	217.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	focal unit outside the ranked rows		N7.HOG0009718	HOG0009718	5.0	5.0	0.0	4.0	mostly oncA-like	False	False	False	False	True	253.0	338				
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	count of further units, mostly OAF															338	7.0			
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	count of further units, mostly oncA-like															338	4.0			
+C	N7_HOG	Hierarchical orthogroups at the Taeniidae node	all units of the class: inter-quartile range and median															338		5.0	8.0	15.0

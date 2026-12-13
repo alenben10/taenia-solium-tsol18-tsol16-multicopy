@@ -95,6 +95,17 @@ def test_family_loci_round0_part_and_r1_columns(loci):
     snap = tsv(SNAP / "family_loci.tsv", dtype=str, keep_default_na=False)
     assert len(loci) == 954 and len(snap.columns) == 55
     assert list(loci.columns) == list(snap.columns) + R1_LOCI_COLS     # 15 (round-0 columns) then 28 (r1 columns)
+    # final integration: the retired label in model_basis was relabelled cell by cell (r2_relabel_tso45.py); apply the
+    # same documented substitutions to the snapshot - every other round-0 cell must still be identical
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("relabel", ROOT / "workflow/10_antigen_family/r2_relabel_tso45.py")
+    rl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rl)
+    snap = snap.copy()
+    for rel, kind, col, kcol, kval, old, new in rl.RULES:
+        if rel == "results/antigen_family/family_loci.tsv" and kind == "tsv":
+            sel = snap[col] == old if kcol is None else (snap[col] == old) & (snap[kcol] == kval)
+            snap.loc[sel, col] = new
     assert loci[list(snap.columns)].equals(snap)
     assert set(loci.in_final_OAF_set) <= {"True", "False"}
     assert (loci.in_final_OAF_set == "True").equals(loci.family_class_r1.isin(OAF))

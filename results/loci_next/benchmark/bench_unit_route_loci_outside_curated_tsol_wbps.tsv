@@ -1,0 +1,52 @@
+locus_id	contig	start	end	strand	family_locus	fn3_unit_class	n_oaf_units	n_oncA_like_units	best_oaf_unit_bits	best_oaf_unit_margin	best_oncA_like_unit_bits	annotation_status	gene_ids	clean	self_only	repeat_like	high_confidence_v1	library_vote_family	best_target	best_target_description
+L000470	pathogen_TSM_contig_01746	828	1055	-	oncA_like_fn3	oncA_like	0	1			121.9	novel		True	False	False	False	fn3	A0A0R3WSV1	Fibronectin type-III domain-containing protein
+L000528	pathogen_TSM_contig_00365	48847	49743	+	taeniid_onco_antigen	OAF_member	1	0	161.1	131.3		partially_annotated	gene:TsM_000383800	True	False	False	True	fn3	A0A068Y0G4	Fibronectin type III domain-containing protein
+L000650	pathogen_TSM_contig_00694	17654	19242	-	oncA_like_fn3	oncA_like	0	2			166.3	annotated	gene:TsM_001204400	True	False	False	True	fn3	A0ACN2Z2Q2	Oncosphere antigen A
+L000651	pathogen_TSM_contig_00694	34409	35130	+	oncA_like_fn3	oncA_like	0	2			124.1	novel		True	False	False	True	fn3	A0ACN2Z2Q2	Oncosphere antigen A
+L000666	pathogen_TSM_scaffold_01161	20472	23936	+	taeniid_onco_antigen	OAF_member	2	0	176.2	159.2		novel		True	False	False	True	fn3	A0A0R3XDE2	Fibronectin type-III domain-containing protein
+L000898	pathogen_TSM_contig_02131	2535	2933	+	oncA_like_fn3	oncA_like	0	1			106.2	novel		True	False	False	False	fn3	A0A0R3VYI3	Fibronectin type-III domain-containing protein
+L000918	pathogen_TSM_contig_02868	4223	5189	+	oncA_like_fn3	oncA_like	0	1			122.3	partially_annotated	gene:TsM_000881300	True	False	False	False	fn3	A0A3P6PWJ9	Fibronectin type-III domain-containing protein
+L000931	pathogen_TSM_contig_03512	120	796	+	oncA_like_fn3	oncA_like	0	1			99.7	annotated	gene:TsM_000551900	True	False	False	True	fn3	A0ACN2YM39	Oncosphere antigen A
+L000940	pathogen_TSM_contig_03985	184	1053	+	oncA_like_fn3	oncA_like	0	1			96.6	novel		True	False	False	True	fn3	A0ACN2YM39	Oncosphere antigen A
+L001043	pathogen_TSM_contig_01533	2024	2689	-	oncA_like_fn3	oncA_like	0	1			99.5	novel		True	False	False	False	fn3	A0A0R3XD98	Fibronectin type-III domain-containing protein
+L001323	pathogen_TSM_contig_01338	6223	6465	-	oncA_like_fn3	oncA_like	0	1			93.6	novel		True	False	False	False	fn3	A0A3P7FFH4	Fibronectin type-III domain-containing protein
+L001324	pathogen_TSM_contig_01338	10888	13499	+	oncA_like_fn3	oncA_like	0	2			120.1	novel		True	False	False	False	fn3	A0A0R3WRB1	Fibronectin type-III domain-containing protein
+L001325	pathogen_TSM_contig_01338	16464	16628	+	oncA_like_fn3	oncA_like	0	1			73.3	novel		True	False	False	False	fn3	A0A0R3WX44	Fibronectin type-III domain-containing protein
+L001336	pathogen_TSM_contig_01936	3070	3432	+	oncA_like_fn3	oncA_like	0	1			138.9	annotated	gene:TsM_001183600	True	False	False	True	fn3	A0ACN2YTP4	Oncosphere antigen A
+L001337	pathogen_TSM_contig_01936	5879	6112	-	oncA_like_fn3	oncA_like	0	1			56.7	novel		True	False	False	False	fn3	A0A0R3VY99	Fibronectin type-III domain-containing protein
+L001432	pathogen_TSM_contig_00379	12728	13576	+	oncA_like_fn3	oncA_like	0	2			173.0	annotated	gene:TsM_000058400	True	False	False	True	fn3	A0ACN2ZCL1	Oncosphere antigen A
+L002050	pathogen_TSM_scaffold_01620	6843	7773	+	oncA_like_fn3	oncA_like	0	2			175.5	novel		True	False	False	True	fn3	A0ACN2ZCL1	Oncosphere antigen A
+L002090	pathogen_TSM_contig_02808	1691	2462	+	oncA_like_fn3	oncA_like	0	1			164.6	annotated	gene:TsM_000580600	True	False	False	True	fn3	A0ACN2YS83	Oncosphere antigen A
+L002096	pathogen_TSM_contig_03281	1272	1631	+	oncA_like_fn3	oncA_like	0	1			145.5	novel		True	False	False	True	fn3	A0A0R3WHD9	Fibronectin type-III domain-containing protein
+L002489	pathogen_TSM_contig_00514	52854	54656	-	oncA_like_fn3	oncA_like	0	1			166.3	annotated	gene:TsM_000497000	True	False	False	True	fn3	A0ACN2Z507	Oncosphere antigen A
+L002601	pathogen_TSM_contig_02321	2	685	-	oncA_like_fn3	oncA_like	0	2			169.0	annotated	gene:TsM_000551300	True	False	False	True	fn3	A0ABR4Q7R6	Fibronectin type-III domain-containing protein
+L002602	pathogen_TSM_contig_02321	2418	3291	-	oncA_like_fn3	oncA_like	0	2			177.8	annotated	gene:TsM_000551300	True	False	False	True	fn3	A0ABR4Q7R6	Fibronectin type-III domain-containing protein
+L002607	pathogen_TSM_contig_02362	5427	6314	-	taeniid_onco_antigen	OAF_member	1	0	74.9	55.4		annotated	gene:TsM_001169900	True	False	False	True	fn3	A0ACN2YM01	Phosphatidylinositol phosphatase PTPRQ
+L002638	pathogen_TSM_contig_02681	1351	2285	+	oncA_like_fn3	oncA_like	0	1			113.9	novel		True	False	False	False	fn3	A0A3P6PWJ9	Fibronectin type-III domain-containing protein
+L002656	pathogen_TSM_contig_03699	8	1930	+	taeniid_onco_antigen	OAF_member	2	0	178.7	178.7		novel		True	False	False	False	fn3	A0A0R3XDE2	Fibronectin type-III domain-containing protein
+L002659	pathogen_TSM_contig_03909	1248	1646	+	oncA_like_fn3	oncA_like	0	1			182.1	annotated	gene:TsM_000385700	True	False	False	True	fn3	A0ACN2Z664	Oncosphere antigen A
+L002816	pathogen_TSM_contig_01050	878	2523	+	taeniid_onco_antigen	OAF_member	1	0	63.8	47.0		annotated	gene:TsM_001221200	True	False	False	True	fn3	A0ACN2YKK9	Usherin
+L002849	pathogen_TSM_contig_01394	11073	13022	-	oncA_like_fn3	oncA_like	0	1			191.3	annotated	gene:TsM_000408700	True	False	False	True	fn3	A0ACN2Z679	Oncosphere antigen A
+L002889	pathogen_TSM_contig_04611	1	654	-	oncA_like_fn3	oncA_like	0	1			136.6	novel		True	False	False	True	fn3	A0ACN2Z2Q2	Oncosphere antigen A
+L003125	pathogen_TSM_contig_01035	24810	26585	-	taeniid_onco_antigen	OAF_member	1	0	191.6	171.5		annotated	gene:TsM_000655300	True	False	False	True	fn3	A0ACN2YN29	Ephrin type-A receptor 7
+L003158	pathogen_TSM_contig_01079	23699	25132	+	taeniid_onco_antigen	OAF_member	2	0	154.8	134.5		annotated	gene:TsM_000085200	True	False	False	True	fn3	A0A0R3WAV5	Fibronectin type-III domain-containing protein
+L003288	pathogen_TSM_contig_03149	639	3414	+	taeniid_onco_antigen	OAF_oncA_mixed	1	4	166.4	146.6	158.4	annotated	gene:TsM_001105300	True	False	False	True	fn3	A0ACN2ZGL1	Oncosphere antigen A
+L003294	pathogen_TSM_scaffold_03533	406	1312	-	oncA_like_fn3	oncA_like	0	2			108.9	annotated	gene:TsM_000958000	True	False	False	True	fn3	A0ACN2ZCL1	Oncosphere antigen A
+L003396	pathogen_TSM_contig_00831	1566	3317	+	oncA_like_fn3	oncA_like	0	4			190.4	annotated	gene:TsM_000905300	True	False	False	True	fn3	A0ACN2ZB58	Oncosphere antigen A
+L003397	pathogen_TSM_contig_00831	15357	16355	+	taeniid_onco_antigen	OAF_member	1	0	78.2	64.1		partially_annotated	gene:TsM_000303600	True	False	False	True	fn3	A0A0R3VYM7	Fibronectin type-III domain-containing protein
+L003398	pathogen_TSM_contig_00831	18446	18769	-	oncA_like_fn3	oncA_like	0	1			82.7	novel		True	False	False	False	fn3	A0A3P7FFH4	Fibronectin type-III domain-containing protein
+L003411	pathogen_TSM_contig_00838	18476	18742	-	taeniid_onco_antigen	OAF_member	1	0	53.2	34.5		novel		True	False	False	False	fn3	A0A0R3WAV5	Fibronectin type-III domain-containing protein
+L003462	pathogen_TSM_contig_01408	12255	15150	+	taeniid_onco_antigen	OAF_member	1	0	154.1	139.0		annotated	gene:TsM_000955400	True	False	False	True	fn3	A0ACN2YYQ5	Usherin
+L003652	pathogen_TSM_contig_00718	7187	7366	-	oncA_like_fn3	oncA_like	0	1			85.0	novel		True	False	False	False	fn3	A0ACN2YNZ7	Oncosphere antigen A
+L003687	pathogen_TSM_contig_00950	27343	28842	-	oncA_like_fn3	oncA_like	0	1			133.5	annotated	gene:TsM_000321800	True	False	False	True	fn3	A0ACN2YTQ1	Oncosphere antigen A
+L003729	pathogen_TSM_contig_01319	1	1470	-	oncA_like_fn3	oncA_like	0	3			171.4	annotated	gene:TsM_000574100	True	False	False	True	fn3	A0ACN2YQL7	Oncosphere antigen A
+L003730	pathogen_TSM_contig_01319	12679	15189	-	taeniid_onco_antigen	OAF_oncA_mixed	1	1	161.4	139.8	121.0	annotated	gene:TsM_000495600	True	False	False	True	fn3	A0ACN2YQD6	Oncosphere antigen A
+L004031	pathogen_TSM_scaffold_00806	6713	7623	+	oncA_like_fn3	oncA_like	0	1			143.1	novel		True	False	False	False	fn3	A0A3P6PWJ9	Fibronectin type-III domain-containing protein
+L004176	pathogen_TSM_contig_00083	182300	182488	+	taeniid_onco_antigen	OAF_member	1	0	42.2	23.6		novel		True	False	False	False	fn3	A0A0R3VXX8	Fibronectin type-III domain-containing protein
+L004369	pathogen_TSM_contig_00868	17116	17382	+	taeniid_onco_antigen	OAF_member	1	0	53.2	34.5		novel		True	False	False	False	fn3	A0A0R3WAV5	Fibronectin type-III domain-containing protein
+L004514	pathogen_TSM_contig_02397	6907	7220	-	oncA_like_fn3	oncA_like	0	1			93.7	novel		True	False	False	False	fn3	A0A3P6PWJ9	Fibronectin type-III domain-containing protein
+L004543	pathogen_TSM_contig_02813	2809	5410	-	taeniid_onco_antigen	OAF_member	2	0	181.9	168.1		partially_annotated	gene:TsM_001069200	True	False	False	True	fn3	A0A158R743	Fibronectin type-III domain-containing protein
+L004574	pathogen_TSM_contig_04437	1496	2169	-	oncA_like_fn3	oncA_like	0	1			86.4	novel		True	False	False	True	fn3	A0ACN2YM39	Oncosphere antigen A
+L005167	pathogen_TSM_contig_00930	24241	24528	+	oncA_like_fn3	oncA_like	0	1			69.9	novel		True	False	False	False	fn3	A0A0R3VX70	Fibronectin type-III domain-containing protein
+L005406	pathogen_TSM_contig_02024	9425	9811	-	taeniid_onco_antigen	OAF_member	1	0	157.4	134.8		novel		False	True	False	False	fn3	A0ACN2YNI3	Fibronectin type-III domain-containing protein
+L005658	pathogen_TSM_contig_01637	5274	6056	+	taeniid_onco_antigen	OAF_member	1	0	54.7	31.8		novel		False	True	False	False	fn3	A0ACN2YKK9	Usherin

@@ -1,0 +1,36 @@
+# 76_tmul_reconcile.py architecture: T. solium contig_01408 (WBPS19) aligned to T. multiceps LG5:18,150,001-18,270,000 (minimap2 asm20 -c --eqx -N 50 -p 0.1), and the T. multiceps segment track. read_support: 'supported by long reads' (left of gap 1), 'assembled, not supported by reads (arm 2)' (right of gap 1: draw dashed / grey), 'gap'.
+track	tsol_contig	tsol_start	tsol_end	tsol_part	tmul_contig	tmul_start	tmul_end	strand	identity	aln_columns	tmul_feature	read_support
+alignment	pathogen_TSM_contig_01408	37	5750	unit+flank	LG5	18200167	18205918	+	0.869	5785	unit A1-5,J	supported by long reads
+alignment	pathogen_TSM_contig_01408	37	5507	unit+flank	LG5	18234615	18240083	-	0.8793	5502	J,unit A2-5	assembled, not supported by reads (arm 2)
+alignment	pathogen_TSM_contig_01408	37	5363	unit	LG5	18240120	18245449	-	0.8808	5359	unit A2-4	assembled, not supported by reads (arm 2)
+alignment	pathogen_TSM_contig_01408	37	5363	unit	LG5	18194801	18200130	+	0.8808	5359	unit A1-4	supported by long reads
+alignment	pathogen_TSM_contig_01408	37	5363	unit	LG5	18189435	18194764	+	0.8808	5359	unit A1-3	supported by long reads
+alignment	pathogen_TSM_contig_01408	37	5363	unit	LG5	18184069	18189398	+	0.8808	5359	unit A1-2	supported by long reads
+alignment	pathogen_TSM_contig_01408	37	5363	unit	LG5	18245486	18250814	-	0.8806	5359	unit A2-3	assembled, not supported by reads (arm 2)
+alignment	pathogen_TSM_contig_01408	37	5363	unit	LG5	18250851	18256177	-	0.8804	5359	unit A2-2	assembled, not supported by reads (arm 2)
+alignment	pathogen_TSM_contig_01408	174	5363	unit	LG5	18178840	18184032	+	0.8803	5222	partial unit A1-1	supported by long reads
+alignment	pathogen_TSM_contig_01408	1487	5363	unit	LG5	18256214	18260103	-	0.8805	3908	unit A2-1	assembled, not supported by reads (arm 2)
+alignment	pathogen_TSM_contig_01408	3749	5507	unit+flank	LG5	18177002	18178754	-	0.8903	1760	J,partial unit X4,linker	supported by long reads
+alignment	pathogen_TSM_contig_01408	6317	18089	flank	LG5	18159675	18172344	-	0.7802	12918	flank homolog R	supported by long reads
+alignment	pathogen_TSM_contig_01408	6329	18089	flank	LG5	18210259	18221957	+	0.8565	11847	flank homolog R	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18152076	18159674	-	NA	NA	other (no T. solium homology; outer-copy homolog of the spacer end next to gap 1, >= 0.99)	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18159675	18172344	-	0.7801	NA	flank homolog R (outer copy)	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18172345	18177140	-	NA	NA	J (J_left)	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18177141	18178752	-	0.8949	NA	partial unit X4	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18178753	18178838	NA	NA	NA	linker	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18178839	18184032	+	0.88	NA	partial unit A1-1 (first array unit)	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18184033	18189398	+	0.8804	NA	unit A1-2	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18189399	18194764	+	0.8804	NA	unit A1-3	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18194765	18200130	+	0.8804	NA	unit A1-4	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18200131	18205496	+	0.8804	NA	unit A1-5	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18205497	18210258	+	NA	NA	J (inner; reads carry the J_arm2 allele here)	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18210259	18221957	+	0.8564	NA	flank homolog R (inner copy = spacer)	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18221958	18229559	+	NA	NA	spacer: other (no T. solium homology; >= 0.99 to the outer R / tig00000413_pilon)	supported by long reads
+tmul_feature	NA	NA	NA	NA	LG5	18229560	18229659	NA	NA	NA	gap	gap
+tmul_feature	NA	NA	NA	NA	LG5	18229660	18234753	-	NA	NA	J (J_arm2, assembled)	assembled, not supported by reads (arm 2)
+tmul_feature	NA	NA	NA	NA	LG5	18234754	18240119	-	0.8804	NA	unit A2-5 (assembled)	assembled, not supported by reads (arm 2)
+tmul_feature	NA	NA	NA	NA	LG5	18240120	18245485	-	0.8804	NA	unit A2-4 (assembled)	assembled, not supported by reads (arm 2)
+tmul_feature	NA	NA	NA	NA	LG5	18245486	18250850	-	0.8802	NA	unit A2-3 (assembled)	assembled, not supported by reads (arm 2)
+tmul_feature	NA	NA	NA	NA	LG5	18250851	18256213	-	0.8801	NA	unit A2-2 (assembled)	assembled, not supported by reads (arm 2)
+tmul_feature	NA	NA	NA	NA	LG5	18256214	18260103	-	0.8801	NA	unit A2-1 (assembled)	assembled, not supported by reads (arm 2)
+tmul_feature	NA	NA	NA	NA	LG5	18260104	18260203	NA	NA	NA	gap	gap

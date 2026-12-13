@@ -1,0 +1,203 @@
+{
+ "table_id": "Table3",
+ "title": "Named members of the family in Taenia solium",
+ "parts": [
+  {
+   "key": "A",
+   "title": "A. Gene model and predictions",
+   "n_rows": 13,
+   "n_columns": 9,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "locus",
+    "name",
+    "gm",
+    "ntype",
+    "model",
+    "evid",
+    "aa",
+    "flag",
+    "topo"
+   ],
+   "widths_mm": [
+    24.0,
+    28.9,
+    28.0,
+    37.4,
+    37.2,
+    15.4,
+    41.8,
+    54.4
+   ]
+  },
+  {
+   "key": "B",
+   "title": "B. Evidence from reads and RNA",
+   "n_rows": 13,
+   "n_columns": 10,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "locus",
+    "name",
+    "egg",
+    "coding",
+    "utr",
+    "eggw",
+    "depth",
+    "kmer",
+    "ncod",
+    "pub"
+   ],
+   "widths_mm": [
+    23.9,
+    31.7,
+    33.0,
+    33.0,
+    35.1,
+    22.8,
+    21.7,
+    33.0,
+    32.9
+   ]
+  },
+  {
+   "key": "C",
+   "title": "C. Published results and conservation",
+   "n_rows": 13,
+   "n_columns": 7,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "locus",
+    "name",
+    "pubname",
+    "imm",
+    "loc",
+    "tsag",
+    "tasi"
+   ],
+   "widths_mm": [
+    27.3,
+    47.2,
+    42.2,
+    70.6,
+    39.8,
+    39.8
+   ]
+  }
+ ],
+ "n_rows": 39,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "gene_models",
+  "stage_tsol",
+  "t_copy_number",
+  "ts_egg_evidence",
+  "ts_gene_models",
+  "ts_variant_reads"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {
+   "a": "Every topology term is a prediction; a model without a stop codon or a fragment gets no call.",
+   "b": "Length of the fragment translation; not a protein prediction.",
+   "c": "Unnamed model shown because the locus pair of Tsol15 is compared with it ({ref:gene_models}).",
+   "d": "Class on the selected model, the scale of {ref:stage_tsol.A}: unique spliced fragments in the two stool-derived egg libraries (mostly genomic DNA) on the coding introns and the UTR introns of the selected model; a gene without spliced reads is not shown to be silent.",
+   "e": "Introns in the untranslated regions of the selected model, observed in the RNA-seq reads.",
+   "f": "Class of the WBPS19 annotated introns on the genome-wide calibrated scale of {ref:ts_egg_evidence}; it differs from the selected-model class where the selected model or its UTR introns differ from the annotation.",
+   "g": "Median of the five interpretable libraries, copies per haploid genome (the locus of TSOL18: 4–5 complete units by the joint estimate, {ref:t_copy_number}).",
+   "h": "Range of the two Peruvian genotype 1 libraries (median count of assembly-unique 25-mers over the single-copy baseline); the GA IIx library is not used for locus k-mers.",
+   "i": "Coding published sites of the locus with the published base on at least one read in a library, of the sites counted.",
+   "j": "Reads with the published variant base, range over the five interpretable libraries (three genotypes and the Mexican pool); base quality at least 20, duplicates excluded; counts per library and material in {ref:ts_variant_reads}. Within the genotypes where they are seen these are paralogous sequence variants.",
+   "k": "The published base is at A88V, R87S on 7/129, 3/120 fragments of Mexican genotype A, GA IIx, against 17–44% in the other interpretable libraries at the same sites: copy content differs between the libraries at this locus.",
+   "l": "Deleted in Peruvian genotype 1 (homozygous deletion, read depth and k-mers); the median includes the Mexican libraries.",
+   "m": "Reference of the published result; the quoted results, verified against the papers, are in {ref:ts_gene_models}.",
+   "n": "Identity of the selected T. solium model to the counterpart model; not computed for fragments."
+  },
+  "general": [
+   "Descriptive; no ranking. Named type: rule-based type of the best OAF unit ('divergent, nearest type X' for units without a named type). All family gene models are in {ref:ts_gene_models}."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
+  },
+  {
+   "name": "kmer_copy_number_loci_tsol",
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "kind": "tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": "2026-12-13T10:48:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/57_tsol_kmer_loci.py (WP2-B, B1; S1-03 a)"
+  },
+  {
+   "name": "variant_counts_summary",
+   "path": "results/read_based/r2_variant_counts_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2ecec59e45d8ea1656da067ac130450578f34a25c7f3e5cc58f0b21da4c2c493",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04 / S2-01)"
+  },
+  {
+   "name": "conservation_columns",
+   "path": "results/conservation/named_antigens_conservation.tsv",
+   "kind": "tsv",
+   "sha256": "f92fb33e2f6414ad4f0a3e4af608d478e73ccc888e8ae1a7335219d1ac789183",
+   "mtime": "2026-12-13T11:04:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/17_conservation/21_taenia_conservation.py (WP2-F, S2-19)"
+  },
+  {
+   "name": "egg_splice_selected_models_classes",
+   "path": "results/expression/r2_egg_splice_selected_models_classes.tsv",
+   "kind": "tsv",
+   "sha256": "bd91d5a54584e2349f7651a48390d723151c6b1b02c0ce9b96ff7f7c83757c0f",
+   "mtime": "2026-12-13T10:30:45-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/06_expression/31_egg_splice_selected_models.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:02-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 3,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

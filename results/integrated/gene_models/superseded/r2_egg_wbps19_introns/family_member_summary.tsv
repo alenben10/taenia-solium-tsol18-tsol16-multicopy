@@ -1,0 +1,195 @@
+dimension	family_class	row_type	value	n
+copy_number_call_short	OAF_member	gene	absent/deleted in Peru genotype 1	1
+copy_number_call_short	OAF_member	gene	collapsed	13
+copy_number_call_short	OAF_member	gene	elevated in all Illumina libraries, < 1.5 in Mex 454 Ti	2
+copy_number_call_short	OAF_member	gene	elevated in all Illumina libraries, < 1.5 in Mex 454 Ti, Mex 454 GS20 pool	1
+copy_number_call_short	OAF_member	gene	elevated in some libraries only	5
+copy_number_call_short	OAF_member	gene	near single copy	1
+copy_number_call_short	OAF_member	gene	not_measured	8
+copy_number_call_short	OAF_member	gene	single copy	8
+copy_number_call_short	OAF_member	locus_without_gene_model	below single copy	2
+copy_number_call_short	OAF_member	locus_without_gene_model	collapsed	13
+copy_number_call_short	OAF_member	locus_without_gene_model	elevated in all Illumina libraries, < 1.5 in Mex 454 GS20 pool	1
+copy_number_call_short	OAF_member	locus_without_gene_model	elevated in all Illumina libraries, < 1.5 in Mex 454 Ti, Mex 454 GS20 pool	1
+copy_number_call_short	OAF_member	locus_without_gene_model	elevated in some libraries only	1
+copy_number_call_short	OAF_member	locus_without_gene_model	near single copy	3
+copy_number_call_short	OAF_member	locus_without_gene_model	not_measured	12
+copy_number_call_short	OAF_member	locus_without_gene_model	single copy	2
+copy_number_call_short	OAF_oncA_mixed	gene	collapsed	1
+copy_number_call_short	OAF_oncA_mixed	gene	single copy	2
+copy_number_call_short	family_associated_noFnIII	gene	collapsed	2
+copy_number_call_short	family_associated_noFnIII	gene	not_measured	1
+copy_number_call_short	oncA_like	gene	collapsed	5
+copy_number_call_short	oncA_like	gene	elevated in all Illumina libraries, < 1.5 in Mex 454 Ti	1
+copy_number_call_short	oncA_like	gene	elevated in some libraries only	3
+copy_number_call_short	oncA_like	gene	near single copy	3
+copy_number_call_short	oncA_like	gene	single copy	3
+egg_rna_evidence_gene	OAF_member	gene	no_spliced_read_multiexon	25
+egg_rna_evidence_gene	OAF_member	gene	not_assessable_single_exon	6
+egg_rna_evidence_gene	OAF_member	gene	spliced_one_library	3
+egg_rna_evidence_gene	OAF_member	gene	spliced_replicated	1
+egg_rna_evidence_gene	OAF_member	gene	spliced_replicated_strong	4
+egg_rna_evidence_gene	OAF_member	locus_without_gene_model	not_measured_no_WBPS_gene	35
+egg_rna_evidence_gene	OAF_oncA_mixed	gene	no_spliced_read_multiexon	3
+egg_rna_evidence_gene	family_associated_noFnIII	gene	no_spliced_read_multiexon	2
+egg_rna_evidence_gene	family_associated_noFnIII	gene	spliced_replicated	1
+egg_rna_evidence_gene	oncA_like	gene	no_spliced_read_multiexon	13
+egg_rna_evidence_gene	oncA_like	gene	not_assessable_single_exon	1
+egg_rna_evidence_gene	oncA_like	gene	spliced_one_library	1
+integrity_pass	OAF_member	gene	False	7
+integrity_pass	OAF_member	gene	True	27
+integrity_pass	OAF_member	gene	False	4
+integrity_pass	OAF_member	gene	True	1
+integrity_pass	OAF_member	locus_without_gene_model	False	29
+integrity_pass	OAF_member	locus_without_gene_model	True	5
+integrity_pass	OAF_member	locus_without_gene_model	False	1
+integrity_pass	OAF_oncA_mixed	gene	False	1
+integrity_pass	OAF_oncA_mixed	gene	True	2
+integrity_pass	family_associated_noFnIII	gene	False	2
+integrity_pass	family_associated_noFnIII	gene	False	1
+integrity_pass	oncA_like	gene	False	7
+integrity_pass	oncA_like	gene	True	8
+model_evidence_class	OAF_member	gene	RNA_partially_supported	4
+model_evidence_class	OAF_member	gene	RNA_supported	10
+model_evidence_class	OAF_member	gene	contradicted_by_RNA	6
+model_evidence_class	OAF_member	gene	homology_only	10
+model_evidence_class	OAF_member	gene	not_assessable_single_exon	4
+model_evidence_class	OAF_member	gene	round2:fragment_of_gene_split_across_contigs	5
+model_evidence_class	OAF_member	locus_without_gene_model	RNA_supported	3
+model_evidence_class	OAF_member	locus_without_gene_model	contradicted_by_RNA	2
+model_evidence_class	OAF_member	locus_without_gene_model	homology_only	18
+model_evidence_class	OAF_member	locus_without_gene_model	not_assessable_single_exon	11
+model_evidence_class	OAF_member	locus_without_gene_model	round2:fragment_of_gene_split_across_contigs	1
+model_evidence_class	OAF_oncA_mixed	gene	RNA_partially_supported	2
+model_evidence_class	OAF_oncA_mixed	gene	homology_only	1
+model_evidence_class	family_associated_noFnIII	gene	RNA_supported	1
+model_evidence_class	family_associated_noFnIII	gene	homology_only	1
+model_evidence_class	family_associated_noFnIII	gene	round2:fragment_of_gene_split_across_contigs	1
+model_evidence_class	oncA_like	gene	RNA_partially_supported	1
+model_evidence_class	oncA_like	gene	RNA_supported	2
+model_evidence_class	oncA_like	gene	contradicted_by_RNA	2
+model_evidence_class	oncA_like	gene	homology_only	9
+model_evidence_class	oncA_like	gene	not_assessable_single_exon	1
+model_evidence_class_x_support_strength	OAF_member	gene	RNA_partially_supported x marginal_only	1
+model_evidence_class_x_support_strength	OAF_member	gene	RNA_partially_supported x robust	3
+model_evidence_class_x_support_strength	OAF_member	gene	RNA_supported x includes_marginal	1
+model_evidence_class_x_support_strength	OAF_member	gene	RNA_supported x marginal_only	1
+model_evidence_class_x_support_strength	OAF_member	gene	RNA_supported x robust	8
+model_evidence_class_x_support_strength	OAF_member	gene	contradicted_by_RNA x marginal_only	1
+model_evidence_class_x_support_strength	OAF_member	gene	contradicted_by_RNA x none	5
+model_evidence_class_x_support_strength	OAF_member	gene	homology_only x none	10
+model_evidence_class_x_support_strength	OAF_member	gene	not_assessable_single_exon x not_assessable	4
+model_evidence_class_x_support_strength	OAF_member	gene	round2:fragment_of_gene_split_across_contigs x round2_unit_grade	5
+model_evidence_class_x_support_strength	OAF_member	locus_without_gene_model	RNA_supported x marginal_only	1
+model_evidence_class_x_support_strength	OAF_member	locus_without_gene_model	RNA_supported x robust	2
+model_evidence_class_x_support_strength	OAF_member	locus_without_gene_model	contradicted_by_RNA x none	2
+model_evidence_class_x_support_strength	OAF_member	locus_without_gene_model	homology_only x none	18
+model_evidence_class_x_support_strength	OAF_member	locus_without_gene_model	not_assessable_single_exon x not_assessable	11
+model_evidence_class_x_support_strength	OAF_member	locus_without_gene_model	round2:fragment_of_gene_split_across_contigs x round2_unit_grade	1
+model_evidence_class_x_support_strength	OAF_oncA_mixed	gene	RNA_partially_supported x includes_marginal	1
+model_evidence_class_x_support_strength	OAF_oncA_mixed	gene	RNA_partially_supported x robust	1
+model_evidence_class_x_support_strength	OAF_oncA_mixed	gene	homology_only x none	1
+model_evidence_class_x_support_strength	family_associated_noFnIII	gene	RNA_supported x includes_marginal	1
+model_evidence_class_x_support_strength	family_associated_noFnIII	gene	homology_only x none	1
+model_evidence_class_x_support_strength	family_associated_noFnIII	gene	round2:fragment_of_gene_split_across_contigs x round2_unit_grade	1
+model_evidence_class_x_support_strength	oncA_like	gene	RNA_partially_supported x includes_marginal	1
+model_evidence_class_x_support_strength	oncA_like	gene	RNA_supported x includes_marginal	1
+model_evidence_class_x_support_strength	oncA_like	gene	RNA_supported x marginal_only	1
+model_evidence_class_x_support_strength	oncA_like	gene	contradicted_by_RNA x none	2
+model_evidence_class_x_support_strength	oncA_like	gene	homology_only x none	9
+model_evidence_class_x_support_strength	oncA_like	gene	not_assessable_single_exon x not_assessable	1
+model_evidence_sources	OAF_member	gene	EST	1
+model_evidence_sources	OAF_member	gene	EST_caveat_library_only	1
+model_evidence_sources	OAF_member	gene	EST_caveat_library_only+published_cDNA	1
+model_evidence_sources	OAF_member	gene	RNAseq	4
+model_evidence_sources	OAF_member	gene	RNAseq+EST	4
+model_evidence_sources	OAF_member	gene	RNAseq+EST_caveat_library_only	2
+model_evidence_sources	OAF_member	gene	RNAseq+EST_caveat_library_only+published_cDNA	2
+model_evidence_sources	OAF_member	gene	none	15
+model_evidence_sources	OAF_member	gene	not_assessable_single_exon	4
+model_evidence_sources	OAF_member	gene	round2_evidence:X0021;X0052;X0056	1
+model_evidence_sources	OAF_member	gene	round2_evidence:X0021;X0056	1
+model_evidence_sources	OAF_member	gene	round2_evidence:X0049;X0050;X0051;X0060;X0061;X0062;X0063;X0064;X0065;X0066;X0067;X0068;X0069;X0070;X0071	1
+model_evidence_sources	OAF_member	gene	round2_evidence:X0058;X0098	1
+model_evidence_sources	OAF_member	gene	round2_evidence:X0094;X0095;X0096;X0097	1
+model_evidence_sources	OAF_member	locus_without_gene_model	RNAseq	2
+model_evidence_sources	OAF_member	locus_without_gene_model	RNAseq+EST_caveat_library_only	1
+model_evidence_sources	OAF_member	locus_without_gene_model	none	20
+model_evidence_sources	OAF_member	locus_without_gene_model	not_assessable_single_exon	11
+model_evidence_sources	OAF_member	locus_without_gene_model	round2_evidence:X0024;X0029;X0075;X0079;X0080;X0100	1
+model_evidence_sources	OAF_oncA_mixed	gene	RNAseq	1
+model_evidence_sources	OAF_oncA_mixed	gene	RNAseq+EST_caveat_library_only	1
+model_evidence_sources	OAF_oncA_mixed	gene	none	1
+model_evidence_sources	family_associated_noFnIII	gene	RNAseq+EST_caveat_library_only	1
+model_evidence_sources	family_associated_noFnIII	gene	none	1
+model_evidence_sources	family_associated_noFnIII	gene	round2_evidence:X0024;X0029;X0075;X0079;X0080;X0100	1
+model_evidence_sources	oncA_like	gene	EST_caveat_library_only	1
+model_evidence_sources	oncA_like	gene	RNAseq	1
+model_evidence_sources	oncA_like	gene	RNAseq+EST_caveat_library_only	1
+model_evidence_sources	oncA_like	gene	none	11
+model_evidence_sources	oncA_like	gene	not_assessable_single_exon	1
+model_selected_source	OAF_member	gene	WBPS	20
+model_selected_source	OAF_member	gene	curated	10
+model_selected_source	OAF_member	gene	hybrid_automatic	1
+model_selected_source	OAF_member	gene	read_corrected_automatic	3
+model_selected_source	OAF_member	gene	round2_completed_from_other_assembly	3
+model_selected_source	OAF_member	gene	round2_fragment	1
+model_selected_source	OAF_member	gene	round2_joined	1
+model_selected_source	OAF_member	locus_without_gene_model	curated	21
+model_selected_source	OAF_member	locus_without_gene_model	locus_model	12
+model_selected_source	OAF_member	locus_without_gene_model	read_corrected_automatic	1
+model_selected_source	OAF_member	locus_without_gene_model	round2_fragment	1
+model_selected_source	OAF_oncA_mixed	gene	WBPS	3
+model_selected_source	family_associated_noFnIII	gene	WBPS	2
+model_selected_source	family_associated_noFnIII	gene	round2_fragment	1
+model_selected_source	oncA_like	gene	WBPS	15
+model_support_strength	OAF_member	gene	includes_marginal	1
+model_support_strength	OAF_member	gene	marginal_only	3
+model_support_strength	OAF_member	gene	none	15
+model_support_strength	OAF_member	gene	not_assessable	4
+model_support_strength	OAF_member	gene	robust	11
+model_support_strength	OAF_member	gene	round2_unit_grade	5
+model_support_strength	OAF_member	locus_without_gene_model	marginal_only	1
+model_support_strength	OAF_member	locus_without_gene_model	none	20
+model_support_strength	OAF_member	locus_without_gene_model	not_assessable	11
+model_support_strength	OAF_member	locus_without_gene_model	robust	2
+model_support_strength	OAF_member	locus_without_gene_model	round2_unit_grade	1
+model_support_strength	OAF_oncA_mixed	gene	includes_marginal	1
+model_support_strength	OAF_oncA_mixed	gene	none	1
+model_support_strength	OAF_oncA_mixed	gene	robust	1
+model_support_strength	family_associated_noFnIII	gene	includes_marginal	1
+model_support_strength	family_associated_noFnIII	gene	none	1
+model_support_strength	family_associated_noFnIII	gene	round2_unit_grade	1
+model_support_strength	oncA_like	gene	includes_marginal	2
+model_support_strength	oncA_like	gene	marginal_only	1
+model_support_strength	oncA_like	gene	none	11
+model_support_strength	oncA_like	gene	not_assessable	1
+needs_manual_review	OAF_member	gene	no	20
+needs_manual_review	OAF_member	gene	yes	19
+needs_manual_review	OAF_member	locus_without_gene_model	no	29
+needs_manual_review	OAF_member	locus_without_gene_model	yes	6
+needs_manual_review	OAF_oncA_mixed	gene	no	2
+needs_manual_review	OAF_oncA_mixed	gene	yes	1
+needs_manual_review	family_associated_noFnIII	gene	no	2
+needs_manual_review	family_associated_noFnIII	gene	yes	1
+needs_manual_review	oncA_like	gene	no	12
+needs_manual_review	oncA_like	gene	yes	3
+secretion_prediction	OAF_member	gene	no signal peptide predicted	6
+secretion_prediction	OAF_member	gene	not presented as a protein prediction (round-2 gene model unresolved)	2
+secretion_prediction	OAF_member	gene	not_called_fragment: signal peptide and C-terminal anchor not called (fragment; not a protein prediction)	1
+secretion_prediction	OAF_member	gene	predicted GPI-anchored (signal peptide + PredGPI omega site)	13
+secretion_prediction	OAF_member	gene	predicted secreted (signal peptide, no TM segment)	15
+secretion_prediction	OAF_member	gene	unknown (N-terminally incomplete model)	2
+secretion_prediction	OAF_member	locus_without_gene_model	no signal peptide predicted	3
+secretion_prediction	OAF_member	locus_without_gene_model	not_called_fragment: signal peptide and C-terminal anchor not called (fragment; not a protein prediction)	9
+secretion_prediction	OAF_member	locus_without_gene_model	predicted membrane (other single pass)	2
+secretion_prediction	OAF_member	locus_without_gene_model	predicted secreted (signal peptide, no TM segment)	6
+secretion_prediction	OAF_member	locus_without_gene_model	unknown (N-terminally incomplete model)	15
+secretion_prediction	OAF_oncA_mixed	gene	no signal peptide predicted	1
+secretion_prediction	OAF_oncA_mixed	gene	predicted membrane (other single pass)	2
+secretion_prediction	family_associated_noFnIII	gene	not_called_fragment: signal peptide and C-terminal anchor not called (fragment; not a protein prediction)	1
+secretion_prediction	family_associated_noFnIII	gene	predicted GPI-anchored (signal peptide + PredGPI omega site)	2
+secretion_prediction	oncA_like	gene	no signal peptide predicted	6
+secretion_prediction	oncA_like	gene	not_called_fragment: signal peptide and C-terminal anchor not called (fragment; not a protein prediction)	1
+secretion_prediction	oncA_like	gene	predicted secreted (signal peptide, no TM segment)	5
+secretion_prediction	oncA_like	gene	unknown (N-terminally incomplete model)	3

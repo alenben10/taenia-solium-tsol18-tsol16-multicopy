@@ -87,9 +87,20 @@ def _split(x):
     return [f for f in str(x).split(";") if f and f != "nan"]
 
 
-def load_membership(path):
-    m = pd.read_csv(path, sep="\t", dtype=str)
-    return set(zip(m["tag"], m["gene_id"]))
+def load_membership(version, group):
+    """set of (tag, gene_id) of "OAF" or "oncA_like" from the frozen-membership loader
+    (workflow/lib/family_membership.py, S3-04); version "current" (config/frozen) or "round0" (named baseline)"""
+    import sys
+    sys.path.insert(0, str(R / "workflow" / "lib"))
+    import family_membership as fm
+    return fm.pairs(group, None, version)
+
+
+def membership_provenance(version):
+    import sys
+    sys.path.insert(0, str(R / "workflow" / "lib"))
+    import family_membership as fm
+    return fm.provenance(version)
 
 
 def apply_membership(g, oaf, onca=frozenset(), prec=None):

@@ -51,6 +51,124 @@ def rng(vals, d=None):
     return f(min(v), d) if min(v) == max(v) else f"{f(min(v), d)}–{f(max(v), d)}"
 
 
+LEV_SHORT = {"spliced_replicated_strong": "strong", "spliced_replicated": "replicated", "spliced_one_library": "one library",
+             "no_spliced_read_multiexon": "no spliced read", "not_assessable_single_exon": "single exon (not scored)",
+             "not_assessable": "not assessable", "not_measured_no_WBPS_gene": "no WBPS19 gene"}
+NAMES = {"TsM_000390400": "TSOL18", "TsM_000130200": "TSOL16A"}
+
+
+def selected_models_section(P):
+    """section 5b: egg splice evidence of the 95 family units on their SELECTED gene models (step 31; review S-006)."""
+    if not (RES / "r2_egg_splice_selected_models_classes.tsv").exists():
+        return
+    t = T("r2_egg_splice_selected_models_classes.tsv", keep_default_na=False, dtype=str)
+    I = T("r2_egg_splice_selected_models_introns.tsv", keep_default_na=False, dtype=str)
+    sm = T("r2_egg_splice_selected_models_summary.tsv", keep_default_na=False, dtype=str)
+    num = ["egg_spliced_coding_unique_rep1", "egg_spliced_coding_unique_rep2", "egg_spliced_utr_unique_rep1", "egg_spliced_utr_unique_rep2",
+           "egg_spliced_coding_plus_utr_unique_rep1", "egg_spliced_coding_plus_utr_unique_rep2", "coding_introns_per_intron_sum_rep1",
+           "coding_introns_per_intron_sum_rep2"]
+    for c in num:
+        t[c] = t[c].astype(int)
+    par = sm[sm.unit_set == "parameters"].iloc[0]
+    P("## 5b. Family units counted on their SELECTED gene models (final integration, review S-006; `r2_egg_splice_selected_models*.tsv`)\n")
+    P(f"Rule written and hashed before counting: `workflow/06_expression/docs/r2_egg_splice_rule.md` ({par.units.replace('rule_sha256=', 'sha256 ')}); "
+      f"parameters {par.level.replace(';', ', ')}. Units: the {len(t)} rows of the gene-model team's round-2 table (60 WBPS19 genes, 35 loci without a gene "
+      "model); selected model = curated where curated, round-2 fragments / completed / joined models as graded. Per unit and egg library: (a) unique "
+      "spliced fragments on the CODING introns of the selected model; (b) on UTR introns of the same transcript (annotated UTR introns of a round-2 "
+      "model, and junctions inside 2-kb windows beyond the stop / before the start codon, truncated at the next same-strand gene, canonical on the gene "
+      "strand, >= 2 unique fragments in >= 1 library, one per overlapping set); (c) other junctions in the gene span, listed in the intron table and "
+      "never classed. **The class (`egg_rna_evidence_selected_model`) is assigned on the distinct fragments over (a) + (b)**, with the unchanged rule "
+      "of section 3.1 (same S and K); `class_coding_introns_only` gives the class on (a) alone. A spliced fragment is RNA of the gene in the egg sample; "
+      "it says nothing about protein. Single-exon models are not scored.\n")
+    # ---- TSOL18 composition
+    for u in ("TsM_000390400", "TsM_000130200"):
+        x = t[t.unit_id == u].iloc[0]
+        rows = []
+        for r in I[(I.unit_id == u)].itertuples():
+            if int(r.egg_rep1_unique) + int(r.egg_rep2_unique) == 0 and r.category == "other":
+                continue
+            rows.append(dict(j=f"{r.intron_start}-{r.intron_end}", cat=r.category + (f" ({r.reason})" if r.category == "other" else ""),
+                             r1=int(r.egg_rep1_unique), r2=int(r.egg_rep2_unique), s=int(r.egg_rep1_unique) + int(r.egg_rep2_unique)))
+        P(f"**{NAMES[u]} ({u}; selected model `{x.selected_model}`).** Unique spliced egg fragments per junction:\n")
+        P(md(pd.DataFrame(rows), names=["junction", "category", "egg library 1", "egg library 2", "both"]))
+        P(f"\nOld headline basis (WBPS19 introns): {f(int(x.egg_spliced_wbps19_introns_rep1))} and {f(int(x.egg_spliced_wbps19_introns_rep2))}. Coding introns of the "
+          f"selected model: {f(x.egg_spliced_coding_unique_rep1)} and {f(x.egg_spliced_coding_unique_rep2)} distinct fragments (per-intron sums "
+          f"{f(x.coding_introns_per_intron_sum_rep1)} and {f(x.coding_introns_per_intron_sum_rep2)}; a fragment spanning two coding introns is counted once). "
+          f"UTR introns: {f(x.egg_spliced_utr_unique_rep1)} and {f(x.egg_spliced_utr_unique_rep2)}. Coding + UTR introns: {f(x.egg_spliced_coding_plus_utr_unique_rep1)} "
+          f"and {f(x.egg_spliced_coding_plus_utr_unique_rep2)} distinct fragments. Class {LEV_SHORT[x.egg_rna_evidence_wbps19_introns]} (WBPS19 introns) -> "
+          f"**{LEV_SHORT[x.egg_rna_evidence_selected_model]}** (coding + UTR); {LEV_SHORT[x.class_coding_introns_only]} on coding introns only.\n")
+    P("Counts at collapsed loci are sums over the collapsed copies (TSOL18: 4-5 units, `results/read_based/`); they are not per-copy counts.\n")
+    # ---- tallies
+    P("Class counts, old (WBPS19 introns) -> new (selected model, coding + UTR introns) and coding introns only (`r2_egg_splice_selected_models_summary.tsv`; "
+      "units, with distinct genes in brackets where a joined model makes two units one gene):\n")
+    rows = []
+    for us, lab in (("OAF_42_annotated_gene_models", "42 OAF annotated gene models"), ("WBPS_genes_60", "60 WBPS19 family genes (incl. 3 noFnIII, not members)"),
+                    ("gene_less_loci_35", "35 loci without a gene model"), ("all_95_units", "all 95 units")):
+        d = sm[sm.unit_set == us]
+        row = dict(set=lab)
+        for sc, nm in (("old_wbps19_introns", "old"), ("new_selected_model_coding_plus_utr", "new"), ("new_selected_model_coding_only", "coding only")):
+            e = d[d.scale == sc].set_index("level")
+            parts = []
+            for lev in ("spliced_replicated_strong", "spliced_replicated", "spliced_one_library"):
+                if lev in e.index:
+                    n_, g_ = int(float(e.loc[lev, "n_units_at_level"])), int(float(e.loc[lev, "n_distinct_genes_at_level"]))
+                    parts.append(f"{n_}" + (f" ({g_})" if g_ != n_ else ""))
+                else:
+                    parts.append("0")
+            row[nm] = " / ".join(parts)
+        rows.append(row)
+    P(md(pd.DataFrame(rows), names=["set", "old: strong / replicated / one library", "new: strong / replicated / one library",
+                                    "coding introns only: strong / replicated / one library"]))
+    # ---- unit table
+    x = t[t.egg_rna_evidence_selected_model.str.startswith("spliced") | t.egg_rna_evidence_wbps19_introns.str.startswith("spliced")].copy()
+    x["wb"] = [f"{f(int(a))} / {f(int(b))}" if a != "" else "NA" for a, b in zip(x.egg_spliced_wbps19_introns_rep1, x.egg_spliced_wbps19_introns_rep2)]
+    for k, c1, c2 in (("cod", "egg_spliced_coding_unique_rep1", "egg_spliced_coding_unique_rep2"), ("utr", "egg_spliced_utr_unique_rep1", "egg_spliced_utr_unique_rep2"),
+                      ("ab", "egg_spliced_coding_plus_utr_unique_rep1", "egg_spliced_coding_plus_utr_unique_rep2")):
+        x[k] = [f"{f(a)} / {f(b)}" for a, b in zip(x[c1], x[c2])]
+    for c in ("egg_rna_evidence_wbps19_introns", "egg_rna_evidence_selected_model", "class_coding_introns_only"):
+        x[c] = x[c].map(LEV_SHORT)
+    x["oaf"] = np.where(x.in_OAF_42 == "True", "OAF", x.family_class)
+    P("\nUnits with spliced egg fragments on either scale (library 1 / library 2):\n")
+    P(md(x, ["unit_id", "oaf", "selected_model", "fragment_flag", "wb", "cod", "utr", "ab", "egg_rna_evidence_wbps19_introns",
+             "egg_rna_evidence_selected_model", "class_coding_introns_only", "shared_evidence_units"],
+         names=["unit", "set", "selected model", "fragment flag", "WBPS19 introns", "coding introns", "UTR introns", "coding + UTR (distinct)",
+                "old class", "new class", "coding only", "same fragments as"]))
+    ch = t[t.class_changed == "True"]
+    P(f"\nClass changes ({len(ch)} of {int((t.class_changed != 'not_comparable_no_WBPS_gene').sum())} WBPS19 family genes; the 35 loci without a gene "
+      f"model had no gene-level class before and now have one: " + ", ".join(f"{k} {v}" for k, v in t[t.row_type != 'gene'].egg_rna_evidence_selected_model.map(LEV_SHORT).value_counts().sort_index().items()) + "):\n")
+    for r in ch.itertuples():
+        P(f"- {r.unit_id}: {r.change_reason}.")
+    cv = t[(t.egg_evidence_class_wbps19_introns != t.egg_evidence_class_selected_model) & (t.row_type == "gene")]
+    P(f"\nCoverage scale for consumers that use it (module 14; `egg_evidence_class_selected_model` = step-17 `combine` with the spliced flag on coding + UTR "
+      f"introns, exon coverage of the WBPS19 gene unchanged): {len(cv)} genes change: " + "; ".join(f"{r.unit_id} {r.egg_evidence_class_wbps19_introns.split('_')[0]} -> "
+      f"{r.egg_evidence_class_selected_model.split('_')[0]}" for r in cv.itertuples()) + f". Genes that fall back to class e1 (quirk Q2): "
+      f"{int(t.egg_evidence_class_selected_model.str.startswith('e1').sum())}. Exon coverage is DNA-dominated; no statement rests on it.\n")
+    bg = sm[sm.unit_set == "background_check_R8"].set_index("level").n_units_at_level
+    P(f"Background check (declared in the rule, R8): {f(int(float(bg.qualifying_egg_junctions_intergenic)))} junctions meeting the UTR criteria with egg "
+      f"support lie in {f(float(bg.intergenic_bp_ge2kb_from_genes) / 1e6, 1)} Mb of WBPS19 space >= 2 kb from every gene ({bg.density_per_Mb} per Mb), "
+      f"which predicts {bg.expected_spurious_utr_introns} such junctions in the {f(int(float(bg.utr_window_bp_total)))} bp of UTR windows. They are spliced RNA of "
+      "unannotated transcripts, not DNA background, so this bounds mis-assignment to the wrong transcript, not false RNA evidence. Every UTR intron with egg "
+      "fragments starts or ends within " + f"{int(I[I.category.str.startswith('utr') & ((I.egg_rep1_unique.astype(int) + I.egg_rep2_unique.astype(int)) > 0)].distance_from_cds_end_bp.astype(int).max())}"
+      " bp of the gene's stop codon (`distance_from_cds_end_bp`).\n")
+    cyc = [c for c in t.columns if c.startswith("cyst_coding__") or c.startswith("cyst_utr__")]
+    tc = t.assign(cy_cod=t[[c for c in cyc if c.startswith("cyst_coding__")]].astype(int).sum(axis=1),
+                  cy_utr=t[[c for c in cyc if c.startswith("cyst_utr__")]].astype(int).sum(axis=1))
+    P(f"Cysticercus and scolex / bladder-wall libraries (same assignment; `junctions_genomewide.tsv.gz`, 10 M pairs per library, sums over introns; "
+      f"descriptive, no class): {int((tc.cy_cod > 0).sum())} units have >= 1 unique spliced fragment on a coding intron of the selected model, "
+      f"{int(((tc.cy_cod + tc.cy_utr) > 0).sum())} on a coding or UTR intron (per stage group: columns `cyst_coding__*`, `cyst_utr__*` of the classes table).\n")
+    # ---- how to quote
+    ts = t[t.unit_id == "TsM_000390400"].iloc[0]; t16 = t[t.unit_id == "TsM_000130200"].iloc[0]
+    oth = t[(t.in_OAF_42 == "True") & (t.unit_id != "TsM_000390400") & (t.egg_rna_evidence_selected_model == "spliced_replicated_strong")]
+    grp = oth.groupby("evidence_group").unit_id.agg(lambda v: " + ".join(sorted(v)))
+    P("**Supported wording** (numbers from the tables above): \"In the two egg libraries, which are mostly genomic DNA, unique fragments spliced at the two "
+      f"coding introns of the curated 130-aa TSOL18 model number {f(ts.egg_spliced_coding_unique_rep1)} and {f(ts.egg_spliced_coding_unique_rep2)} "
+      f"({f(ts.egg_spliced_coding_plus_utr_unique_rep1)} and {f(ts.egg_spliced_coding_plus_utr_unique_rep2)} including its 3'-UTR intron; sums over the collapsed copies). "
+      f"Spliced egg fragments also place {len(grp)} other OAF genes in the strong class ({'; '.join(grp)}; mostly in the second library) and TSOL16A in the "
+      f"{LEV_SHORT[t16.egg_rna_evidence_selected_model]} class, through its 3'-UTR intron ({t16.egg_spliced_utr_unique_rep1} and {t16.egg_spliced_utr_unique_rep2} "
+      f"fragments; {t16.egg_spliced_coding_unique_rep1} and {t16.egg_spliced_coding_unique_rep2} on its coding introns).\" Never \"only TSOL18 is expressed in eggs\"; "
+      "no stage call for members without spliced reads (section 6: absence of reads is not evidence of absence); nothing about protein.\n")
+
+
 def main():
     L = []
     P = L.append
@@ -201,6 +319,8 @@ def main():
 
     # ------------------------------------------------------------------ 5. loci
     P("## 5. OAF and oncA-like loci and genes (R2-08; `egg_evidence_family_loci.tsv`, `egg_family_evidence_by_class.tsv`)\n")
+    P("**Family statements use the class on the selected gene models (section 5b).** The tables of this section count spliced fragments on the "
+      "introns of the WBPS19 models (and of the curated / locus models of step 17); they are the genome-wide scale and are kept for comparison.\n")
     fb = T("egg_family_evidence_by_class.tsv", keep_default_na=False)
     for scale, order in (("egg_rna_evidence", list(rd.egg_rna_evidence)), ("egg_evidence_class", list(cd.egg_evidence_class))):
         d = fb[fb.scale == scale]
@@ -209,8 +329,9 @@ def main():
         P(f"By `{scale}`:\n")
         P(md(pv, names=["unit", "membership", "set", "n"] + [o.split("_")[0] if scale == "egg_evidence_class" else o for o in order if o in pv.columns]))
         P("")
-    P("Membership: current = revised family definition of 2026-12-12 (`results/antigen_family/family_union_genes.tsv`, tsol_wbps; "
-      "`proteome_family_members.tsv` lists the OAF_member + OAF_oncA_mixed genes, `proteome_oncA_like.tsv` the oncA_like + OAF_oncA_mixed genes); "
+    P("Membership: current = revised family definition of 2026-12-12, frozen (`config/frozen/family_membership.tsv`, freeze id in "
+      "`config/frozen/VERSION`, read through `workflow/lib/family_membership.py`; tsol_wbps; OAF = OAF_member + OAF_oncA_mixed genes, "
+      "oncA-like = oncA_like + OAF_oncA_mixed genes); "
       "pre-revision = master column `oaf_member` (34 OAF genes) and `old_class` oncA_like (union + `membership_old_vs_new.tsv`). Counting rule of "
       "the integration (`results/integrated/key_numbers.tsv`): each gene once; OAF unit-bearing = OAF_member + OAF_oncA_mixed (42), oncA-like "
       "unit-bearing = oncA_like + OAF_oncA_mixed (18), union 57; the 60-gene set `family_union_genes_all_classes` also holds the 3 "
@@ -235,10 +356,12 @@ def main():
         v = T(vs.name, keep_default_na=False)
         a_ = v[v.direction == "splice_evidence_locus_vs_this_table"]; b_ = v[v.direction == "this_table_cluster_vs_splice_evidence_loci"]
         srcs = sorted(set(";".join(a_.sources).replace(",", ";").split(";")) - {""})
-        P(f"Cross-check with the union locus list of the splice-evidence analysis (`splice_evidence/loci.tsv`, file time {a_.splice_evidence_loci_mtime.iloc[0]}; "
+        P(f"Cross-check with the union locus list of the splice-evidence analysis (`splice_evidence/loci.tsv`, version {a_.splice_evidence_loci_mtime.iloc[0]}; "
           f"sources {', '.join(srcs)}): {int((a_.overlaps == True).sum() + (a_.overlaps == 'True').sum())} of {len(a_)} of its intervals overlap a row here; "
           f"{int((b_.overlaps == True).sum() + (b_.overlaps == 'True').sum())} of {len(b_)} coordinate clusters here overlap one of its intervals "
           "(`egg_family_loci_vs_splice_evidence.tsv`).\n")
+
+    selected_models_section(P)
 
     # ------------------------------------------------------------------ 6. detection power
     P("## 6. Detection power and how to read \"not detected\" (`egg_detection_power.tsv`)\n")
@@ -269,7 +392,8 @@ def main():
         x = l79.iloc[0]
         P(f"- UTR introns are not on the CDS-only models: TSOL16A (L079) has {x.spliced_frag_unique_rep1} / {x.spliced_frag_unique_rep2} unique spliced fragments on the model "
           f"but a 3'-UTR junction on the gene strand with {x.three_prime_junctions_gene_strand_rep1} / {x.three_prime_junctions_gene_strand_rep2} (start-end:fragments, rep1 / rep2), "
-          "which neither gene-level salmon nor the classes count.")
+          "which gene-level salmon and the WBPS19-intron classes do not count; the class on the selected model counts it as a UTR intron "
+          "(section 5b).")
     P("- Caveats: 2 eggs per library (few cells sampled), 3' bias of SMART-Seq2, CDS-only models, non-activated stool eggs of unknown maturity.\n")
 
     # ------------------------------------------------------------------ 7. withdrawn
@@ -283,7 +407,7 @@ def main():
       f"the old flag passes {pct(a.old_flag_tpm1_rep1)} / {pct(a.old_flag_tpm1_rep2)} of null placements per library. Genes with spliced egg RNA: "
       f"{f(int(al.rna_count_as_egg_RNA_evidence))} in >= 1 library, {f(int(al.rna_spliced_replicated + al.rna_spliced_replicated_strong))} in both, {int(al.rna_spliced_replicated_strong)} at >= {K} in each.")
     P("- **\"These antigen loci are transcribed specifically in eggs\"** (`06_antigen_locus_check.sh`): withdrawn; unspliced locus coverage is DNA-like background. "
-      "What remains is in section 5 (TSOL18 replicated and strong; other family members as listed). Specificity to eggs cannot be assessed: no oncosphere-only "
+      "What remains is in section 5b (TSOL18 replicated and strong on the coding introns of the curated model; other family members as listed there). Specificity to eggs cannot be assessed: no oncosphere-only "
       "or adult RNA-seq exists.\n")
 
     # ------------------------------------------------------------------ 8. DE
@@ -343,7 +467,9 @@ def main():
     P("## 9. Limitations\n")
     P(f"1. No oncosphere-only, activated-oncosphere or adult/proglottid RNA-seq exists; eggs n = 2 libraries of 2 stool eggs each, dominated by a DNA-like "
       f"background; mRNA-equivalent depth ~{par.split('spliced_matched egg_rep1=')[1].split(';')[0]} / {par.split('spliced_matched egg_rep2=')[1].split(';')[0]} fragments.")
-    P("2. Only spliced reads on annotated introns are evidence of egg transcription; single-exon models and UTR-only splicing are invisible to the classes.")
+    P("2. Only spliced reads are evidence of egg transcription. On the genome-wide WBPS19 scale only annotated (CDS-only) introns are counted, so UTR "
+      "splicing is invisible there; for the family units the class on the selected model also counts UTR introns by a rule fixed before counting "
+      "(section 5b; `workflow/06_expression/docs/r2_egg_splice_rule.md`). Single-exon models cannot be scored on either scale.")
     P(f"3. K = {K} was chosen after inspecting the ladder (rule stated in section 3); the ladder is reported in full.")
     P("4. Cross-sample contamination between the two egg libraries is not covered by the spliced background estimate.")
     P("5. Activation study: n = 3 pools of 4 cysts per group, source animals not recorded; descriptive of in-vitro culture.")
@@ -381,7 +507,17 @@ def main():
       "`model_start`, `model_end`, `overlapping_wbps_genes`, `locus_union_id`, `locus_union_key`, `splicing_assessable`, `egg_spliced_min_unique`, "
       "`egg_spliced_max_unique`, `egg_rna_evidence`.")
     P("- `egg_evidence_summary_counts.tsv`: new gene-set rows (revised family sets) and columns `rna_*`, `genes_by_rna_evidence`.")
-    P("- Read instead of recomputing: egg evidence -> `egg_evidence_genes.tsv` `egg_rna_evidence` (or `recommended_use` of the class definitions), not "
+    P("- Final integration (review S-006, step 31 `31_egg_splice_selected_models.py`): new files `r2_egg_splice_selected_models.tsv`, "
+      "`r2_egg_splice_selected_models_introns.tsv`, `r2_egg_splice_selected_models_classes.tsv`, `r2_egg_splice_selected_models_summary.tsv`, "
+      "`r2_egg_splice_key_numbers.tsv`, `fig_egg_evidence_selected_models_data.tsv`; APPENDED columns (existing columns unchanged) in "
+      "`gene_stage_summary.tsv` (`egg_splice_selected_model`, `egg_spliced_selected_{coding,utr,coding_plus_utr}_unique_rep1/2`, "
+      "`egg_rna_evidence_selected_model`, `egg_rna_evidence_selected_model_coding_introns_only`; `not_family_unit` outside the 60 family genes) and "
+      "`egg_evidence_family_loci.tsv` (`selected_model_unit_id`, `selected_model_of_unit`, `egg_rna_evidence_selected_model_of_unit`, "
+      "`egg_rna_evidence_selected_model_coding_introns_only_of_unit`, `egg_spliced_selected_coding_plus_utr_unique_rep1/2_of_unit`); APPENDED rows "
+      "(scales `egg_rna_evidence_selected_model`, `egg_rna_evidence_selected_model_coding_introns_only`) in `egg_family_evidence_by_class.tsv`. "
+      "`egg_rna_evidence` / `egg_evidence_class` everywhere keep their meaning (WBPS19 introns, genome-wide).")
+    P("- Read instead of recomputing: egg evidence of a FAMILY gene or locus -> `r2_egg_splice_selected_models_classes.tsv` "
+      "`egg_rna_evidence_selected_model` (with `class_coding_introns_only` beside it); genome-wide egg evidence -> `egg_evidence_genes.tsv` `egg_rna_evidence` (or `recommended_use` of the class definitions), not "
       "`egg_detected` / TPM >= 1; activation -> `activation_response.tsv` `activation_responsive`, `activation_direction`, `taurocholate_responsive` "
       "(module 08 `60_expression_join.py` currently recomputes an old 5-contrast rule).\n")
     P("## 11. Related summaries\n")

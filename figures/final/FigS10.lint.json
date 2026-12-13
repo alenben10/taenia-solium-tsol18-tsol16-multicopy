@@ -1,0 +1,240 @@
+{
+ "figure_id": "FigS10",
+ "script": "workflow/18_figures/figS_xsp_copy_number.py",
+ "script_sha256": "93f000a7a0d68084cf425b8cae94097bd418ba9613237dec9dcb353152f1f082",
+ "width_mm": 170.0,
+ "height_mm": 200.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 2,
+  "gutter_mm": 23.9,
+  "smallest_area_mm": [
+   92.9,
+   31.3
+  ],
+  "words": 78,
+  "max_annotation_words": 10,
+  "counted_texts": [
+   {
+    "text": "k-mers, first run",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "k-mers, second run",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "mapping, first run",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "mapping, second run",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "interval",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "single-copy null of the run",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "long-read depth (3 PacBio runs), range",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "short-read 25-mers, range",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "assembled: ten units in two arms, not supported by reads",
+    "words": 10,
+    "kind": "key"
+   },
+   {
+    "text": "k-mers, first run",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "k-mers, second run",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "median",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "quartiles, whiskers to 1.5 IQR (n \u2265 50)",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "single-copy null",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "assembled, not supported by reads",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "assembled loci",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. saginata, 2 short-read runs (Genome Analyzer II)",
+    "words": 7,
+    "kind": "text"
+   },
+   {
+    "text": "assembled loci",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. asiatica, 2 short-read runs (HiSeq 2000)",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "assembled loci",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps, 1 short-read run (HiSeq 2500)",
+    "words": 5,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   9,
+   5
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'assembled: ten units in two arms,\\nnot su'",
+   "message": "10 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "78 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "9 entries in one key (at most 5; explain the rest in the legend)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "2 keys in one figure (one key where possible): k-mers, first run, k-mers, second run, mapping, first run; k-mers, first run, k-mers, second run, median"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 50.0,
+   "source": "box from n = 50 (STYLE_AMENDMENTS 43, fs.strip)"
+  },
+  {
+   "value": 1.5,
+   "source": "whisker length of the box (1.5 inter-quartile ranges, fs.strip)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": 1797112119.1524107
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_read_stats.tsv",
+   "sha256": "99135694ca600c75dd76d487b5bd0aabc5806afd9a2aa0cd3840fcea26b4ac35",
+   "mtime": 1797105134.485702
+  },
+  {
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": 1797112119.1970425
+  },
+  {
+   "path": "results/read_based/r2_xsp_named_type_depth.tsv",
+   "sha256": "a905aa11a66d1603fca663c34717bede9e9c3cd4ece463a66c0cf62167dbcc75",
+   "mtime": 1797113053.2545376
+  },
+  {
+   "path": "results/read_based/r2_key_numbers.tsv",
+   "sha256": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d",
+   "mtime": 1797177109.3055143
+  },
+  {
+   "path": "results/read_based/r2_copy_number_supported_sets.tsv",
+   "sha256": "edacc49bd3b949efed4171a301296fa0df6e5d115131e26f962445b5dcc05553",
+   "mtime": 1797177066.0734189
+  },
+  {
+   "path": "results/read_based/r2_xsp_kmer_copy_number_loci.tsv",
+   "sha256": "9670ff4b07e66d82904ee5f08eee0119267f991d76dd60aaef8b6c64ff0a918e",
+   "mtime": 1797112119.1919281
+  },
+  {
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": 1797112119.1970425
+  }
+ ],
+ "files": {
+  "data": "FigS10_data.tsv",
+  "pdf": "FigS10.pdf",
+  "svg": "FigS10.svg",
+  "png": "FigS10.png",
+  "tif": "FigS10.tif"
+ },
+ "data_sha256": "577709013219cb9218b8fbf1f0d29a053bacfc05f12345fc36f64a74fc0bc919",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS10.grey.png",
+  "protan": "previews/FigS10.protan.png",
+  "deutan": "previews/FigS10.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

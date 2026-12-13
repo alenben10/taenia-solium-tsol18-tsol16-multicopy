@@ -42,6 +42,9 @@ import os  # added by rewrite_abs_paths.py (path resolution, R3-02)
 import argparse, collections, importlib.util as _u, itertools, re, subprocess
 from pathlib import Path
 import pandas as pd
+import sys  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 _s = _u.spec_from_file_location("r1lib", Path(__file__).with_name("49_r1_lib.py"))
 L = _u.module_from_spec(_s); _s.loader.exec_module(L)
@@ -54,7 +57,7 @@ GENUS = {"tsol_wbps": "Taenia", "tsol_mex": "Taenia", "tsol_hua": "Taenia", "tso
          "tasi": "Taenia", "tmul": "Taenia", "htae": "Hydatigera", "egra": "Echinococcus", "emul": "Echinococcus"}
 ANNOT_TAGS = ["tsol_wbps", "tsol_mex", "tsag", "tasi", "tmul", "htae", "egra", "emul", "hmic", "mcor"]
 PROJ_TARGETS = ["tsol_wbps", "tsol_mex", "tsag", "tasi", "tmul", "htae", "egra", "emul", "hmic", "mcor"]
-MINIMAP2 = (os.environ.get("ADHESOME_TOOL_MINIMAP2") or os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/minimap2"))
+MINIMAP2 = _ap.env_tool("minimap2", "adhesome-antigen")
 CLUSTER_GAP = 1_000_000
 
 

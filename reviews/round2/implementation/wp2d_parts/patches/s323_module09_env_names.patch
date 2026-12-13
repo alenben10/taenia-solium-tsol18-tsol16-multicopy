@@ -1,0 +1,16 @@
+--- a/workflow/09_orthology/09_expansions_and_gene_table.py
++++ b/workflow/09_orthology/09_expansions_and_gene_table.py
+@@ -52,10 +52,12 @@
+ sys.path.insert(0, str(Path(__file__).resolve().parent))
+ from orthlib import (CLASS_ORDER, CESTODA, OF_DIR, REF_FLATWORMS, REPO, RES, SPECIES, TAENIIDAE, read_fasta,
+                      tsol_gene_order)
++sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
++import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
+ 
+ CAFE_SPECIES = [s for s in SPECIES if s not in ("hsap", "sscr", "mlig")]
+ CAFE_DIR = REPO / "data/orthology/cafe"
+-CAFE_BIN = (os.environ.get("ADHESOME_TOOL_CAFE5") or os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-ortho/bin/cafe5"))
++CAFE_BIN = _ap.env_tool("cafe5", "adhesome-ortho")
+ LINEAGE = ["Tsolium_specific", "Taenia_specific", "taeniid_specific", "cestode_specific"]
+ 
+ 

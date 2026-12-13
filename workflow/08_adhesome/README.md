@@ -76,10 +76,8 @@ with ≤ 8 threads in total.
 ## Method details and decisions
 
 ### InterProScan: why candidates, not whole proteomes
-A 500-protein timing test of `tsol_wbps` on this shared machine (load average 40–70 on 24 cores,
-6 InterProScan workers at `nice 10`) took 550 s with all seven analyses (incl. Pfam), 456 s for
-SMART + PROSITE profiles + CDD and 215 s for Gene3D + SUPERFAMILY, i.e. ≈1.1–1.3 s per protein:
-≈ 75 h for the ≈250,000 proteins of the 15 sets, ≈ 63 h for the 13 flatworm sets. The EBI
+Whole proteomes were too slow for InterProScan on this shared machine (a timing test was run during development but
+no run record was kept, so its numbers are not quoted; S3-28; production chunk runtimes: `data/interpro/runtimes.tsv`). The EBI
 pre-calculated match lookup service did not answer for 5.78-109.0 ("Could not determine server
 version"), so it could not be used to shortcut; all runs are fully local (`-dp`).
 InterProScan was therefore run on a **candidate set** chosen uniformly for every species
@@ -93,8 +91,7 @@ integrin β), E ≤ 1e-5; (f) any Pfam GA domain of clans CL0001 (EGF) or CL0056
 For *T. solium* WBPS only, (d) all DeepSig-SP proteins were added (secretome), to catch divergent
 secreted domains; genes that reached InterProScan **only** by (d) and rest on InterPro evidence
 alone are flagged `uniform_pipeline = 0` and excluded from cross-species counts.
-Sensitivity of the prefilter: originally estimated from one 500-protein full run of *T. solium* (9/10
-non-Pfam config matches in the candidate set; 95 % CI 55–100 %); re-estimated in revision round 1 —
+Sensitivity of the prefilter (a first development estimate has no kept run record and is not quoted; S3-28):
 see "InterProScan prefilter ascertainment (R3-23)" below.
 Analyses: SMART, ProSiteProfiles, CDD, Gene3D, SUPERFAMILY, PANTHER; `-iprlookup -dra`.
 SUPERFAMILY never maps to a config InterPro entry (checked over all 15 outputs). Gene3D mostly maps to
@@ -208,9 +205,9 @@ tables `--oaf-members` (default `results/antigen_family/proteome_family_members.
 in the OAF table, in `oncA_like_FnIII_group` iff it is in the oncA-like table (membership count, identical for
 strict and permissive by construction); `fn3_excl_onco_antigen` and the new `fn3_excl_oaf_and_oncA_like` follow.
 Paths and md5 of the inputs are recorded in `comparative_effects.run.json`.
-**Membership version.** PRIMARY = the frozen round-1 antigen-family tables
-(`data/orthology/membership_inputs/r1_20261212T0026/`; `run_all.sh` variables `OAF_MEMBERS`, `ONCA_LIKE`);
-BASELINE = the round-0 snapshot (`data/antigen_family/round0_snapshot/results_antigen_family/`), from which the
+**Membership version.** PRIMARY = the frozen membership (`config/frozen/`, read only through
+`workflow/lib/family_membership.py`; `--membership current`; S3-04);
+BASELINE = `--membership round0` (named version: the round-0 snapshot), from which the
 canonical per-gene table was built, written with `--main-prefix membership_round0.`; the count regression against
 `results/integrated/family_counts_by_species_canonical.tsv` is checked on the baseline (1,770/1,770 identical;
 the primary run differs in the 80 OAF / oncA-like / FnIII / ALL_ADHESOME rows, as expected). Rules for genes whose
@@ -387,3 +384,15 @@ IPR048286) to the `integrin` family. The config lists only Integrin_A_Ig_1 (PF08
 GFFKR motif for α subunits; flatworm integrin α chains carry only Ig-like domains 2/3, so without the
 supplement every flatworm appeared to have one (β) integrin. (`config/adhesion_families.tsv` now also lists
 PF20805/PF20806 — edited upstream on 11 Dec 2026, 21:41 — so the supplement is redundant but harmless.)
+
+## Round 2 (S3-11): cross-species statements on the topology-independent layer — `58_r2_cross_species_layers.py`
+`nice -n 10 python3 workflow/08_adhesome/58_r2_cross_species_layers.py` (seconds; no TMbed, no GPU) reads
+`family_counts_by_species_v2.tsv` (ALL_ADHESOME) and writes `results/adhesome/r2_cross_species_layers.tsv` (species x
+layer, columns `use` = main_text / supplement_with_caveat / not_a_data_point and `caveat`) and
+`r2_cross_species_layers_summary.tsv` (ranges, T. solium rank, log2 Taeniidae / other flatworms with the three
+M. lignano variants, checked against `comparative_effects.tsv`). The cross-species statement uses the permissive,
+topology-independent layer (Taeniidae 222-358 per 10k gene models, other flatworms 220-290, log2 0.14 with the raw
+M. lignano gene set; 0.07 with 95 % clusters, 0.17 without M. lignano). Strict cross-species values (topology by a
+hydrophobicity fallback calibrated on T. solium) are supplementary only. The strict count of T. solium on its own TMbed
+topology (168) is not in these tables and is never set beside a cross-species value. `results/adhesome/SUMMARY.md` is
+hand-written (no script writes it); its pre-round-2 copy is `results/adhesome/superseded/r2_SUMMARY.md`.

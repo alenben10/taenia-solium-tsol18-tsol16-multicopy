@@ -1,0 +1,7 @@
+# The ONE display form of each RNA-seq study (tables, figures, legends): author-year, 'et al.' for three or more
+# authors. Pure data of the name registry (matplotlib-free); read by textlib.study_name (tables, legends).
+study_code	display	citation	authors_three_or_more
+Sadlowski2021_egg	Sadlowski et al. 2021	Sadlowski H et al. 2021 PLoS Negl Trop Dis 15:e0009787	yes
+CastanedaCarpio2025_activation	Castaneda-Carpio et al. 2025	Castaneda-Carpio D et al. 2025 Sci Data 12:808	yes
+Orrego2024_cysttypes	Orrego et al. 2024	Orrego MA et al. 2024 Sci Rep 14:11833	yes
+Wang2021_methylome	Wang et al. 2021	Wang X et al. 2021 Hereditas 158:28	yes

@@ -9,7 +9,7 @@
 # Idempotent: every step is skipped when its output exists.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 REF="$ROOT/data/rnaseq/ref"; IDX="$ROOT/data/rnaseq/index"; mkdir -p "$REF" "$IDX" "$REF/host"
 THREADS="${THREADS:-20}"; UA="generic-client/1.0"
 WB=https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/taenia_solium/PRJNA170813

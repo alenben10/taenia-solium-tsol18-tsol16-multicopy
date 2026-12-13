@@ -1,0 +1,40 @@
+{
+ "script": "workflow/17_conservation/10_dcaninum_contamination.py",
+ "seed": 20261212,
+ "complete_qcov": 0.9,
+ "lower_identity_points": 0.1,
+ "minimap2": "$CONDA_BASE/envs/adhesome-antigen/bin/minimap2",
+ "minimap2_version": "2.28-r1209",
+ "miniprot": "$CONDA_BASE/envs/adhesome/bin/miniprot",
+ "miniprot_version": "0.18-r281",
+ "minimap2_cmd": "minimap2 -x asm20 -c -t 1 --secondary=no <target genome> <queries>",
+ "miniprot_cmd": "miniprot -t 1 --gff <flagged_659.fa | remaining_contigs.fa> <tmul_single_copy_busco.faa | tmul_taeniid_single_copy_og.faa>",
+ "inputs": {
+  "data/antigen_family/genomes_r1/dcan/dcan.fa": "53be4d2d4349f41f6effa6db868a0545",
+  "data/antigen_family/r1_recall/bridging/dcan_excluded_contigs.txt": "f836e1f1b6ed2f98f5282ca7e49cb60f",
+  "data/antigen_family/genome_search_r1/contam_genomewide_dcan_vs_tmul.paf": "29c9a7f86b07a6bcd0ea84ac44e46c58",
+  "data/antigen_family/genome_search_r1/contam_genomewide_dcan_vs_tsag.paf": "f7b6b4d16360a778d3a5fcdc5aea44d6",
+  "data/antigen_family/genome_search_r1/phase2b/classified/loci_dcan.loci.tsv": "5adfa5c60ec657d4745414adb02bd731",
+  "data/interpro/compleasm/tmul/full_table.tsv": "7301a06666fc45c6bd609872b219f701",
+  "data/proteomes/tmul.longest_isoform.faa": "0b2fa61ff77219ea5148eb71fb6cd446"
+ },
+ "compleasm_tmul_summary": [
+  "# compleasm version is: 0.2.10",
+  "# The lineage dataset is: metazoa_odb12 (Creation date: 2026-05-22, number of genomes: 206, number of BUSCOs: 672)",
+  "## lineage: metazoa_odb12",
+  "S:54.76%, 368",
+  "D:1.79%, 12",
+  "F:19.05%, 128",
+  "M:24.40%, 164",
+  "N:672"
+ ],
+ "runtimes_s": {
+  "minimap2_asm20_vs_tmul_s": 9.454,
+  "minimap2_asm20_vs_tsag_s": 7.837,
+  "miniprot_vs_flagged_s": 0.379,
+  "miniprot_vs_remaining_s": 7.364,
+  "miniprot_scog_vs_flagged_s": 1.375,
+  "miniprot_scog_vs_remaining_s": 23.999
+ },
+ "total_s": 6.4
+}

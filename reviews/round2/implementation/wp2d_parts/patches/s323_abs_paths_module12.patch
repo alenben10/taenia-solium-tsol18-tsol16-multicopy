@@ -1,0 +1,77 @@
+--- a/workflow/12_reads/61_xsp_unit_align.py
++++ b/workflow/12_reads/61_xsp_unit_align.py
+@@ -23,7 +23,7 @@
+   r2_xsp_18K_dotplot.png                  quick-look dot plots
+   data/reads_xspecies/unit_align/arm_differences_sites.tsv   every difference between the two arms (mirror register),
+                                           used by 66_tmul_pacbio_units.py for read support (final table r2_tmul_array_arm_differences.tsv)
+-Command: /home/berg/anaconda3/envs/adhesome-reads/bin/python workflow/12_reads/61_xsp_unit_align.py   (2 threads, < 1 min)
++Command: $(conda info --base)/envs/adhesome-reads/bin/python workflow/12_reads/61_xsp_unit_align.py   (2 threads, < 1 min)
+ """
+ from __future__ import annotations
+ 
+--- a/workflow/12_reads/62_xsp_unit_other_genomes.py
++++ b/workflow/12_reads/62_xsp_unit_other_genomes.py
+@@ -17,7 +17,7 @@
+ (flank alignment starting within 6 kb (+ its own flank start offset) after the unit end, in the orientation of the T. solium
+ contig; the gap in bp is reported: T. multiceps has a ~4.3-kb segment there that T. solium lacks).
+ Outputs: results/read_based/r2_xsp_18K_unit_hits.tsv, r2_xsp_18K_unit_summary.tsv (one row per genome)
+-Command: /home/berg/anaconda3/envs/adhesome-reads/bin/python workflow/12_reads/62_xsp_unit_other_genomes.py  (2 threads, ~15 min)
++Command: $(conda info --base)/envs/adhesome-reads/bin/python workflow/12_reads/62_xsp_unit_other_genomes.py  (2 threads, ~15 min)
+ """
+ from __future__ import annotations
+ 
+--- a/workflow/12_reads/63_tsol18_insilico_digest.py
++++ b/workflow/12_reads/63_tsol18_insilico_digest.py
+@@ -19,7 +19,7 @@
+ REBASE data shipped with Biopython).
+ Inputs: data/reads/ref/tsol_wbps_mt.fa, data/antigen_family/genomes/tmul.fa
+ Output: results/read_based/r2_tsol18_unit_insilico_digest.tsv
+-Command: /home/berg/anaconda3/envs/adhesome-reads/bin/python workflow/12_reads/63_tsol18_insilico_digest.py  (seconds)
++Command: $(conda info --base)/envs/adhesome-reads/bin/python workflow/12_reads/63_tsol18_insilico_digest.py  (seconds)
+ """
+ from __future__ import annotations
+ 
+--- a/workflow/12_reads/64_tmul_control_windows.py
++++ b/workflow/12_reads/64_tmul_control_windows.py
+@@ -13,7 +13,7 @@
+         data/antigen_family/genomes/tmul.fa; data/reads/ref/tsol_wbps_mt.fa
+ Outputs: data/reads_xspecies/tmul_pacbio/ref/control_windows.tsv; data/reads_xspecies/tmul_pacbio/ref/probes.fa
+          (tmul_unit_A1u2, tsol_unit_1-5363 and ctrl_<gene> windows)
+-Command: /home/berg/anaconda3/envs/adhesome-reads/bin/python workflow/12_reads/64_tmul_control_windows.py
++Command: $(conda info --base)/envs/adhesome-reads/bin/python workflow/12_reads/64_tmul_control_windows.py
+ """
+ from __future__ import annotations
+ 
+--- a/workflow/12_reads/66_tmul_pacbio_units.py
++++ b/workflow/12_reads/66_tmul_pacbio_units.py
+@@ -32,7 +32,7 @@
+   r2_tmul_pacbio_array_summary.tsv, r2_tmul_array_arm_differences.tsv, r2_tmul_array_depth.tsv,
+   r2_tmul_array_depth_windows.tsv, r2_tmul_pacbio_gap_edges.tsv, r2_fig_tmul_array_longreads.tsv,
+   r2_fig_tmul_array_longreads.png
+-Command: /home/berg/anaconda3/envs/adhesome-reads/bin/python workflow/12_reads/66_tmul_pacbio_units.py  (1 thread + minimap2 2 threads; ~10 min; ~4 GB RAM)
++Command: $(conda info --base)/envs/adhesome-reads/bin/python workflow/12_reads/66_tmul_pacbio_units.py  (1 thread + minimap2 2 threads; ~10 min; ~4 GB RAM)
+ """
+ from __future__ import annotations
+ 
+--- a/workflow/12_reads/README_r2_xspecies_copy_number.md
++++ b/workflow/12_reads/README_r2_xspecies_copy_number.md
+@@ -14,7 +14,7 @@
+ 
+ ## Commands in run order (repo root)
+ ```bash
+-PY=/home/berg/anaconda3/envs/adhesome-reads/bin/python     # or "$(conda info --base)/envs/adhesome-reads/bin/python"
++PY=$(conda info --base)/envs/adhesome-reads/bin/python     # or "$(conda info --base)/envs/adhesome-reads/bin/python"
+ # 0. one GenBank record not on disk (plain curl, user agent "curl", no e-mail, no tool name, no EDirect):
+ mkdir -p data/reads_xspecies/tsag/genbank
+ curl -sS -A "curl" "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=X98577.1&rettype=gb&retmode=text" \
+--- a/workflow/12_reads/README_r2_xspecies_unit.md
++++ b/workflow/12_reads/README_r2_xspecies_unit.md
+@@ -15,7 +15,7 @@
+ ## Commands in run order
+ 
+ ```bash
+-PY=/home/berg/anaconda3/envs/adhesome-reads/bin/python      # or: "$(conda info --base)/envs/adhesome-reads/bin/python"
++PY=$(conda info --base)/envs/adhesome-reads/bin/python      # or: "$(conda info --base)/envs/adhesome-reads/bin/python"
+ bash workflow/12_reads/60_xspecies_download.sh                # 9 runs, ~20 min network; re-runnable, resumable (curl -C -)
+ $PY  workflow/12_reads/61_xsp_unit_align.py                   # Task 2a, < 1 min
+ XSP_THREADS=2 $PY workflow/12_reads/62_xsp_unit_other_genomes.py   # Task 2b, ~15-25 min (makeblastdb + minimap2 per genome)

@@ -49,6 +49,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 C = importlib.import_module("39_r1_common")
@@ -237,7 +239,7 @@ def mature(pool):
         # sigcleave (EMBOSS 6.6, env adhesome-antigen) reads ONE sequence per call: called per sequence,
         # -auto (never prompt), stdin closed
         import os, subprocess, tempfile
-        env_ = os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen")
+        env_ = _ap.env_prefix("adhesome-antigen")
         ev = dict(os.environ, EMBOSS_ACDROOT=f"{env_}/share/EMBOSS/acd/", EMBOSS_DATA=f"{env_}/share/EMBOSS/data/")
         lines = []
         with tempfile.TemporaryDirectory(dir=O) as td:

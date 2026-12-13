@@ -1,0 +1,70 @@
+{
+ "product_id": "TableS8",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "freeze_version",
+   "path": "config/frozen/VERSION",
+   "kind": "json",
+   "sha256": "5f455d5098bd40bbbb9b663d341b9e3b702fadb3314ddf47295a94d70db8806e",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "freeze_version",
+   "path": "config/frozen/VERSION",
+   "kind": "json",
+   "sha256": "5f455d5098bd40bbbb9b663d341b9e3b702fadb3314ddf47295a94d70db8806e",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/lib/freeze_membership.py"
+  }
+ ],
+ "notes": [
+  "TableS8: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_membership.py",
+ "time": "2026-12-13T11:20:10-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS8.docx",
+  "tables/TableS8.lint.json",
+  "tables/TableS8.md",
+  "tables/TableS8.tsv",
+  "tables/TableS8.xlsx"
+ ],
+ "superseded": []
+}

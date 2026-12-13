@@ -22,11 +22,15 @@ topology_class: gpi_anchored | secreted (SP, no TM) | type_I_single_pass (SP + 1
   unknown_nterm_incomplete (no SP call possible, no TM).
 Side of each residue: TMbed orientation (H = in->out, h = out->in) propagated along the chain; SP-bearing
   proteins start 'outside' after the SP; secreted / GPI proteins are entirely outside.
-surface_candidate: 'yes' if >=1 high-confidence adhesion-family domain (or the antigen-homology region)
-  has its midpoint on the extracellular side; 'unknown' for unknown_nterm_incomplete proteins without TM;
+surface_candidate: 'yes' if >=1 high-confidence adhesion-family domain (or, for an OAF member, the antigen
+  region: its antigen-homology alignment, strong or weak, or the protein midpoint if it has none - as in
+  workflow/11_integration/03_recompute_adhesome.py) has its midpoint on the extracellular side; 'unknown' for
+  unknown_nterm_incomplete proteins without TM;
   otherwise 'no'. (Galectins and other unconventionally secreted proteins are 'no' by construction.)
 architecture_class (first matching rule wins):
-  1 taeniid_onco_antigen   family taeniid_onco_antigen at antigen_hom_strong and no catalytic domain
+  1 taeniid_onco_antigen   family taeniid_onco_antigen with evidence oaf_canonical (frozen membership, set by
+                           30_assign_families.py; module 11 passes the same evidence as 'antigen_hom_strong') and
+                           no catalytic domain
   2 adhesion_gpcr          family adhesion_gpcr (GAIN/GPS) at high confidence AND a 7TM module (Pfam 7tm_2
                            PF00002 or >= 5 TM segments); GAIN/GPS proteins without it (GPS-single-TM proteins,
                            polycystin/REJ, N-terminal fragments) go to receptor_with_adhesion_ectodomain (if TM)
@@ -52,7 +56,7 @@ architecture_class (first matching rule wins):
  10 secreted_with_adhesion_module  SP, no TM, one module family (often proteases: tolloid CUB etc.)
  11 uncertain              anything else (incl. N-terminally incomplete proteins without TM)
 in_permissive: >=1 non-legacy adhesion family at ANY evidence level.
-in_strict: >=1 high-confidence family (pfam_ga, ipr_other, antigen_hom_strong) AND architecture_class in
+in_strict: >=1 high-confidence family (pfam_ga, ipr_other, oaf_canonical) AND architecture_class in
   STRICT_CLASSES = taeniid_onco_antigen, adhesion_gpcr, classical_cam, ecm_component, lectin,
   junction_cytoplasmic.
 """
@@ -65,7 +69,8 @@ R = Path(__file__).resolve().parents[2]
 W = R / "data/interpro/adhesome_work"
 TOP = R / "data/topology"
 TAGS = "tsol_wbps tsol_gb tsag tasi tmul htae emul egra hmic mcor sman smed mlig hsap sscr".split()
-HIGH = {"pfam_ga", "ipr_other", "antigen_hom_strong"}
+HIGH = {"pfam_ga", "ipr_other", "oaf_canonical"}
+ONCO = "taeniid_onco_antigen"
 PROMISCUOUS = {"igsf", "fn3", "egf", "vwa", "tsp1", "cub", "ldla", "lectin_ctype", "cadherin"}
 CATALYTIC = {"PF00069": "Pkinase", "PF07714": "PK_Tyr_Ser-Thr", "PF00102": "Y_phosphatase",
              "PF00211": "Guanylate_cyc", "PF00782": "DSPc"}
@@ -166,7 +171,9 @@ def surf(adh_mid, side, tclass, L):
 
 def arch_class(fe, hi, P, cat, intr, ntm, sp_call, gpi_call, tclass, L):
     hasTM = ntm > 0; anchored = hasTM or gpi_call
-    if fe.get("taeniid_onco_antigen") == "antigen_hom_strong" and not cat:
+    # OAF evidence: oaf_canonical (30_assign_families.py); module 11 passes it as antigen_hom_strong. Literal set
+    # here because module 11 / 09 / 14 import this function by AST without the module's other globals.
+    if fe.get("taeniid_onco_antigen") in ("oaf_canonical", "antigen_hom_strong") and not cat:
         ac = "taeniid_onco_antigen"
     elif "adhesion_gpcr" in hi and ("PF00002" in P or ntm >= 5):
         ac = "adhesion_gpcr"
@@ -310,9 +317,15 @@ for tag in TAGS:
             elif not ov and not any(abs(t[0] - x.start) < 15 and t[1].rstrip("*?~") == x.token for t in toks):
                 mark = "*" if x.source.startswith("ipr_other") else ("~" if x.source.startswith("antigen") else "")
                 toks.append((x.start, x.token + mark))
-            high_src = x.source == "pfam_ga" or x.source.startswith("ipr_other") or x.source == "antigen_hom_strong"
+            if x.source.startswith("antigen_hom"):   # antigen region (written by 30 for OAF members only)
+                if fe.get(ONCO) == "oaf_canonical":
+                    adh_mid.append((x.start + x.end) // 2)
+                continue
+            high_src = x.source == "pfam_ga" or x.source.startswith("ipr_other")
             if high_src and (x.source != "pfam_ga" or x.acc in ADH_PFAMS):
                 adh_mid.append((x.start + x.end) // 2)
+        if fe.get(ONCO) == "oaf_canonical" and not any(x.source.startswith("antigen_hom") for x in D.itertuples()):
+            adh_mid.append(L // 2 + 1)   # OAF member without antigen-homology coordinates: the protein midpoint
         toks.sort()
         for a, b, o in segs: toks.append((a, "TM"))
         toks.sort()
@@ -371,7 +384,8 @@ for tag in TAGS:
                    sp_call_conservative=cons_sp, topology_class_conservative=tclass_c,
                    surface_candidate_conservative=surface_c,
                    in_permissive=1, in_strict=int(strict),
-                   topology_class_uniform=tclass_u, architecture_class_uniform=ac_u, in_strict_uniform=int(strict_u), ips_available=r.ips_available)
+                   topology_class_uniform=tclass_u, architecture_class_uniform=ac_u, in_strict_uniform=int(strict_u), ips_available=r.ips_available,
+                   family_count_class=r.family_count_class, onco_homology_label=r.onco_homology_label)
         row.update({k: v for k, v in u.items() if k != "up_tm_ranges"})
         allrows.append(row)
     print(tag, len(gf), file=sys.stderr)

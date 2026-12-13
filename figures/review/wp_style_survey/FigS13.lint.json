@@ -1,0 +1,139 @@
+{
+ "figure_id": "FigS13",
+ "script": "workflow/18_figures/figS13_xspecies_copy_number.py",
+ "script_sha256": "4db80faa38b924378b8f076f722568fa8805ae357a895e05ee078684a2e8bfd1",
+ "width_mm": 132.0,
+ "height_mm": 175.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '18K\\nunit'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '45W\\nd1'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '45W\\nd2'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'Tso31\\nd1'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'Tso31\\nd2'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'OAF,\\nunnamed'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'oncA-\\nlike'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "y axis",
+   "message": "log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "y axis",
+   "message": "log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "y axis",
+   "message": "log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "4 marker-shape",
+   "artist": "Line2D [second run (k-mers)]",
+   "message": "'s' marker at the nominal size 3.5 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)"
+  }
+ ],
+ "n_errors": 11,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 2.5,
+   "source": "quantile levels of the per-gene null (xsp_kmer_qc gene_null_q2_5 / q97_5)"
+  },
+  {
+   "value": 97.5,
+   "source": "quantile levels of the per-gene null (xsp_kmer_qc gene_null_q2_5 / q97_5)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_xspecies_reconcile_thyd_headlines.md",
+   "sha256": "26127698f81fa55fd9f3f87bdc20e4dd0d70999c499b0848bf6e1f5a59934c52",
+   "mtime": 1797158766.256077
+  },
+  {
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": 1797112119.1970425
+  },
+  {
+   "path": "results/read_based/r2_xsp_kmer_copy_number_loci.tsv",
+   "sha256": "9670ff4b07e66d82904ee5f08eee0119267f991d76dd60aaef8b6c64ff0a918e",
+   "mtime": 1797112119.1919281
+  },
+  {
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": 1797112119.1524107
+  }
+ ],
+ "files": {
+  "data": "FigS13_data.tsv",
+  "pdf": "FigS13.pdf",
+  "svg": "FigS13.svg",
+  "png": "FigS13.png",
+  "tif": "FigS13.tif"
+ },
+ "data_sha256": "9a155122d5b90aa8472dd0fbfdf5738007c14acbe216a88c229be7c977e066d5",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS13.grey.png",
+  "protan": "previews/FigS13.protan.png",
+  "deutan": "previews/FigS13.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

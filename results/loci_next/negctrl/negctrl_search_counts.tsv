@@ -1,0 +1,37 @@
+sequence	dataset	metric	value	source
+reversed	negctrl_rev	orfs_searched	196165	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	orfs_with_hit	211	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	hsps_main	1494	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	hsps_self	93	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	anchor_hsps	48	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	member_hsps	829	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	chains	48	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	loci	10	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	genome_size_bp	10020689	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+reversed	negctrl_rev	n_contigs	906	negctrl_rev control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	orfs_searched	207255	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	orfs_with_hit	24	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	hsps_main	29	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	hsps_self	125	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	anchor_hsps	0	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	member_hsps	7	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	chains	0	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	loci	0	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	genome_size_bp	10020689	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+dinuc_shuffled	negctrl_dsh	n_contigs	906	negctrl_dsh control search + fixed-rule loci (view /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/search_validation/negctrl_r2/view)
+forward_same_contigs	tsol_wbps	contigs	906	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	bp	10020689	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	hsps_c50	204136	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	anchors_c50	26952	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	hsps_self	1784	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	anchors_self	378	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_annotated_or_partial	331	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_novel	155	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	orfs_forward_round1	203452	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	orfs_reversed_round1	196165	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_all	486	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_clean	332	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_high_confidence	120	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_domain_confirmed	21	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_domain_confirmed_set	20	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final
+forward_same_contigs	tsol_wbps	loci_domain_confirmed_set_te_pass	14	production WBPS search restricted to the control's contigs (forward); loci = fixed-rule loci_final

@@ -1,0 +1,20 @@
+dataset	family_locus	precedence	basis	n_loci	n_clean	n_hc	n_domain_confirmed_set	n_novel	n_domain_confirmed_set_novel	n_domain_confirmed_set_novel_te_pass	n_loci_with_family_on_locus	n_hc_with_family_on_locus
+tsol_wbps	taeniid_onco_antigen	1.0	oaf_unit_rule	68	57	35	35	28	6	0	68	35
+tsol_wbps	protocadherin	2.0	pfam_domain	12	12	12	12	0	0	0	12	12
+tsol_wbps	cadherin	3.0	pfam_domain	30	30	30	30	1	1	1	41	41
+tsol_wbps	integrin	4.0	pfam_domain	4	4	4	4	0	0	0	4	4
+tsol_wbps	adhesion_gpcr	6.0	pfam_domain	1	1	1	1	0	0	0	1	1
+tsol_wbps	claudin	8.0	pfam_domain	2	2	2	2	0	0	0	2	2
+tsol_wbps	laminin	9.0	pfam_domain	5	5	5	5	0	0	0	5	5
+tsol_wbps	lectin_ctype	13.0	pfam_domain	2	2	2	2	0	0	0	2	2
+tsol_wbps	collagen	16.0	pfam_domain	11	2	11	11	0	0	0	11	11
+tsol_wbps	vinculin_talin	19.0	pfam_domain	4	4	4	4	0	0	0	4	4
+tsol_wbps	tsp1	20.0	pfam_domain	7	7	7	7	0	0	0	7	7
+tsol_wbps	cub	21.0	pfam_domain	9	9	9	9	3	3	3	9	9
+tsol_wbps	ldla	22.0	pfam_domain	6	6	6	6	0	0	0	7	7
+tsol_wbps	vwa	23.0	pfam_domain	2	2	2	2	0	0	0	2	2
+tsol_wbps	igsf	24.0	pfam_domain	53	53	53	53	3	3	3	57	57
+tsol_wbps	oncA_like_fn3	24.5	oncA_like_unit_rule	34	34	20	20	19	6	2	34	20
+tsol_wbps	fn3	25.0	pfam_domain	20	20	19	19	4	3	2	72	62
+tsol_wbps	egf	26.0	pfam_domain	23	23	22	22	1	0	0	27	26
+tsol_wbps	family_unconfirmed		none	5422	3498	1206	0	1898	0	0		

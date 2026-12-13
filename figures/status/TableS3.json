@@ -1,0 +1,67 @@
+{
+ "product_id": "TableS3",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "tsol18_junction_census",
+   "path": "results/read_based/r2_tsol18_junction_census.tsv",
+   "kind": "tsv",
+   "sha256": "6cb53212e81f15f2db553b986a8eb9b60c7b96b91a8f2e0d5a0bd5b7c3720114",
+   "mtime": "2026-12-12T14:37:27-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/40_tsol18_junction_census.py"
+  },
+  {
+   "name": "tsol18_junction_kmers",
+   "path": "results/read_based/r2_tsol18_junction_kmer_copies.tsv",
+   "kind": "tsv",
+   "sha256": "a88ea3d6fef7400135b88731ae5231ac10b3672b99cd33a37e5954146ab44274",
+   "mtime": "2026-12-12T14:33:48-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/41_junction_kmers.py"
+  },
+  {
+   "name": "tsol18_clip_clusters",
+   "path": "results/read_based/r2_tsol18_clip_clusters.tsv",
+   "kind": "tsv",
+   "sha256": "bb27704c1633b88a9595ddec22c5068776b81617a042b8600e38afe644dd0140",
+   "mtime": "2026-12-12T14:36:42-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/40_tsol18_junction_census.py"
+  }
+ ],
+ "notes": [
+  "TableS3: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/tables/ts_junctions.py",
+ "time": "2026-12-13T11:20:05-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS3.docx",
+  "tables/TableS3.lint.json",
+  "tables/TableS3.md",
+  "tables/TableS3.tsv",
+  "tables/TableS3.xlsx"
+ ],
+ "superseded": []
+}

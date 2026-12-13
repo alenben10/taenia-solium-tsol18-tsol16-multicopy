@@ -41,21 +41,23 @@ runs) and on spot counts equal to ENA `read_count` (33 of 33); md5s in Supplemen
 <!-- ===================== BEGIN WP-I part B (repository-level: R3-02, R3-03, R3-32, R3-41) ===================== -->
 ## Data availability, code availability and unrecorded analyses (WP-I part B; drafts, DOIs are placeholders)
 
-Evidence: `docs/DEPOSIT_PLAN.md` (blocks, measured sizes, licences), `manifests/repo_deposit_manifest.tsv`
-(sha256 per file), `envs/` (environment locks), `envs/EXTERNAL_TOOLS.md` (tools outside conda),
-`workflow/stages.tsv` + `workflow/run_all.sh` (stage commands, environments, wall times).
+Evidence: `docs/DEPOSIT_PLAN.md` (records, blocks, measured sizes, licences), `manifests/deposit_manifest.tsv`
+(sha256 per file; round 2, replaces `manifests/repo_deposit_manifest.tsv`), `manifests/public_data_accessions.tsv`
+(every public dataset used, generated; round 2, S3-25), `docs/DATA_LICENCES.md`, `envs/` (environment locks),
+`envs/EXTERNAL_TOOLS.md` (tools outside conda), `workflow/stages.tsv` + `workflow/run_all.sh` (stage commands,
+environments, wall times).
 
 **Data availability (draft).** "The protein reference library (UniProtKB release 2026_04, retrieved 11 December 2026
 through the UniProt REST API; 1.27 GB, with per-sequence SHA-1 and the accession list of every query), the
 translated-search hit tables and run records for the four *T. solium* assemblies, the locus calls, the gene-level
 tables (Pfam, InterProScan, topology predictions), orthology results, the curated oncosphere-antigen-family models,
 alignments and trees, and the salmon quantifications are deposited at Zenodo (library: doi:10.5281/zenodo.XXXXXXX;
-search and loci: doi:10.5281/zenodo.XXXXXXX; gene-level results: doi:10.5281/zenodo.XXXXXXX) under CC BY 4.0, with
+search and loci: doi:10.5281/zenodo.XXXXXXX; gene-level results: doi:10.5281/zenodo.XXXXXXX) under TODO(owner): licence of the data products (proposal: CC BY 4.0, `LICENSE-DATA.md`), with
 SHA-256 checksums for every file. UniProtKB data are redistributed under CC BY 4.0 (UniProt release 2026_04).
 Genome assemblies and annotations are available from WormBase ParaSite release WBPS19 (PRJNA170813 and the
 comparator BioProjects listed in Supplementary Table X) and from INSDC (GCA_001870725.1, GCA_002082475.1,
 GCA_002221735.1). RNA-seq and genomic reads were obtained from SRA/ENA; run accessions and checksums are listed in
-Supplementary Table X. Third-party resources were used as distributed: Pfam 39.0, InterProScan 5.78-109.0
+Supplementary Table X (generated from `manifests/public_data_accessions.tsv`). Third-party resources were used as distributed: Pfam 39.0, InterProScan 5.78-109.0
 (InterPro 109.0), BUSCO/OrthoDB lineages metazoa_odb12 (2026-05-22) and metazoa_odb10 (2024-01-08), and the ProtT5
 encoder Rostlab/prot_t5_xl_half_uniref50-enc (revision 94a6abc029ae13029317b140b7424e012bf8dfbf; safetensors
 conversion d53b8ce63df74def1726cc2ca4582fb0f3f42a9d)."
@@ -71,24 +73,23 @@ CUDA 13 build, binary SHA-256 6de66f15…bf406; NVIDIA RTX 5090, driver 595.112.
 TMbed 1.0.2 (commit e87e5dd49738766ad3952fe043c25996827c056d). All tools were used as external programs; none
 requires an academic-only licence."
 
-**Round-2 checklist: analyses quoted without a recorded command or seed (R3-41; referee §6).** Status from a `grep`
-of `workflow/` on 2026-12-12 (not a re-run):
+**Analyses without a recorded command or seed (R3-41 -> S3-28; ruling: no sentence without a command, delete rather
+than script).** Status 2026-12-12 (round 2, agent d2_docs_data). Every sentence of the current documents that quotes one
+of these analyses is listed, with file, line and action, in `manifests/unscripted_statements.tsv`; the module READMEs
+are corrected by the patches `reviews/round2/implementation/wp2d_parts/patches/s328_*_unscripted_statements.patch`
+(03_search and 07_run only after the production driver has ended).
 
-- [ ] StringTie runs on the egg libraries: only as a README line with `<RUN>` (`workflow/10_antigen_family/README.md`);
-      `14_transcript_models.py:65` reads `<run>.stringtie.gtf`. Needs a script with the run list and threads.
-- [ ] salmon `--minScoreFraction 0.5/0.3` re-mapping quoted in the module-06 QC table: appears only in
-      `workflow/06_expression/README.md`; no script found.
-- [ ] BLAST check of the unassigned egg reads (`contamination_checks/` holds output only): no command found
-      (`05_summarise.py` and the README mention unassigned reads only).
-- [ ] 500-protein InterProScan timing/sensitivity run (`workflow/08_adhesome/README.md` lines 79 and 96): no script.
-- [ ] c50/c70 pilot comparison (180/183 loci; `workflow/07_run/README.md`): timings are in the pilot `logs/timing.tsv`;
-      the locus comparison command is not recorded.
-- [ ] Swiss-Prot bench runs (`workflow/03_search/README.md` lines 80, 134): outputs no longer in `data/`; only
-      `bench/results_slice5mb_swissprot_caps.tsv` is kept.
-- [ ] IQ-TREE seed of the round-0 tree (886625, only in the output; `12_phylogeny.py` now in
-      `workflow/10_antigen_family/superseded_round0/`): the round-1 tree states `-seed 20261211` (README); say which
-      tree the paper uses.
-- [ ] Repository level (this work package): apply the staged absolute-path rewrite (`docs/REPRODUCE.md`) after the
-      teams and the production driver have finished; adopt `envs/proposed/*.diff` after a test solve; upload the
-      deposit and replace the DOI placeholders above.
+| analysis | recorded command? | status for the manuscript |
+|---|---|---|
+| salmon `--minScoreFraction 0.5/0.3` re-mapping of activation reads (module-06 QC table) | no (no script, log or output) | **not quoted in the manuscript; no recorded command** |
+| BLAST of the unassigned egg reads (`results/expression/contamination_checks/egg_unassigned_reads_blast.txt`) | no (output only) | **not quoted in the manuscript; no recorded command** |
+| 500-protein InterProScan timing and sensitivity test (`workflow/08_adhesome/README.md`) | no | **not quoted in the manuscript; no recorded command** (production runtimes: `data/interpro/runtimes.tsv`; prefilter sensitivity: the scripted round-1 re-estimate, R3-23) |
+| c50 vs c70 pilot comparison (c70 timings, 180/183 loci, 172/182 families; `workflow/07_run/README.md`) | no (no c70 run record kept; c50 pilot: `data/search_validation/pilot/pilot_c50/run.params`) | **not quoted in the manuscript; no recorded command** (the production library follows the pre-set rule) |
+| Swiss-Prot proxy bench runtimes (`workflow/03_search/README.md`, runtime section) | no for the runtime runs; yes for the cap simulation (`workflow/03_search/bench/saturation_reference.sh`, `simulate_caps.py`, kept table `bench/results_slice5mb_swissprot_caps.tsv`) | runtimes **not quoted in the manuscript; no recorded command**; cap simulation may be quoted |
+| StringTie on the two egg libraries | yes: the command line is in the header of `data/antigen_family/rnaseq/SRR1466803{2,3}.stringtie.gtf` (`stringtie -p 2 -m 150 -c 2`, StringTie 2.2.3) = `workflow/10_antigen_family/README.md` (line with `<RUN>`) | may be quoted |
+| IQ-TREE trees | round-1 trees: `-seed 20261211` (`workflow/10_antigen_family/README.md`); round-0 tree: script kept in `workflow/10_antigen_family/superseded_round0/12_phylogeny.py`, seed 886625 only in its output | the paper uses the round-1 trees; the round-0 tree is quoted only as the superseded artefact |
+
+Repository-level items still open (owner / final integration): apply the staged absolute-path rewrite
+(`docs/REPRODUCE.md`) after the production driver has finished; adopt `envs/proposed/*.diff` after a test solve; upload
+the deposit (`docs/DEPOSIT_PLAN.md`, `manifests/deposit_manifest.tsv`) and replace the DOI placeholders above.
 <!-- ====================== END WP-I part B ====================== -->

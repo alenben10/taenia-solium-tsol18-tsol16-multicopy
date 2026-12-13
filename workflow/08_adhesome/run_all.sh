@@ -18,15 +18,13 @@ HF_HOME=$R/data/topology/hf_cache conda run -n adhesome-tmbed --no-capture-outpu
 $PY "$W/40_topology_classify.py"
 $PY "$W/50_comparative.py"                     # counts, completeness, artefact checks, LEGACY call (no tests)
 # ---- revision round 1 (R1-24/25/26/27, R3-12..14, R3-23, R1-37): 1 thread, nice 10 ----
-# Membership of the OAF / oncA-like group is an INPUT. PRIMARY = the frozen round-1 tables of the antigen team
-# (data/orthology/membership_inputs/r1_20261212T0026/, md5 in MD5SUMS); BASELINE = the round-0 snapshot, from which
-# the canonical per-gene table was built (its count regression must stay 1,770/1,770). Rules for genes whose
-# membership changed: comparative_lib.apply_membership (README "Membership version").
-OAF_MEMBERS=${OAF_MEMBERS:-$R/data/orthology/membership_inputs/r1_20261212T0026/proteome_family_members.tsv}
-ONCA_LIKE=${ONCA_LIKE:-$R/data/orthology/membership_inputs/r1_20261212T0026/proteome_oncA_like.tsv}
-R0=$R/data/antigen_family/round0_snapshot/results_antigen_family
-MEM="--oaf-members $OAF_MEMBERS --onca-like $ONCA_LIKE"
-MEM0="--oaf-members $R0/proteome_family_members.tsv --onca-like $R0/proteome_oncA_like.tsv"
+# Membership of the OAF / oncA-like group is an INPUT, read ONLY through the frozen-membership loader
+# (workflow/lib/family_membership.py; S3-04). PRIMARY = "current" (config/frozen, freeze id in its VERSION);
+# BASELINE = "round0" (named version: the round-0 snapshot, from which the canonical per-gene table was built; its
+# count regression must stay 1,770/1,770). Rules for genes whose membership changed: comparative_lib.apply_membership
+# (README "Membership version").
+MEM="--membership current"
+MEM0="--membership round0"
 bash "$W/05_cluster_mlig.sh"                     # M. lignano 95 % clusters (mmseqs, 1 thread)
 $PY "$W/06_mlig_policy_summary.py"
 $PY "$W/07_flatworm_core.py"                     # leave-one-out flatworm core set (needs proteome_completeness.tsv)
@@ -47,6 +45,7 @@ OMP_NUM_THREADS=1 $PY "$W/51_comparative_effects.py" --extra-only \
     --extra-tree "$R/results/adhesome/outgroups/species_tree_20taxa.nwk" --out-prefix pfam_only
 $PY "$W/56_depletion_decision.py"
 $PY "$W/57_panel_same_rules.py"                 # -> results/host_interface/panel_calls_same_rules.tsv + SUMMARY section 8
+$PY "$W/58_r2_cross_species_layers.py"          # S3-11 (round 2): cross-species values by layer, with use column
 $PY "$W/60_expression_join.py"
 $PY "$W/70_build_outputs.py"
 $PY "$W/80_figures.py"

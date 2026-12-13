@@ -28,6 +28,7 @@
 #   DOMAINS_FROM   dir holding <ds>.locus_domains.tsv/locus_pfam.tsv to copy for the evalue run instead of rescanning
 #                  (e.g. data/loci/tsol_wbps = production tables; the evalue loci are identical to production)
 #   DB_MAIN, DB_SELF  database residues (defaults c50 268904741, self set 237604)
+#   RES            directory for the thresholds_/support_/sweep_ side tables (default results/loci_validation)
 set -euo pipefail
 [[ $# -eq 6 ]] || { sed -n '2,12p' "$0"; exit 2; }
 DS="$1"; MAIN="$2"; SELF="$3"; GENOME="$4"; GFF="$5"; OUT="$6"
@@ -36,7 +37,7 @@ cd "${REPO}"
 NEXT=workflow/04_loci_next
 PY="${PY:-python}"
 export PYTHONDONTWRITEBYTECODE=1 CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-RES=results/loci_validation
+RES="${RES:-results/loci_validation}"  # round 2: overridable (rederive_fixed_rule.sh writes side tables under data/loci_next)
 PILOT="${PILOT_CONTIGS:-data/search_validation/pilot/pilot_contigs.txt}"
 SC=data/search_validation/support_clusters/support_clusters.tsv.gz
 META=(--metadata data/library/library_metadata.tsv.gz --metadata data/library/self_set_metadata.tsv)

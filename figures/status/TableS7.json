@@ -1,0 +1,89 @@
+{
+ "product_id": "TableS7",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "diversity_genomewide",
+   "path": "results/read_based/diversity_genomewide.tsv",
+   "kind": "tsv",
+   "sha256": "38c3d0dee53079026b83c8252bd934ebe25e9688184ccd3e1769ae41316f2976",
+   "mtime": "2026-12-12T04:34:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/23_diversity.py"
+  },
+  {
+   "name": "sample_identity",
+   "path": "results/read_based/sample_identity.tsv",
+   "kind": "tsv",
+   "sha256": "25d1ca746d29bb7e937a351033a2304c3f999c2c4039f6b0ed2cea99e5f34459",
+   "mtime": "2026-12-12T04:37:05-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/24_identity.py"
+  },
+  {
+   "name": "variants_family_loci",
+   "path": "results/read_based/variants_family_loci.tsv",
+   "kind": "tsv",
+   "sha256": "5d99b45217d404696a3baabf878d26449f2bc83668da96773dc797448c7df8d7",
+   "mtime": "2026-12-13T10:47:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/32_classify_sites.py"
+  },
+  {
+   "name": "isolate_genotypes",
+   "path": "results/read_based/isolate_genotypes.tsv",
+   "kind": "tsv",
+   "sha256": "e9f3df75bc73955325b705b481840f9a762f9f322133673dc5af71a61d8855c0",
+   "mtime": "2026-12-13T10:47:24-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/33_summaries.py"
+  },
+  {
+   "name": "assembly_snv_read_check",
+   "path": "results/read_based/assembly_snv_read_check.tsv",
+   "kind": "tsv",
+   "sha256": "1bb4f16b99b78c8947b66dbd9261f6a88df4e723d950a63c71989fdb0a40cdc0",
+   "mtime": "2026-12-13T10:47:30-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/33_summaries.py"
+  }
+ ],
+ "notes": [
+  "TableS7: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/tables/ts_genotypes.py",
+ "time": "2026-12-13T11:22:16-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS7.docx",
+  "tables/TableS7.lint.json",
+  "tables/TableS7.md",
+  "tables/TableS7.tsv",
+  "tables/TableS7.xlsx"
+ ],
+ "superseded": []
+}

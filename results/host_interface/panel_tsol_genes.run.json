@@ -3,13 +3,22 @@
     "SRR14668032",
     "SRR14668033"
   ],
+  "family_membership": {
+    "created": "2026-12-13T05:44:03-05:00",
+    "freeze_id": "freeze2",
+    "loci_sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+    "path": "config/frozen/family_membership.tsv",
+    "sets_sha256": "1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d",
+    "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+    "version": "current"
+  },
   "inputs": {
-    "results/expression/gene_stage_summary.tsv": "b9a262b568a6a9fd336d7e06205cf438",
+    "results/expression/gene_stage_summary.tsv": "7776745ec9ee9186d290b88c5dc1799f",
     "results/expression/salmon_gene_counts.tsv": "73e2c22add551ae28d95b7284da961f3",
     "results/expression/salmon_gene_tpm.tsv": "1eb8ae26800f878e404c4d7b64818c6f",
     "results/host_interface/panel_membership_all_species.tsv": "b062adaf9f5f78d475a25b3ccfbd6e03",
-    "results/integrated/tsol_adhesome_master.tsv": "5ffce18e725c29bd0c9b94c4847350f5",
-    "results/orthology/tsol_gene_orthology.tsv": "25fdbab5f68b7587b560034d18a281f6",
+    "results/integrated/tsol_adhesome_master.tsv": "8a5ee681bb83b8d7205e395c8ede8070",
+    "results/orthology/tsol_gene_orthology.tsv": "d17fead8b354f258f8b42ed6cb16f62f",
     "results/orthology/tsol_host_similarity.tsv": "2ee2df84bf078232e1e1261a92cdd366"
   },
   "n_genes": 174,
@@ -47,16 +56,8 @@
     "SRR28957000",
     "SRR3745304"
   ],
-  "oaf_members": {
-    "md5": "3490b892ef382a63b859430d0142d7ce",
-    "path": "results/antigen_family/proteome_family_members.tsv"
-  },
-  "onca_like": {
-    "md5": "d162698a2e815419357e9de572d3b03f",
-    "path": "results/antigen_family/proteome_oncA_like.tsv"
-  },
   "reconciliation": {
-    "md5": "46397364a78475e071e2b96be73b6b58",
+    "md5": "1266740fd294bac6987b3774f3927e47",
     "path": "results/integrated/antigen_family_reconciliation.tsv"
   },
   "script": "workflow/14_host_interface/21_panel_tsol_genes.py"

@@ -4,15 +4,40 @@
  "pandas": "3.1.2",
  "numpy": "2.4.6",
  "inputs": {
-  "genes_table": "results/integrated/work/all_species_adhesome_canonical.tsv",
-  "genes_table_md5": "0513c950bb77dcd7399173705eed2a32",
-  "oaf_members": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_family_members.tsv",
-  "oaf_members_md5": "069a833e4a65fa58b8bb783ee5ed0916",
-  "onca_like": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_oncA_like.tsv",
-  "onca_like_md5": "a968cac64e602c9578e7b355af98be6e",
-  "oaf_members_missing_from_genes_table": [],
+  "genes_table": "data/interpro/adhesome_work/all_species_adhesome_genes.tsv",
+  "genes_table_md5": "72e7307858f17b9fe5a922656e2318e3",
+  "family_membership": {
+   "version": "round0",
+   "freeze_id": "round0",
+   "baseline_of": "freeze2",
+   "path": "data/antigen_family/round0_snapshot/results_antigen_family",
+   "sha256": {
+    "proteome_family_members.tsv": "bbae3b5894e07250eb6023b96e20c873ecf466fc23b7de4ddb5d0d2affe2557d",
+    "proteome_oncA_like.tsv": "e5a2945924823d4ba83fd94c8f1cc7d94eb3750e359d8e918e9933713e9998e1"
+   }
+  },
+  "oaf_members_missing_from_genes_table": [
+   [
+    "tsol_gb",
+    "TSMEX_002970"
+   ],
+   [
+    "tsol_gb",
+    "TSMEX_009706"
+   ],
+   [
+    "tsol_wbps",
+    "TsM_000308000"
+   ],
+   [
+    "tsol_wbps",
+    "TsM_000501100"
+   ]
+  ],
   "membership_changes": {
-   "oncA_like_member_missing_from_per_gene_table": 9
+   "former_member": 81,
+   "oncA_like_member_missing_from_per_gene_table": 9,
+   "new_member_missing_from_per_gene_table": 4
   },
   "membership_rules": "OAF members: OAF label + class taeniid_onco_antigen (strict, primary OAF); members missing from the per-gene table added as OAF-only genes; former members lose the label (leave the adhesome if no other family); OAF_oncA_mixed genes count in both rows and in neither fn3_excl_* row; oncA-like row = membership-table count",
   "mlig_cluster_map_md5": "4295d7592e6ebab04ade955f37609e77",

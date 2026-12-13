@@ -1,0 +1,270 @@
+{
+ "figure_id": "FigS14",
+ "script": "workflow/18_figures/figS_structure.py",
+ "script_sha256": "9724899df72449a5509e26763bf47c8f7de4675e77a68d09497e1d45df7df24e",
+ "width_mm": 170.0,
+ "height_mm": 140.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 4.9,
+  "smallest_area_mm": [
+   39.6,
+   39.6
+  ],
+  "words": 50,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "OAF",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "oncA-like FnIII group",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "generic FnIII",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Mesocestoides corti group, undecided",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "box (n \u2265 50): quartiles, whiskers to 1.5 \u00d7 IQR",
+    "words": 6,
+    "kind": "key"
+   },
+   {
+    "text": "median",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "threshold fixed before prediction",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "undecided band",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "equal similarity",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "undecided",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "upper threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "lower threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n = 36",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 28",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 43",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 10",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 12",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 13",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 12",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 5",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "OAF",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "generic FnIII, held out",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "confidence threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "confident models of all models",
+    "words": 5,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   9
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 3 are 4.9 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "9 entries in one key (at most 5; explain the rest in the legend)"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "r2_struct_t_hi": 0.078,
+  "r2_struct_t_lo": -0.0731
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
+ },
+ "declared_numbers": [
+  {
+   "value": 36.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 28.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 43.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 10.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 12.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 13.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 12.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 5.0,
+   "source": "number of points of a group"
+  },
+  {
+   "value": 70.0,
+   "source": "confidence threshold of the structure decision rule (workflow/15_structure/DECISION_RULE.md: mean pLDDT over the unit >= 70)"
+  },
+  {
+   "value": 50.0,
+   "source": "group size from which a group is drawn as a box (STYLE_AMENDMENTS 43)"
+  },
+  {
+   "value": 1.5,
+   "source": "whisker length of the box in inter-quartile ranges (Tukey)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/structure/fig_structure_delta_data.tsv",
+   "sha256": "4b6f6da4ebf0af419770cea11b9f8cc66a8067cd587679909f8ad7c3314cdbb8",
+   "mtime": 1797177160.194981
+  },
+  {
+   "path": "results/structure/candidate_units.tsv",
+   "sha256": "c081ebefff2533f4a9eedcbd55ce2d8e37fabd7af92cc1c6653962859e4d7503",
+   "mtime": 1797177159.5459497
+  },
+  {
+   "path": "results/structure/calibration.tsv",
+   "sha256": "ec845bb6ffa4d68ccc0df309c172e46337152d072eac4d223cfcfaec42c46227",
+   "mtime": 1797177159.5469496
+  },
+  {
+   "path": "results/structure/verdict.tsv",
+   "sha256": "8847820a7932ae524553c2fa949d0cb5c41c658e0a89b2cb7146a9c28b8fba28",
+   "mtime": 1797177159.5441208
+  },
+  {
+   "path": "results/structure/plddt_filter_counts.tsv",
+   "sha256": "b546f4e8f298501cb6f878875a964e13aaf57784aae11d5a9c48074995587ed7",
+   "mtime": 1797177145.9282894
+  }
+ ],
+ "files": {
+  "data": "FigS14_data.tsv",
+  "pdf": "FigS14.pdf",
+  "svg": "FigS14.svg",
+  "png": "FigS14.png",
+  "tif": "FigS14.tif"
+ },
+ "data_sha256": "16c82085b1a835c07a7fdf9e2d8e1b8b77fbf74fd7adf9810b8a196f686453b0",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS14.grey.png",
+  "protan": "previews/FigS14.protan.png",
+  "deutan": "previews/FigS14.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

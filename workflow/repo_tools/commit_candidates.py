@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""List exactly what `git add -A` would stage under the current .gitignore, and the notable ignored items.
+"""List what the next commit would contain relative to the owner's checkpoint commit, and the notable ignored items.
 
-Read-only on the repository (uses `git add -n -A`, a dry run, and `git ls-files`); writes only
-  manifests/repo_commit_candidates.tsv   path, bytes, top_level_area, tracked_now, action
+Since the checkpoint commit (db8a989, 12 Dec 13:22) tracks the whole v2 tree, the candidates are the changes SINCE that
+commit under the current .gitignore: modified / deleted / type-changed tracked files (`git diff --name-status BASE`)
+and new files that are not ignored (`git ls-files -o --exclude-standard`). Read-only on the repository (no `git add`,
+not even `-n`, which may refresh the index); writes only
+  manifests/repo_commit_candidates.tsv   path, status, bytes, top_level_area, owner (best effort), recommendation, note
   manifests/repo_ignored_notable.tsv     ignored files/directories with size, reason and destination
-and prints the per-area summary and the files > 5 MB (used in docs/COMMIT_PLAN.md).
+and prints the per-area / per-owner / per-recommendation summary and the files > 5 MB (docs/COMMIT_PLAN.md).
+Nothing under data/search/ is stat-ed while the production driver is alive (data/search/driver.pid).
 
-    python -B workflow/repo_tools/commit_candidates.py
+    python -B workflow/repo_tools/commit_candidates.py [--base db8a989]
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import datetime as dt
 import os
@@ -62,6 +67,12 @@ NOTABLE = [
     ("data/assembly_qc", "compleasm runs", "regenerable; summary in results/assembly_qc"),
     ("data/*/meta/papers", "full-text paper downloads (licence not checked)", "not redistributed"),
     ("results/integrated/work", "regenerable work files (DIAMOND DBs, SAM, FASTA copies)", "regenerable (module 11)"),
+    ("results/integrated/gene_models/work", "gene-model tool caches and logs (DeepSig/PredGPI/TMbed/hmmer; machine paths; "
+     "ignored since round 2, S3-06)", "regenerable (workflow/11_integration/gene_models); cache reused in place"),
+    ("data/smoke", "module-11 smoke-test input bundle (S3-26; tests/smoke/BUNDLE.tsv)", "deposit item (Z5); make smoke-bundle"),
+    ("results/expression/splice_evidence/junctions_genomewide.tsv.gz", "> 10 MB table (ignored since round 2)",
+     "deposit: expression block"),
+    ("results/loci_next/*.lock", "transient lock file of a concurrent writer", "never tracked"),
     ("results/domains/*.pfam*.tsv", "Pfam per-domain tables", "deposit: gene-level tables; regenerable (05_domains)"),
     ("results/adhesome/outgroups/clansubset_validation/*.pfam.clansubset*.tsv", "Pfam per-domain tables (outgroups)",
      "deposit: gene-level tables; regenerable"),
@@ -98,44 +109,122 @@ def du(path: Path):
     return b, n
 
 
+CHECKPOINT = "db8a989"
+# best-effort ownership in round 2 (BRIEF_COMMON.md "Ownership"); first matching prefix wins
+OWNERS = [
+    ("workflow/11_integration/gene_models/", "WP2-C"), ("results/integrated/gene_models/", "WP2-C"),
+    ("data/gene_models_r2/", "WP2-C"),
+    ("workflow/11_integration/join_loci.py", "WP2-E"), ("workflow/04_loci_next/", "WP2-E"),
+    ("workflow/03_search_next/", "WP2-E"), ("results/loci_next/", "WP2-E"), ("results/loci/", "WP2-E"),
+    ("results/loci_validation/", "WP2-E"), ("data/loci_next/", "WP2-E"), ("data/search_validation/", "WP2-E"),
+    ("workflow/10_antigen_family/", "WP2-A"), ("workflow/15_structure/", "WP2-A"), ("results/antigen_family/", "WP2-A"),
+    ("results/structure/", "WP2-A"), ("data/antigen_family/", "WP2-A"), ("data/structure/", "WP2-A"),
+    ("data/literature_r2/", "WP2-A"),
+    ("workflow/12_reads/", "WP2-B"), ("workflow/16_", "WP2-B"), ("workflow/17_conservation/", "WP2-B"),
+    ("results/read_based/", "WP2-B"), ("results/conservation/", "WP2-B"), ("data/reads", "WP2-B"),
+    ("data/conservation/", "WP2-B"), ("manifests/reads_", "WP2-B"),
+    ("workflow/18_figures/", "figures team"), ("figures/", "figures team"), ("tables/", "figures team"),
+    ("workflow/08_adhesome/", "WP2-D (code) / wording team (tables, SUMMARY)"),
+    ("workflow/09_orthology/", "WP2-D (code) / wording team (tables, SUMMARY)"),
+    ("workflow/14_host_interface/", "WP2-D (code) / wording team (tables, SUMMARY)"),
+    ("results/adhesome/", "WP2-D / wording team"), ("results/orthology/", "WP2-D / wording team"),
+    ("results/host_interface/", "WP2-D / wording team"),
+    ("reviews/round2/", "review round 2 (all teams)"), ("reviews/", "review round 1"),
+    ("workflow/", "WP2-D"), ("config/", "WP2-D"), ("tests/", "WP2-D"), ("manifests/", "WP2-D"), ("docs/", "WP2-D"),
+    ("envs/", "WP2-D"), ("results/integrated/", "WP2-D"), ("results/", "module owner"), ("data/", "module owner"),
+    ("src/", "legacy 2024"), ("analysis/", "legacy 2024"), ("scripts/", "legacy 2024"), ("notebooks/", "legacy 2024"),
+    ("legacy/", "legacy 2024"),
+]
+
+
+def owner_of(path: str) -> str:
+    for pre, who in OWNERS:
+        if path.startswith(pre):
+            return who
+    return "WP2-D (top level)" if "/" not in path else "unknown"
+
+
+def recommend(path: str, status: str, size: int) -> tuple[str, str]:
+    name = path.rsplit("/", 1)[-1]
+    if status == "deleted" and path.startswith("results/loci_validation/"):
+        return ("resolve first", "results/loci_validation/ is the canonical tracked path again (moved back by the "
+                "integration lead on 2026-12-13; all code reads it there): a deletion under it is unexpected - restore "
+                "the file or confirm the deletion with WP2-E")
+    if status == "deleted":
+        return "commit (deletion)", "check that the deletion is intended"
+    if "__pycache__" in path or name.endswith((".pyc", ".pyo", ".lock")):
+        return "ignore", "byte-code / lock file"
+    if "/scratch/" in path or path.startswith(("tmp/", "scratch/")):
+        return "scratch", "scratch file"
+    if "/tests/out/" in path:
+        return "scratch", "test output directory (owner confirms; proposed .gitignore line in docs/COMMIT_PLAN.md)"
+    if size > 50_000_000:
+        return "too large - deposit", "> 50 MB"
+    if size > 10_000_000:
+        return "too large - deposit", "> 10 MB (repository policy, .gitignore header)"
+    if name.endswith((".bam", ".bai", ".cram", ".sam", ".dmnd")):
+        return "ignore", "alignment / DB binary"
+    if status == "typechange":
+        return "commit (check)", "file type changed (e.g. regular file -> symlink)"
+    return "commit", ""
+
+
 def main():
-    tracked = set(git("ls-files").splitlines())
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--base", default=CHECKPOINT, help=f"commit the candidates are relative to (default {CHECKPOINT})")
+    a = ap.parse_args()
+    smap = {"M": "modified", "D": "deleted", "T": "typechange", "A": "added"}
     rows = []
-    for line in git("add", "-n", "-A").splitlines():
-        m = re.match(r"(add|remove) '(.*)'$", line)
-        if not m:
-            continue
-        action, path = m.groups()
+    for line in git("diff", "--name-status", "--no-renames", a.base).splitlines():
+        st, path = line.split("\t", 1)
+        rows.append((path, smap.get(st[0], st)))
+    for path in git("ls-files", "-o", "--exclude-standard").splitlines():
+        rows.append((path, "new"))
+    out_rows = []
+    for path, status in sorted(set(rows)):
         p = REPO / path
-        size = p.stat().st_size if p.is_file() else 0
-        area = path.split("/", 1)[0] if "/" in path else "(root)"
-        rows.append({"path": path, "bytes": size, "top_level_area": area,
-                     "tracked_now": "yes" if path in tracked else "no", "action": action})
-    rows.sort(key=lambda r: r["path"])
+        size = p.stat().st_size if (status != "deleted" and p.is_file()) else 0
+        rec, note = recommend(path, status, size)
+        out_rows.append({"path": path, "status": status, "bytes": size,
+                         "top_level_area": path.split("/", 1)[0] if "/" in path else "(root)",
+                         "owner": owner_of(path), "recommendation": rec, "note": note})
+    cols = ["path", "status", "bytes", "top_level_area", "owner", "recommendation", "note"]
     with open(OUT_C, "w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=["path", "bytes", "top_level_area", "tracked_now", "action"],
-                           delimiter="\t", lineterminator="\n")
+        w = csv.DictWriter(fh, fieldnames=cols, delimiter="\t", lineterminator="\n")
         w.writeheader()
-        w.writerows(rows)
-
-    by = defaultdict(lambda: [0, 0])
-    for r in rows:
-        by[r["top_level_area"]][0] += 1
-        by[r["top_level_area"]][1] += r["bytes"]
-    tot_b = sum(r["bytes"] for r in rows)
-    print(f"# generated {dt.datetime.now().astimezone().isoformat(timespec='seconds')}")
-    print(f"candidates: {len(rows)} files ({sum(r['tracked_now'] == 'yes' for r in rows)} modified tracked, "
-          f"{sum(r['tracked_now'] == 'no' for r in rows)} new), {tot_b / 1e6:.1f} MB")
-    print("| area | files | MB |\n|---|---:|---:|")
-    for k, (n, b) in sorted(by.items(), key=lambda kv: -kv[1][1]):
-        print(f"| {k} | {n} | {b / 1e6:.1f} |")
+        w.writerows(out_rows)
+    tot_b = sum(r["bytes"] for r in out_rows)
+    print(f"# generated {dt.datetime.now().astimezone().isoformat(timespec='seconds')}; base {a.base}")
+    st = defaultdict(int)
+    for r in out_rows:
+        st[r["status"]] += 1
+    print(f"candidates: {len(out_rows)} paths ({', '.join(f'{v} {k}' for k, v in sorted(st.items()))}), "
+          f"{tot_b / 1e6:.1f} MB")
+    for key in ("top_level_area", "owner", "recommendation"):
+        by = defaultdict(lambda: [0, 0])
+        for r in out_rows:
+            by[r[key]][0] += 1
+            by[r[key]][1] += r["bytes"]
+        print(f"| {key} | paths | MB |\n|---|---:|---:|")
+        for k, (n, b) in sorted(by.items(), key=lambda kv: (-kv[1][1], kv[0])):
+            print(f"| {k} | {n} | {b / 1e6:.1f} |")
     print("files > 5 MB:")
-    for r in sorted(rows, key=lambda r: -r["bytes"]):
+    for r in sorted(out_rows, key=lambda r: -r["bytes"]):
         if r["bytes"] > 5e6:
-            print(f"  {r['bytes'] / 1e6:.1f} MB  {r['path']}")
+            print(f"  {r['bytes'] / 1e6:.1f} MB  {r['path']}  [{r['recommendation']}]")
 
+    driver_alive = False
+    pid_f = REPO / "data" / "search" / "driver.pid"
+    try:
+        driver_alive = pid_f.is_file() and Path(f"/proc/{int(pid_f.read_text().split()[0])}").exists()
+    except (OSError, ValueError, IndexError):
+        driver_alive = False
     out = []
     for pat, reason, dest in NOTABLE:
+        if driver_alive and pat.startswith("data/search/"):
+            out.append({"path": pat, "bytes": "", "files": "", "ignored": "yes", "reason": reason,
+                        "destination": dest + " (not inspected: production driver running)"})
+            continue
         for p in sorted(REPO.glob(pat)) or []:
             b, n = du(p)
             ign = subprocess.run(["git", "check-ignore", "-q", "--no-index", str(p.relative_to(REPO))],
@@ -148,7 +237,7 @@ def main():
                            delimiter="\t", lineterminator="\n")
         w.writeheader()
         w.writerows(out)
-    print(f"wrote {OUT_C} ({len(rows)} rows) and {OUT_I} ({len(out)} rows)")
+    print(f"wrote {OUT_C.relative_to(REPO)} ({len(out_rows)} rows) and {OUT_I.relative_to(REPO)} ({len(out)} rows)")
 
 
 if __name__ == "__main__":

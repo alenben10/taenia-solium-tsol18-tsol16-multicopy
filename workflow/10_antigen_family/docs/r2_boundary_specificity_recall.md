@@ -165,8 +165,10 @@ M. corti 0-2 (0), M. lignano 0-1 (0), H. microstoma, H. diminuta (2), H. nana, S
   10 boundary** (H. taeniaeformis 4: TTAC_0000465101, TTAC_0000897901, TTAC_0001093601, TTAC_0001141101;
   E. granulosus 4: ECG_08405, ECG_08406, ECG_08407, ECG_09674; T. multiceps 2: Tm5G011219, Tm5G011472); T. crassiceps
   18 robust + 1 boundary (KAL5103846.1). Every boundary member is a `divergent_unnamed` gene, all are lost only at
-  floor 35-40 (2 of them also at margin 15) and 7 of 11 carry an integrity flag (unit_truncated / split / merged /
-  fragment). Robust per species: T. solium 42 / 38, T. saginata 59, T. asiatica 71, T. multiceps 84, H. taeniaeformis
+  floor 35-40 (1 of them also at margin 15) and 5 of 11 carry an integrity flag (unit_truncated / split / merged /
+  fragment) (corrected 2026-12-12 against the table: `r2_boundary_member_robustness.tsv`, robustness_class =
+  boundary - lost at margin 15 only TTAC_0000465101; flagged KAL5103846.1, TTAC_0000897901, TTAC_0001093601,
+  Tm5G011219, Tm5G011472). Robust per species: T. solium 42 / 38, T. saginata 59, T. asiatica 71, T. multiceps 84, H. taeniaeformis
   32, E. multilocularis 16, E. granulosus 19.
 * Not members under the frozen rule but OAF somewhere in the core band (`outside_gained`): htae TTAC_0001142401 (the
   bridge gene; margin 9.4, OAF at margin 5), M. corti MCU_013283 and MCU_000941, M. lignano BOX15_Mlig008391g2 (all
@@ -276,7 +278,8 @@ Pooled within-genus basis (unit level; 20 pairs from 7 species pairs; median rat
 | (A) all sources, ancestor-cluster simulation error | 95 %: 0.007-0.157 |
 | (B) single-pair rate, prediction interval (all sources) | median 0.059; 95 %: 0.00-0.94; 90 %: 0.00-0.93; P(recall >= 0.30) = 0.25 |
 Per pair (point curve): the 5 slowest of 20 pairs (2.4-4.3x) give 0.47-0.94, the other 15 give <= 0.24.
-Taeniidae-Mesocestoididae: point 0.111; (A) 95 % 0.037-0.295; IQR-of-rates 0.001-0.444; (B) 0.00-0.96.
+Taeniidae-Mesocestoididae: point 0.111; (A) 95 % 0.037-0.2946, i.e. 4-29 % (corrected 2026-12-12 against the table:
+`r2_recall_statement.tsv`, hi = 0.2946, not 30 %); IQR-of-rates 0.001-0.444; (B) 0.00-0.96.
 Other bases (Tae-Hym, unit level, point; (A) 95 %): 16K 0.088 (0.014-0.34); Tso31 0.035 (0.00-0.30); EG95 within
 Echinococcus 0.071 (0.00-0.18; one species pair, so (A) contains no rate resampling); 18K 0.000 (0.000-0.000);
 cross-genus EG95 RBH (upper-side rate 17.5x) 0.005 (0.000-0.008). Protein-level pooled rates (n = 15): point 0.046,
@@ -322,7 +325,9 @@ genus totals.
 3. Specificity (replaces "zero false positives"): "No unit was called OAF when its species was excluded from the floor
    derivation (0 of 2,509 units of the five non-cestode proteomes; one-sided 95 % upper bound 0.12 %), in 200 random
    half hold-outs (0 calls; floor re-derived at 30-32 bits), in five gene sets never used to build the rule (0 of
-   1,537 units of three lophotrochozoans, G. salaris and F. hepatica; upper bound 0.20 %), or among FnIII units of
+   1,537 units of three lophotrochozoans, G. salaris and F. hepatica; upper bound 0.19 % (corrected 2026-12-12
+   against the table: one-sided 95 % Clopper-Pearson 0.001947 in `r2_heldout_specificity.tsv`; 0.20 % is the rule of
+   three)), or among FnIII units of
    non-taeniid cestodes (0 of 1,265 units of H. microstoma, M. corti, H. diminuta (two annotations) and H. nana;
    upper bound 0.24 %)."
 4. Recall: "At the family's median orthologue rate (6.5 times the genome-wide rate; 20 within-genus unit pairs from 7
@@ -362,7 +367,7 @@ r2_recall_TaeHym_point	0.051	median rate, frozen rule, units	r2_recall_statement
 r2_recall_TaeHym_A95	0.008-0.162	median-rate bootstrap interval, all sources (binomial simulation error)	r2_recall_statement.tsv
 r2_recall_TaeHym_IQRrates	0.004-0.288	IQR of pair rates through the curve (not a CI)	r2_recall_statement.tsv
 r2_recall_TaeHym_B95	0.00-0.94	single-pair prediction interval	r2_recall_statement.tsv
-r2_recall_TaeMes_point_A95	0.111 (0.037-0.295)	Taeniidae-Mesocestoididae	r2_recall_statement.tsv
+r2_recall_TaeMes_point_A95	0.111 (0.037-0.2946)	Taeniidae-Mesocestoididae; 95 % bootstrap interval 4-29 % (corrected 2026-12-12 against the table)	r2_recall_statement.tsv
 r2_extrapolation_fold	3.2-3.5 (vs Taenia-Echinococcus); 4.3-26 (vs pairs used)	depth of the split relative to the rate measurements	r2_recall_pairs.tsv
 ```
 

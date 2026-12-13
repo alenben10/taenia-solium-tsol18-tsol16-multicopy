@@ -1,0 +1,15 @@
+
+--- stderr ---
+Traceback (most recent call last):
+  File "REPO/workflow/18_figures/figio.py", line 716, in main_guard
+    rv = main_callable()
+         ^^^^^^^^^^^^^^^
+  File "REPO/workflow/18_figures/figS9_copy_number_all_loci.py", line 180, in main
+    msg = check_tableS11(df)
+          ^^^^^^^^^^^^^^^^^^
+  File "REPO/workflow/18_figures/figS9_copy_number_all_loci.py", line 106, in check_tableS11
+    t = pd.read_csv(p, sep="\t", dtype=str).set_index("locus")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME/anaconda3/envs/adhesome/lib/python3.11/site-packages/pandas/core/frame.py", line 7891, in set_index
+    raise KeyError(f"None of {missing} are in the columns")
+KeyError: "None of ['locus'] are in the columns"

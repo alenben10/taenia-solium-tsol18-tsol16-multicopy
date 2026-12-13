@@ -1,0 +1,144 @@
+PALETTE VALIDATION  (figures/style/build_palette.py; checks of the dataviz skill's validate_palette.py)
+Method: OKLCH lightness band 0.43-0.78 and chroma floor 0.10 on a white surface; colour-vision-deficiency separation =
+Euclidean distance in OKLab x100 between simulated colours (Machado, Oliveira & Fernandes 2009, severity 1.0), worst of protan and
+deutan, target >= 8, floor 6 (floor legal only with a second encoding); normal-vision floor 15; WCAG contrast of marks vs white >= 3:1.
+
+1. MASTER CATEGORICAL PALETTE, slot order (adjacent pairs: stacked/grouped marks, lines)
+Palette (light, surface #ffffff, categorical): 7 slots
+  [PASS] Lightness band         all 7 inside L 0.43–0.78
+  [PASS] Chroma floor           all 7 >= 0.1
+  [PASS] CVD separation         worst adjacent #03999f↔#80257b ΔE 17.9 (deutan) · tritan 20.2
+  [PASS] Normal-vision floor    worst adjacent #516009↔#03999f ΔE 21.0 (normal)
+  [PASS] Contrast vs surface    all 7 >= 3:1
+
+  → ALL CHECKS PASS  (CVD in the 6–8 floor band is legal ONLY with secondary encoding: direct labels, gaps, or texture)
+  scope: categorical palettes only. For a lone status/text color check text contrast with this script's apca() or contrast(); for a sequential ramp, lightness monotonicity.
+  (exit code 0)
+
+   same palette, ALL pairs (any two marks side by side: scatter, strips, small multiples)
+Palette (light, surface #ffffff, categorical): 7 slots
+  [PASS] Lightness band         all 7 inside L 0.43–0.78
+  [PASS] Chroma floor           all 7 >= 0.1
+  [FAIL] CVD separation         worst all-pairs #b3261e↔#516009 ΔE 5.3 (deutan) · tritan 10.7
+  [PASS] Normal-vision floor    worst all-pairs #b3261e↔#80257b ΔE 17.7 (normal)
+  [PASS] Contrast vs surface    all 7 >= 3:1
+
+  → FAILED — fix the marked checks  (CVD in the 6–8 floor band is legal ONLY with secondary encoding: direct labels, gaps, or texture)
+  scope: categorical palettes only. For a lone status/text color check text contrast with this script's apca() or contrast(); for a sequential ramp, lightness monotonicity.
+  (exit code 1)
+    pairwise  min(protan,deutan) dE / normal dE / tritan dE   (OKLab x100; target >= 8, floor 6; normal floor 15)
+               blue            orange          plum            teal            olive           lavender        brick           
+    blue                       28.0/36.1/32.6  11.4/19.9/21.9  18.2/18.6/12.1  25.5/25.6/10.7  14.2/21.0/18.0  25.0/31.0/30.0
+    orange                                     31.1/31.7/26.2  14.5/26.3/30.4  15.0/27.1/29.8  27.4/27.0/19.4  18.1/19.1/16.8
+    plum                                                       17.9/30.2/30.0  15.8/25.8/13.1  24.2/25.7/26.1  17.1/17.7/13.5
+    teal                                                                       20.0/21.0/20.2  11.5/21.7/12.7  17.3/30.7/33.8
+    olive                                                                                      30.7/34.9/21.9   5.3/21.3/22.2
+    lavender                                                                                                   28.5/30.3/26.4
+    brick
+   -> EXPECTED FAIL, and the reason the master palette is never used as one all-pairs set: brick<->olive collapse under deutan.
+      Every other pair clears the target (>= 11.4). Brick and olive belong to different scales (16K type; Mexico genotype A),
+      the style guide forbids the FAMILY and GENOTYPE scales in one figure, and each scale passes ALL pairs on its own
+      (sections 2 and 3). A figure that needs seven hues at once is a design error (style guide 3.3).
+
+2. FAMILY SCALE  (OAF, 18K, 16K, 45W, EG95, oncA-like = six hues; ALL pairs, because strips and scatter put any two side by side)
+Palette (light, surface #ffffff, categorical): 6 slots
+  [PASS] Lightness band         all 6 inside L 0.43–0.78
+  [PASS] Chroma floor           all 6 >= 0.1
+  [PASS] CVD separation         worst all-pairs #80257b↔#1f5fbf ΔE 11.4 (deutan) · tritan 12.1
+  [PASS] Normal-vision floor    worst all-pairs #80257b↔#b3261e ΔE 17.7 (normal)
+  [PASS] Contrast vs surface    all 6 >= 3:1
+
+  → ALL CHECKS PASS  (CVD in the 6–8 floor band is legal ONLY with secondary encoding: direct labels, gaps, or texture)
+  scope: categorical palettes only. For a lone status/text color check text contrast with this script's apca() or contrast(); for a sequential ramp, lightness monotonicity.
+  (exit code 0)
+   with the generic-FnIII grey (n300) and ink added (neutrals are exempt from the band/chroma checks by definition):
+    pairwise  min(protan,deutan) dE / normal dE / tritan dE   (OKLab x100; target >= 8, floor 6; normal floor 15)
+               oaf             18k             16k             45w             eg95            onca            generic         ink             
+    oaf                        28.0/36.1/32.6  25.0/31.0/30.0  18.2/18.6/12.1  11.4/19.9/21.9  14.2/21.0/18.0  28.5/31.2/26.3  31.9/32.8/31.5
+    18k                                        18.1/19.1/16.8  14.5/26.3/30.4  31.1/31.7/26.2  27.4/27.0/19.4  14.9/18.1/20.6  41.3/49.0/50.7
+    16k                                                        17.3/30.7/33.8  17.1/17.7/13.5  28.5/30.3/26.4  26.9/32.0/32.4  20.1/33.5/36.9
+    45w                                                                        17.9/30.2/30.0  11.5/21.7/12.7  11.0/18.0/17.1  40.0/41.7/43.1
+    eg95                                                                                       24.2/25.7/26.1  33.6/36.4/34.8  20.5/27.4/25.2
+    onca                                                                                                       17.6/18.7/ 9.9  47.3/49.1/45.9
+    generic                                                                                                                    54.9/54.9/54.9
+    ink
+   worst pair incl. neutrals: 45w<->generic dE 11.0
+
+3. GENOTYPE SCALE  (ink, olive, plum + n500 grey for the two genotypes without usable depth; ALL pairs)
+Palette (light, surface #ffffff, categorical): 2 slots
+  [PASS] Lightness band         all 2 inside L 0.43–0.78
+  [PASS] Chroma floor           all 2 >= 0.1
+  [PASS] CVD separation         worst all-pairs #80257b↔#516009 ΔE 15.8 (deutan) · tritan 13.1
+  [PASS] Normal-vision floor    worst all-pairs #80257b↔#516009 ΔE 25.8 (normal)
+  [PASS] Contrast vs surface    all 2 >= 3:1
+
+  → ALL CHECKS PASS  (CVD in the 6–8 floor band is legal ONLY with secondary encoding: direct labels, gaps, or texture)
+  scope: categorical palettes only. For a lone status/text color check text contrast with this script's apca() or contrast(); for a sequential ramp, lightness monotonicity.
+  (exit code 0)
+    pairwise  min(protan,deutan) dE / normal dE / tritan dE   (OKLab x100; target >= 8, floor 6; normal floor 15)
+               mex_ref(ink)    mex_A(olive)    peru_1(plum)    n500            
+    mex_ref(ink)                26.2/26.4/24.5  20.5/27.4/25.2  38.2/38.2/38.2
+    mex_A(olive)                                15.8/25.8/13.1  16.1/17.5/13.9
+    peru_1(plum)                                                17.6/22.7/20.0
+    n500
+   Peru genotype 2 and the Zambian material share n500 and are separated by marker shape (open diamond; open circle / open square).
+
+4. EVIDENCE SCALE  (ordinal, one hue; darker = more support)
+Palette (light, surface #ffffff, ordinal ramp): 4 slots
+  [PASS] Lightness monotone     steps read light→dark
+  [PASS] Adjacent ΔL            all gaps >= 0.06
+  [PASS] Light-end contrast     #90afe1 at 2.23:1 vs surface
+  [PASS] Single hue             hue spread 1°
+
+  → ALL CHECKS PASS  (ordinal: one hue, monotone L, visible step gaps, light end clears surface)
+  (exit code 0)
+
+5. NEUTRAL ORDINAL RAMP  (species groups; stages).  The skill's --ordinal check needs a hue; for achromatic steps the
+   lightness conditions are evaluated directly:
+   steps #1a1a1a, #4d4d4d, #808080, #b3b3b3
+   OKLCH L 0.218, 0.420, 0.600, 0.767 -> monotone: True; smallest gap 0.167 (>= 0.06 required)
+   lightest step #b3b3b3: contrast 2.10:1 vs white (>= 2:1 required); the fifth class is white with a 0.5-pt edge
+
+6. SEQUENTIAL MAP seq_blue  (one hue, light -> dark)
+   OKLCH L 0.97, 0.90, 0.82, 0.74, 0.66, 0.58, 0.50, 0.42, 0.34, 0.27 -> strictly decreasing: True
+   step size (OKLab dE between anchors) 7.2, 8.4, 8.6, 8.3, 8.5, 8.3, 8.1, 8.1, 7.6 -> max/min 1.19 (perceptually near-uniform)
+   protan: lightness still strictly decreasing: True
+   deutan: lightness still strictly decreasing: True
+   tritan: lightness still strictly decreasing: True
+   greyscale luma 96, 87, 77, 66, 56, 45, 35, 26, 18, 12 -> monotone, survives greyscale print
+   cell-text switch: ink text on anchors 0-4, white text on anchors 5-9 (APCA |Lc|: 98, 85, 70, 57, 63, 75, 85, 94, 100, 104)
+
+7. DIVERGING MAP div_blue_orange  (two hues, neutral midpoint, equal steps per arm)
+   OKLCH L 0.40, 0.51, 0.62, 0.73, 0.84, 0.96, 0.84, 0.73, 0.62, 0.51, 0.40
+   arm symmetry |L(blue_i) - L(orange_i)|: 0.001, 0.001, 0.001, 0.000, 0.001
+   opposite arms, min(protan,deutan) dE at equal distance from the midpoint: 20.9, 24.3, 23.0, 15.9, 9.3 (sign stays readable under CVD)
+   midpoint #f2f2f2: chroma 0.000 (neutral)
+   greyscale luma 24, 37, 51, 65, 79, 95, 78, 63, 46, 34, 24 -> the two arms are NOT separable in greyscale:
+      a diverging heat map must print the sign in the cell or mark one arm (rule 3.6 of the style guide).
+
+8. TEXT CONTRAST
+   ink on white                                         WCAG 17.40:1   APCA Lc 104
+   n700 on white                                        WCAG  8.45:1   APCA Lc 89
+   n500 on white (reference lines only, never text)     WCAG  3.95:1   APCA Lc 67
+   label inside a fill (the better of white / ink by APCA):
+     blue      #1f5fbf  white Lc   85  ink Lc   22  -> white
+     orange    #e4762c  white Lc   62  ink Lc   46  -> white
+     plum      #80257b  white Lc   93  ink Lc   14  -> white
+     teal      #03999f  white Lc   67  ink Lc   41  -> white
+     olive     #516009  white Lc   89  ink Lc   18  -> white
+     lavender  #a67ef0  white Lc   63  ink Lc   45  -> white
+     brick     #b3261e  white Lc   86  ink Lc   21  -> white
+     n300      #b3b3b3  white Lc   46  ink Lc   61  -> ink
+     n700      #4d4d4d  white Lc   94  ink Lc   13  -> white
+
+9. GREYSCALE PRINT BEHAVIOUR of the categorical hues (Rec.709 luma, 0 = black, 100 = white)
+   plum      #80257b    25
+   brick     #b3261e    26
+   olive     #516009    34
+   blue      #1f5fbf    35
+   teal      #03999f    48
+   orange    #e4762c    53
+   lavender  #a67ef0    56
+   -> two lightness groups only (plum, brick, olive, blue: 25-35; teal, orange, lavender: 48-56). In greyscale the hues within a
+      group merge, as any seven-hue palette held to >= 3:1 contrast must. Hence the rule that identity is never carried by hue
+      alone: a direct label, marker shape, position or hatch always repeats it.

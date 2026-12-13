@@ -1,0 +1,88 @@
+{
+ "product_id": "FigS2",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "locus_depth_tracks_r1",
+   "path": "results/read_based/fig_read_depth_loci_data.tsv",
+   "kind": "tsv",
+   "sha256": "dd59b7f1533cfd754e0e62f1301d419957db3db1aa6bccddd0064639a6f31a37",
+   "mtime": "2026-12-12T05:14:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/18_fig_depth_tracks.py"
+  },
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
+  },
+  {
+   "name": "model_selection",
+   "path": "results/integrated/gene_models/model_selection.tsv",
+   "kind": "tsv",
+   "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
+   "mtime": "2026-12-13T11:04:20-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e03_select_models.py"
+  },
+  {
+   "name": "assembly_completeness_tsol",
+   "path": "results/assembly_qc/completeness.tsv",
+   "kind": "tsv",
+   "sha256": "3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5",
+   "mtime": "2026-12-11T18:50:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/07_run/summarize_completeness.py"
+  },
+  {
+   "name": "structural_family_loci",
+   "path": "results/read_based/structural_family_loci.tsv",
+   "kind": "tsv",
+   "sha256": "0a294371b4bd10ee5c12b3d2439af00e702334de1fff1f711839f9473ad242d3",
+   "mtime": "2026-12-12T04:25:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/35_structural.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_depth_other_loci.py",
+ "time": "2026-12-13T11:18:26-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS2.lint.json",
+  "figures/final/FigS2.pdf",
+  "figures/final/FigS2.png",
+  "figures/final/FigS2.svg",
+  "figures/final/FigS2.tif",
+  "figures/final/FigS2_data.tsv"
+ ],
+ "superseded": []
+}

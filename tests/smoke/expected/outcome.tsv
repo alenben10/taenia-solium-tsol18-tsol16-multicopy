@@ -1,0 +1,6 @@
+key	value
+run_all_exit	1
+last_step	workflow/11_integration/11_lint_summaries.py
+n_steps	15
+n_key_numbers	1029
+note	step 11 (numbers lint) exits 1 on three stale claim anchors (C092, C094, C096 on results/antigen_family/SUMMARY.md, rewritten upstream after the registration); the final-integration lead re-anchors them and re-cuts the bundle (make smoke-bundle), after which the expected exit is 0

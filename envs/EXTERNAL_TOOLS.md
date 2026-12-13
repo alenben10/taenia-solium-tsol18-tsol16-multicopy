@@ -20,8 +20,8 @@ State of the study machine, checked 2026-12-12 ~03:50 (local), all items `ok`:
 | BUSCO/OrthoDB lineages (compleasm 0.2.10) | `metazoa_odb12` 2026-05-22, `eukaryota_odb12` 2026-05-22, `metazoa_odb10` 2024-01-08 | https://busco-data.ezlab.org/v5/data/lineages/ (compleasm download) | file dates | md5 `47e9ee7ecece9fc9fd39e0da6d5e855b`, `08fb6d94a1699643c257653b77e05af5`, `3372747bddabccabfdc291fcd4114899` (recomputed = `file_versions.tsv`) | OrthoDB/BUSCO data terms (CC BY 4.0 per OrthoDB; **not verified tonight**) | 07_run (run_completeness.sh), 08 (11_run_compleasm.sh) |
 
 **Note on the MMseqs2 source.** No download command or log was kept on the machine. The installation is
-`/home/berg/software/mmseqs-gpu-cuda13/` (precompiled layout: `bin/ examples/ matrices/ util/ README.md LICENSE.md
-userguide.pdf`, file times 2026-11-22 22:18–22:19 −05:00), linked from `/home/berg/bin/mmseqs`. The commit
+`~/software/mmseqs-gpu-cuda13/` (home directory of the study account) (precompiled layout: `bin/ examples/ matrices/ util/ README.md LICENSE.md
+userguide.pdf`, file times 2026-11-22 22:18–22:19 −05:00), linked from `~/bin/mmseqs`. The commit
 `ae60ef6…` is that of GitHub release `20-ae60e` (published 2026-11-23 06:39 UTC, i.e. 3 h after the file times in the
 archive), whose assets include `mmseqs-linux-gpu-cuda13.tar.gz`, matching the directory name. The URL above is
 therefore an inference; to verify, download that asset (83 MB), check its published sha256 and compare

@@ -64,7 +64,7 @@ def main():
         f[f"AF/DP {r}"] = [f"{afp.loc[(x.contig, x.pos, x.ref, x.alt), r]:.2f}/{int(dpp.loc[(x.contig, x.pos, x.ref, x.alt), r])}"
                            if pd.notna(afp.loc[(x.contig, x.pos, x.ref, x.alt), r]) else "NA/0" for x in f.itertuples()]
     print(md(f))
-    print("\n## AF-shift sites (Fisher p<1e-3 vs both Peru runs, |dAF|>=0.25, same direction): per locus")
+    print("\n## AF-shift sites (|dAF|>=0.25 vs both Peru runs, same direction, >=20 fragments in each Illumina library): per locus")
     sh = s[s.site_af_shift_mex_vs_peru == True]
     g = sh.groupby(sh.primary_locus.fillna("none")).agg(n=("pos", "size"), cds=("feature", lambda x: (x == "CDS").sum()),
                                                        mean_dAF_646564=("af_diff_SRR646564_minus_mex", "mean"))

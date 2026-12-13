@@ -1,0 +1,6 @@
+dataset	rule	anchor_mode	support_rule	hc_evalue_column	is_fixed_rule	loci	clean	high_confidence	domain_confirmed	domain_confirmed_set	novel	novel_hc	novel_domain_confirmed_set
+tsol_wbps	fixed: bits63/43 + v1	bits	v1	best_chain_evalue_std	True	5715	3771	1450	293	244	1957	47	22
+tsol_wbps	bits63/43 + v0	bits	v0	best_chain_evalue_std	False	5715	3771	1453	293	245	1957	50	23
+tsol_wbps	bits63/43 + v2	bits	v2	best_chain_evalue_std	False	5715	3771	1427	293	227	1957	24	5
+tsol_wbps	production: E-value anchors (per-ORF E<=1e-10) + v0	evalue	v0	best_chain_evalue	False	5912	3779	1467	296	247	2148	50	23
+tsol_wbps	E-value anchors + v2	evalue	v2	best_chain_evalue	False	5912	3779	1441	296	229	2148	24	5

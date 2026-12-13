@@ -40,6 +40,7 @@ Individual steps. Each one is idempotent and skips work that is already done.
 | egg detection power (rev. 1) | `python3 -I 18_egg_detection_power.py` | `egg_detection_power.tsv` |
 | DE definitions / designs (rev. 1) | `Rscript 19_de_designs.R . [calls activation pairing racemose prerevision]` | `de_call_comparison.tsv`, `activation_response*.tsv`, `de_pairing_sensitivity.tsv`, `de_racemose_sensitivity*.tsv`, `de_results_vs_prerevision.tsv` |
 | figure (rev. 1) | `python3 -I fig_egg_evidence.py` | `fig_egg_evidence.{png,pdf}` + `fig_egg_evidence_{scatter,power,spliced}_data.tsv` |
+| egg splice on the SELECTED gene models (final integration, review S-006) | `python3 -I -B 31_egg_splice_selected_models.py` (after step 17 `--loci-only`; reads the gene-model tables of `results/integrated/gene_models/`; ~1 min, 1 thread, no BAM read) | `r2_egg_splice_selected_models.tsv` (unit x egg library), `_introns.tsv`, `_classes.tsv` (old class on WBPS19 introns, new class, coding-only class, reason), `_summary.tsv`, `r2_egg_splice_key_numbers.tsv`, `fig_egg_evidence_selected_models_data.tsv`; APPENDED columns in `gene_stage_summary.tsv` and `egg_evidence_family_loci.tsv`, appended rows in `egg_family_evidence_by_class.tsv`. Rule: `docs/r2_egg_splice_rule.md` (sha256 and time recorded before counting) |
 | summary (rev. 1) | `python3 -I 30_summary_md.py` | `results/expression/SUMMARY.md`, rendered from the tables above (no number typed by hand) |
 
 Every revision step uses CPU through `python3 workflow/06_expression/slots.py N -- <command>` (shared 4-thread budget;
@@ -116,8 +117,6 @@ adult worms/proglottids. The original audit's "proglottid" sample is DNA.
   inference label; revision 1 adds `pvalue_lfc1`, `padj_lfc1` (Wald test of |LFC| > 1) and `svalue` (ashr). `de_not_performed.tsv` gives the reasons where DE was impossible.
 - `antigen_sanity_check.tsv` and `antigen_locus_vs_mRNA_rpm.tsv` hold the oncosphere-antigen
   sanity check.
-- `contamination_checks/egg_unassigned_reads_blast.txt` holds the BLAST check of
-  unassigned egg reads.
 - Revision 1 (egg evidence, DE definitions, host decoys): see the section "Revision round 1" below and
   `results/expression/SUMMARY.md`.
 
@@ -125,9 +124,9 @@ adult worms/proglottids. The original audit's "proglottid" sample is DNA.
 
 | Study | salmon mRNA mapping | Where the rest goes (contamination screen) |
 |---|---|---|
-| Activation (GSE288552) | 56.5–63.7 % | 13–16 % parasite genome outside gene models (introns/UTR), 4–9 % mtDNA, ≤0.2 % host, about 21–23 % unassigned. Unassigned reads are parasite reads that fail the default score threshold: re-mapping a sample with `--minScoreFraction 0.5/0.3` placed 65/83 % of them on *T. solium*, and <0.5 % on host. |
+| Activation (GSE288552) | 56.5–63.7 % | 13–16 % parasite genome outside gene models (introns/UTR), 4–9 % mtDNA, ≤0.2 % host, about 21–23 % unassigned. |
 | Cyst types (GSE266860) | 17.4–26.5 % | **40–55 % parasite rRNA** (WBPS19 contigs scaffold_02185 = 18S, 88 % k-mer identity to *T. solium* 18S; contig_01891 = 28S-like). The library's rRNA depletion probes are human/mouse/rat, so parasite rRNA was not removed. Duplication is about 60 %. Racemose r1 (SRR28957005) has **12 % human reads**; all other runs have ≤0.1 % host. |
-| Eggs (GSE175668) | **1.4–1.6 %** | About 81 % match neither parasite nor host; random reads BLAST to human gut bacteria (stool-derived eggs). About 17 % hit the parasite genome outside gene models. Fewer than 1 % of the parasite fragments on CDS exons are spliced (33–51 % in clean cyst libraries), so the TPM ≥ 1 count (about 3.5k genes per library) measures background, not expression; see "Revision round 1". |
+| Eggs (GSE175668) | **1.4–1.6 %** | About 81 % match neither parasite nor host. About 17 % hit the parasite genome outside gene models. Fewer than 1 % of the parasite fragments on CDS exons are spliced (33–51 % in clean cyst libraries), so the TPM ≥ 1 count (about 3.5k genes per library) measures background, not expression; see "Revision round 1". |
 | China cysticercus (GSE84086) | 50.7 % | 31 % genome outside models, 8 % mtDNA, host 0.1 %. |
 
 Strandedness inferred by salmon matches the protocols: activation ISR (about 85 % ISR, 0 % ISF),
@@ -168,11 +167,11 @@ unique exon / unique spliced fragments rep1 / rep2):
 
 | Gene | Antigen | egg TPM (r1/r2) | all cyst groups | egg evidence class (rev. 1) |
 |---|---|---|---|---|
-| TsM_000390400 | TSOL18 | 2,766 (2,299 / 3,233) | ≤0.13 | **a**: 4,434 / 5,015 exon, 1,165 / 3,114 spliced |
+| TsM_000390400 | TSOL18 | 2,766 (2,299 / 3,233) | ≤0.13 | **a**: 4,434 / 5,015 exon, 1,165 / 3,114 spliced on the WBPS19 introns (= 26 / 245 at intron 1 + 1,139 / 2,869 at 3007-3084, which the curated 130-aa model places in the 3' UTR). On the curated model: 1,200 / 2,334 unique fragments on its coding introns, 1,798 / 3,856 with the 3'-UTR intron (strong; `r2_egg_splice_selected_models_classes.tsv`) |
 | TsM_000794200 | TSO45 family | 22 (44 / 0) | 0 | b2: 450 / 2 exon, 4 / 0 spliced |
 | TsM_001089600 | TSO45 family | 67 (0 / 135) | ≤0.18 | e: 0 / 935 exon with 0 / 1,042 intron fragments, no spliced fragment (unspliced plateau) |
 | TsM_001089500 | TSO45 family | 0.6 | 0 | e: 1 / 0 exon fragments |
-| TsM_000130200 | TSOL16 | 0 | ≤1.7 | b2: 2 / 1,384 exon, 1 / 0 spliced on the model; 3'-UTR junction 5801-5879 with 2 / 183 unique fragments |
+| TsM_000130200 | TSOL16 | 0 | ≤1.7 | b2: 2 / 1,384 exon, 1 / 0 spliced on the model; 3'-UTR junction 5801-5879 with 2 / 183 unique fragments. Counted on the selected model with its UTR intron: 3 / 183, class replicated (one library on coding introns only) |
 | TsM_000203200 | Tso31 | 0 | 0 | e: **0 fragments** on exons, introns and 3' flank in both libraries; locus uniquely mappable |
 | TsM_000847900 | "oncosphere-specific antigen" | 4.3 | 2,000–13,500 | e: 708 / 4 exon, no spliced fragment. InterPro IPR008860 "Taeniidae antigen" (AgB/8-kDa-type metacestode family); the audit label is probably wrong |
 
@@ -411,8 +410,7 @@ locally are in `data/rnaseq/fastq/<run>/<run>.produced_fastq.md5`.
    studies. Cross-study TPM summaries and tau are descriptive only.
 5. **Gene models.** The WBPS19 PRJNA170813 annotation comes from the 2013 Mexican-isolate genome
    project. Its models are CDS-only, without UTRs, so reads overlapping UTRs or mis-modelled exons
-   fail salmon's alignment score. This causes about 20 % unassigned reads in the activation
-   study, and UTR-located spliced reads (e.g. the TSOL16A 3'-UTR intron) are not counted by gene-level salmon.
+   fail salmon's alignment score, and UTR-located spliced reads (e.g. the TSOL16A 3'-UTR intron) are not counted by gene-level salmon.
    Salmon also collapsed 8 identical-sequence gene pairs.
 6. **Reference assembly.** Reads were mapped to the WBPS19 PRJNA170813 assembly. That is not the
    assembly that some source studies used: GSE288552 used GCA_001870725.1, and GSE84086 used the
@@ -428,7 +426,26 @@ locally are in `data/rnaseq/fastq/<run>/<run>.produced_fastq.md5`.
 9. **Activation responses** are descriptive of an in-vitro culture series of pooled cysts (n = 3 pools of 4 cysts per
    group; source animals not recorded), not stage calls in a host.
 10. **Scolex / bladder-wall pairing** is not verifiable from public records; paired results are sensitivity only.
-11. **Egg evidence scale.** Only spliced reads on annotated introns are evidence of egg transcription; single-exon models
-    and splicing outside the CDS-only models (UTR introns such as TSOL16A's) are invisible to both scales. K of
+11. **Egg evidence scale.** Only spliced reads are evidence of egg transcription. On the genome-wide WBPS19 scale only
+    annotated (CDS-only) introns count, so UTR splicing (e.g. TSOL16A's 3'-UTR intron) is invisible there; for the 95
+    family units the class is counted on the selected gene model's coding + UTR introns (step 31, final integration;
+    the coding-only class is reported beside it). Single-exon models cannot be scored on either scale. K of
     `spliced_replicated_strong` was chosen after inspecting the ladder (rule stated above; full ladder reported).
     Cross-sample contamination between the two egg libraries is not covered by the spliced background estimate.
+
+## Final integration: egg splice evidence on the selected gene models (review S-006; step 31)
+
+The calibrated classes of revision round 1 count spliced fragments on the introns of the WBPS19 models. For TSOL18 that
+model is wrong (it reads through the true stop), and 94 % of its headline count (4,008 of 4,279 fragments) lies on
+junction 3007-3084, which the curated 130-aa model places in the 3' UTR; TSOL16A's model lacks its 3'-UTR intron
+(185 fragments). Step 31 therefore counts every family unit (95 rows of the gene-model team's round-2 table) on its
+SELECTED model: (a) coding introns, (b) UTR introns of the same transcript (2-kb windows beyond the stop / before the
+start, truncated at the next same-strand gene; canonical on the gene strand; >= 2 unique fragments in >= 1 library;
+one per overlapping set), (c) other junctions (listed, not classed). The class `egg_rna_evidence_selected_model` is
+assigned on the distinct fragments over (a) + (b) with the unchanged S = 1 and K = 5; `class_coding_introns_only`
+stands beside it. The rule, written and hashed before any count, is `docs/r2_egg_splice_rule.md` (DEVIATIONS at its
+end). Inputs are caches only (step-10 junction tables, the splice-evidence junction table, the gene-model tables).
+`egg_rna_evidence` and `egg_evidence_class` keep their meaning (WBPS19 introns, genome-wide); family statements use
+the selected-model class. Module 14 uses `egg_evidence_class_selected_model` for the family genes. Tests:
+`tests/test_egg_splice_selected_models.py` (fixture, every rule branch). Previous versions of the changed tables:
+`results/expression/superseded/r2_egg_wbps19_introns/`.

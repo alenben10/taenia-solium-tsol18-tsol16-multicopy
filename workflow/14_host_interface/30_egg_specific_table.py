@@ -6,7 +6,8 @@ poor replicate agreement); there is no oncosphere-only and no adult sample, so '
 'seen in the 2 egg libraries and not in the 31 cyst libraries'. Counts, ranks and shares only; no p-values.
 
 EGG EVIDENCE IS A PARAMETER.
-  --egg-evidence <tsv>  CALIBRATED MODE. External per-gene table (gene_id, egg_evidence_class, free extra columns;
+  --egg-evidence <tsv>  CALIBRATED MODE (DEFAULT since S3-04; default = the frozen copy data/orthology/egg_evidence/
+                        external/egg_evidence_genes.tsv, --out-suffix .calibrated). External per-gene table (gene_id, egg_evidence_class, free extra columns;
                         the expression team's calibrated scale, results/expression/egg_evidence_genes.tsv). The
                         external class REPLACES the interim TPM / count / spliced evidence for "present in eggs":
                         a gene is egg-specific if its class is one of the egg-evidence classes
@@ -25,7 +26,8 @@ EGG EVIDENCE IS A PARAMETER.
                         (.calibrated); the interim files are not touched. The interim tier is kept beside it
                         (egg_tier_interim_rule) and cross-tabulated (egg_interim_vs_calibrated_crosstab.tsv,
                         egg_named_genes_interim_vs_calibrated.tsv).
-  default               the interim rule (INTERIM_RULE; override with --rule-json), applied in this order:
+  --interim-rule        the WITHDRAWN interim rule (INTERIM_RULE; override with --rule-json; unsuffixed outputs),
+                        applied in this order:
     egg_specific_strict   TPM >= 10 in BOTH egg libraries AND salmon NumReads >= 10 in BOTH AND TPM < 2 in ALL 31
                           cyst libraries (reviewer's 123-gene rule + a count floor)
     egg_specific_lenient  TPM >= 10 AND NumReads >= 10 in at least one egg library, TPM < 2 in all 31 cyst libraries
@@ -76,6 +78,43 @@ INTERIM_RULE = {
     "discordance": {"min_spliced_reads": 5, "max_salmon_tpm": 1},
 }
 TIERS = ["egg_specific_strict", "egg_specific_lenient", "egg_enriched"]
+# Final integration (freeze 2; membership change requests 19-28): a gene whose FROZEN annotation says its annotated
+# protein is a fragment (config/frozen/family_membership.tsv column FRAGMENT_CALL_COL == NOT_CALLED: protein prediction
+# status fragment_no_protein_prediction, or unresolved with a transcript-proven fragment flag; written by
+# workflow/11_integration/gene_models/e16_r2_freeze_annotation.py) gets NOT_CALLED in every signal-peptide / GPI / TM /
+# topology column of the annotation table and is therefore in neither the secreted / GPI nor the TM-flagged subset.
+FRAGMENT_CALL_COL = "sp_gpi_topology_call_r2"
+NOT_CALLED = "not_called_fragment"
+FRAGMENT_MASK_COLS = ["secreted_or_surface_pred", "sp_deepsig", "sp_deepsig_end", "sp_uniform", "predgpi_score",
+                      "gpi_uniform", "n_tm_uniform", "tm_segments_uniform", "topology_class_uniform", "secretory_sp"]
+
+
+def fragment_genes(tag="tsol_wbps"):
+    """gene ids whose frozen annotation says: signal peptide / GPI / topology not called (fragment)"""
+    fz = sl.fm.load(tag)
+    if FRAGMENT_CALL_COL not in fz.columns:
+        raise SystemExit(f"frozen membership {sl.fm.freeze_id()} has no column {FRAGMENT_CALL_COL}: cut freeze 2 "
+                         f"(workflow/REGENERATE.md section 1) before running this step")
+    return sorted(fz.gene_id[fz[FRAGMENT_CALL_COL].astype(str) == NOT_CALLED])
+
+
+def mask_fragment_calls(a, genes, float_format="%.5g"):
+    """NOT_CALLED in FRAGMENT_MASK_COLS for `genes`. Float columns are first written as the strings the output would
+    carry (float_format, NaN -> ''); integer columns become object columns of Python ints (written as before, and
+    `.eq(1)` still works) - so every other cell keeps its bytes"""
+    m = a.gene_id.isin(genes)
+    for c in FRAGMENT_MASK_COLS:
+        if c not in a.columns or not m.any():
+            continue
+        col = a[c]
+        if pd.api.types.is_float_dtype(col):
+            a[c] = ["" if pd.isna(v) else (float_format % v) for v in col]
+        elif pd.api.types.is_integer_dtype(col):
+            a[c] = pd.Series([int(v) for v in col], index=col.index, dtype=object)
+        else:
+            a[c] = col.astype(object)
+        a.loc[m, c] = NOT_CALLED
+    return a
 # spliced-RNA classes = recommended_use == yes in results/expression/egg_evidence_class_definitions.tsv (round 1)
 CAL_DEFAULT_CLASSES = ["a_spliced_replicated", "b1_spliced_both_exon_not_above_background", "b2_spliced_one_library"]
 CAL_REPLICATED = {"a_spliced_replicated", "b1_spliced_both_exon_not_above_background"}
@@ -109,6 +148,29 @@ def class_selection_method(definitions_path=None, explicit=None):
         if "recommended_use" in cols:
             return "recommended_use == yes in the definitions table"
     return "default CAL_DEFAULT_CLASSES (a, b1, b2 = recommended_use == yes of the expression team's definitions)"
+
+
+def selected_model_override(a, args):
+    """final integration (review S-006; rule workflow/06_expression/docs/r2_egg_splice_rule.md): the egg-evidence class of
+    each WBPS19 family gene counted on its SELECTED gene model (coding + UTR introns) replaces the external class
+    (counted on the WBPS19 introns); the external value is kept in egg_evidence_class_wbps19_introns. In place on `a`;
+    returns the run.json record."""
+    if args.no_selected_models or not args.egg_evidence_selected_models:
+        return dict(applied=False, reason="--no-selected-models")
+    p = Path(args.egg_evidence_selected_models)
+    p = p if p.is_absolute() else REPO / p
+    if not p.exists():
+        return dict(applied=False, reason=f"file not found: {args.egg_evidence_selected_models}")
+    sm = pd.read_csv(p, sep="\t", dtype=str, keep_default_na=False)
+    sm = sm[sm.row_type == "gene"].set_index("gene_id")
+    a["egg_evidence_class_wbps19_introns"] = a.egg_evidence_class
+    ov = a.gene_id.map(sm.egg_evidence_class_selected_model)
+    a["egg_evidence_class_basis"] = np.where(ov.notna(), "selected_gene_model_coding_plus_utr_introns", "wbps19_introns")
+    a["egg_evidence_class"] = ov.fillna(a.egg_evidence_class).astype(str)
+    a["egg_rna_evidence_selected_model"] = a.gene_id.map(sm.egg_rna_evidence_selected_model).fillna("not_family_unit")
+    ch = a[a.egg_evidence_class != a.egg_evidence_class_wbps19_introns]
+    return dict(applied=True, path=str(args.egg_evidence_selected_models), md5=sl.md5(p), n_genes_replaced=int(ov.notna().sum()),
+                changed={g: f"{o} -> {n}" for g, o, n in zip(ch.gene_id, ch.egg_evidence_class_wbps19_introns, ch.egg_evidence_class)})
 
 
 def calibrated_tier(ext_class, cyst_max_tpm, classes, max_cyst_tpm=2.0):
@@ -290,25 +352,44 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--annotation", default=str(sl.RES / "tsol_gene_annotation_genomewide.tsv"))
     ap.add_argument("--superfamilies", default=str(sl.RES / "superfamily_components.tsv"))
-    ap.add_argument("--egg-evidence", default=None,
-                    help="CALIBRATED MODE: external per-gene egg evidence table (replaces the egg-side evidence)")
-    ap.add_argument("--egg-evidence-definitions", default=None, help="class definitions (evidence_strength column)")
+    # S3-04: the CALIBRATED scale is the default (it is what module 11 reads: *.calibrated.tsv); the withdrawn interim
+    # TPM rule runs only with --interim-rule (unsuffixed files, as before). Defaults = the frozen copy that
+    # workflow/09_orthology/run_round1_screens.sh makes (paths relative to the repository root, the working directory).
+    ap.add_argument("--egg-evidence", default="data/orthology/egg_evidence/external/egg_evidence_genes.tsv",
+                    help="CALIBRATED MODE (default): external per-gene egg evidence table (replaces the egg-side evidence)")
+    ap.add_argument("--egg-evidence-definitions",
+                    default="data/orthology/egg_evidence/external/egg_evidence_class_definitions.tsv",
+                    help="class definitions (evidence_strength column)")
+    ap.add_argument("--interim-rule", action="store_true",
+                    help="WITHDRAWN interim TPM rule instead of the calibrated scale (sensitivity / record only)")
     ap.add_argument("--egg-evidence-classes", default=None, help="comma list of classes counted as egg evidence")
-    ap.add_argument("--egg-evidence-source", default=None,
-                    help="original (live) path of the external table, recorded with md5 + mtime in the run.json "
+    ap.add_argument("--egg-evidence-source", default="results/expression/egg_evidence_genes.tsv",
+                    help="original (live) path of the external table, recorded with its md5 in the run.json "
                          "when --egg-evidence points to a frozen copy")
+    ap.add_argument("--egg-evidence-selected-models", default="results/expression/r2_egg_splice_selected_models_classes.tsv",
+                    help="calibrated mode (final integration, review S-006): per family unit, the class on the SELECTED gene "
+                         "model (column egg_evidence_class_selected_model of workflow/06_expression/31_egg_splice_selected_models.py) "
+                         "REPLACES the external class for the 60 WBPS19 family genes; every other gene keeps the external class "
+                         "(WBPS19 introns). Absent file -> no replacement (recorded in the run.json)")
+    ap.add_argument("--no-selected-models", action="store_true",
+                    help="calibrated mode without the selected-model replacement (reproduces the WBPS19-intron outputs)")
     ap.add_argument("--max-cyst-tpm", type=float, default=2.0,
                     help="calibrated mode: egg-specific only if < this TPM in all 31 cyst libraries")
-    ap.add_argument("--out-suffix", default="", help="suffix for every output file (e.g. .calibrated)")
+    ap.add_argument("--out-suffix", default=None,
+                    help="suffix for every output file (default .calibrated; '' with --interim-rule)")
     ap.add_argument("--rule-json", default=None, help="JSON overriding INTERIM_RULE")
-    ap.add_argument("--oaf-members", default=str(sl.DEFAULT_OAF))
-    ap.add_argument("--onca-like", default=str(sl.DEFAULT_ONCA))
+    ap.add_argument("--membership", default=sl.DEFAULT_MEMBERSHIP, choices=sl.MEMBERSHIP_VERSIONS,
+                    help="family membership version (frozen loader; round0 = named baseline)")
     ap.add_argument("--panel-membership", default=str(sl.DEFAULT_PANEL))
     ap.add_argument("--outdir", default=str(OUT))
     ap.add_argument("--focal-only-suffix", default="",
                     help="membership sensitivity run (e.g. .membership_round0): write only the family summary and "
                          "the run.json with this suffix")
     a_ = ap.parse_args()
+    if a_.interim_rule:
+        a_.egg_evidence = a_.egg_evidence_definitions = a_.egg_evidence_source = None
+    if a_.out_suffix is None:
+        a_.out_suffix = "" if a_.interim_rule else ".calibrated"
     t0 = time.time()
     out = Path(a_.outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -332,11 +413,13 @@ def main():
     for c in ("pfam_architecture", "pfam_host_interface_hint", "host_interface_family", "adhesome_primary_family",
               "hog_N7_Taeniidae", "hog_N0", "expression_reliability_flag", "phyletic_class_robust"):
         a[c] = a[c].astype(object).where(a[c].notna(), "").astype(str)
-    # membership from the INPUT tables (swappable here, overrides the annotation-table flags)
-    oaf = sl.load_membership(a_.oaf_members, ["tsol_wbps"])
-    onc = sl.load_membership(a_.onca_like, ["tsol_wbps"])
+    # membership from the frozen-membership loader (--membership; overrides the annotation-table flags)
+    oaf = sl.load_membership(a_.membership, "OAF", ["tsol_wbps"])
+    onc = sl.load_membership(a_.membership, "oncA_like", ["tsol_wbps"])
     a["oaf_member"] = [int(("tsol_wbps", g) in oaf) for g in a.gene_id]
     a["oncA_like"] = [int(("tsol_wbps", g) in onc) for g in a.gene_id]
+    frag = fragment_genes()
+    a = mask_fragment_calls(a, frag)
     panel = sl.load_panel(a_.panel_membership)
     if panel is not None:
         pt = panel[panel.tag == "tsol_wbps"].groupby("gene_id").panel_family.apply(lambda x: ";".join(sorted(set(x))))
@@ -380,6 +463,7 @@ def main():
         ext = ext[keep].rename(columns={c: f"ext_{c}" for c in keep if c not in ("gene_id", "egg_evidence_class")})
         a = a.merge(ext, on="gene_id", how="left")
         a["egg_evidence_class"] = a.egg_evidence_class.fillna("").astype(str)
+        sel = selected_model_override(a, a_)
         cal_classes = egg_evidence_classes(a_.egg_evidence_definitions, a_.egg_evidence_classes)
         a["egg_tier"] = [calibrated_tier(c, m, cal_classes, a_.max_cyst_tpm)
                          for c, m in zip(a.egg_evidence_class, a.cyst_max_TPM)]
@@ -476,15 +560,16 @@ def main():
         ev_any = a.egg_evidence_class.isin(cal_classes)
         calinfo = dict(egg_evidence_classes=cal_classes, replicated_classes=core, max_cyst_tpm=a_.max_cyst_tpm,
                        class_selection=class_selection_method(a_.egg_evidence_definitions, a_.egg_evidence_classes),
-                       source=dict(path=str(src), md5=sl.md5(src), exists=src.exists(),
-                                   mtime=(time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(src.stat().st_mtime))
-                                          if src.exists() else "")),
+                       # final integration: no file time (step 17 --loci-only rewrites the source with identical bytes,
+                       # so a time made the run.json differ between identical runs); the md5 identifies the version
+                       source=dict(path=str(src), md5=sl.md5(src), exists=src.exists(), version="md5 (file time not recorded)"),
                        frozen_copy=dict(path=str(Path(a_.egg_evidence)), md5=sl.md5(a_.egg_evidence)),
                        definitions=dict(path=str(a_.egg_evidence_definitions or ""),
                                         md5=sl.md5(a_.egg_evidence_definitions) if a_.egg_evidence_definitions else ""),
                        n_genes_with_egg_evidence_class=int(ev_any.sum()),
                        n_egg_evidence_but_cyst_ge_max=int((ev_any & ~(a.cyst_max_TPM < a_.max_cyst_tpm)).sum()),
-                       external_class_counts={k: int(v) for k, v in a.egg_evidence_class.value_counts().items()})
+                       external_class_counts={k: int(v) for k, v in a.egg_evidence_class.value_counts().items()},
+                       selected_models_override=sel)
         if not sfx:
             ct = []
             for sub, m in (("all_genes", np.ones(len(a), bool)),
@@ -511,10 +596,13 @@ def main():
                egg_evidence_source=a.egg_evidence_source.iloc[0], bam_evidence_present=have_bam,
                tier_counts={k: int(v) for k, v in t.egg_tier.value_counts().items()},
                n_secreted_or_gpi=int(sec_mask.sum()), n_tm_flagged=int(tm_mask.sum()),
+               fragment_genes_not_called=dict(rule=f"frozen {FRAGMENT_CALL_COL} == {NOT_CALLED}",
+                                              freeze_id=sl.fm.freeze_id(), genes=frag,
+                                              in_egg_table=sorted(set(frag) & set(t.gene_id))),
                reviewer_reproduction=rep, versions=sl.tool_versions(),
                caveat="2 stool-derived egg libraries (~1.5 % parasite reads, poor replicate agreement); egg vs cyst only",
-               inputs=sl.membership_inputs_record(annotation=a_.annotation, superfamilies=a_.superfamilies,
-                                                  oaf_members=a_.oaf_members, onca_like=a_.onca_like,
+               inputs=sl.membership_inputs_record(membership=a_.membership,
+                                                  annotation=a_.annotation, superfamilies=a_.superfamilies,
                                                   panel_membership=a_.panel_membership,
                                                   egg_evidence=a_.egg_evidence or "none",
                                                   **{f"bam_evidence_{x}": EVID / f"{x}.gene_bam_evidence.tsv"

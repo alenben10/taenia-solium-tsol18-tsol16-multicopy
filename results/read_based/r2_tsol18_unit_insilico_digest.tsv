@@ -1,0 +1,81 @@
+sequence	unit_length	enzyme	site	cuts_per_unit	cut_positions	tandem_fragment_sizes_bp	unit_length_band	cds_carrying_fragment_bp	cds_span	array_end_fragment_bp	first_flank_cut_contig_pos	N_possible_extra_sites	site_overlaps_N	biopython_version
+tsol_unit_contig01408_1-5363	5363	EcoRI	GAATTC	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	8543	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	HindIII	AAGCTT	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	6626	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	BamHI	GGATCC	1	3386	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	8690	12076	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	PstI	CTGCAG	1	3084	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	4711	7795	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	XbaI	TCTAGA	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	11000	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SacI	GAGCTC	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	13392	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	KpnI	GGTACC	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	5494	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	BglII	AGATCT	1	2245	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	8463	10708	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	EcoRV	GATATC	1	788	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	10534	11322	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	XhoI	CTCGAG	1	3240	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	2357	5597	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	NcoI	CCATGG	1	2192	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	4286	6478	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	NdeI	CATATG	1	2832	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	7888	10720	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	ClaI	ATCGAT	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	none	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SalI	GTCGAC	1	3563	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	5338	8901	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SphI	GCATGC	3	2793;3677;4875	3281;1198;884	no	884(194/1144 CDS-span bp);3281(950/1144 CDS-span bp)	1843-2986	525	5400	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	PvuII	CAGCTG	3	3752;4203;5316	3799;1113;451	no	3799(1144/1144 CDS-span bp)	1843-2986	202	5518	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SpeI	ACTAGT	1	32	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	10465	10497	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	NheI	GCTAGC	2	2990;3314	5039;324	no	5039(1144/1144 CDS-span bp)	1843-2986	3113	6427	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	ApaI	GGGCCC	1	3345	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	5272	8617	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SmaI	CCCGGG	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	none	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	ScaI	AGTACT	1	1793	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	6482	8275	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	StuI	AGGCCT	2	1257;4637	3380;1983	no	3380(1144/1144 CDS-span bp)	1843-2986	5046	9683	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	DraI	TTTAAA	1	4093	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	2539	6632	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SspI	AATATT	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	6068	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	AseI	ATTAAT	1	115	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	6288	6403	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	NsiI	ATGCAT	3	579;1729;5118	3389;1150;824	no	3389(1144/1144 CDS-span bp)	1843-2986	284	5402	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	MfeI	CAATTG	4	2551;2720;4793;5157	2757;2073;364;169	no	169(169/1144 CDS-span bp);2073(267/1144 CDS-span bp);2757(708/1144 CDS-span bp)	1843-2986	7210	12367	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	AflII	CTTAAG	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	9219	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	BclI	TGATCA	1	5255	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	2984	8239	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	PvuI	CGATCG	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	none	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	HpaI	GTTAAC	3	206;1292;3159	2410;1867;1086	no	1867(1144/1144 CDS-span bp)	1843-2986	2991	6150	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	BsrGI	TGTACA	1	4520	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	3624	8144	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SacII	CCGCGG	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	9322	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	MluI	ACGCGT	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	11637	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	AvrII	CCTAGG	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	7998	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	AgeI	ACCGGT	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	none	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	SnaBI	TACGTA	0	none	>= n x 5363 + flanks (no site in unit)	no	>= n x 5363 + flanks	1843-2986	array not cut (one fragment with all units)	none	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	NruI	TCGCGA	1	2376	5363	yes	5363(1144/1144 CDS-span bp)	1843-2986	9760	12136	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	BspHI	TCATGA	2	213;1528	4048;1315	no	4048(1144/1144 CDS-span bp)	1843-2986	6967	8495	none	none	1.88
+tsol_unit_contig01408_1-5363	5363	XmnI	GAANNNNTTC	2	466;4959	4493;870	no	4493(1144/1144 CDS-span bp)	1843-2986	2049	7008	none	none	1.88
+tmul_refunit_LG5_18184033-18189398	5366	EcoRI	GAATTC	3	112;3027;3731	2915;1747;704	no	2915(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	HindIII	AAGCTT	1	4429	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	BamHI	GGATCC	1	3394	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	PstI	CTGCAG	3	3091;4693;5207	3250;1602;514	no	3250(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	XbaI	TCTAGA	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SacI	GAGCTC	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	KpnI	GGTACC	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	BglII	AGATCT	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	EcoRV	GATATC	2	1523;1751	5138;228	no	5138(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	XhoI	CTCGAG	2	3247;4970	3643;1723	no	3643(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	NcoI	CCATGG	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	NdeI	CATATG	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	ClaI	ATCGAT	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SalI	GTCGAC	1	1643	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SphI	GCATGC	4	1716;1720;2786;4879	2203;2093;1066;4	no	1066(954/1145 CDS-span bp);2093(191/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	PvuII	CAGCTG	1	4208	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SpeI	ACTAGT	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	NheI	GCTAGC	1	3322	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	ApaI	GGGCCC	1	4771	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SmaI	CCCGGG	1	1387	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	ScaI	AGTACT	1	1782	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	StuI	AGGCCT	2	1246;4640	3394;1972	no	3394(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	DraI	TTTAAA	2	103;4098	3995;1371	no	3995(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SspI	AATATT	1	746	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	AseI	ATTAAT	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	NsiI	ATGCAT	3	579;1718;3115	2830;1397;1139	no	1397(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	MfeI	CAATTG	3	1212;2709;4797	2088;1781;1497	no	1497(877/1145 CDS-span bp);2088(268/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	AflII	CTTAAG	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	BclI	TGATCA	3	415;567;5258	4691;523;152	no	4691(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	PvuI	CGATCG	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	HpaI	GTTAAC	2	206;3166	2960;2406	no	2960(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	BsrGI	TGTACA	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SacII	CCGCGG	1	3754	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	MluI	ACGCGT	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	AvrII	CCTAGG	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	AgeI	ACCGGT	1	3333	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	SnaBI	TACGTA	1	1069	5366	yes	5366(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	NruI	TCGCGA	0	none	>= n x 5366 + flanks (no site in unit)	no	>= n x 5366 + flanks	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	BspHI	TCATGA	3	213;771;1517	4062;746;558	no	4062(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88
+tmul_refunit_LG5_18184033-18189398	5366	XmnI	GAANNNNTTC	3	466;787;4963	4176;869;321	no	4176(1145/1145 CDS-span bp)	1832-2976	NA	NA	NA	NA	1.88

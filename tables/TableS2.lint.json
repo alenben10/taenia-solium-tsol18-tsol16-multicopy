@@ -1,0 +1,93 @@
+{
+ "table_id": "TableS2",
+ "title": "Nomenclature: names, synonyms and accessions of the antigens",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 48,
+   "n_columns": 8,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "name",
+    "name_type",
+    "species",
+    "accessions",
+    "wbps",
+    "convention",
+    "reference",
+    "note"
+   ],
+   "widths_mm": [
+    36.8,
+    25.9,
+    22.3,
+    32.9,
+    45.6,
+    35.5,
+    48.6,
+    19.6
+   ]
+  }
+ ],
+ "n_rows": 48,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "48 names. Protein names (vaccine antigens) TSOL18, TSOL16A, TSOL16B, TSOL45-1A; gene and transcript names TSO45-n with the splice-form letter; Tso31 as published. The 18K, 16K, 45W, Tso31 and EG95 types are the rule-based named types of this study.",
+   "Rules for names: write protein (vaccine antigen) names TSOL18, TSOL16(A/B), TSOL45-1A; gene / transcript names TSO45-n plus splice letter (TSO45-1A, -1B, -1C, -4B ...); Tso31a-d as published by Mayta et al. (not: mixing TSOL / TSO / Tso); write separate named types / clades of one family (not: EG95 homologues (meaning orthologues) for TSOL18/TSOL16/TSOL45).",
+   "aa, amino acids; CDS, coding sequence; nt, nucleotides. Position in WBPS19: alignment of the record's coding sequence to the WBPS19 assembly and the gene model or locus it falls on."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "nomenclature_synonyms",
+   "path": "results/integrated/gene_models/nomenclature_synonyms.tsv",
+   "kind": "tsv",
+   "sha256": "e53fd4850e91126a70aeecd893c8496828e67c74a0f583eb53ab63dd66d4717f",
+   "mtime": "2026-12-13T11:04:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/11_integration/gene_models/e07_nomenclature.py"
+  },
+  {
+   "name": "wording_rules",
+   "path": "results/integrated/gene_models/nomenclature_wording_rules.tsv",
+   "kind": "tsv",
+   "sha256": "1aa69ecdaa7f3f6a43d9681aa105663fa71f0a18507839bab9bab64de69de398",
+   "mtime": "2026-12-13T11:04:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/11_integration/gene_models/e07_nomenclature.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:04-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+metric	value	definition
+loci	5232	loci under the fixed rule (bit-score anchors >= 63, members >= 43, support rule v1)
+loci_clean	3751	not low_complexity / mito_contig / self_only / repeat_like
+loci_flag_low_complexity	130	flag low_complexity
+loci_flag_mito_contig	1	flag mito_contig
+loci_flag_self_only	1166	flag self_only
+loci_flag_repeat_like	1338	flag repeat_like
+loci_flag_frame_shift_or_stop	205	flag frame_shift_or_stop
+loci_flag_partial_at_contig_edge	1414	flag partial_at_contig_edge
+loci_annotation_status	not_applicable_no_annotation	no gene models for this assembly
+loci_high_confidence_v0	1085	validate_loci hc_versions, support rule v0
+loci_high_confidence_v1	1069	validate_loci hc_versions, support rule v1
+loci_high_confidence_v2	1147	validate_loci hc_versions, support rule v2
+loci_high_confidence	1069	high_confidence (fixed rule v1)
+loci_domain_confirmed	273	a family confirmed on the locus protein (Pfam GA or module-10 unit rule)
+loci_domain_confirmed_clean	256	domain_confirmed and clean
+loci_domain_confirmed_set	227	high_confidence AND domain_confirmed
+loci_basis_none	4959	family_locus_basis == none
+loci_basis_pfam_domain	194	family_locus_basis == pfam_domain
+loci_basis_oaf_unit_rule	54	family_locus_basis == oaf_unit_rule
+loci_basis_oncA_like_unit_rule	25	family_locus_basis == oncA_like_unit_rule
+loci_fn3_unit_class_none	5074	module-10 protein class of the locus protein == none
+loci_fn3_unit_class_generic_FnIII	77	module-10 protein class of the locus protein == generic_FnIII
+loci_fn3_unit_class_OAF_member	51	module-10 protein class of the locus protein == OAF_member
+loci_fn3_unit_class_oncA_like	25	module-10 protein class of the locus protein == oncA_like
+loci_fn3_unit_class_OAF_oncA_mixed	3	module-10 protein class of the locus protein == OAF_oncA_mixed
+loci_fn3_unit_class_FnIII_ambiguous	2	module-10 protein class of the locus protein == FnIII_ambiguous
+loci_te_filter_pass	3099	te_repeat_filter.py novel_locus_filter == pass (rule R1-30, max copies 3)
+loci_te_class_not_none	1421	TE domain on locus/flank/targets or > 3 genomic copies
+loci_domain_confirmed_vote_agrees	195	domain-confirmed loci whose old library vote label equals family_locus
+loci_domain_confirmed_vote_disagrees	78	domain-confirmed loci whose old library vote label differs from family_locus
+hc_excuse_domain_confirmed_changed	0	REPORT ONLY: loci whose high_confidence would change if the low-complexity excuse used domain_confirmed instead of the vote-family confirmation (not adopted)
+hc_excuse_domain_confirmed_gain	0	of which would gain hc
+hc_excuse_domain_confirmed_loss	0	of which would lose hc

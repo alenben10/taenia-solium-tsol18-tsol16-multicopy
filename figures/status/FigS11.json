@@ -1,0 +1,113 @@
+{
+ "product_id": "FigS11",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "boundary_node_minimax",
+   "path": "data/antigen_family/r2/boundary/node_minimax.tsv",
+   "kind": "tsv",
+   "sha256": "02e44849ccb25f9c46d0b8a2cb9a733a005112c0c6d2f8ca1f22d8e6b56dcc3b",
+   "mtime": "2026-12-12T13:00:20-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "fn3_unit_clusters",
+   "path": "results/antigen_family/fn3_unit_clusters.tsv",
+   "kind": "tsv",
+   "sha256": "2e739ee90a3ad475c91744270b2696d830dbda71bf27717a93783143e1b9a5df",
+   "mtime": "2026-12-12T01:25:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/23_unit_clustering.py"
+  },
+  {
+   "name": "unit_linkage_components",
+   "path": "results/antigen_family/figE_panelC_data.tsv",
+   "kind": "tsv",
+   "sha256": "511007a71a275417b9652dda467fa65bd7ef39bf998248548d01840b6238b934",
+   "mtime": "2026-12-12T01:42:26-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/27_fig_unit_clustering.py"
+  },
+  {
+   "name": "boundary_linkage",
+   "path": "results/antigen_family/r2_boundary_linkage.tsv",
+   "kind": "tsv",
+   "sha256": "47ddcbafeab901e81bb1dab5a23f5e46368cf081592147758c90db49b32da0de",
+   "mtime": "2026-12-12T13:00:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "boundary_leave_one_out",
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "kind": "tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": "2026-12-12T13:00:19-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "boundary_grid",
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "kind": "tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  },
+  {
+   "name": "boundary_leave_one_out",
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "kind": "tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": "2026-12-12T13:00:19-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "type_join_levels",
+   "path": "results/antigen_family/fn3_type_bottlenecks.tsv",
+   "kind": "tsv",
+   "sha256": "7be6abfd6f3e33383b036a848978e5f509f651509f8b25a8c63de511427e4e86",
+   "mtime": "2026-12-12T01:25:27-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/23_unit_clustering.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_boundary.py",
+ "time": "2026-12-13T11:18:44-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS11.lint.json",
+  "figures/final/FigS11.pdf",
+  "figures/final/FigS11.png",
+  "figures/final/FigS11.svg",
+  "figures/final/FigS11.tif",
+  "figures/final/FigS11_data.tsv"
+ ],
+ "superseded": []
+}

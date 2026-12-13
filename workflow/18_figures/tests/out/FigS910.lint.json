@@ -1,0 +1,121 @@
+{
+ "figure_id": "FigS910",
+ "script": "workflow/18_figures/tests/demo_misc.py",
+ "script_sha256": "4bc53989bc7e26283740ba2304cde7caaa5e68bc4559fcc63d4b837d6c0be30a",
+ "width_mm": 170.0,
+ "height_mm": 80.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "demo (module gallery; budget recorded, not enforced)",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   14.1,
+   15.1
+  ],
+  "words": 10,
+  "max_annotation_words": 1,
+  "counted_texts": [
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 0",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [],
+ "files": {
+  "data": "FigS910_data.tsv",
+  "pdf": "FigS910.pdf",
+  "svg": "FigS910.svg",
+  "png": "FigS910.png",
+  "tif": "FigS910.tif"
+ },
+ "data_sha256": "da92ad5884dd566001d1c4c2290050a8ba2aac55d51cea9b6575870025a3036a",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS910.grey.png",
+  "protan": "previews/FigS910.protan.png",
+  "deutan": "previews/FigS910.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

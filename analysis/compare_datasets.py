@@ -1,3 +1,4 @@
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 """Compare adhesome summary tables across multiple genomes and transcriptomes.
 
 Combines per-dataset ``adhesome_summary.csv`` outputs (e.g., Mexico, Huancayo,

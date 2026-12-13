@@ -1,0 +1,199 @@
+{
+ "table_id": "TableS6",
+ "title": "Reads at published variant sites per library; the two TSA18 forms in Taenia saginata reads",
+ "parts": [
+  {
+   "key": "A",
+   "title": "A. Named-antigen sites in Taenia solium",
+   "n_rows": 36,
+   "n_columns": 6,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "site",
+    "library",
+    "k",
+    "pct",
+    "nobq",
+    "spliced"
+   ],
+   "widths_mm": [
+    64.4,
+    54.7,
+    54.7,
+    54.7,
+    38.6
+   ]
+  },
+  {
+   "key": "B",
+   "title": "B. The two published TSA18 forms in Taenia saginata: fragments at diagnostic sites",
+   "n_rows": 8,
+   "n_columns": 6,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "run",
+    "evid",
+    "a",
+    "b",
+    "o",
+    "share"
+   ],
+   "widths_mm": [
+    113.1,
+    22.0,
+    29.9,
+    44.5,
+    57.5
+   ]
+  },
+  {
+   "key": "C",
+   "title": "C. 25-mers of the two TSA18 forms",
+   "n_rows": 12,
+   "n_columns": 8,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "species",
+    "run",
+    "kind",
+    "n",
+    "asm",
+    "reads",
+    "median",
+    "copies"
+   ],
+   "widths_mm": [
+    27.0,
+    40.2,
+    25.1,
+    39.0,
+    31.9,
+    38.1,
+    65.7
+   ]
+  },
+  {
+   "key": "D",
+   "title": "D. Every published variant site in every library",
+   "n_rows": 594,
+   "n_columns": 9,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "site",
+    "antigen",
+    "locus",
+    "position",
+    "records",
+    "library",
+    "k",
+    "pct",
+    "nobq"
+   ],
+   "widths_mm": [
+    8.0,
+    13.2,
+    11.0,
+    29.2,
+    46.7,
+    12.2,
+    48.9,
+    48.9,
+    48.9
+   ]
+  }
+ ],
+ "n_rows": 650,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {
+   "a": "Fragments of reads aligned to the WBPS19 assembly that carry the published base, of all fragments with either base; base quality at least 20, duplicates excluded (the counting rule used throughout the paper); 95% binomial interval. Egg libraries: RNA-seq libraries of mostly genomic DNA; spliced fragments are counted separately.",
+   "b": "Published TSA18 records by form: form A: AJ319900.1, X95983.2, X98577.1; form B: HQ318711.1; not a T. saginata form: Taenia asiatica: HQ318712.1; not a T. saginata form: Taenia solium: HQ318713.1. Fragments are typed at the single-nucleotide diagnostic sites of the two forms. The form B base is on a small share of fragments at single sites but on no fragment that spans two or more sites, and the 25-mers of form B have no reads above background (part C): within the sample examined the two forms are not copies.",
+   "c": "25-mers that occur in one published form only (form A, form B) or in both forms; copies per haploid genome from the median read count over the single-copy baseline of the run."
+  },
+  "general": [
+   "Within the three genotypes where they are seen these are paralogous sequence variants (differences between copies); 'not seen' gives the count k/n of the library. The Peruvian genotype 2 library and the Zambian material give read counts at variant sites only."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "variant_counts_summary",
+   "path": "results/read_based/r2_variant_counts_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2ecec59e45d8ea1656da067ac130450578f34a25c7f3e5cc58f0b21da4c2c493",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04 / S2-01)"
+  },
+  {
+   "name": "tsa18_read_support",
+   "path": "results/read_based/r2_tsag_tsa18_read_support.tsv",
+   "kind": "tsv",
+   "sha256": "fb58eb0f6e7b6e8a31e6065cf3fd2e44502832aa387667825a2242d2e24f3aa5",
+   "mtime": "2026-12-12T17:04:30-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/75_tsag_tsa18_forms.py (WP2-B, S1-04 / S2-06)"
+  },
+  {
+   "name": "tsa18_diagnostic_sites",
+   "path": "results/read_based/r2_tsag_tsa18_diagnostic_sites.tsv",
+   "kind": "tsv",
+   "sha256": "76e8a45129e63f5f921f47796d323a75ef136140a2c63bce751c73b3b4f5325d",
+   "mtime": "2026-12-12T17:04:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/75_tsag_tsa18_forms.py (WP2-B)"
+  },
+  {
+   "name": "tsa18_records",
+   "path": "results/read_based/r2_tsa18_genbank_records.tsv",
+   "kind": "tsv",
+   "sha256": "2cc66f5b2c30517c6ef98f8853be33e5ef5cbe5a08680e73439ea18a0b91fd11",
+   "mtime": "2026-12-12T15:18:09-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/75_tsag_tsa18_forms.py (WP2-B)"
+  }
+ ],
+ "time": "2026-12-13T11:20:07-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 4,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS6.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

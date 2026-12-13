@@ -9,7 +9,7 @@
 # Usage: 23_pass1_junctions.sh
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/adhesome-quant/bin; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin; export PATH="$ENVBIN:$PATH"
 J="$ROOT/data/rnaseq/hisat2/junctions"; mkdir -p "$J"
 P1="$ROOT/data/rnaseq/hisat2/pass1"
 SLOTS="python3 $ROOT/workflow/06_expression/slots.py"

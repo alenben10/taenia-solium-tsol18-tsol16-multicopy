@@ -1,0 +1,144 @@
+element	track	kind	x0	x1	y	h	label	panel	library	library_label	start	end	window_bp	depth_relative_to_single_copy	length_bp	copies_per_haploid_genome	about	alt	total	fraction	one_in	five_library_fraction	filter	estimate	supported_set	set_lo	set_hi	value	interval_lo	interval_hi	libraries	value_printed	interval_lo_printed	interval_hi_printed
+t_generic	panel	title	1.3	1.3	3.0	0.0	Generic case	left																										
+h_genome	genome	head	17.5	17.5	14.0	0.0	Genome	left																										
+h_assembly	assembly	head	17.5	17.5	24.0	0.0	Assembly	left																										
+h_reads	reads	head	17.5	17.5	37.5	0.0	Reads	left																										
+g_seg_1	genome	segment	19.0	29.5	14.0	0.0		left																										
+g_seg_2	genome	segment	31.0	41.5	14.0	0.0		left																										
+g_seg_3	genome	segment	43.0	53.5	14.0	0.0		left																										
+g_copy_1	genome	copy	20.5	28.0	14.0	2.6		left																										
+g_copy_2	genome	copy	32.5	40.0	14.0	2.6		left																										
+g_copy_3	genome	copy	44.5	52.0	14.0	2.6		left																										
+g_variant	genome	variant	37.0	37.0	14.0	2.6		left																										
+g_copies	genome	bracket	20.5	52.0	9.6	0.0	n near-identical copies	left																										
+c_collapse_1	genome	converge	24.25	34.0	15.7	6.9		left																										
+c_collapse_2	genome	converge	36.25	36.25	15.7	6.9		left																										
+c_collapse_3	genome	converge	48.25	38.5	15.7	6.9		left																										
+a_flank_left	assembly	flank	19.0	32.5	24.0	0.0		left																										
+a_locus	assembly	locus	32.5	40.0	24.0	2.6		left																										
+a_flank_right	assembly	flank	40.0	53.5	24.0	0.0		left																										
+r_depth_left	reads	depth	19.0	32.5	38.5	1.6		left																										
+r_depth_unit	reads	depth	32.5	40.0	38.5	8.0		left																										
+r_depth_right	reads	depth	40.0	53.5	38.5	1.6		left																										
+r_n_copies	reads	reference2	40.0	54.5	30.5	0.0	n ×	left																										
+r_single_copy	reads	reference	19.0	54.5	36.9	0.0	1 ×	left																										
+r_read_01	reads	read	19.5	25.0	40.0	0.0		left																										
+r_read_02	reads	read	26.5	32.0	40.0	0.0		left																										
+r_read_03	reads	read	33.0	39.0	40.0	0.0		left																										
+r_read_04	reads	read	41.0	47.0	40.0	0.0		left																										
+r_read_05	reads	read	48.0	53.5	40.0	0.0		left																										
+r_read_06	reads	read	22.0	28.0	41.1	0.0		left																										
+r_read_07	reads	read	33.5	39.5	41.1	0.0		left																										
+r_read_08	reads	read	43.5	50.0	41.1	0.0		left																										
+r_read_09	reads	read	33.0	38.5	42.2	0.0		left																										
+r_read_10	reads	read	34.0	39.8	43.3	0.0		left																										
+r_read_11	reads	read	35.0	40.0	44.4	0.0		left																										
+r_variant_a	reads	read_variant	37.0	37.0	41.1	0.0		left																										
+r_variant_b	reads	read_variant	37.0	37.0	43.3	0.0		left																										
+r_split_end	reads	split_read	37.0	40.0	46.6	0.0		left																										
+r_split_start	reads	split_read	32.5	35.5	46.6	0.0		left																										
+r_joined	reads	junction_arc	40.0	32.5	46.6	1.5	read joined\nhead to tail	left																										
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	1.0	200.0	200.0	4.155																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	201.0	400.0	200.0	3.844																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	401.0	600.0	200.0	4.038																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	601.0	800.0	200.0	3.771																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	801.0	1000.0	200.0	3.945																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	1001.0	1200.0	200.0	4.08																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	1201.0	1400.0	200.0	4.642																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	1401.0	1600.0	200.0	5.608																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	1601.0	1800.0	200.0	5.13																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	1801.0	2000.0	200.0	4.325																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	2001.0	2200.0	200.0	4.095																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	2201.0	2400.0	200.0	4.193																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	2401.0	2600.0	200.0	4.692																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	2601.0	2800.0	200.0	4.868																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	2801.0	3000.0	200.0	4.443																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	3001.0	3200.0	200.0	4.01																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	3201.0	3400.0	200.0	3.387																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	3401.0	3600.0	200.0	4.146																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	3601.0	3800.0	200.0	4.721																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	3801.0	4000.0	200.0	4.594																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	4001.0	4200.0	200.0	4.12																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	4201.0	4400.0	200.0	4.511																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	4401.0	4600.0	200.0	4.441																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	4601.0	4800.0	200.0	5.264																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	4801.0	5000.0	200.0	5.852																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	5001.0	5200.0	200.0	6.202																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	5201.0	5400.0	200.0	5.575																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	5401.0	5600.0	200.0	1.93																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	5601.0	5800.0	200.0	2.167																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	5801.0	6000.0	200.0	2.047																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	6001.0	6200.0	200.0	1.698																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	6201.0	6400.0	200.0	2.057																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	6401.0	6600.0	200.0	2.027																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	6601.0	6800.0	200.0	1.509																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	6801.0	7000.0	200.0	1.7																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	7001.0	7200.0	200.0	2.23																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	7201.0	7400.0	200.0	2.293																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	7401.0	7600.0	200.0	2.516																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	7601.0	7800.0	200.0	2.202																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	7801.0	8000.0	200.0	2.33																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	8001.0	8200.0	200.0	1.936																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	8201.0	8400.0	200.0	2.0																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	8401.0	8600.0	200.0	2.192																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	8601.0	8800.0	200.0	2.091																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	8801.0	9000.0	200.0	2.09																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	9001.0	9200.0	200.0	2.085																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	9201.0	9400.0	200.0	1.821																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	9401.0	9600.0	200.0	2.163																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	9601.0	9800.0	200.0	2.758																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	9801.0	10000.0	200.0	2.624																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	10001.0	10200.0	200.0	2.646																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	10201.0	10400.0	200.0	2.745																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	10401.0	10600.0	200.0	2.635																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	10601.0	10800.0	200.0	2.926																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	10801.0	11000.0	200.0	2.559																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	11001.0	11200.0	200.0	1.958																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	11201.0	11400.0	200.0	2.217																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	11401.0	11600.0	200.0	2.041																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	11601.0	11800.0	200.0	2.362																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	11801.0	12000.0	200.0	2.399																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	12001.0	12200.0	200.0	1.776																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	12201.0	12400.0	200.0	2.051																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	12401.0	12600.0	200.0	2.326																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	12601.0	12800.0	200.0	2.382																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	12801.0	13000.0	200.0	2.121																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	13001.0	13200.0	200.0	2.202																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	13201.0	13400.0	200.0	2.217																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	13401.0	13600.0	200.0	2.513																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	13601.0	13800.0	200.0	2.048																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	13801.0	14000.0	200.0	2.115																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	14001.0	14200.0	200.0	1.945																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	14201.0	14400.0	200.0	2.266																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	14401.0	14600.0	200.0	2.237																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	14601.0	14800.0	200.0	2.434																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	14801.0	15000.0	200.0	2.671																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	15001.0	15200.0	200.0	2.646																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	15201.0	15400.0	200.0	2.136																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	15401.0	15600.0	200.0	2.273																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	15601.0	15800.0	200.0	2.077																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	15801.0	16000.0	200.0	1.732																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	16001.0	16200.0	200.0	2.0																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	16201.0	16400.0	200.0	2.136																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	16401.0	16600.0	200.0	1.891																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	16601.0	16800.0	200.0	1.976																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	16801.0	17000.0	200.0	2.358																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	17001.0	17200.0	200.0	2.326																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	17201.0	17400.0	200.0	2.151																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	17401.0	17600.0	200.0	2.462																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	17601.0	17800.0	200.0	2.516																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	17801.0	18000.0	200.0	2.118																				
+depth								right	SRR646564	Peruvian genotype 1, HiSeq paired-end	18001.0	18098.0	200.0	2.253																				
+unit								right			1.0	5363.0			5363.0																			
+H69Y site								right			2240.0	2240.0																						
+TSOL18 exon								right			1843.0	1894.0																						
+TSOL18 exon								right			2088.0	2393.0																						
+TSOL18 exon								right			2952.0	2986.0																						
+flank copies								right	SRR522869		5364.0	18098.0				1.8476	2.0																	
+flank copies								right	SRR522868		5364.0	18098.0				2.0074	2.0																	
+flank copies								right	SRR646564		5364.0	18098.0				2.1938	2.0																	
+flank copies								right	SRR650708		5364.0	18098.0				2.659	2.0																	
+Y69 fraction								right	SRR646564									22.0	78.0	0.28205128205128205	4.0	0.24263038548752835	base quality >= 20, MAPQ >= 0, duplicates excluded											
+statement								right																read depth and Y69 read fraction, five interpretable libraries	{4, 5}	4.0	5.0	4.28	3.56	5.2	SRR522868,SRR522869,SRR524725,SRR646564,SRR650708	4.3	3.6	5.2
+statement								right																k-mers, three Illumina libraries	{5-7}	5.0	7.0	5.59	4.04	7.76	SRR524725,SRR646564,SRR650708			
+statement								right																k-mers, two Illumina libraries without GA IIx	{4-7}	4.0	7.0	5.06	3.43	7.47	SRR646564,SRR650708			

@@ -1,0 +1,20 @@
+table_part	group	n_models	n_verified_single_transcript	n_contradicted_fused_models	n_partly_supported	n_untested_no_expression	n_untested_no_transcript_data	models_verified	statement
+per_gene_set	tsol_wbps	3	0	0	2	1	0	none	NA
+per_gene_set	tsol_gb	3	0	0	2	1	0	none	NA
+per_gene_set	tsag	6	0	0	0	0	6	none	NA
+per_gene_set	tasi	6	0	0	0	0	6	none	NA
+per_gene_set	tmul	5	4	0	0	1	0	Tm4G010476;Tm4G010477;Tm4G010478;Tm4G010480	NA
+per_gene_set	emul	1	1	0	0	0	0	EmuJ_000411000	NA
+per_species	Taenia solium	6	0	0	4	2	0	none	NA
+per_species	Taenia saginata	6	0	0	0	0	6	none	NA
+per_species	Taenia asiatica	6	0	0	0	0	6	none	NA
+per_species	Taenia multiceps	5	4	0	0	1	0	Tm4G010476;Tm4G010477;Tm4G010478;Tm4G010480	NA
+per_species	Echinococcus multilocularis	1	1	0	0	0	0	EmuJ_000411000	NA
+overall	all 24 models	24	5	0	4	3	12	Tm4G010476;Tm4G010477;Tm4G010478;Tm4G010480;EmuJ_000411000	NA
+overall_distinct_loci	21 distinct loci (tsol_gb models = the 3 tsol_wbps loci)	21	5	0	2	2	12	Tm4G010476;Tm4G010477;Tm4G010478;Tm4G010480;EmuJ_000411000	NA
+wording	allowed wording	24	NA	NA	NA	NA	NA	Tm4G010476;Tm4G010477;Tm4G010478;Tm4G010480;EmuJ_000411000	'Linked by architecture' is allowed as a finding for Echinococcus multilocularis and Taenia multiceps: 5 gene model(s) that combine both unit types are verified as single transcripts (Tm4G010476, Tm4G010477, Tm4G010478, Tm4G010480, EmuJ_000411000); reading (ii) reciprocal-best-hit pair verified in both species: yes (emul|EmuJ_000411000 = tmul|Tm4G010480). For the other species keep 'gene models that combine both unit types (unverified; adjacent genes in arrays may be fused by annotation)' (T. solium: partly_supported, untested_no_expression; T. saginata / T. asiatica: no transcript data on disk). 'Predicted' before any topology term. Suggested sentence: 'In Echinococcus multilocularis and Taenia multiceps, spliced RNA-seq reads join an OAF-unit exon to an oncA-unit exon in 5 gene models that combine both unit types, so these are single transcripts; in T. solium the three such loci are not verified (partly supported or not expressed), and the T. saginata and T. asiatica models are untested (no transcript data).'
+wording	reading_i_verified_in_ge2_species	NA	NA	NA	NA	NA	NA	Echinococcus multilocularis;Taenia multiceps	True
+wording	reading_ii_rbh_pair_verified_in_both	NA	NA	NA	NA	NA	NA	emul|EmuJ_000411000 = tmul|Tm4G010480	True
+uniprot	A0ACN2YQD6	NA	NA	NA	NA	NA	NA	none	UniProtKB A0ACN2YQD6 (UniProtKB unreviewed (TrEMBL)): 'Oncosphere antigen A', Taenia solium (taxon 6204), 499 aa, protein existence 4: Predicted, ORF name TSMEX_010089, source EMBL KAL5962180.1 on WGS MIEF01009193 (Genomic_DNA); automatic features: Transmembrane 471-498 (Helical; SAM:Phobius);Domain 100-196 (Fibronectin type-III; PROSITE:PS50853);Domain 309-406 (Fibronectin type-III; PROSITE:PS50853); annotation score 1.0; first public 2026-09-02. Sequence identical to tsol_gb KAL5962180.1: True; = mixed model TSMEX_010089 = WBPS TsM_000495600 (class here: partly_supported). The entry carries no transcript or protein evidence: it is the translation of a gene prediction on genomic DNA (PE 4 'Predicted').
+note	tsag_tasi_public_rnaseq	NA	NA	NA	NA	NA	NA	none	ENA portal (read_run, library_source TRANSCRIPTOMIC, tax_tree 6206 / 60517), retrieved 2026-12-12T20:25:01Z: SRR1563157 Taenia saginata RNA-Seq PRJNA260140; SRR2895068 Taenia asiatica RNA-Seq PRJNA299871; SRR2895139 Taenia saginata RNA-Seq PRJNA71493. Not downloaded (brief); the 12 T. saginata / T. asiatica models stay untested_no_transcript_data.
+note	tsol_recount_agreement	NA	NA	NA	NA	NA	NA	none	pysam recount vs junctions_genomewide.tsv.gz (unique fragments, model introns x 35 libraries): 910 of 910 equal

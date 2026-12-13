@@ -225,7 +225,7 @@ def main():
             m = re.match(r"tsol_wbps_(L\d+)\.t1", a.get("Parent", ""))
             if m:
                 cur.setdefault("tsol_wbps:" + m.group(1), []).append((int(f[3]) - 1, int(f[4])))
-    onca = pd.read_csv(dc.ONCA, sep="\t")
+    onca = dc.onca_frame()
     onca = onca[onca.tag == "tsol_wbps"].copy()
 
     # all "family-like" spans to exclude from flanks

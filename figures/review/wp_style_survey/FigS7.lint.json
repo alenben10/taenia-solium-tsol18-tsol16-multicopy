@@ -1,0 +1,94 @@
+{
+ "figure_id": "FigS7",
+ "script": "workflow/18_figures/figS7_assembly_contigs.py",
+ "script_sha256": "e1242dbb1a72ea90d83c7ac306edb52e43c09ede53ccf53434814b0497e8a054",
+ "width_mm": 132.0,
+ "height_mm": 120.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text '$\\\\mathbfit{T.\\\\,solium}$ contigs carrying'",
+   "message": "a bold head names the object; it never states a result (5 words)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text '$\\\\mathbfit{T.\\\\,solium}$ contigs carrying'",
+   "message": "a bold head names the object; it never states a result (5 words)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text '$\\\\mathbfit{T.\\\\,solium}$ contigs carrying'",
+   "message": "a bold head names the object; it never states a result (9 words)"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'contig end'",
+   "message": "the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'freeze_id'",
+   "message": "value 'freeze2': process_word: \"freeze2\" in \"freeze2\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  }
+ ],
+ "n_errors": 1,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "results/antigen_family/figB_tracks_data.tsv",
+   "sha256": "1aec238fc8a57fad392eb09e93deb3f8668833adccf074e193de87b5c9d0c90f",
+   "mtime": 1797158425.147229
+  },
+  {
+   "path": "results/antigen_family/type18_type16_copies_by_species.tsv",
+   "sha256": "b886a9cc08f317dd8b5136d497214f0026a265fbb0d1a9dd2cc6895f62d22756",
+   "mtime": 1797070984.2326424
+  },
+  {
+   "path": "results/integrated/gene_models/nomenclature_synonyms.tsv",
+   "sha256": "e53fd4850e91126a70aeecd893c8496828e67c74a0f583eb53ab63dd66d4717f",
+   "mtime": 1797159528.8728068
+  }
+ ],
+ "files": {
+  "data": "FigS7_data.tsv",
+  "pdf": "FigS7.pdf",
+  "svg": "FigS7.svg",
+  "png": "FigS7.png",
+  "tif": "FigS7.tif"
+ },
+ "data_sha256": "446f4b7ab7bc7bd8c6a31a0d195dc6bdea302e0059fe60156685f1608ea54d0b",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS7.grey.png",
+  "protan": "previews/FigS7.protan.png",
+  "deutan": "previews/FigS7.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

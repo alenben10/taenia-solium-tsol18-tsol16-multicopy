@@ -1,0 +1,209 @@
+{
+ "figure_id": "FigS18",
+ "script": "workflow/18_figures/figS_family_screen.py",
+ "script_sha256": "55da013b58186f1004edb36726719de08658ce92d3a98f2057c167da066ac8de",
+ "width_mm": 170.0,
+ "height_mm": 165.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 3.2,
+  "smallest_area_mm": [
+   36.0,
+   62.0
+  ],
+  "words": 62,
+  "max_annotation_words": 12,
+  "counted_texts": [
+   {
+    "text": "n = 5",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 4",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 331",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Orthogroups (all species)",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 0",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 351",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Linked orthogroups (strict linkage)",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "n = 7",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 4",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 338",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Hierarchical orthogroups at the Taeniidae node",
+    "words": 6,
+    "kind": "head"
+   },
+   {
+    "text": "mostly OAF gene models",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "mostly oncA-like gene models",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "other unit",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "other unit, most gene models with predicted signal peptide",
+    "words": 9,
+    "kind": "key"
+   },
+   {
+    "text": "open: most gene models without a Pfam domain (the screen's strict filter)",
+    "words": 12,
+    "kind": "key"
+   },
+   {
+    "text": "inter-quartile range and median, all units of the class",
+    "words": 9,
+    "kind": "key"
+   }
+  ],
+  "keys": [
+   6
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 2 are 3.2 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'other unit, most gene models with\\npredic'",
+   "message": "9 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'open: most gene models without a Pfam\\ndo'",
+   "message": "12 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'inter-quartile range and median,\\nall uni'",
+   "message": "9 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "62 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "6 entries in one key (at most 5; explain the rest in the legend)"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "screen_taeniid_restricted_multicopy_root_ogs": 331,
+  "screen_oaf_superfamily_rank": "1/351 by taeniid copies; secretory 1/18"
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
+ },
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/orthology/taeniid_expansion_screen_units.tsv",
+   "sha256": "a1f3ac48c586338d642f8272ba7208dca8d57155cdcc363e4a5c5a17361b8610",
+   "mtime": 1797176029.581321
+  },
+  {
+   "path": "results/orthology/taeniid_expansion_screen_focal_summary.tsv",
+   "sha256": "5251964d38936ca8cfe3364109d8a67638695fc18a4c38534e62f96e840ab042",
+   "mtime": 1797176030.1663492
+  },
+  {
+   "path": "results/orthology/figures/fig_expansion_screen.data.tsv",
+   "sha256": "6f5bf328251e87c37e75a3deb25c5d861b1bb8c16d995e771932330821e866ee",
+   "mtime": 1797176032.306452
+  }
+ ],
+ "files": {
+  "data": "FigS18_data.tsv",
+  "pdf": "FigS18.pdf",
+  "svg": "FigS18.svg",
+  "png": "FigS18.png",
+  "tif": "FigS18.tif"
+ },
+ "data_sha256": "e114de5aecc68e2b2af03240e44ec72cbe292f2f20c77ec793ad298a4097cc19",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS18.grey.png",
+  "protan": "previews/FigS18.protan.png",
+  "deutan": "previews/FigS18.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

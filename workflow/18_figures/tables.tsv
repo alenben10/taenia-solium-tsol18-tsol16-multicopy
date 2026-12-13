@@ -1,0 +1,32 @@
+table_id	script	inputs	note
+Table1	tables/t_material.py	public_data_accessions,reads_provenance,sample_baselines,collapsed_summary,rnaseq_samples,assembly_completeness_tsol,tsol18_locus_variants,published_variant_read_support,zambia_library_characterisation	t_material; T. solium material; membership-independent
+Table2	tables/t_copy_number.py	copy_number_named_loci,tsol18_kmer_profile,kmer_copy_number_loci_tsol,gc_diagnostic,tsol18_locus_features,xsp18k_tmul_units,tsol18_junction_census,collapsed_summary,family_dosage,family_dosage_classes,fig4b_dosage_ecdf,joint_copy_number_supported_sets,kmer_spectrum_summary,genomescope_fits	t_copy_number; copy number by depth and k-mers; DRAFT until the S1-18 re-join
+Table3	tables/t_named_members.py	family_member_table,kmer_copy_number_loci_tsol,variant_counts_summary,conservation_columns	t_named_members; named members; conservation and published-result columns left out while pending
+TableS1	tables/ts_data_sources.py	public_data_accessions,uniprot_seed_set,published_antigen_sequences	ts_data_sources; all data used (S3-25 accession table)
+TableS2	tables/ts_nomenclature.py	nomenclature_synonyms,wording_rules	ts_nomenclature; nomenclature (48 names)
+TableS3	tables/ts_junctions.py	tsol18_junction_census,tsol18_junction_kmers,tsol18_clip_clusters	ts_junctions; junctions at the TSOL18 locus
+TableS4	tables/ts_unit_species.py	xsp_copy_number,xsp18k_unit_summary,type18_16_copies,key_numbers_tmul_pacbio,reads_xspecies_runs	ts_unit_species; 18K unit across species; PENDING xsp_copy_number (S2-06)
+TableS5	tables/ts_locus_copy_number.py	kmer_copy_number_all_loci,copy_number_all_loci,family_loci_membership	ts_locus_copy_number; every locus x library; PENDING kmer_copy_number_all_loci (S1-03) and the S1-18 re-join
+TableS6	tables/ts_variant_reads.py	variant_counts_summary,tsa18_read_support,tsa18_diagnostic_sites,tsa18_records	ts_variant_reads; reads at published variant sites, nine libraries
+TableS7	tables/ts_genotypes.py	diversity_genomewide,sample_identity,variants_family_loci,isolate_genotypes,assembly_snv_read_check	ts_genotypes; libraries sharing a genotype; variation between the sequenced genotypes; parts A-F
+TableS8	tables/ts_membership.py	family_membership,family_loci_membership,freeze_version,model_evidence_classes_r2,fragment_flags_freeze2	ts_membership; frozen membership; final needs freeze 2 with the fragment flag
+TableS9	tables/ts_complement.py	family_counts_by_species,extra_species_counts,named_type_counts,family_loci_membership,freeze_version,key_numbers_r2_conservation,mcorti_candidates	ts_complement; family complement per gene set and assembled loci
+TableS10	tables/ts_boundary.py	heldout_specificity,boundary_leave_one_out,boundary_linkage,boundary_grid,boundary_member_robustness	ts_boundary; boundary band and held-out specificity
+TableS11	tables/ts_absence.py	absence_statement,dcan_contamination,mcorti_candidates	ts_absence; species without a call
+TableS12	tables/ts_genome_search.py	key_numbers_r2_loci	ts_genome_search; genome-wide translated search per assembly; PENDING until all four assemblies are in key_numbers_r2_loci and its .lock is gone
+TableS13	tables/ts_structure.py	structure_verdict,structure_plddt_counts,structure_calibration,structure_candidates	ts_structure; structure test
+TableS14	tables/ts_stable_bipartitions.py	stable_bipartition_counts,stable_bipartitions,reference_clade_checks	ts_stable_bipartitions; stable bipartitions by composition
+TableS15	tables/ts_recall.py	recall_statement,recall_pairs	ts_recall; predicted recall under every rate basis
+TableS16	tables/ts_synteny.py	synteny_groups_positional,positional_absence_summary,positional_interval_genes,mcorti_gene_positions,key_numbers_r2_synteny	ts_synteny; synteny groups and outgroup intervals
+TableS17	tables/ts_screen.py	expansion_screen_summary	ts_screen; family-agnostic screen ranks (level x filter x ordering)
+TableS18	tables/ts_large_family_share.py	large_family_share,large_family_share_check	ts_large_family_share; family share against size-matched orthogroups
+TableS19	tables/ts_census.py	adhesion_families_config,census_counts,adhesome_counts_canonical,adhesion_comparison,census_call_stability,adhesome_master	ts_census; adhesion-domain census; part D (family x gene set) in TSV only
+TableS20	tables/ts_host_panel.py	host_panel_counts,host_panel_calls	ts_host_panel; host-interface panel; Markdown/DOCX = taeniid gene sets
+TableS21	tables/ts_gene_models.py	family_member_table,model_evidence_classes_r2,model_integrity,wbps_vs_curated_summary,family_membership	ts_gene_models; all 95 family gene-model rows; final needs freeze 2
+TableS22	tables/ts_mixed_architecture.py	mixed_architecture_check_r2,mixed_architecture_introns_r2	ts_mixed_architecture; spliced-read check of the mixed-architecture gene models (old Fig S14B)
+TableS23	tables/ts_egg_evidence.py	egg_evidence_genes,egg_rna_evidence_definitions,egg_spliced_ladder	ts_egg_evidence; egg RNA evidence per WBPS19 gene; full TSV, Markdown/DOCX = strongest class
+TableS24	tables/ts_adhesion_gene_expression.py	adhesome_master,adhesome_counts_canonical,adhesion_families_config,gene_stage_summary,egg_evidence_genes,rnaseq_samples	ts_adhesion_gene_expression; per-gene TPM of the adhesion-domain genes (old Fig S20 values)
+TableS25	tables/ts_comparator_calls.py	xsp_family_calls,xsp_rnaseq_qc,xspecies_inputs_used,family_membership	ts_comparator_calls; comparator stage calls with library design; inference/p columns not read
+TableS26	tables/ts_key_numbers.py	key_numbers,key_numbers_r2_antigen,key_numbers_r2_synteny,key_numbers_r2_phylogeny,key_numbers_r2_conservation,key_numbers_r2_loci,key_numbers_tmul_pacbio,key_numbers_r2_gene_models	ts_key_numbers; every key number with definition and source
+TableS27	tables/ts_claims.py	triage_claims,structure_verdict,key_numbers_r2_gene_models	ts_claims; claims of this study (not the 2024-draft table of the plan row)
+TableS28	tables/ts_methods.py	de_results,tsol_gb_crosswalk,stage_timing	ts_methods; Methods tables: TableS26 (DE), TableS26_crosswalk, TableS26_compute (PENDING stage_timing)

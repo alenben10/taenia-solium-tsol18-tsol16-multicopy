@@ -13,7 +13,7 @@
 # Usage: 29b_check_thread_determinism.sh [RUN [NPAIRS]]      (default SRR28957005 300000)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/adhesome-quant/bin; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin; export PATH="$ENVBIN:$PATH"
 RUN="${1:-SRR28957005}"; NPAIRS="${2:-300000}"
 IDX="$ROOT/data/antigen_family/rnaseq/idx/tsol_wbps"
 OUT="$ROOT/data/rnaseq/hisat2/thread_check"; mkdir -p "$OUT"

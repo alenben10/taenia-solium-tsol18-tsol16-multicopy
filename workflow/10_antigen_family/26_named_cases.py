@@ -15,6 +15,9 @@ import collections, gzip, importlib.util, re, subprocess
 import os
 from pathlib import Path
 import pandas as pd
+import sys  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 ROOT = Path(__file__).resolve().parents[2]
 # working roots (override for a clean re-run: R1_WORKDIR, R1_RESULTS)
@@ -25,7 +28,7 @@ C = importlib.util.module_from_spec(spec); spec.loader.exec_module(C)
 RES = RESDIR
 CL = R1 / "classify"
 O = R1 / "named_cases"; O.mkdir(parents=True, exist_ok=True)
-SAMTOOLS = (os.environ.get("ADHESOME_TOOL_SAMTOOLS") or os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/samtools"))
+SAMTOOLS = _ap.env_tool("samtools", "adhesome-antigen")
 BAMS = {"SRR14668032": "egg_rep1", "SRR14668033": "egg_rep2", "SRR28956998": "cyst", "SRR28957002": "cyst",
         "SRR32203151": "cyst"}
 GFF = ROOT / "data/rnaseq/ref/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz"

@@ -25,10 +25,15 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
+import sys  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "workflow" / "lib"))
+import family_membership as fm  # noqa: E402  (frozen family membership, S3-04)
 D = ROOT / "data/rnaseq"; HD = D / "host_decoy"; RES = ROOT / "results/expression"
 VERIFY_RUN = "SRR28957005"
 MINREADS = 10
-ENVBIN = os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-quant/bin")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env name from config/paths.yml, S3-23)
+ENVBIN = _ap.env_bin("adhesome-quant")
 
 
 def rrna_mt_like_genes(t2g):
@@ -111,8 +116,8 @@ def main():
     hs = pd.read_csv(ROOT / "results/orthology/tsol_host_similarity.tsv", sep="\t", usecols=["gene_id", "host_similarity_class"]).set_index("gene_id").host_similarity_class
     master = pd.read_csv(ROOT / "results/integrated/tsol_adhesome_master.tsv", sep="\t", dtype=str)
     adh = set(master.gene_id[master.row_type == "adhesome_gene"])
-    oaf = set(pd.read_csv(ROOT / "results/antigen_family/proteome_family_members.tsv", sep="\t").query("tag == 'tsol_wbps'").gene_id)
-    onc = set(pd.read_csv(ROOT / "results/antigen_family/proteome_oncA_like.tsv", sep="\t").query("tag == 'tsol_wbps'").gene_id)
+    _gs = fm.gene_sets("tsol_wbps")   # OAF = OAF_only + mixed; oncA_like = oncA_like_only + mixed (as the tables were)
+    oaf, onc = _gs["OAF"], _gs["oncA_like"]
     rmt = rrna_mt_like_genes(t2g)
     pairs = []
     for r in man.itertuples():

@@ -1,0 +1,182 @@
+{
+ "table_id": "TableS28",
+ "title": "Differential expression and contrasts; annotation crosswalk; compute resources",
+ "parts": [
+  {
+   "key": "A",
+   "title": "A. Differential expression: the contrasts",
+   "n_rows": 19,
+   "n_columns": 7,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "study",
+    "contrast",
+    "numerator",
+    "denominator",
+    "n_genes",
+    "shrinkage",
+    "note"
+   ],
+   "widths_mm": [
+    70.9,
+    36.9,
+    37.2,
+    15.3,
+    31.0,
+    75.8
+   ]
+  },
+  {
+   "key": "B",
+   "title": "B. Differential expression: per-gene results",
+   "n_rows": 184923,
+   "n_columns": 6,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "study",
+    "contrast",
+    "gene",
+    "base_mean",
+    "log2fc",
+    "lfc_se"
+   ],
+   "widths_mm": [
+    16.4,
+    22.2,
+    35.5,
+    53.9,
+    63.5,
+    75.5
+   ]
+  },
+  {
+   "key": "C",
+   "title": "C. GenBank annotation (GCA_001870725.1) to WBPS19 gene crosswalk",
+   "n_rows": 11854,
+   "n_columns": 6,
+   "printed": "excerpt",
+   "excerpt": 77,
+   "columns": [
+    "gb_gene",
+    "gb_protein",
+    "len_gb",
+    "wbps_gene",
+    "partners",
+    "relation"
+   ],
+   "widths_mm": [
+    29.9,
+    32.4,
+    35.2,
+    30.5,
+    59.7,
+    79.2
+   ]
+  },
+  {
+   "key": "D",
+   "title": "D. Regeneration of the results from cached intermediate files: time and memory per stage",
+   "n_rows": 13,
+   "n_columns": 6,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "stage",
+    "steps",
+    "wall_min",
+    "cpu_min",
+    "max_memory_gb",
+    "threads"
+   ],
+   "widths_mm": [
+    73.3,
+    22.6,
+    34.6,
+    35.4,
+    62.3,
+    38.8
+   ]
+  }
+ ],
+ "n_rows": 196809,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "t_material"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Parts A and B: 19 contrasts of 2 studies; one row per gene and contrast in part B. Contrasts compare groups within one study only; no contrast crosses studies. Groups as defined by the source study: before, during and after evagination, with or without TA treatment, and cysticerci not cultured; cyst types as in {ref:t_material}.",
+   "Part C: 11,854 GenBank genes; relations: identical protein 9,566; same gene; protein differs 2,211; linked by sequence only (no locus-tag link) 37; ambiguous between near-identical copies 12; no WBPS19 counterpart 10; re-linked by sequence 9; GenBank model spans several WBPS19 genes 8; locus tag only (no sequence support) 1. The printed part lists the genes whose relation is neither an identical protein nor the same gene; a dash: no WBPS19 counterpart or no further partner.",
+   "Part D: the regeneration of every result table from cached intermediate files (63 steps, 25.9 min wall time in all), each step on one CPU thread; per stage, the times of the latest successful run of every step are summed and the peak memory is that of the step using most. The steps that produce the cached files (genome searches, read mapping, quantification) are not included; their recorded run times are in the repository README."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "de_results",
+   "path": "results/expression/de_results.tsv",
+   "kind": "tsv",
+   "sha256": "1766a8fe3f565294b48ef52fcdc215df771e3c14d61770b320879e0c6012de7e",
+   "mtime": "2026-12-12T06:23:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/04_tximport_deseq2.R"
+  },
+  {
+   "name": "tsol_gb_crosswalk",
+   "path": "data/proteomes/tsol_gb__tsol_wbps.crosswalk.validated.tsv",
+   "kind": "tsv",
+   "sha256": "36617ce0c5420c2dcf482eebf2cadec3c4063b8657f6ce84617c22c83e83a3fb",
+   "mtime": "2026-12-13T11:04:51-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/11_integration/01_validate_crosswalk.py"
+  },
+  {
+   "name": "stage_timing",
+   "path": "manifests/regeneration_timings.tsv",
+   "kind": "tsv",
+   "sha256": "2c62aee7f248d3d7f41eb089b3516378f54a469036633ca1c142180d7564a7dd",
+   "mtime": "2026-12-13T11:05:13-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "final integration (data handover 2026-12-13)"
+  }
+ ],
+ "time": "2026-12-13T11:21:05-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 5,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS28.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

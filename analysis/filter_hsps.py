@@ -1,3 +1,4 @@
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 """Filter valid non-nested HSPs and summarize identity and length per protein family.
 
 Implements the HSP quality-control criteria from Landa et al. (2025):

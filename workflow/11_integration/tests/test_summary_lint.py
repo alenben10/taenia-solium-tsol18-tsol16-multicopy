@@ -90,12 +90,12 @@ def test_runs_without_synthesis(tmp_path):
 
 def test_extra_docs_and_known_mismatch(tmp_path):
     args, out = setup(tmp_path, "Strict set: 163 genes.\n",
-                      [("results/read_based/x_headlines.md", "C1", r"loci: (\d+)", "loci", "as-is",
+                      [("results/read_based/r2_x_headlines.md", "C1", r"loci: (\d+)", "loci", "as-is",
                         "known_mismatch_not_editable: round-0 list"),
                        ("results/mod/SUMMARY.md", "C2", r"Strict set: (\d+) genes", "strict", "as-is", "")],
                       {"loci": "88", "strict": "163"})
     (tmp_path / "results" / "read_based").mkdir()
-    (tmp_path / "results" / "read_based" / "x_headlines.md").write_text("all OAF loci: 71\n")
+    (tmp_path / "results" / "read_based" / "r2_x_headlines.md").write_text("all OAF loci: 71\n")
     assert L.main(args) == 0                       # the known mismatch in a non-editable document does not fail
     st = {x["claim_id"]: x["status"] for x in report(out) if x["claim_id"]}
     assert st == {"C1": "linked_mismatch_known", "C2": "linked_ok"}

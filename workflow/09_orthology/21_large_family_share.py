@@ -17,7 +17,7 @@ excl_TE (units with any member carrying a TE Pfam domain removed; te_pfam_access
 (also te_suspect_no_domain: >= 80 % of members without any Pfam-GA domain AND >= 56 taeniid copies).
 
 FOCAL FAMILIES (large_family_share_focal_families.tsv): the OAF as a whole (all member genes of
---oaf-members), the oncA-like group as a whole (--onca-like), each N7 HOG and each root OG holding >= 1 OAF or
+the frozen membership, --membership), the oncA-like group as a whole (same source), each N7 HOG and each root OG holding >= 1 OAF or
 oncA-like member, each host-interface panel family (--panel-membership, when agent A's table exists), and the
 reviewer-named host-interface Pfam families (Pfam-GA gene counts: tetraspanin, 8-kDa Taeniidae antigen,
 Kunitz, cathepsin L/C1, CAP). For each, the observed share per taeniid species is compared with the shares in
@@ -126,8 +126,8 @@ def focal_rows(name, kind, unit, counts, ref, ref_name, extra=None):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--oaf-members", default=str(sl.DEFAULT_OAF))
-    ap.add_argument("--onca-like", default=str(sl.DEFAULT_ONCA))
+    ap.add_argument("--membership", default=sl.DEFAULT_MEMBERSHIP, choices=sl.MEMBERSHIP_VERSIONS,
+                    help="family membership version (frozen loader; round0 = named baseline)")
     ap.add_argument("--panel-membership", default=str(sl.DEFAULT_PANEL))
     ap.add_argument("--outdir", default=str(sl.RES))
     ap.add_argument("--focal-only-suffix", default="",
@@ -140,8 +140,8 @@ def main():
 
     te_flag, te_ctx, _ = sl.load_te_accessions()
     pfam = sl.gene_pfam_sets()
-    oaf = sl.load_membership(a.oaf_members)
-    onc = sl.load_membership(a.onca_like)
+    oaf = sl.load_membership(a.membership, "OAF")
+    onc = sl.load_membership(a.membership, "oncA_like")
     panel = sl.load_panel(a.panel_membership)
     panel_genes = defaultdict(set)
     if panel is not None:
@@ -233,7 +233,7 @@ def main():
                                    pooled_share={s: round(float(v), 4) for s, v in zip(sl.TAENIIDAE, rv_pool)}),
                n_units={"N7_Taeniidae_HOG": int((U7.total > 0).sum()), "root_OG_with_taeniid": int((UR.total > 0).sum())},
                versions=sl.tool_versions(),
-               inputs=sl.membership_inputs_record(oaf_members=a.oaf_members, onca_like=a.onca_like,
+               inputs=sl.membership_inputs_record(membership=a.membership,
                                                   panel_membership=a.panel_membership,
                                                   te_pfam_accessions=sl.TE_TABLE,
                                                   n7=sl.OF_DIR / "Phylogenetic_Hierarchical_Orthogroups/N7.tsv",

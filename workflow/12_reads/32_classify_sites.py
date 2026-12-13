@@ -785,8 +785,8 @@ def cross_isolate(V):
     V["class"] = [final[(r.contig, r.pos, r.ref, r.alt)][r.run] for r in V.itertuples()]
     nref = V.ref.str.upper().str.contains("N") | V.alt.str.upper().str.contains("N")
     V.loc[nref, "class"] = "reference_N_artifact"
-    # Mexico vs Peru allele-count tests (Fisher exact, MAPQ>=0 counts) and AF shift
-    from scipy.stats import fisher_exact
+    # Mexico vs Peru allele-fraction shift (MAPQ>=0 counts). Round 2 (S3-14): no Fisher test; descriptive rule
+    # |dAF| >= 0.25 vs both Peru runs, same direction, >= 20 fragments (ref + alt) in each of the three libraries
     key4 = ["contig", "pos", "ref", "alt"]
     cnt = V[V.run.isin(fc.ILLUMINA)].set_index(key4 + ["run"])[["ref_q0", "alt_q0", "af_q0"]]
     extra = {}
@@ -797,13 +797,16 @@ def cross_isolate(V):
             for pr in ("SRR646564", "SRR650708"):
                 pp = cnt.loc[k + (pr,)]
                 tab = [[int(m.alt_q0), int(m.ref_q0)], [int(pp.alt_q0), int(pp.ref_q0)]]
-                e[f"fisher_p_mex_vs_{pr}"] = fisher_exact(tab)[1] if min(sum(tab[0]), sum(tab[1])) > 0 else np.nan
+                e[f"n_frag_{pr}"] = sum(tab[1])
+                e["n_frag_mex"] = sum(tab[0])
                 e[f"af_diff_{pr}_minus_mex"] = round(pp.af_q0 - m.af_q0, 3) if pd.notna(pp.af_q0) and pd.notna(m.af_q0) else np.nan
-            sig = all(pd.notna(e[f"fisher_p_mex_vs_{pr}"]) and e[f"fisher_p_mex_vs_{pr}"] < 1e-3 and
+            sig = all(pd.notna(e[f"af_diff_{pr}_minus_mex"]) and min(e["n_frag_mex"], e[f"n_frag_{pr}"]) >= 20 and
                       abs(e[f"af_diff_{pr}_minus_mex"]) >= 0.25 and
                       np.sign(e[f"af_diff_{pr}_minus_mex"]) == np.sign(e["af_diff_SRR646564_minus_mex"])
                       for pr in ("SRR646564", "SRR650708"))
             e["site_af_shift_mex_vs_peru"] = sig
+            for x_ in ("n_frag_mex", "n_frag_SRR646564", "n_frag_SRR650708"):
+                e.pop(x_)
             extra[k] = e
         except KeyError:
             pass
@@ -827,7 +830,7 @@ def cross_isolate(V):
     V["mex454_carries_alt"] = [mex454.get((r.contig, r.pos, r.ref, r.alt), False) for r in V.itertuples()]
     V.loc[V["class"] == "PSV_candidate", "class_note"] = np.where(
         V.loc[V["class"] == "PSV_candidate", "psv_shared_all_illumina"],
-        "PSV candidate shared by all three Illumina runs (Mexico + Peru): collapsed paralogue, not an allele",
+        fc.PSV_SHARED_NOTE,
         "PSV candidate (intermediate AF at collapsed depth) not intermediate in all Illumina runs")
     return V
 
@@ -839,11 +842,14 @@ COLS_FIRST = ["contig", "pos", "ref", "alt", "type", "indel_shift_window", "prim
               "dp_q20", "af_q20", "alt_fwd_q0", "alt_rev_q0", "ref_fwd_q0", "ref_rev_q0", "alt_fwd_q20", "alt_rev_q20",
               "ref_fwd_q20", "ref_rev_q20", "alt_mapq0_reads", "lowbq_q0", "lowbq_q20", "overlap_conflict_q0",
               "overlap_conflict_q20", "locus_cds_ratio", "locus_cds_ratio_ci", "locus_cn_call", "win1kb_ratio",
-              "win1kb_ratio_basis", "depth_context", "ratio_used_for_k_over_n", "copies_per_diploid_est",
-              "nearest_k_over_n", "quality_flags", "class_first_pass", "class", "class_note",
+              "win1kb_ratio_basis", "depth_context", "ratio_used_for_k_over_n",
+              # copies_per_diploid_est / nearest_k_over_n (round-1 integers from one library's depth) are used for the
+              # site class only and not written (final integration 2026-12-13: no current table states an integer copy
+              # number of TSOL18/TSOL16; the round-1 file with them: superseded_round1/variants_family_loci.round1.tsv)
+              "quality_flags", "class_first_pass", "class", "class_note",
               "site_fixed_mex_vs_peru", "site_intermediate_all_illumina", "psv_shared_all_illumina",
               "site_peru_runs_agree", "site_collapsed_any_illumina", "site_af_shift_mex_vs_peru",
-              "fisher_p_mex_vs_SRR646564", "fisher_p_mex_vs_SRR650708", "af_diff_SRR646564_minus_mex",
+              "af_diff_SRR646564_minus_mex",
               "af_diff_SRR650708_minus_mex", "site_mexico_class", "site_peru1_class",
               "site_peru2_class", "mex454_carries_alt", "diploid_GT_single_copy_only", "bcftools_GT", "bcftools_AD_q0", "bcftools_AD_q20",
               "callers", "called_q0", "called_q20", "qual_q0", "qual_q20", "published_carry_alt", "published_carry_ref",
@@ -867,6 +873,7 @@ def write_final(V):
         if c not in V.columns:
             V[c] = ""
     V = V[COLS_FIRST]
+    V["count_definition"] = fc.R1_COUNT_DEFINITION   # labelled counts (final integration, 2026-12-13)
     V.to_csv(fc.RES / "variants_family_loci.tsv", sep="\t", index=False)
     print("wrote", fc.RES / "variants_family_loci.tsv", V.shape)
 

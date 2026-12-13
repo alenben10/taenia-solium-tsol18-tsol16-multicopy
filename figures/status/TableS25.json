@@ -1,0 +1,69 @@
+{
+ "product_id": "TableS25",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "xsp_family_calls",
+   "path": "results/xspecies_expression/family_calls_by_revised_class.tsv",
+   "kind": "tsv",
+   "sha256": "7817c15b6d2dd909ec89510a1e126dc1b615ff38c9f3c7a7e30b1f79893fdd19",
+   "mtime": "2026-12-13T10:35:53-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/13_xspecies_expression/08_stage_analysis.py"
+  },
+  {
+   "name": "xsp_rnaseq_qc",
+   "path": "results/xspecies_expression/qc_summary.tsv",
+   "kind": "tsv",
+   "sha256": "53dc93c2a66bf08d8bbc1de84018677d345d530175bc6e4eb9d7a1b58e2d53b9",
+   "mtime": "2026-12-13T10:35:36-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/13_xspecies_expression"
+  },
+  {
+   "name": "xspecies_inputs_used",
+   "path": "results/xspecies_expression/inputs_used.tsv",
+   "kind": "tsv",
+   "sha256": "8748355d5cc2f6a5846033378cdce518449e27a5e34d4ef2fd30e6f5f1979658",
+   "mtime": "2026-12-13T10:35:52-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/13_xspecies_expression"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  }
+ ],
+ "notes": [
+  "TableS25: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_comparator_calls.py",
+ "time": "2026-12-13T11:20:27-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS25.docx",
+  "tables/TableS25.lint.json",
+  "tables/TableS25.md",
+  "tables/TableS25.tsv"
+ ],
+ "superseded": []
+}

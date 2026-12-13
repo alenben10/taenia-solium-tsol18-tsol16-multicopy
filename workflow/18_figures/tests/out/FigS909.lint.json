@@ -1,0 +1,309 @@
+{
+ "figure_id": "FigS909",
+ "script": "workflow/18_figures/tests/demo_misc.py",
+ "script_sha256": "4bc53989bc7e26283740ba2304cde7caaa5e68bc4559fcc63d4b837d6c0be30a",
+ "width_mm": 170.0,
+ "height_mm": 150.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "demo (module gallery; budget recorded, not enforced)",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": null,
+  "words": 110,
+  "max_annotation_words": 5,
+  "counted_texts": [
+   {
+    "text": "strongest class",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "second class",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "third class",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "weakest positive class",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "no support",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "not assessable",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Evidence ramp",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "spliced, both libraries, strong",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "spliced, both libraries",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "spliced, one library",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "no spliced read",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "single exon, not assessable",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "Egg RNA evidence class",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "RNA-supported",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "RNA-supported in part",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "contradicted by RNA",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "homology only",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "single exon, not assessable",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "Gene-model evidence class",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "Taenia",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "other Taeniidae",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "other cestodes",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "trematodes and monogeneans",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "free-living flatworms",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "outgroups",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "hosts",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "Species group",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "egg",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "oncosphere",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "metacestode",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "adult",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "Stage",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "oncosphere-enriched",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "expressed in oncospheres, not enriched",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "maximal in another stage",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "not expressed",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Stage call",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "head-to-tail",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "unit-to-flank",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "inverted flank-unit",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "to another contig",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "to unassembled sequence",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "Junction class",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "reference-type base",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "published-variant base",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Read type at a site",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "read depth",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "k-mers",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "Method",
+    "words": 1,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   6,
+   5,
+   5,
+   7,
+   4,
+   4,
+   5,
+   2,
+   2
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [],
+ "files": {
+  "data": "FigS909_data.tsv",
+  "pdf": "FigS909.pdf",
+  "svg": "FigS909.svg",
+  "png": "FigS909.png",
+  "tif": "FigS909.tif"
+ },
+ "data_sha256": "d52a5649ffe30b62d7b7d434aede003185d83fcd5dd6effa62246df839c2650c",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS909.grey.png",
+  "protan": "previews/FigS909.protan.png",
+  "deutan": "previews/FigS909.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

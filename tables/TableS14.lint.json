@@ -1,0 +1,117 @@
+{
+ "table_id": "TableS14",
+ "title": "Stable bipartitions of the unit tree by composition",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 22,
+   "n_columns": 15,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "part",
+    "group",
+    "all2",
+    "oaf2",
+    "onca2",
+    "gen2",
+    "all4",
+    "maxi",
+    "types",
+    "syn",
+    "rec",
+    "meets",
+    "minsh",
+    "minufb",
+    "stable"
+   ],
+   "widths_mm": [
+    25.6,
+    20.2,
+    12.4,
+    17.2,
+    15.1,
+    20.2,
+    19.1,
+    23.1,
+    24.6,
+    17.8,
+    17.4,
+    18.9,
+    18.9,
+    16.4
+   ]
+  }
+ ],
+ "n_rows": 22,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Stable bipartition: recovered in every one of the 7 alignment and tree runs with SH-aLRT at least 80 and UFBoot at least 95; the criterion was fixed before the runs and is not changed for any clade. Maximal: not contained in a larger stable bipartition. Unit roles: OAF, oncA-like, generic FnIII.",
+   "Named types: rule-based named types of the units in the bipartition. Cross-genus synteny: whether units of two genera in one bipartition sit in one synteny group ('cannot be checked' where a genus has no placed unit).",
+   "SH-aLRT, Shimodaira-Hasegawa-like approximate likelihood-ratio test (%); UFBoot, ultrafast bootstrap support (%); OAF, FnIII-like oncosphere-antigen family."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "stable_bipartition_counts",
+   "path": "results/antigen_family/r2_phylogeny_stable_bipartition_counts.tsv",
+   "kind": "tsv",
+   "sha256": "3bd4f8cb87261e5547d172f45906135ae9d669f5ce44c622506339df2935bd1d",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  },
+  {
+   "name": "stable_bipartitions",
+   "path": "results/antigen_family/r2_phylogeny_stable_bipartitions.tsv",
+   "kind": "tsv",
+   "sha256": "370c9cb60d40bff784db1caed6c1681ec61925569e4a258f53609537cff53628",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  },
+  {
+   "name": "reference_clade_checks",
+   "path": "results/antigen_family/r2_phylogeny_reference_clade_checks.tsv",
+   "kind": "tsv",
+   "sha256": "bd70f5fbd3c32c46436dad6948a787584fefe6911837fe2ba62bd31d21d6a34e",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:14-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

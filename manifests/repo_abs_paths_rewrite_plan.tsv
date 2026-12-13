@@ -7,11 +7,24 @@ workflow/07_run/README.md	2	2	0	no	driver-protected (03/04/07)	apply-after-drive
 workflow/07_run/postprocess_domains.sh	1	1	0	no	driver-protected (03/04/07)	apply-after-driver
 workflow/07_run/run_all_genomes.sh	2	2	0	no	driver-protected (03/04/07)	apply-after-driver
 workflow/07_run/run_completeness.sh	1	1	0	no	driver-protected (03/04/07)	apply-after-driver
+workflow/10_antigen_family/docs/r2_synteny_phylogeny.md	1	1	0	no	other team	apply-after-teams-finish
+workflow/12_reads/61_xsp_unit_align.py	1	1	0	no	other team	apply-after-teams-finish
+workflow/12_reads/62_xsp_unit_other_genomes.py	1	1	0	no	other team	apply-after-teams-finish
+workflow/12_reads/63_tsol18_insilico_digest.py	1	1	0	no	other team	apply-after-teams-finish
+workflow/12_reads/64_tmul_control_windows.py	1	1	0	no	other team	apply-after-teams-finish
+workflow/12_reads/66_tmul_pacbio_units.py	1	1	0	no	other team	apply-after-teams-finish
+workflow/12_reads/README_r2_xspecies_copy_number.md	1	1	0	no	other team	apply-after-teams-finish
+workflow/12_reads/README_r2_xspecies_unit.md	1	1	0	no	other team	apply-after-teams-finish
 workflow/12_reads/environment.lock.yml	0	1	1	no	other team	nothing to rewrite (records only)
+workflow/15_structure/common.py	2	2	0	no	module, read by other teams (00/01/02/05)	apply-after-teams-finish
+workflow/18_figures/CONTRIBUTING.md	2	2	0	no	module, read by other teams (00/01/02/05)	apply-after-teams-finish
+workflow/18_figures/FIGURE_CODER_GUIDE.md	1	1	0	no	module, read by other teams (00/01/02/05)	apply-after-teams-finish
+workflow/18_figures/Makefile	0	1	0	no	module, read by other teams (00/01/02/05)	nothing to rewrite (records only)
+workflow/18_figures/build_all.sh	2	2	0	no	module, read by other teams (00/01/02/05)	apply-after-teams-finish
+workflow/18_figures/figstyle/API.md	1	1	0	no	module, read by other teams (00/01/02/05)	apply-after-teams-finish
+workflow/18_figures/inventory/check_inputs_tsv.py	1	1	0	no	module, read by other teams (00/01/02/05)	apply-after-teams-finish
 workflow/repo_tools/rewrite_abs_paths.py	0	13	13	yes	mine	nothing to rewrite (records only)
 config/paths.local.yml	0	10	10	no	mine	nothing to rewrite (records only)
-config/paths.local.yml.example	0	10	10	no	mine	nothing to rewrite (records only)
 tests/v2/test_repo_rewriter.py	0	21	21	yes	mine	nothing to rewrite (records only)
-envs/EXTERNAL_TOOLS.md	0	2	2	no	mine	nothing to rewrite (records only)
 envs/adhesome-quant.lock.yml	0	1	1	no	mine	nothing to rewrite (records only)
 envs/adhesome-reads.lock.yml	0	1	1	no	mine	nothing to rewrite (records only)

@@ -13,6 +13,12 @@ module 06, compared with a genome-wide baseline, complemented by gene-model-inde
 emul). Only hmic (n = 4 per stage) has an inferential test (DESeq2, `hmic_deseq2.tsv`), and hmic has no OAF member.
 No p-value is used in this text.
 
+**Term (defined once; also `definitions.tsv`, call `oncosphere_enriched`).** *Oncosphere-enriched*: two-fold over every
+other stage (stage mean TPM, pseudocount 1, oncosphere stage >= 1 TPM); one library per stage (emul: two non-activated
+oncosphere libraries); descriptive, not a tested difference. For egra the same rule compares the activated-oncosphere
+library with its only comparator, an egg-containing adult library, and is written "expressed in activated
+oncospheres". The tmul oncosphere library is *hatched* oncospheres (activation not stated).
+
 ## Findings
 
 1. **Data and labels.** All 26 runs (the 18 of the brief + the 8 cysticercoid/adult runs of the hmic BioProject)
@@ -37,8 +43,8 @@ No p-value is used in this text.
    EmuJ_000328500 and EmuJ_000710400 at the top of all oncosphere libraries, EmuJ_000368620 induced on activation,
    EmuJ_000368610 silent.
 4. **Family vs genome (T4, T5; counts and ratios, 2-fold rule; OAF unit-bearing = OAF_member + OAF_oncA_mixed, each
-   gene once, as in `results/integrated/key_numbers.tsv`; the T4 rows `OAF_all` / `oncA_like_all` exclude the mixed
-   genes).** tmul, all 7 libraries: 39/64 expressed OAF unit-bearing genes enriched (61 %) vs 5.0 % of 9247 expressed genes (12.223x) (OAF_member only: 35/60 expressed members enriched vs 5.0 % of 9247 expressed genes (11.701x)). The tmul
+   gene once, as in `results/integrated/key_numbers.tsv`; the T4 rows `OAF_all` / `oncA_like_all` include the mixed
+   genes, `OAF_only_all` / `oncA_like_only_all` exclude them).** tmul, all 7 libraries: 39/64 expressed OAF unit-bearing genes enriched (61 %) vs 5.0 % of 9247 expressed genes (12.223x) (OAF_member only: 35/60 expressed members enriched vs 5.0 % of 9247 expressed genes (11.701x)). The tmul
    gravid-proglottid and whole-adult libraries contain eggs, and an oncosphere-specific gene is expected there too;
    without these two libraries (`call_excl_egg_libs`): 40/64 expressed OAF unit-bearing genes enriched (62 %) vs 5.5 % of 9247 expressed genes (11.332x). emul: 12/14 expressed OAF unit-bearing genes enriched (86 %) vs 22.9 % of 8062 expressed genes (3.743x).
    egra: 17/19 expressed OAF unit-bearing genes higher in activated oncospheres (89 %) vs 13.2 % of 8173 expressed genes (6.796x) (egra: activated-oncosphere library vs the only comparator, the egg-containing adult library with 6.04 % salmon mapping; this supports 'expressed in activated oncospheres', not 'oncosphere-enriched').
@@ -69,8 +75,8 @@ No p-value is used in this text.
    67/118 detected loci enriched (of 201) vs 7.8 % of 9590 detected genes (genome-wide genes counted the same way on the
    same BAMs); the tmul addition loci alone: 5/28 detected enriched,
    23 maximal in another stage, 36 of 64 not detected. emul final-OAF loci:
-   15/18 detected loci enriched (of 25) vs 30.2 % of 8578 detected genes. egra final-OAF loci (egra: activated-oncosphere library vs the only comparator, the egg-containing adult library with 6.04 % salmon mapping; this supports 'expressed in activated oncospheres', not 'oncosphere-enriched'): 38/46 detected loci enriched (of 81) vs 23.1 % of 8624 detected genes;
-   named EG95-type egra loci: 4/4 detected loci enriched (of 18), 14 without
+   15/18 detected loci enriched (of 25) vs 30.2 % of 8578 detected genes. egra final-OAF loci (egra: activated-oncosphere library vs the only comparator, the egg-containing adult library with 6.04 % salmon mapping; this supports 'expressed in activated oncospheres', not 'oncosphere-enriched'): 38/46 detected loci higher in the activated oncosphere library (of 81) vs 23.1 % of 8624 detected genes;
+   named EG95-type egra loci: 4/4 detected loci higher in the activated oncosphere library (of 18), 14 without
    reads, i.e. expression is concentrated on a few copies. hmic has no member; its OAF/oncA-orthogroup co-members are not egg-enriched.
 7. **Answer (descriptive).** Oncosphere-enriched expression is a property of the family relative to the genome in
    tmul and emul, and in egra the family is expressed in activated oncospheres (no non-egg comparator). Within the family
@@ -90,9 +96,8 @@ No p-value is used in this text.
    the starting point for the clade-based transfer planned for round 2.
 
 ## Limitations
-* No p-values on per-gene or per-locus stage calls and none in this text. `family_vs_baseline.tsv` keeps a one-sided Fisher
-  p (column `fisher_p_greater_vs_rest_of_expressed_genome`) that tests gene-set composition conditional on the
-  descriptive calls and does not model replication.
+* No p-values on per-gene or per-locus stage calls, none in the tables and none in this text (round 2, S3-18: the one-sided
+  Fisher column of `family_vs_baseline.tsv` was removed; pre-change copy `superseded/r2_family_vs_baseline.tsv`).
 * egra has a single comparator library that contains eggs and maps poorly: egra supports "expressed in activated
   oncospheres", not "oncosphere-enriched". In tmul the egg-containing libraries are kept in the main calls and removed in
   `call_excl_egg_libs`.
@@ -261,61 +266,73 @@ No p-value is used in this text.
 | species_tag | threshold | gene_set | n_genes | n_expressed | n_enriched_expressed | frac_enriched_of_expressed | genome_frac_enriched_of_expressed | ratio_to_genome |
 |---|---|---|---|---|---|---|---|---|
 | tmul | 2-fold | genome_expressed_genes | 9247 | 9247 | 461 | 0.0499 | 0.0499 | 1.0 |
-| tmul | 2-fold | OAF_all | 70 | 60 | 35 | 0.5833 | 0.0499 | 11.701 |
+| tmul | 2-fold | OAF_all | 75 | 64 | 39 | 0.6094 | 0.0499 | 12.223 |
+| tmul | 2-fold | oncA_like_all | 83 | 42 | 32 | 0.7619 | 0.0499 | 15.283 |
 | tmul | 2-fold | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0499 | 20.059 |
-| tmul | 2-fold | oncA_like_all | 78 | 38 | 28 | 0.7368 | 0.0499 | 14.78 |
-| tmul | 2-fold | adhesome_all | 419 | 319 | 73 | 0.2288 | 0.0499 | 4.59 |
+| tmul | 2-fold | adhesome_all | 425 | 324 | 74 | 0.2284 | 0.0499 | 4.581 |
 | tmul | 4-fold | genome_expressed_genes | 9247 | 9247 | 220 | 0.0238 | 0.0238 | 1.0 |
-| tmul | 4-fold | OAF_all | 70 | 60 | 34 | 0.5667 | 0.0238 | 23.818 |
+| tmul | 4-fold | OAF_all | 75 | 64 | 38 | 0.5938 | 0.0238 | 24.956 |
+| tmul | 4-fold | oncA_like_all | 83 | 42 | 31 | 0.7381 | 0.0238 | 31.023 |
 | tmul | 4-fold | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0238 | 42.032 |
-| tmul | 4-fold | oncA_like_all | 78 | 38 | 27 | 0.7105 | 0.0238 | 29.865 |
-| tmul | 4-fold | adhesome_all | 419 | 319 | 69 | 0.2163 | 0.0238 | 9.092 |
+| tmul | 4-fold | adhesome_all | 425 | 324 | 70 | 0.216 | 0.0238 | 9.081 |
 | tmul | 8-fold | genome_expressed_genes | 9247 | 9247 | 142 | 0.0154 | 0.0154 | 1.0 |
-| tmul | 8-fold | OAF_all | 70 | 60 | 31 | 0.5167 | 0.0154 | 33.645 |
+| tmul | 8-fold | OAF_all | 75 | 64 | 35 | 0.5469 | 0.0154 | 35.612 |
+| tmul | 8-fold | oncA_like_all | 83 | 42 | 28 | 0.6667 | 0.0154 | 43.413 |
 | tmul | 8-fold | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0154 | 65.12 |
-| tmul | 8-fold | oncA_like_all | 78 | 38 | 24 | 0.6316 | 0.0154 | 41.128 |
-| tmul | 8-fold | adhesome_all | 419 | 319 | 61 | 0.1912 | 0.0154 | 12.452 |
+| tmul | 8-fold | adhesome_all | 425 | 324 | 62 | 0.1914 | 0.0154 | 12.461 |
 | tmul | 2-fold_excl_egg_libs | genome_expressed_genes | 9247 | 9247 | 510 | 0.0552 | 0.0552 | 1.0 |
-| tmul | 2-fold_excl_egg_libs | OAF_all | 70 | 60 | 36 | 0.6 | 0.0552 | 10.879 |
+| tmul | 2-fold_excl_egg_libs | OAF_all | 75 | 64 | 40 | 0.625 | 0.0552 | 11.332 |
+| tmul | 2-fold_excl_egg_libs | oncA_like_all | 83 | 42 | 32 | 0.7619 | 0.0552 | 13.814 |
 | tmul | 2-fold_excl_egg_libs | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0552 | 18.131 |
-| tmul | 2-fold_excl_egg_libs | oncA_like_all | 78 | 38 | 28 | 0.7368 | 0.0552 | 13.36 |
-| tmul | 2-fold_excl_egg_libs | adhesome_all | 419 | 319 | 75 | 0.2351 | 0.0552 | 4.263 |
+| tmul | 2-fold_excl_egg_libs | adhesome_all | 425 | 324 | 76 | 0.2346 | 0.0552 | 4.253 |
 | emul | 2-fold | genome_expressed_genes | 8062 | 8062 | 1846 | 0.229 | 0.229 | 1.0 |
-| emul | 2-fold | OAF_all | 14 | 13 | 11 | 0.8462 | 0.229 | 3.695 |
+| emul | 2-fold | OAF_all | 15 | 14 | 12 | 0.8571 | 0.229 | 3.743 |
+| emul | 2-fold | oncA_like_all | 2 | 2 | 2 | 1.0 | 0.229 | 4.367 |
 | emul | 2-fold | OAF_oncA_mixed_all | 1 | 1 | 1 | 1.0 | 0.229 | 4.367 |
-| emul | 2-fold | oncA_like_all | 1 | 1 | 1 | 1.0 | 0.229 | 4.367 |
 | emul | 2-fold | adhesome_all | 236 | 177 | 37 | 0.209 | 0.229 | 0.913 |
 | emul | 4-fold | genome_expressed_genes | 8062 | 8062 | 680 | 0.0843 | 0.0843 | 1.0 |
-| emul | 4-fold | OAF_all | 14 | 13 | 10 | 0.7692 | 0.0843 | 9.12 |
+| emul | 4-fold | OAF_all | 15 | 14 | 11 | 0.7857 | 0.0843 | 9.315 |
+| emul | 4-fold | oncA_like_all | 2 | 2 | 2 | 1.0 | 0.0843 | 11.856 |
 | emul | 4-fold | OAF_oncA_mixed_all | 1 | 1 | 1 | 1.0 | 0.0843 | 11.856 |
-| emul | 4-fold | oncA_like_all | 1 | 1 | 1 | 1.0 | 0.0843 | 11.856 |
 | emul | 4-fold | adhesome_all | 236 | 177 | 22 | 0.1243 | 0.0843 | 1.474 |
 | emul | 8-fold | genome_expressed_genes | 8062 | 8062 | 284 | 0.0352 | 0.0352 | 1.0 |
-| emul | 8-fold | OAF_all | 14 | 13 | 8 | 0.6154 | 0.0352 | 17.469 |
+| emul | 8-fold | OAF_all | 15 | 14 | 9 | 0.6429 | 0.0352 | 18.249 |
+| emul | 8-fold | oncA_like_all | 2 | 2 | 2 | 1.0 | 0.0352 | 28.387 |
 | emul | 8-fold | OAF_oncA_mixed_all | 1 | 1 | 1 | 1.0 | 0.0352 | 28.387 |
-| emul | 8-fold | oncA_like_all | 1 | 1 | 1 | 1.0 | 0.0352 | 28.387 |
 | emul | 8-fold | adhesome_all | 236 | 177 | 11 | 0.0621 | 0.0352 | 1.764 |
 | egra | 2-fold | genome_expressed_genes | 8173 | 8173 | 1076 | 0.1317 | 0.1317 | 1.0 |
 | egra | 2-fold | OAF_all | 20 | 19 | 17 | 0.8947 | 0.1317 | 6.796 |
 | egra | 2-fold | oncA_like_all | 12 | 5 | 4 | 0.8 | 0.1317 | 6.077 |
-| egra | 2-fold | adhesome_all | 254 | 211 | 30 | 0.1422 | 0.1317 | 1.08 |
+| egra | 2-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.1317 |  |
+| egra | 2-fold | adhesome_all | 255 | 212 | 31 | 0.1462 | 0.1317 | 1.111 |
 | egra | 4-fold | genome_expressed_genes | 8173 | 8173 | 502 | 0.0614 | 0.0614 | 1.0 |
 | egra | 4-fold | OAF_all | 20 | 19 | 17 | 0.8947 | 0.0614 | 14.567 |
 | egra | 4-fold | oncA_like_all | 12 | 5 | 3 | 0.6 | 0.0614 | 9.769 |
-| egra | 4-fold | adhesome_all | 254 | 211 | 23 | 0.109 | 0.0614 | 1.775 |
+| egra | 4-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0614 |  |
+| egra | 4-fold | adhesome_all | 255 | 212 | 24 | 0.1132 | 0.0614 | 1.843 |
 | egra | 8-fold | genome_expressed_genes | 8173 | 8173 | 252 | 0.0308 | 0.0308 | 1.0 |
 | egra | 8-fold | OAF_all | 20 | 19 | 17 | 0.8947 | 0.0308 | 29.019 |
 | egra | 8-fold | oncA_like_all | 12 | 5 | 3 | 0.6 | 0.0308 | 19.46 |
-| egra | 8-fold | adhesome_all | 254 | 211 | 21 | 0.0995 | 0.0308 | 3.228 |
+| egra | 8-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0308 |  |
+| egra | 8-fold | adhesome_all | 255 | 212 | 22 | 0.1038 | 0.0308 | 3.366 |
 | hmic | 2-fold | genome_expressed_genes | 8875 | 8875 | 720 | 0.0811 | 0.0811 | 1.0 |
+| hmic | 2-fold | OAF_all | 0 | 0 | 0 |  | 0.0811 |  |
+| hmic | 2-fold | oncA_like_all | 0 | 0 | 0 |  | 0.0811 |  |
+| hmic | 2-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0811 |  |
 | hmic | 2-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like_all | 2 | 2 | 0 | 0.0 | 0.0811 | 0.0 |
 | hmic | 2-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like:none (no hmic member; N0 HOG OG0000011) | 2 | 2 | 0 | 0.0 | 0.0811 | 0.0 |
 | hmic | 2-fold | adhesome_all | 257 | 223 | 19 | 0.0852 | 0.0811 | 1.05 |
 | hmic | 4-fold | genome_expressed_genes | 8875 | 8875 | 394 | 0.0444 | 0.0444 | 1.0 |
+| hmic | 4-fold | OAF_all | 0 | 0 | 0 |  | 0.0444 |  |
+| hmic | 4-fold | oncA_like_all | 0 | 0 | 0 |  | 0.0444 |  |
+| hmic | 4-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0444 |  |
 | hmic | 4-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like_all | 2 | 2 | 0 | 0.0 | 0.0444 | 0.0 |
 | hmic | 4-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like:none (no hmic member; N0 HOG OG0000011) | 2 | 2 | 0 | 0.0 | 0.0444 | 0.0 |
 | hmic | 4-fold | adhesome_all | 257 | 223 | 7 | 0.0314 | 0.0444 | 0.707 |
 | hmic | 8-fold | genome_expressed_genes | 8875 | 8875 | 247 | 0.0278 | 0.0278 | 1.0 |
+| hmic | 8-fold | OAF_all | 0 | 0 | 0 |  | 0.0278 |  |
+| hmic | 8-fold | oncA_like_all | 0 | 0 | 0 |  | 0.0278 |  |
+| hmic | 8-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0278 |  |
 | hmic | 8-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like_all | 2 | 2 | 0 | 0.0 | 0.0278 | 0.0 |
 | hmic | 8-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like:none (no hmic member; N0 HOG OG0000011) | 2 | 2 | 0 | 0.0 | 0.0278 | 0.0 |
 | hmic | 8-fold | adhesome_all | 257 | 223 | 4 | 0.0179 | 0.0278 | 0.645 |
@@ -379,9 +396,9 @@ No p-value is used in this text.
 | oncA_like | 15 | emul | 1 | 0 | 0 | 0 | 0 | 14 | 0 |
 | oncA_like | 15 | egra | 3 | 1 | 0 | 0 | 0 | 11 | 0 |
 | oncA_like | 15 | hmic | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| adhesome | 356 | tmul | 29 | 39 | 172 | 9 | 4 | 103 | 0 |
-| adhesome | 356 | emul | 55 | 51 | 106 | 60 | 0 | 84 | 0 |
-| adhesome | 356 | egra | 36 | 22 | 170 | 36 | 0 | 92 | 0 |
+| adhesome | 356 | tmul | 29 | 39 | 172 | 10 | 5 | 101 | 0 |
+| adhesome | 356 | emul | 54 | 51 | 106 | 60 | 0 | 85 | 0 |
+| adhesome | 356 | egra | 34 | 22 | 170 | 36 | 0 | 94 | 0 |
 | adhesome | 356 | hmic | 13 | 71 | 136 | 24 | 0 | 112 | 0 |
 | all_genes | 12356 | tmul | 355 | 3474 | 3538 | 337 | 5 | 4647 | 0 |
 | all_genes | 12356 | emul | 1694 | 4277 | 2092 | 1488 | 0 | 2805 | 0 |

@@ -50,21 +50,22 @@ EVLEVEL = {"pfam_ga": "Pfam-GA", "ipr_other": "InterPro-other-member-DB",
            "antigen_hom_strong": "homology-to-validated-antigen only",
            "antigen_hom_weak": "homology-to-validated-antigen only (weak)", "pfam_subga": "Pfam-sub-GA only"}
 LOCUS_DS = ["tsol_wbps", "tsol_mex", "tsol_hua", "tsol_pun"]
-# locus columns filled by join_loci.py (WBPS: production loci; other assemblies: pending until their search finishes)
+# locus columns filled by join_loci.py (fixed round-2 rule, results/loci_next; placeholders here, same order as
+# join_loci.LOCUS_FIELDS; an assembly without a fixed-rule table stays pending_phase_B in an interim run)
 LOCUS_COLS = []
 for ds in LOCUS_DS:
-    LOCUS_COLS += [f"locus_ids__{ds}", f"locus_best__{ds}", f"locus_domain_family__{ds}",
-                   f"locus_family_domain_status__{ds}", f"locus_annotation_status__{ds}",
-                   f"locus_n_nonself_targets__{ds}", f"locus_best_tcov__{ds}", f"locus_best_evalue__{ds}",
-                   f"locus_high_confidence__{ds}", f"locus_in_adhesome_set__{ds}", f"locus_flags__{ds}",
-                   f"locus_overlap__{ds}"]
-LOCUS_COLS += [f"locus_presence_seqplacement__{ds}" for ds in LOCUS_DS[1:]]
+    LOCUS_COLS += [f"locus_ids__{ds}", f"locus_best__{ds}", f"locus_family__{ds}", f"locus_family_basis__{ds}",
+                   f"locus_annotation_status__{ds}", f"locus_n_nonself_targets__{ds}", f"locus_best_tcov__{ds}",
+                   f"locus_best_evalue__{ds}", f"locus_high_confidence__{ds}", f"locus_in_domain_confirmed_set__{ds}",
+                   f"locus_flags__{ds}", f"locus_overlap__{ds}"]
+LOCUS_COLS += [f"locus_presence__{ds}" for ds in LOCUS_DS[1:]]
 LOCUS_COLS += ["locus_data_status"]
 MAP_COLS = [f"cds_maps_to__{ds}" for ds in LOCUS_DS[1:]] + [f"cds_map_identity__{ds}" for ds in LOCUS_DS[1:]]
 FAMILY_LOCUS_ROW_CLASSES = ("OAF_member", "OAF_oncA_mixed", "oncA_like")
 NM = "not_measured"
 WPE_COLS = [c for c in MODEL_OVERRIDE_COLUMNS if c != "gene_id"]
 PHASE1 = REPO / "workflow/11_integration/gene_models/inputs_phase1/master_phase1_model_columns.tsv"
+NO_CALL_MARKERS = ("not_called_fragment", "not_presented_unresolved")   # round-2 plug-in: no SP / GPI / TM / topology call
 WORDING = {"gpi_anchored": "predicted GPI-anchored (signal peptide + PredGPI omega site)",
            "secreted": "predicted secreted (signal peptide, no TM segment)",
            "type_I_single_pass": "predicted membrane (type I single pass)",
@@ -389,10 +390,17 @@ def main():
     M.loc[~wpe & (M.row_type == "family_locus_without_gene_model"), ["sp_effective", "topology_class_effective"]] = "not_applicable_no_model"
     M["secretion_prediction_effective"] = M.topology_class_effective.map(WORDING).fillna("NA")
     M.loc[M.topology_class_effective == "not_applicable_no_model", "secretion_prediction_effective"] = "not_applicable_no_model"
+    # round-2 gene models (plug-in e17): proven fragments (not_called_fragment) and unresolved joined / completed models
+    # (not_presented_unresolved) carry NO signal-peptide / anchor / TM call; their wording comes verbatim from the
+    # gene-model table (WORDING has no entry for the markers) and wpe_effective() is not called (no topology to test)
+    nocall = sel & M.sp_call_selected.isin(NO_CALL_MARKERS)
+    M.loc[nocall, "secretion_prediction_effective"] = M.loc[nocall, "secretion_prediction_selected"]
 
     def surf_eff(r):
         if r.row_type != "adhesome_gene":
             return "not_applicable"
+        if r.sp_call_selected in NO_CALL_MARKERS:
+            return r.sp_call_selected
         if r.selected_protein_differs_from_wbps19 == "yes":
             tclass, s_ = wpe_effective(M8, r)
             assert tclass == r.topology_class_selected, (r.gene_id, tclass, r.topology_class_selected)

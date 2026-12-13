@@ -1,0 +1,90 @@
+{
+ "product_id": "Table3",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
+  },
+  {
+   "name": "kmer_copy_number_loci_tsol",
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "kind": "tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": "2026-12-13T10:48:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/57_tsol_kmer_loci.py (WP2-B, B1; S1-03 a)"
+  },
+  {
+   "name": "variant_counts_summary",
+   "path": "results/read_based/r2_variant_counts_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2ecec59e45d8ea1656da067ac130450578f34a25c7f3e5cc58f0b21da4c2c493",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04 / S2-01)"
+  },
+  {
+   "name": "conservation_columns",
+   "path": "results/conservation/named_antigens_conservation.tsv",
+   "kind": "tsv",
+   "sha256": "f92fb33e2f6414ad4f0a3e4af608d478e73ccc888e8ae1a7335219d1ac789183",
+   "mtime": "2026-12-13T11:04:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/17_conservation/21_taenia_conservation.py (WP2-F, S2-19)"
+  },
+  {
+   "name": "egg_splice_selected_models_classes",
+   "path": "results/expression/r2_egg_splice_selected_models_classes.tsv",
+   "kind": "tsv",
+   "sha256": "bd91d5a54584e2349f7651a48390d723151c6b1b02c0ce9b96ff7f7c83757c0f",
+   "mtime": "2026-12-13T10:30:45-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/06_expression/31_egg_splice_selected_models.py"
+  }
+ ],
+ "notes": [
+  "Table3: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/tables/t_named_members.py",
+ "time": "2026-12-13T11:20:03-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/Table3.docx",
+  "tables/Table3.lint.json",
+  "tables/Table3.md",
+  "tables/Table3_A.tsv",
+  "tables/Table3_B.tsv",
+  "tables/Table3_C.tsv"
+ ],
+ "superseded": []
+}

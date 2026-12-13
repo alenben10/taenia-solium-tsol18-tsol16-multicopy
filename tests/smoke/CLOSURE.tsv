@@ -1,0 +1,503 @@
+path	bytes	sha256	class	git	access
+README.md	29402	2e3b5cddf88573447f43f3043cbc21cbdb8f6c427401f9cedac2a281d88c1d72	input (bundle)	tracked	glob,read,stat
+config/adhesion_families.README.md	7772	29692148ce23b3c25dfb57da2bab9c322f06fa096d9135b4ad1a514ed054c603	input (bundle)	tracked	read,stat
+config/adhesion_families.tsv	15814	91bb6a9410bd4bbe5c2796c41fd00e639c9e7555a02cc93414a2cef9fdc58cb6	input (bundle)	tracked	glob,read,stat
+config/frozen/SHA256SUMS	181	2b2e1a400bdaa0b92c3462b29edfab09303672f65425f5fddd65ad3ac142a35d	input (bundle)	candidate	read,stat
+config/frozen/VERSION	9942	4b25dd1e51456a44f7604944df9bdcf69291a053acb840ac77a052fb5e8de363	input (bundle)	candidate	read,stat
+config/frozen/family_loci_membership.tsv	615776	59bfabf3146fd3370e6a7c05634b9e91bd2e21522e7a9be10adcdb652b5fe692	input (bundle)	candidate	read,stat
+config/frozen/family_membership.tsv	236943	7319e6208445821a6b005ddc254200d4ecfbe6f072c9388859b5b3905d7bcb62	input (bundle)	candidate	read,stat
+config/frozen/round0_baseline/SHA256SUMS	820	aa9ba01c4f784715e97ad1247090f8b945fd6e330b2778769173cc1ee55c1b50	input (bundle)	candidate	read,stat
+config/frozen/round0_baseline/adhesion_families.tsv.before_integrin_merge	15520	d50e8d9d00fe05c224eedd92444cab5e68b0de2d1d72153ab4731efc9a99ed7d	input (bundle)	candidate	copy,read,stat
+config/frozen/round0_baseline/consistency_issues.tsv	13729	cc33bd202d9413d59e982b8686ee44a3923a58022743cb991736ce9b24f42253	input (bundle)	candidate	read,stat
+config/frozen/round0_baseline/key_numbers.tsv	56650	ad62b0fba20b487f9fe2792e497e4769dbd6feeb6ffe120fe35fb854838bb3e3	input (bundle)	candidate	read,stat
+config/frozen/round0_baseline/superseded_round0/README.md	3304	03c2d8e0d8084dfcf818b4f29a7ce355aa75fffaa8ca510737071929cf01bf91	input (bundle)	candidate	copy,read,stat
+config/frozen/round0_baseline/superseded_round0/candidate_tier_counts.tsv	309	f6e69e23403886f593358d41d6d08f82a5490d192513da64e221c2899fe61c4d	input (bundle)	candidate	copy,read,stat
+config/frozen/round0_baseline/superseded_round0/candidate_tier_sensitivity.tsv	2374	f425b6a913d6a1768e46df466831dc8f961a72d64327b581ee93c4dcd22af8c0	input (bundle)	candidate	copy,read,stat
+config/frozen/round0_baseline/superseded_round0/candidate_tiers.tsv	30294	e591c34e58e2acb612b9bdbe90ca391222a012c31302427c27a7226424e285fd	input (bundle)	candidate	copy,read,stat
+config/frozen/round0_baseline/superseded_round0/tsol_adhesome_master.round0.tsv	916940	434b97e876fbeb73a1828086c3c553e7e06c76568ce5e62970ad2b4f7ecc7bc9	input (bundle)	candidate	copy,read,stat
+data/annotation/raw/ncbi/GCA_001870725.1/GCA_001870725.1_MEX_genome_complete.1-6-13_cds_from_genomic.fna.gz	5578270	7d42eafb7884f869dc90ab06cfb872470198b9bbdcec9d45aac042e5153a71e5	input (bundle)	ignored-or-absent	read
+data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz	4002501	a1f33bff6893c69affa75659cf2caa320a003e55d41d53589799bf5c99a774e5	input (bundle)	ignored-or-absent	read
+data/antigen_family/round0_snapshot/results_antigen_family/profile_specificity.tsv	368626	5b31cff60664be05680f3ce04fd44ac85651824385118b68ccc8c44036ba7ad0	input (bundle)	ignored-or-absent	read,stat
+data/antigen_family/round0_snapshot/results_antigen_family/proteome_family_members.tsv	57036	bbae3b5894e07250eb6023b96e20c873ecf466fc23b7de4ddb5d0d2affe2557d	input (bundle)	ignored-or-absent	read,stat
+data/antigen_family/round0_snapshot/results_antigen_family/proteome_oncA_like.tsv	35233	e5a2945924823d4ba83fd94c8f1cc7d94eb3750e359d8e918e9933713e9998e1	input (bundle)	ignored-or-absent	read,stat
+data/genomes/raw/wbps/taenia_solium.PRJNA170813.WBPS19.genomic.fa.gz	38504940	d2d13ce7fb6ebbaf6ea1869ca8167b6c5af574b47d9e8e6285063f4175c8564c	input (bundle)	ignored-or-absent	read
+data/interpro/adhesome_work/all_species_adhesome_genes.tsv	2909082	5d9c02b35359566134e2cb9fc6a2490edc8422886bf06404d526f81f8068c985	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/egra.domains.tsv	188265	aeca3aa59cf5b9cd1c85b457355deee80733cf192eecc3022678a106556e1aa5	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/emul.domains.tsv	197294	28cad84ba7873bda356ca8b2dd0ccd926823ae2b2be59bd5d7f80e8fe9fc9808	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/hmic.domains.tsv	219979	0bad3e5803689025270e7505e84ab5316b134c057328cfdd79f9176de96506bd	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/hsap.domains.tsv	1040592	1415a344116e45c941faf98546ffc084760f9519b0ee80272b73f54e1e6fa857	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/htae.domains.tsv	181921	838614f601d67d5bd6592a6ffab0e1e1a9f2aef694d76c1fdf9f81a7235f947b	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/mcor.domains.tsv	197371	401880264e27fc3071f4c7943ccaf2f304ea615e279d07fbd4a5949bf177470e	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/mlig.domains.tsv	1153857	9b52a91433d2b5078405c724068a9a3d258864c05c71a66a4490f413250c6dff	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/sman.domains.tsv	187426	c96e0e30b71f1839de791f04547e3c493630b56faa4f504d8a37d5fd49550ed2	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/smed.domains.tsv	366312	eda93efcf4a0704a1017dc67c383ac653d674072b2a76d4b91638a8257363c5f	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/sscr.domains.tsv	1082584	a1af2109af221903d739ec0dd55f6f7883b039339a5921c1e24c63f30d33edcb	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/tasi.domains.tsv	248185	c8c71876eee5803932586a11db828883753646cd4cca349735e4d33b8b99fd4b	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/tmul.domains.tsv	228666	2abcf5e5563a351a046dc4efe25816304c74d9de21f188b080e8e8f9a421b383	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/tsag.domains.tsv	243222	86c3d3d3f2b3d3b488bc49f016e3cd6aaa504b616e528db565d7e457d0acce19	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/tsol_gb.domains.tsv	177587	6f4972dc62e8b5a0376810eb3a6037a7f1c32a89a6e0459f65a0b1ba2183ceb7	input (bundle)	ignored-or-absent	read,stat
+data/interpro/adhesome_work/tsol_wbps.domains.tsv	187669	dacab936685f74b79d9f80ae6f307162d23aac491894c0d1ab5d24326cb9d2b2	input (bundle)	ignored-or-absent	read,stat
+data/interpro/candidates/candidates.tsv	608232	09479280cc4652d3732b260aaa4fb2cb68ef008c51397281e1a70cba0134bc3d	input (bundle)	ignored-or-absent	read,stat
+data/loci/tsol_wbps/tsol_wbps.loci_final.tsv	3444475	e1c9c4e78c698429c9519463971601ffec6bf056b634116af52c8ffd80fd8f40	input (bundle)	ignored-or-absent	read,stat
+data/orthology/mlig_clusters/mlig_cluster_map.tsv	1961869	cbc23ed178471b3fd58297ab1272488f58cf8f55423358025f75d3cfce573e6d	input (bundle)	ignored-or-absent	read,stat
+data/proteomes/egra.longest_isoform.faa	5505887	84bdafe64ff42a2ba50ccd68b1725214569cfa4a37f1db717607ad8ad8938512	input (bundle)	ignored-or-absent	read
+data/proteomes/emul.longest_isoform.faa	5734431	cfe1821c23fb80b4f40246003a34a4334f8c0485877ca5a2ecd995809e676874	input (bundle)	ignored-or-absent	read
+data/proteomes/hmic.longest_isoform.faa	5955633	ac09cbab110985ba598ec1828c86a714846714973b78763e79f6ab5d8fbb784d	input (bundle)	ignored-or-absent	read
+data/proteomes/hsap.longest_isoform.faa	12146476	57f0aa0123950fd60282b5b9a687e1c614a3494f5d4c67ffc996cbccdab11542	input (bundle)	ignored-or-absent	read
+data/proteomes/htae.longest_isoform.faa	5251648	3c3225b96187e549be17dcee3ccf3fa82feb7e4e29547c485cd87f643f44979a	input (bundle)	ignored-or-absent	read
+data/proteomes/mcor.longest_isoform.faa	5808075	0c16097e48e96fafb882f5a71ff42971813fc1efb3aac8e9d53fbaf0356e55ad	input (bundle)	ignored-or-absent	read
+data/proteomes/mlig.longest_isoform.faa	27878779	859c21c0a3b45e97b467531b198e46d9ede7b642a1c45272439002b5a2d3f54c	input (bundle)	ignored-or-absent	read
+data/proteomes/sman.longest_isoform.faa	6287140	83989626c775e7f274ae214d0efd78f73b2a3e539be5bd11719f0d651921d41e	input (bundle)	ignored-or-absent	read
+data/proteomes/smed.longest_isoform.faa	9713259	44de1f12ae2d52e480c4606b6b88bd7207d89b705dfb62b4d9361501b2d40e5a	input (bundle)	ignored-or-absent	read
+data/proteomes/sscr.longest_isoform.faa	12661497	79ebd9cbf3e79122c7f0d6e0f5c6881790c32aecd97d76ba2cad98c0b0884405	input (bundle)	ignored-or-absent	read
+data/proteomes/tasi.longest_isoform.faa	6922281	0840a62c891c3390c0df4dba5b7e747609ef08f77f60dd5efa13763a9138af5c	input (bundle)	ignored-or-absent	read
+data/proteomes/tmul.longest_isoform.faa	6323294	fa1fd96b888f4fd8d4e911e0bb2ef0370a896d6d1a6c9c5c5c67b47b07c88dd5	input (bundle)	ignored-or-absent	read
+data/proteomes/tsag.longest_isoform.faa	6783726	26a30d1e6aa817460cf17bae46655431968a27344d948e0e4e50099ddaff9e5e	input (bundle)	ignored-or-absent	read
+data/proteomes/tsol_gb.longest_isoform.faa	5371177	de4a20c9055123ae333349c718c5b1ee528ecd9d9a1bf2a32ef62b5fb7dc6d80	input (bundle)	ignored-or-absent	read
+data/proteomes/tsol_gb__tsol_wbps.crosswalk.tsv	700049	c5f6dea3b4375451c48c2d97c8ee6d6a80da345ecb22285a553a38c56070e9b3	input (bundle)	ignored-or-absent	read,stat
+data/proteomes/tsol_wbps.longest_isoform.faa	5667250	c684f0c0b3eaf37dc23703ad9dfb34fdd6999ddb110e0bc49bb846e2e12b9892	input (bundle)	ignored-or-absent	read
+data/search_validation/crossasm/tsol_wbps_production/locus_presence_matrix.tsv	1060196	8fca6d32c94ae0550e2850153fabde7f3baa9ed51dbed577d79fc6532e728f26	input (bundle)	ignored-or-absent	read,stat
+data/search_validation/rerun_tsol_wbps/loci_evalue/validation/tsol_wbps_loci_final.tsv	5648055	a0b3fae9fa46f3d1c7d5cc01a6134b7cedebefc622f077ff50badae45ee6b956	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/egra.deepsig.gff3	781534	5938ac8f0672362ffc9b47eb616ba50db004c0cbcfe78e3f5b0d157c36184a57	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/emul.deepsig.gff3	964020	ca86cd6a211c786a15fec7294e35d7b5c35099f5fc2006ad8347c8910aa11b50	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/hmic.deepsig.gff3	883482	36a9738eaa74ad3cdaaa3730dd90750f2310b3f449face081635b6ab1d2820b5	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/hsap.deepsig.gff3	1698020	d58f5ba68be8df01ad2e06d5c7984e57bec797cdf6519cff9c5365cb4935b44c	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/htae.deepsig.gff3	1112556	4aa5ce67be8d0f1b3b12054e558d6aa7f4c242513c275b493cfac2aa4adc3c8c	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/mcor.deepsig.gff3	1237678	1cbc1c9a6080f20bdc9a450c833945d1bd8c22da61f1b524873c25e8fbc92951	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/mlig.deepsig.gff3	4918968	60ac3cd80ce071e0227b90e93fc757f04e6257681987db86712a81f43574029a	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/sman.deepsig.gff3	828836	c069d1d6c72efced62d973b94cc83773f87bdc0cbd47eabb81f7ddf0c212f880	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/smed.deepsig.gff3	1589808	d03aeea6ec3d34d1fdee9a6c1464c4b904971908432721439f2b3f5201e93c00	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/sscr.deepsig.gff3	2078127	a214667f60509a5273503a44de83d11d00a0147ada0eb5576a4537ccbcf5ccb4	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/tasi.deepsig.gff3	1281598	e17a9af52a3cad3a4a92c44985ee67aa610101f7b9ac667c0674e863435ee2b8	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/tmul.deepsig.gff3	979194	ba7ecbb8af13f35d214446e7109fc9e26381b3b69d0288d9d8c3a6ef8b295fe5	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/tsag.deepsig.gff3	1272252	1b9418a2e6e685ecb314794b3e2f7917710a0fcec25308bf1decced6da1c2942	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/tsol_gb.deepsig.gff3	1012397	ea31fbf518376d46eb6866bf5bd84a0d8030492c50a68e6ab88d618e11e09cf1	input (bundle)	ignored-or-absent	read,stat
+data/topology/deepsig/tsol_wbps.deepsig.gff3	1106324	a97dd1027a9835cd6e95f480ee4315b1d130914c75535e97d9bf4a5e15b2d8ac	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/egra.predgpi.gff3	744244	67a1dcad88b872d345d893dd716c1b750469e63d4f16be0f0cf5507c81551f9c	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/emul.predgpi.gff3	922241	983fa129ce11e817ce4b2f100634821770a4ab636f4985384d5240bb404c7d68	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/hmic.predgpi.gff3	838495	32b06d5d821dd3af75af9dfab4cc4ac1a002c2f394b6a70a21465b7e4d85c615	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/hsap.predgpi.gff3	1493559	fdcbf1eb729165979ffa9ba3f580c97cb6cb295e10a6c068831679c0af2cd470	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/htae.predgpi.gff3	1086964	df14b84409d8c0880c2e848bdc6c416cbcbeb0050f627ba821b4d439ba2f36a4	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/mcor.predgpi.gff3	1187793	a7969ef9e53203f4f6d6d7ce8ef288602bb66568afd961be1105cf5bc74d0d9f	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/mlig.predgpi.gff3	4538801	0dc8894b3dad7ba3cff8019622c54fbf20490bdc9dc8d89674f958dcdc8be340	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/sman.predgpi.gff3	774610	f860722d99294409fb25ca6a049c1cfa4db2cd8763bef6522794aebfe57da6bd	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/smed.predgpi.gff3	1458581	8f7b1aa34d13655eb127f5fe2418083b884ccf5542f72f67364472bc740bcb78	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/sscr.predgpi.gff3	1883150	5474eb7cafd0e53555614461ae97fbf9853227aeb370ef87644def8218d4a4e3	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/tasi.predgpi.gff3	1232907	c4dce1d5f39905b6cdb925b514af88fe63690baa06983fa3bf4e15155041703e	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/tmul.predgpi.gff3	956696	6b814ee53e424581942f12a2f5f7b33a321f4989235904fbde9a3b18cee73334	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/tsag.predgpi.gff3	1218928	178ea58f29d139905c3c3c0e69820ad193c8b5c5768034982401b466fda3c956	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/tsol_gb.predgpi.gff3	986972	943426d77b0195469c6c6c95c044cd49b25ee3fe7cd31e9feddd7464e82a6c4d	input (bundle)	ignored-or-absent	read,stat
+data/topology/predgpi_out/tsol_wbps.predgpi.gff3	1078193	276e6bc7bbb58407e5d5f7332bb1f5f588acc8b80976d5b56aa2048210213ff2	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/egra.tmbed.tsv	302019	95cced870815e9b79d226148b8416e8583668cd432190ed5ccff4386635848f7	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/emul.tmbed.tsv	263514	e4395066738691292b4a8f5c811a9c35d8b3f1a5e2e028d446a00b199926ff11	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/hmic.tmbed.tsv	332078	198b761820ba513fadaa2745d1b61051bf1d7ecaf53f35410391b95c521a8c6f	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/htae.tmbed.tsv	228121	0d902d89515cf6314edb3df9eb3c7d87af2af4f894d792f7e7194ab5f2f58b20	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/mcor.tmbed.tsv	282390	ab9e79992070071a5c9ab101368c7f95ae7c3acd341cafa2019a9be40bf90a45	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/sman.tmbed.tsv	337306	d563f900a794b80f5cdac72d34ee45530cd03bd9b234157393bad683fddc1e5a	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/smed.tmbed.tsv	21	875b95fd759f689603aefabf4462999474238dcf34213732f4c39c7c66e866ad	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/tasi.tmbed.tsv	347199	168ac1bbcec5459a6f3181e724db84127026d05fe642e24bcae8bad7d4a9da27	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/tmul.tmbed.tsv	348773	e221d4e654f46c71cc4ff40fb02ad87027b2015feb3afa56bf5b1f25980cd228	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/tsag.tmbed.tsv	335945	d8323220348a43ab6aa854c244fecd55e8a798bd3a75cfb7ae5c170de6bd08da	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/tsol_gb.tmbed.tsv	266674	23740e6dcffede3419af7b5ffc8f7596eada9a3baba7ef97ea500a2cd471a5be	input (bundle)	ignored-or-absent	read,stat
+data/topology/tmbed/tsol_wbps.tmbed.tsv	281564	c9924bb966dc07028252312aff21a006aa95cedaa1b46f37ebd15bbfb8246715	input (bundle)	ignored-or-absent	read,stat
+data/topology/uniprot/UP001732900.tsv	7409941	31caf32bd32032b847fb913441cd81d5de825228e2ace68d39f0a6ee55049093	input (bundle)	ignored-or-absent	read,stat
+docs/COMMIT_PLAN.md	6492	2895f15156d87e19497499f8954e8e7f29587ae8a794e012b218461079e65b03	input (bundle)	tracked	glob,read,stat
+docs/DEPOSIT_PLAN.md	11383	754a0c3e6dee991d28aeaea1a6726451bbd4a7c5081c7875dae0ef142afe1ce1	input (bundle)	tracked	glob,read,stat
+docs/LEGACY.md	6211	6b6eedbcb5f54ee95083072de777bffa666fc4fd3f7d8e7ff4580246fc91ea26	input (bundle)	tracked	glob,read,stat
+docs/METHODS_STATEMENTS.md	7666	94d07a5d83fb508e188cc691c7adb6fe1ebed7927a5273040e8a18b977927d6c	input (bundle)	tracked	glob,read,stat
+docs/REPRODUCE.md	10906	9855e45693480ca17412001b4894af60b60526d188e932f2b0db37b89a230bbe	input (bundle)	tracked	glob,read,stat
+manifests/data_fcs_summary.tsv	1397	e6e8af58537a5c2e32e044fabc66c6d8614014e7ac60b46069ea80527da3c890	input (bundle)	tracked	read,stat
+manifests/data_manifest.tsv	42945	97caa88350e1450ef79b9c675e4906542ecc03647a1b7eb4877157064a9e1b4d	input (bundle)	tracked	glob,stat
+manifests/data_proteome_summary.tsv	1475	01625caf56c1f8805ab425a89d908083cc01dfced9f8fd66dae8ef9f47a3885c	input (bundle)	tracked	read,stat
+manifests/integration_summary_fixes.tsv	150163	719d0926180556e31da373217ba311e1c5cfc9a638772e4a9e5714a5c906dbdd	input (bundle)	tracked	read,stat
+manifests/library_summary.md	12404	d1656682955c3ccdfe11a4992f9c8b648dd43860697fb468b0c6bcbceeeacd0f	input (bundle)	tracked	read
+manifests/rnaseq_hisat2_runs.tsv	39004	db7a122d4367dbfb2bf304f0d6c9cd07b0cfbf12d889a8d47d31cd2aa1060441	input (bundle)	tracked	read,stat
+manifests/rnaseq_samples.tsv	46894	39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492	input (bundle)	tracked	read,stat
+manifests/xspecies_samples.tsv	43368	80a269574cb37c06b8627159d50ece606660040c30bdb63e81d940c225c50a8c	input (bundle)	tracked	read,stat
+results/adhesome/SUMMARY.md	30351	bb3be6020efb35dc045c3229494f8b2522974a1f1ad8cac4167f0ae4eb8b1a1c	input (bundle)	tracked	glob,read,stat
+results/adhesome/call_stability.tsv	52594	413b5a8f8908a8b4b3de5675babb76e210c08fdf6150cf667f10a4468bc6c5a0	input (bundle)	tracked	read,stat
+results/adhesome/comparative_effects.tsv	74946	d68d9c1663cb66009f69224f95bdc8211db19f6d75a2e31c65a7e172a396bc92	input (bundle)	tracked	read,stat
+results/adhesome/comparative_stats.tsv	11349	b205854b74c6fa3f94973804d0d8ad25bfee0408cd29e8d7f055a9fcefca655a	input (bundle)	tracked	read,stat
+results/adhesome/depletion_statements_decision.tsv	14841	ea6c7dd95e99337ca13739ac62f1be6242a2cc4f823d4535ec03489ab0ed23da	input (bundle)	tracked	read,stat
+results/adhesome/figures/fig1_family_species_heatmap_strict.data.tsv	7446	b69bc6b4d83f327a350b074c215478d5fccc2858be3668898b5b2577202f673b	input (bundle)	tracked	glob
+results/adhesome/figures/fig1_family_species_heatmap_strict.pdf	46659	cb44144d2f87e4a5e50410ec7ec97618affabb617e660a2a43c9b2bd4803deea	input (bundle)	tracked	glob
+results/adhesome/figures/fig1_family_species_heatmap_strict.png	433532	f1dd65451042d5557a93694a3c911bf6e9e9366c774c478486f88cebfaea0655	input (bundle)	tracked	glob
+results/adhesome/figures/fig2_tsol_adhesome_composition.data.tsv	934	80bdb169c6812571310ef249b1079390417d628daa612fd336c99ca2d2a3c1f0	input (bundle)	tracked	glob
+results/adhesome/figures/fig2_tsol_adhesome_composition.pdf	19328	d03167d817bf4276c873f61491f0f6a6e5d76770cd3a01906b46909da2d7f657	input (bundle)	tracked	glob
+results/adhesome/figures/fig2_tsol_adhesome_composition.png	185307	cd469bc8b322f82cc9730db7810beab9af1650615ba1297a0419fe89b50327bc	input (bundle)	tracked	glob
+results/adhesome/figures/fig3_architecture_schematics.data.tsv	8052	60bf8a7826db904b7e608b5389ac7c4a7fea719f5e2ce2f60b86ee24007c2502	input (bundle)	tracked	glob
+results/adhesome/figures/fig3_architecture_schematics.pdf	38075	43dc93a3e067f2a2cf08b026d60dbf9697d03abf97b2bb2525e7069537cc9dd2	input (bundle)	tracked	glob
+results/adhesome/figures/fig3_architecture_schematics.png	223739	76ff5b7eb78d97edf151f6dd7d08eb3c3e81b5469f55fe1ff64d891f7e9477f7	input (bundle)	tracked	glob
+results/adhesome/figures/fig4_tsol_adhesome_expression.data.tsv	32883	fb63b71c3b613cc43050f6ddcd8a34eed6d62aace24f5bccc9d7bfbb94a5e891	input (bundle)	tracked	glob
+results/adhesome/figures/fig4_tsol_adhesome_expression.pdf	41333	07eeef565e9797449cc7fa6529599e6340643e7743707d8458584472a3bd22e6	input (bundle)	tracked	glob
+results/adhesome/figures/fig4_tsol_adhesome_expression.png	489745	e88003fb00c92fac80734c55053616009446637c3e02b915427c27e42cd43082	input (bundle)	tracked	glob
+results/adhesome/figures/fig_counts_on_tree.data.tsv	13393	579d8dc71bd508e48dc4e9f95b3e243e45b7d4ccb5b8da047ed9e04444ab556f	input (bundle)	tracked	glob
+results/adhesome/figures/fig_counts_on_tree.events.data.tsv	134	b989cf136827a75752b0b58f8831e0a9d81a59e4a00e89726292c464a3861d60	input (bundle)	tracked	glob
+results/adhesome/figures/fig_counts_on_tree.pdf	48122	dcd6818b0a60ed76c84862dcc620cb5a498106380a2b08886af3f486dda5ab06	input (bundle)	tracked	glob
+results/adhesome/figures/fig_counts_on_tree.png	269338	b40c79c87a4018e19dff5502827b8a3b29444e236cee48f647ede4d5d3ec386b	input (bundle)	tracked	glob
+results/adhesome/flatworm_core_completeness.tsv	3256	0c3e9364af7243db3c1be8f7414d89a2b2894178649f3cdcc1da5a527a57b271	input (bundle)	tracked	read,stat
+results/adhesome/ips_ascertainment.tsv	34886	94d12830de832c68e76fda246ce0550cbaa60ba69676eeb1db60e78731808e03	input (bundle)	tracked	read,stat
+results/adhesome/outgroup_polarity.tsv	45558	6759faceeae85356d8869fc8cdd30315180dfdc743c0565d9ace8c5164447060	input (bundle)	tracked	read,stat
+results/adhesome/proteome_completeness.tsv	857	035dc8a3093820bfb740d74808cba5fb3a68307a4a419903486a92cdd8a07ae3	input (bundle)	tracked	read,stat
+results/adhesome/tsol_adhesome_genes.tsv	422235	27deddf4b40c10f13e6f33eb3838b28cd87d187651f5640caaf1d52898444113	input (bundle)	tracked	read,stat
+results/antigen_family/SUMMARY.md	90315	b758ce3dcc55f82d5ef669bf01f5b664bafaa90c887c54cd3f44bdcfdc998759	input (bundle)	tracked	glob,read,stat
+results/antigen_family/absence_statement_by_species.tsv	7111	db3b5cb4e03d14c2c56519f1fceee438e49fe0464c8535a1d33e86a93f0800a3	input (bundle)	tracked	read,stat
+results/antigen_family/detection_limit.tsv	504209	7a5db06ea5914baff1f83ab84ce2c8a16fb0f3cc5dfc17c5f6559c03d1fca6bb	input (bundle)	tracked	read,stat
+results/antigen_family/extra_species_family_counts.tsv	3490	8366fd206352d204f271beb27979964a0d839e84323bdf2104a150050898e383	input (bundle)	tracked	read,stat
+results/antigen_family/family_copy_number.tsv	8532	c74f0b04746da6a538c9cdb68dfaddf23fff232d1e250025159c8b82ad3d9227	input (bundle)	tracked	read,stat
+results/antigen_family/family_counts_by_species_r1.tsv	4440	dcf813deb14b5ecada4004cb0ac6c20af43c66da6d3d076ef3eba16174370318	input (bundle)	tracked	read,stat
+results/antigen_family/family_loci.tsv	573298	ae9cfed0f1e1daf1d5921729da4ed77d6cc9cd0af80b344459ac250eca2b9485	input (bundle)	tracked	glob,read,stat
+results/antigen_family/family_seed_set.tsv	25063	f6a70229d24ad6156cd3fbc999256fa64fd65ceaf583a8a6065f0eb241ca7ad6	input (bundle)	tracked	read,stat
+results/antigen_family/figB_tracks_data.tsv	4222	9ea76ba8b8d3c5de72d388c242d364fb2ebf1e017a572a65128333e5aa091375	input (bundle)	tracked	read,stat
+results/antigen_family/figB_tsol_locus_map.pdf	32721	afb99b82e6c39b8c9e930fd86410762bf61202f7d1f2ed7e700c9afbe2e6c585	input (bundle)	tracked	glob
+results/antigen_family/figB_tsol_locus_map.png	468227	a67b5c78dfaf94688bd0454a839e06c166a64eeb7df863496bbc7728a2ad49a6	input (bundle)	tracked	glob
+results/antigen_family/figC_gene_structure_rnaseq.pdf	286746	bca60c6c563b81a64f05ef2287b97be837216262abf38b01fc702ce414dad269	input (bundle)	tracked	glob
+results/antigen_family/figC_gene_structure_rnaseq.png	441840	ce91ad4ed8a973d03d96e599b705ed53e076b1d3236668a7173b4be91f126591	input (bundle)	tracked	glob
+results/antigen_family/figD_variant_map.pdf	24893	4e6195fb61ef881bc884f4059fd3e26dc448e24cf41cebeefd1af0c95306c826	input (bundle)	tracked	glob
+results/antigen_family/figD_variant_map.png	154716	fe6f98dab21bb235d8b94b5545da7d2cfc68b61eb02790da3d42888e051c7443	input (bundle)	tracked	glob
+results/antigen_family/figE_fn3_unit_clustering.pdf	56510	98db42dd3c99c2f51aacd929e3c35e4c6ac8729f007fed83a2cc30780b78c30b	input (bundle)	tracked	glob
+results/antigen_family/figE_fn3_unit_clustering.png	501603	b88b8ee79365fc2af2d691d7a871abe3e9ac1f455ddb840e970486b438d0b143	input (bundle)	tracked	glob
+results/antigen_family/figF_recall_calibration.pdf	28529	aa721a531b23d6f7d49916558d614b339930221caa3b3507218472bfb0606be5	input (bundle)	tracked	glob
+results/antigen_family/figF_recall_calibration.png	238374	6be0a699b5025c4f3e8cee8d0ee86c3f9d1b87c1ac8c563752677c8eac064548	input (bundle)	tracked	glob
+results/antigen_family/figG_array_synteny.pdf	44972	296a5b4282c5e027500828ac76082167ef6f46a0c0081cc737411a4286370ae0	input (bundle)	tracked	glob
+results/antigen_family/figG_array_synteny.png	799918	d7ec8e77d51ed6a5292572b4fa06c79dfe0bb4d20861a492d69a5b403cf556b3	input (bundle)	tracked	glob
+results/antigen_family/fn3_cluster_summary.tsv	342515	cd8516d9a38864a641c612ce60b6b655871b9b1b3c7f2505a4362f4d7b2ddd52	input (bundle)	tracked	read,stat
+results/antigen_family/fn3_group_discreteness.tsv	1329	a42c5af94190c008fdd505358cb11f35ff908341e29829ebf0ca29775bc9a581	input (bundle)	tracked	read,stat
+results/antigen_family/fn3_reference_vs_clusters.tsv	7166	c1d6b3155afd23b3cf1247c032812a4c0dbafdbd342045e97e6a4bd0b98d4e7d	input (bundle)	tracked	read,stat
+results/antigen_family/fn3_type_bottlenecks.tsv	25778	7be6abfd6f3e33383b036a848978e5f509f651509f8b25a8c63de511427e4e86	input (bundle)	tracked	read,stat
+results/antigen_family/fn3_units.tsv	1577320	a053aa4528b68d6fcc5b2b52bf610c2b753a98602bd6a737fd10c18f8ee5e9b0	input (bundle)	tracked	read,stat
+results/antigen_family/isolate_variation.tsv	35682	f0e89fd24ecd6ad0b2bdb4d43982db6e13f1a8dbc7144502f325940467313a40	input (bundle)	tracked	read,stat
+results/antigen_family/locus_membership_r1.tsv	664737	3e00a5f0311b83526edbaee02f4b8cad8d2e4cbd7fa544981529a38db9464654	input (bundle)	tracked	read,stat
+results/antigen_family/locus_membership_r1_supplement.tsv	10124	5346d98484d79ff3d2e2e356cb70b68d4f1cd4303db6cc5176407d690f6aa6b8	input (bundle)	tracked	read,stat
+results/antigen_family/members_without_locus.tsv	217882	9a19ca8c612bb4e5aaa31629be2597a10bd71ac0e3c1bb3dfe626d543b56b4be	input (bundle)	tracked	read,stat
+results/antigen_family/membership_minscore_sweep.tsv	10274	414e3b922bcbff5cd20329e3d5301fd899a38b16c174488ceab6f820f003fa33	input (bundle)	tracked	read,stat
+results/antigen_family/membership_old_vs_new.tsv	54298	82657fd310e20dddf3897880f4e5be05ec5474232867d18f2cb73784945f8e63	input (bundle)	tracked	read,stat
+results/antigen_family/membership_wbps_gb_concordance.tsv	8041	37aa775e54a5f04d7f0a9548b8302cce563a377607283d800ef4153e8f17bd12	input (bundle)	tracked	read,stat
+results/antigen_family/nontaeniid_OAF_like_candidates.tsv	85230	ed4f7dc2884919a9c66d3ef20b9eb4ff90b1b896547104c9a4a2f48bf8db11c1	input (bundle)	tracked	read,stat
+results/antigen_family/oaf_named_type_counts_by_species.tsv	1129	4e69b81e07e65492bd87e95711d00a56c2e1823960e654035bb9a405b7e5067a	input (bundle)	tracked	read,stat
+results/antigen_family/oaf_orthogroup_OG0000011_r1.tsv	20522	c65f0de963a6c31eb8eb0fde116bc9aefe4224b6aac66b7389fba7fab62020cb	input (bundle)	tracked	read,stat
+results/antigen_family/phylogeny_r1_clade_stability.tsv	31088	a78ee5f2fc26fd194323afad54829e24ca108c63a8083e7ff4bc78d75dc5cce8	input (bundle)	tracked	read,stat
+results/antigen_family/phylogeny_r1_splits.tsv	685924	9e4ef265c17558613813fbe02c6eb6fc526b3aeb11cda7e7b6fece6152f091c3	input (bundle)	tracked	read,stat
+results/antigen_family/phylogeny_r1_tips.tsv	148041	afc0f653ef178a51d1470b7f690823cac4eaaedf6dead812e3a12faca85b7140	input (bundle)	tracked	read,stat
+results/antigen_family/phylogeny_r1_tree_figure.pdf	149562	15db907380b58fd1d90d49fde47fc6a7e513728197552a6ce88aab71c0827763	input (bundle)	tracked	glob
+results/antigen_family/phylogeny_r1_tree_figure.png	791481	8e444c95330e921229b36b488d547b972919f8d91dd6b7bb220ae4620a6d0980	input (bundle)	tracked	glob
+results/antigen_family/phylogeny_r1_tree_figure_data.tsv	34486	6dbebecef6ce41ca379d8afb45e3692a1f37adddedbaae6739b51efe16010e0f	input (bundle)	tracked	read,stat
+results/antigen_family/profile_specificity.tsv	715586	3005776a068d437eb252ee92dd3edc493af8bb6038dea2c3dc0835a4d08ed639	input (bundle)	tracked	read,stat
+results/antigen_family/superseded_round0/README.md	1666	7966c240088794fefe7cb0706ca9a9f3b6df5d5ead2893a27dae1111540ec726	input (bundle)	tracked	glob,read,stat
+results/antigen_family/synteny_groups.tsv	169859	bdedbb56c23a81394c4dbad73f46870a9c825781b8c247dd4f6f2232dc03a677	input (bundle)	tracked	read,stat
+results/antigen_family/type18_type16_array_structure.tsv	972	23010f8ea55d4e82ac13570c5e33ae21b7aeca5ee9fa08e5905c119a02f9f7b8	input (bundle)	tracked	read,stat
+results/antigen_family/type18_type16_copies_by_species.tsv	3182	b886a9cc08f317dd8b5136d497214f0026a265fbb0d1a9dd2cc6895f62d22756	input (bundle)	tracked	read,stat
+results/assembly_qc/completeness.tsv	1917	3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5	input (bundle)	tracked	read,stat
+results/domains/egra.pfam.tsv	2780297	31aa0a5b74aedc0ed6b82aec74763f0a4b6c4ab21942f03a7cdeb466c33019d1	input (bundle)	ignored-or-absent	read
+results/domains/emul.pfam.tsv	3177117	f0037512f9ab26885d7ef093aca792fa9df5118ffe9b86daa1cdc9bd91dc49b6	input (bundle)	ignored-or-absent	read
+results/domains/hmic.pfam.tsv	3239231	1c51bd1ed89dc65a45bbbc63dfac633db8d19a6c8f7eaf1635527962f2afd353	input (bundle)	ignored-or-absent	read
+results/domains/hsap.pfam.tsv	10631076	bbdbd55dbb3ae73c777b895df40a4407447f4493823c11f237e9b95a25b0f683	input (bundle)	ignored-or-absent	read
+results/domains/htae.pfam.tsv	3050257	e012d55165d92d91109fec8c2e86cd8532437c01f4ecdfbd994fa3441f10d766	input (bundle)	ignored-or-absent	read
+results/domains/mcor.pfam.tsv	2978964	34604b3e80a302406c900c1465290d417c6462e7c33a70cae7fcac7102d29e8c	input (bundle)	ignored-or-absent	read
+results/domains/mlig.pfam.tsv	17427270	7186ea7c17d70504c38897f459b2dc6b896cc8c5fbd58bbb060c9e8cd344eae2	input (bundle)	ignored-or-absent	read
+results/domains/sman.pfam.tsv	3160928	4a5502f7b31e7c1adc70d887ff364bece7a8f3f69dd0e3416c1b437721e67c87	input (bundle)	ignored-or-absent	read
+results/domains/smed.pfam.tsv	5646577	3aa28336a926a0dbd225e6a353cbf2402866095d0a7c0922da51e72242600b8e	input (bundle)	ignored-or-absent	read
+results/domains/sscr.pfam.tsv	11399998	5f6fb53936bac904ddf20f0dc2a85757f8593b9f253a1eb2318f392b3ccf3a8f	input (bundle)	ignored-or-absent	read
+results/domains/tasi.pfam.tsv	3644429	41e9c63c413605bcde1bcf6065e1ed05c954b162bccca4b2d2f4e9bbad66f784	input (bundle)	ignored-or-absent	read
+results/domains/tmul.pfam.tsv	2993106	92cb7b8674fe0f1f0fc456b94024fc8048f65f70854b7841dd4221292d23ecc0	input (bundle)	ignored-or-absent	read
+results/domains/tsag.pfam.tsv	3560234	87e2923b8419cf9f1fe2f7b477a256d332888d09b7eaf70ab352943cbda43c95	input (bundle)	ignored-or-absent	read
+results/domains/tsol_gb.pfam.tsv	2946727	9203a019d5f0218e205fc2186af43258460ebfb7954aa09bf592dff1c70c590b	input (bundle)	ignored-or-absent	read
+results/domains/tsol_wbps.pfam.tsv	3174691	de9c01fa4f0fa32e6845445fcbe0caffb73d26ca5dd66684f38fa18d03153ba3	input (bundle)	ignored-or-absent	read
+results/expression/SUMMARY.md	45636	140709a34fae10917773d7410abe587385bcc3e48d8944533da33d82c02155d8	input (bundle)	tracked	glob,read,stat
+results/expression/activation_response.tsv	2568832	cfc2f53129dba7c2a3a84ec9b5d40f90defeebb0cb47183e0c91ac2f4c2b26f9	input (bundle)	tracked	glob,read,stat
+results/expression/activation_response_counts.tsv	318	676863e9dab00aae673e06e5be123b053ccdc4f8514dd10f0da54bb7eadb235c	input (bundle)	tracked	read,stat
+results/expression/de_results.tsv	49219867	1766a8fe3f565294b48ef52fcdc215df771e3c14d61770b320879e0c6012de7e	input (bundle)	ignored-or-absent	glob,read,stat
+results/expression/egg_background_composition.tsv	6262	d5bd3708d61ee9be8e9b0d0ebb9a100ac65cdbf21c62cdd1203a3d875e57905c	input (bundle)	tracked	read,stat
+results/expression/egg_detection_power.tsv	733675	7e81d1acbf4527ae658a803639f81a71de63df695168bff161bac489db17c1dd	input (bundle)	tracked	read,stat
+results/expression/egg_evidence_class_definitions.tsv	7191	760e08192de5f8fe7ccbc51ee6d5c552b3b52c728c6a9c47a1c9f9c45bf7dd3f	input (bundle)	tracked	read,stat
+results/expression/egg_evidence_genes.tsv	7809752	80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583	input (bundle)	tracked	glob,read,stat
+results/expression/fig_egg_evidence.pdf	129593	70b80cf7f0a0a22de03294d2206f15f5290d1a90a8c63e30fdff0eb67fef3ba4	input (bundle)	tracked	glob
+results/expression/fig_egg_evidence.png	524182	80ae7b30ce6c3b9800de9b271fef177d55c59bf7094896ca6344fbe195e980ba	input (bundle)	tracked	glob
+results/expression/gene_stage_summary.tsv	3824323	e3977766b2697d52e605bf65f22c9169520ccb0a1540b2e55530613cdab1d304	input (bundle)	tracked	read,stat
+results/expression/qc_summary.tsv	9043	5048ad84f1bfd50d8282b7807c870e0393745f10b3a72d809d7c85137023f8bf	input (bundle)	tracked	read,stat
+results/expression/salmon_collapsed_identical_genes.tsv	269	5a60456baba14f2ad6597a13b47fa03f5597196d8b8c2c91304ada5bc0a2ba58	input (bundle)	tracked	read,stat
+results/expression/salmon_gene_tpm.tsv	2887681	77928fcc24cb20f36e29f46219fd6135fa185dd677abf6abad6a3f2ce097f652	input (bundle)	ignored-or-absent	read
+results/expression/sample_pca_correlation.png	256458	19826f148e871bd579eaf61ec8f03afe8fa4f5ab0ed0a9cfa87c114a388a1c9a	input (bundle)	tracked	glob,stat
+results/expression/splice_evidence/SUMMARY.md	80812	30719e7cec64b5525393ca79614854f5e5a17e4489bc47cbaed681833f0c8268	input (bundle)	tracked	glob,read,stat
+results/expression/splice_evidence/est_libraries.tsv	1242	e35f902fbd392f19703adf938e81b46fd408adba28a05a03c2f20f50d61fabbf	input (bundle)	tracked	read,stat
+results/expression/splice_evidence/est_library_locus_share.tsv	1062	92879f4e65e113d78ca399d7a1686cd07702ecabad004860995833093c126778	input (bundle)	tracked	read,stat
+results/host_interface/SUMMARY.md	36910	bab0199dd402dd36acf7752da28c3f1f383d76d62f56d0656c078ba134735576	input (bundle)	tracked	glob,read,stat
+results/host_interface/egg_interim_vs_calibrated_crosstab.tsv	3621	7936e2ca829767426a951399dada9f079145d612261b5262c75e5fdb937f5e1f	input (bundle)	tracked	read,stat
+results/host_interface/egg_results.fragment.md	14987	aebefebca151479c876ba169e9629ead171d0426554dc5b7f5855f6700bd7596	input (bundle)	tracked	glob,read,stat
+results/host_interface/egg_specific_genes.calibrated.tsv	17882	9d1d5216160d7c8dfd6256c690ea54fc8cd6fce16d417656289d6482aa774fd6	input (bundle)	tracked	glob,read,stat
+results/host_interface/egg_specific_genes.tsv	1111353	ff2d3884a82979303bc6dd97f7854351771742b281d0b02c55409ccbae8bbe04	input (bundle)	tracked	read,stat
+results/host_interface/egg_specific_secreted.calibrated.tsv	14455	3b5ebac8a579efa0050c3bdbaa78a473a04ddb56c8c8002e42453f853c10bafd	input (bundle)	tracked	read,stat
+results/host_interface/panel_calls_same_rules.tsv	21111	5401abe7c0346bbad047e065b8182236b2995d578901649cf1b5314c96946a69	input (bundle)	tracked	glob,stat
+results/host_interface/panel_counts_by_species.tsv	70979	c6e9ca34cf733339a826713dfbd8704cb402b77abd103775fddcc660b654929b	input (bundle)	tracked	glob,read,stat
+results/host_interface/panel_tsol_genes.tsv	55589	9c0e1047374c2b0987a3d3eaa556a657b643d59a7da62453c922f2d12fa685ce	input (bundle)	tracked	read,stat
+results/integrated/SYNTHESIS.md	54316	d4abcffcfa14108fe07131ffb7e9caa8d49344afd2862413e4b67f21bea88f4c	input (bundle)	tracked	glob
+results/integrated/gene_models/WPE_REPORT.md	31972	a15e9ec0b6aaa61ea56b5ae92cba1ee6cb44aa5bd658c7c0d530cb03b09de063	input (bundle)	tracked	glob
+results/integrated/gene_models/alternative_models_not_selected.tsv	15201	c4b4ff7f2c40853f115138781d9faaaee266e0b89d16e519beb7e5969b253126	input (bundle)	tracked	read,stat
+results/integrated/gene_models/family_member_table.tsv	190526	61ac17360053e844aeafe68b0257632aba4b3eea497ed0cd2bd7f888cbcff125	input (bundle)	tracked	glob,read,stat
+results/integrated/gene_models/family_member_unrowed_loci.tsv	441	543499f1f10998248944fff229bbb236de288e84bb13803c369fb8ac5314a391	input (bundle)	tracked	read,stat
+results/integrated/gene_models/intermediate/models_all.tsv	64586	78bfecc52df19c59861cd2b1880d587d13cd728c30370a981b1c14e479bafb42	input (bundle)	tracked	read,stat
+results/integrated/gene_models/label_TsM_001089500.tsv	885	bcab96bb7fdc61265d2e2e761914ad881240063708f38f3759257ceb596f8e95	input (bundle)	tracked	read,stat
+results/integrated/gene_models/model_evidence.tsv	57277	623f2b01ee36d7de0ad3121546c4d5cf5ebd5f12b11056c84eaeb12e41d80b9d	input (bundle)	tracked	read,stat
+results/integrated/gene_models/model_features_all.tsv	34127	4977fab24be677f2da89a22353555f44c7fb780478e4b4a531a8399b7a45d6d7	input (bundle)	tracked	read,stat
+results/integrated/gene_models/model_integrity.tsv	30321	168acd6e8bf89f047999ba354bbf290e712d588b2472961d731c6e4640c80144	input (bundle)	tracked	read,stat
+results/integrated/gene_models/model_intron_evidence.tsv	74805	1f6e78ec3c5f0c0663633e7337e0d686e2a37f62a0acd175b21cd492c1e068fe	input (bundle)	tracked	read,stat
+results/integrated/gene_models/model_selection.tsv	58309	3206c83ce5005aa70bca3c2d6b8d8afd9fdb5ba4eb39a4dd3b22915b69e417ec	input (bundle)	tracked	read,stat
+results/integrated/gene_models/models_for_manual_review.tsv	12274	00230b828fada2a0d77661f6642c9642fefd8caa8312834dd4b38765e5047a0d	input (bundle)	tracked	read,stat
+results/integrated/gene_models/named_integrity_checks.tsv	2850	64cfb4320c2ecd85775007daf33be366b648b9c8393caead8fecef325ec3e498	input (bundle)	tracked	read,stat
+results/integrated/gene_models/named_model_checks.tsv	10439	7ad315269e3bbdbc002510e785fe5d1e7190ccfb4807bd391de7e76e5fb2a949	input (bundle)	tracked	read,stat
+results/integrated/gene_models/nomenclature_label_occurrences.tsv	25786	bd28e8a046032224a10a6bf85afc12271d4909608cba17dbe63e3eb4b04adc57	input (bundle)	tracked	read,stat
+results/integrated/gene_models/old_tier1_fate.tsv	7036	8350e9329459b2ae7f70d1af9a8a1a44d8c7bd87446d653480fdd1d0e75e8060	input (bundle)	tracked	read,stat
+results/integrated/gene_models/revised_model_features.tsv	62891	ebe27a2b56a39c30d85728341bb8530d9ea55ffd62f7a9f9d0e1626ba9f1c113	input (bundle)	tracked	read,stat
+results/integrated/gene_models/selection_changes_after_lead_review.tsv	442	7a42673c0fe7180b4a6f131d2fd17589b4d6540c029abcb92b120c8c1674fbdf	input (bundle)	tracked	read,stat
+results/integrated/gene_models/wbps_vs_curated_models.tsv	14083	970ead65db9cc5e01a5128d1de8d19eea14d16d5908d2e49af7b8f9e0a50c416	input (bundle)	tracked	read,stat
+results/integrated/gene_models/wbps_vs_curated_summary.tsv	1147	7460cc04948b727fdaf28e1b83d5f8bb9530d10dacaea5d9f9d956fb6807c9ea	input (bundle)	tracked	read,stat
+results/integrated/superseded_round0/README.md	3304	03c2d8e0d8084dfcf818b4f29a7ce355aa75fffaa8ca510737071929cf01bf91	input (bundle)	tracked	glob
+results/integrated/work/assembly_map/tsol_hua.sam	1512262	89aaa6539f58d65babbad8782684e0f344d09260e3106c56408be2ce860e8f8d	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/assembly_map/tsol_hua.sam.query_sha256	65	a52eade8f2cb977fc3d68a5aacc855dda6d2726a893ae028307b77eb295f07ac	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/assembly_map/tsol_mex.sam	1334079	ad048243d7805cc33b2de642557afb48966fcb4c9210779d209a836cd0921b6b	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/assembly_map/tsol_mex.sam.query_sha256	65	a52eade8f2cb977fc3d68a5aacc855dda6d2726a893ae028307b77eb295f07ac	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/assembly_map/tsol_pun.sam	1512928	f71d21ed136fdd6b6e521e932cdbf83b8bd1fbe717f6ce0782b915fc7e3ad892	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/assembly_map/tsol_pun.sam.query_sha256	65	a52eade8f2cb977fc3d68a5aacc855dda6d2726a893ae028307b77eb295f07ac	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/crosswalk/gb2wb.tsv	3002422	4f7640289682db39920fddf4ded875c67c2b8b4d2698004194a4fc9700107c9f	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/crosswalk/gb_cds_vs_wbps.sam	17627466	8bc7e9b0bf5edd89af2d04ca050be7eb4a79288008ab168d87bca030b4880345	input (bundle)	ignored-or-absent	copy,read,stat
+results/integrated/work/crosswalk/wb2gb.tsv	3074322	4aff5139a06398bb2240bea0c75fc99b8c307bac97246cbaf14634a53b11539f	input (bundle)	ignored-or-absent	copy,read,stat
+results/loci/wbps_controls.tsv	4155	73177099a531d1ac6d6bb95b9ef341f80248dfcdfefd99b2b362a13b261f9952	input (bundle)	tracked	read,stat
+results/loci/wbps_validation.md	16946	8a6a00a031621ddbcadf1cee6711fbf28958418b450d1935dd87869ebfcbb8c9	input (bundle)	tracked	glob,read,stat
+results/loci_validation/bench_boundary_tsol_wbps_production_evalue.tsv	4161	3dc51194b5c63885253aef36252fe3ccd4d63e5a3be39a61f3b3a2cde61e3bae	input (bundle)	tracked	read,stat
+results/loci_validation/bench_curated_tsol_wbps_production_evalue.tsv	9263	d25477c34c2cc5af06de21cd0b50d463f1eda2fdb25587d19f1a24b1697ba132	input (bundle)	tracked	read,stat
+results/loci_validation/bench_exon_recall_tsol_wbps_production_evalue.tsv	16677	aeb3a72981f0d9632d0707ded58577f85247fa557c8112e9d6c841d731509bc6	input (bundle)	tracked	read,stat
+results/loci_validation/bench_family_precision_tsol_wbps_production_evalue.tsv	7344	1fdc98492c4d216f3b00f0590f59003d3b6f9d8f608eb0c30831dd9d841807b2	input (bundle)	tracked	read,stat
+results/loci_validation/bench_gene_recall_tsol_wbps_production_evalue.tsv	72701	eb5361d5c3f88e12f4ad58af801c9125e3ec5401ffb81d6e4aa455d0b60b1001	input (bundle)	tracked	read,stat
+results/loci_validation/bench_split_merge_tsol_wbps_production_evalue.tsv	1207	ffb4fb3e66b9d06bc6aeccb7d32b009047d10c6c6a508d039eae1eebb8181b43	input (bundle)	tracked	read,stat
+results/loci_validation/bench_summary_tsol_wbps.md	25782	12e585517d3f1c0386b08c2730766b34f1f2da61218e833de9206bc97990cd56	input (bundle)	tracked	glob,read,stat
+results/loci_validation/bench_summary_tsol_wbps_production.md	13078	61a7b076dcbcf9e6a9c393c172560853b72f45946a06890b1570eaf1ae64720e	input (bundle)	tracked	glob,read,stat
+results/loci_validation/bench_summary_wbps_partial_dev.md	25550	db1484e75763072b4a646a191dd879f8e00994b396e6439e389bc0848dce3200	input (bundle)	tracked	glob,read,stat
+results/loci_validation/classes_confidence_tsol_wbps.md	4461	efde30c188632db9fa21a79439620b9c1024158d59e085dd70ef798e8a86ef37	input (bundle)	tracked	glob,read,stat
+results/loci_validation/classes_confidence_tsol_wbps.tsv	4825	68cabbefa1ebd9007297a750dde40d790ad616958991b77772d6102a5bed76f2	input (bundle)	tracked	read,stat
+results/loci_validation/classes_novel_hc_tsol_wbps.tsv	9023	2fea79c38f021b12c288411fe9fe0f354ebc6cd5233101d279eaee70ce2a75ed	input (bundle)	tracked	read,stat
+results/loci_validation/crossasm_README.md	8811	e7506c7e4263a8a71760f62129f1430b9026f22d0529929b296866346dd5bca8	input (bundle)	tracked	glob,read,stat
+results/loci_validation/crossasm_tsol_wbps__vs__tsol_hua_summary.tsv	40901	7c89a4a65dbb35dc23ff15d8f3e8d5c1afc05379ce1bcb2f1a521c9e7ac38173	input (bundle)	tracked	read,stat
+results/loci_validation/crossasm_tsol_wbps__vs__tsol_mex_summary.tsv	31929	f5a1913a9e0676bead2b4223570e2cc38238788c136d9b2480d3d79effb9073c	input (bundle)	tracked	read,stat
+results/loci_validation/crossasm_tsol_wbps__vs__tsol_pun_summary.tsv	41819	be6fd697aade1deb1ec8d809fbf4461da200f4756cea020d1e86e08c96b9c5ae	input (bundle)	tracked	read,stat
+results/loci_validation/negctrl_design.md	6388	69c24bdd139556630f917a6a1159a9893c389bff05720ccdc9d3f2d7ce563aeb	input (bundle)	tracked	glob,read,stat
+results/loci_validation/negctrl_summary.tsv	14845	c30b1edea1a9ca2e1062e89a3052b1fe6cb0c58a4838da696e35d91fdfa42484	input (bundle)	tracked	read,stat
+results/loci_validation/saturation_uncapped_check_tsol_wbps_ALL_RUNS_pooled.tsv	907	de07c76d0c9c1e17e67f91010ac8197797e84dce041c4b515412a32bdb0ca562	input (bundle)	tracked	read,stat
+results/loci_validation/te_filter_README.md	6915	fc6ba77d09bbd8af1a855bc22f4223d421b028cec90c51eae08c08c3f2ae0e2c	input (bundle)	tracked	glob,read,stat
+results/loci_validation/te_filter_tsol_wbps_loci.tsv	1637419	9523c7ab58c7256e06676cff5ee6c25510de2da4013c7f1999a165db88dc291c	input (bundle)	tracked	read,stat
+results/loci_validation/te_filter_tsol_wbps_summary.tsv	6116	d5585aaa75b08836c628bb4a1c977bd1b803809ca74c0625527e9442e353dfef	input (bundle)	tracked	read,stat
+results/loci_validation/thresholds_bitscore_derivation.md	7374	e9a763db61965e0f5e9d8f023ea39b85c8ac04cbabe30e3ac65ee502af37818d	input (bundle)	tracked	glob,read,stat
+results/loci_validation/thresholds_bitscore_derivation_pilot.md	7244	8e9f028187b5df5d24f39476670f08bc24ce71751aedb5485b8cf49a6e00e63e	input (bundle)	tracked	glob,read,stat
+results/loci_validation/thresholds_bitscore_derivation_tsol_wbps.md	7396	e4f38af3e3286db986d4bf34a42b3df90651dc8471a0561be7496e94ec3fa339	input (bundle)	tracked	glob,read,stat
+results/loci_validation/thresholds_bitscore_derivation_wbps_partial.md	6064	a6b59babaaa98934d9b0170f67e2e316724d9f40641e47ddae2668cb94270855	input (bundle)	tracked	glob,read,stat
+results/loci_validation/thresholds_effect_tsol_wbps.tsv	12280	9b45b540145196499c93c6e49963baf201c8c7919359de54d391761049625233	input (bundle)	tracked	read,stat
+results/loci_validation/thresholds_effect_tsol_wbps_loci.tsv	172314	0f4f022d6c6efe118c79925afde341e61118c3e4c99ff8fd3fc95fe52f475f84	input (bundle)	tracked	read,stat
+results/orthology/SUMMARY.md	35976	a8fccb948fe8710fa5fd78921082a3a556679883f7ef03a86c34d0c1b5273dac	input (bundle)	tracked	glob,read,stat
+results/orthology/adhesion_enrichment_tests.tsv	3480	adf3877d1620047ab9724a6d7038fac4ffcbac17ef95421b36b6c23fc1ae590d	input (bundle)	tracked	read,stat
+results/orthology/adhesion_family_summary.tsv	3703	5089562abcf4c1c912bea537d1cddfbd0d1bce8cbd5ae6397a640f2d1eeec5d8	input (bundle)	tracked	read,stat
+results/orthology/antigen_family_check.tsv	15136	59c2c82a56fd78cc7c5d788da4e5f6c514f41751d03b3ccd5675442b127c437d	input (bundle)	tracked	read,stat
+results/orthology/candidates_parasite_specific_adhesion.tsv	22913	31d40447f714215d3c28c1c20a5b56c2122b5c17ee22c5a113a9d3c5597ba4af	input (bundle)	tracked	read,stat
+results/orthology/figures/fig_adhesion_composition.data.tsv	5461	3af6cb2e5007a314fd0627a6ff3f8f177e7c106e4264a8e2bdb6606fffa67b03	input (bundle)	tracked	glob
+results/orthology/figures/fig_adhesion_composition.pdf	32285	ee920bfdee6550470da80d6a311bfec65d0ac58bb775858adcc1c1a9b04f42a5	input (bundle)	tracked	glob
+results/orthology/figures/fig_adhesion_composition.png	282546	1046c454ab061ff3e7b05cf89d130d986497f19e2ab2be0aaef032d4bc149758	input (bundle)	tracked	glob
+results/orthology/figures/fig_host_identity.data.tsv	420841	8a8286a534e241a6268c5c5ea7065f2221fa8792fefc7d5a58af254bb897050c	input (bundle)	tracked	glob
+results/orthology/figures/fig_host_identity.pdf	85767	e992db9b09b129bd3c9499f97177c30de0ee395d82876bfb89d4dbda9fefb431	input (bundle)	tracked	glob
+results/orthology/figures/fig_host_identity.png	323626	93851ca73acd8d90c2ddf3fb1d68ccb3435880e03c50f49742a0c27511fe69e3	input (bundle)	tracked	glob
+results/orthology/figures/fig_large_family_share.data.tsv	8571	4b7eb1fea563e0569018eb7350cfdf126b48f7782c7a149d115c61a11d05e6b8	input (bundle)	tracked	glob
+results/orthology/figures/fig_large_family_share.pdf	30425	ae2f5404572cb3a8c6975b78c8e4f5060142f5b8e075968a8e4048d4935f931e	input (bundle)	tracked	glob
+results/orthology/figures/fig_large_family_share.png	279545	fb6f6c4d22f0b13a5c4f3a793695447ccf3e18d9a747cab71e9363c2c76c2c26	input (bundle)	tracked	glob
+results/orthology/figures/fig_species_tree_gains.data.tsv	1218	608c806aa54cb6faf88723be83dbdcf4893fc6600cd312d3f1fbab1dac2e9660	input (bundle)	tracked	glob
+results/orthology/figures/fig_species_tree_gains.pdf	40965	f6863d9e0135a7585f3a5416785f100ca2ff643188a6b7ba105d783dea0d700c	input (bundle)	tracked	glob
+results/orthology/figures/fig_species_tree_gains.png	286080	4454a580f37c48d79714c9feec9df356c7dd9114dc344cda917d03152e0e1811	input (bundle)	tracked	glob
+results/orthology/large_family_share_by_bin.tsv	46647	fd9f44ae95e8eaa70abdcb57d222451d4ef033eb860d8e8c714e58cc2674f1b6	input (bundle)	tracked	read,stat
+results/orthology/large_family_share_focal_families.tsv	172158	16137be5f2873bccc479749c048a6cc9c2dfe7fb45454e38616777ebe8d28f68	input (bundle)	tracked	read,stat
+results/orthology/orthofinder_qc_overall.tsv	881	a61784debafd6fc6105ad1c099312c642f8bbeb8357f432f22bac2fcc8348f02	input (bundle)	tracked	read,stat
+results/orthology/species_tree_inferred.nwk	376	76775ab6ab22ac1e9c7dd3f156bb84103c0df2794c07a773b3d6e276fe62a2b3	input (bundle)	tracked	read,stat
+results/orthology/taeniid_expansion_screen_focal_summary.tsv	39582	5251964d38936ca8cfe3364109d8a67638695fc18a4c38534e62f96e840ab042	input (bundle)	tracked	read,stat
+results/orthology/taeniid_expansion_screen_ranks_long.tsv	3097274	8317439318721140bbeb2d77d1d2baafb02c9afd9e616190c97da5847c3aff1a	input (bundle)	tracked	read,stat
+results/orthology/taeniid_expansion_screen_units.tsv	21429670	d3e2ab7d78db45506c3da68022cd38fc7589e285fbb06d9ad0ed40a34f625df8	input (bundle)	ignored-or-absent	read,stat
+results/orthology/taeniid_restricted_secretory_families.tsv	58601	434bc8643e2347dfaab7d3bfce00cc07538f9d3b1fb0823e97729a72bd56a83e	input (bundle)	tracked	read,stat
+results/orthology/tsol_gene_orthology.tsv	4154237	eb27c8c4c28de079b20ec0241f9f1b9477e164b6b83486788edd031aea1d2bc1	input (bundle)	tracked	read,stat
+results/orthology/tsol_host_similarity.tsv	5100037	6bc46882323def489705bf34e0c88976f3ea923aeb3a2617e7607f5d8789bf95	input (bundle)	tracked	read,stat
+results/read_based/SUMMARY.md	17345	09e0638619a2e84f18c4d43f7865cba6c82d2b183864a8c96c37367f84f1fb77	input (bundle)	tracked	glob,read,stat
+results/read_based/af_depth_compatibility.tsv	16295	a0224c3a2b62df4f1098f5084f5e676eacc201ec064babf883ef720355487d74	input (bundle)	tracked	read,stat
+results/read_based/assembly_snv_read_check.tsv	100933	1bb4f16b99b78c8947b66dbd9261f6a88df4e723d950a63c71989fdb0a40cdc0	input (bundle)	tracked	read,stat
+results/read_based/collapsed_summary.tsv	6671	2d262a563d9c5a28818505d37276d60f23fa12d37ab244516283f4d485bfa1fe	input (bundle)	tracked	read,stat
+results/read_based/copy_number_cross_library.tsv	103039	0ac1a41f5ba7bc8edae166be21fb035670c57ce3cdf672017c9c748ca06398c2	input (bundle)	tracked	read,stat
+results/read_based/depth_headlines.md	19232	28254b28df65fc576ffb9b68d565018161a3610ea0b1d5c4b497cba00d666afd	input (bundle)	tracked	glob,read,stat
+results/read_based/family_dosage.tsv	475160	71e6af3d150806b2353d0b3151e04c2bd55d7926e7ec287d17df6b0bf2e56a02	input (bundle)	tracked	read,stat
+results/read_based/fig_copy_number_overview.pdf	59343	a8e922b2b5ea46a8c26a3c075f7c6f7befafa2b419c0b756d5fdf3f4397b81bc	input (bundle)	tracked	glob
+results/read_based/fig_copy_number_overview.png	367301	d09c7e3da12784653cceba2038f6e31f80ee16d3087e5a7377ad7054f7d720d9	input (bundle)	tracked	glob
+results/read_based/fig_read_depth_captions.md	6813	69f6762e7e9400ca67e0a02e43d4885c6f83aa6e5ed1feb029ac3d917cede010	input (bundle)	tracked	glob,read,stat
+results/read_based/fig_read_depth_loci.pdf	42922	d79596bd3d3d45435c8233a3d97cb807f8a8701e54b3c41aaf534aabc6b9aac1	input (bundle)	tracked	glob
+results/read_based/fig_read_depth_loci.png	365026	4dbd342cffd20c964d7aadb34448e0291f50c99bca3f0d238747729f2a172af7	input (bundle)	tracked	glob
+results/read_based/fig_read_variants.pdf	92663	dd196f34530c1c95ff6d982fa259ebb377de9e8d3318ac6fbd1929d96399516b	input (bundle)	tracked	glob
+results/read_based/fig_read_variants.png	682168	6d3dfb77171329609c42e6179df8fdbe47a4fab181524f83611b0b9af4d9a8f6	input (bundle)	tracked	glob
+results/read_based/fig_read_variants_caption.md	9815	1b5a5610eea51cf3fb69c6e06e6886296e4be485e25a69a2762101dd4ceec638	input (bundle)	tracked	glob,read,stat
+results/read_based/gene_ratio_by_family_size.tsv	1813	1b51022b7274fb7f478829185ec4d09f26da9fe5bd5d90a0132de4e93b94fa0b	input (bundle)	tracked	read,stat
+results/read_based/gene_ratio_context.tsv	48307	d699ea3e1db8a3eff4efbbeefd518c99657f91193f767439c34869e50da0e16e	input (bundle)	tracked	read,stat
+results/read_based/isolate_genotypes.tsv	326208	f92ddeb187642892d8ea48bed2e9ec751609ccc132535e2a0cd03174b373785d	input (bundle)	tracked	read,stat
+results/read_based/sample_identity.tsv	57473	25d1ca746d29bb7e937a351033a2304c3f999c2c4039f6b0ed2cea99e5f34459	input (bundle)	tracked	read,stat
+results/read_based/sample_identity_notes.md	10421	2c15f242ba911dacd027c4a78846325918ad0d086ce7bd5973592a625b1e3f2e	input (bundle)	tracked	glob,read,stat
+results/read_based/structural_family_loci.tsv	17605	0a294371b4bd10ee5c12b3d2439af00e702334de1fff1f711839f9473ad242d3	input (bundle)	tracked	read
+results/read_based/validation_notes.md	12880	9800fb847e833e08f6f7c1afeee382e026b463dbb08c2e09bee2e1acf0dd04a0	input (bundle)	tracked	glob,read,stat
+results/read_based/variants_family_headlines.md	21660	0196242c3ffc7f1b07cd529f59e04890977adc47db4b28c993b828e2fd3de60e	input (bundle)	tracked	glob,read,stat
+results/read_based/variants_family_loci.tsv	11978336	e9da4c5e35d71d8a533f2b773b6e0919aa2b9b3f1fc7c23ec825de1eb7daedc9	input (bundle)	candidate	read,stat
+results/read_based/variants_genomewide_headlines.md	13175	8c6bfd8f40b5e9e7cf5c97cf452f520e03bc615f0a727ccd27ec68861ab9fba0	input (bundle)	tracked	glob,read,stat
+results/structure/SUMMARY.md	10458	b35f58102d83950dacbf8b30ed5b4ffbaca76fbe49f79be867c7f25a8ba04854	input (bundle)	tracked	glob,read,stat
+results/xspecies_expression/SUMMARY.md	50591	03716633f900eeafc34a82cd739d1da62d9817303e44d7087f087550fee86a9e	input (bundle)	tracked	glob,read,stat
+results/xspecies_expression/family_calls_by_revised_class.tsv	11986	7817c15b6d2dd909ec89510a1e126dc1b615ff38c9f3c7a7e30b1f79893fdd19	input (bundle)	tracked	read,stat
+results/xspecies_expression/family_vs_baseline.tsv	40228	d61e90640586d8a6c9c824d918c3671c89c5c74c465b1a7f95508ea87c53114d	input (bundle)	tracked	read,stat
+results/xspecies_expression/fig_family_stage_heatmap.pdf	44801	97b8f6c54ca6985a98fed27ebe48151d53076ab36c0daa617d31947894767b25	input (bundle)	tracked	glob
+results/xspecies_expression/fig_family_stage_heatmap.png	299701	36d5967dafe36434b32261e6bcc194bc1db5a0ab4313fa1a4ed2fc69f429c901	input (bundle)	tracked	glob
+results/xspecies_expression/summary_tables.md	38985	8e22880b1b04eeb69a1bf5319388b49f3200855e13aa31a27c6ae7d14d17ff05	input (bundle)	tracked	glob,read,stat
+results/xspecies_expression/tsol_stage_evidence_digest.tsv	13114099	0da9de8ae396558fd3cc75e721afd7ce860cfd7d6a15c7d2a7318af4e78a2c48	input (bundle)	candidate	read,stat
+reviews/round1/triage/triage_final.tsv	75824	7b501da5ea5db244ebda59be46383bba00e8f68ad5bda6b3fbb80dd24db439db	input (bundle)	tracked	read,stat
+workflow/01_data/README.md	4710	8e9dd5a38d44aa9bfe4edcad0e56eabcc230ccdb85fa18cae4e0e80d413680b6	input (bundle)	tracked	glob,read,stat
+workflow/02_library/README.md	10651	6b2edbd7a561471a3567d81f446e4f0d4f770c73c0ccbbace82451281f7f91fa	input (bundle)	tracked	glob,read,stat
+workflow/03_search/README.md	13346	c833d77c886bc54f3b68e9c530ba15a3a59cfacf673eace656f58ac82330a8de	input (bundle)	tracked	glob,read,stat
+workflow/04_loci/README.md	11737	4d5503ca35609e8628699926c1dcb650a4b452700fc5439c38242f6c04e7684e	input (bundle)	tracked	glob,read,stat
+workflow/04_loci_next/README.md	27985	554fe784f5c0f2720639809ddefe19cb66c379952c370788fcc66d3efc264639	input (bundle)	tracked	glob,read,stat
+workflow/05_domains/README.md	7026	18ffb42bcffb082162a4cc885213fceab2a9712bb56857edfe7ac70f881ea57e	input (bundle)	tracked	glob,read,stat
+workflow/06_expression/README.md	37648	535f0dd51c8ded6f4ef02d95df2e8aea67106c5a0fe2c13234d0d3048d3c48c1	input (bundle)	tracked	glob,read,stat
+workflow/06_expression/README_splice_evidence.md	19612	2de70bc8ef853ab3d2573d0f9a707af6a1d7a804aafc018725faaa9fee0425a5	input (bundle)	tracked	glob,read,stat
+workflow/07_run/README.md	6201	f81e5b3130fc1d0c699bae298deb039c7e04a86492279c9406fa74826c376da7	input (bundle)	tracked	glob,read,stat
+workflow/08_adhesome/02_select_ips_candidates.py	5481	91c7d2dfe9ce5f2b9c5e4103ad99870c7e208fe71e6f248d4ed49cfb67af3ef8	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/04_ips_ascertainment_sample.py	3869	24f9fe52e3a6d52afc190fb2c26a08697befdc5b621c3433d670f0aa79a4e9aa	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/06_mlig_policy_summary.py	3789	9cf924bac92358d02a22b838ec3e7a0f7e45bee368b52f7bbf6fe56b545cc352	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/07_flatworm_core.py	6993	34aad5078d75701610e24c2fb06a98efa54bb1cb7fa333c9a86844ce7cf67d87	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/13_run_tmbed.py	5684	b82419cf493e88e017f6ddaba325cfa2334d47b61f2318c139a7c16c58c3c29c	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/20_onco_antigen_homology.py	4136	344e5cc19b1aff0b7036f51ba7e4e20cc216d30d7691730e0501dcefe8d7f019	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/30_assign_families.py	11357	540d2b8ae85cd785898a0d58b5f0e3814660363192176d2b4dc6d8f312dc9ad2	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/40_topology_classify.py	23051	c29fe6cef28dc075196efea152f9074354a9d18879a83627f6a9220aa02b4ae1	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/50_comparative.py	14809	7e46ab73cf629f9de46ea9a19323fb4f9de4b60c99cc2c8fb7c9bda1e83d64b7	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/51_comparative_effects.py	17774	ef422fe7bfa8df23478acc09483c563bd5723f30f3d289a2552413d2b0d8c46a	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/52_outgroup_polarity.py	14526	e879887d511f7c736959e4f61f3ea9c937527cc4da25900732a671f22a8a7b8a	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/53_withdrawn_statistics.py	7489	1398f61ac33219fb9cce92c4210cd12b56b943f545824efda9a769a5b2a66626	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/55_ips_ascertainment.py	19914	a004f8376258cdd17c940cf3ab41971ee4ea9b23543d01d016fbdb53c7666df5	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/56_depletion_decision.py	13659	fb5912228d86ca8dbb26ffe538f0a5daf471e8656adaa3006e4721329743fc46	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/57_panel_same_rules.py	14580	0eae539c7021b725bfff2546688efaed59aacd926934962661b459f171986558	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/58_r2_cross_species_layers.py	5899	937a21112cbb37cd18c46e408e0ecd1634307cef699730ee5be24555eaab5071	code (from the clone)	candidate	copy,read,stat
+workflow/08_adhesome/60_expression_join.py	6225	f5338001255a11516b3893e4b731997142486460156c292fce5728e87056b73b	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/70_build_outputs.py	15914	4812982d8660b571689736cbd88d37858dffb9ad8edc885897b39da44010ddd9	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/80_figures.py	16700	d5b7bfd7dc3be69333cab00221bff537e907769b9f01104f86d084289ec32338	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/82_fig_counts_on_tree.py	9007	3c7e6fd600798edece99da6b27d203e42c48ae85438ecb83c16937a343f35746	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/90_manifest.py	2696	80eb21a072aa5ba0deacebe1a0506ebe26479bf11cd3eeaabf9c5915fd32ce05	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/README.md	37440	5f0a592e9a3768032a2568f21a4a13216b9a5289764b55a218e0fa9b6aae82b4	input (bundle)	tracked	glob,read,stat
+workflow/08_adhesome/comparative_lib.py	39145	cd3e26815c1729fba4ec85396c85b14f12b69b2e0f707303be39534a596301f8	code (from the clone)	tracked	copy,read,stat
+workflow/08_adhesome/family_definition_supplement.tsv	562	4b52cdaa482e2795774f235e1ab462aaecc7f451341d744dcb3c7626d2b19045	code (from the clone)	tracked	read,stat
+workflow/08_adhesome/outgroups/README.md	12213	93dc26080796b7582b8dee31c0edaf270eacb67e67a86b75e3c229e7847576d0	input (bundle)	tracked	glob,read,stat
+workflow/08_adhesome/species_policy.tsv	3472	055819b52575dfabc55258efc8fb9617c0ae1a6f28857357873c90b314fd9387	code (from the clone)	tracked	read,stat
+workflow/09_orthology/01_prepare_inputs.py	3286	22320d66255f18719d4f246c3fa2d7d2f071139de81de30cdd655c2323aec71c	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/03_host_kmers.py	6666	9ba1bf118b84a562d2bd409988e5706e883796c975216daf2119397232ea6a8f	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/05_host_besthits.py	5074	7b552a0c96ecdaaa77dce0244976f2035742f4c293bb3c943f4f5546bc596db9	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/07_orthogroup_tables.py	11064	e7f9e205a4f0bbb4c11b7f9eb4d8a3220456c3fd755a345d330ca9c03b97327d	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/07b_blast_presence.py	2710	6ed93797e17f0427d8ced778c5b409034683bd738af835b6675b15f31777e5a0	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/08_host_similarity.py	6553	40294a461aa261e8be1b17f46951b2bed5961757439ed7852eb69bdd87c76499	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/09_expansions_and_gene_table.py	19362	4a795c2cc4f7f84f67449ed61c1c9c12ada82a08d67c866d7818f0bfa757b193	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/10_family_and_antigen.py	17242	f8e05f8a2261b264319062da4525ab14e3625b2555e75f47a7b26a95b34903f2	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/11_figures.py	16088	659293cf8a5a57f0791ab523a2c6944bec641a3d8eb5825539b798e5bba47211	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/12_manifest.py	2204	da452678b33db9f0967c56785bf951eeb81aecb3316a3cfc8981e9bfb0a12da5	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/13_enrichment_prespecified.py	13125	7ade5785d7234fb83962cc81871c94a8f176ff41dd0be69a293e46d40ac67bc4	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/20_gene_annotation_table.py	17039	b4c8436c0d553e4f10d2a9dd65317adee5fbab5a830403970532734f68ad3983	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/21_large_family_share.py	13948	14cc83e1069304c5b09deb50eeb743ffabb1e9d83b6059ebd57eab3146db52e8	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/22_family_agnostic_screen.py	40491	b1510595a5bbbec6a85cf6a006ae0e68bcd024491c3654218bf96b3f9635f2de	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/23_figures_round1_screens.py	8877	9f4c251e60c6d939c808cb985dd402a732b68a954e182da12480e842935a9f92	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/24_restricted_secretory_families.py	13813	2b615ae8240530fb772f17708c2aac7ee58dda57b99efd73236d4b31ac2019b8	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/25_r2_large_family_share_statement.py	5871	ce9b85913acbae3d66602b6037ede4fc4c1e213f600b647122a439e3f55f54bf	code (from the clone)	candidate	copy,read,stat
+workflow/09_orthology/26_r2_host_similarity_sensitivity.py	9336	9b638689937abb06b5d7d275b797f6e284731755317a0bcf3c444d251556c9d1	code (from the clone)	candidate	copy,read,stat
+workflow/09_orthology/README.md	32279	6c23f64fbc9615d3cf270cb0b8f2bc93f17e2f1a707a43090d700be3a79a7825	input (bundle)	tracked	glob,read,stat
+workflow/09_orthology/orthlib.py	6649	aa6fd2fb4a21492c71fd2c56dfe24c7f335b31edd27630a975a1213bc2aaf015	code (from the clone)	tracked	copy,read,stat
+workflow/09_orthology/screenlib.py	29639	75817a81d9edec38469d1b7232bbc8f61c3ff13af9d5459ba579ba588822ce39	code (from the clone)	tracked	copy,read,stat
+workflow/10_antigen_family/08_curate_tsol.py	14575	f613db19cea54d955dffbadf1ca8029341e006f0dc60acab5ad2fc7fba65cd00	code (from the clone)	tracked	read,stat
+workflow/10_antigen_family/47_phylogeny_r1_units_final.py	15943	6b89f739a5db4a6847de477f2128bb3744d86485638cdd8892789f32c6aec7aa	code (from the clone)	tracked	read,stat
+workflow/10_antigen_family/README.md	22694	5c6004f3a98ac7cf321e715b6eb2e2484b9a129e0b15cdff2abcc28329b26ae7	input (bundle)	tracked	glob,read,stat
+workflow/10_antigen_family/docs/r1_membership.md	27378	edc439bd7e272d766d24ed4b6a95e621b1b386a639a4815f072d4226618f01b6	input (bundle)	tracked	glob,read,stat
+workflow/10_antigen_family/docs/r1_recall_absence.md	41422	f1053675997f4c7106edda94510a88dd31b331636e4a396e5bda20ebcab67327	input (bundle)	tracked	glob,read,stat
+workflow/10_antigen_family/docs/r1_synteny_phylogeny.md	30741	55af70b42fc5e1a60e2836cd33215ef5961484625a1d753aa8462e361d728fa9	input (bundle)	tracked	glob,read,stat
+workflow/10_antigen_family/docs/r2_boundary_specificity_recall.md	44065	38aa307dd46597e5e80e292293049bdeba100df1b91673649076e083e8f448f5	input (bundle)	tracked	glob,read,stat
+workflow/10_antigen_family/docs/r2_summary_changelog.md	61680	a7936a91ce151c3152de247e5bc7d13837739d71694d0a00a600ad2ee6edf034	input (bundle)	candidate	glob,read,stat
+workflow/10_antigen_family/docs/r2_synteny_phylogeny.md	39068	05c192fb1456108d91e63ff4dc905b0829ed89ddbfab0d35b83d1e899bab89fc	input (bundle)	candidate	glob,read,stat
+workflow/10_antigen_family/fig_maps.py	18194	6effe2bc8bcad8c6ef4a4182d4d848aaed918c486ac63cb93e233aa853cc4a1c	code (from the clone)	tracked	read,stat
+workflow/10_antigen_family/superseded_round0/12_phylogeny.py	7211	ebe0af0f56de795b19aef563305ed54a9ff059f369e6994ebba51f46b05e9989	code (from the clone)	tracked	read,stat
+workflow/10_antigen_family/superseded_round0/README.md	1962	6d6583233d70d9745d97ea2cb3ea302f53104facded4b8f0fc67938a0ac06be9	input (bundle)	tracked	glob,read,stat
+workflow/11_integration/00_static_inputs.py	7625	754b5a0db7700206e7788c558276d68919ad81704ec5c222f4657c851fc7541f	code (from the clone)	candidate	read,stat
+workflow/11_integration/01_validate_crosswalk.py	18723	2285c9e26eeff6bcabcee38d8ea7c97472685ec1704ed3f5c3d55dbfd4334263	code (from the clone)	tracked	read,stat
+workflow/11_integration/02_antigen_reconcile.py	15788	685396a5e3a275308a0782239525fcd2906377f491656f89c6e5c3fce9bee496	code (from the clone)	tracked	read,stat
+workflow/11_integration/03_recompute_adhesome.py	23993	6396560bf64f6f718e59cb6295fcbf2204f39606559891b71191d411aea2b830	code (from the clone)	tracked	read,stat
+workflow/11_integration/03b_comparative_effects.py	5797	0f8fc96df94d5047ff4297ed75642e1345382bc9b028e0c297d72f437e2827f1	code (from the clone)	tracked	read,stat
+workflow/11_integration/04_build_master.py	38305	0d96a59370bf08b2c51d17d689fa52720e60aa779516de727b10e3d9113c68f5	code (from the clone)	tracked	read,stat
+workflow/11_integration/04b_data_dictionary.py	21448	f96e5ad4e993403bc41e4d1e25e684f6271dc51a4c2169b0f576f2f803b8b7a3	code (from the clone)	tracked	read,stat
+workflow/11_integration/05_orthology_recompute.py	11212	bfd0cd3074ce20b81850cab3c5b8b755a6d00bd79848ab3d2e19cb799549fd78	code (from the clone)	tracked	read,stat
+workflow/11_integration/07_consistency_checks.py	47283	ec8cbad5d05fe357d39af5c36642788ede0f935cddb034a51a0e4d74548358b1	code (from the clone)	tracked	read,stat
+workflow/11_integration/08_key_numbers.py	150899	0565083fcbe0e61cc49af74d5a189c6e7ecf43b18d2c31803216bdef0ec8db49	code (from the clone)	tracked	read,stat
+workflow/11_integration/09_inventory_manifest.py	17166	65621088c239dd9c41099e52dedef8448609aa930904c5ae05a00d5506dc2079	code (from the clone)	tracked	read,stat
+workflow/11_integration/10_render_synthesis.py	23163	f0e0e9943262c38754d3d43f5f2fff6c71e7a4dc492aca174fb703f50f68a580	code (from the clone)	tracked	read,stat
+workflow/11_integration/11_lint_summaries.py	14386	22cbb096b9b6a39944aa0543e2da9776595681c70b49d09e6dd24c71594abd4f	code (from the clone)	tracked	read,stat
+workflow/11_integration/README.md	24867	5a4a7417f73bb35fe2b6928baeb0f1d650258edf17d5cd5c9cfce2ebbe44926c	input (bundle)	tracked	glob
+workflow/11_integration/cache_inputs.sha256	1256	17232f0729c136464b4dad57e6700eb4c34427f12252040b9d33459d6eb72fb5	code (from the clone)	candidate	read
+workflow/11_integration/gene_models/README.md	11056	0d21af3d419af431fe3cb3d0f2bc2cd66c4b9753aac91cba0b016a62a0a6d8d0	input (bundle)	tracked	glob
+workflow/11_integration/gene_models/inputs_phase1/master_phase1_model_columns.tsv	100561	7f192295699bda764d2fa569e5641191df563c275a3f53a67ea5fd5e2f835710	code (from the clone)	tracked	read,stat
+workflow/11_integration/gene_models/inputs_round0/SYNTHESIS.md	46673	467b2714c9b7a0fa0bf1dbca4d4b8ce7758ce7eb1576b673c22fb69ab1a2b68d	input (bundle)	tracked	read
+workflow/11_integration/intlib.py	50262	bdf37261ef8a012dde748585e0dcfd6e49f53c0da8e47c5ecd6cea42a3ab4b3c	code (from the clone)	tracked	read,stat
+workflow/11_integration/join_loci.py	24438	853e15b1e24c1faa8612667b8d08237ea65aa8cc86129e56d77294d735fb21f4	code (from the clone)	tracked	read,stat
+workflow/11_integration/numbers_lint.py	16786	a80b68b8a6d9c67e4695d90c9bbe306d0fba780f2070241371f1dbb8244d1e91	code (from the clone)	tracked	read,stat
+workflow/11_integration/numbers_lint_allowlist.tsv	3813	ed261e7eb33eddd9f2ccd13aba8072aeec08de45cdf85469cf8b1e5a36ea59df	code (from the clone)	tracked	read,stat
+workflow/11_integration/outroot.py	5058	8b0e44645b6dd1c0daf87aba2265ae0ec367d7e4795da9eff4f0a5d71bde4dcd	code (from the clone)	candidate	read,stat
+workflow/11_integration/response_to_reviewers.src.tsv	118258	bf96ac664200713ba5f238ffc9c28cebf375d22627f8f8bfb8ed80541f31d463	code (from the clone)	tracked	read,stat
+workflow/11_integration/summary_number_claims.tsv	30330	8a9e3a72419ef6d90ea1106eb965119f9f7c7e374c1ec2422ce5b4ae4101b9e5	code (from the clone)	tracked	read,stat
+workflow/11_integration/synthesis_template.md	52573	0163f42f4c2aa733371571a31b958dfc86972b7e4a62f6538de0345b59fc3afb	code (from the clone)	tracked	read
+workflow/12_reads/README.md	29834	76a574b7880e2c4d181fffac34d3c218c59caa9878d7ec02d70a10296d2c7b4a	input (bundle)	tracked	glob,read,stat
+workflow/12_reads/README_depth.md	22786	48c809c7265d073ba7327e7736c343dc0966539f63f7e7ea95e16e77bed80ef1	input (bundle)	tracked	glob,read,stat
+workflow/12_reads/README_mapping.md	22130	d577fbfd64925f393475542816dca4abfaf823140b77b99496ee0128d852386c	input (bundle)	tracked	glob,read,stat
+workflow/12_reads/README_r2_locus.md	17357	b79928b3ffbeb079412b439a904408afe1aeda05d40e5a6d46459eec10f2fee4	input (bundle)	candidate	glob,read,stat
+workflow/12_reads/README_r2_xspecies_unit.md	13239	72724288f46a622c318f4bae41908871d756d733ec5dadbb48ad0b44dc4fcb1e	input (bundle)	candidate	glob,read,stat
+workflow/12_reads/README_variants_family.md	20699	a5fdfc8dd9ac57b75d1cc66a9ff53153781fab0086ccba37cfe696b0c259cccd	input (bundle)	tracked	glob,read,stat
+workflow/12_reads/README_variants_genomewide.md	14473	43ee90717f59c1488c390757d9ca8a917596c3417fbc088ae46724be4a5d5f93	input (bundle)	tracked	glob,read,stat
+workflow/13_xspecies_expression/README.md	12378	f77bb87c9e6ac74652f35f4ab02bf271a8afa60c6e42f9dbb5f21e187a0eab50	input (bundle)	tracked	glob,read,stat
+workflow/14_host_interface/README.md	17828	be793e8c8ea856929bad47ee17249420b17903835b49e36794c0c55fdbd3a7f2	input (bundle)	tracked	glob,read,stat
+workflow/15_structure/README.md	9642	5164b44a90248a4c9d31cd300454bf6527ad3745efeb7343d9d9c23102ac501e	input (bundle)	tracked	glob,read,stat
+workflow/17_conservation/README.md	2160	8ccfb40223d437c523097ad827a2ff56288819895a833908448476fa98033a22	input (bundle)	candidate	glob,read,stat
+workflow/18_figures/README_build.md	7887	ed1933c156f3abbcbed8a9c7b21b71785b75f7df671b466df18ea60d9ef94010	input (bundle)	candidate	glob,read,stat
+workflow/lib/family_membership.py	12855	d16543883af89125336003c88e051ac9f2d4c99a6c9a11118e3c69935158fbae	code (from the clone)	candidate	read,stat
+config			dir (bundle)	-	stat
+config/frozen			dir (bundle)	-	stat
+data/loci			dir (bundle)	-	stat
+docs			dir (bundle)	-	listdir,stat
+manifests			dir (bundle)	-	stat
+results			dir (bundle)	-	listdir,stat
+results/adhesome			dir (bundle)	-	listdir,stat
+results/adhesome/figures			dir (bundle)	-	listdir,stat
+results/adhesome/outgroups			dir (bundle)	-	listdir
+results/adhesome/outgroups/clansubset_validation			dir (bundle)	-	listdir
+results/antigen_family			dir (bundle)	-	listdir,stat
+results/antigen_family/superseded_round0			dir (bundle)	-	listdir
+results/assembly_qc			dir (bundle)	-	listdir
+results/domains			dir (bundle)	-	listdir
+results/expression			dir (bundle)	-	listdir,stat
+results/expression/contamination_checks			dir (bundle)	-	listdir
+results/expression/splice_evidence			dir (bundle)	-	listdir
+results/expression/splice_evidence/superseded_v1			dir (bundle)	-	listdir
+results/host_interface			dir (bundle)	-	listdir,stat
+results/integrated			dir (bundle)	-	listdir,stat
+results/integrated/gene_models			dir (bundle)	-	listdir,stat
+results/integrated/gene_models/checks			dir (bundle)	-	listdir
+results/integrated/gene_models/intermediate			dir (bundle)	-	listdir
+results/integrated/gene_models/work			dir (bundle)	-	listdir
+results/integrated/gene_models/work/classify			dir (bundle)	-	listdir
+results/integrated/gene_models/work/classify/proteins.9a1a7b617482d7877c35445dc57b86b2.work			dir (bundle)	-	listdir
+results/integrated/gene_models/work/classify/proteins.9a1a7b617482d7877c35445dc57b86b2.work/sweep			dir (bundle)	-	listdir
+results/integrated/gene_models/work/tools			dir (bundle)	-	listdir
+results/integrated/gene_models/work/tools/predgpi_wd.9a1a7b617482d7877c35445dc57b86b2			dir (bundle)	-	listdir
+results/integrated/superseded_round0			dir (bundle)	-	listdir
+results/integrated/work			dir (bundle)	-	listdir
+results/integrated/work/assembly_map			dir (bundle)	-	listdir
+results/integrated/work/crosswalk			dir (bundle)	-	listdir
+results/integrated/work/m08_51_canonical			dir (bundle)	-	listdir
+results/integrated/work/m09_13_canonical			dir (bundle)	-	listdir
+results/loci			dir (bundle)	-	listdir,stat
+results/loci_validation			dir (bundle)	-	listdir
+results/orthology			dir (bundle)	-	listdir,stat
+results/orthology/figures			dir (bundle)	-	listdir,stat
+results/read_based			dir (bundle)	-	listdir,stat
+results/structure			dir (bundle)	-	listdir
+results/xspecies_expression			dir (bundle)	-	listdir,stat

@@ -40,7 +40,9 @@ loci_f = Path(sys.argv[2]) if len(sys.argv) > 2 else root / "results/antigen_fam
 add_f = Path(sys.argv[3]) if len(sys.argv) > 3 else root / "results/antigen_family/family_loci_r1_additions.tsv"
 H = root / "data/xspecies_expression/hisat2"
 out = root / "results/xspecies_expression"
-ENVBIN = Path(os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-quant/bin"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env name from config/paths.yml, S3-23)
+ENVBIN = Path(_ap.env_bin("adhesome-quant"))
 TAGS = ("tmul", "egra", "emul")
 EGG_LIBS = {"tmul": {"adult_gravid_proglottids", "adult_whole"}, "egra": {"adult"}}
 GFF = {"tmul": "taenia_multiceps.PRJNA307624", "egra": "echinococcus_granulosus.PRJNA754835",

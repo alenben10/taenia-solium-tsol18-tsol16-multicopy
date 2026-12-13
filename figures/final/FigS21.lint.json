@@ -1,0 +1,152 @@
+{
+ "figure_id": "FigS21",
+ "script": "workflow/18_figures/figS_egg_calibration.py",
+ "script_sha256": "17661649fc88fc4559ffb67dd0b7c936ce44ed99d1e407e6cbae1f0d6a85a0ac",
+ "width_mm": 170.0,
+ "height_mm": 115.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 2.8,
+  "smallest_area_mm": [
+   36.0,
+   37.0
+  ],
+  "words": 24,
+  "max_annotation_words": 5,
+  "counted_texts": [
+   {
+    "text": "intergenic null",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "intergenic null",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Poisson bound",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "spliced-matched",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "upper bound",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "chosen k",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "expected if independent",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "observed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "spliced, both libraries, strong (n = 32)",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "spliced, both libraries (n = 231)",
+    "words": 4,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 2 are 2.8 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 3 are 2.8 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 2 and 3 are 5.5 mm apart (at least 8 mm)"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/expression/fig_egg_evidence_scatter_data.tsv",
+   "sha256": "758f6892307db0051fe52ee0d1ef862a37fa79924bfad2cd7f758d7d91d19476",
+   "mtime": 1797175857.822077
+  },
+  {
+   "path": "results/expression/egg_evidence_genes.tsv",
+   "sha256": "80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583",
+   "mtime": 1797175780.2873664
+  },
+  {
+   "path": "results/expression/egg_null_thresholds.tsv",
+   "sha256": "ba6d91e13885fbcb7dc1f4f263081dac54082bacbbd4a061f298b9d2a1b3d87b",
+   "mtime": 1797053330.548609
+  },
+  {
+   "path": "results/expression/egg_detection_power.tsv",
+   "sha256": "7e81d1acbf4527ae658a803639f81a71de63df695168bff161bac489db17c1dd",
+   "mtime": 1797074850.8582125
+  },
+  {
+   "path": "results/expression/egg_spliced_support_ladder.tsv",
+   "sha256": "541d61fc7e6c367a342942b350da07151d56dbf9fe7b326e9e887e1d0510f52c",
+   "mtime": 1797175780.1343591
+  }
+ ],
+ "files": {
+  "data": "FigS21_data.tsv",
+  "pdf": "FigS21.pdf",
+  "svg": "FigS21.svg",
+  "png": "FigS21.png",
+  "tif": "FigS21.tif"
+ },
+ "data_sha256": "0f1820ff46be6f9ccb05eefd0f321b7d2e83097aced5f80e485db70a0b07b59d",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS21.grey.png",
+  "protan": "previews/FigS21.protan.png",
+  "deutan": "previews/FigS21.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

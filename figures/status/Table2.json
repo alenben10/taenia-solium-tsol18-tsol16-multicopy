@@ -1,0 +1,200 @@
+{
+ "product_id": "Table2",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "copy_number_named_loci",
+   "path": "results/read_based/copy_number_cross_library.tsv",
+   "kind": "tsv",
+   "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
+   "mtime": "2026-12-13T10:45:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/16_cross_library.py"
+  },
+  {
+   "name": "tsol18_kmer_profile",
+   "path": "results/read_based/r2_tsol18_kmer_window_profile.tsv",
+   "kind": "tsv",
+   "sha256": "efa299a1d8462cc28c9015a4a242f728cfe963a113196908769c253e448eac00",
+   "mtime": "2026-12-12T14:33:48-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/41_junction_kmers.py"
+  },
+  {
+   "name": "kmer_copy_number_loci_tsol",
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "kind": "tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": "2026-12-13T10:48:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/57_tsol_kmer_loci.py (WP2-B, B1; S1-03 a)"
+  },
+  {
+   "name": "gc_diagnostic",
+   "path": "results/read_based/r2_gc_diagnostic_summary.tsv",
+   "kind": "tsv",
+   "sha256": "7be144534634829665f81c48b972ca2df0d220da5c71fd0dcc48878da225ab30",
+   "mtime": "2026-12-12T14:33:55-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/43_gc_diagnostic.py"
+  },
+  {
+   "name": "tsol18_locus_features",
+   "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
+   "kind": "tsv",
+   "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
+   "mtime": "2026-12-13T10:48:37-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/44_fig_tsol18_locus_data.py"
+  },
+  {
+   "name": "xsp18k_tmul_units",
+   "path": "results/read_based/r2_xsp_18K_tmul_units.tsv",
+   "kind": "tsv",
+   "sha256": "bd609691cb868e8cd537b857ab26ae17022f5c2dbfe049aebadb6ce1c057e65b",
+   "mtime": "2026-12-12T14:52:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/61_xsp_unit_align.py"
+  },
+  {
+   "name": "tsol18_junction_census",
+   "path": "results/read_based/r2_tsol18_junction_census.tsv",
+   "kind": "tsv",
+   "sha256": "6cb53212e81f15f2db553b986a8eb9b60c7b96b91a8f2e0d5a0bd5b7c3720114",
+   "mtime": "2026-12-12T14:37:27-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/40_tsol18_junction_census.py"
+  },
+  {
+   "name": "collapsed_summary",
+   "path": "results/read_based/collapsed_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2d262a563d9c5a28818505d37276d60f23fa12d37ab244516283f4d485bfa1fe",
+   "mtime": "2026-12-13T10:45:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "family_dosage",
+   "path": "results/read_based/family_dosage.tsv",
+   "kind": "tsv",
+   "sha256": "9508847dc839846c27f0efe82a7cf9a35f83fa028a61f4e4703e97e24fb9d909",
+   "mtime": "2026-12-13T10:48:02-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/16_cross_library.py"
+  },
+  {
+   "name": "family_dosage_classes",
+   "path": "results/read_based/r2_family_dosage_classes.tsv",
+   "kind": "tsv",
+   "sha256": "089d5ddc2e9140ad268157809731cfd4bcdd007c2b274c27583571366680fd16",
+   "mtime": "2026-12-13T10:48:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/55_dosage_final_loci.py (WP2-B, B1; S1-18)"
+  },
+  {
+   "name": "fig4b_dosage_ecdf",
+   "path": "figures/derived/fig4b_dosage_ecdf.tsv",
+   "kind": "tsv",
+   "sha256": "cc7d209f92399fb6365f273fb0ccd8105b1ad20c39401fa4d892fdcf2dfe7417",
+   "mtime": "2026-12-13T11:06:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "derive/fig4b_dosage_ecdf.py"
+  },
+  {
+   "name": "joint_copy_number_supported_sets",
+   "path": "results/read_based/r2_copy_number_supported_sets.tsv",
+   "kind": "tsv",
+   "sha256": "edacc49bd3b949efed4171a301296fa0df6e5d115131e26f962445b5dcc05553",
+   "mtime": "2026-12-13T10:51:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/52_joint_copy_number.py (WP2-B, B1; S1-02 with S3-13)"
+  },
+  {
+   "name": "copy_number_inputs_r2",
+   "path": "results/read_based/r2_copy_number_inputs.tsv",
+   "kind": "tsv",
+   "sha256": "e22e6c0c2ce7072529b820fa8320fe2389e9c54e3f16272631891be1d8647fe3",
+   "mtime": "2026-12-12T15:48:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/52_joint_copy_number.py (WP2-B, S1-02)"
+  },
+  {
+   "name": "kmer_spectrum_summary",
+   "path": "results/read_based/r2_kmer_spectrum_summary.tsv",
+   "kind": "tsv",
+   "sha256": "b822d0e67b813732d443ceed143d9d6f4073d786852eefbfade6c292e7d3c91d",
+   "mtime": "2026-12-13T10:48:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/58_kmer_spectra_summary.py (WP2-B, S1-03 b, c)"
+  },
+  {
+   "name": "genomescope_fits",
+   "path": "results/read_based/r2_genomescope_fits.tsv",
+   "kind": "tsv",
+   "sha256": "151f00d2ecd95ef8c9e9e113852e12a8dccaabef6480cbbbf70edc54f578b5f5",
+   "mtime": "2026-12-13T10:48:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/58_kmer_spectra_summary.py (WP2-B)"
+  }
+ ],
+ "notes": [
+  "Table2: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/tables/t_copy_number.py",
+ "time": "2026-12-13T11:20:02-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/Table2.docx",
+  "tables/Table2.lint.json",
+  "tables/Table2.md",
+  "tables/Table2_A.tsv",
+  "tables/Table2_B.tsv",
+  "tables/Table2_C.tsv"
+ ],
+ "superseded": []
+}

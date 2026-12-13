@@ -1,0 +1,141 @@
+{
+ "figure_id": "FigS2",
+ "script": "workflow/18_figures/figS_depth_other_loci.py",
+ "script_sha256": "9f67c26b63d6cb72efecbb84494693feebee4b2920af2b500ecf5ea1c426b54d",
+ "width_mm": 170.0,
+ "height_mm": 200.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 2,
+  "gutter_mm": 82.2,
+  "smallest_area_mm": [
+   122.0,
+   6.5
+  ],
+  "words": 20,
+  "max_annotation_words": 5,
+  "counted_texts": [
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "45W/Tso31 type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "divergent, nearest type Tso31",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "contig_02541",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "TSOL16A",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "4,582-bp deletion in Peruvian genotype 1",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "contig_00794",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "TSO45-4-type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Tso31",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Tso31-like",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TSO45-type",
+    "words": 1,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   3
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/read_based/fig_read_depth_loci_data.tsv",
+   "sha256": "dd59b7f1533cfd754e0e62f1301d419957db3db1aa6bccddd0064639a6f31a37",
+   "mtime": 1797070478.6006668
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": 1797177858.7384365
+  },
+  {
+   "path": "results/integrated/gene_models/model_selection.tsv",
+   "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
+   "mtime": 1797177860.397518
+  },
+  {
+   "path": "results/assembly_qc/completeness.tsv",
+   "sha256": "3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5",
+   "mtime": 1797033012.686401
+  },
+  {
+   "path": "results/read_based/structural_family_loci.tsv",
+   "sha256": "0a294371b4bd10ee5c12b3d2439af00e702334de1fff1f711839f9473ad242d3",
+   "mtime": 1797067516.108929
+  }
+ ],
+ "files": {
+  "data": "FigS2_data.tsv",
+  "pdf": "FigS2.pdf",
+  "svg": "FigS2.svg",
+  "png": "FigS2.png",
+  "tif": "FigS2.tif"
+ },
+ "data_sha256": "40db8bac538e9270f68c353fdfb905b962921fa52326ef649da8864a26fb7931",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS2.grey.png",
+  "protan": "previews/FigS2.protan.png",
+  "deutan": "previews/FigS2.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

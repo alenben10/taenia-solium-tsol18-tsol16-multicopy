@@ -16,8 +16,10 @@ and rows used are written to inputs_used.tsv). The `sources` column of loci.tsv 
                                 `locus_model:<locus>` = column `exons`, tested like a gene model. The 3 orf_only
                                 additions have overlapping alternative ORF hits in `exons`, exactly like the O loci
                                 above, so they enter as `ORF:<locus>` (union of hits, no introns).
-  family_union_genes            --union-genes results/antigen_family/family_union_genes.tsv, tag == tsol_wbps
-                                (60 WBPS genes; family_class carried). Coordinates from the WBPS19 GFF3.
+  family_union_genes            frozen gene membership (config/frozen/family_membership.tsv through
+                                workflow/lib/family_membership.py, S3-04; = module-10 family_union_genes.tsv, all
+                                classes), tag == tsol_wbps (60 WBPS genes; family_class carried). Coordinates from the
+                                WBPS19 GFF3.
   prerevision_v1_locus          --prerevision results/expression/splice_evidence/loci_v1.tsv = the locus list of
   prerevision_v1_WBPS_OAF_gene  the first run (built before the revision from family_loci.tsv, the 34 WBPS OAF genes
   prerevision_v1_WBPS_oncA_like_gene   of proteome_family_members.tsv and the 18 oncA-like genes of
@@ -37,7 +39,7 @@ results/antigen_family/rnaseq_intron_support.tsv).
 Outputs (results/expression/splice_evidence/):
   loci.tsv, model_exons.tsv, model_introns.tsv, locus_id_map_v1_v2.tsv, inputs_used.tsv,
   wbps_introns_genomewide.tsv.gz (all introns of all WBPS19 transcripts, protein_coding and nontranslating_CDS)
-Usage: python3 -I 21_loci_models.py [REPO_ROOT] [--family-loci F] [--additions F] [--union-genes F]
+Usage: python3 -I 21_loci_models.py [REPO_ROOT] [--family-loci F] [--additions F]
                                     [--prerevision F] [--curated-gff F]
 """
 import argparse, collections, gzip, hashlib, io, re
@@ -56,12 +58,11 @@ def args():
     ap.add_argument("root", nargs="?", default=str(here))
     ap.add_argument("--family-loci", default="results/antigen_family/family_loci.tsv")
     ap.add_argument("--additions", default="results/antigen_family/family_loci_r1_additions.tsv")
-    ap.add_argument("--union-genes", default="results/antigen_family/family_union_genes.tsv")
     ap.add_argument("--prerevision", default="results/expression/splice_evidence/loci_v1.tsv")
     ap.add_argument("--curated-gff", default="results/antigen_family/tsol_curated.gff3")
     a = ap.parse_args()
     a.root = Path(a.root).resolve()
-    for k in ("family_loci", "additions", "union_genes", "prerevision", "curated_gff"):
+    for k in ("family_loci", "additions", "prerevision", "curated_gff"):
         p = Path(getattr(a, k)); setattr(a, k, p if p.is_absolute() else a.root / p)
     return a
 
@@ -155,7 +156,11 @@ def main():
     # --- membership inputs
     fl = pd.read_csv(A.family_loci, sep="\t"); fl = fl[fl.assembly_tag == "tsol_wbps"].set_index("locus", drop=False)
     ad = pd.read_csv(A.additions, sep="\t"); ad = ad[ad.tag == "tsol_wbps"].set_index("locus", drop=False)
-    ug = pd.read_csv(A.union_genes, sep="\t"); ug = ug[ug.tag == "tsol_wbps"].set_index("gene_id", drop=False)
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "workflow" / "lib"))
+    import family_membership as fmem   # frozen family membership (S3-04)
+    ug = fmem.load("tsol_wbps").set_index("gene_id", drop=False)
+    ug_prov = fmem.provenance()
     v1 = pd.read_csv(A.prerevision, sep="\t")
     split = lambda s: [x for x in str(s).split(",") if x and x != "nan"]
     v1_oaf = sorted({g for s in v1.wbps_oaf_genes for g in split(s)})
@@ -166,8 +171,8 @@ def main():
              filter="assembly_tag == tsol_wbps"),
         dict(role="family_loci_r1_additions", path=str(A.additions.relative_to(ROOT)), md5=md5(A.additions),
              rows_used=len(ad), filter="tag == tsol_wbps"),
-        dict(role="family_union_genes", path=str(A.union_genes.relative_to(ROOT)), md5=md5(A.union_genes),
-             rows_used=len(ug), filter="tag == tsol_wbps"),
+        dict(role="family_union_genes", path=ug_prov["path"], md5=f"sha256:{ug_prov['sha256']} ({ug_prov['freeze_id']})",
+             rows_used=len(ug), filter="tag == tsol_wbps (frozen membership, all classes)"),
         dict(role="prerevision_v1 (locus list of the first run; frozen)", path=str(A.prerevision.relative_to(ROOT)),
              md5=md5(A.prerevision), rows_used=len(v1),
              filter=f"all loci; {len(v1_oaf)} WBPS OAF genes, {len(v1_onc)} oncA-like genes"),

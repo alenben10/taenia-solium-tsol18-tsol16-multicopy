@@ -2,13 +2,13 @@ family_id	species_tag	definition	count_mode	n_genes_canonical	n_genes_v2	status
 ALL_ADHESOME	egra	permissive	genes	259.0	259	identical
 ALL_ADHESOME	egra	strict	genes	146.0	146	identical
 ALL_ADHESOME	emul	permissive	genes	237.0	237	identical
-ALL_ADHESOME	emul	strict	genes	130.0	130	identical
+ALL_ADHESOME	emul	strict	genes	131.0	130	DIFFERENT
 ALL_ADHESOME	hmic	permissive	genes	262.0	262	identical
 ALL_ADHESOME	hmic	strict	genes	133.0	133	identical
 ALL_ADHESOME	hsap	permissive	genes	1555.0	1555	identical
 ALL_ADHESOME	hsap	strict	genes	799.0	799	identical
-ALL_ADHESOME	htae	permissive	genes	339.0	339	identical
-ALL_ADHESOME	htae	strict	genes	156.0	156	identical
+ALL_ADHESOME	htae	permissive	genes	342.0	339	DIFFERENT
+ALL_ADHESOME	htae	strict	genes	163.0	155	DIFFERENT
 ALL_ADHESOME	mcor	permissive	genes	324.0	324	identical
 ALL_ADHESOME	mcor	strict	genes	144.0	144	identical
 ALL_ADHESOME	mlig	permissive	genes	1401.0	1401	identical
@@ -21,16 +21,16 @@ ALL_ADHESOME	smed	permissive	genes	502.0	502	identical
 ALL_ADHESOME	smed	strict	genes	299.0	299	identical
 ALL_ADHESOME	sscr	permissive	genes	1406.0	1406	identical
 ALL_ADHESOME	sscr	strict	genes	748.0	748	identical
-ALL_ADHESOME	tasi	permissive	genes	381.0	381	identical
-ALL_ADHESOME	tasi	strict	genes	196.0	196	identical
-ALL_ADHESOME	tmul	permissive	genes	443.0	443	identical
-ALL_ADHESOME	tmul	strict	genes	205.0	205	identical
-ALL_ADHESOME	tsag	permissive	genes	389.0	389	identical
-ALL_ADHESOME	tsag	strict	genes	190.0	190	identical
+ALL_ADHESOME	tasi	permissive	genes	387.0	381	DIFFERENT
+ALL_ADHESOME	tasi	strict	genes	214.0	194	DIFFERENT
+ALL_ADHESOME	tmul	permissive	genes	447.0	443	DIFFERENT
+ALL_ADHESOME	tmul	strict	genes	222.0	203	DIFFERENT
+ALL_ADHESOME	tsag	permissive	genes	391.0	389	DIFFERENT
+ALL_ADHESOME	tsag	strict	genes	203.0	189	DIFFERENT
 ALL_ADHESOME	tsol_gb	permissive	genes	343.0	343	identical
-ALL_ADHESOME	tsol_gb	strict	genes	150.0	150	identical
+ALL_ADHESOME	tsol_gb	strict	genes	156.0	149	DIFFERENT
 ALL_ADHESOME	tsol_wbps	permissive	genes	350.0	350	identical
-ALL_ADHESOME	tsol_wbps	strict	genes	155.0	155	identical
+ALL_ADHESOME	tsol_wbps	strict	genes	161.0	153	DIFFERENT
 adhesion_gpcr	egra	permissive	multilabel	4.0	4	identical
 adhesion_gpcr	egra	permissive	primary	4.0	4	identical
 adhesion_gpcr	egra	strict	multilabel	0.0	0	identical
@@ -740,8 +740,8 @@ fn3	egra	permissive	primary	34.0	34	identical
 fn3	egra	strict	multilabel	31.0	31	identical
 fn3	egra	strict	primary	7.0	7	identical
 fn3	emul	permissive	multilabel	42.0	42	identical
-fn3	emul	permissive	primary	19.0	19	identical
-fn3	emul	strict	multilabel	17.0	17	identical
+fn3	emul	permissive	primary	18.0	19	DIFFERENT
+fn3	emul	strict	multilabel	18.0	17	DIFFERENT
 fn3	emul	strict	primary	4.0	4	identical
 fn3	hmic	permissive	multilabel	55.0	55	identical
 fn3	hmic	permissive	primary	37.0	37	identical
@@ -752,9 +752,9 @@ fn3	hsap	permissive	primary	92.0	92	identical
 fn3	hsap	strict	multilabel	85.0	85	identical
 fn3	hsap	strict	primary	30.0	30	identical
 fn3	htae	permissive	multilabel	92.0	92	identical
-fn3	htae	permissive	primary	56.0	56	identical
-fn3	htae	strict	multilabel	33.0	33	identical
-fn3	htae	strict	primary	8.0	8	identical
+fn3	htae	permissive	primary	51.0	56	DIFFERENT
+fn3	htae	strict	multilabel	37.0	32	DIFFERENT
+fn3	htae	strict	primary	7.0	7	identical
 fn3	mcor	permissive	multilabel	89.0	89	identical
 fn3	mcor	permissive	primary	70.0	70	identical
 fn3	mcor	strict	multilabel	26.0	26	identical
@@ -780,25 +780,25 @@ fn3	sscr	permissive	primary	98.0	98	identical
 fn3	sscr	strict	multilabel	83.0	83	identical
 fn3	sscr	strict	primary	33.0	33	identical
 fn3	tasi	permissive	multilabel	159.0	159	identical
-fn3	tasi	permissive	primary	99.0	99	identical
-fn3	tasi	strict	multilabel	72.0	72	identical
-fn3	tasi	strict	primary	22.0	22	identical
+fn3	tasi	permissive	primary	85.0	99	DIFFERENT
+fn3	tasi	strict	multilabel	84.0	70	DIFFERENT
+fn3	tasi	strict	primary	20.0	20	identical
 fn3	tmul	permissive	multilabel	219.0	219	identical
-fn3	tmul	permissive	primary	166.0	166	identical
-fn3	tmul	strict	multilabel	78.0	78	identical
-fn3	tmul	strict	primary	35.0	35	identical
+fn3	tmul	permissive	primary	151.0	166	DIFFERENT
+fn3	tmul	strict	multilabel	91.0	76	DIFFERENT
+fn3	tmul	strict	primary	33.0	33	identical
 fn3	tsag	permissive	multilabel	174.0	174	identical
-fn3	tsag	permissive	primary	126.0	126	identical
-fn3	tsag	strict	multilabel	68.0	68	identical
-fn3	tsag	strict	primary	29.0	29	identical
+fn3	tsag	permissive	primary	114.0	126	DIFFERENT
+fn3	tsag	strict	multilabel	79.0	67	DIFFERENT
+fn3	tsag	strict	primary	28.0	28	identical
 fn3	tsol_gb	permissive	multilabel	94.0	94	identical
-fn3	tsol_gb	permissive	primary	63.0	63	identical
-fn3	tsol_gb	strict	multilabel	25.0	25	identical
-fn3	tsol_gb	strict	primary	7.0	7	identical
+fn3	tsol_gb	permissive	primary	56.0	63	DIFFERENT
+fn3	tsol_gb	strict	multilabel	31.0	24	DIFFERENT
+fn3	tsol_gb	strict	primary	6.0	6	identical
 fn3	tsol_wbps	permissive	multilabel	95.0	95	identical
-fn3	tsol_wbps	permissive	primary	62.0	62	identical
-fn3	tsol_wbps	strict	multilabel	27.0	27	identical
-fn3	tsol_wbps	strict	primary	8.0	8	identical
+fn3	tsol_wbps	permissive	primary	54.0	62	DIFFERENT
+fn3	tsol_wbps	strict	multilabel	33.0	25	DIFFERENT
+fn3	tsol_wbps	strict	primary	6.0	6	identical
 fn3_excl_oaf_and_oncA_like	egra	permissive	multilabel		37	new_in_v2
 fn3_excl_oaf_and_oncA_like	egra	strict	multilabel		13	new_in_v2
 fn3_excl_oaf_and_oncA_like	emul	permissive	multilabel		35	new_in_v2
@@ -808,7 +808,7 @@ fn3_excl_oaf_and_oncA_like	hmic	strict	multilabel		24	new_in_v2
 fn3_excl_oaf_and_oncA_like	hsap	permissive	multilabel		176	new_in_v2
 fn3_excl_oaf_and_oncA_like	hsap	strict	multilabel		85	new_in_v2
 fn3_excl_oaf_and_oncA_like	htae	permissive	multilabel		52	new_in_v2
-fn3_excl_oaf_and_oncA_like	htae	strict	multilabel		11	new_in_v2
+fn3_excl_oaf_and_oncA_like	htae	strict	multilabel		10	new_in_v2
 fn3_excl_oaf_and_oncA_like	mcor	permissive	multilabel		86	new_in_v2
 fn3_excl_oaf_and_oncA_like	mcor	strict	multilabel		26	new_in_v2
 fn3_excl_oaf_and_oncA_like	mlig	permissive	multilabel		142	new_in_v2
@@ -824,23 +824,23 @@ fn3_excl_oaf_and_oncA_like	sscr	strict	multilabel		83	new_in_v2
 fn3_excl_oaf_and_oncA_like	tasi	permissive	multilabel		78	new_in_v2
 fn3_excl_oaf_and_oncA_like	tasi	strict	multilabel		28	new_in_v2
 fn3_excl_oaf_and_oncA_like	tmul	permissive	multilabel		118	new_in_v2
-fn3_excl_oaf_and_oncA_like	tmul	strict	multilabel		31	new_in_v2
+fn3_excl_oaf_and_oncA_like	tmul	strict	multilabel		29	new_in_v2
 fn3_excl_oaf_and_oncA_like	tsag	permissive	multilabel		98	new_in_v2
 fn3_excl_oaf_and_oncA_like	tsag	strict	multilabel		30	new_in_v2
 fn3_excl_oaf_and_oncA_like	tsol_gb	permissive	multilabel		63	new_in_v2
 fn3_excl_oaf_and_oncA_like	tsol_gb	strict	multilabel		10	new_in_v2
 fn3_excl_oaf_and_oncA_like	tsol_wbps	permissive	multilabel		61	new_in_v2
-fn3_excl_oaf_and_oncA_like	tsol_wbps	strict	multilabel		11	new_in_v2
+fn3_excl_oaf_and_oncA_like	tsol_wbps	strict	multilabel		10	new_in_v2
 fn3_excl_onco_antigen	egra	permissive	multilabel	50.0	50	identical
 fn3_excl_onco_antigen	egra	strict	multilabel	15.0	15	identical
-fn3_excl_onco_antigen	emul	permissive	multilabel	36.0	36	identical
+fn3_excl_onco_antigen	emul	permissive	multilabel	35.0	36	DIFFERENT
 fn3_excl_onco_antigen	emul	strict	multilabel	12.0	12	identical
 fn3_excl_onco_antigen	hmic	permissive	multilabel	55.0	55	identical
 fn3_excl_onco_antigen	hmic	strict	multilabel	24.0	24	identical
 fn3_excl_onco_antigen	hsap	permissive	multilabel	176.0	176	identical
 fn3_excl_onco_antigen	hsap	strict	multilabel	85.0	85	identical
-fn3_excl_onco_antigen	htae	permissive	multilabel	71.0	71	identical
-fn3_excl_onco_antigen	htae	strict	multilabel	12.0	12	identical
+fn3_excl_onco_antigen	htae	permissive	multilabel	66.0	71	DIFFERENT
+fn3_excl_onco_antigen	htae	strict	multilabel	11.0	11	identical
 fn3_excl_onco_antigen	mcor	permissive	multilabel	89.0	89	identical
 fn3_excl_onco_antigen	mcor	strict	multilabel	26.0	26	identical
 fn3_excl_onco_antigen	mlig	permissive	multilabel	142.0	142	identical
@@ -853,16 +853,16 @@ fn3_excl_onco_antigen	smed	permissive	multilabel	64.0	64	identical
 fn3_excl_onco_antigen	smed	strict	multilabel	26.0	26	identical
 fn3_excl_onco_antigen	sscr	permissive	multilabel	177.0	177	identical
 fn3_excl_onco_antigen	sscr	strict	multilabel	83.0	83	identical
-fn3_excl_onco_antigen	tasi	permissive	multilabel	117.0	117	identical
-fn3_excl_onco_antigen	tasi	strict	multilabel	33.0	33	identical
-fn3_excl_onco_antigen	tmul	permissive	multilabel	181.0	181	identical
-fn3_excl_onco_antigen	tmul	strict	multilabel	41.0	41	identical
-fn3_excl_onco_antigen	tsag	permissive	multilabel	143.0	143	identical
-fn3_excl_onco_antigen	tsag	strict	multilabel	38.0	38	identical
-fn3_excl_onco_antigen	tsol_gb	permissive	multilabel	79.0	79	identical
-fn3_excl_onco_antigen	tsol_gb	strict	multilabel	11.0	11	identical
-fn3_excl_onco_antigen	tsol_wbps	permissive	multilabel	78.0	78	identical
-fn3_excl_onco_antigen	tsol_wbps	strict	multilabel	12.0	12	identical
+fn3_excl_onco_antigen	tasi	permissive	multilabel	103.0	117	DIFFERENT
+fn3_excl_onco_antigen	tasi	strict	multilabel	31.0	31	identical
+fn3_excl_onco_antigen	tmul	permissive	multilabel	166.0	181	DIFFERENT
+fn3_excl_onco_antigen	tmul	strict	multilabel	39.0	39	identical
+fn3_excl_onco_antigen	tsag	permissive	multilabel	131.0	143	DIFFERENT
+fn3_excl_onco_antigen	tsag	strict	multilabel	37.0	37	identical
+fn3_excl_onco_antigen	tsol_gb	permissive	multilabel	72.0	79	DIFFERENT
+fn3_excl_onco_antigen	tsol_gb	strict	multilabel	10.0	10	identical
+fn3_excl_onco_antigen	tsol_wbps	permissive	multilabel	70.0	78	DIFFERENT
+fn3_excl_onco_antigen	tsol_wbps	strict	multilabel	10.0	10	identical
 galectin	egra	permissive	multilabel	1.0	1	identical
 galectin	egra	permissive	primary	1.0	1	identical
 galectin	egra	strict	multilabel	1.0	1	identical
@@ -1385,8 +1385,8 @@ oncA_like_FnIII_group	hsap	permissive	multilabel	0.0	0	identical
 oncA_like_FnIII_group	hsap	strict	multilabel	0.0	0	identical
 oncA_like_FnIII_group	htae	permissive	multilabel	19.0	19	identical
 oncA_like_FnIII_group	htae	strict	multilabel	19.0	19	identical
-oncA_like_FnIII_group	mcor	permissive	multilabel	3.0	3	identical
-oncA_like_FnIII_group	mcor	strict	multilabel	3.0	3	identical
+oncA_like_FnIII_group	mcor	permissive	multilabel	5.0	3	DIFFERENT
+oncA_like_FnIII_group	mcor	strict	multilabel	5.0	3	DIFFERENT
 oncA_like_FnIII_group	mlig	permissive	multilabel	0.0	0	identical
 oncA_like_FnIII_group	mlig	strict	multilabel	0.0	0	identical
 oncA_like_FnIII_group	mlig_c95	permissive	multilabel		0	new_in_v2
@@ -1397,12 +1397,12 @@ oncA_like_FnIII_group	smed	permissive	multilabel	0.0	0	identical
 oncA_like_FnIII_group	smed	strict	multilabel	0.0	0	identical
 oncA_like_FnIII_group	sscr	permissive	multilabel	0.0	0	identical
 oncA_like_FnIII_group	sscr	strict	multilabel	0.0	0	identical
-oncA_like_FnIII_group	tasi	permissive	multilabel	40.0	40	identical
-oncA_like_FnIII_group	tasi	strict	multilabel	40.0	40	identical
-oncA_like_FnIII_group	tmul	permissive	multilabel	64.0	64	identical
-oncA_like_FnIII_group	tmul	strict	multilabel	64.0	64	identical
-oncA_like_FnIII_group	tsag	permissive	multilabel	49.0	49	identical
-oncA_like_FnIII_group	tsag	strict	multilabel	49.0	49	identical
+oncA_like_FnIII_group	tasi	permissive	multilabel	47.0	40	DIFFERENT
+oncA_like_FnIII_group	tasi	strict	multilabel	47.0	40	DIFFERENT
+oncA_like_FnIII_group	tmul	permissive	multilabel	89.0	64	DIFFERENT
+oncA_like_FnIII_group	tmul	strict	multilabel	89.0	64	DIFFERENT
+oncA_like_FnIII_group	tsag	permissive	multilabel	70.0	49	DIFFERENT
+oncA_like_FnIII_group	tsag	strict	multilabel	70.0	49	DIFFERENT
 oncA_like_FnIII_group	tsol_gb	permissive	multilabel	17.0	17	identical
 oncA_like_FnIII_group	tsol_gb	strict	multilabel	17.0	17	identical
 oncA_like_FnIII_group	tsol_wbps	permissive	multilabel	18.0	18	identical
@@ -1667,10 +1667,10 @@ taeniid_onco_antigen	egra	permissive	multilabel	23.0	23	identical
 taeniid_onco_antigen	egra	permissive	primary	23.0	23	identical
 taeniid_onco_antigen	egra	strict	multilabel	23.0	23	identical
 taeniid_onco_antigen	egra	strict	primary	23.0	23	identical
-taeniid_onco_antigen	emul	permissive	multilabel	15.0	15	identical
-taeniid_onco_antigen	emul	permissive	primary	15.0	15	identical
-taeniid_onco_antigen	emul	strict	multilabel	15.0	15	identical
-taeniid_onco_antigen	emul	strict	primary	15.0	15	identical
+taeniid_onco_antigen	emul	permissive	multilabel	16.0	15	DIFFERENT
+taeniid_onco_antigen	emul	permissive	primary	16.0	15	DIFFERENT
+taeniid_onco_antigen	emul	strict	multilabel	16.0	15	DIFFERENT
+taeniid_onco_antigen	emul	strict	primary	16.0	15	DIFFERENT
 taeniid_onco_antigen	hmic	permissive	multilabel	0.0	0	identical
 taeniid_onco_antigen	hmic	permissive	primary	0.0	0	identical
 taeniid_onco_antigen	hmic	strict	multilabel	0.0	0	identical
@@ -1679,10 +1679,10 @@ taeniid_onco_antigen	hsap	permissive	multilabel	0.0	0	identical
 taeniid_onco_antigen	hsap	permissive	primary	0.0	0	identical
 taeniid_onco_antigen	hsap	strict	multilabel	0.0	0	identical
 taeniid_onco_antigen	hsap	strict	primary	0.0	0	identical
-taeniid_onco_antigen	htae	permissive	multilabel	28.0	28	identical
-taeniid_onco_antigen	htae	permissive	primary	28.0	28	identical
-taeniid_onco_antigen	htae	strict	multilabel	28.0	28	identical
-taeniid_onco_antigen	htae	strict	primary	28.0	28	identical
+taeniid_onco_antigen	htae	permissive	multilabel	36.0	28	DIFFERENT
+taeniid_onco_antigen	htae	permissive	primary	36.0	28	DIFFERENT
+taeniid_onco_antigen	htae	strict	multilabel	36.0	28	DIFFERENT
+taeniid_onco_antigen	htae	strict	primary	36.0	28	DIFFERENT
 taeniid_onco_antigen	mcor	permissive	multilabel	0.0	0	identical
 taeniid_onco_antigen	mcor	permissive	primary	0.0	0	identical
 taeniid_onco_antigen	mcor	strict	multilabel	0.0	0	identical
@@ -1707,26 +1707,26 @@ taeniid_onco_antigen	sscr	permissive	multilabel	0.0	0	identical
 taeniid_onco_antigen	sscr	permissive	primary	0.0	0	identical
 taeniid_onco_antigen	sscr	strict	multilabel	0.0	0	identical
 taeniid_onco_antigen	sscr	strict	primary	0.0	0	identical
-taeniid_onco_antigen	tasi	permissive	multilabel	51.0	51	identical
-taeniid_onco_antigen	tasi	permissive	primary	51.0	51	identical
-taeniid_onco_antigen	tasi	strict	multilabel	51.0	51	identical
-taeniid_onco_antigen	tasi	strict	primary	51.0	51	identical
-taeniid_onco_antigen	tmul	permissive	multilabel	67.0	67	identical
-taeniid_onco_antigen	tmul	permissive	primary	67.0	67	identical
-taeniid_onco_antigen	tmul	strict	multilabel	67.0	67	identical
-taeniid_onco_antigen	tmul	strict	primary	67.0	67	identical
-taeniid_onco_antigen	tsag	permissive	multilabel	45.0	45	identical
-taeniid_onco_antigen	tsag	permissive	primary	45.0	45	identical
-taeniid_onco_antigen	tsag	strict	multilabel	45.0	45	identical
-taeniid_onco_antigen	tsag	strict	primary	45.0	45	identical
-taeniid_onco_antigen	tsol_gb	permissive	multilabel	31.0	31	identical
-taeniid_onco_antigen	tsol_gb	permissive	primary	31.0	31	identical
-taeniid_onco_antigen	tsol_gb	strict	multilabel	31.0	31	identical
-taeniid_onco_antigen	tsol_gb	strict	primary	31.0	31	identical
-taeniid_onco_antigen	tsol_wbps	permissive	multilabel	34.0	34	identical
-taeniid_onco_antigen	tsol_wbps	permissive	primary	34.0	34	identical
-taeniid_onco_antigen	tsol_wbps	strict	multilabel	34.0	34	identical
-taeniid_onco_antigen	tsol_wbps	strict	primary	34.0	34	identical
+taeniid_onco_antigen	tasi	permissive	multilabel	71.0	51	DIFFERENT
+taeniid_onco_antigen	tasi	permissive	primary	71.0	51	DIFFERENT
+taeniid_onco_antigen	tasi	strict	multilabel	71.0	51	DIFFERENT
+taeniid_onco_antigen	tasi	strict	primary	71.0	51	DIFFERENT
+taeniid_onco_antigen	tmul	permissive	multilabel	86.0	67	DIFFERENT
+taeniid_onco_antigen	tmul	permissive	primary	86.0	67	DIFFERENT
+taeniid_onco_antigen	tmul	strict	multilabel	86.0	67	DIFFERENT
+taeniid_onco_antigen	tmul	strict	primary	86.0	67	DIFFERENT
+taeniid_onco_antigen	tsag	permissive	multilabel	59.0	45	DIFFERENT
+taeniid_onco_antigen	tsag	permissive	primary	59.0	45	DIFFERENT
+taeniid_onco_antigen	tsag	strict	multilabel	59.0	45	DIFFERENT
+taeniid_onco_antigen	tsag	strict	primary	59.0	45	DIFFERENT
+taeniid_onco_antigen	tsol_gb	permissive	multilabel	38.0	31	DIFFERENT
+taeniid_onco_antigen	tsol_gb	permissive	primary	38.0	31	DIFFERENT
+taeniid_onco_antigen	tsol_gb	strict	multilabel	38.0	31	DIFFERENT
+taeniid_onco_antigen	tsol_gb	strict	primary	38.0	31	DIFFERENT
+taeniid_onco_antigen	tsol_wbps	permissive	multilabel	42.0	34	DIFFERENT
+taeniid_onco_antigen	tsol_wbps	permissive	primary	42.0	34	DIFFERENT
+taeniid_onco_antigen	tsol_wbps	strict	multilabel	42.0	34	DIFFERENT
+taeniid_onco_antigen	tsol_wbps	strict	primary	42.0	34	DIFFERENT
 tsp1	egra	permissive	multilabel	10.0	10	identical
 tsp1	egra	permissive	primary	10.0	10	identical
 tsp1	egra	strict	multilabel	2.0	2	identical

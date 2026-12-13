@@ -1,0 +1,81 @@
+{
+ "product_id": "TableS6",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "variant_counts_summary",
+   "path": "results/read_based/r2_variant_counts_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2ecec59e45d8ea1656da067ac130450578f34a25c7f3e5cc58f0b21da4c2c493",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04 / S2-01)"
+  },
+  {
+   "name": "tsa18_read_support",
+   "path": "results/read_based/r2_tsag_tsa18_read_support.tsv",
+   "kind": "tsv",
+   "sha256": "fb58eb0f6e7b6e8a31e6065cf3fd2e44502832aa387667825a2242d2e24f3aa5",
+   "mtime": "2026-12-12T17:04:30-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/75_tsag_tsa18_forms.py (WP2-B, S1-04 / S2-06)"
+  },
+  {
+   "name": "tsa18_diagnostic_sites",
+   "path": "results/read_based/r2_tsag_tsa18_diagnostic_sites.tsv",
+   "kind": "tsv",
+   "sha256": "76e8a45129e63f5f921f47796d323a75ef136140a2c63bce751c73b3b4f5325d",
+   "mtime": "2026-12-12T17:04:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/75_tsag_tsa18_forms.py (WP2-B)"
+  },
+  {
+   "name": "tsa18_records",
+   "path": "results/read_based/r2_tsa18_genbank_records.tsv",
+   "kind": "tsv",
+   "sha256": "2cc66f5b2c30517c6ef98f8853be33e5ef5cbe5a08680e73439ea18a0b91fd11",
+   "mtime": "2026-12-12T15:18:09-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/75_tsag_tsa18_forms.py (WP2-B)"
+  }
+ ],
+ "notes": [
+  "TableS6: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/tables/ts_variant_reads.py",
+ "time": "2026-12-13T11:20:07-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS6.docx",
+  "tables/TableS6.lint.json",
+  "tables/TableS6.md",
+  "tables/TableS6.xlsx",
+  "tables/TableS6_A.tsv",
+  "tables/TableS6_B.tsv",
+  "tables/TableS6_C.tsv",
+  "tables/TableS6_D.tsv"
+ ],
+ "superseded": []
+}

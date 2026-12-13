@@ -91,6 +91,10 @@ def locus_intervals(segs):
     return sorted(kept)
 
 
+LOCUS_DOMAINS_COLS = ["locus_id", "protein_aa", "n_pfam", "pfam_architecture", "pfam_accessions",
+                      "adhesion_families_with_domain", "domain_family", "family", "family_domain_status"]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dataset", required=True)
@@ -129,8 +133,11 @@ def main():
     alphabet = pyhmmer.easel.Alphabet.amino()
     with pyhmmer.plan7.HMMFile(str(ps.ensure_hmm())) as hf:
         hmms = list(hf)
-    with pyhmmer.easel.SequenceFile(str(faa), digital=True, alphabet=alphabet) as sf:
-        block = sf.read_block()
+    if prot:
+        with pyhmmer.easel.SequenceFile(str(faa), digital=True, alphabet=alphabet) as sf:
+            block = sf.read_block()
+    else:  # zero loci (a RESULT, e.g. a negative control): empty FASTA, header-only tables below
+        block = pyhmmer.easel.DigitalSequenceBlock(alphabet)
     rows = []
     for hits in pyhmmer.hmmer.hmmsearch(hmms, block, cpus=a.cpus, bit_cutoffs="gathering", Z=len(hmms), domZ=len(hmms)):
         qy = hits.query
@@ -173,7 +180,7 @@ def main():
                         pfam_architecture=";".join(n for _, n in d), pfam_accessions=";".join(x for x, _ in d),
                         adhesion_families_with_domain=";".join(fams), domain_family=fams[0] if fams else "",
                         family=r.family, family_domain_status=status))
-    pd.DataFrame(out).to_csv(ldir / f"{ds}.locus_domains.tsv", sep="\t", index=False)
+    pd.DataFrame(out, columns=LOCUS_DOMAINS_COLS).to_csv(ldir / f"{ds}.locus_domains.tsv", sep="\t", index=False)
 
 
 if __name__ == "__main__":

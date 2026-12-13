@@ -1,0 +1,120 @@
+{
+ "table_id": "TableS3",
+ "title": "Junctions at the TSOL18 locus",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 716,
+   "n_columns": 13,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "part",
+    "junction",
+    "cls",
+    "bp1",
+    "bp2",
+    "orient",
+    "insert",
+    "library",
+    "evidence",
+    "reads",
+    "copies",
+    "kmer",
+    "verdict"
+   ],
+   "widths_mm": [
+    21.4,
+    10.2,
+    17.0,
+    25.0,
+    17.4,
+    27.2,
+    29.5,
+    15.0,
+    13.9,
+    33.0,
+    33.1,
+    24.4
+   ]
+  }
+ ],
+ "n_rows": 716,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Copies per haploid genome: junction reads divided by the reads expected at a single-copy breakend of the same library (95 % interval from a negative-binomial model of single-copy breakends); not given for the Peruvian genotype 2 454 library and the Zambian genomic run, which are not usable for depth. Junction k-mer copies: median count of k-mers spanning the junction over the single-copy k-mer baseline, 95 % interval from the 2.5th and 97.5th percentiles of single-copy k-mer medians; three Illumina libraries only.",
+   "Junctions: head-to-tail (unit end joined to unit start), unit-to-flank, two inverted flank-unit junctions, the flank end continuing into two other contigs and two ends into unassembled spacer sequence. Reference and control breakends calibrate the single-copy expectation. The order of the units at the locus is unresolved.",
+   "Part B lists every cluster of clipped reads or discordant pairs on contig_01408, including clusters judged noise, with the reason. NB, negative binomial; GA IIx, Illumina Genome Analyzer IIx."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "tsol18_junction_census",
+   "path": "results/read_based/r2_tsol18_junction_census.tsv",
+   "kind": "tsv",
+   "sha256": "6cb53212e81f15f2db553b986a8eb9b60c7b96b91a8f2e0d5a0bd5b7c3720114",
+   "mtime": "2026-12-12T14:37:27-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/40_tsol18_junction_census.py"
+  },
+  {
+   "name": "tsol18_junction_kmers",
+   "path": "results/read_based/r2_tsol18_junction_kmer_copies.tsv",
+   "kind": "tsv",
+   "sha256": "a88ea3d6fef7400135b88731ae5231ac10b3672b99cd33a37e5954146ab44274",
+   "mtime": "2026-12-12T14:33:48-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/41_junction_kmers.py"
+  },
+  {
+   "name": "tsol18_clip_clusters",
+   "path": "results/read_based/r2_tsol18_clip_clusters.tsv",
+   "kind": "tsv",
+   "sha256": "bb27704c1633b88a9595ddec22c5068776b81617a042b8600e38afe644dd0140",
+   "mtime": "2026-12-12T14:36:42-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/40_tsol18_junction_census.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:05-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS3.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

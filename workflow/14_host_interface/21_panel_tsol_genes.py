@@ -2,8 +2,7 @@
 """Per-gene table of the T. solium (tsol_wbps) host-interface panel genes.
 
     python -I workflow/14_host_interface/21_panel_tsol_genes.py \
-        [--oaf-members results/antigen_family/proteome_family_members.tsv] \
-        [--onca-like results/antigen_family/proteome_oncA_like.tsv]
+        [--membership current|round0]     # family membership: frozen loader (config/frozen, S3-04)
 
 One row per gene that is a member of >= 1 panel family (results/host_interface/panel_membership_all_species.tsv).
 Columns: panel families/groups; Pfam architecture (all clan-resolved GA domains, N->C) and Inhibitor_I29
@@ -40,8 +39,8 @@ TAG = "tsol_wbps"
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--oaf-members", default=str(REPO / "results/antigen_family/proteome_family_members.tsv"))
-    ap.add_argument("--onca-like", default=str(REPO / "results/antigen_family/proteome_oncA_like.tsv"))
+    ap.add_argument("--membership", default="current", choices=("current", "round0"),
+                    help="family membership version (frozen loader workflow/lib/family_membership.py)")
     ap.add_argument("--reconciliation", default=str(REPO / "results/integrated/antigen_family_reconciliation.tsv"))
     a = ap.parse_args()
     mem = [r for r in hilib.read_tsv(OUT / "panel_membership_all_species.tsv") if r["species_tag"] == TAG]
@@ -57,7 +56,7 @@ def main() -> int:
     hsim = {r["gene_id"]: r for r in hilib.read_tsv(REPO / "results/orthology/tsol_host_similarity.tsv")}
     master = {r["gene_id"]: r for r in hilib.read_tsv(REPO / "results/integrated/tsol_adhesome_master.tsv")
               if r["row_type"] == "adhesome_gene"}
-    ref = hilib.membership_inputs(Path(a.oaf_members), Path(a.onca_like))
+    ref = hilib.membership_inputs(a.membership)
     recon = {r["gene_id"]: r for r in hilib.read_tsv(Path(a.reconciliation))}
     samples = hilib.read_tsv(REPO / "manifests/rnaseq_samples.tsv")
     nonegg = [s["run"] for s in samples if s["included"] == "yes" and s["stage_group"] != "egg"]
@@ -106,8 +105,7 @@ def main() -> int:
     hilib.write_tsv(OUT / "panel_tsol_genes.tsv", rows, cols)
     run = dict(script="workflow/14_host_interface/21_panel_tsol_genes.py", n_genes=len(rows),
                n_nonegg_libraries=len(nonegg), nonegg_libraries=nonegg, egg_libraries=EGG,
-               oaf_members=dict(path=hilib.rel(a.oaf_members), md5=hilib.md5(Path(a.oaf_members))),
-               onca_like=dict(path=hilib.rel(a.onca_like), md5=hilib.md5(Path(a.onca_like))),
+               family_membership=hilib.membership_provenance(a.membership),
                reconciliation=dict(path=hilib.rel(a.reconciliation), md5=hilib.md5(Path(a.reconciliation))),
                inputs={hilib.rel(REPO / p): hilib.md5(REPO / p) for p in (
                    "results/host_interface/panel_membership_all_species.tsv", "results/orthology/tsol_gene_orthology.tsv",

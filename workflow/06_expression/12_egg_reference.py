@@ -32,7 +32,9 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-ENVBIN = os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-quant/bin")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env name from config/paths.yml, S3-23)
+ENVBIN = _ap.env_bin("adhesome-quant")
 GENOME = ROOT / "data/antigen_family/genomes_tsol/tsol_wbps.fa"
 GFF = ROOT / "data/rnaseq/ref/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz"
 REFD = ROOT / "data/rnaseq/egg_calibration/reference"

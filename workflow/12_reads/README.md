@@ -11,10 +11,10 @@ This file is the single entry point. Methods, parameters, reasons and results ar
 | part | scripts | detailed README | headline note(s) in `results/read_based/` |
 |---|---|---|---|
 | provenance, reference, download, QC, mapping, host DNA (agent A) | 00-09 | [README_mapping.md](README_mapping.md) | (in README_mapping.md) |
-| read-depth copy number (agents B, B2) | 10-19 | [README_depth.md](README_depth.md) | `depth_headlines.md`, `validation_notes.md` |
+| read-depth copy number (agents B, B2) | 10-19 | [README_depth.md](README_depth.md) | `validation_notes.md` (round-1 `depth_headlines.md`: moved to `superseded_round1/` in the final integration) |
 | genome-wide variants, diversity, sample identity, mitogenomes (agent C1) | 20-27 | [README_variants_genomewide.md](README_variants_genomewide.md) | `variants_genomewide_headlines.md`, `sample_identity_notes.md` |
-| variants at the antigen-family loci (agent C2) | 30-39 | [README_variants_family.md](README_variants_family.md) | `variants_family_headlines.md` |
-| variant figure, output index, this README, audit (agent F) | 28, 29 | this file; `AUDIT_rerun.md` | `fig_read_variants_caption.md` |
+| variants at the antigen-family loci (agent C2) | 30-39 | [README_variants_family.md](README_variants_family.md) | round-1 `variants_family_headlines.md`: moved to `superseded_round1/` (final integration) |
+| variant figure, output index, this README, audit (agent F) | 28, 29 | this file; `AUDIT_rerun.md` | round-1 `fig_read_variants_caption.md`: moved to `superseded_round1/fig_read_variants_caption.round1.md` (final integration) |
 
 Re-runnability audit: [AUDIT_rerun.md](AUDIT_rerun.md). Output index with md5s: `manifests/reads_outputs.tsv`.
 Agent B2 was still regenerating scripts 10-19 and the depth tables while this file was written; where this file
@@ -239,7 +239,7 @@ Could be deleted safely now (nothing was deleted by agent F):
 | 3 depth figures | `fig_read_depth_loci.{png,pdf}`, `fig_copy_number_overview.{png,pdf}` | `18_fig_depth_tracks.py`, `18_fig_copy_number_overview.py` |
 | 4 genome-wide diversity / divergence | `diversity_genomewide.tsv`, `callable_genome.tsv`, `variant_filter_cascade.tsv` | `23_diversity.py` |
 | 4 family-locus variants | `variants_family_loci.tsv`, `isolate_genotypes.tsv`, `named_antigen_site_matrix.tsv`, `published_variant_*.tsv`, `fragment_haplotypes.tsv`, `structural_family_loci.tsv` | `32`-`35` |
-| 4 variant figure | `fig_read_variants.{png,pdf}`, `fig_read_variants_data.tsv`, `fig_read_variants_caption.md` | `28_fig_variants.py` |
+| 4 variant figure | `fig_read_variants.{png,pdf}`, `fig_read_variants_data.tsv` (round 1; caption moved to `superseded_round1/`) | `28_fig_variants.py` |
 | 4 call sets | `data/reads/variants/genomewide/cs1/*.bcf`, `cs2/cs2.bcf`, `data/reads/variants/family/*.vcf.gz`, callable masks `callable_*.bed.gz` | `20`, `26`, `31`, `23` |
 | 5 limits / validation | `validation_notes.md`, `validation_copy_number.tsv`, `spikein_results.tsv`, `samtools_crosscheck.tsv`, `sim_mappability_family.tsv`, `library_offset_checks.tsv`, `read_level_checks.tsv`, `variants/family/validation_*.tsv`; limits sections of the four headline notes | `14_*`, `15`, `16_cross_library.py`, `36_validate.py` |
 | 6 packaging | this README, `AUDIT_rerun.md`, `environment*.yml/txt`, `manifests/reads_*.tsv` incl. `reads_outputs.tsv` | `00_env.sh`, `17`, `27`, `38`, `29_outputs_manifest.py` |
@@ -262,3 +262,61 @@ environment.yml, environment.lock.yml, environment.explicit.txt, env_spec_unpinn
 README_depth.md, README_variants_genomewide.md, README_variants_family.md, AUDIT_rerun.md.
 `__pycache__/` is not part of the pipeline (git-ignored); the documented `-B` commands do not write it (it was removed
 on 2026-12-12). Number 04 is unused.
+
+## 7. Round 2 additions (scripts 40-95; 2026-12-12/13)
+
+Round 2 answers the referee items of `reviews/round2/triage/triage_final.tsv` under the binding wording of
+`reviews/round2/triage/orchestrator_rulings.md`. Each block below has its own README (commands, inputs, estimators,
+column dictionaries) and a number-first note in `results/read_based/`. Run order (repository root; `PY` as in
+section 3; every command under `nice -n 10`, at most 2 threads):
+
+| step | scripts, in order | documented in | note |
+|---|---|---|---|
+| R1 TSOL18 / TSOL16 locus | `40_tsol18_junction_census.py --stage all`; `41_junction_kmers.py prepare`, `count`, `summarise`; `42_tsol18_arrangement_models.py`; `43_gc_diagnostic.py`; `45_tsol16_links.py`; `44_fig_tsol18_locus_data.py` (`49_r2_locus_common.py` = shared module) | `README_r2_locus.md` | `r2_locus_headlines.md` |
+| R2 variants in all material, GenBank, joint likelihood | `50_variant_counts_all_material.py all`; `51_genbank_record_types.py`; `41_junction_kmers.py extra`; `52_joint_copy_number.py all`; then `42` and `44` again (arm splits) | `README_r2_copy_number.md` | `r2_copy_number_headlines.md` |
+| R3 dosage on the final loci, p-values, k-mers, spectra | **`16_cross_library.py` first** (it still writes the round-0 `family_dosage.tsv`); then `55_dosage_final_loci.py compute`, `summary`; `56_remove_pvalues.py apply`, `verify`, `scan`; `57_tsol_kmer_loci.py prepare`, `count`, `count_extra`, `analyse`; `55_dosage_final_loci.py summary`; `58_kmer_spectra.sh all` (detached) then `58_kmer_spectra_summary.py`; `59_collapsed_composition.py` | `README_r2_dosage_kmer.md` | `r2_dosage_kmer_headlines.md` |
+| R4 18K unit across species, T. multiceps long reads | `60_xspecies_download.sh`; `61_xsp_unit_align.py`; `62_xsp_unit_other_genomes.py`; `63_tsol18_insilico_digest.py`; `64_tmul_control_windows.py`; `65_tmul_pacbio_map.sh`; `66_tmul_pacbio_units.py` (`69_xsp_common.py` = shared module) | `README_r2_xspecies_unit.md` | `r2_xspecies_unit_headlines.md` |
+| R5 cross-species copy number, TSA18 | `75_tsag_tsa18_forms.py records`; per species `70_xsp_kmer_targets.py <sp>` + `71_xsp_kmer_count.sh <sp>`; `72_xsp_kmer_copy_number.py tmul tsag tasi` (**after 55**: it quotes the T. solium reference from `family_dosage.tsv`); `73_xsp_bait_map.sh <sp>`; `74_xsp_depth_named.py depth tmul tsag tasi`; `75_tsag_tsa18_forms.py analyse` (`79_xsp_cn_common.py` = shared module) | `README_r2_xspecies_copy_number.md` | `r2_xspecies_copy_number_headlines.md` |
+| R6 T. multiceps reconciliation, architecture, T. hydatigena | `77_thyd_selfalign.sh compleasm` (detached); `76_tmul_reconcile.py probe2` (detached), `main` (detached), `architecture`; `77_thyd_selfalign.sh selfalign`, `selfalign_c` (detached); `77_thyd_selfalign.py selfalign`, `busco`; `78_thyd_kmer.py targets`; `78_thyd_kmer_count.sh` (detached); `78_thyd_kmer.py analyse` | `README_r2_xspecies_reconcile_thyd.md` | `r2_xspecies_reconcile_thyd_headlines.md` |
+| R7 integration (B-integration, 2026-12-13) | `72_xsp_kmer_copy_number.py --tsol-reference-only` (only if 55 changed `family_dosage.tsv` after 72 ran: rewrites the `tsol_reference_dosage` column of `r2_xsp_family_dosage.tsv` and of its copy in `r2_family_dosage_kmer_all_species.tsv`, nothing else); `93_variant_count_reconciliation.py`; `94_r2_control_verdict.py`; `95_r2_evidence_tables.py`; `90_r2_key_numbers.py`; `91_r2_notes_lint.py`; `92_r2_outputs_manifest.py` (last) | this section | `r2_key_numbers.tsv`, `r2_consistency_report.tsv` |
+
+Ordering rules: `55` must run after `16_cross_library.py` (16 still writes the round-0 `family_dosage.tsv`;
+`workflow/regenerate_steps.tsv` lists 16 but not 55); `72` (full or `--tsol-reference-only`) after `55`; `57 analyse`
+after `72` (it copies the rows of `r2_xsp_family_dosage.tsv`); `90` after every table it reads; `91` after `90`;
+`95` after 16, 58 and the 72 / 75 tables, before `90`; `92` after everything else.
+
+R7 outputs: `90` -> `results/read_based/r2_key_numbers.tsv` (every round-2 number of the module with its source
+table and a by-hand selector; `value_raw` = unrounded) and `r2_old_vs_new_headline_numbers.tsv` (the round-1
+`readcn_*` / `read_*` keys of the committed key table of db8a989 - frozen copy
+`results/read_based/superseded_round1/key_numbers.round1_db8a989.tsv`, sha256 checked; module 12 does not read module
+11's live output -, which keys replace them, and which old source rows
+no longer exist because `family_dosage.tsv` group keys were renamed); `91` -> `r2_consistency_report.tsv` (notes vs
+tables; the lint list goes to stdout); `92` -> `results/read_based/r2_fig_data_index.tsv`, the round-1 figure rows of
+`r2_superseded_files.tsv`, and `manifests/reads_r2_outputs.tsv` (path, bytes, md5, mtime, producing script, triage ids).
+`95` -> `r2_genome_size_comparison.tsv` (every genome-size estimate side by side, ruling 13), `r2_tsa18_evidence_table.tsv`
+(TSA18 forms x libraries x mapping / 25-mers, with count definitions; ruling 12), `r2_xsp_per_locus_feature_comparison.tsv`
+(per-locus read copies per assembled copy over the locus span vs the CDS only), and text-level rows of
+`r2_superseded_files.tsv`. TSOL18 copy number: the three estimates (depth + Y69 fraction, five libraries; depth only,
+five libraries; 25-mers, three / two Illumina libraries) are keys `r2read_jl__TSOL18_unit_body__<variant>__*` with an
+exact definition; the ruling-10 sentence with the method of each half is `r2read_headline_tsol18_copy_number`.
+Note on rounding: the result tables store 4 significant digits, so a key rounded to fewer digits can differ from a
+note in the last digit when the stored value ends in 5 (e.g. 6.205 -> 6.21 vs a note's 6.20 from the unrounded value).
+
+Detached jobs: anything longer than ~20 min (21-mer counts, compleasm, PacBio probe passes, the T. hydatigena
+25-mer count) runs as a transient systemd user unit named `adhesome-reads-<name>`, started with
+`systemd-run --user --unit=adhesome-reads-<name> --working-directory=<repo> -E PATH="$PATH" -E HOME="$HOME" -p Nice=10
+-p StandardOutput=append:<log> -p StandardError=append:<log> -- bash <script>` and polled with
+`systemctl --user is-active adhesome-reads-<name>` and its log. Every job that may exceed 8 GB RSS takes the team
+RAM token first: `flock data/reads/ram_token.lock` (one such job at a time for the whole team). The production search
+(user service `adhesome-search`, `data/search/`, `data/loci/`) is never touched.
+
+Network and tools: `entrez-direct` is installed in the `adhesome-reads` environment (it is listed in
+`manifests/reads_tool_versions.tsv`) but must NOT be used; metadata and records were fetched with plain HTTPS
+(`curl`, user agent "curl", no e-mail, no tool name) as stated in `README_r2_xspecies_unit.md` and
+`README_r2_xspecies_copy_number.md`. Nothing was installed into the environment in round 2 (checked 2026-12-13:
+`conda list -n adhesome-reads --explicit --md5` is identical to `environment.explicit.txt` and
+`envs/adhesome-reads.explicit.txt`).
+
+Script inventory, round 2: 40-45, 49 (B1-locus); 50-52 and extensions of 41, 42, 44 (B1-copy-number); 55-59
+(B1-dosage); 60-66, 69 (B2); 70-75, 79 (B2-copy-number); 76-78 (B2-hydatigena + reconciliation); 90-92
+(B-integration); 93-95 (final integration). Numbers 46-48, 53-54, 67-68, 80-89 are unused.

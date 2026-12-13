@@ -1,0 +1,118 @@
+{
+ "figure_id": "FigS15",
+ "script": "workflow/18_figures/figS15_egg_evidence_calibration.py",
+ "script_sha256": "8e94ce876822a817a93d93a96a383f55070134499a1f1c62c310481df534b245",
+ "width_mm": 170.0,
+ "height_mm": 115.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'TPM in a non-cultured cyst library'",
+   "message": "names: \"non-cultured cyst\" in \"TPM in a non-cultured cyst library\": write \"cysticercus, not cultured\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'chosen K'",
+   "message": "names: \"chosen K\" in \"chosen K\": write \"chosen k\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "14 hexagon",
+   "artist": "density()",
+   "message": "gridsize=26 set by the script: the hexagon is 2.2 mm in every figure (drop gridsize=)"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colourbar 'Genes per bin'",
+   "message": "colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)"
+  },
+  {
+   "level": "warning",
+   "rule": "8 key-inside",
+   "artist": "key in an axes",
+   "message": "a key inside an axes: attach it below or right of the panel (fs.key / fs.legend with the panel), or label directly"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colour bar 'Genes per bin'",
+   "message": "colour-bar title as an axis label: it stands horizontally above the bar"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "log axis labels ['2', '5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-ink",
+   "artist": "Text 'spliced-matched'",
+   "message": "text touches or crosses non-text ink: 23 px of other colours than #ffffff under its glyphs (at 144, 47 mm)"
+  }
+ ],
+ "n_errors": 7,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/expression/fig_egg_evidence_scatter_data.tsv",
+   "sha256": "758f6892307db0051fe52ee0d1ef862a37fa79924bfad2cd7f758d7d91d19476",
+   "mtime": 1797081846.052155
+  },
+  {
+   "path": "results/expression/egg_evidence_genes.tsv",
+   "sha256": "80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583",
+   "mtime": 1797077723.0859268
+  },
+  {
+   "path": "results/expression/egg_null_thresholds.tsv",
+   "sha256": "ba6d91e13885fbcb7dc1f4f263081dac54082bacbbd4a061f298b9d2a1b3d87b",
+   "mtime": 1797053330.548609
+  },
+  {
+   "path": "results/expression/egg_detection_power.tsv",
+   "sha256": "7e81d1acbf4527ae658a803639f81a71de63df695168bff161bac489db17c1dd",
+   "mtime": 1797074850.8582125
+  },
+  {
+   "path": "results/expression/egg_spliced_support_ladder.tsv",
+   "sha256": "541d61fc7e6c367a342942b350da07151d56dbf9fe7b326e9e887e1d0510f52c",
+   "mtime": 1797077722.9323611
+  }
+ ],
+ "files": {
+  "data": "FigS15_data.tsv",
+  "pdf": "FigS15.pdf",
+  "svg": "FigS15.svg",
+  "png": "FigS15.png",
+  "tif": "FigS15.tif"
+ },
+ "data_sha256": "018d0ebce2effc93a9166b992bc470bab0c14eb2a3b7cf3f8fd68e76552e0054",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS15.grey.png",
+  "protan": "previews/FigS15.protan.png",
+  "deutan": "previews/FigS15.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

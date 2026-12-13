@@ -1,0 +1,15 @@
+genotype	library	run	material	sample	reads	bases	depth	host	used
+Mexican reference genotype	454 Titanium	SRR522869	cysticerci from one infected pig (BioSample); the number of cysts pooled is not stated	BioSample SAMN01090682; BioProject PRJNA170813	454 GS FLX Titanium; single, mean 544 nt	3.529645198	"9.25
+(9.12–9.45)"	0.026	read depth; read counts at variant sites; assemblies WBPS19 (PRJNA170813), GCA_001870725.1
+Mexican genotype A	GA IIx	SRR524725	cysticerci from one infected pig (BioSample); the number of cysts pooled is not stated	BioSample SAMN01090682; BioProject PRJNA170813	Illumina Genome Analyzer IIx; paired, 2 × 74 nt; nominal insert 560 bp; measured insert median 506 bp	9.285208016	"32.23
+(31.64–32.80)"	0.038	read depth (GC-linked excess at the TSOL18 locus); read counts at variant sites; assemblies WBPS19 (PRJNA170813), GCA_001870725.1
+Mexican pool	454 GS20	SRR522868	cysticerci from one infected pig (BioSample); the number of cysts pooled is not stated	BioSample SAMN01090682; BioProject PRJNA170813	454 GS 20; single, mean 104 nt	1.650670277	"5.35
+(5.28–5.41)"	0.2893	read depth; read counts at variant sites; assemblies WBPS19 (PRJNA170813), GCA_001870725.1
+Peruvian genotype 1	HiSeq paired-end	SRR646564	publication: cysticerci from one naturally infected pig, DNA of the cysts pooled; the BioSample describes a tapeworm from a human host (conflicting records)	BioSample SAMN01840458; BioProject PRJNA183343	Illumina HiSeq 2000; paired, 2 × 104 nt; nominal insert 350 bp; measured insert median 307 bp	26.815334832	"21.43
+(21.21–21.62)"	0.1263	read depth; read counts at variant sites; assemblies GCA_002082475.1, GCA_002221735.1
+Peruvian genotype 1	HiSeq mate-pair	SRR650708	publication: cysticerci from one naturally infected pig, DNA of the cysts pooled; the BioSample describes a tapeworm from a human host (conflicting records)	BioSample SAMN01840458; BioProject PRJNA183343	Illumina HiSeq 2000; paired, 104 + 100 nt; nominal insert 3,500 bp; measured insert median 324 bp	100.100993784	"15.43
+(15.25–15.59)"	0.1633	read depth; read counts at variant sites; assemblies GCA_002082475.1, GCA_002221735.1
+Peruvian genotype 2	454	SRR644531	publication: one tapeworm segment (gravid proglottid) for the 454 data; SRA title and BioSample give conflicting origins	BioSample SAMN01840459; BioProject PRJNA183343	454 GS FLX; single, mean 502 nt	1.743316996	"4.11
+(3.62–4.74)"	0.0107	read counts at variant sites; assemblies GCA_002221735.1; not used for depth: too uneven for locus copy number
+Zambian material	Zambian genomic run	SRR14668031	proglottids of a tapeworm expelled after treatment of a carrier (publication); one or several proglottids not stated	BioSample SAMN19369456; BioProject PRJNA733169	Illumina MiSeq; paired, 2 × 251 nt; measured insert median 189 bp	1.030060415	"0.43
+(0.39–0.46)"	0.009199999999999998	read counts at variant sites; not used for depth: single-copy depth too low for depth

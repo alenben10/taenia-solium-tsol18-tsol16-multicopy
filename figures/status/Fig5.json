@@ -1,0 +1,224 @@
+{
+ "product_id": "Fig5",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "freeze_version",
+   "path": "config/frozen/VERSION",
+   "kind": "json",
+   "sha256": "5f455d5098bd40bbbb9b663d341b9e3b702fadb3314ddf47295a94d70db8806e",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "named_type_counts",
+   "path": "results/antigen_family/oaf_named_type_counts_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "4e69b81e07e65492bd87e95711d00a56c2e1823960e654035bb9a405b7e5067a",
+   "mtime": "2026-12-12T05:23:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/41_tip_loci.py"
+  },
+  {
+   "name": "extra_species_counts",
+   "path": "results/antigen_family/extra_species_family_counts.tsv",
+   "kind": "tsv",
+   "sha256": "8366fd206352d204f271beb27979964a0d839e84323bdf2104a150050898e383",
+   "mtime": "2026-12-12T02:59:49-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/31c_extra_species_calls.py"
+  },
+  {
+   "name": "geneset_completeness",
+   "path": "results/adhesome/proteome_completeness.tsv",
+   "kind": "tsv",
+   "sha256": "035dc8a3093820bfb740d74808cba5fb3a68307a4a419903486a92cdd8a07ae3",
+   "mtime": "2026-12-13T10:31:11-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/08_adhesome/50_comparative.py"
+  },
+  {
+   "name": "mcorti_candidates",
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "kind": "tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  },
+  {
+   "name": "structure_verdict",
+   "path": "results/structure/verdict.tsv",
+   "kind": "tsv",
+   "sha256": "8847820a7932ae524553c2fa949d0cb5c41c658e0a89b2cb7146a9c28b8fba28",
+   "mtime": "2026-12-13T10:52:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/15_structure/06_calibrate_verdict.py"
+  },
+  {
+   "name": "key_numbers_r2_conservation",
+   "path": "results/conservation/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "3c05d5a094488f9767121a271a810f2c79fb50bf94573b8f5f02e3446c559955",
+   "mtime": "2026-12-13T11:04:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/17_conservation/10_dcaninum_contamination.py"
+  },
+  {
+   "name": "family_dosage_kmer_all_species",
+   "path": "results/read_based/r2_family_dosage_kmer_all_species.tsv",
+   "kind": "tsv",
+   "sha256": "587c69c5f55652d8b93f1ddf73fb438e27260f2f1aa0c0b89bd89ddaace6c9d8",
+   "mtime": "2026-12-13T10:48:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/57_tsol_kmer_loci.py + 72_xsp_kmer_copy_number.py (read team)"
+  },
+  {
+   "name": "xsp_family_dosage",
+   "path": "results/read_based/r2_xsp_family_dosage.tsv",
+   "kind": "tsv",
+   "sha256": "9868dbb1d7c7be06354b67102a067c39c8cfbf6f4fda565b13b28c91af0e6026",
+   "mtime": "2026-12-13T10:47:32-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (read team; S2-06)"
+  },
+  {
+   "name": "recall_curve",
+   "path": "results/antigen_family/r2_recall_curve.tsv",
+   "kind": "tsv",
+   "sha256": "b46d8de79c962e79920b7a52e2337ea4f2e292927c6ab7bf27affa6ad70a0e2a",
+   "mtime": "2026-12-12T13:01:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  },
+  {
+   "name": "recall_statement",
+   "path": "results/antigen_family/r2_recall_statement.tsv",
+   "kind": "tsv",
+   "sha256": "574878169c26bf89e563194756dc8d3c027c338e0578019b402345521573ce52",
+   "mtime": "2026-12-12T13:01:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  },
+  {
+   "name": "heldout_specificity",
+   "path": "results/antigen_family/r2_heldout_specificity.tsv",
+   "kind": "tsv",
+   "sha256": "24926a2a8b54980d830795aef6e8d10520680530803ce6e4cf80f5a713f6b4bf",
+   "mtime": "2026-12-12T13:01:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/52_r2_heldout_specificity.py"
+  },
+  {
+   "name": "positional_absence_tracks",
+   "path": "results/antigen_family/figH_positional_absence_data.tsv",
+   "kind": "tsv",
+   "sha256": "76983557f9e858885be57536fae7a24b5bdbb35262a707cf7ed185e0176c340b",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "positional_absence_summary",
+   "path": "results/antigen_family/r2_synteny_positional_absence.tsv",
+   "kind": "tsv",
+   "sha256": "861db5d2d567fcee089893c60feebbd0af793897e79b4a6a88d1205da83edf4a",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "synteny_groups_positional",
+   "path": "results/antigen_family/r2_synteny_groups_positional.tsv",
+   "kind": "tsv",
+   "sha256": "21f2b3d85719997b92bc6304fc99ca321c0f5cf8bb15645587903ce28401c5d7",
+   "mtime": "2026-12-12T13:27:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  }
+ ],
+ "notes": [
+  "ts_complement (tables/TableS9.tsv): 18 gene-set rows equal to the matrix",
+  "dosage: run SRR524725 (tsol) not usable (excluded from the range)",
+  "ts_boundary (tables/TableS10.tsv): held-out specificity rows equal"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/fig5_family.py",
+ "time": "2026-12-13T11:18:41-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/Fig5.lint.json",
+  "figures/final/Fig5.pdf",
+  "figures/final/Fig5.png",
+  "figures/final/Fig5.svg",
+  "figures/final/Fig5.tif",
+  "figures/final/Fig5_data.tsv"
+ ],
+ "superseded": []
+}

@@ -12,7 +12,7 @@
 # Threads: hisat2 -p 2 + samtools sort -> slots.py 2. Idempotent. Usage: 04_hisat2_loci.sh RUN [RUN ...]
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 D="$ROOT/data/xspecies_expression"; FQ="$D/fastq"; H="$D/hisat2"; mkdir -p "$H"
 NPAIRS="${NPAIRS:-10000000}"; T=2
 SLOTS="python3 $ROOT/workflow/06_expression/slots.py"

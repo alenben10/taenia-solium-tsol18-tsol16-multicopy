@@ -59,6 +59,9 @@ HERE = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location("eggref", HERE / "12_egg_reference.py")
 E = importlib.util.module_from_spec(spec); spec.loader.exec_module(E)
 ROOT, CAL, RES = E.ROOT, E.CAL, E.ROOT / "results/expression"
+import sys  # noqa: E402
+sys.path.insert(0, str(HERE.parents[1] / "workflow" / "lib"))
+import family_membership as fmem  # noqa: E402  (frozen family membership, S3-04; the only membership source)
 # Masters: every CURRENT set is read from the round-1 master; every PRE-revision set (the 34 round-0 OAF members,
 # column oaf_member) from the frozen round-0 master, because the round-1 master has no column oaf_member
 # (round-1 integration, phase 4; origin and md5 in results/integrated/superseded_round0/README.md).
@@ -366,15 +369,15 @@ def library_class(d, s):
 def family_membership():
     """current (revised 2026-12-12) and pre-revision WBPS family membership (tag tsol_wbps)."""
     A = ROOT / "results/antigen_family"
-    u = pd.read_csv(A / "family_union_genes.tsv", sep="\t"); u = u[u.tag == "tsol_wbps"]
+    u = fmem.load("tsol_wbps")      # frozen membership: every class incl. family_associated_noFnIII (as family_union_genes)
     mo = pd.read_csv(A / "membership_old_vs_new.tsv", sep="\t"); mo = mo[mo.tag == "tsol_wbps"]
     cur_cls = dict(zip(u.gene_id, u.family_class)); old_cls = dict(zip(u.gene_id, u.old_class))
     for r in mo.itertuples():          # genes that left the family keep their new (non-family) class
         cur_cls.setdefault(r.gene_id, r.family_class); old_cls.setdefault(r.gene_id, r.old_class)
     oaf34 = oaf34_prerevision()                       # pre-revision set: frozen round-0 master
     onc_old = {k for k, v in old_cls.items() if v == "oncA_like"}
-    oaf42 = set(pd.read_csv(A / "proteome_family_members.tsv", sep="\t").query("tag == 'tsol_wbps'").gene_id)
-    onc18 = set(pd.read_csv(A / "proteome_oncA_like.tsv", sep="\t").query("tag == 'tsol_wbps'").gene_id)
+    _gs = fmem.gene_sets("tsol_wbps")
+    oaf42, onc18 = _gs["OAF"], _gs["oncA_like"]     # OAF_only + mixed (42); oncA_like_only + mixed (18)
     return dict(cur_cls=cur_cls, old_cls=old_cls, union_current=set(u.gene_id), union_prerev=oaf34 | onc_old,
                 oaf_current=oaf42, onc_current=onc18, oaf_prerev=oaf34, onc_prerev=onc_old,
                 union_by_class={c: set(u.gene_id[u.family_class == c]) for c in u.family_class.unique()})
@@ -662,8 +665,8 @@ def wave2_tables(g, loci):
     se = RES / "splice_evidence/loci.tsv"
     if se.exists():
         b = pd.read_csv(se, sep="\t", dtype=str)
-        import datetime
-        mt = datetime.datetime.fromtimestamp(se.stat().st_mtime).strftime("%Y-%m-%d %H:%M")
+        import hashlib   # content id instead of the file time: a re-run with identical inputs gives identical outputs
+        mt = "sha256:" + hashlib.sha256(se.read_bytes()).hexdigest()[:12]
         rows = []
         for x in b.itertuples():
             s_, e_ = int(x.start), int(x.end)
@@ -897,8 +900,8 @@ def loci_table(ref, g, per, nullq, nullcounts, S, fl):
     fl_ = fl_[fl_.assembly_tag == "tsol_wbps"]
     cur = curated_models()
     gi = g.set_index("gene_id")
-    onca = pd.read_csv(ROOT / "results/antigen_family/proteome_oncA_like.tsv", sep="\t"); onca = onca[onca.tag == "tsol_wbps"].gene_id.tolist()
-    oafg = pd.read_csv(ROOT / "results/antigen_family/proteome_family_members.tsv", sep="\t"); oafg = oafg[oafg.tag == "tsol_wbps"].gene_id.tolist()
+    onca = fmem.onca_like_frame("tsol_wbps").gene_id.tolist()      # legacy row order (sorted by protein)
+    oafg = fmem.oaf_members_frame("tsol_wbps").gene_id.tolist()
     named = {}
     mt = pd.read_csv(MASTER_CURRENT, sep="\t", usecols=["gene_id", "locus_id_module10", "named_antigen"], dtype=str)
     for r in mt.itertuples():
@@ -1077,8 +1080,8 @@ def summary_counts(g):
     # (2026-12-12 00:26; 42 tsol_wbps OAF members). The pre-revision set of 34 is column oaf_member == 1 of the frozen
     # round-0 master (the round-1 master has no such column).
     oaf34 = oaf34_prerevision()
-    oaf = set(pd.read_csv(ROOT / "results/antigen_family/proteome_family_members.tsv", sep="\t").query("tag == 'tsol_wbps'").gene_id)
-    onc = set(pd.read_csv(ROOT / "results/antigen_family/proteome_oncA_like.tsv", sep="\t").query("tag == 'tsol_wbps'").gene_id)
+    _gs = fmem.gene_sets("tsol_wbps")
+    oaf, onc = _gs["OAF"], _gs["oncA_like"]
     join = pd.read_csv(ROOT / "data/interpro/adhesome_work/tsol_expression_join.tsv", sep="\t", dtype=str)
     sets = {"all_WBPS19_genes": set(g.gene_id), "OAF_WBPS_genes_34_prerevision_master": oaf34,
             "OAF_WBPS_genes_current_proteome_file": oaf, "oncA_like_WBPS_genes_current_proteome_file": onc,
@@ -1101,7 +1104,8 @@ def summary_counts(g):
         r["old_egg_detected_tpm1_either"] = int((d.egg_detected_old_tpm1_any == "yes").sum())
         r["old_egg_detected_tpm1_both"] = int(((d.salmon_tpm_rep1 >= 1) & (d.salmon_tpm_rep2 >= 1)).sum())
         if name == "adhesome_genes_356":
-            r["old_egg_detected_module08_join"] = int((join.egg_detected == "yes").sum())
+            # module 08 dropped the withdrawn egg_detected column from its expression join (round 1): record "" then
+            r["old_egg_detected_module08_join"] = int((join.egg_detected == "yes").sum()) if "egg_detected" in join.columns else ""
         for c in EVIDENCE_ORDER:
             r[f"class_{c}"] = int((d.egg_evidence_class == c).sum())
         r["any_class_above_e"] = int(d.egg_evidence_class.isin(EVIDENCE_ORDER[1:7]).sum())

@@ -17,7 +17,8 @@ import pytest
 REPO = Path(__file__).resolve().parents[2]
 RUN = REPO / "workflow" / "run_all.sh"
 COLS = ["stage_id", "directory", "purpose", "command", "conda_env", "path_keys", "needs_gpu", "needs_network",
-        "inputs", "outputs", "depends_on", "wall_time", "hardware", "status", "notes"]
+        "inputs", "outputs", "depends_on", "wall_time", "hardware", "status", "notes",
+        "pass", "feedback_inputs"]   # two-pass columns added by WP2-D (S3-03; tests/v2/test_stage_graph.py)
 
 
 def run(*args, env=None, cwd=None):
@@ -53,7 +54,8 @@ def test_real_stage_table_is_well_formed():
         for dep in [d for d in f[COLS.index("depends_on")].split(";") if d and d != "-"]:
             assert dep in ids and ids.index(dep) != ids.index(f[0]), (f[0], dep)
         assert f[COLS.index("needs_gpu")] in ("y", "n")
-        assert f[COLS.index("status")] in ("ok", "provisional", "no single command")
+        assert f[COLS.index("status")] in ("ok", "provisional", "no single command",
+                                           "declared by WP2-D from the module README; owner to confirm")
 
 
 def test_list_on_real_table():

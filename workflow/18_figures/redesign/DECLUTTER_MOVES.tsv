@@ -1,0 +1,23 @@
+element	from	to
+species x evidence-layer matrix (28 species x 9 layers, group strip, cell states)	design.B (Fig1)	s_material.A
+species-group names (former key of seven entries)	design.B key (Fig1)	s_material.A, category labels under the matrix
+T. solium genomic libraries, assembly brackets, single-copy depth, uses	design.C (Fig1)	s_material.B
+RNA-seq libraries per stage group and study	design.C (Fig1)	s_material.B
+'generic case; the TSOL18 locus is more complex' sentence	design.A (Fig1)	legend design
+'n near-identical copies of a unit; order not drawn' bracket label	design.A (Fig1)	legend design
+'one locus in the assembly' label; 'single-copy depth' label	design.A (Fig1)	legend design (dashed line defined there)
+four-assembly contig strip with contig lengths	locus.A (Fig2)	s_locus_detail.A
+'(assembled loci, not copy numbers)'	locus.A (Fig2)	legend s_locus_detail
+depth of Mexican genotype A GA IIx, Mexican pool 454 GS20, Peruvian genotype 1 HiSeq mate-pair	locus.B (Fig2)	s_locus_detail.B
+GC row, N positions in the assembly, H69Y site, TsM_000955400 with its class	locus.B (Fig2)	s_locus_detail.B
+'flank: 1.8–2.7 times single-copy depth (four libraries other than GA IIx)'	locus.B (Fig2)	s_locus_detail.B ('flank') + legend s_locus_detail
+'GC-linked excess at this locus' (GA IIx row)	locus.B (Fig2)	legend s_locus_detail
+full junction census with 95% intervals and stub labels	locus.C (Fig2)	s_locus_detail.C; ts_junctions
+second junction of each class (inner/outer inverted, second unassembled end, second contig end)	locus.C (Fig2)	s_locus_detail.C
+arrangement that fits the junction counts but is excluded by read linkage	locus.D (Fig2)	s_locus_detail.D
+'compatible; arm sizes and order not resolved' row label	locus.D (Fig2)	legend locus ('compatible arrangement' on the figure)
+glyph key entries break mark, spacer, continuing contig, sequence not known	locus.D key (Fig2)	legend locus and legend s_locus_detail
+ruling-10 statement (two lines)	graphical_abstract right	legend graphical_abstract
+'flank: about two copies'	graphical_abstract right	legend s_locus_detail (range); GA bracket reads 'flank'
+'Y69 on about one read in four (22/78)' and the H69Y site row	graphical_abstract right	Fig4 / s_variant_sites and the variant-reads table
+'Generic case' title, 'n near-identical copies' bracket	graphical_abstract left	legend graphical_abstract

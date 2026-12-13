@@ -1,0 +1,422 @@
+{
+ "annotation_columns": [],
+ "counting_rule": "count_class: OAF_member->OAF_only, OAF_oncA_mixed->OAF_oncA_mixed, oncA_like->oncA_like_only, family_associated_noFnIII->family_associated_noFnIII; in_OAF=OAF_only|mixed; in_oncA_like=oncA_like_only|mixed; in_union=in_OAF|in_oncA_like",
+ "created": "2026-12-12T13:33:40-05:00",
+ "freeze_id": "freeze1",
+ "gene_counts_by_tag": {
+  "egra": {
+   "OAF": 23,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 23,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 13,
+   "oncA_like_only": 13,
+   "rows": 36,
+   "union": 36
+  },
+  "emul": {
+   "OAF": 16,
+   "OAF_oncA_mixed": 1,
+   "OAF_only": 15,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 2,
+   "oncA_like_only": 1,
+   "rows": 17,
+   "union": 17
+  },
+  "hmic": {
+   "OAF": 0,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 0,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 0,
+   "oncA_like_only": 0,
+   "rows": 0,
+   "union": 0
+  },
+  "hsap": {
+   "OAF": 0,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 0,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 0,
+   "oncA_like_only": 0,
+   "rows": 0,
+   "union": 0
+  },
+  "htae": {
+   "OAF": 36,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 36,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 19,
+   "oncA_like_only": 19,
+   "rows": 55,
+   "union": 55
+  },
+  "mcor": {
+   "OAF": 0,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 0,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 5,
+   "oncA_like_only": 5,
+   "rows": 5,
+   "union": 5
+  },
+  "mlig": {
+   "OAF": 0,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 0,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 0,
+   "oncA_like_only": 0,
+   "rows": 0,
+   "union": 0
+  },
+  "sman": {
+   "OAF": 0,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 0,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 0,
+   "oncA_like_only": 0,
+   "rows": 0,
+   "union": 0
+  },
+  "smed": {
+   "OAF": 0,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 0,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 0,
+   "oncA_like_only": 0,
+   "rows": 0,
+   "union": 0
+  },
+  "sscr": {
+   "OAF": 0,
+   "OAF_oncA_mixed": 0,
+   "OAF_only": 0,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 0,
+   "oncA_like_only": 0,
+   "rows": 0,
+   "union": 0
+  },
+  "tasi": {
+   "OAF": 71,
+   "OAF_oncA_mixed": 6,
+   "OAF_only": 65,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 47,
+   "oncA_like_only": 41,
+   "rows": 112,
+   "union": 112
+  },
+  "tmul": {
+   "OAF": 86,
+   "OAF_oncA_mixed": 5,
+   "OAF_only": 81,
+   "family_associated_noFnIII": 1,
+   "oncA_like": 89,
+   "oncA_like_only": 84,
+   "rows": 171,
+   "union": 170
+  },
+  "tsag": {
+   "OAF": 59,
+   "OAF_oncA_mixed": 6,
+   "OAF_only": 53,
+   "family_associated_noFnIII": 0,
+   "oncA_like": 70,
+   "oncA_like_only": 64,
+   "rows": 123,
+   "union": 123
+  },
+  "tsol_gb": {
+   "OAF": 38,
+   "OAF_oncA_mixed": 3,
+   "OAF_only": 35,
+   "family_associated_noFnIII": 3,
+   "oncA_like": 17,
+   "oncA_like_only": 14,
+   "rows": 55,
+   "union": 52
+  },
+  "tsol_wbps": {
+   "OAF": 42,
+   "OAF_oncA_mixed": 3,
+   "OAF_only": 39,
+   "family_associated_noFnIII": 3,
+   "oncA_like": 18,
+   "oncA_like_only": 15,
+   "rows": 60,
+   "union": 57
+  }
+ },
+ "locus_counts_by_tag": {
+  "egra": {
+   "OAF": 82,
+   "loci": 141,
+   "not_listed": 58,
+   "oncA_like": 20,
+   "r1_addition": 20,
+   "r1_supplement_selfmap": 1,
+   "round0_listed": 62,
+   "round0_listed_OAF_r1": 61,
+   "round0_listed_not_OAF_r1": 1,
+   "union": 102
+  },
+  "emul": {
+   "OAF": 25,
+   "loci": 39,
+   "not_listed": 13,
+   "oncA_like": 4,
+   "r1_addition": 3,
+   "round0_listed": 23,
+   "round0_listed_OAF_r1": 22,
+   "round0_listed_not_OAF_r1": 1,
+   "union": 29
+  },
+  "hmic": {
+   "OAF": 0,
+   "loci": 1,
+   "not_listed": 1,
+   "oncA_like": 0,
+   "round0_listed": 0,
+   "union": 0
+  },
+  "htae": {
+   "OAF": 167,
+   "loci": 249,
+   "not_listed": 77,
+   "oncA_like": 47,
+   "r1_addition": 33,
+   "r1_supplement_selfmap": 1,
+   "round0_listed": 138,
+   "round0_listed_OAF_r1": 133,
+   "round0_listed_not_OAF_r1": 5,
+   "union": 214
+  },
+  "mcor": {
+   "OAF": 0,
+   "loci": 16,
+   "not_listed": 16,
+   "oncA_like": 9,
+   "round0_listed": 0,
+   "union": 9
+  },
+  "ssol": {
+   "OAF": 0,
+   "loci": 64,
+   "not_listed": 64,
+   "oncA_like": 3,
+   "round0_listed": 0,
+   "union": 3
+  },
+  "tasi": {
+   "OAF": 188,
+   "loci": 385,
+   "not_listed": 190,
+   "oncA_like": 105,
+   "r1_addition": 47,
+   "r1_supplement_selfmap": 1,
+   "round0_listed": 147,
+   "round0_listed_OAF_r1": 140,
+   "round0_listed_not_OAF_r1": 7,
+   "union": 293
+  },
+  "tmul": {
+   "OAF": 234,
+   "loci": 510,
+   "not_listed": 257,
+   "oncA_like": 184,
+   "r1_addition": 64,
+   "r1_supplement_selfmap_nonOAF": 6,
+   "round0_listed": 183,
+   "round0_listed_OAF_r1": 170,
+   "round0_listed_not_OAF_r1": 13,
+   "union": 418
+  },
+  "tsag": {
+   "OAF": 167,
+   "loci": 386,
+   "not_listed": 208,
+   "oncA_like": 139,
+   "r1_addition": 37,
+   "r1_supplement_selfmap_nonOAF": 1,
+   "round0_listed": 140,
+   "round0_listed_OAF_r1": 130,
+   "round0_listed_not_OAF_r1": 10,
+   "union": 306
+  },
+  "tsol_hua": {
+   "OAF": 73,
+   "loci": 148,
+   "not_listed": 72,
+   "oncA_like": 28,
+   "r1_addition": 19,
+   "r1_supplement_selfmap": 1,
+   "r1_supplement_selfmap_nonOAF": 1,
+   "round0_listed": 55,
+   "round0_listed_OAF_r1": 53,
+   "round0_listed_not_OAF_r1": 2,
+   "union": 101
+  },
+  "tsol_mex": {
+   "OAF": 105,
+   "loci": 225,
+   "not_listed": 116,
+   "oncA_like": 44,
+   "r1_addition": 29,
+   "r1_supplement_selfmap": 1,
+   "r1_supplement_selfmap_nonOAF": 1,
+   "round0_listed": 78,
+   "round0_listed_OAF_r1": 75,
+   "round0_listed_not_OAF_r1": 3,
+   "union": 149
+  },
+  "tsol_pun": {
+   "OAF": 73,
+   "loci": 149,
+   "not_listed": 74,
+   "oncA_like": 31,
+   "r1_addition": 16,
+   "r1_supplement_selfmap": 1,
+   "r1_supplement_selfmap_nonOAF": 1,
+   "round0_listed": 57,
+   "round0_listed_OAF_r1": 56,
+   "round0_listed_not_OAF_r1": 1,
+   "union": 104
+  },
+  "tsol_wbps": {
+   "OAF": 89,
+   "loci": 192,
+   "not_listed": 97,
+   "oncA_like": 38,
+   "r1_addition": 22,
+   "r1_supplement_selfmap": 1,
+   "r1_supplement_selfmap_nonOAF": 1,
+   "round0_listed": 71,
+   "round0_listed_OAF_r1": 66,
+   "round0_listed_not_OAF_r1": 5,
+   "union": 127
+  }
+ },
+ "named_versions": {
+  "current": {
+   "dir": "config/frozen",
+   "freeze_id": "freeze1"
+  },
+  "round0": {
+   "description": "pre-revision (round-0) membership; named BASELINE for sensitivity runs only (modules 08/09/14)",
+   "dir": "data/antigen_family/round0_snapshot/results_antigen_family",
+   "files": {
+    "proteome_family_members.tsv": {
+     "rows": 294,
+     "sha256": "bbae3b5894e07250eb6023b96e20c873ecf466fc23b7de4ddb5d0d2affe2557d"
+    },
+    "proteome_oncA_like.tsv": {
+     "rows": 225,
+     "sha256": "e5a2945924823d4ba83fd94c8f1cc7d94eb3750e359d8e918e9933713e9998e1"
+    }
+   }
+  }
+ },
+ "previous_freeze_id": null,
+ "reader": "workflow/lib/family_membership.py",
+ "rule": "module-10 round-1 unit-level membership rule (floor 32 bits, margin 10; workflow/10_antigen_family/docs/r1_membership.md) + module-11 counting rule (one gene = one class: OAF_only / OAF_oncA_mixed / oncA_like_only)",
+ "rule_document": "workflow/10_antigen_family/docs/r1_membership.md",
+ "rule_document_sha256": "edc439bd7e272d766d24ed4b6a95e621b1b386a639a4815f072d4226618f01b6",
+ "set_columns": [
+  "tag",
+  "gene_id",
+  "family_class",
+  "count_class",
+  "in_OAF",
+  "in_oncA_like",
+  "in_union"
+ ],
+ "sets_sha256": "1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d",
+ "source_dir": "results/antigen_family",
+ "sources": {
+  "family_counts_by_species_r1.tsv": {
+   "bytes": 4440,
+   "mtime": "2026-12-12T01:41:57-05:00",
+   "rows": 15,
+   "sha256": "dcf813deb14b5ecada4004cb0ac6c20af43c66da6d3d076ef3eba16174370318"
+  },
+  "family_loci.tsv": {
+   "bytes": 573298,
+   "mtime": "2026-12-12T02:30:09-05:00",
+   "rows": 954,
+   "sha256": "ae9cfed0f1e1daf1d5921729da4ed77d6cc9cd0af80b344459ac250eca2b9485"
+  },
+  "family_loci_r1_additions.tsv": {
+   "bytes": 75120,
+   "mtime": "2026-12-12T02:30:09-05:00",
+   "rows": 290,
+   "sha256": "88c6a429739f3a8f5b38870f0ac02b9ede6fcf808e0c507d98ef1a787bd5a181"
+  },
+  "family_loci_r1_not_OAF.tsv": {
+   "bytes": 5838,
+   "mtime": "2026-12-12T02:30:09-05:00",
+   "rows": 48,
+   "sha256": "bc85e4192d596f018230e17b9267b7ce2d8c42ae04fe12ef27d560e2d3ef9602"
+  },
+  "family_union_genes.tsv": {
+   "bytes": 214181,
+   "mtime": "2026-12-12T02:30:09-05:00",
+   "rows": 634,
+   "sha256": "14a6a0269b9ef8a5baa68b4041277cb0f97114c45639963c8b1c3479c4764e6d"
+  },
+  "locus_membership_r1.tsv": {
+   "bytes": 664737,
+   "mtime": "2026-12-12T02:30:09-05:00",
+   "rows": 2487,
+   "sha256": "3e00a5f0311b83526edbaee02f4b8cad8d2e4cbd7fa544981529a38db9464654"
+  },
+  "locus_membership_r1_supplement.tsv": {
+   "bytes": 10124,
+   "mtime": "2026-12-12T02:57:24-05:00",
+   "rows": 18,
+   "sha256": "5346d98484d79ff3d2e2e356cb70b68d4f1cd4303db6cc5176407d690f6aa6b8"
+  },
+  "members_without_locus.tsv": {
+   "bytes": 217882,
+   "mtime": "2026-12-12T02:57:24-05:00",
+   "rows": 979,
+   "sha256": "9a19ca8c612bb4e5aaa31629be2597a10bd71ac0e3c1bb3dfe626d543b56b4be"
+  },
+  "oaf_oncA_mixed_architecture.tsv": {
+   "bytes": 19069,
+   "mtime": "2026-12-12T01:42:12-05:00",
+   "rows": 24,
+   "sha256": "3a8812c3358176ac8042f6280f475c03f3160039e8b87aa4cf3768087ef64cc0"
+  },
+  "proteome_family_members.tsv": {
+   "bytes": 127292,
+   "mtime": "2026-12-12T02:30:09-05:00",
+   "rows": 371,
+   "sha256": "bb8b0c74fc6fd5a537ca3c3abc061b71ffe39a3e6e822722b4d03f54445e73d1"
+  },
+  "proteome_oncA_like.tsv": {
+   "bytes": 87618,
+   "mtime": "2026-12-12T02:30:09-05:00",
+   "rows": 280,
+   "sha256": "370bc2e62deb41974f5603629b953d28603106f738e16e4f1fd3fb98f8e71038"
+  }
+ },
+ "tables": {
+  "family_loci_membership.tsv": {
+   "rows": 2505,
+   "sha256": "59bfabf3146fd3370e6a7c05634b9e91bd2e21522e7a9be10adcdb652b5fe692"
+  },
+  "family_membership.tsv": {
+   "rows": 634,
+   "sha256": "7319e6208445821a6b005ddc254200d4ecfbe6f072c9388859b5b3905d7bcb62"
+  }
+ },
+ "writer": "workflow/lib/freeze_membership.py"
+}

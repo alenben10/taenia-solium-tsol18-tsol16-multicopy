@@ -1,0 +1,159 @@
+{
+ "figure_id": "FigS7",
+ "script": "workflow/18_figures/figS_family_dosage.py",
+ "script_sha256": "b281d5b3ace6c2df604e57f3c6e97c3970a7596456ef8e2f2cca9a51f484673a",
+ "width_mm": 132.0,
+ "height_mm": 95.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   78.7,
+   80.9
+  ],
+  "words": 38,
+  "max_annotation_words": 12,
+  "counted_texts": [
+   {
+    "text": "collapse threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "other genes n = 12,299; 12% at \u2265 1.5\u00d7",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "OAF-only loci n = 88; 56% at \u2265 1.5\u00d7",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "genes of large orthogroups n = 1,131; 44% at \u2265 1.5\u00d7",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "oncA-like loci n = 38; 53% at \u2265 1.5\u00d7",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "loci in mixed genes n = 5; 3/5 at \u2265 1.5\u00d7",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "depth and shares: median of the three Illumina libraries, GA IIx included",
+    "words": 12,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Annotation 'other genes\\nn = 12,299; 12% at \u2265 1.5\u00d7'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Annotation 'OAF-only loci\\nn = 88; 56% at \u2265 1.5\u00d7'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Annotation 'genes of large orthogroups\\nn = 1,131; 44'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Annotation 'oncA-like loci\\nn = 38; 53% at \u2265 1.5\u00d7'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Annotation 'loci in mixed genes\\nn = 5; 3/5 at \u2265 1.5\u00d7'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Annotation 'depth and shares: median of\\nthe three Il'",
+   "message": "12 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Annotation 'depth and shares: median of\\nthe three Il'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.5,
+   "source": "collapse threshold of the study (consistency_rules section 4)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "figures/derived/fig4b_dosage_ecdf.tsv",
+   "sha256": "cc7d209f92399fb6365f273fb0ccd8105b1ad20c39401fa4d892fdcf2dfe7417",
+   "mtime": 1797177995.8401542
+  },
+  {
+   "path": "results/read_based/r2_family_dosage_classes.tsv",
+   "sha256": "089d5ddc2e9140ad268157809731cfd4bcdd007c2b274c27583571366680fd16",
+   "mtime": 1797176884.3196123
+  },
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  }
+ ],
+ "files": {
+  "data": "FigS7_data.tsv",
+  "pdf": "FigS7.pdf",
+  "svg": "FigS7.svg",
+  "png": "FigS7.png",
+  "tif": "FigS7.tif"
+ },
+ "data_sha256": "a125749fac1c7b65c9d93d9fc54cbe662e47cc5452874f0757639eacc768b177",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS7.grey.png",
+  "protan": "previews/FigS7.protan.png",
+  "deutan": "previews/FigS7.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

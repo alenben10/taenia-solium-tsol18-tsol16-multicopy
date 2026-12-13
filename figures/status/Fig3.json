@@ -1,0 +1,145 @@
+{
+ "product_id": "Fig3",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "xsp18k_unit_hits",
+   "path": "results/read_based/r2_xsp_18K_unit_hits.tsv",
+   "kind": "tsv",
+   "sha256": "4f46720cbfa20692c68f3c89be7a360f7772058b1839e915a4ca717d31a8ac2d",
+   "mtime": "2026-12-12T14:51:34-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/62_xsp_unit_other_genomes.py (WP2-B, B2)"
+  },
+  {
+   "name": "xsp18k_unit_summary",
+   "path": "results/read_based/r2_xsp_18K_unit_summary.tsv",
+   "kind": "tsv",
+   "sha256": "d49b9603b3e3546eaca610a3022b2d65cf81671c61f6eabfe219b2daa59d381a",
+   "mtime": "2026-12-12T14:51:34-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/62_xsp_unit_other_genomes.py (WP2-B, B2)"
+  },
+  {
+   "name": "xsp18k_architecture",
+   "path": "results/read_based/r2_xsp_18K_architecture_comparison.tsv",
+   "kind": "tsv",
+   "sha256": "125a7c32d40a98da914d10415dacfc7a147e010027498990080f1599bae734ad",
+   "mtime": "2026-12-12T20:53:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/76_tmul_reconcile.py (WP2-B, B2)"
+  },
+  {
+   "name": "xsp18k_locus_figure_data",
+   "path": "results/read_based/r2_fig_xsp_18K_locus_alignment.tsv",
+   "kind": "tsv",
+   "sha256": "3d4cf30d1b9c0f032542d7e6b05b429c316e33720c005e6ade5b14e741bf949e",
+   "mtime": "2026-12-12T20:53:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/76_tmul_reconcile.py (WP2-B, B2)"
+  },
+  {
+   "name": "tmul_array_reconciliation",
+   "path": "results/read_based/r2_tmul_array_reconciliation.tsv",
+   "kind": "tsv",
+   "sha256": "c6a68fcf0a85ee555b9d60f04fa3d4627e3d52ad176749d52e60403e5100f4f6",
+   "mtime": "2026-12-12T20:53:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/76_tmul_reconcile.py (WP2-B, B2)"
+  },
+  {
+   "name": "tsol18_locus_features",
+   "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
+   "kind": "tsv",
+   "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
+   "mtime": "2026-12-13T10:48:37-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/44_fig_tsol18_locus_data.py"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "tmul_pacbio_units_per_read",
+   "path": "results/read_based/r2_tmul_pacbio_units_per_read.tsv",
+   "kind": "tsv",
+   "sha256": "1f467ec884b6aec1804453f338e65fb16c6cb9ea3a79fec936f20c14d5d21189",
+   "mtime": "2026-12-12T14:52:19-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py"
+  },
+  {
+   "name": "key_numbers_tmul_pacbio",
+   "path": "results/read_based/r2_tmul_pacbio_array_summary.tsv",
+   "kind": "tsv",
+   "sha256": "9abe6bdaa190d1511df193516c351f97abc725f430bc85cb61e1603f3c17d895",
+   "mtime": "2026-12-12T14:52:21-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py"
+  },
+  {
+   "name": "tmul_pacbio_gap_edges",
+   "path": "results/read_based/r2_tmul_pacbio_gap_edges.tsv",
+   "kind": "tsv",
+   "sha256": "77d347d4682c990633c10d46ba4fe4795d6a3e6f30034ce6de65af2b3a453b36",
+   "mtime": "2026-12-12T14:52:21-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py"
+  }
+ ],
+ "notes": [
+  "21 T. multiceps segments equal in the architecture table and the figure-data track"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/fig3_18k_unit_species.py",
+ "time": "2026-12-13T11:18:10-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/Fig3.lint.json",
+  "figures/final/Fig3.pdf",
+  "figures/final/Fig3.png",
+  "figures/final/Fig3.svg",
+  "figures/final/Fig3.tif",
+  "figures/final/Fig3_data.tsv"
+ ],
+ "superseded": []
+}

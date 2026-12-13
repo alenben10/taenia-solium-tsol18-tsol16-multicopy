@@ -1,20 +1,20 @@
 {
  "baseline_bin": "single_copy_all7",
  "inputs": {
+  "family_membership": {
+   "baseline_of": "freeze2",
+   "freeze_id": "round0",
+   "path": "data/antigen_family/round0_snapshot/results_antigen_family",
+   "sha256": {
+    "proteome_family_members.tsv": "bbae3b5894e07250eb6023b96e20c873ecf466fc23b7de4ddb5d0d2affe2557d",
+    "proteome_oncA_like.tsv": "e5a2945924823d4ba83fd94c8f1cc7d94eb3750e359d8e918e9933713e9998e1"
+   },
+   "version": "round0"
+  },
   "n7": {
    "exists": true,
    "md5": "9d6795bf06a707d69345a4a5d9225adb",
    "path": "data/orthology/orthofinder/run/Results_ultrasens/Phylogenetic_Hierarchical_Orthogroups/N7.tsv"
-  },
-  "oaf_members": {
-   "exists": true,
-   "md5": "069a833e4a65fa58b8bb783ee5ed0916",
-   "path": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_family_members.tsv"
-  },
-  "onca_like": {
-   "exists": true,
-   "md5": "a968cac64e602c9578e7b355af98be6e",
-   "path": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_oncA_like.tsv"
   },
   "orthogroups": {
    "exists": true,

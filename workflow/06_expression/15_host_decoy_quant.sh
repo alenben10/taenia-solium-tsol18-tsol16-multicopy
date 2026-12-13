@@ -16,7 +16,7 @@
 # Usage: 15_host_decoy_quant.sh [full|verify|sub|all]   (default all)
 set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 D="$ROOT/data/rnaseq"; HD="$D/host_decoy"; LOG="$HD/logs"; mkdir -p "$HD/salmon" "$LOG"
 TR="$D/trimmed"; IDX_H="$D/index/salmon_wbps19_hostdecoy"; IDX_O="$D/index/salmon_wbps19_decoy"
 SLOTS="python3 $HERE/slots.py"; MAN="$ROOT/manifests/rnaseq_samples.tsv"

@@ -155,6 +155,23 @@ def stream_contigs(path, chunksize, unsorted=False):
 
 
 FLAGS = ["low_complexity", "mito_contig", "self_only", "frame_shift_or_stop", "partial_at_contig_edge", "repeat_like"]
+# columns of loci_lib.annotate_loci() (the legacy locus table), in output order; with LL.V2_LOCUS_COLS they form the
+# header of a header-only <prefix>.loci.tsv when no locus is called (v2 output only; legacy output is unchanged)
+LEGACY_LOCUS_COLS = [
+    "locus_id", "contig", "start", "end", "strand", "length_nt", "contig_len", "n_segments", "n_exons_best_chain",
+    "n_chains", "n_supporting_targets", "n_nonself_targets", "n_bridging_chains", "best_target", "best_target_source",
+    "best_target_description", "best_target_organism", "best_chain_bits", "best_chain_evalue", "best_chain_tcov",
+    "best_chain_pident", "best_pident", "best_tcov", "best_nonself_target", "best_nonself_bits", "family",
+    "family_vote_frac", "family_basis", "best_target_family", "taxon_group_best", "family_distribution_topk",
+    "family_distribution_all", "lc_fraction", "low_complexity", "mito_contig", "self_only", "frame_shift_or_stop",
+    "partial_at_contig_edge", "segments", "best_chain_segments", "dist_prev_same_strand", "dist_next_same_strand",
+    "n_loci_same_best_target", "repeat_like"]
+SUMMARY_EMPTY_COLS = {
+    "summary_family": ["family", "n_loci", "n_clean"] + [f"n_{f}" for f in FLAGS] + ["median_best_tcov",
+                                                                                     "median_best_pident"],
+    "summary_taxon": ["taxon_group_best", "n_loci", "n_clean"],
+    "summary_family_taxon": ["family", "taxon_group_best", "n_loci"],
+    "summary_family_cluster": ["family_cluster", "n_loci", "n_clean"]}
 
 
 def region_summary(ann2: pd.DataFrame) -> pd.DataFrame:
@@ -266,6 +283,8 @@ def main(argv=None):
         pilot = set(l.strip() for l in open(a.pilot_contigs) if l.strip()) if a.pilot_contigs else None
         if len(ann):
             ann = LL.annotate_loci_v2(ann, loci, chains, meta, support, p, pilot)
+        else:  # zero loci is a RESULT (e.g. a negative control): header-only table, same columns as a non-empty run
+            ann = pd.DataFrame(columns=LEGACY_LOCUS_COLS + LL.V2_LOCUS_COLS)
     t_loci = time.time()
 
     # ---------------- outputs ----------------
@@ -312,6 +331,14 @@ def main(argv=None):
             region_summary(ann2).to_csv(f"{pre}.summary_region.tsv", sep="\t", index=False)
             fc = ann2.groupby("family_cluster").agg(n_loci=("locus_id", "size"), n_clean=("clean", "sum")).reset_index()
             write_tsv(fc.sort_values("n_loci", ascending=False), f"{pre}.summary_family_cluster.tsv")
+    elif v2:  # zero loci: the same files, empty but schema-correct (bed without rows, gff3 with its version line)
+        open(f"{pre}.loci.bed", "w").close()
+        with open(f"{pre}.loci.gff3", "w") as fh:
+            fh.write("##gff-version 3\n")
+        for name, cols_ in SUMMARY_EMPTY_COLS.items():
+            write_tsv(pd.DataFrame(columns=cols_), f"{pre}.{name}.tsv")
+        region_summary(ann.assign(clean=pd.Series(dtype=bool))).to_csv(f"{pre}.summary_region.tsv", sep="\t",
+                                                                        index=False)
     # QC
     qc["chains_total"] = len(chains)
     qc["loci_total"] = len(ann)

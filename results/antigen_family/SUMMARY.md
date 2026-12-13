@@ -3,7 +3,7 @@
 Scope: small secreted FnIII oncosphere vaccine antigens TSOL18, TSOL16, TSOL45/TSO45, Tso31 and homologues
 (To18, To16, To45W, TSA-18, TSA-9, EG95, EM95, H. taeniaeformis oncB), and the neighbouring oncA-like FnIII
 group. Code, re-run order and environments: `workflow/10_antigen_family/README.md`; methods in detail:
-`workflow/10_antigen_family/docs/r1_*.md` (round 2: `r2_boundary_specificity_recall.md`). Data snapshot: UniProt 2026_04, GenBank 2026-12-11, WormBase ParaSite 19,
+`workflow/10_antigen_family/docs/r1_*.md` (round 2: `r2_boundary_specificity_recall.md`, `r2_synteny_phylogeny.md`; key numbers `r2_key_numbers.tsv`). Data snapshot: UniProt 2026_04, GenBank 2026-12-11, WormBase ParaSite 19,
 NCBI/ENA queries 2026-12-12. Every number below names the table it comes from (in `results/antigen_family/`
 unless a path is given). "Round 0" = the first version of this analysis (pristine copy:
 `data/antigen_family/round0_snapshot/`); its numbers appear only in the round 0 → round 1 table of §3.
@@ -23,15 +23,15 @@ unless a path is given). "Round 0" = the first version of this analysis (pristin
 | Extra cestode genomes (all OAF loci) | T. pisiformis 275, T. hydatigena 715, T. crassiceps 114; **0** in D. caninum (after removing T. multiceps-derived contigs), M. expansa, H. diminuta, H. nana (`extra_species_family_counts.tsv`) |
 | Detection limit of the rule (simulated unit divergence) and held-out specificity | 90 % / 50 % recall at 1.5 / 2.195 substitutions per site from a known member (~45 % / ~37 % identity) (`detection_limit.tsv`). OAF calls among units that are not members by construction: 0 / 2,509 units of non-cestode species each held out of the floor derivation (one-sided 95 % upper bound 0.12 %); 0 calls in 200 random half hold-outs; 0 / 1,537 units of five outgroup gene sets never used to build the rule (0.19 %). Non-taeniid cestode proteomes: 0 / 1,265 units (0.24 %; calls outside Taeniidae, not provably false calls) (`r2_heldout_specificity.tsv`) |
 | Expected OAF orthologue at the Taeniidae-Hymenolepididae split | 3.36 substitutions per site (IQR 2.58-4.81) at the family's own orthologue rate (6.47 x genome-wide); median of 20 within-genus unit pairs from 7 species pairs, range 2.39-18.61. Predicted recall 5 % at the median rate (95 % bootstrap interval 1-16 %); 0.4-29 % over the inter-quartile range of pair rates (not a confidence interval); 0-94 % for a homologue evolving like one randomly drawn pair. Mesocestoididae 11 % (95 % bootstrap interval 4-29 %) (`r2_recall_statement.tsv`, `divergence_reference_points.tsv`) |
-| M. corti group (6 genes with a unit whose top class is OAF) | undecided by sequence and by predicted structure: MCU_013283 (29.3 bits, margin 12.2) and MCU_000941 (28.4, margin 10.6) pass the margin and miss the 32-bit floor, the other four fail both; by predicted structure 0 of 5 confident units OAF-like, 0 generic-like (`r2_boundary_mcorti_candidates.tsv`, `results/structure/verdict.tsv`) |
+| M. corti group (6 genes with a unit whose top class is OAF) | undecided by sequence and by predicted structure: MCU_013283 (29.3 bits, margin 12.2) and MCU_000941 (28.4, margin 10.6) pass the margin and miss the 32-bit floor; MCU_005641 (14.3 bits, no other hit) passes the margin only for lack of a competing class, and the other three fail both; by predicted structure 0 of 5 confident units OAF-like, 0 generic-like (`r2_boundary_mcorti_candidates.tsv`, `results/structure/verdict.tsv`) |
 | Predicted-structure test (module 15; rule written before any prediction) | ESMFold v1, 306 unit models (confident: OAF 73 / 100, generic FnIII 92 / 100); ESMFold vs AlphaFold DB median TM 0.848 (18 pairs); calibration AUC 1.000 (36 held-out OAF vs 47 held-out generic units; leave-one-type-out 1.000, 28 units). M. corti group: undecided by structure. oncA-like units: 38 of 43 generic-like, 0 OAF-like, i.e. not closer to OAF than to generic FnIII. No membership table changes (`results/structure/SUMMARY.md`) |
-| TSOL18 / TSOL16 loci per T. solium assembly | 1 / 1 in each of the 4 assemblies, on contigs of 4.7-26.4 kb (`type18_type16_copies_by_species.tsv`); the assemblies collapse the copies: read depth gives TSOL18 tandem unit 4.5 (4.0-6.5) and TSOL16 contig 4.1 (3.5-5.1) copies per haploid genome (five-library median (range); `results/read_based/copy_number_cross_library.tsv`) |
+| TSOL18 / TSOL16 loci per T. solium assembly | 1 / 1 in each of the 4 assemblies, on contigs of 4.7-26.4 kb (`type18_type16_copies_by_species.tsv`); the assemblies collapse the copies: reads give TSOL18 unit 4.3 (3.6-5.2), i.e. 4-5 complete units per haploid genome by the joint estimate across five libraries (the three Illumina libraries taken alone give 5-7, 4-7 without the GC-biased GA IIx library), and TSOL16 contig 3.9 (3.3-4.9) copies per haploid genome (joint estimates of module 12; `results/read_based/r2_key_numbers.tsv`) |
 | To18-type (18K) copies in T. multiceps | 12 loci encoding the same protein; 10 of them in one 5 + 5 inverted block bounded by scaffold gaps (possible misjoin): true number 3-12 (`type18_type16_copies_by_species.tsv`, `type18_type16_array_structure.tsv`) |
-| Synteny groups shared across genera | of 149 groups placed on T. multiceps coordinates, 3 contain OAF loci of >= 2 genera (45W/Tso31 array, Taenia + Hydatigera, weak; an unnamed OAF array, Taenia + Echinococcus, 12-14 anchors; the T. multiceps solitary-18K region, Taenia + Echinococcus, Hydatigera weak) and 1 contains oncA-like loci of 2 genera (`synteny_groups.tsv`) |
-| Stable clades of the 7-run tree matrix | 16-kDa orthogroup; clade E (26 tips of Echinococcus, Hydatigera and Taenia; not the EG95/EM95 vaccine genes); a T. solium-only clade of partial models. 18-kDa and oncB clades recovered in every run below the support threshold; 45W/Tso31 not recovered in every run; backbone unresolved (`phylogeny_r1_clade_stability.tsv`) |
+| Synteny groups shared across genera | of 149 groups placed on T. multiceps coordinates, 2 carry OAF loci at a positionally supported site (evidence reference / strong / moderate) in two genera, Taenia + Echinococcus (an unnamed OAF array, 12-14 anchors; the T. multiceps solitary-18K region, 14 anchors, E. granulosus only); no group has positional evidence in Hydatigera; the 45W/Tso31 array is shared among Taenia species (T. multiceps, T. saginata, T. solium); 1 group carries oncA-like loci in Taenia and E. granulosus. At these three positions the bracketed H. microstoma interval (10-15 anchors, 140-604 kb) contains no family locus and no gene with an FnIII-like signal (`r2_synteny_groups_positional.tsv`, `r2_synteny_positional_absence.tsv`) |
+| Stable clades of the 7-run tree matrix | 152 of 932 splits stable (140 OAF-only: 33 one species, 98 >= 2 Taenia species only, 3 Taenia + Hydatigera, 2 Taenia + Echinococcus + Hydatigera, 4 E. granulosus + E. multilocularis only); no stable clade unites members of two genera that lie in one synteny group. Stable named-type clades: 16-kDa, 45W second units, Tso31 first and second units; 18-kDa recovered in 7 of 7 runs (minimum UFBoot 92, below the pre-set criterion); EG95/EM95 in no stable clade; clade E (26 tips of Echinococcus, Hydatigera and Taenia) contains neither EG95 nor EM95. Position of the family among FnIII domains unresolved (`r2_phylogeny_stable_bipartitions.tsv`, `r2_phylogeny_stable_bipartition_counts.tsv`, `r2_phylogeny_reference_clade_checks.tsv`) |
 | Existing models at the 15 loci with a complete curated model (round-0 curated set, all OAF under the final rule) | WBPS19: 3 identical to the curated (homology) model, 12 differ; RNA validates the correction at 2 (TSOL18 by spliced reads, ESTs and cDNA; Tso31 by the published cDNAs only), supports the WBPS model against the curated one at 3 (L021, L060, L084), contradicts both at 2 (L034, L076) and part of the WBPS model at 1; 4 differ without RNA evidence either way (`results/integrated/gene_models/wbps_vs_curated_summary.tsv`). Curated models do not overrule WBPS models by default. GenBank TSMEX (19 loci; round-0 homology comparison, no RNA test): 3 / 2 / 11 differ / 3 missing (`family_loci.tsv`) |
-| Egg RNA-seq (2 libraries; calibrated: spliced reads only) | TSOL18: 1,165 / 3,114 unique spliced fragments on its WBPS19 introns (`spliced_replicated_strong`); the 42 WBPS OAF unit-bearing genes: 4 spliced_replicated_strong, 1 spliced_replicated, 3 spliced in one library, 28 without a spliced read, 6 single-exon (`results/expression/egg_evidence_genes.tsv`). Egg exon coverage (RPM) is not evidence of transcription: the parasite signal of these libraries is mostly unevenly amplified genomic DNA (`results/expression/SUMMARY.md` §1) |
-| Isolate variation (reads, module 12) | 4 candidate fixed Mexico-vs-Peru SNVs in the 91 family and oncA-like regions, 0 in a CDS, plus one deletion at the Tso31-like locus L013 (4,582-bp zero-coverage block) in Peru genotype 1; the published H69Y (TSOL18) and TSOL16B forms are collapsed copies present in every isolate (`results/read_based/variants_family_headlines.md`). The round-0 assembly comparison (2 SNVs in 14,318 bp CDS (26/28 comparisons identical); same-isolate control 2 SNVs in 8,082 bp; `isolate_variation.tsv`; genome-wide baseline 0.061 / 0.067 SNV/kb (Peru vs WBPS), 0.185 SNV/kb (GCA Mexico vs WBPS, same isolate), `data/antigen_family/wga/baseline.tsv`) is withdrawn as evidence about isolates: the reads place none of its SNVs as a fixed difference (`results/read_based/assembly_snv_read_check.tsv`) |
+| Egg RNA-seq (2 libraries; calibrated: spliced reads only; counted on the SELECTED gene models, review S-006) | TSOL18: 1,798 / 3,856 unique spliced fragments on the coding and 3'-UTR introns of its curated 130-aa model (1,200 / 2,334 on the coding introns; sums over the collapsed copies; `spliced_replicated_strong`; 1,165 / 3,114 on the WBPS19 introns, superseded); the 42 OAF annotated gene models (41 distinct genes): 6 spliced_replicated_strong (5 genes), 2 spliced_replicated, 1 spliced in one library, 29 without a spliced read, 4 single-exon (`results/expression/r2_egg_splice_selected_models_classes.tsv`). Egg exon coverage (RPM) is not evidence of transcription: the parasite signal of these libraries is mostly unevenly amplified genomic DNA (`results/expression/SUMMARY.md` §1) |
+| Isolate variation (reads, module 12) | 4 homozygous differences (SNVs) between the Mexican and the Peruvian genotype in the 91 regions of the round-0 family and oncA-like list, 0 in a CDS (about one coding difference is expected by chance), plus one deletion at the Tso31-like locus L013 (4,582-bp zero-coverage block) in Peru genotype 1; the published H69Y (TSOL18) and TSOL16B forms are paralogous sequence variants of collapsed copies, each on a minority of reads (20-33 %) in the genotypes with usable depth; Y69 was not seen in a second Peruvian genotype (`results/read_based/SUMMARY.md` §4, §9). The round-0 assembly comparison (2 SNVs in 14,318 bp CDS (26/28 comparisons identical); same-isolate control 2 SNVs in 8,082 bp; `isolate_variation.tsv`; genome-wide baseline 0.061 / 0.067 SNV/kb (Peru vs WBPS), 0.185 SNV/kb (GCA Mexico vs WBPS, same isolate), `data/antigen_family/wga/baseline.tsv`) is withdrawn as evidence about isolates: the reads confirm none of its SNVs as a homozygous difference between the genotypes (`results/read_based/assembly_snv_read_check.tsv`) |
 | Long-read T. solium data | none: 3 assemblies (454/Illumina), 0 PacBio/ONT runs, 28 genomic runs in NCBI SRA and ENA, checked 2026-12-12 (`tsol_longread_check.tsv`) |
 
 ## 1. Family definition: one domain-level rule (`r1_family_rule.tsv`; Fig. E)
@@ -141,8 +141,8 @@ scores, not a new membership. Grid point (32, 10) reproduces the gene sets of al
   members of the 15 proteomes, 361 are OAF at every core point and 10 are boundary members (H. taeniaeformis 4,
   E. granulosus 4, T. multiceps 2, all `divergent_unnamed`); T. crassiceps 18 robust, 1 boundary (KAL5103846.1).
   All 11 boundary members are lost at floor 40 (2 also at 35, 1 also at margin 15); 5 of the 11 carry an integrity
-  flag (all unit_truncated with a possible split or merged model, one also a fragment). Non-members that are OAF somewhere in the core band
-  (`outside_gained`): M. corti 2 (MCU_013283, MCU_000941, only at floor 28), M. lignano 1 (BOX15_Mlig008391g2, floor
+  flag (all unit_truncated with a possible split or merged model, one also a fragment). Non-members that are OAF
+  somewhere in the core band (`outside_gained`): M. corti 2 (MCU_013283, MCU_000941, only at floor 28), M. lignano 1 (BOX15_Mlig008391g2, floor
   28, margin 5), H. taeniaeformis 1 (TTAC_0001142401, the bridge gene, at margin 5).
 * **Lower edge** (`r2_boundary_low_scoring_members.tsv`): 437 of 449 proteome OAF units score >= 40 bits (12 below
   40, 29 below 50) when the GenBank T. solium annotation is excluded; with both T. solium annotations 481 of 493
@@ -229,9 +229,12 @@ are homology models: they no longer overrule a WBPS19 model by default (selectio
   evidence: "18 egg-expressed loci" is withdrawn):
   * Calibrated egg RNA evidence (`results/expression/egg_evidence_family_loci.tsv`, `egg_evidence_genes.tsv`): of the
     71 round-0 WBPS OAF loci 1 has replicated strong spliced reads (TSOL18) and 3 have spliced reads in one library
-    (L014, L079 TSOL16A, L084); of the 42 current WBPS OAF unit-bearing genes 4 are spliced_replicated_strong
-    (TSOL18, TsM_000406700, TsM_000120000, TsM_000334200), 1 spliced_replicated (TsM_000621200), 3 spliced in one
-    library, 28 without a spliced read and 6 single-exon.
+    (L014, L079 TSOL16A, L084). Counted on their SELECTED gene models (coding and UTR introns; review S-006,
+    `results/expression/r2_egg_splice_selected_models_classes.tsv`), of the 42 OAF annotated gene models 6 are
+    spliced_replicated_strong (5 genes: TSOL18, TsM_000406700, TsM_000334200, TsM_000621200, and TsM_000120000 with
+    TsM_000085200 - one gene by the joined model), 2 spliced_replicated (TsM_000130200 TSOL16A, TsM_000955400; both
+    through a 3'-UTR intron), 1 spliced in one library, 29 without a spliced read and 4 single-exon (on the WBPS19
+    introns, superseded: 4 / 1 / 3 / 28 / 6).
   * Cyst expression with spliced reads (`results/integrated/gene_models/family_member_table.tsv`): 23 member-table rows
     (18 of them WBPS genes) have spliced reads in non-egg libraries and none in eggs, e.g. TsM_001033600 (L077; 1,569 unique
     fragments in cyst and scolex libraries). The family is therefore not uniformly oncosphere-restricted.
@@ -344,10 +347,12 @@ are homology models: they no longer overrule a WBPS19 model by default (selectio
   * T. solium: one 18K and one 16K locus in each of the four assemblies, on contigs of 4.7-26.4 kb (18K) and
     5.8-19.6 kb (16K); the 16K locus lies 1.0-5.4 kb from a contig end. Two tsol16 genes differing by 3 nt are
     published (Gauci & Lightowlers 2003); copies that similar would be collapsed by these assemblies. **The assemblies
-    cannot give a copy number; read depth shows collapsed multi-copy arrays** (module 12,
-    `results/read_based/copy_number_cross_library.tsv`, five-library median (range) per haploid genome): TSOL18
-    tandem unit 4.5 (4.0-6.5), TSOL16 contig 4.1 (3.5-5.1); Tso31 1.1 (1.0-1.2). The published TSOL16B and the
-    TSOL18 H69Y form are collapsed copies present in every isolate (§4).
+    cannot give a copy number; reads show collapsed multi-copy loci** (module 12,
+    `results/read_based/r2_key_numbers.tsv`, joint estimates per haploid genome with 95 % intervals): TSOL18
+    unit 4.3 (3.6-5.2) by read depth and the Y69 read fraction across five libraries (4-5 complete units; the three
+    Illumina libraries taken alone give 5-7, 4-7 without the GC-biased GA IIx library), TSOL16 contig 3.9 (3.3-4.9);
+    Tso31 1.1 (1.0-1.4). The published TSOL16B and the TSOL18 H69Y forms are paralogous sequence variants in the
+    genotypes where they are seen (§4).
   * T. multiceps (chromosome-level): 12 loci labelled 18K (13 by the round-0 seed rule), all encoding the same
     protein. 10 of them lie in one block on LG5 of 5 + 5 copies in opposite orientation (strands +++++-----,
     spacing 5.4 kb); the inverted half is bounded by two 100-N scaffold gaps and is 99.6 % identical over
@@ -390,8 +395,8 @@ below are corrected accordingly and name the read-based tables.
   * Same-isolate control (WBPS vs GCA Mexico): 13/15 identical; same-isolate control 2 SNVs in 8,082 bp.
   * One SNV, E133D in OG035, is a WBPS-only state: GCA Mexico, Huancayo and pooled Peru all share the
     alternative. The reads confirm a WBPS consensus error (all Illumina reads carry D; `assembly_snv_read_check.tsv`).
-  * Read check of the assembly SNVs: of the 50 Peru-vs-WBPS SNVs that can be placed on WBPS, 0 are confirmed fixed
-    differences (16 Peruvian-assembly errors, 15 paralogous variants / shared, 6 Peru-only intermediate, 11 mixed).
+  * Read check of the assembly SNVs: of the 50 Peru-vs-WBPS SNVs that can be placed on WBPS, 0 are confirmed as
+    homozygous differences between the genotypes (16 Peruvian-assembly errors, 15 paralogous variants / shared, 6 Peru-only intermediate, 11 mixed).
 * **Genome-wide baseline** (minimap2, MAPQ-60 blocks >= 10 kb; 89-100 Mb aligned;
   `data/antigen_family/wga/baseline.tsv`):
   * Huancayo vs WBPS: 0.061 SNV/kb.
@@ -399,28 +404,32 @@ below are corrected accordingly and name the read-based tables.
   * GCA Mexico vs WBPS (same isolate): 0.185 SNV/kb.
 
   The assembly comparison cannot separate isolate differences from assembly error. **The reads can:** across the
-  91 family and oncA-like regions there are 4 candidate fixed Mexico-vs-Peru SNVs, none in a CDS, plus one
+  91 regions of the round-0 family and oncA-like list there are 4 homozygous differences (SNVs) between the Mexican and the Peruvian
+  genotype, none in a CDS (about one coding difference is expected by chance, so zero has no weight), plus one
   deletion at the Tso31-like locus L013 (4,582-bp zero-coverage block, homozygous in Peru genotype 1); almost all
   other read-backed variation is paralogous sequence variation inside collapsed loci shared by Mexican and Peruvian
-  material (`results/read_based/variants_family_headlines.md` §1, §4, §7).
+  material (`results/read_based/SUMMARY.md` §9).
 * **Partial and unresolved models** carry most raw differences: 78 SNVs Mexico vs Peru, 68 in the
   same-isolate control.
   * The differences are clustered (e.g. OG024: 15 SNVs within a 30-aa window).
   * They are concentrated in paralogue-ambiguous orthogroups.
-  * This pattern points to paralogue confusion or mis-assembly, not alleles; the reads agree (paralogous variants
-    inside collapsed loci; `results/read_based/variants_family_headlines.md` §6).
+  * This pattern points to paralogue confusion or mis-assembly; the reads agree (paralogous sequence variants
+    inside collapsed loci; `results/read_based/SUMMARY.md` §9).
 * **Heterozygosity** cannot be called: there is one consensus per assembly, and the pooled assembly mixes two
   worms.
 * **Published sequences** (`manifests/antigen_published_sequences.tsv`):
   * **TSOL18:** identical to KY270461 and to Venezuelan HQ318713 and AM774400.
     * The original cDNA AF017788 differs by 1 nt: H69Y, inside the FnIII domain, 4 residues before the N73
       sequon.
-    * The genome and three GenBank entries agree, but H69Y is read-supported in every isolate (Illumina and
-      Mexican 454 runs): it is a collapsed TSOL18 copy (about 1 in 4 copies), not a cDNA error and not an isolate
-      allele (`results/read_based/published_variant_read_support.tsv`).
-  * **TSOL16A:** identical to AY147841/3. TSOL16B (AY147842) differs at T37M/Y38H; a TSOL16B-type copy is present
-    but collapsed onto the single assembled TSOL16 locus in every isolate (a copy difference, not an allele;
-    `results/read_based/tsol16AB_distinguishing_positions.tsv`).
+    * The genome and three GenBank entries agree, but Y69 is read-supported on 22-28 % of fragments in the three
+      genotypes with usable depth (two Mexican, one Peruvian), the fraction expected of one copy in four or five: in
+      those genotypes it is a paralogous sequence variant of a collapsed TSOL18 copy, not a cDNA error. It was not seen
+      in a second Peruvian genotype (0/13) or in Zambian material, so the Y69 copy may be absent from some isolates
+      (`results/read_based/SUMMARY.md` §4; `r2_variant_counts_summary.tsv`).
+  * **TSOL16A:** identical to AY147841/3. TSOL16B (AY147842) differs at T37M/Y38H; a copy carrying these two coding
+    differences is on 20-33 % of fragments in the five libraries (3/8 in Peru genotype 2), collapsed onto the single
+    assembled TSOL16 locus: this confirms the two *tsol16* genes of Gauci & Lightowlers 2003 (the third, synonymous
+    difference of AY147842 is in no read; `results/read_based/SUMMARY.md` §4).
   * **Tso31:** all four assemblies are identical to:
     * the Peruvian cDNAs and gene (AY752889-92, DQ861410);
     * 10 Peruvian partial sequences (MK421576-85).
@@ -436,8 +445,9 @@ below are corrected accordingly and name the read-based tables.
     residue ranges are not in the abstract, were **not verified** and are not plotted.
   * Protective pig antibodies to TSOL18 are mainly conformational (PMID 20500670).
   * Phage-display mimotopes do not match the linear TSOL18 sequence (PMID 20177903).
-  * Apart from the H69Y copy variant (read-supported in every isolate, inside the FnIII domain), the TSOL18 protein
-    is invariant; whether H69Y is epitope-relevant cannot be said (epitope residues not verified).
+  * Apart from the H69Y paralogous sequence variant (inside the FnIII domain; on a minority of reads, not seen in
+    every genotype), the TSOL18 protein shows no read-supported difference; whether H69Y is epitope-relevant cannot be
+    said (epitope residues not verified).
 
 ## 5. Outside Taeniidae: searches, detection limit and what absence means
 
@@ -449,9 +459,13 @@ below are corrected accordingly and name the read-based tables.
   * non-cestodes (proteomes): S. mansoni, S. mediterranea, M. lignano, human, pig.
 * **Result: no OAF gene or OAF locus in any of these 12 species** (`absence_statement_by_species.tsv`,
   `extra_species_family_counts.tsv`, `family_counts_by_species_r1.tsv`).
-  * D. caninum: 659 contigs (2.50 Mb, 2.3 % of the assembly) align at >= 90 % identity to T. multiceps and are
-    treated as contamination. On all contigs the search finds 5 OAF and 4 oncA-like loci, all on those
-    contigs; on the remaining contigs 0 (`absence_statement_by_species.tsv`, `extra_species_family_counts.tsv`).
+  * D. caninum: the row of the absence table is after removal of 659 contigs (2.50 Mb, 2.3 % of the assembly) of
+    T. multiceps sequence (`results/conservation/dcaninum_contamination/dcan_contamination_summary.tsv`; S1-23): they
+    are almost identical to T. multiceps over their full length (median identity 0.9992, median aligned fraction 1.0),
+    whereas size-matched windows of the remaining D. caninum contigs barely align to T. multiceps (8 of 659 windows);
+    their GC (43.7 %) matches T. multiceps (43.8 %), not the rest of the assembly (46.7 %). On all contigs the search
+    finds 5 OAF and 4 oncA-like loci, all on those contigs; on the remaining contigs 0
+    (`absence_statement_by_species.tsv`, `extra_species_family_counts.tsv`).
   * The oncA-like group does reach outside Taeniidae: M. corti 5 genes and 9 ORF-level loci, S. solidus 3
     disrupted loci (`absence_statement_by_species.tsv`, `family_copy_number.tsv`).
 * **New Taenia genomes** (`extra_species_family_counts.tsv`): T. crassiceps proteome 19 OAF / 11 oncA-like
@@ -510,11 +524,16 @@ below are corrected accordingly and name the read-based tables.
     genome-wide distances as low as 0.02 (T. asiatica - T. multiceps). The simulation may be pessimistic because
     real units keep conserved core positions: frozen-rule leave-one-genus-out recall of held-out family units
     is 0.97 for Echinococcus and Hydatigera and 0.82 for Taenia (incl. oncA-like units; named OAF types
-    0.875-1.000) at a genome-wide Taenia-Echinococcus distance of 0.150-0.164 (`detection_limit.tsv`, below).
+    0.875-1.000) at a genome-wide Taenia-Echinococcus distance of 0.150-0.164 (`detection_limit.tsv`, above).
 * **Conclusion.** No OAF gene or locus was called outside Taeniidae in 12 non-taeniid species. The searches
   would recover about 5 % (95 % bootstrap interval 1-16 %) of orthologues diverged at the family's median rate
   to the Taeniidae-Hymenolepididae split, so the data do not distinguish absence from divergence beyond
-  recognition; for the 18-kDa type they carry no information. The frozen reference component contains taeniid
+  recognition; for the 18-kDa type they carry no information. Independent of sequence recall, at the three array
+  positions tested - two shared by Taenia and Echinococcus (SG023, SG129) and the 45W/Tso31 array shared among
+  Taenia species (SG001) - the bracketed H. microstoma interval (10-15 anchors; 140-604 kb; 13-60 genes) contains
+  no family locus, no gene with an FnIII-like signal and no six-frame hit above 11.1 bits: positional evidence for
+  absence at these three positions; a dispersed, diverged homologue cannot be excluded (§6;
+  `r2_synteny_positional_absence.tsv`). The frozen reference component contains taeniid
   units only, but its edge is a band (§1), and membership of the M. corti group is undecided by sequence and by
   predicted structure (below; §8).
 * **Sub-threshold candidates (listed, not called)** (`nontaeniid_OAF_like_candidates.tsv`,
@@ -526,9 +545,10 @@ below are corrected accordingly and name the read-based tables.
     through homologues and HMM-HMM comparison rank generic FnIII at or above the OAF for this group.
     **Membership of the group is undecided by sequence and by predicted structure.** By sequence
     (`r2_boundary_mcorti_candidates.tsv`, status `undecided_by_sequence`): MCU_013283 (29.3 bits, margin 12.2) and
-    MCU_000941 (28.4, margin 10.6) pass the margin and miss the 32-bit floor, the other four fail both; the group
-    joins the prototypes at 29.8 bits once the bridging H. taeniaeformis unit is removed, falls inside the
-    prototype cluster under average linkage but not under MCL (§1). By predicted structure (§8;
+    MCU_000941 (28.4, margin 10.6) pass the margin and miss the 32-bit floor; MCU_005641 (14.3 bits, no other
+    hit) passes the margin only for lack of a competing class, and the other three fail both; the group joins
+    the prototypes at 29.8 bits once the bridging H. taeniaeformis unit is removed, falls inside the prototype
+    cluster under average linkage but not under MCL (§1). By predicted structure (§8;
     `results/structure/verdict.tsv`): 5 of the 6 units have a confident model, none OAF-like and none
     generic-like (Delta -0.029 to +0.023), so undecided by structure.
   * Elsewhere the best OAF scores are 31.8 bits (human COL14A1, the OAF bottleneck unit), 29.5 (M. lignano),
@@ -554,7 +574,9 @@ below are corrected accordingly and name the read-based tables.
   * **The 45W/Tso31 array is at one conserved position** (group SG001, T. multiceps LG1 2.16-2.42 Mb): the
     T. multiceps array (39 loci) and the T. saginata array (38 loci) share 6 anchors in the same order; single
     T. solium loci are placed there in the GCA Mexico (one 45W locus, 5 anchors) and WBPS assemblies (one
-    unnamed OAF locus, 3 anchors); T. asiatica and H. taeniaeformis join only through 2 shared anchors. The
+    unnamed OAF locus, 3 anchors); T. asiatica and H. taeniaeformis join only through 2 shared anchors (inherited;
+    no positional evidence outside Taenia: the array is shared among T. multiceps, T. saginata and T. solium;
+    `r2_synteny_groups_positional.tsv`). The
     corresponding intervals of E. granulosus (chr5 13.25-13.35 Mb), E. multilocularis (scaffold_03) and
     H. microstoma (HMN_02 7.08-7.69 Mb) contain no family locus of any class and no ORF hit
     (`synteny_outgroup_intervals.tsv`).
@@ -569,9 +591,15 @@ below are corrected accordingly and name the read-based tables.
     4.43-4.66 Mb (three arrays, 6 loci, 14 shared anchors, order concordance 1.0, inverted). These E. granulosus
     loci are OAF under the final rule (unnamed); they are **not** the Echinococcus members of clade E, which lie
     elsewhere (E. granulosus chr7 and E. multilocularis scaffold_07, groups SG077/SG078;
-    `synteny_type_positions.tsv`).
-  * Groups with OAF loci in >= 2 genera: 3 (SG001, SG023, SG129); with oncA-like loci in >= 2 genera: 1 (SG118,
-    T. multiceps LG5 4.39-4.74 Mb, Taenia + E. granulosus, 16 shared anchors); both: 0 (`synteny_groups.tsv`).
+    `synteny_type_positions.tsv`). The H. taeniaeformis row of SG129 is inherited (2 anchors); the bracketed
+    E. multilocularis interval (scaffold_08, 141 kb, 18 anchors) contains no family locus (two genes with a Pfam fn3
+    domain), so the Echinococcus evidence at SG129 is E. granulosus only (`r2_synteny_positional_absence.tsv`).
+  * Groups with OAF loci at positional rows (evidence reference / strong / moderate) of >= 2 genera: 2 (SG023,
+    SG129; Taenia + Echinococcus); counted over all rows 3 (SG001 adds H. taeniaeformis, inherited, 2 anchors). No
+    group has a positional Hydatigera row (3 of 149 groups have a Hydatigera row at all: SG001 and SG129 inherited,
+    SG049 projection only). With oncA-like loci at positional rows of >= 2 genera: 1 (SG118, T. multiceps LG5
+    4.39-4.74 Mb, Taenia + E. granulosus, 16 shared anchors), unchanged under the strict rule; both: 0
+    (`r2_synteny_groups_positional.tsv`, `synteny_groups.tsv`).
 * **OAF and oncA-like arrays are mostly at separate positions:** 760 arrays contain only OAF, 320 only oncA-like
   and 22 both; of the 149 placed groups, 85 contain only OAF, 57 only oncA-like and 7 both (`synteny_arrays.tsv`).
 * **What cannot be tested:**
@@ -588,15 +616,58 @@ below are corrected accordingly and name the read-based tables.
     carry `evidence_strength = block_edge_only` (no anchor inside the arrays and the nearest anchor more than
     1 Mb away; 7 rows, all E. granulosus). The other
     EG95-labelled E. granulosus loci are placed only by one-sided projections, in groups of E. granulosus alone.
-* **Outgroup intervals** (`synteny_outgroup_intervals.tsv`, `synteny_outgroup_fn3_genes.tsv`): an interval was found
-  for 140 of the 149 groups in H. microstoma (63 bracketed by anchors) and for 15 in M. corti (10 bracketed; 130
-  predicted beyond a scaffold end). No interval contains a candidate (small secreted gene with an FnIII-like
-  signal); 16 H. microstoma intervals have a six-frame hit >= 10 bits. The nearest non-candidates are
+* **Outgroup intervals** (`synteny_outgroup_intervals.tsv`, `synteny_outgroup_fn3_genes.tsv`,
+  `r2_synteny_outgroup_summary.tsv`): an interval was found for 140 of the 149 groups in H. microstoma (63 bracketed
+  group rows = 27 distinct intervals) and for 15 in M. corti (10 bracketed = 5 distinct intervals, all without
+  signal-peptide gene, FnIII-like gene, family locus or hit; 130 predicted beyond a scaffold end). No interval
+  contains a candidate (small secreted gene with an FnIII-like signal) or a family locus of any class; 16
+  H. microstoma group intervals have a six-frame hit >= 10 bits (bracketed: 12 group rows = 4 distinct intervals,
+  maximum 22.1 bits). The nearest non-candidates are
   H. microstoma HmN_003039290 / HmN_003039320 (418 aa each, signal peptide, 6 exons, no Pfam domain at the
   gathering threshold) in the interval of group SG078; they exceed the 300-aa limit of a candidate. The M. corti
   sub-threshold genes of §5 lie on scaffolds without anchors (MCU_013283, MCU_013284, MCU_013220, MCU_014664) or
   map to positions without a family array (MCU_005639, MCU_005641); MCU_000941 maps within 200 kb of SG129 on
   3 one-sided anchors.
+
+### Positional evidence for absence in H. microstoma (round 2)
+
+Methods and per-gene detail: `workflow/10_antigen_family/docs/r2_synteny_phylogeny.md`. Every interval was
+re-derived from the anchors and the raw WBPS19 GFF3 and agrees with `synteny_outgroup_intervals.tsv` (10 / 10
+intervals, 7 / 7 gene lists) (`r2_synteny_positional_absence.tsv`, `r2_synteny_interval_genes.tsv`, Fig. H).
+
+* **Three array positions tested:** SG023 and SG129 (OAF loci at positional rows in Taenia and Echinococcus) and
+  SG001 (the 45W/Tso31 array, positional in T. multiceps, T. saginata and T. solium only). The bracketed
+  H. microstoma interval at each:
+
+  | position | H. microstoma interval | length | anchors (left + right) | genes | genes with an FnIII-like signal | family loci of any class | best interval six-frame hit | Pfam-less genes <= 250 aa: predicted / pLDDT >= 70 |
+  |---|---|---|---|---|---|---|---|---|
+  | SG001 | HMN_02_pilon:7,081,768-7,685,618 | 604 kb | 15 (9 + 6) | 60 | 0 | 0 | none | 10 / 0 |
+  | SG023 | HMN_04_pilon:24,241,219-24,381,344 | 140 kb | 12 (9 + 3) | 13 | 0 | 0 | none | 0 / 0 |
+  | SG129 | HMN_01_pilon:1,729,952-2,081,668 | 352 kb | 10 (2 + 8) | 30 | 0 | 0 | 11.1 bits (OAFhtA, E = 6.1, intergenic) | 2 / 0 |
+
+  FnIII-like signal = a unit of `fn3_units.tsv`, a Pfam fn3 or E-set (CL0159) domain, or an overlapping six-frame /
+  ORF hit >= 10 bits. No interval contains a candidate, a genome-wide ORF hit or a gene named in any family or
+  candidate table. Signal-peptide genes: SG001 2 (HmN_003018230, 196 aa, Pfam E1_DerP2_DerF2; HmN_001020800,
+  277 aa, no Pfam domain), SG023 and SG129 0.
+* **Structure excludes nothing:** the 12 interval genes without a Pfam domain and <= 250 aa are the 12
+  `context_hmic_interval` models of module 15; none has mean pLDDT >= 70 (33.6-68.1)
+  (`results/structure/plddt_filter_counts.tsv`, `r2_synteny_interval_genes.tsv`).
+* **Echinococcus at SG001** (T. multiceps array tmul:A001): the E. granulosus (101 kb, 16 anchors, 6 genes) and
+  E. multilocularis (111 kb, 16 anchors, 5 genes) intervals contain no FnIII-like gene, no family locus and no ORF
+  or six-frame hit.
+* **All groups with positional OAF evidence** (`r2_synteny_outgroup_summary.tsv`): of the 64 groups with positional
+  OAF evidence in >= 1 genus, 34 have a bracketed H. microstoma interval (14 distinct intervals); none contains a
+  candidate or a family locus; 3 distinct intervals (11 group rows) contain a six-frame hit of 11.1-22.1 bits, two
+  of them inside large multi-exon genes without a signal peptide (HmN_000522900, 584 aa; HmN_000202500, 738 aa).
+* **M. corti:** the three positions fall beyond scaffold ends (no interval). Of the six sub-threshold M. corti genes
+  (§5), three lie on scaffolds without anchor genes (MCU_013283, MCU_013220, MCU_014664) and three map to other
+  positions (MCU_005639 and MCU_005641 to T. multiceps LG7 by 1 anchor and E. granulosus chr8 by 3, no family array
+  within 200 kb; MCU_000941, weakly, next to SG129 by 3 one-sided anchors); none lies on a scaffold with an M. corti
+  synteny interval (`r2_synteny_mcorti_gene_positions.tsv`).
+* **Reading:** at three positions where the family has arrays in Taenia (at two of them also in Echinococcus), the
+  bracketed H. microstoma interval contains no family locus, no gene with an FnIII-like signal and no six-frame hit
+  above 11.1 bits. This is positional evidence for absence at these three positions; a dispersed, diverged
+  homologue elsewhere in the genome cannot be excluded. H. diminuta was not tested positionally.
 
 ## 7. Phylogeny (`phylogeny_r1_*`; figure `phylogeny_r1_tree_figure.*`)
 
@@ -620,17 +691,25 @@ below are corrected accordingly and name the read-based tables.
 * **Stability rule:** a clade is stable if it is recovered in all 7 runs with SH-aLRT >= 80 and UFBoot >= 95 in
   every run. Of 932 distinct splits, 152 are stable, 56 of them with >= 4 tips (`phylogeny_r1_splits.tsv`).
 * **Reference clades, by verdict** (`phylogeny_r1_clade_stability.tsv`):
-  * **Stable:** the 16-kDa orthogroup (7 tips); **clade E** (the round-0 "EG95-type" clade; 26 tips of
-    E. granulosus, E. multilocularis, H. taeniaeformis and four Taenia species incl. T. solium L064, L076, L077,
-    L122; all unnamed). Clade E does **not** contain the EG95/EM95 vaccine genes, and its Taenia and Echinococcus
-    members are not syntenic (§6). The T. solium-only clade of partial models (6 tips standing for 15 loci of the
+  * **Stable:** the 16-kDa orthogroup (7 tips); **clade E** (26 tips of unnamed OAF units of E. granulosus,
+    E. multilocularis, H. taeniaeformis and four Taenia species incl. T. solium L064, L076, L077, L122). Clade E
+    contains neither EG95 nor EM95, and its Taenia and Echinococcus members lie at different genomic positions
+    (T. multiceps SG129; Echinococcus SG077 / SG078, placed only by block-edge co-linearity or projection; §6,
+    `r2_phylogeny_stable_bipartitions.tsv`). The T. solium-only clade of partial models (6 tips standing for 15 loci of the
     four assemblies) is stable too; it may be a T. solium-specific group or the same few genes counted in several
     assemblies, and is not interpreted as an expansion.
   * **Recovered in all 7 runs, support below the threshold:** the 18-kDa clade (6 tips; min SH-aLRT 93.8 /
-    UFBoot 92), the oncB clade (min 63.8 / 78), the 45W/Tso31 second-unit (d2) clade (min 17.5 / 31).
+    UFBoot 92), the oncB clade (min 63.8 / 78), the 45W/Tso31 second-unit (d2) clade (min 17.5 / 31). The d2
+    reference clade includes the four Tso31 second units; the 45W second units alone form a stable clade (35 tips,
+    min 98.0 / 99), and the Tso31 first and second units each form a stable clade (below).
   * **Not recovered in every run:** the 45W/Tso31 two-domain clade (5 of 7), its first-unit (d1) clade (5 of 7),
-    Tso31 (5 of 7), the EG95/EM95 vaccine-gene clade (6 of 7), the OAF as a whole versus the context units
-    (4 of 7), the oncA N/C and middle-unit subclasses (5 of 7 each).
+    Tso31 (5 of 7), the EG95/EM95 vaccine-gene clade (6 of 7), the oncA N/C and middle-unit subclasses (5 of 7
+    each).
+  * **The tree does not resolve the position of the family among FnIII domains:** in three runs the smallest group
+    containing all 405 OAF tips also contains context units - 2 in FAMSA gappyout and in FAMSA gt50 (the oncA-like
+    units of two OAF + oncA proteins, T. asiatica TASs00209g09139 158-224 and T. multiceps Tm4G010476 335-397) and
+    27 in MUSCLE gt50 (25 oncA-like units and 2 human titin (TTN) FnIII units)
+    (`r2_phylogeny_reference_clade_checks.tsv`).
 * **Species-restricted stable clades** (stable splits of one species with >= 3 tips): T. solium 6 (nested,
   3-6 tips), H. taeniaeformis 2, E. granulosus 1, E. multilocularis 1 (`phylogeny_r1_splits.tsv`). They are listed,
   not interpreted.
@@ -642,6 +721,43 @@ below are corrected accordingly and name the read-based tables.
 * **What the tree does not resolve:** the backbone (relationships among types, and of the OAF to the oncA-like
   and generic units). No statement is made about the order or timing of duplications, about "independent
   expansion" in any species, or about orthology between named types.
+
+### Stable bipartitions by composition (round 2)
+
+Methods: `workflow/10_antigen_family/docs/r2_synteny_phylogeny.md`. All splits were re-derived from the seven tree
+files (932 distinct, 152 stable, identical to `phylogeny_r1_splits.tsv`); stable = recovered in all 7 runs with
+SH-aLRT >= 80 and UFBoot >= 95 in every run (pre-set rule, unchanged) (`r2_phylogeny_stable_bipartitions.tsv`,
+`r2_phylogeny_stable_bipartition_counts.tsv`).
+
+* 152 stable splits (56 with >= 4 tips; 72 not nested in another stable split): 140 contain OAF units only, 10
+  oncA-like units only, 2 human generic units only; none mixes roles.
+
+  | composition of the 140 OAF-only stable splits | all | >= 4 tips | not nested |
+  |---|---|---|---|
+  | one species | 33 (T. solium 16, H. taeniaeformis 12, E. granulosus 4, E. multilocularis 1) | 6 | 17 |
+  | >= 2 Taenia species, no other genus | 98 | 42 | 36 |
+  | Taenia + Hydatigera | 3 | 3 | 3 |
+  | Taenia + Echinococcus (without Hydatigera) | 0 | 0 | 0 |
+  | Taenia + Echinococcus + Hydatigera | 2 | 2 | 2 |
+  | E. granulosus + E. multilocularis only | 4 | 1 | 2 |
+  | total | 140 | 54 | 60 |
+
+* **Cross-genus stable clades** (5: S004 = clade E, 26 tips; S005, 21 tips; S014, S028, S029, Taenia + Hydatigera,
+  9 / 5 / 5 tips): in none do members of two genera lie in the same synteny group. Hydatigera members are all
+  unplaced (untestable); in clade E the Taenia members are in SG129 (T. multiceps) and the Echinococcus members in
+  SG077 (block-edge only) / SG078 (projection only); in S005 Taenia SG103 vs E. multilocularis SG100 (projection
+  only). Conversely, the Echinococcus loci of the two positional cross-genus synteny groups (SG023, SG129) are in no
+  cross-genus stable clade.
+* **Named-type subfamilies supported by stable clades:** the 16-kDa type (S017: all 7 16-kDa tips, 13 genes/loci,
+  five Taenia species; min SH-aLRT 99.7 / UFBoot 99), the second units of the 45W type (S001: 35 tips incl. To45W,
+  TSA-9, TSO45-1A and the TSO45-4 gene AF267124; min 98.0 / 99), the first units of Tso31 (S037: 5 tips, four Taenia species;
+  99.9 / 100) and the second units of Tso31 (S049: 4 tips, four Taenia species; 100.0 / 100). Not supported: the
+  18-kDa type (recovered in 7 of 7 runs, minimum UFBoot 92, below the pre-set criterion; the only stable split with
+  18K tips is a 2-tip pair, T. multiceps + T. pisiformis), the 45W first units (only part of them, 11 tips, form a
+  stable clade), EG95/EM95 (no stable split contains any of the 5 EG95/EM95 tips) and oncB (S096: the published oncB
+  and one H. taeniaeformis unit, one species). Clade E carries no named type.
+* oncA-like-only stable splits: 9 within Taenia, 1 of one species; 8 of the 10 contain tips that stand for units of
+  several species (context thinning at 60 %), so their composition partly reflects the thinning.
 
 ## 8. Predicted-structure test (module 15; details and file list: `results/structure/SUMMARY.md`)
 
@@ -681,13 +797,16 @@ below are corrected accordingly and name the read-based tables.
 2. **Size.** 16-86 OAF genes per taeniid proteome, most of them `divergent_unnamed`; the named vaccine-antigen
    types are a minority. The oncA-like group is separate by sequence, also expanded in Taenia, and linked to the
    OAF by 24 mixed-architecture gene models (§3).
-3. **TSOL18 expression and annotation.** TSOL18 has replicated spliced egg reads (1,165 / 3,114 unique fragments)
+3. **TSOL18 expression and annotation.** TSOL18 has replicated spliced egg reads (1,798 / 3,856 unique fragments on
+   the coding and 3'-UTR introns of the curated model; 1,200 / 2,334 on its coding introns)
    and at most 0.59 TPM in 31 cyst libraries; spliced reads support the curated 130-aa structure. The WBPS19 model
    is contradicted (acceptor shifted by 5 nt; it reads through the stop codon across a 3'-UTR intron: 151 aa), and
    GenBank has no correct model (TSMEX_007196 is a fusion with the downstream gene) (§2).
-4. **No isolate allele at TSOL18 or TSOL16:** the published H69Y (TSOL18) and TSOL16B forms are collapsed copies
-   present in Mexican and Peruvian material, and the reads find no fixed Mexico-vs-Peru difference in any family
-   CDS (§4; `results/read_based/variants_family_headlines.md`).
+4. **The published TSOL18 and TSOL16 variants are paralogous sequence variants in the genotypes where they are
+   seen:** H69Y (TSOL18) and the two coding differences of TSOL16B are on a minority of reads of collapsed copies;
+   Y69 was not seen in a second Peruvian genotype, so copy content may differ between isolates. The reads find no
+   homozygous difference between the Mexican and the Peruvian genotype in any family CDS (about one is expected by
+   chance) (§4; `results/read_based/SUMMARY.md` §4, §9).
 5. **Annotation and curated models disagree often, RNA settles few cases.** Of the 15 loci with a complete curated
    model, 12 WBPS19 models differ from the homology model; RNA validates the correction at 2 (TSOL18; Tso31 by the
    published cDNAs only), supports the WBPS model against the curated one at 3, contradicts both at 2 and part of
@@ -699,12 +818,16 @@ below are corrected accordingly and name the read-based tables.
    hold-outs, 0 / 1,537 units of five outgroup gene sets never used (0.19 %); 0 / 1,265 units of non-taeniid
    cestode proteomes (0.24 %; calls outside Taeniidae, not provably false calls); 50 % recall down to ~37 %
    identity (§5).
-7. **Some OAF arrays predate the Taenia-Echinococcus split.** An array of unnamed OAF genes sits at one
-   anchor-defined position in Taenia and Echinococcus (12-14 shared anchors, conserved order), and the 45W/Tso31
-   array at one position in T. multiceps and T. saginata; the corresponding H. microstoma intervals contain no
-   family locus (§6).
-8. **Three stable clades** in a 7-run tree matrix: the 16-kDa orthogroup, clade E (Echinococcus, Hydatigera and
-   Taenia units) and a T. solium-only clade of partial models (§7).
+7. **Some OAF arrays predate the Taenia-Echinococcus split.** Two OAF arrays (SG023, SG129) each sit at one
+   anchor-defined position in Taenia and Echinococcus (12-14 shared anchors, conserved order), so part of the arrays
+   predates the split of the two genera; the 45W/Tso31 array is shared among T. multiceps, T. saginata and
+   T. solium. At these three positions the bracketed H. microstoma interval (10-15 anchors, 140-604 kb) has no family
+   locus, no FnIII-like gene and no six-frame hit above 11.1 bits: positional evidence for absence at these
+   positions (a dispersed, diverged homologue cannot be excluded). No positional evidence for Hydatigera (§6).
+8. **Stable bipartitions of a 7-run tree matrix:** 152 of 932 splits are stable (140 OAF-only): 98 span >= 2 Taenia
+   species only, 5 span genera (3 Taenia + Hydatigera, 2 with all three genera), 33 are species-specific, 4 contain
+   the two Echinococcus species only; stable named-type clades: 16-kDa, 45W second units, Tso31 first and second
+   units (§7).
 
 ## What the data do NOT allow one to claim
 
@@ -726,7 +849,7 @@ below are corrected accordingly and name the read-based tables.
 * **Copy numbers from the T. hydatigena assembly** before haplotig duplication is excluded (§5).
 * **Allelic variation between Mexican and Peruvian parasites from the assemblies:**
   * assembly differences are at or below the same-isolate assembly-error floor; the reads find 4 non-coding
-    fixed differences and one deletion (L013) only (§4);
+    homozygous differences between the genotypes and one deletion (L013) only (§4);
   * within collapsed loci, "allele of one copy" and "copy gain or loss" cannot be distinguished, even with reads;
   * the two Peruvian assemblies share a worm, and their BioSample labels are inconsistent.
 * **Stage specificity or expression levels of any member:**
@@ -737,14 +860,21 @@ below are corrected accordingly and name the read-based tables.
   * the cyst libraries were subsampled to 8 M pairs;
   * zero egg reads (e.g. Tso31) is not evidence of no expression in oncospheres.
 * **Relationships among the named types, the order or timing of duplications, or "independent expansion" of a
-  type in any species.** The backbone of the tree is unresolved, the 45W/Tso31 clade and its d1 subclade are not
-  recovered in every run, and the alignment (91-101 columns) is short and saturated (§7). Species-restricted
-  stable clades are not evidence of expansion.
+  type in any species.** The backbone of the tree is unresolved, the tree does not resolve the position of the
+  family among FnIII domains, the 45W/Tso31 clade and its d1 subclade are not recovered in every run, and the
+  alignment (91-101 columns) is short and saturated (§7). Species-restricted stable clades are not evidence of
+  expansion.
 * **One TSOL18-type orthologue per Taenia species** (an artefact of collapsed identical units; §3) or orthology
   between named types.
 * **Positional orthology** of TSOL18, TSA-18, To18 or the 16-kDa genes, of the T. solium Tso31/TSO45 array, or of
-  the E. granulosus EG95 array: the former have no anchors, the EG95 array lies in an anchor-free block (§6). Clade E is not "the EG95 type": it does not
-  contain the vaccine genes, and its Taenia and Echinococcus members are not syntenic (§6, §7).
+  the E. granulosus EG95 array: the former have no anchors, the EG95 array lies in an anchor-free block (§6). Clade E
+  is not an EG95/EM95 group: it contains neither EG95 nor EM95, and its Taenia and Echinococcus members lie
+  at different genomic positions (§6, §7).
+* **Cross-genus orthology of arrays from the tree, or a shared array position in Hydatigera:** no stable
+  cross-genus clade has members of two genera at the same synteny position, Hydatigera members cannot be placed,
+  and no synteny group has a positional Hydatigera row (§6, §7).
+* **Absence from H. microstoma at positions other than the three tested, or from H. diminuta** (not tested
+  positionally); a dispersed, diverged homologue is not excluded at the tested positions either (§6).
 * **Absence of the OAF from non-cestode or non-taeniid genomes not searched**; S. solidus and M. corti are
   fragmented assemblies (§5).
 
@@ -824,6 +954,13 @@ below are corrected accordingly and name the read-based tables.
   `transformers` port with the language-model trunk in fp16 (GPU memory cap); AlphaFold DB files fetched with a
   generic browser user agent because AFDB refuses curl-style agents; 12 H. microstoma interval genes instead of
   up to 60 (all that pass the filter).
+* **Round 2, synteny and phylogeny** (scripts 55, 56, `fig_r2_positional_absence.py`;
+  `workflow/10_antigen_family/docs/r2_synteny_phylogeny.md`): tabulation of existing results only (no new search,
+  alignment, tree or structure prediction; stability criterion unchanged). Not done: H. diminuta as a second outgroup
+  interval (not in the orthology set, so no anchors); the interval six-frame search of 44 was not re-run (read from
+  its output, `data/antigen_family/synteny/interval_contents.tsv`); no new structure predictions (all 12 eligible
+  H. microstoma interval genes had been predicted in module 15). Hydatigera members cannot be placed (fragmented
+  assembly), so cross-genus synteny of the Taenia + Hydatigera clades is untestable.
 
 ## For other analyses (hand-over)
 
@@ -837,8 +974,9 @@ below are corrected accordingly and name the read-based tables.
 | presence/absence outside Taeniidae | `absence_statement_by_species.tsv` | with detection limit and predicted recall per species (round-1 point values; quote recall from `r2_recall_statement.tsv` with its interval) |
 | detection limit | `detection_limit.tsv`, rows `rule = frozen_rule_r1_family_rule` | other rows are the raw-HMM calibration; held-out specificity in `r2_heldout_specificity.tsv` |
 | round-2 numbers | `r2_key_numbers.tsv` | name, value, definition, source table of every round-2 number quoted here and in `results/structure/SUMMARY.md` |
-| tree | `phylogeny_r1_clade_stability.tsv` | quote only `verdict = stable` clades; trees: `phylogeny_r1_*.treefile` |
-| synteny | `synteny_groups.tsv`, `synteny_type_positions.tsv` | SG060 (E. granulosus EG95 array with Taenia oncA-like loci) is block-edge co-linearity, not positional orthology |
+| tree | `phylogeny_r1_clade_stability.tsv`, `r2_phylogeny_stable_bipartitions.tsv` | quote only stable clades (`verdict = stable`; every stable split with composition in `r2_phylogeny_stable_bipartitions.tsv`, counts in `r2_phylogeny_stable_bipartition_counts.tsv`); trees: `phylogeny_r1_*.treefile` |
+| synteny | `synteny_groups.tsv`, `synteny_type_positions.tsv`, `r2_synteny_groups_positional.tsv` | count cross-genus groups only from positional rows (evidence reference / strong / moderate): `r2_synteny_groups_positional.tsv`; the `genera_with_OAF` column of `synteny_groups.tsv` counts all rows. SG060 (E. granulosus EG95 array with Taenia oncA-like loci) is block-edge co-linearity, not positional orthology |
+| outgroup intervals at the tested positions | `r2_synteny_positional_absence.tsv`, `r2_synteny_interval_genes.tsv` | SG001, SG023, SG129 in H. microstoma and M. corti (+ Echinococcus at SG001, SG129); all groups: `r2_synteny_outgroup_summary.tsv` |
 | schema changes for downstream scripts | `r1_schema_changes.tsv` | readers outside module 10 that break or change meaning |
 
 * **Presence calls independent of database size:** `blast_presence_bitscore_rethreshold.tsv` and
@@ -900,6 +1038,26 @@ Round-0 files that are unchanged and still valid are marked (r0).
   * `r2_recall_statement.tsv` - predicted recall per split, rate basis and level, with each interval and its kind;
   * `r2_recall_pairs.tsv` - orthologue pairs with recomputed rate ratios and the bases they enter;
   * `r2_recall_curve.tsv` - frozen-rule simulated recall per type and distance, isotonic and logistic fits.
+* **Round 2, synteny and phylogeny** (methods: `workflow/10_antigen_family/docs/r2_synteny_phylogeny.md`):
+  * `r2_synteny_groups_positional.tsv` - per placed synteny group: OAF / oncA-like evidence per genus at positional
+    rows (reference / strong / moderate) and at all rows, old and new cross-genus counts, Hydatigera rows;
+  * `r2_synteny_positional_absence.tsv` - re-derived outgroup intervals at SG001, SG023 and SG129 (H. microstoma,
+    M. corti; Echinococcus at SG001 and SG129) with gene content, hits, candidates and structures;
+  * `r2_synteny_interval_genes.tsv` - every gene of those intervals: signal peptide, Pfam, FnIII units, hits,
+    structure outcome, mentions in family tables;
+  * `r2_synteny_outgroup_summary.tsv` - outgroup interval outcomes per scope of groups and target (bracketed,
+    distinct, candidates, family loci, six-frame hits);
+  * `r2_synteny_mcorti_gene_positions.tsv` - positions of the six sub-threshold M. corti genes (+ MCU_013284)
+    relative to anchors, synteny groups and Echinococcus arrays;
+  * `figH_positional_absence.*` (+ `figH_positional_absence_data.tsv`) - Fig. H: anchors, T. multiceps array and
+    H. microstoma interval at the three positions;
+  * `r2_phylogeny_stable_bipartitions.tsv` - every stable split: composition, roles, named types, synteny groups
+    with evidence, support, nesting;
+  * `r2_phylogeny_stable_bipartition_counts.tsv` - stable splits by subset, role set and composition class;
+  * `r2_phylogeny_reference_clade_checks.tsv` - the 13 reference clades in each of the 7 runs with the complete
+    list of foreign tips;
+  * `r2_synteny_key_numbers.tsv`, `r2_phylogeny_key_numbers.tsv` - machine-written key numbers of 55 / 56 (merged
+    into `r2_key_numbers.tsv`).
 * **Round 2, key numbers:** `r2_key_numbers.tsv` (name, value, definition, source_file).
 * **Predicted structure (module 15):** `results/structure/` (summary and file list: `results/structure/SUMMARY.md`).
 * **Synteny:** `synteny_arrays.tsv`, `synteny_anchors.tsv`, `synteny_groups.tsv`, `synteny_type_positions.tsv`,

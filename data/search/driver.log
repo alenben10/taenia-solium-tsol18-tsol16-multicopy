@@ -18,3 +18,22 @@
 [2026-12-12T12:38:18-0500] tsol_hua: begin (genome /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/genomes/tsol_hua.GCA_002082475.1.fcs_clean.fna.gz)
 [2026-12-12T12:38:19-0500] tsol_hua: 9 mitochondrial contig(s)
 [2026-12-12T12:38:19-0500] tsol_hua: step mito done (1 s)
+[2026-12-12T17:53:11-0500] SIGTERM/SIGINT received; stopping (all steps are resumable)
+[2026-12-12T17:53:11-0500] driver exiting (rc=143)
+[2026-12-12T17:53:54-0500] driver start pid=2463375 host=berg lib=c50 threads_search=12 datasets='tsol_wbps tsol_mex tsol_hua tsol_pun' git=db8a989
+[2026-12-12T17:53:54-0500] tsol_wbps: already done, skipping
+[2026-12-12T17:53:54-0500] tsol_mex: already done, skipping
+[2026-12-12T17:53:54-0500] tsol_hua: begin (genome /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/genomes/tsol_hua.GCA_002082475.1.fcs_clean.fna.gz)
+[2026-12-12T21:00:18-0500] tsol_hua: step search done (11184 s)
+[2026-12-12T21:46:47-0500] tsol_hua: step self done (2789 s)
+[2026-12-12T21:48:41-0500] tsol_hua: step loci done (114 s)
+[2026-12-12T21:48:41-0500] tsol_hua: DONE
+[2026-12-12T21:48:41-0500] tsol_pun: begin (genome /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/data/genomes/tsol_pun.GCA_002221735.1.fcs_clean.fna.gz)
+[2026-12-12T21:48:42-0500] tsol_pun: 8 mitochondrial contig(s)
+[2026-12-12T21:48:42-0500] tsol_pun: step mito done (1 s)
+[2026-12-13T06:11:40-0500] tsol_pun: step search done (30178 s)
+[2026-12-13T06:58:27-0500] tsol_pun: step self done (2807 s)
+[2026-12-13T07:00:21-0500] tsol_pun: step loci done (114 s)
+[2026-12-13T07:00:21-0500] tsol_pun: DONE
+[2026-12-13T07:00:21-0500] all datasets finished
+[2026-12-13T07:00:21-0500] driver exiting (rc=0)

@@ -1,3 +1,4 @@
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 """Count total BLAST Hit IDs and total HSPs per adhesion protein family.
 
 Refactors the original ``total_Hit_IDs.py`` and ``total_Hsps.py`` scripts into

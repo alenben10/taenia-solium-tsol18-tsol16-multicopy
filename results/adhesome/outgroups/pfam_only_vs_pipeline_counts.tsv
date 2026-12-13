@@ -19,7 +19,7 @@ cub	tsol_wbps	Taeniidae	5	6	0	5	-1	5	0.833		PF00431
 ldla	tsol_wbps	Taeniidae	12	19	1	12	-7	11	0.632	12	PF00057
 vwa	tsol_wbps	Taeniidae	2	5	0	2	-3	2	0.4		PF00092
 igsf	tsol_wbps	Taeniidae	65	87	22	65	-22	43	0.747	2.955	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
-fn3	tsol_wbps	Taeniidae	64	95	27	64	-31	37	0.674	2.37	PF00041
+fn3	tsol_wbps	Taeniidae	64	95	33	64	-31	31	0.674	1.939	PF00041
 egf	tsol_wbps	Taeniidae	34	50	5	34	-16	29	0.68	6.8	PF00008 OR PF07645 OR PF00053
 protocadherin	tsol_gb	Taeniidae (GenBank annot.)	11	11	11	11	0	0	1	1	PF08266 OR PF08374
 cadherin	tsol_gb	Taeniidae (GenBank annot.)	46	53	53	46	-7	-7	0.868	0.868	PF00028 OR PF01049
@@ -41,7 +41,7 @@ cub	tsol_gb	Taeniidae (GenBank annot.)	5	6	0	5	-1	5	0.833		PF00431
 ldla	tsol_gb	Taeniidae (GenBank annot.)	10	17	0	10	-7	10	0.588		PF00057
 vwa	tsol_gb	Taeniidae (GenBank annot.)	2	4	0	2	-2	2	0.5		PF00092
 igsf	tsol_gb	Taeniidae (GenBank annot.)	63	86	21	63	-23	42	0.733	3	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
-fn3	tsol_gb	Taeniidae (GenBank annot.)	64	94	25	64	-30	39	0.681	2.56	PF00041
+fn3	tsol_gb	Taeniidae (GenBank annot.)	64	94	31	64	-30	33	0.681	2.065	PF00041
 egf	tsol_gb	Taeniidae (GenBank annot.)	33	48	4	33	-15	29	0.688	8.25	PF00008 OR PF07645 OR PF00053
 protocadherin	tsag	Taeniidae	10	10	10	10	0	0	1	1	PF08266 OR PF08374
 cadherin	tsag	Taeniidae	38	40	40	38	-2	-2	0.95	0.95	PF00028 OR PF01049
@@ -63,7 +63,7 @@ cub	tsag	Taeniidae	6	6	1	6	0	5	1	6	PF00431
 ldla	tsag	Taeniidae	5	13	2	5	-8	3	0.385	2.5	PF00057
 vwa	tsag	Taeniidae	2	8	0	2	-6	2	0.25		PF00092
 igsf	tsag	Taeniidae	48	68	36	48	-20	12	0.706	1.333	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
-fn3	tsag	Taeniidae	96	174	68	96	-78	28	0.552	1.412	PF00041
+fn3	tsag	Taeniidae	96	174	79	96	-78	17	0.552	1.215	PF00041
 egf	tsag	Taeniidae	27	45	10	27	-18	17	0.6	2.7	PF00008 OR PF07645 OR PF00053
 protocadherin	tasi	Taeniidae	11	11	11	11	0	0	1	1	PF08266 OR PF08374
 cadherin	tasi	Taeniidae	43	45	45	43	-2	-2	0.956	0.956	PF00028 OR PF01049
@@ -85,7 +85,7 @@ cub	tasi	Taeniidae	7	7	1	7	0	6	1	7	PF00431
 ldla	tasi	Taeniidae	6	22	2	6	-16	4	0.273	3	PF00057
 vwa	tasi	Taeniidae	2	8	0	2	-6	2	0.25		PF00092
 igsf	tasi	Taeniidae	49	69	40	49	-20	9	0.71	1.225	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
-fn3	tasi	Taeniidae	83	159	72	83	-76	11	0.522	1.153	PF00041
+fn3	tasi	Taeniidae	83	159	84	83	-76	-1	0.522	0.988	PF00041
 egf	tasi	Taeniidae	27	45	10	27	-18	17	0.6	2.7	PF00008 OR PF07645 OR PF00053
 protocadherin	tmul	Taeniidae	10	10	10	10	0	0	1	1	PF08266 OR PF08374
 cadherin	tmul	Taeniidae	37	39	39	37	-2	-2	0.949	0.949	PF00028 OR PF01049
@@ -107,7 +107,7 @@ cub	tmul	Taeniidae	6	6	1	6	0	5	1	6	PF00431
 ldla	tmul	Taeniidae	5	15	1	5	-10	4	0.333	5	PF00057
 vwa	tmul	Taeniidae	2	8	0	2	-6	2	0.25		PF00092
 igsf	tmul	Taeniidae	40	54	28	40	-14	12	0.741	1.429	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
-fn3	tmul	Taeniidae	115	219	78	115	-104	37	0.525	1.474	PF00041
+fn3	tmul	Taeniidae	115	219	91	115	-104	24	0.525	1.264	PF00041
 egf	tmul	Taeniidae	27	42	9	27	-15	18	0.643	3	PF00008 OR PF07645 OR PF00053
 protocadherin	htae	Taeniidae	11	11	11	11	0	0	1	1	PF08266 OR PF08374
 cadherin	htae	Taeniidae	46	58	57	46	-12	-11	0.793	0.807	PF00028 OR PF01049
@@ -129,7 +129,7 @@ cub	htae	Taeniidae	10	10	0	10	0	10	1		PF00431
 ldla	htae	Taeniidae	8	12	1	8	-4	7	0.667	8	PF00057
 vwa	htae	Taeniidae	2	5	0	2	-3	2	0.4		PF00092
 igsf	htae	Taeniidae	57	79	20	57	-22	37	0.722	2.85	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
-fn3	htae	Taeniidae	63	92	33	63	-29	30	0.685	1.909	PF00041
+fn3	htae	Taeniidae	63	92	37	63	-29	26	0.685	1.703	PF00041
 egf	htae	Taeniidae	30	54	7	30	-24	23	0.556	4.286	PF00008 OR PF07645 OR PF00053
 protocadherin	emul	Taeniidae	10	10	10	10	0	0	1	1	PF08266 OR PF08374
 cadherin	emul	Taeniidae	37	39	39	37	-2	-2	0.949	0.949	PF00028 OR PF01049
@@ -151,7 +151,7 @@ cub	emul	Taeniidae	5	5	1	5	0	4	1	5	PF00431
 ldla	emul	Taeniidae	7	14	3	7	-7	4	0.5	2.333	PF00057
 vwa	emul	Taeniidae	2	7	0	2	-5	2	0.286		PF00092
 igsf	emul	Taeniidae	47	66	35	47	-19	12	0.712	1.343	PF00047 OR PF07679 OR PF13927 OR PF07686 OR PF13895 OR PF08205
-fn3	emul	Taeniidae	27	42	17	27	-15	10	0.643	1.588	PF00041
+fn3	emul	Taeniidae	27	42	18	27	-15	9	0.643	1.5	PF00041
 egf	emul	Taeniidae	23	40	9	23	-17	14	0.575	2.556	PF00008 OR PF07645 OR PF00053
 protocadherin	egra	Taeniidae	12	12	12	12	0	0	1	1	PF08266 OR PF08374
 cadherin	egra	Taeniidae	39	41	41	39	-2	-2	0.951	0.951	PF00028 OR PF01049

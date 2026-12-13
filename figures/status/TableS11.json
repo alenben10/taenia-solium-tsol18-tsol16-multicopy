@@ -1,0 +1,58 @@
+{
+ "product_id": "TableS11",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "absence_statement",
+   "path": "results/antigen_family/absence_statement_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "db3b5cb4e03d14c2c56519f1fceee438e49fe0464c8535a1d33e86a93f0800a3",
+   "mtime": "2026-12-12T02:59:50-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/38b_absence_statement.py"
+  },
+  {
+   "name": "dcan_contamination",
+   "path": "results/conservation/dcaninum_contamination/dcan_contamination_summary.tsv",
+   "kind": "tsv",
+   "sha256": "a1ee59180a8b7cfa5c12546fdb01be2de071c5fbe46ba0ee2a6d415025fc50b8",
+   "mtime": "2026-12-13T11:04:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/17_conservation/10_dcaninum_contamination.py"
+  },
+  {
+   "name": "mcorti_candidates",
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "kind": "tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  }
+ ],
+ "notes": [
+  "TableS11: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_absence.py",
+ "time": "2026-12-13T11:20:12-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS11.docx",
+  "tables/TableS11.lint.json",
+  "tables/TableS11.md",
+  "tables/TableS11.tsv"
+ ],
+ "superseded": []
+}

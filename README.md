@@ -1,438 +1,213 @@
-> [!WARNING]
-> **SUPERSEDED — 2024 pipeline, kept for provenance.** This README, `environment.yml`, `requirements.txt`,
-> `pyproject.toml`, `CITATION.cff`, and `src/`, `analysis/`, `scripts/`, `notebooks/`, `tests/test_*.py`
-> describe the 2024 BLASTX pipeline (v1.0.0). The study now under revision is the **v2 workflow in
-> [`workflow/`](workflow/)** (stages `00_env` … `14_host_interface`, most with their own `README.md`; results in
-> [`results/`](results/), checksums and versions in [`manifests/`](manifests/), tests in `tests/v2` and
-> `workflow/*/tests`, see [`tests/README.md`](tests/README.md)). What is legacy, why it is kept and how it will be
-> moved to `legacy/2024/`: [`docs/LEGACY.md`](docs/LEGACY.md). A v2 README, CITATION.cff and packaging follow in
-> revision round 2 (review point R3-34).
+# *Taenia solium*: the FnIII-like oncosphere-antigen family, the oncA-like FnIII group and an adhesion-domain census (v2)
 
-# Genome- and Transcriptome-Scale Mapping of the *Taenia solium* Adhesome
+**Status: revision study, version 2.0.0 UNRELEASED.** Authorship, affiliations, DOIs, funding and acknowledgements
+are not part of this README: TODO(owner) (draft citation metadata in [`CITATION.cff`](CITATION.cff)).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
-[![BLAST+ 2.14+](https://img.shields.io/badge/NCBI%20BLAST%2B-2.14%2B-orange.svg)](environment.yml)
-[![Code Tests](https://img.shields.io/badge/Tests-pytest%20verified-brightgreen.svg)](tests/)
+## What the study is
 
-Official code repository accompanying the manuscript:
+A gene- and locus-level study of the pork tapeworm *Taenia solium*, built only from public data (genome assemblies
+and annotations, protein databases, RNA-seq and genomic reads, ESTs and published sequences):
 
-> **Genome/transcriptome-scale mapping of the *Taenia solium* adhesome reveals a redundant fibronectin-like arsenal potentially driving early host attachment**
->
-> Mishell Landa<sup>1</sup>, María B. Balta<sup>1</sup>, Alen Zimic<sup>1</sup>, Patricia Sheen<sup>1</sup>, Robert H. Gilman<sup>2</sup>, Hector H. García<sup>3,4</sup>, and Mirko Zimic<sup>1,\*</sup>, for the Cysticercosis Working Group in Peru (CWGP)
->
-> <sup>1</sup> Bioinformatics, Molecular Biology, and Technological Development Laboratory, Faculty of Science and Engineering, Universidad Peruana Cayetano Heredia (UPCH), Lima, Peru
-> <sup>2</sup> Department of International Health, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, MD, USA
-> <sup>3</sup> Global Health Center, Universidad Peruana Cayetano Heredia, Lima, Peru
-> <sup>4</sup> Cysticercosis Unit, National Institute of Neurological Sciences, Lima, Peru
-> <sup>\*</sup> Corresponding author: `mirko.zimic@upch.pe`
+* the **FnIII-like oncosphere-antigen family (OAF)** of the Taeniidae, which contains the TSOL18, TSOL16 and
+  TSOL45 vaccine antigens: membership, gene models, loci in the assemblies, copy number from read depth, stage
+  expression and comparison across cestodes (`workflow/10_antigen_family`, `12_reads`, `06_expression`,
+  `13_xspecies_expression`, `15_structure`, `11_integration`);
+* the **oncA-like FnIII group**, the second named group of FnIII-like units (membership of both groups: `config/frozen/`);
+* an **adhesion-domain census** of the *T. solium* gene set compared with other flatworms and hosts
+  (`workflow/05_domains`, `08_adhesome`, `09_orthology`, `14_host_interface`).
 
----
+The genome-wide translated search of four *T. solium* assemblies against a UniProt-derived adhesion protein library
+(`workflow/02_library`, `03_search`, `04_loci`, `07_run`) is a **supplementary resource and methods validation, not a
+core result**. What the study concludes, and with which strength, is written in
+[`results/integrated/SYNTHESIS.md`](results/integrated/SYNTHESIS.md); every number quoted there is a row of
+[`results/integrated/key_numbers.tsv`](results/integrated/key_numbers.tsv). This README quotes no result.
 
-## Table of Contents
+## Repository map
 
-1. [Overview](#1-overview)
-2. [Manuscript-to-Code Reproducibility Map](#2-manuscript-to-code-reproducibility-map)
-3. [Repository Architecture & Data Flow](#3-repository-architecture--data-flow)
-4. [System Requirements & Installation](#4-system-requirements--installation)
-5. [Quick Start: Fast Verification on Reduced Demo Data](#5-quick-start-fast-verification-on-reduced-demo-data)
-6. [Data Acquisition & Reference Library Construction](#6-data-acquisition--reference-library-construction)
-7. [Full Pipeline Reproduction Guide](#7-full-pipeline-reproduction-guide)
-8. [Parameters, Configuration & Output Schemas](#8-parameters-configuration--output-schemas)
-9. [Automated Verification & Original-Script Parity Tests](#9-automated-verification--original-script-parity-tests)
-10. [Citation, Funding & License](#10-citation-funding--license)
+| path | content |
+|---|---|
+| [`workflow/`](workflow/) | the v2 workflow: one directory per stage (`00_env` … `15_structure`, `17_conservation`, `18_figures`), most with a `README.md`; stage table [`workflow/stages.tsv`](workflow/stages.tsv); single entry point [`workflow/run_all.sh`](workflow/run_all.sh); shared code [`workflow/lib/`](workflow/lib/); repository tools [`workflow/repo_tools/`](workflow/repo_tools/) |
+| [`config/`](config/) | study configuration: family definitions (`adhesion_families.tsv`, `host_interface_families.tsv`), machine paths (`paths.yml`, `paths.README.md`), **frozen family membership** ([`config/frozen/`](config/frozen/)) |
+| [`results/`](results/) | module results (`results/<module>/`, each with a `SUMMARY.md`); integrated tables and the synthesis in [`results/integrated/`](results/integrated/) |
+| [`manifests/`](manifests/) | provenance: checksums of every input, run tables, tool versions, the public-data accession table, the deposit manifest |
+| [`envs/`](envs/) | conda environment specifications and explicit locks, external tools ([`ENVIRONMENTS.md`](ENVIRONMENTS.md)) |
+| [`tests/`](tests/) | `tests/v2` (search, loci, synthetic truth set, repository checks); module tests live in `workflow/*/tests` ([`tests/README.md`](tests/README.md)) |
+| [`docs/`](docs/) | [`REPRODUCE.md`](docs/REPRODUCE.md), [`DEPOSIT_PLAN.md`](docs/DEPOSIT_PLAN.md), [`DATA_LICENCES.md`](docs/DATA_LICENCES.md), [`METHODS_STATEMENTS.md`](docs/METHODS_STATEMENTS.md), [`COMMIT_PLAN.md`](docs/COMMIT_PLAN.md), [`LEGACY.md`](docs/LEGACY.md) |
+| `figures/`, `tables/` | manuscript figures and tables (`workflow/18_figures`) |
+| `data/` | downloaded and derived data (git-ignored except small provenance files; deposit: `docs/DEPOSIT_PLAN.md`) |
+| `reviews/` | review rounds, triage and implementation reports |
+<!-- LEGACY-LOCATION:BEGIN (workflow/repo_tools/relocate_legacy_2024.sh swaps this block) -->
+| `src/`, `analysis/`, `scripts/`, `notebooks/`, `tests/test_*.py`, `environment.yml`, `requirements.txt`, `pyproject.toml` | **superseded 2024 BLASTX pipeline** (v1.0.0), kept for provenance, not used by v2; to be moved to `legacy/2024/` ([`docs/LEGACY.md`](docs/LEGACY.md)) |
+<!-- LEGACY-LOCATION:AFTER
+| [`legacy/2024/`](legacy/2024/) | **superseded 2024 BLASTX pipeline** (v1.0.0), kept for provenance, not used by v2 ([`docs/LEGACY.md`](docs/LEGACY.md)) |
+LEGACY-LOCATION:AFTER-END -->
+<!-- LEGACY-LOCATION:END -->
 
----
-
-## 1. Overview
-
-Neurocysticercosis (NCC), caused by larval *Taenia solium*, is a leading cause of acquired epilepsy in endemic regions. Early parasite attachment to host intestinal epithelium is a critical bottleneck for infection, yet the full repertoire of *T. solium* adhesion-like proteins (the **adhesome**) has not been systematically catalogued.
-
-This repository provides a clean, parameterized, and memory-efficient bioinformatics pipeline to:
-
-1. **Curate and index** a non-redundant UniProtKB/Swiss-Prot + TrEMBL reference database of adhesin-related proteins grouped into **25 canonical protein families** (1,066,030 sequences in the study).
-2. **Screen** four *T. solium* genome assemblies (Mexico, Huancayo, Puno/Huancayo hybrid, China) and a larval transcriptome (CDS and mRNA) via `BLASTX` (`-outfmt 5`).
-3. **Stream-parse and filter** multi-gigabyte BLAST XML outputs to count raw BLAST hits and HSPs, remove low-quality and nested/overlapping HSPs, compute database-normalized hit densities, and select representative best HSPs.
-4. **Extract genomic loci and cross-reference expression** by generating 2,000-nt windowed multifasta alignments, per-family first/last HSP genomic coordinate tables, and genomic–transcriptomic `Hit_Name` intersections.
-5. **Replicate every stage rapidly** via an executable Jupyter notebook and reduced demo dataset in [`data/demo/`](data/demo/) that runs end-to-end in under 5 seconds.
-
-All scripts are free of hard-coded paths and use constant-memory XML streaming (`xml.etree.ElementTree.iterparse`), while preserving the exact thresholds, regex family classifiers, and filtering rules used to produce the study's results.
-
----
-
-## 2. Manuscript-to-Code Reproducibility Map
-
-| Manuscript Component | Description | Script / Module | Output Location |
-|---|---|---|---|
-| **Table 1** | Public *T. solium* genome & transcriptome sources + automated downloader | [`data/datasets.json`](data/datasets.json), [`scripts/download_data.sh`](scripts/download_data.sh), [`data/README.md`](data/README.md) | `data/raw/genomes/`, `data/raw/transcriptome/` |
-| **Table 2** | Curated UniProtKB adhesin reference library (25 groups, title deduplication & per-family counts) | [`src/prepare_reference_db.py`](src/prepare_reference_db.py), [`scripts/build_blast_db.sh`](scripts/build_blast_db.sh) | `data/raw/reference_library_table2.csv`, `data/raw/blast_db/` |
-| **Methods — BLASTX** | Genome & transcriptome alignment against adhesin BLAST DB (`-outfmt 5`, `-num_threads 7`) | [`scripts/run_blastx.sh`](scripts/run_blastx.sh) | `data/raw/blast_xml/` |
-| **Methods — Raw Counts** | Total raw BLAST Hit IDs & unfiltered HSPs per family | [`src/prepare_raw_metrics.py`](src/prepare_raw_metrics.py), [`analysis/count_hits_and_hsps.py`](analysis/count_hits_and_hsps.py) | `data/raw/<dataset>/`, `data/analysis/<dataset>/` |
-| **Methods — HSP QC & Filtering** | E-value, identity, alignment-length filtering, nested HSP removal, weighted mean identity & length | [`analysis/filter_hsps.py`](analysis/filter_hsps.py) | `data/analysis/<dataset>/filtered_hsps.csv` |
-| **Methods — Best HSP Selection** | One representative valid HSP per query–family with `qcovhsp`, `scovhsp`, identity, bitscore & E-value | [`analysis/count_best_hsp.py`](analysis/count_best_hsp.py) | `data/analysis/<dataset>/best_hsps.csv` |
-| **Tables 3–8** | Unified 8-column adhesome prediction tables per genome/transcriptome (with DB normalization & Total row) | [`analysis/summarize_adhesome.py`](analysis/summarize_adhesome.py) | `data/analysis/<dataset>/adhesome_summary.csv` |
-| **Results — Multi-Genome Comparison** | Cross-assembly comparison of filtered HSPs and normalized hit densities | [`analysis/compare_datasets.py`](analysis/compare_datasets.py) | `data/analysis/comparison/` |
-| **Downstream — Windowed FASTA** | Per-family 2,000-nt genomic window multifasta extraction | [`analysis/extract_multifasta_windows.py`](analysis/extract_multifasta_windows.py) | `data/analysis/<dataset>/multifasta_windows/` |
-| **Downstream — Locus Coordinates** | Per-family first & last non-nested HSP coordinates and 2,000-nt window assignments | [`analysis/extract_coordinates.py`](analysis/extract_coordinates.py) | `data/analysis/<dataset>/coordinates/` |
-| **Downstream — Expression Crossover** | Intersection of genomic and transcriptomic `Hit_Name` sets per protein family | [`analysis/cross_genomic_transcriptomic.py`](analysis/cross_genomic_transcriptomic.py) | `data/analysis/<dataset>/crossover/` |
-| **Fast Reproducible Walkthrough** | Executable end-to-end demo notebook with tables and summary figures | [`notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb`](notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb) | `data/raw/demo/`, `data/analysis/demo/` |
-
----
-
-## 3. Repository Architecture & Data Flow
-
-Raw inputs and extraction artifacts generated by `scripts/` and `src/` are strictly written to `data/raw/`, whereas all downstream analytical tables, windowed FASTAs, coordinate tables, and crossover summaries produced by `analysis/` are written to `data/analysis/`.
-
-```mermaid
-flowchart TD
-    A["Public T. solium Genomes & Transcriptomes (.fa)"] --> D["scripts/run_blastx.sh (blastx -outfmt 5)"]
-    B["UniProtKB Adhesin FASTA (.fasta)"] --> C1["src/prepare_reference_db.py (deduplicate + Table 2)"]
-    C1 --> C2["scripts/build_blast_db.sh (makeblastdb -dbtype prot)"]
-    C2 --> DB[("data/raw/blast_db/")]
-    DB --> D
-    D --> XML[("data/raw/blast_xml/")]
-    XML --> RAW["src/prepare_raw_metrics.py"]
-    C1 --> RAW
-    RAW --> RAWOUT[("data/raw/{dataset}/")]
-    XML --> A1["analysis/count_hits_and_hsps.py"]
-    XML --> A2["analysis/filter_hsps.py"]
-    XML --> A3["analysis/count_best_hsp.py"]
-    XML --> A4["analysis/extract_multifasta_windows.py"]
-    XML --> A5["analysis/extract_coordinates.py"]
-    A1 --> SUM["analysis/summarize_adhesome.py (Tables 3–8)"]
-    A2 --> SUM
-    RAWOUT --> SUM
-    SUM --> CMP["analysis/compare_datasets.py"]
-    A5 --> XOVER["analysis/cross_genomic_transcriptomic.py"]
-    SUM --> ANOUT[("data/analysis/{dataset}/")]
-    A3 --> ANOUT
-    A4 --> ANOUT
-    CMP --> ANOUT
-    XOVER --> ANOUT
-```
-
-```text
-taenia-solium-adhesome/
-├── config/
-│   └── parameters.json                             # Canonical 25 families & exact default thresholds
-├── scripts/
-│   ├── setup_env.sh                                # Conda (Bioconda + BLAST+) or venv environment setup
-│   ├── download_data.sh                            # Downloads verified public NCBI genomes & WBPS18 transcripts
-│   ├── build_blast_db.sh                           # makeblastdb wrapper (-dbtype prot)
-│   ├── run_blastx.sh                               # blastx wrapper (-outfmt 5, -num_threads)
-│   ├── build_mmseqs_db.sh                          # MMseqs2 protein DB builder (GPU-padded via makepaddedseqdb)
-│   ├── run_mmseqs_gpu.sh                           # Translated MMseqs2-GPU search (--search-type 2, --gpu 1)
-│   └── run_pipeline.sh                             # End-to-end orchestrator (--demo, XML, or MMseqs2 TSV)
-├── src/                                            # Core Python library & raw extraction (/src -> data/raw)
-│   ├── config.py                                   # Parameter dataclasses, defaults & JSON config loader
-│   ├── families.py                                 # 25-family regex/substring matchers & DB counter
-│   ├── blast_parser.py                             # Constant-memory streaming BLAST XML & MMseqs2 TSV parser
-│   ├── hsp_filters.py                              # Validity, non-nested filters, coverage & best-HSP rules
-│   ├── prepare_reference_db.py                     # FASTA title deduplication & Table 2 counts
-│   └── prepare_raw_metrics.py                      # Raw Hit/HSP/DB count extraction -> data/raw/
-├── analysis/                                       # Downstream analysis CLI modules (/analysis -> data/analysis)
-│   ├── count_hits_and_hsps.py                      # Total Hit IDs & unfiltered HSPs per family
-│   ├── filter_hsps.py                              # Filtered non-nested HSP counts, weighted identity & length
-│   ├── count_best_hsp.py                           # Best valid HSP per query–family (qcovhsp, scovhsp, bitscore)
-│   ├── summarize_adhesome.py                       # Unified Tables 3–8 generator with DB normalization
-│   ├── compare_datasets.py                         # Multi-genome / transcriptome comparative matrices
-│   ├── extract_multifasta_windows.py               # 2,000-nt genomic window multifasta extraction
-│   ├── extract_coordinates.py                      # First/last non-nested HSP coordinates per family
-│   └── cross_genomic_transcriptomic.py             # Genomic vs. transcriptomic Hit_Name intersection
-├── data/
-│   ├── datasets.json                               # Machine-readable input manifest (accessions, metadata, URLs)
-│   ├── README.md                                   # NCBI accessions, UniProtKB curation & data policy
-│   ├── demo/                                       # Reduced realistic dataset for fast verification
-│   ├── raw/                                        # Raw inputs, BLAST DBs, XMLs & raw metrics (gitignored)
-│   └── analysis/                                   # Filtered tables, FASTAs, coordinates & crossovers (gitignored)
-├── notebooks/
-│   └── 01_taenia_solium_adhesome_pipeline_demo.ipynb
-├── tests/                                          # Unit, integration & exact original-script parity suite
-├── environment.yml
-├── requirements.txt
-├── pyproject.toml
-├── CITATION.cff
-└── LICENSE
-```
-
----
-
-## 4. System Requirements & Installation
-
-### Software & Hardware Requirements
-
-- **Operating System:** Linux (Ubuntu/Debian/CentOS) or macOS (tested on macOS ARM64 & Linux x86_64).
-- **Python:** `>= 3.10` (tested on Python 3.11 and 3.13).
-- **Core Python Dependencies:** `biopython >= 1.81`, `numpy >= 1.24`, `pandas >= 2.0`, `matplotlib >= 3.7` (notebooks), `pytest >= 8.0` (tests).
-- **External Bioinformatics Tools (for full BLASTX execution from raw FASTA):**
-  - **NCBI BLAST+** (`>= 2.14`, providing `makeblastdb` and `blastx`) — installed automatically via Conda/Bioconda.
-  - **CD-HIT** (`v4.8.1`, optional — used upstream for 90% identity clustering of UniProtKB reference proteins).
-- **Compute Expectations:**
-  - **Reduced demo dataset (`data/demo/`):** `< 5 seconds`, `< 200 MB RAM` on any standard laptop.
-  - **Full study datasets (1.06M proteins × 114–130 Mbp assemblies):** BLASTX alignment requires multi-core compute (e.g., 8+ CPU threads, several hours to days per genome depending on CPU and disk I/O). Downstream Python XML parsing runs in constant RAM via streaming `iterparse`.
-
-### Installation
+## Quick start
 
 ```bash
-git clone https://github.com/alenben10/taenia-solium-adhesome.git
-cd taenia-solium-adhesome
+make help        # every target
+make dry-run     # per stage: environment, command, inputs present/missing, outputs present (runs nothing)
+make test        # default test collection: tests/v2 + workflow/*/tests (legacy and GPU tests skipped)
+make demo        # synthetic truth set through the CPU search/locus code (no GPU, no data/)
 ```
 
-**Option A — Conda + Bioconda (recommended; installs Python stack + NCBI BLAST+):**
-```bash
-bash scripts/setup_env.sh --mode conda
-conda activate taenia-solium-adhesome
-```
+Machine-specific locations (conda prefix, MMseqs2-GPU binary, scratch) are keys of `config/paths.yml`, set per machine
+in the git-ignored `config/paths.local.yml` or with `ADHESOME_<KEY>` variables (`config/paths.README.md`;
+`make paths-check`).
 
-**Option B — Python Virtual Environment (analysis, tests & notebooks; install `ncbi-blast+` separately if running BLASTX):**
-```bash
-bash scripts/setup_env.sh --mode venv
-source .venv/bin/activate
-```
+## How to reproduce
 
----
-
-## 5. Quick Start: Fast Verification on Reduced Demo Data
-
-To verify your installation and replicate every downstream step of the pipeline in **~3 seconds** without downloading gigabyte-scale genomes or running full BLASTX alignments:
-
-### Via Command Line
-```bash
-bash scripts/run_pipeline.sh --demo
-```
-This runs the complete pipeline on [`data/demo/`](data/demo/) (32 reference adhesins, 21 genomic hits across 7 queries, 14 transcriptomic hits across 4 transcripts exercising every filtering boundary, nested-HSP removal rule, 2,000-nt window binning, coordinate extraction, and genomic–transcriptomic crossover), writing raw metrics to `data/raw/demo/` and analytical outputs to `data/analysis/demo/`.
-
-### Via Interactive Jupyter Notebook
-```bash
-jupyter notebook notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb
-```
-The committed notebook includes pre-executed outputs, summary tables, and publication-style figures illustrating the full workflow.
-
----
-
-## 6. Data Acquisition & Reference Library Construction
-
-Every input dataset, accession, assembly metric, and verified download URL is logged in [`data/datasets.json`](data/datasets.json) and [`data/README.md`](data/README.md).
-
-### Automated Download of Public Genomes & Transcriptome
-
-Download and decompress all 3 public NCBI *T. solium* genome assemblies and both WormBase ParaSite `WBPS18` larval transcriptome FASTAs (`CDS` & `mRNA`) in one command:
+### (i) The full workflow, stage by stage
 
 ```bash
-bash scripts/download_data.sh --all
+bash workflow/run_all.sh --list                         # stage table (workflow/stages.tsv)
+bash workflow/run_all.sh --dry-run                      # what each stage needs and has
+bash workflow/run_all.sh --execute --stage 05_domains   # run one stage inside its conda environment
+bash workflow/run_all.sh --execute --from 08_adhesome --to 11_integration --gpu
 ```
 
-### Public *Taenia solium* Sequences (Table 1 Metadata & Verified URLs)
+`workflow/stages.tsv` lists, per stage, the command, conda environment(s), whether it needs a GPU or the network, its
+declared inputs and outputs and its dependencies; `workflow/README.md` renders it and lists the step-level
+dependencies that a stage table cannot express. `--execute` refuses stages without a single command (`00_env`,
+`04_loci`, `10_antigen_family`: run them as in their README), GPU stages without `--gpu`, and stages 03/07 while the
+production search holds `data/search/driver.lock`.
 
-| Dataset | Accession / BioProject | Assembly Name | Size | Contigs / N50 | Level | Verified Direct Download |
-|---|---|---|---|---|---|---|
-| **Mexican Genome** | [`GCA_001870725.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001870725.1/) / [`PRJNA170813`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA170813) | `MEX_genome_complete.1-6-13` | 129.8 Mb | 13,166 / 165.3 kb | Scaffold | [NCBI FTP `.fna.gz`](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/870/725/GCA_001870725.1_MEX_genome_complete.1-6-13/GCA_001870725.1_MEX_genome_complete.1-6-13_genomic.fna.gz) |
-| **Peruvian–Huancayo Genome** | [`GCA_002082475.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002082475.1/) / [`PRJNA183343`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA183343) | `Taenia_v01` | 114.4 Mb | 17,123 / 39.8 kb | Contig | [NCBI FTP `.fna.gz`](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/082/475/GCA_002082475.1_Taenia_v01/GCA_002082475.1_Taenia_v01_genomic.fna.gz) |
-| **Peruvian–Puno/Huancayo Hybrid** | [`GCA_002221735.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002221735.1/) / [`PRJNA183343`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA183343) | `solium_assembly_v2.54` | 116.4 Mb | 17,271 / 44.0 kb | Contig | [NCBI FTP `.fna.gz`](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/221/735/GCA_002221735.1_solium_assembly_v2.54/GCA_002221735.1_solium_assembly_v2.54_genomic.fna.gz) |
-| **Chinese Genome** | Hou et al. (2009) *(not in NCBI/ENA)* | Chinese assembly | 128.4 Mb | 5,651 / 293.0 kb | Scaffold | Place manually at `data/raw/genomes/china_genome.fna` |
-| **Larval Transcriptome (CDS)** | [`PRJNA170813`](https://parasite.wormbase.org/Taenia_solium_prjna170813/Info/Index/) (`WBPS18`) | Tsai et al. (2013) | — | — | Transcripts | [EBI FTP `CDS_transcripts.fa.gz`](https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS18/species/taenia_solium/PRJNA170813/taenia_solium.PRJNA170813.WBPS18.CDS_transcripts.fa.gz) |
-| **Larval Transcriptome (mRNA)** | [`PRJNA170813`](https://parasite.wormbase.org/Taenia_solium_prjna170813/Info/Index/) (`WBPS18`) | Tsai et al. (2013) | — | — | Transcripts | [EBI FTP `mRNA_transcripts.fa.gz`](https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS18/species/taenia_solium/PRJNA170813/taenia_solium.PRJNA170813.WBPS18.mRNA_transcripts.fa.gz) |
-
-### Reference Adhesin-Like Protein Library (Table 2)
-
-1. Retrieve adhesion-related protein sequences from archived [**UniProtKB/Swiss-Prot `2024_05`**](https://ftp.uniprot.org/pub/databases/uniprot/previous_releases/release-2024_05/knowledgebase/uniprot_sprot-only2024_05.tar.gz) and [**UniProtKB/TrEMBL `2024_03`**](https://ftp.uniprot.org/pub/databases/uniprot/previous_releases/release-2024_03/knowledgebase/knowledgebase2024_03.tar.gz) (or query [UniProtKB](https://www.uniprot.org/uniprotkb)) using the `protein_name` keywords and Pfam entries ([`PF00041`](https://www.ebi.ac.uk/interpro/entry/pfam/PF00041/), [`PF05720`](https://www.ebi.ac.uk/interpro/entry/pfam/PF05720/), [`PF07675`](https://www.ebi.ac.uk/interpro/entry/pfam/PF07675/)) logged in [`data/datasets.json`](data/datasets.json).
-2. Cluster near-duplicate sequences at 90% identity using CD-HIT v4.8.1:
-   ```bash
-   cd-hit -i data/raw/uniprot_adhesins_raw.fasta -o data/raw/uniprot_adhesins_cdhit90.fasta -c 0.90 -n 5 -T 8 -M 0
-   ```
-3. Deduplicate identical FASTA headers (reproducing the manuscript's `unique_term` filtering step) and generate Table 2 per-family counts:
-   ```bash
-   python -m src.prepare_reference_db \
-     -i data/raw/uniprot_adhesins_cdhit90.fasta \
-     -o data/raw/adhesin_reference_unique.fasta \
-     --counts-csv data/raw/reference_library_table2.csv
-   ```
-
----
-
-## 7. Full Pipeline Reproduction Guide
-
-### Step 1 — Format the BLAST Protein Database (`scripts/` → `data/raw/blast_db/`)
-```bash
-bash scripts/build_blast_db.sh \
-  -i data/raw/adhesin_reference_unique.fasta \
-  -o data/raw/blast_db/adhesin_db
-```
-
-### Step 2 — Run BLASTX for Each Genome & Transcriptome (`scripts/` → `data/raw/blast_xml/`)
-```bash
-# Example: Mexican genome assembly
-bash scripts/run_blastx.sh \
-  -q data/raw/genomes/mexico_GCA_001870725.1.fna \
-  -d data/raw/blast_db/adhesin_db \
-  -o data/raw/blast_xml/mexico_blastx.xml \
-  -t 7
-
-# Example: Larval transcriptome (CDS)
-bash scripts/run_blastx.sh \
-  -q data/raw/transcriptome/taenia_solium.PRJNA170813.WBPS18.CDS_transcripts.fa \
-  -d data/raw/blast_db/adhesin_db \
-  -o data/raw/blast_xml/transcriptome_cds_blastx.xml \
-  -t 7
-```
-*(Repeat for Huancayo, Puno/Huancayo hybrid, China, and transcriptome mRNA.)*
-
-### Step 3 — Run All Downstream Analyses (`src/` → `data/raw/` and `analysis/` → `data/analysis/`)
-```bash
-bash scripts/run_pipeline.sh \
-  --dataset mexico \
-  --genome-xml data/raw/blast_xml/mexico_blastx.xml \
-  --transcriptome-xml data/raw/blast_xml/transcriptome_cds_blastx.xml \
-  --db-fasta data/raw/adhesin_reference_unique.fasta
-```
-
-### Step 4 — Compare Multiple Genomes & Transcriptomes (Cross-Assembly Summary)
-```bash
-python -m analysis.compare_datasets \
-  -d mexico=data/analysis/mexico/genome/adhesome_summary.csv \
-     huancayo=data/analysis/huancayo/genome/adhesome_summary.csv \
-     puno_huancayo=data/analysis/puno_huancayo/genome/adhesome_summary.csv \
-     china=data/analysis/china/genome/adhesome_summary.csv \
-     cds=data/analysis/mexico/transcriptome/adhesome_summary.csv \
-  -o data/analysis/comparison
-```
-
-### GPU-Accelerated Search with MMseqs2
-
-For rapid translated homology screening (`--search-type 2`, BLASTX equivalent) on NVIDIA GPUs, the pipeline supports **MMseqs2-GPU** natively—`src/blast_parser.py` auto-detects both BLASTX XML and MMseqs2 tabular TSV (`--format-mode 4` / `0`) with identical downstream results.
-
-**Key requirements:**
-- **CUDA-enabled MMseqs2 GPU build** (e.g., MMseqs2 Release `20+` compiled with CUDA; override executable path via `MMSEQS_BIN` if not in `PATH`).
-- **GPU-padded target database (`makepaddedseqdb`)**: required for `--gpu 1` exhaustive gapless prefiltering and created automatically by `scripts/build_mmseqs_db.sh` (pass `--no-pad` only for CPU-only runs).
-- **Fast scratch storage (`--tmp-dir`)**: place temporary MMseqs2 work files on a local NVMe/SSD drive with ample space (defaults to a sibling directory next to `--output` rather than `/tmp`).
+<!-- WP2D:TWO_PASS -->
+**Two-pass order.** Module 11 (integration) depends on every module, and steps of eight stages read its outputs back
+(the master table, the antigen-family reconciliation, the canonical counts; column `feedback_inputs` of
+`workflow/stages.tsv`, scanned from the scripts into `manifests/stage_graph_edges.tsv` and tested by
+`tests/v2/test_stage_graph.py`). Family membership itself is not one of them: it is frozen once (stage
+`10f_membership_freeze`, `config/frozen/`) and read by every module through one loader. The quoted numbers are
+therefore produced in a documented sequence: **pass 1** (every stage in row order, then module 11), **pass 2** (the
+stages marked `2` / `1+2` again, now including the steps that read module-11 outputs, then module 11 and the figures)
+and **verify** (a third pass that must change nothing). After a membership freeze the whole sequence is rerun from
+caches with one command, which never reruns a search, a mapping or a tool:
 
 ```bash
-# 1. Build a GPU-padded protein MMseqs2 database (runs createdb + makepaddedseqdb)
-bash scripts/build_mmseqs_db.sh \
-  -i data/raw/adhesin_reference_unique.fasta \
-  -o data/raw/mmseqs_db/adhesin_db \
-  -t 8
-
-# 2. Run translated GPU searches for genome and transcriptome queries
-bash scripts/run_mmseqs_gpu.sh \
-  -q data/raw/genomes/mexico_GCA_001870725.1.fna \
-  -d data/raw/mmseqs_db/adhesin_db \
-  -o data/raw/mmseqs_tsv/mexico_mmseqs.tsv \
-  --gpu 1 -t 8 --tmp-dir /path/to/nvme_tmp/mexico
-
-bash scripts/run_mmseqs_gpu.sh \
-  -q data/raw/transcriptome/taenia_solium.PRJNA170813.WBPS18.CDS_transcripts.fa \
-  -d data/raw/mmseqs_db/adhesin_db \
-  -o data/raw/mmseqs_tsv/transcriptome_cds_mmseqs.tsv \
-  --gpu 1 -t 8 --tmp-dir /path/to/nvme_tmp/transcriptome
-
-# 3. Run the full downstream adhesome & crossover pipeline directly on MMseqs2 TSVs
-bash scripts/run_pipeline.sh \
-  --dataset mexico_mmseqs \
-  --genome-hits data/raw/mmseqs_tsv/mexico_mmseqs.tsv \
-  --transcriptome-hits data/raw/mmseqs_tsv/transcriptome_cds_mmseqs.tsv \
-  --db-fasta data/raw/adhesin_reference_unique.fasta
+bash workflow/regenerate_all.sh --list                    # the steps; --dry-run (default) runs nothing
+bash workflow/regenerate_all.sh --execute --pass 1        # then --pass 2, then --pass verify
 ```
 
-### Running Individual Analysis Modules & Overriding Parameters
-Every module supports `--help`, `--config <json>`, and explicit CLI overrides:
+The procedure, its preconditions, what is never rerun, the expected run time and the troubleshooting are in
+[`workflow/REGENERATE.md`](workflow/REGENERATE.md). `bash workflow/run_all.sh --list` prints the pass of every stage.
+
+<!-- WP2D:SMOKE -->
+**Smoke test of the integration (`make smoke`, about 1 min, env `adhesome` only: no minimap2, GPU or network).**
+It runs module 11 (canonical family counts, adhesome classes, master table, key numbers, figure/table plan,
+numbers lint) from a frozen, checksummed bundle of its inputs into an empty temporary directory and compares every
+key value with `tests/smoke/expected/key_numbers.tsv` and a short list of outputs by sha256; it prints PASS/FAIL per
+stage and never writes into the repository. The bundle (`data/smoke/adhesome_smoke_bundle.tar.xz`, 139 MB, 388
+files; sha256 in `tests/smoke/BUNDLE.tsv`) is too large for git and is a deposit item: put it at that path (or set
+`ADHESOME_SMOKE_BUNDLE`); without it `make smoke` stops with instructions. Checksums of every bundle file:
+`tests/smoke/MANIFEST.sha256`. Re-cut at a new tag: `make smoke-bundle`; details in `docs/REPRODUCE.md`.
+
+**Hardware and run time per stage**, copied from the columns `wall_time` and `hardware` of `workflow/stages.tsv`
+("not measured" / "not recorded" where the table has no record). (A) = the study machine: shared workstation,
+24 cores, one NVIDIA GPU shared with other jobs, load average 15-70 during the runs. The rows of the round-2 stages
+(`10f_membership_freeze`, `15_structure`, `03_search_next`, `04_loci_next`, `17_conservation`, `18_figures`) were
+declared from the module READMEs and are to be confirmed by their owners; the final regeneration records wall
+time, threads and peak memory per step in `manifests/regeneration_timings.tsv` (`workflow/REGENERATE.md`).
+
+| stage | conda env(s) | GPU | network | wall time (as recorded in `stages.tsv`) | hardware / threads (as recorded) |
+|---|---|---|---|---|---|
+| `00_env` | - | n | y | not measured | not recorded |
+| `01_data` | adhesome | n | y | not measured | not recorded |
+| `02_library` | adhesome | n | y | not measured | not recorded |
+| `03_search` | adhesome | y | n | minutes (not recorded) | (A) |
+| `04_loci` | adhesome | n | n | ~4 s per 1e5 HSPs (README) | (A) |
+| `05_domains` | adhesome | n | n | not measured (runtimes per species in results/domains/pfam_scan.run.json) | (A) |
+| `07_run` | adhesome | y | n | WBPS 10.4 h measured (2026-12-11 15:51 -> 12-12 02:15); Mexico/Huancayo/Puno ~11 h each expected | (A); 12 search threads, nice 10 |
+| `10_antigen_family` | adhesome, adhesome-antigen, adhesome-deepsig | n | y | HISAT2 ~3-4 h; round-1 membership 31 min; rest minutes each (README) | (A); 1-4 threads |
+| `06_expression` | adhesome-quant | n | y | downloads ~150 GB; steps 10-18 ~20 min each at 1-2 threads (README) | (A) |
+| `08b_outgroups` | adhesome | n | y | not measured | not recorded |
+| `08_adhesome` | adhesome, adhesome-ipr, adhesome-deepsig, adhesome-tmbed | y | y | InterProScan ~5.5 h for 9,377 candidates; TMbed 8-30 min per species (GPU); DeepSig 1-5 min per proteome (README) | (A); <= 8 threads, nice 10 |
+| `09_orthology` | adhesome, adhesome-ortho | n | n | OrthoFinder search 30+44 min, algorithm 25 min; CAFE ~4 min; rest < 10 min (README) | (A); <= 8 threads |
+| `14_host_interface` | adhesome | n | y | 20_ ~1-2 min, 10_ ~3 min, 31_ ~2 min at 1 thread (README) | (A); 1 thread |
+| `09b_round1_screens` | adhesome, adhesome-antigen | n | n | ~6 min in total, 1 thread (header of run_round1_screens.sh; BAM pass ~2 min only when missing) | (A); 1 thread |
+| `12_reads` | adhesome-reads | n | y | per step 1-3 min at 1 thread (README timings); downloads not measured | (A); <= 3 threads |
+| `13_xspecies_expression` | adhesome-quant | n | y | downloads ~45 GB; not measured end to end | (A); 2 threads per job |
+| `11a_gene_models` | adhesome, adhesome-deepsig, adhesome-tmbed | n | n | not measured | (A) |
+| `11_integration` | adhesome, adhesome-antigen | n | n | ~2 min (+ ~3 min first time: DIAMOND + minimap2) (README) | (A) |
+| `10f_membership_freeze` | adhesome | n | n | --check 0.5 s; cutting a freeze (--new-freeze ID) seconds (measured 2026-12-12) | (A); 1 thread |
+| `15_structure` | adhesome-structure | y | y | ESMFold GPU burst 138 s for 306 sequences (2026-12-12); 05_compare ~4 min; weights download ~80 s; other steps seconds (README) | (A); RTX 5090 (one burst, peak 9.1 GiB reserved); 1 thread (CPU fallback up to 4) |
+| `03_search_next` | adhesome | y | n | not measured | (A) |
+| `04_loci_next` | adhesome | n | n | ~4 s per 1e5 HSPs (README) | (A) |
+| `17_conservation` | adhesome | n | n | ~2 min the first time, 1 thread (README) | (A); 1 thread |
+| `18_figures` | adhesome | n | n | not measured | (A); 1 thread |
+
+### (ii) Regenerate every quoted number from the module outputs
 
 ```bash
-# Example: override coverage cutoffs (pass 0 to disable qcovhsp/scovhsp filtering)
-python -m analysis.filter_hsps \
-  -i data/raw/blast_xml/mexico_blastx.xml \
-  -o data/analysis/mexico/filtered_hsps_nocov.csv \
-  --min-align-len 50 --max-evalue 1e-10 --min-identity 30 \
-  --min-qcov 0 --min-scov 0
-
-# Example: export individual retained query-family best HSP records with qcovhsp & scovhsp
-python -m analysis.count_best_hsp \
-  -i data/raw/blast_xml/mexico_blastx.xml \
-  -o data/analysis/mexico/best_hsps.csv \
-  --records-output data/analysis/mexico/best_hsp_records.csv
-
-# Example: extract 2,000-nt windowed multifasta for multiple families without a position cap
-python -m analysis.extract_multifasta_windows \
-  -i data/raw/blast_xml/mexico_blastx.xml \
-  -o data/analysis/mexico/multifasta_windows \
-  --families Fibronectin Lectin Cadherin \
-  --window-size 2000 --genome-limit 0
+bash workflow/11_integration/run_all.sh                          # module 11 in place: key numbers, master table, lint, synthesis
+bash workflow/11_integration/run_all.sh --outdir "$(mktemp -d)" # same, into an EMPTY directory outside the repository
+make integration-clean                                           # the clean-state run, compared byte for byte with results/integrated
 ```
 
----
+`--outdir DIR` (DIR outside `results/`, `manifests/`, `reviews/`, `data/`, `workflow/`, `config/`) writes nothing into
+the repository; `--strict` turns the numbers lint into a gate; details in `workflow/11_integration/README.md`.
 
-## 8. Parameters, Configuration & Output Schemas
+## Where the numbers are
 
-### Standardized Default Parameters ([`config/parameters.json`](config/parameters.json))
+| what | file |
+|---|---|
+| every quoted number, with definition, source table and producing script | [`results/integrated/key_numbers.tsv`](results/integrated/key_numbers.tsv) |
+| the integrated results text (rendered from `workflow/11_integration/synthesis_template.md`; do not edit) | [`results/integrated/SYNTHESIS.md`](results/integrated/SYNTHESIS.md) |
+| one row per *T. solium* gene, with its data dictionary | [`results/integrated/tsol_adhesome_master.tsv`](results/integrated/tsol_adhesome_master.tsv), [`tsol_adhesome_master.data_dictionary.tsv`](results/integrated/tsol_adhesome_master.data_dictionary.tsv) |
+| per-module results and their summaries | `results/<module>/SUMMARY.md` |
 
-| Parameter | Default | CLI Flag(s) | Notes |
-|---|---|---|---|
-| BLAST format | `-outfmt 5` | — | Standard NCBI BLAST XML |
-| BLAST database type | `-dbtype prot` | — | Protein subject library |
-| BLAST threads | `7` | `-t` (`run_blastx.sh`) | Adjustable to machine core count |
-| Minimum alignment length | `>= 50` aa | `--min-align-len` | Inclusive `>=` threshold |
-| Maximum E-value | `<= 1e-10` | `--max-evalue` | Inclusive `<=` threshold |
-| Minimum sequence identity | `>= 30%` | `--min-identity` | Inclusive `>=` threshold (`identities / align_len * 100`) |
-| Query HSP coverage (`qcovhsp`) | `>= 70%` | `--min-qcov` | Enforced in `filter_hsps`, `count_best_hsp`, `summarize_adhesome` (pass `0` to disable; disabled by default on multi-kb scaffold window/coordinate extractors) |
-| Subject HSP coverage (`scovhsp`) | `>= 70%` | `--min-scov` | Inclusive `>=` threshold (pass `0` to disable) |
-| Best-HSP ranking mode | `bitscore` | `--selection-mode` | Highest `bit_score`, ties broken by longest `align_len` (`original` available for legacy parity) |
-| Best-HSP grouping scope | `query_family` | `--group-by` | One best HSP per `(query, family)` pair (`hit_family` available for legacy per-hit mode) |
-| Genomic window size | `2000` nt | `--window-size` | Used by multifasta & coordinate extractors |
-| Genome position limit | `180000` nt | `--genome-limit` | Default cap for windowed multifasta (`0` = no limit) |
-| Protein families | 25 families | `--families` / config JSON | Exact canonical list from Table 2 |
+## Family membership: one source
 
-### Key Output Schemas
+The membership of the OAF and of the oncA-like FnIII group, for every gene set and every assembly, is frozen in
+[`config/frozen/`](config/frozen/) (`family_membership.tsv`, `family_loci_membership.tsv`, `VERSION`, `SHA256SUMS`;
+README there). It is written only by `workflow/lib/freeze_membership.py` and read only through
+`workflow/lib/family_membership.py`; modules do not recompute membership.
 
-- **`adhesome_summary.csv`** *(reproduces Tables 3–8)*:
-  `Protein_Family, Total_BLAST_Hits, DB_Unique_Proteins, Normalized_BLAST_Hits, Total_HSPs, Total_Filtered_HSPs, Avg_Identity_Filtered_HSPs (%), Avg_Filtered_HSP_Align_Length`
-- **`filtered_hsps.csv`**:
-  `Protein_Family, Total_Filtered_HSPs, Avg_Identity_Filtered_HSPs (%), Avg_Filtered_HSP_Align_Length`
-- **`best_hsps.csv`**:
-  `Protein_Family, Best_HSPs_Count, Avg_QCovHSP, Avg_SCovHSP, Avg_Identity, Avg_Align_Length, Avg_BitScore, Avg_EValue`
-- **`best_hsp_records.csv`** *(optional via `--records-output`)*:
-  `Query_Def, Protein_Family, Hit_ID, Hit_Def, BitScore, Align_Length, Identity (%), EValue, QCovHSP (%), SCovHSP (%)`
-- **`coordinates/resultados_<family>_first_last.csv`**:
-  `Hit_Name, Window_Coords, Query_Start, Query_End, Sbjct_Start, Sbjct_End`
-- **`crossover/crossover_summary_all_families.csv`**:
-  `Protein_Family, Total Transcriptomic Hits, Total Genomic Hits, Total Common Hits`
-- **`crossover/<family>/common_hits.txt`**:
-  Deterministic newline-delimited list of shared `Hit_Name` identifiers (header `Hit_Name`).
+## Environments
 
----
+Conda environments, each with a specification and an explicit lock file in [`envs/`](envs/) (eight indexed in
+`envs/environments.tsv`; module 15 adds `adhesome-structure`, `envs/adhesome-structure.yml`, not yet indexed): see
+[`envs/README.md`](envs/README.md) and the index [`envs/environments.tsv`](envs/environments.tsv) (which stage uses
+which environment). Tools and reference data outside conda (MMseqs2-GPU, InterProScan, PredGPI, ProtT5 weights, Pfam,
+BUSCO lineages) are pinned in [`envs/EXTERNAL_TOOLS.md`](envs/EXTERNAL_TOOLS.md) (`make external-check`). Drift
+check: `make envs-check`. The top-level `environment.yml`, `requirements.txt` and `pyproject.toml` belong to the
+superseded 2024 pipeline ([`ENVIRONMENTS.md`](ENVIRONMENTS.md)).
 
-## 9. Automated Verification & Original-Script Parity Tests
+## Data availability
 
-The repository includes an automated `pytest` suite verifying:
+* Every public dataset the study uses (assemblies, annotations, proteomes, database releases, BUSCO lineages, every
+  SRA/ENA run, EST libraries, GenBank and UniProt records, AlphaFold DB models), with accession, release or retrieval
+  date, checksum, consuming stage and whether it was included: [`manifests/public_data_accessions.tsv`](manifests/public_data_accessions.tsv),
+  generated by `workflow/repo_tools/build_public_data_accessions.py` (`make accessions`).
+* Data products of the study (reference library, search tables and loci, cleaned genomes and proteomes, read
+  alignments of the family loci and variant calls, gene models, results): planned deposit in
+  [`docs/DEPOSIT_PLAN.md`](docs/DEPOSIT_PLAN.md), file manifest with sha256 [`manifests/deposit_manifest.tsv`](manifests/deposit_manifest.tsv)
+  (`make deposit-manifest`). Nothing is deposited yet; record DOIs: TODO(owner).
+* Terms of the third-party data: [`docs/DATA_LICENCES.md`](docs/DATA_LICENCES.md).
 
-- All 25 canonical family matchers across `word`, `word_plural`, and `substring` modes ([`tests/test_families.py`](tests/test_families.py)).
-- Exact HSP boundary predicates, both nested-HSP removal rules, coverage filters, best-HSP selection modes, and window coordinate calculations ([`tests/test_hsp_filters.py`](tests/test_hsp_filters.py), [`tests/test_extended_features.py`](tests/test_extended_features.py)).
-- **Direct side-by-side numerical parity** between every refactored module and the original study scripts ([`tests/test_original_parity.py`](tests/test_original_parity.py)), plus end-to-end execution on [`data/demo/`](data/demo/).
+## Licence
 
-```bash
-pytest -v
-```
+The code is under the MIT licence ([`LICENSE`](LICENSE)). The licence of the data products is TODO(owner): a proposal
+with reasons is in [`LICENSE-DATA.md`](LICENSE-DATA.md) (draft); third-party data keep their own terms
+([`docs/DATA_LICENCES.md`](docs/DATA_LICENCES.md)).
 
----
+## How to cite
 
-## 10. Citation, Funding & License
+TODO(owner): the article and the DOIs of the code release and the data records do not exist yet. Draft metadata:
+[`CITATION.cff`](CITATION.cff).
 
-### Citation
+## The 2024 pipeline (legacy)
 
-If you use this pipeline or derived datasets in your work, please cite [`CITATION.cff`](CITATION.cff) or use the following BibTeX entry:
-
-```bibtex
-@article{landa2025taenia_adhesome,
-  title   = {Genome/transcriptome-scale mapping of the \textit{Taenia solium} adhesome reveals a redundant fibronectin-like arsenal potentially driving early host attachment},
-  author  = {Landa, Mishell and Balta, Mar{\'i}a B. and Zimic, Alen and Sheen, Patricia and Gilman, Robert H. and Garc{\'i}a, Hector H. and Zimic, Mirko},
-  year    = {2025},
-  note    = {Cysticercosis Working Group in Peru (CWGP). Code available at https://github.com/alenben10/taenia-solium-adhesome}
-}
-```
-
-### Funding
-
-This work was supported by the John E. Fogarty International Center of the U.S. National Institutes of Health (NIH) through the Global Infectious Disease Research Training Program, grant **D43TW001140** to Universidad Peruana Cayetano Heredia.
-
-### License
-
-This project is released under the **MIT License** — see [`LICENSE`](LICENSE) for details.
+<!-- LEGACY-LOCATION:BEGIN (workflow/repo_tools/relocate_legacy_2024.sh swaps this block) -->
+The superseded 2024 BLASTX pipeline (version 1.0.0; `src/`, `analysis/`, `scripts/`, `notebooks/`, `tests/test_*.py`,
+`tests/conftest.py`, `config/parameters.json`, `data/demo/`, `data/datasets.json`, `data/README.md`, the top-level
+`environment.yml`, `requirements.txt`, `pyproject.toml`) is kept for provenance and is not used by v2. Its README and
+citation metadata are in git history (`git show db8a989:README.md`). It will be moved to `legacy/2024/` by
+`workflow/repo_tools/relocate_legacy_2024.sh` after the owner's approval; its tests run with `make test-legacy`.
+Details: [`docs/LEGACY.md`](docs/LEGACY.md).
+<!-- LEGACY-LOCATION:AFTER
+The superseded 2024 BLASTX pipeline (version 1.0.0) is in [`legacy/2024/`](legacy/2024/), with its own README,
+citation metadata, environment files and pytest configuration; it is kept for provenance and is not used by v2. Its
+tests run with `pytest legacy/2024` (or `make test-legacy`). Details: [`docs/LEGACY.md`](docs/LEGACY.md).
+LEGACY-LOCATION:AFTER-END -->
+<!-- LEGACY-LOCATION:END -->

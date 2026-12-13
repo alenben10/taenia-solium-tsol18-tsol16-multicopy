@@ -1,0 +1,95 @@
+{
+ "figure_id": "FigS1",
+ "script": "workflow/18_figures/figS1_unit_embedding.py",
+ "script_sha256": "137e732886241a75e56b5425a0b4b45f2147ff216a6edf519c61008a9d80bab3",
+ "width_mm": 170.0,
+ "height_mm": 115.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'feature'",
+   "message": "value 't-SNE (module 10, 23_unit_clustering.py)': process_word: \"module 10\" in \"t-SNE (module 10, 23 unit clustering.py)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.0,
+   "source": "index of the first t-SNE dimension in the corner key"
+  },
+  {
+   "value": 2.0,
+   "source": "index of the second t-SNE dimension in the corner key"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/antigen_family/figE_fn3_unit_clustering_data.tsv",
+   "sha256": "e70d8059c9b573db59f04262e5fc2e3a0299c118af97c09b1606f64cfceda971",
+   "mtime": 1797056727.8186526
+  },
+  {
+   "path": "results/antigen_family/profile_specificity.tsv",
+   "sha256": "3005776a068d437eb252ee92dd3edc493af8bb6038dea2c3dc0835a4d08ed639",
+   "mtime": 1797057714.742985
+  },
+  {
+   "path": "data/antigen_family/r1/reference/catalogue_unit_classes.tsv",
+   "sha256": "4714dd344cdb53874af68f73c44a16082ae12599ec164ffb400f2398bdab550b",
+   "mtime": 1797056732.2923284
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": 1797098435.518778
+  },
+  {
+   "path": "workflow/10_antigen_family/23_unit_clustering.py",
+   "sha256": "712ff12adb3c0cb13ddb88ba6383d79191a66fb1c8b99962866e42b86abec7c2",
+   "mtime": 1797055755.1565385
+  },
+  {
+   "path": "results/antigen_family/fn3_type_bottlenecks.tsv",
+   "sha256": "7be6abfd6f3e33383b036a848978e5f509f651509f8b25a8c63de511427e4e86",
+   "mtime": 1797056727.8042746
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": 1797098435.1078317
+  }
+ ],
+ "files": {
+  "data": "FigS1_data.tsv",
+  "pdf": "FigS1.pdf",
+  "svg": "FigS1.svg",
+  "png": "FigS1.png",
+  "tif": "FigS1.tif"
+ },
+ "data_sha256": "0745f825f95d933b2da86c8fc0c2a2390a3651c16821e92f6df10f50cc3cf7e3",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS1.grey.png",
+  "protan": "previews/FigS1.protan.png",
+  "deutan": "previews/FigS1.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

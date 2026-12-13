@@ -2,21 +2,21 @@
 # Copy to config/paths.local.yml (git-ignored) and edit for your machine:
 #     cp config/paths.local.yml.example config/paths.local.yml
 # Only keys that differ from config/paths.yml are needed. Environment variables ADHESOME_<KEY> override this file.
-# Flat `key: value` pairs only. Check the result with:  python workflow/lib/adhesome_paths.py --check
+# Flat `key: value` pairs only; a leading ~ is expanded to the home directory (paths below: the study account). Check the result with:  python workflow/lib/adhesome_paths.py --check
 
-conda_base: /home/berg/anaconda3
+conda_base: ~/anaconda3
 scratch_dir: /tmp
 
-# MMseqs2 GPU build (commit ae60ef6964f3de689139bcfe290d9fad18f70b06, CUDA 13); /home/berg/bin/mmseqs is a
-# symlink to /home/berg/software/mmseqs-gpu-cuda13/bin/mmseqs
-tool_mmseqs: /home/berg/bin/mmseqs
+# MMseqs2 GPU build (commit ae60ef6964f3de689139bcfe290d9fad18f70b06, CUDA 13); ~/bin/mmseqs is a
+# symlink to ~/software/mmseqs-gpu-cuda13/bin/mmseqs
+tool_mmseqs: ~/bin/mmseqs
 # tools that the module scripts currently take from other environments (cross-environment leaks, envs/README.md)
-tool_minimap2: /home/berg/anaconda3/envs/adhesome-antigen/bin/minimap2
-tool_samtools: /home/berg/anaconda3/envs/adhesome-antigen/bin/samtools
-tool_cafe5: /home/berg/anaconda3/envs/adhesome-ortho/bin/cafe5
-tool_aria2c: /home/berg/anaconda3/envs/adhesome-quant/bin/aria2c
-tool_blastp: /home/berg/anaconda3/envs/adhesome/bin/blastp
-tool_makeblastdb: /home/berg/anaconda3/envs/adhesome/bin/makeblastdb
+tool_minimap2: ~/anaconda3/envs/adhesome-antigen/bin/minimap2
+tool_samtools: ~/anaconda3/envs/adhesome-antigen/bin/samtools
+tool_cafe5: ~/anaconda3/envs/adhesome-ortho/bin/cafe5
+tool_aria2c: ~/anaconda3/envs/adhesome-quant/bin/aria2c
+tool_blastp: ~/anaconda3/envs/adhesome/bin/blastp
+tool_makeblastdb: ~/anaconda3/envs/adhesome/bin/makeblastdb
 
 # third-party installations: on this machine they live inside the repository tree (git-ignored), which is the
 # default in config/paths.yml, so nothing needs to be set. Shown for completeness:

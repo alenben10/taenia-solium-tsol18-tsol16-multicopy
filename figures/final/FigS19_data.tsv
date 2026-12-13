@@ -1,0 +1,556 @@
+block	family_id	family_label	species_tag	n_genes	gene_set_size	per_10k_genes	not_assessed_reason	source	state	printed	coloured_by	species	gene_set	panel	busco_C	row_order	column_order	table_disagreement
+adhesion	protocadherin	protocadherins	tsol_wbps	11.0	12356.0	8.903		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Taenia solium	WBPS19 gene set	A		0.0	0	
+adhesion	protocadherin	protocadherins	tsol_gb	11.0	11854.0	9.28		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Taenia solium	GenBank annotation	A		0.0	1	
+adhesion	protocadherin	protocadherins	tsag	10.0	13160.0	7.599		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia saginata	gene set	A		0.0	2	
+adhesion	protocadherin	protocadherins	tasi	11.0	13322.0	8.257		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia asiatica	gene set	A		0.0	3	
+adhesion	protocadherin	protocadherins	tmul	10.0	12502.0	7.999		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia multiceps	gene set	A		0.0	4	
+adhesion	protocadherin	protocadherins	htae	11.0	11649.0	9.443		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Hydatigera taeniaeformis	gene set	A		0.0	5	
+adhesion	protocadherin	protocadherins	emul	10.0	10663.0	9.378		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Echinococcus multilocularis	gene set	A		0.0	6	
+adhesion	protocadherin	protocadherins	egra	12.0	9985.0	12.018		census_counts (definition permissive, multilabel)	value	12	per_10k_genes	Echinococcus granulosus	gene set	A		0.0	7	
+adhesion	protocadherin	protocadherins	hmic	10.0	10139.0	9.863		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Hymenolepis microstoma	gene set	A		0.0	8	
+adhesion	protocadherin	protocadherins	mcor	9.0	14704.0	6.121		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Mesocestoides corti	gene set	A		0.0	9	
+adhesion	protocadherin	protocadherins	sman	4.0	9896.0	4.042		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Schistosoma mansoni	gene set	A		0.0	10	
+adhesion	protocadherin	protocadherins	smed	20.0	17294.0	11.565		census_counts (definition permissive, multilabel)	value	12	per_10k_genes	Schmidtea mediterranea	gene set	A		0.0	11	
+adhesion	protocadherin	protocadherins	mlig	17.0	49013.0	3.468		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Macrostomum lignano	gene set	A		0.0	12	
+adhesion	protocadherin	protocadherins	hsap	65.0	20647.0	31.482		census_counts (definition permissive, multilabel)	value	31	per_10k_genes	Homo sapiens	gene set	A		0.0	13	
+adhesion	protocadherin	protocadherins	sscr	28.0	22800.0	12.281		census_counts (definition permissive, multilabel)	value	12	per_10k_genes	Sus scrofa	gene set	A		0.0	14	
+adhesion	cadherin	cadherins	tsol_wbps	53.0	12356.0	42.894		census_counts (definition permissive, multilabel)	value	43	per_10k_genes	Taenia solium	WBPS19 gene set	A		1.0	0	
+adhesion	cadherin	cadherins	tsol_gb	53.0	11854.0	44.711		census_counts (definition permissive, multilabel)	value	45	per_10k_genes	Taenia solium	GenBank annotation	A		1.0	1	
+adhesion	cadherin	cadherins	tsag	40.0	13160.0	30.395		census_counts (definition permissive, multilabel)	value	30	per_10k_genes	Taenia saginata	gene set	A		1.0	2	
+adhesion	cadherin	cadherins	tasi	45.0	13322.0	33.779		census_counts (definition permissive, multilabel)	value	34	per_10k_genes	Taenia asiatica	gene set	A		1.0	3	
+adhesion	cadherin	cadherins	tmul	39.0	12502.0	31.195		census_counts (definition permissive, multilabel)	value	31	per_10k_genes	Taenia multiceps	gene set	A		1.0	4	
+adhesion	cadherin	cadherins	htae	58.0	11649.0	49.79		census_counts (definition permissive, multilabel)	value	50	per_10k_genes	Hydatigera taeniaeformis	gene set	A		1.0	5	
+adhesion	cadherin	cadherins	emul	39.0	10663.0	36.575		census_counts (definition permissive, multilabel)	value	37	per_10k_genes	Echinococcus multilocularis	gene set	A		1.0	6	
+adhesion	cadherin	cadherins	egra	41.0	9985.0	41.062		census_counts (definition permissive, multilabel)	value	41	per_10k_genes	Echinococcus granulosus	gene set	A		1.0	7	
+adhesion	cadherin	cadherins	hmic	42.0	10139.0	41.424		census_counts (definition permissive, multilabel)	value	41	per_10k_genes	Hymenolepis microstoma	gene set	A		1.0	8	
+adhesion	cadherin	cadherins	mcor	51.0	14704.0	34.684		census_counts (definition permissive, multilabel)	value	35	per_10k_genes	Mesocestoides corti	gene set	A		1.0	9	
+adhesion	cadherin	cadherins	sman	43.0	9896.0	43.452		census_counts (definition permissive, multilabel)	value	43	per_10k_genes	Schistosoma mansoni	gene set	A		1.0	10	
+adhesion	cadherin	cadherins	smed	90.0	17294.0	52.041		census_counts (definition permissive, multilabel)	value	52	per_10k_genes	Schmidtea mediterranea	gene set	A		1.0	11	
+adhesion	cadherin	cadherins	mlig	210.0	49013.0	42.846		census_counts (definition permissive, multilabel)	value	43	per_10k_genes	Macrostomum lignano	gene set	A		1.0	12	
+adhesion	cadherin	cadherins	hsap	115.0	20647.0	55.698		census_counts (definition permissive, multilabel)	value	56	per_10k_genes	Homo sapiens	gene set	A		1.0	13	
+adhesion	cadherin	cadherins	sscr	84.0	22800.0	36.842		census_counts (definition permissive, multilabel)	value	37	per_10k_genes	Sus scrofa	gene set	A		1.0	14	
+adhesion	integrin	integrins	tsol_wbps	5.0	12356.0	4.047		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia solium	WBPS19 gene set	A		2.0	0	
+adhesion	integrin	integrins	tsol_gb	5.0	11854.0	4.218		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia solium	GenBank annotation	A		2.0	1	
+adhesion	integrin	integrins	tsag	5.0	13160.0	3.799		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia saginata	gene set	A		2.0	2	
+adhesion	integrin	integrins	tasi	6.0	13322.0	4.504		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Taenia asiatica	gene set	A		2.0	3	
+adhesion	integrin	integrins	tmul	5.0	12502.0	3.999		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia multiceps	gene set	A		2.0	4	
+adhesion	integrin	integrins	htae	9.0	11649.0	7.726		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Hydatigera taeniaeformis	gene set	A		2.0	5	
+adhesion	integrin	integrins	emul	5.0	10663.0	4.689		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus multilocularis	gene set	A		2.0	6	
+adhesion	integrin	integrins	egra	4.0	9985.0	4.006		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Echinococcus granulosus	gene set	A		2.0	7	
+adhesion	integrin	integrins	hmic	4.0	10139.0	3.945		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Hymenolepis microstoma	gene set	A		2.0	8	
+adhesion	integrin	integrins	mcor	3.0	14704.0	2.04		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Mesocestoides corti	gene set	A		2.0	9	
+adhesion	integrin	integrins	sman	4.0	9896.0	4.042		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Schistosoma mansoni	gene set	A		2.0	10	
+adhesion	integrin	integrins	smed	5.0	17294.0	2.891		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Schmidtea mediterranea	gene set	A		2.0	11	
+adhesion	integrin	integrins	mlig	10.0	49013.0	2.04		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Macrostomum lignano	gene set	A		2.0	12	
+adhesion	integrin	integrins	hsap	27.0	20647.0	13.077		census_counts (definition permissive, multilabel)	value	13	per_10k_genes	Homo sapiens	gene set	A		2.0	13	
+adhesion	integrin	integrins	sscr	30.0	22800.0	13.158		census_counts (definition permissive, multilabel)	value	13	per_10k_genes	Sus scrofa	gene set	A		2.0	14	
+adhesion	selectin	selectins	tsol_wbps	0.0	12356.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Taenia solium	WBPS19 gene set	A		3.0	0	
+adhesion	selectin	selectins	tsol_gb	0.0	11854.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Taenia solium	GenBank annotation	A		3.0	1	
+adhesion	selectin	selectins	tsag	0.0	13160.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Taenia saginata	gene set	A		3.0	2	
+adhesion	selectin	selectins	tasi	0.0	13322.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Taenia asiatica	gene set	A		3.0	3	
+adhesion	selectin	selectins	tmul	0.0	12502.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Taenia multiceps	gene set	A		3.0	4	
+adhesion	selectin	selectins	htae	0.0	11649.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Hydatigera taeniaeformis	gene set	A		3.0	5	
+adhesion	selectin	selectins	emul	0.0	10663.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Echinococcus multilocularis	gene set	A		3.0	6	
+adhesion	selectin	selectins	egra	0.0	9985.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Echinococcus granulosus	gene set	A		3.0	7	
+adhesion	selectin	selectins	hmic	0.0	10139.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Hymenolepis microstoma	gene set	A		3.0	8	
+adhesion	selectin	selectins	mcor	0.0	14704.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Mesocestoides corti	gene set	A		3.0	9	
+adhesion	selectin	selectins	sman	0.0	9896.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Schistosoma mansoni	gene set	A		3.0	10	
+adhesion	selectin	selectins	smed	0.0	17294.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Schmidtea mediterranea	gene set	A		3.0	11	
+adhesion	selectin	selectins	mlig	0.0	49013.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Macrostomum lignano	gene set	A		3.0	12	
+adhesion	selectin	selectins	hsap	0.0	20647.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Homo sapiens	gene set	A		3.0	13	
+adhesion	selectin	selectins	sscr	0.0	22800.0	0.0	InterPro entry without a signature of the member databases run	census_counts (definition permissive, multilabel)	not_assessed			Sus scrofa	gene set	A		3.0	14	
+adhesion	adhesion_gpcr	adhesion GPCRs	tsol_wbps	3.0	12356.0	2.428		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia solium	WBPS19 gene set	A		4.0	0	
+adhesion	adhesion_gpcr	adhesion GPCRs	tsol_gb	3.0	11854.0	2.531		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia solium	GenBank annotation	A		4.0	1	
+adhesion	adhesion_gpcr	adhesion GPCRs	tsag	10.0	13160.0	7.599		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia saginata	gene set	A		4.0	2	
+adhesion	adhesion_gpcr	adhesion GPCRs	tasi	10.0	13322.0	7.506		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia asiatica	gene set	A		4.0	3	
+adhesion	adhesion_gpcr	adhesion GPCRs	tmul	20.0	12502.0	15.997		census_counts (definition permissive, multilabel)	value	16	per_10k_genes	Taenia multiceps	gene set	A		4.0	4	
+adhesion	adhesion_gpcr	adhesion GPCRs	htae	2.0	11649.0	1.717		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Hydatigera taeniaeformis	gene set	A		4.0	5	
+adhesion	adhesion_gpcr	adhesion GPCRs	emul	5.0	10663.0	4.689		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus multilocularis	gene set	A		4.0	6	
+adhesion	adhesion_gpcr	adhesion GPCRs	egra	4.0	9985.0	4.006		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Echinococcus granulosus	gene set	A		4.0	7	
+adhesion	adhesion_gpcr	adhesion GPCRs	hmic	4.0	10139.0	3.945		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Hymenolepis microstoma	gene set	A		4.0	8	
+adhesion	adhesion_gpcr	adhesion GPCRs	mcor	4.0	14704.0	2.72		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Mesocestoides corti	gene set	A		4.0	9	
+adhesion	adhesion_gpcr	adhesion GPCRs	sman	1.0	9896.0	1.011		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Schistosoma mansoni	gene set	A		4.0	10	
+adhesion	adhesion_gpcr	adhesion GPCRs	smed	5.0	17294.0	2.891		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Schmidtea mediterranea	gene set	A		4.0	11	
+adhesion	adhesion_gpcr	adhesion GPCRs	mlig	28.0	49013.0	5.713		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Macrostomum lignano	gene set	A		4.0	12	
+adhesion	adhesion_gpcr	adhesion GPCRs	hsap	36.0	20647.0	17.436		census_counts (definition permissive, multilabel)	value	17	per_10k_genes	Homo sapiens	gene set	A		4.0	13	
+adhesion	adhesion_gpcr	adhesion GPCRs	sscr	36.0	22800.0	15.789		census_counts (definition permissive, multilabel)	value	16	per_10k_genes	Sus scrofa	gene set	A		4.0	14	
+adhesion	icam	ICAM N-terminal domain proteins	tsol_wbps	0.0	12356.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	WBPS19 gene set	A		5.0	0	
+adhesion	icam	ICAM N-terminal domain proteins	tsol_gb	0.0	11854.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	GenBank annotation	A		5.0	1	
+adhesion	icam	ICAM N-terminal domain proteins	tsag	0.0	13160.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia saginata	gene set	A		5.0	2	
+adhesion	icam	ICAM N-terminal domain proteins	tasi	0.0	13322.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia asiatica	gene set	A		5.0	3	
+adhesion	icam	ICAM N-terminal domain proteins	tmul	0.0	12502.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia multiceps	gene set	A		5.0	4	
+adhesion	icam	ICAM N-terminal domain proteins	htae	0.0	11649.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hydatigera taeniaeformis	gene set	A		5.0	5	
+adhesion	icam	ICAM N-terminal domain proteins	emul	0.0	10663.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus multilocularis	gene set	A		5.0	6	
+adhesion	icam	ICAM N-terminal domain proteins	egra	0.0	9985.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus granulosus	gene set	A		5.0	7	
+adhesion	icam	ICAM N-terminal domain proteins	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		5.0	8	
+adhesion	icam	ICAM N-terminal domain proteins	mcor	0.0	14704.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Mesocestoides corti	gene set	A		5.0	9	
+adhesion	icam	ICAM N-terminal domain proteins	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		5.0	10	
+adhesion	icam	ICAM N-terminal domain proteins	smed	0.0	17294.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schmidtea mediterranea	gene set	A		5.0	11	
+adhesion	icam	ICAM N-terminal domain proteins	mlig	0.0	49013.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Macrostomum lignano	gene set	A		5.0	12	
+adhesion	icam	ICAM N-terminal domain proteins	hsap	5.0	20647.0	2.422		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Homo sapiens	gene set	A		5.0	13	
+adhesion	icam	ICAM N-terminal domain proteins	sscr	6.0	22800.0	2.632		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Sus scrofa	gene set	A		5.0	14	
+adhesion	claudin	claudins	tsol_wbps	2.0	12356.0	1.619		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia solium	WBPS19 gene set	A		6.0	0	
+adhesion	claudin	claudins	tsol_gb	2.0	11854.0	1.687		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia solium	GenBank annotation	A		6.0	1	
+adhesion	claudin	claudins	tsag	4.0	13160.0	3.04		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia saginata	gene set	A		6.0	2	
+adhesion	claudin	claudins	tasi	2.0	13322.0	1.501		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia asiatica	gene set	A		6.0	3	
+adhesion	claudin	claudins	tmul	1.0	12502.0	0.8		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Taenia multiceps	gene set	A		6.0	4	
+adhesion	claudin	claudins	htae	1.0	11649.0	0.858		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Hydatigera taeniaeformis	gene set	A		6.0	5	
+adhesion	claudin	claudins	emul	1.0	10663.0	0.938		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Echinococcus multilocularis	gene set	A		6.0	6	
+adhesion	claudin	claudins	egra	3.0	9985.0	3.005		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Echinococcus granulosus	gene set	A		6.0	7	
+adhesion	claudin	claudins	hmic	2.0	10139.0	1.973		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Hymenolepis microstoma	gene set	A		6.0	8	
+adhesion	claudin	claudins	mcor	6.0	14704.0	4.081		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Mesocestoides corti	gene set	A		6.0	9	
+adhesion	claudin	claudins	sman	7.0	9896.0	7.074		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Schistosoma mansoni	gene set	A		6.0	10	
+adhesion	claudin	claudins	smed	14.0	17294.0	8.095		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Schmidtea mediterranea	gene set	A		6.0	11	
+adhesion	claudin	claudins	mlig	32.0	49013.0	6.529		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Macrostomum lignano	gene set	A		6.0	12	
+adhesion	claudin	claudins	hsap	46.0	20647.0	22.279		census_counts (definition permissive, multilabel)	value	22	per_10k_genes	Homo sapiens	gene set	A		6.0	13	
+adhesion	claudin	claudins	sscr	53.0	22800.0	23.246		census_counts (definition permissive, multilabel)	value	23	per_10k_genes	Sus scrofa	gene set	A		6.0	14	
+adhesion	laminin	laminins	tsol_wbps	5.0	12356.0	4.047		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia solium	WBPS19 gene set	A		7.0	0	
+adhesion	laminin	laminins	tsol_gb	4.0	11854.0	3.374		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia solium	GenBank annotation	A		7.0	1	
+adhesion	laminin	laminins	tsag	5.0	13160.0	3.799		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia saginata	gene set	A		7.0	2	
+adhesion	laminin	laminins	tasi	5.0	13322.0	3.753		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia asiatica	gene set	A		7.0	3	
+adhesion	laminin	laminins	tmul	5.0	12502.0	3.999		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia multiceps	gene set	A		7.0	4	
+adhesion	laminin	laminins	htae	5.0	11649.0	4.292		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Hydatigera taeniaeformis	gene set	A		7.0	5	
+adhesion	laminin	laminins	emul	5.0	10663.0	4.689		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus multilocularis	gene set	A		7.0	6	
+adhesion	laminin	laminins	egra	5.0	9985.0	5.008		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus granulosus	gene set	A		7.0	7	
+adhesion	laminin	laminins	hmic	5.0	10139.0	4.931		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Hymenolepis microstoma	gene set	A		7.0	8	
+adhesion	laminin	laminins	mcor	4.0	14704.0	2.72		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Mesocestoides corti	gene set	A		7.0	9	
+adhesion	laminin	laminins	sman	6.0	9896.0	6.063		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Schistosoma mansoni	gene set	A		7.0	10	
+adhesion	laminin	laminins	smed	11.0	17294.0	6.361		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Schmidtea mediterranea	gene set	A		7.0	11	
+adhesion	laminin	laminins	mlig	25.0	49013.0	5.101		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Macrostomum lignano	gene set	A		7.0	12	
+adhesion	laminin	laminins	hsap	19.0	20647.0	9.202		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Homo sapiens	gene set	A		7.0	13	
+adhesion	laminin	laminins	sscr	20.0	22800.0	8.772		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Sus scrofa	gene set	A		7.0	14	
+adhesion	fibronectin_matrix	fibronectin type I proteins	tsol_wbps	0.0	12356.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	WBPS19 gene set	A		8.0	0	
+adhesion	fibronectin_matrix	fibronectin type I proteins	tsol_gb	0.0	11854.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	GenBank annotation	A		8.0	1	
+adhesion	fibronectin_matrix	fibronectin type I proteins	tsag	0.0	13160.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia saginata	gene set	A		8.0	2	
+adhesion	fibronectin_matrix	fibronectin type I proteins	tasi	0.0	13322.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia asiatica	gene set	A		8.0	3	
+adhesion	fibronectin_matrix	fibronectin type I proteins	tmul	0.0	12502.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia multiceps	gene set	A		8.0	4	
+adhesion	fibronectin_matrix	fibronectin type I proteins	htae	0.0	11649.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hydatigera taeniaeformis	gene set	A		8.0	5	
+adhesion	fibronectin_matrix	fibronectin type I proteins	emul	0.0	10663.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus multilocularis	gene set	A		8.0	6	
+adhesion	fibronectin_matrix	fibronectin type I proteins	egra	0.0	9985.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus granulosus	gene set	A		8.0	7	
+adhesion	fibronectin_matrix	fibronectin type I proteins	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		8.0	8	
+adhesion	fibronectin_matrix	fibronectin type I proteins	mcor	0.0	14704.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Mesocestoides corti	gene set	A		8.0	9	
+adhesion	fibronectin_matrix	fibronectin type I proteins	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		8.0	10	
+adhesion	fibronectin_matrix	fibronectin type I proteins	smed	0.0	17294.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schmidtea mediterranea	gene set	A		8.0	11	
+adhesion	fibronectin_matrix	fibronectin type I proteins	mlig	0.0	49013.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Macrostomum lignano	gene set	A		8.0	12	
+adhesion	fibronectin_matrix	fibronectin type I proteins	hsap	4.0	20647.0	1.937		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Homo sapiens	gene set	A		8.0	13	
+adhesion	fibronectin_matrix	fibronectin type I proteins	sscr	6.0	22800.0	2.632		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Sus scrofa	gene set	A		8.0	14	
+adhesion	aggrecan_link	link-module proteins	tsol_wbps	0.0	12356.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	WBPS19 gene set	A		9.0	0	
+adhesion	aggrecan_link	link-module proteins	tsol_gb	0.0	11854.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	GenBank annotation	A		9.0	1	
+adhesion	aggrecan_link	link-module proteins	tsag	0.0	13160.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia saginata	gene set	A		9.0	2	
+adhesion	aggrecan_link	link-module proteins	tasi	0.0	13322.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia asiatica	gene set	A		9.0	3	
+adhesion	aggrecan_link	link-module proteins	tmul	0.0	12502.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia multiceps	gene set	A		9.0	4	
+adhesion	aggrecan_link	link-module proteins	htae	0.0	11649.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hydatigera taeniaeformis	gene set	A		9.0	5	
+adhesion	aggrecan_link	link-module proteins	emul	0.0	10663.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus multilocularis	gene set	A		9.0	6	
+adhesion	aggrecan_link	link-module proteins	egra	0.0	9985.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus granulosus	gene set	A		9.0	7	
+adhesion	aggrecan_link	link-module proteins	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		9.0	8	
+adhesion	aggrecan_link	link-module proteins	mcor	0.0	14704.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Mesocestoides corti	gene set	A		9.0	9	
+adhesion	aggrecan_link	link-module proteins	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		9.0	10	
+adhesion	aggrecan_link	link-module proteins	smed	0.0	17294.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schmidtea mediterranea	gene set	A		9.0	11	
+adhesion	aggrecan_link	link-module proteins	mlig	0.0	49013.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Macrostomum lignano	gene set	A		9.0	12	
+adhesion	aggrecan_link	link-module proteins	hsap	14.0	20647.0	6.781		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Homo sapiens	gene set	A		9.0	13	
+adhesion	aggrecan_link	link-module proteins	sscr	15.0	22800.0	6.579		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Sus scrofa	gene set	A		9.0	14	
+adhesion	galectin	galectins	tsol_wbps	2.0	12356.0	1.619		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia solium	WBPS19 gene set	A		10.0	0	
+adhesion	galectin	galectins	tsol_gb	2.0	11854.0	1.687		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia solium	GenBank annotation	A		10.0	1	
+adhesion	galectin	galectins	tsag	2.0	13160.0	1.52		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia saginata	gene set	A		10.0	2	
+adhesion	galectin	galectins	tasi	2.0	13322.0	1.501		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia asiatica	gene set	A		10.0	3	
+adhesion	galectin	galectins	tmul	2.0	12502.0	1.6		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Taenia multiceps	gene set	A		10.0	4	
+adhesion	galectin	galectins	htae	2.0	11649.0	1.717		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Hydatigera taeniaeformis	gene set	A		10.0	5	
+adhesion	galectin	galectins	emul	1.0	10663.0	0.938		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Echinococcus multilocularis	gene set	A		10.0	6	
+adhesion	galectin	galectins	egra	1.0	9985.0	1.002		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Echinococcus granulosus	gene set	A		10.0	7	
+adhesion	galectin	galectins	hmic	2.0	10139.0	1.973		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Hymenolepis microstoma	gene set	A		10.0	8	
+adhesion	galectin	galectins	mcor	2.0	14704.0	1.36		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Mesocestoides corti	gene set	A		10.0	9	
+adhesion	galectin	galectins	sman	2.0	9896.0	2.021		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Schistosoma mansoni	gene set	A		10.0	10	
+adhesion	galectin	galectins	smed	2.0	17294.0	1.156		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Schmidtea mediterranea	gene set	A		10.0	11	
+adhesion	galectin	galectins	mlig	10.0	49013.0	2.04		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Macrostomum lignano	gene set	A		10.0	12	
+adhesion	galectin	galectins	hsap	16.0	20647.0	7.749		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Homo sapiens	gene set	A		10.0	13	
+adhesion	galectin	galectins	sscr	15.0	22800.0	6.579		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Sus scrofa	gene set	A		10.0	14	
+adhesion	lectin_ctype	C-type lectin-like proteins	tsol_wbps	4.0	12356.0	3.237		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia solium	WBPS19 gene set	A		11.0	0	
+adhesion	lectin_ctype	C-type lectin-like proteins	tsol_gb	4.0	11854.0	3.374		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia solium	GenBank annotation	A		11.0	1	
+adhesion	lectin_ctype	C-type lectin-like proteins	tsag	5.0	13160.0	3.799		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia saginata	gene set	A		11.0	2	
+adhesion	lectin_ctype	C-type lectin-like proteins	tasi	4.0	13322.0	3.003		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia asiatica	gene set	A		11.0	3	
+adhesion	lectin_ctype	C-type lectin-like proteins	tmul	4.0	12502.0	3.199		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia multiceps	gene set	A		11.0	4	
+adhesion	lectin_ctype	C-type lectin-like proteins	htae	2.0	11649.0	1.717		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Hydatigera taeniaeformis	gene set	A		11.0	5	
+adhesion	lectin_ctype	C-type lectin-like proteins	emul	5.0	10663.0	4.689		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus multilocularis	gene set	A		11.0	6	
+adhesion	lectin_ctype	C-type lectin-like proteins	egra	6.0	9985.0	6.009		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Echinococcus granulosus	gene set	A		11.0	7	
+adhesion	lectin_ctype	C-type lectin-like proteins	hmic	5.0	10139.0	4.931		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Hymenolepis microstoma	gene set	A		11.0	8	
+adhesion	lectin_ctype	C-type lectin-like proteins	mcor	7.0	14704.0	4.761		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Mesocestoides corti	gene set	A		11.0	9	
+adhesion	lectin_ctype	C-type lectin-like proteins	sman	8.0	9896.0	8.084		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Schistosoma mansoni	gene set	A		11.0	10	
+adhesion	lectin_ctype	C-type lectin-like proteins	smed	49.0	17294.0	28.334		census_counts (definition permissive, multilabel)	value	28	per_10k_genes	Schmidtea mediterranea	gene set	A		11.0	11	
+adhesion	lectin_ctype	C-type lectin-like proteins	mlig	129.0	49013.0	26.32		census_counts (definition permissive, multilabel)	value	26	per_10k_genes	Macrostomum lignano	gene set	A		11.0	12	
+adhesion	lectin_ctype	C-type lectin-like proteins	hsap	86.0	20647.0	41.653		census_counts (definition permissive, multilabel)	value	42	per_10k_genes	Homo sapiens	gene set	A		11.0	13	
+adhesion	lectin_ctype	C-type lectin-like proteins	sscr	91.0	22800.0	39.912		census_counts (definition permissive, multilabel)	value	40	per_10k_genes	Sus scrofa	gene set	A		11.0	14	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	tsol_wbps	0.0	12356.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	WBPS19 gene set	A		12.0	0	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	tsol_gb	0.0	11854.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	GenBank annotation	A		12.0	1	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	tsag	0.0	13160.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia saginata	gene set	A		12.0	2	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	tasi	0.0	13322.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia asiatica	gene set	A		12.0	3	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	tmul	0.0	12502.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia multiceps	gene set	A		12.0	4	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	htae	0.0	11649.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hydatigera taeniaeformis	gene set	A		12.0	5	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	emul	0.0	10663.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus multilocularis	gene set	A		12.0	6	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	egra	0.0	9985.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus granulosus	gene set	A		12.0	7	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		12.0	8	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	mcor	0.0	14704.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Mesocestoides corti	gene set	A		12.0	9	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		12.0	10	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	smed	0.0	17294.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schmidtea mediterranea	gene set	A		12.0	11	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	mlig	0.0	49013.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Macrostomum lignano	gene set	A		12.0	12	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	hsap	0.0	20647.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Homo sapiens	gene set	A		12.0	13	
+adhesion	prok_invasin_intimin	prokaryotic invasin/intimin family	sscr	0.0	22800.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Sus scrofa	gene set	A		12.0	14	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	tsol_wbps	0.0	12356.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	WBPS19 gene set	A		13.0	0	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	tsol_gb	0.0	11854.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	GenBank annotation	A		13.0	1	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	tsag	0.0	13160.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia saginata	gene set	A		13.0	2	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	tasi	0.0	13322.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia asiatica	gene set	A		13.0	3	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	tmul	0.0	12502.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia multiceps	gene set	A		13.0	4	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	htae	0.0	11649.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hydatigera taeniaeformis	gene set	A		13.0	5	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	emul	0.0	10663.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus multilocularis	gene set	A		13.0	6	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	egra	0.0	9985.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus granulosus	gene set	A		13.0	7	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		13.0	8	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	mcor	0.0	14704.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Mesocestoides corti	gene set	A		13.0	9	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		13.0	10	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	smed	0.0	17294.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schmidtea mediterranea	gene set	A		13.0	11	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	mlig	0.0	49013.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Macrostomum lignano	gene set	A		13.0	12	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	hsap	0.0	20647.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Homo sapiens	gene set	A		13.0	13	
+adhesion	prok_adhesin	bacterial fimbrial, TAA, MSCRAMM, FadA domains	sscr	0.0	22800.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Sus scrofa	gene set	A		13.0	14	
+adhesion	collagen	collagens	tsol_wbps	12.0	12356.0	9.712		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Taenia solium	WBPS19 gene set	A		14.0	0	
+adhesion	collagen	collagens	tsol_gb	12.0	11854.0	10.123		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Taenia solium	GenBank annotation	A		14.0	1	
+adhesion	collagen	collagens	tsag	11.0	13160.0	8.359		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia saginata	gene set	A		14.0	2	
+adhesion	collagen	collagens	tasi	11.0	13322.0	8.257		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia asiatica	gene set	A		14.0	3	
+adhesion	collagen	collagens	tmul	10.0	12502.0	7.999		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia multiceps	gene set	A		14.0	4	
+adhesion	collagen	collagens	htae	18.0	11649.0	15.452		census_counts (definition permissive, multilabel)	value	15	per_10k_genes	Hydatigera taeniaeformis	gene set	A		14.0	5	
+adhesion	collagen	collagens	emul	11.0	10663.0	10.316		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Echinococcus multilocularis	gene set	A		14.0	6	
+adhesion	collagen	collagens	egra	9.0	9985.0	9.014		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Echinococcus granulosus	gene set	A		14.0	7	
+adhesion	collagen	collagens	hmic	13.0	10139.0	12.822		census_counts (definition permissive, multilabel)	value	13	per_10k_genes	Hymenolepis microstoma	gene set	A		14.0	8	
+adhesion	collagen	collagens	mcor	11.0	14704.0	7.481		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Mesocestoides corti	gene set	A		14.0	9	
+adhesion	collagen	collagens	sman	13.0	9896.0	13.137		census_counts (definition permissive, multilabel)	value	13	per_10k_genes	Schistosoma mansoni	gene set	A		14.0	10	
+adhesion	collagen	collagens	smed	21.0	17294.0	12.143		census_counts (definition permissive, multilabel)	value	12	per_10k_genes	Schmidtea mediterranea	gene set	A		14.0	11	
+adhesion	collagen	collagens	mlig	50.0	49013.0	10.201		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Macrostomum lignano	gene set	A		14.0	12	
+adhesion	collagen	collagens	hsap	85.0	20647.0	41.168		census_counts (definition permissive, multilabel)	value	41	per_10k_genes	Homo sapiens	gene set	A		14.0	13	
+adhesion	collagen	collagens	sscr	90.0	22800.0	39.474		census_counts (definition permissive, multilabel)	value	39	per_10k_genes	Sus scrofa	gene set	A		14.0	14	
+adhesion	alpha_catulin	alpha-catulin	tsol_wbps	0.0	12356.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	WBPS19 gene set	A		15.0	0	
+adhesion	alpha_catulin	alpha-catulin	tsol_gb	0.0	11854.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia solium	GenBank annotation	A		15.0	1	
+adhesion	alpha_catulin	alpha-catulin	tsag	0.0	13160.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia saginata	gene set	A		15.0	2	
+adhesion	alpha_catulin	alpha-catulin	tasi	0.0	13322.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia asiatica	gene set	A		15.0	3	
+adhesion	alpha_catulin	alpha-catulin	tmul	0.0	12502.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Taenia multiceps	gene set	A		15.0	4	
+adhesion	alpha_catulin	alpha-catulin	htae	0.0	11649.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hydatigera taeniaeformis	gene set	A		15.0	5	
+adhesion	alpha_catulin	alpha-catulin	emul	0.0	10663.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus multilocularis	gene set	A		15.0	6	
+adhesion	alpha_catulin	alpha-catulin	egra	0.0	9985.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Echinococcus granulosus	gene set	A		15.0	7	
+adhesion	alpha_catulin	alpha-catulin	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		15.0	8	
+adhesion	alpha_catulin	alpha-catulin	mcor	0.0	14704.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Mesocestoides corti	gene set	A		15.0	9	
+adhesion	alpha_catulin	alpha-catulin	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		15.0	10	
+adhesion	alpha_catulin	alpha-catulin	smed	1.0	17294.0	0.578		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Schmidtea mediterranea	gene set	A		15.0	11	
+adhesion	alpha_catulin	alpha-catulin	mlig	3.0	49013.0	0.612		census_counts (definition permissive, multilabel)	value	1	per_10k_genes	Macrostomum lignano	gene set	A		15.0	12	
+adhesion	alpha_catulin	alpha-catulin	hsap	1.0	20647.0	0.484		census_counts (definition permissive, multilabel)	value	<1	per_10k_genes	Homo sapiens	gene set	A		15.0	13	
+adhesion	alpha_catulin	alpha-catulin	sscr	0.0	22800.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Sus scrofa	gene set	A		15.0	14	
+adhesion	catenin	catenins	tsol_wbps	4.0	12356.0	3.237		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia solium	WBPS19 gene set	A		16.0	0	
+adhesion	catenin	catenins	tsol_gb	4.0	11854.0	3.374		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia solium	GenBank annotation	A		16.0	1	
+adhesion	catenin	catenins	tsag	4.0	13160.0	3.04		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia saginata	gene set	A		16.0	2	
+adhesion	catenin	catenins	tasi	4.0	13322.0	3.003		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia asiatica	gene set	A		16.0	3	
+adhesion	catenin	catenins	tmul	5.0	12502.0	3.999		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia multiceps	gene set	A		16.0	4	
+adhesion	catenin	catenins	htae	5.0	11649.0	4.292		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Hydatigera taeniaeformis	gene set	A		16.0	5	
+adhesion	catenin	catenins	emul	5.0	10663.0	4.689		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus multilocularis	gene set	A		16.0	6	
+adhesion	catenin	catenins	egra	8.0	9985.0	8.012		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Echinococcus granulosus	gene set	A		16.0	7	
+adhesion	catenin	catenins	hmic	5.0	10139.0	4.931		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Hymenolepis microstoma	gene set	A		16.0	8	
+adhesion	catenin	catenins	mcor	5.0	14704.0	3.4		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Mesocestoides corti	gene set	A		16.0	9	
+adhesion	catenin	catenins	sman	5.0	9896.0	5.053		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Schistosoma mansoni	gene set	A		16.0	10	
+adhesion	catenin	catenins	smed	5.0	17294.0	2.891		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Schmidtea mediterranea	gene set	A		16.0	11	
+adhesion	catenin	catenins	mlig	21.0	49013.0	4.285		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Macrostomum lignano	gene set	A		16.0	12	
+adhesion	catenin	catenins	hsap	9.0	20647.0	4.359		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Homo sapiens	gene set	A		16.0	13	
+adhesion	catenin	catenins	sscr	10.0	22800.0	4.386		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Sus scrofa	gene set	A		16.0	14	
+adhesion	vinculin_talin	vinculin and talin	tsol_wbps	5.0	12356.0	4.047		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia solium	WBPS19 gene set	A		17.0	0	
+adhesion	vinculin_talin	vinculin and talin	tsol_gb	5.0	11854.0	4.218		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia solium	GenBank annotation	A		17.0	1	
+adhesion	vinculin_talin	vinculin and talin	tsag	4.0	13160.0	3.04		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia saginata	gene set	A		17.0	2	
+adhesion	vinculin_talin	vinculin and talin	tasi	4.0	13322.0	3.003		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia asiatica	gene set	A		17.0	3	
+adhesion	vinculin_talin	vinculin and talin	tmul	4.0	12502.0	3.199		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia multiceps	gene set	A		17.0	4	
+adhesion	vinculin_talin	vinculin and talin	htae	3.0	11649.0	2.575		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Hydatigera taeniaeformis	gene set	A		17.0	5	
+adhesion	vinculin_talin	vinculin and talin	emul	5.0	10663.0	4.689		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus multilocularis	gene set	A		17.0	6	
+adhesion	vinculin_talin	vinculin and talin	egra	5.0	9985.0	5.008		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus granulosus	gene set	A		17.0	7	
+adhesion	vinculin_talin	vinculin and talin	hmic	4.0	10139.0	3.945		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Hymenolepis microstoma	gene set	A		17.0	8	
+adhesion	vinculin_talin	vinculin and talin	mcor	6.0	14704.0	4.081		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Mesocestoides corti	gene set	A		17.0	9	
+adhesion	vinculin_talin	vinculin and talin	sman	4.0	9896.0	4.042		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Schistosoma mansoni	gene set	A		17.0	10	
+adhesion	vinculin_talin	vinculin and talin	smed	5.0	17294.0	2.891		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Schmidtea mediterranea	gene set	A		17.0	11	
+adhesion	vinculin_talin	vinculin and talin	mlig	12.0	49013.0	2.448		census_counts (definition permissive, multilabel)	value	2	per_10k_genes	Macrostomum lignano	gene set	A		17.0	12	
+adhesion	vinculin_talin	vinculin and talin	hsap	7.0	20647.0	3.39		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Homo sapiens	gene set	A		17.0	13	
+adhesion	vinculin_talin	vinculin and talin	sscr	8.0	22800.0	3.509		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Sus scrofa	gene set	A		17.0	14	
+adhesion	tsp1	TSP1-repeat proteins	tsol_wbps	15.0	12356.0	12.14		census_counts (definition permissive, multilabel)	value	12	per_10k_genes	Taenia solium	WBPS19 gene set	A		18.0	0	
+adhesion	tsp1	TSP1-repeat proteins	tsol_gb	13.0	11854.0	10.967		census_counts (definition permissive, multilabel)	value	11	per_10k_genes	Taenia solium	GenBank annotation	A		18.0	1	
+adhesion	tsp1	TSP1-repeat proteins	tsag	13.0	13160.0	9.878		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Taenia saginata	gene set	A		18.0	2	
+adhesion	tsp1	TSP1-repeat proteins	tasi	11.0	13322.0	8.257		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Taenia asiatica	gene set	A		18.0	3	
+adhesion	tsp1	TSP1-repeat proteins	tmul	12.0	12502.0	9.598		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Taenia multiceps	gene set	A		18.0	4	
+adhesion	tsp1	TSP1-repeat proteins	htae	11.0	11649.0	9.443		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Hydatigera taeniaeformis	gene set	A		18.0	5	
+adhesion	tsp1	TSP1-repeat proteins	emul	11.0	10663.0	10.316		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Echinococcus multilocularis	gene set	A		18.0	6	
+adhesion	tsp1	TSP1-repeat proteins	egra	10.0	9985.0	10.015		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Echinococcus granulosus	gene set	A		18.0	7	
+adhesion	tsp1	TSP1-repeat proteins	hmic	14.0	10139.0	13.808		census_counts (definition permissive, multilabel)	value	14	per_10k_genes	Hymenolepis microstoma	gene set	A		18.0	8	
+adhesion	tsp1	TSP1-repeat proteins	mcor	13.0	14704.0	8.841		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Mesocestoides corti	gene set	A		18.0	9	
+adhesion	tsp1	TSP1-repeat proteins	sman	17.0	9896.0	17.179		census_counts (definition permissive, multilabel)	value	17	per_10k_genes	Schistosoma mansoni	gene set	A		18.0	10	
+adhesion	tsp1	TSP1-repeat proteins	smed	33.0	17294.0	19.082		census_counts (definition permissive, multilabel)	value	19	per_10k_genes	Schmidtea mediterranea	gene set	A		18.0	11	
+adhesion	tsp1	TSP1-repeat proteins	mlig	88.0	49013.0	17.954		census_counts (definition permissive, multilabel)	value	18	per_10k_genes	Macrostomum lignano	gene set	A		18.0	12	
+adhesion	tsp1	TSP1-repeat proteins	hsap	65.0	20647.0	31.482		census_counts (definition permissive, multilabel)	value	31	per_10k_genes	Homo sapiens	gene set	A		18.0	13	
+adhesion	tsp1	TSP1-repeat proteins	sscr	66.0	22800.0	28.947		census_counts (definition permissive, multilabel)	value	29	per_10k_genes	Sus scrofa	gene set	A		18.0	14	
+adhesion	cub	CUB-domain proteins	tsol_wbps	6.0	12356.0	4.856		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Taenia solium	WBPS19 gene set	A		19.0	0	
+adhesion	cub	CUB-domain proteins	tsol_gb	6.0	11854.0	5.062		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Taenia solium	GenBank annotation	A		19.0	1	
+adhesion	cub	CUB-domain proteins	tsag	6.0	13160.0	4.559		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Taenia saginata	gene set	A		19.0	2	
+adhesion	cub	CUB-domain proteins	tasi	7.0	13322.0	5.254		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Taenia asiatica	gene set	A		19.0	3	
+adhesion	cub	CUB-domain proteins	tmul	6.0	12502.0	4.799		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Taenia multiceps	gene set	A		19.0	4	
+adhesion	cub	CUB-domain proteins	htae	10.0	11649.0	8.584		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Hydatigera taeniaeformis	gene set	A		19.0	5	
+adhesion	cub	CUB-domain proteins	emul	5.0	10663.0	4.689		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Echinococcus multilocularis	gene set	A		19.0	6	
+adhesion	cub	CUB-domain proteins	egra	4.0	9985.0	4.006		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Echinococcus granulosus	gene set	A		19.0	7	
+adhesion	cub	CUB-domain proteins	hmic	9.0	10139.0	8.877		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Hymenolepis microstoma	gene set	A		19.0	8	
+adhesion	cub	CUB-domain proteins	mcor	6.0	14704.0	4.081		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Mesocestoides corti	gene set	A		19.0	9	
+adhesion	cub	CUB-domain proteins	sman	8.0	9896.0	8.084		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Schistosoma mansoni	gene set	A		19.0	10	
+adhesion	cub	CUB-domain proteins	smed	13.0	17294.0	7.517		census_counts (definition permissive, multilabel)	value	8	per_10k_genes	Schmidtea mediterranea	gene set	A		19.0	11	
+adhesion	cub	CUB-domain proteins	mlig	87.0	49013.0	17.75		census_counts (definition permissive, multilabel)	value	18	per_10k_genes	Macrostomum lignano	gene set	A		19.0	12	
+adhesion	cub	CUB-domain proteins	hsap	51.0	20647.0	24.701		census_counts (definition permissive, multilabel)	value	25	per_10k_genes	Homo sapiens	gene set	A		19.0	13	
+adhesion	cub	CUB-domain proteins	sscr	63.0	22800.0	27.632		census_counts (definition permissive, multilabel)	value	28	per_10k_genes	Sus scrofa	gene set	A		19.0	14	
+adhesion	ldla	LDL-receptor class A proteins	tsol_wbps	19.0	12356.0	15.377		census_counts (definition permissive, multilabel)	value	15	per_10k_genes	Taenia solium	WBPS19 gene set	A		20.0	0	
+adhesion	ldla	LDL-receptor class A proteins	tsol_gb	17.0	11854.0	14.341		census_counts (definition permissive, multilabel)	value	14	per_10k_genes	Taenia solium	GenBank annotation	A		20.0	1	
+adhesion	ldla	LDL-receptor class A proteins	tsag	13.0	13160.0	9.878		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Taenia saginata	gene set	A		20.0	2	
+adhesion	ldla	LDL-receptor class A proteins	tasi	22.0	13322.0	16.514		census_counts (definition permissive, multilabel)	value	17	per_10k_genes	Taenia asiatica	gene set	A		20.0	3	
+adhesion	ldla	LDL-receptor class A proteins	tmul	15.0	12502.0	11.998		census_counts (definition permissive, multilabel)	value	12	per_10k_genes	Taenia multiceps	gene set	A		20.0	4	
+adhesion	ldla	LDL-receptor class A proteins	htae	12.0	11649.0	10.301		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Hydatigera taeniaeformis	gene set	A		20.0	5	
+adhesion	ldla	LDL-receptor class A proteins	emul	14.0	10663.0	13.13		census_counts (definition permissive, multilabel)	value	13	per_10k_genes	Echinococcus multilocularis	gene set	A		20.0	6	
+adhesion	ldla	LDL-receptor class A proteins	egra	13.0	9985.0	13.02		census_counts (definition permissive, multilabel)	value	13	per_10k_genes	Echinococcus granulosus	gene set	A		20.0	7	
+adhesion	ldla	LDL-receptor class A proteins	hmic	15.0	10139.0	14.794		census_counts (definition permissive, multilabel)	value	15	per_10k_genes	Hymenolepis microstoma	gene set	A		20.0	8	
+adhesion	ldla	LDL-receptor class A proteins	mcor	15.0	14704.0	10.201		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Mesocestoides corti	gene set	A		20.0	9	
+adhesion	ldla	LDL-receptor class A proteins	sman	9.0	9896.0	9.095		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Schistosoma mansoni	gene set	A		20.0	10	
+adhesion	ldla	LDL-receptor class A proteins	smed	34.0	17294.0	19.66		census_counts (definition permissive, multilabel)	value	20	per_10k_genes	Schmidtea mediterranea	gene set	A		20.0	11	
+adhesion	ldla	LDL-receptor class A proteins	mlig	89.0	49013.0	18.158		census_counts (definition permissive, multilabel)	value	18	per_10k_genes	Macrostomum lignano	gene set	A		20.0	12	
+adhesion	ldla	LDL-receptor class A proteins	hsap	47.0	20647.0	22.764		census_counts (definition permissive, multilabel)	value	23	per_10k_genes	Homo sapiens	gene set	A		20.0	13	
+adhesion	ldla	LDL-receptor class A proteins	sscr	50.0	22800.0	21.93		census_counts (definition permissive, multilabel)	value	22	per_10k_genes	Sus scrofa	gene set	A		20.0	14	
+adhesion	vwa	VWA-domain proteins	tsol_wbps	5.0	12356.0	4.047		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Taenia solium	WBPS19 gene set	A		21.0	0	
+adhesion	vwa	VWA-domain proteins	tsol_gb	4.0	11854.0	3.374		census_counts (definition permissive, multilabel)	value	3	per_10k_genes	Taenia solium	GenBank annotation	A		21.0	1	
+adhesion	vwa	VWA-domain proteins	tsag	8.0	13160.0	6.079		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Taenia saginata	gene set	A		21.0	2	
+adhesion	vwa	VWA-domain proteins	tasi	8.0	13322.0	6.005		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Taenia asiatica	gene set	A		21.0	3	
+adhesion	vwa	VWA-domain proteins	tmul	8.0	12502.0	6.399		census_counts (definition permissive, multilabel)	value	6	per_10k_genes	Taenia multiceps	gene set	A		21.0	4	
+adhesion	vwa	VWA-domain proteins	htae	5.0	11649.0	4.292		census_counts (definition permissive, multilabel)	value	4	per_10k_genes	Hydatigera taeniaeformis	gene set	A		21.0	5	
+adhesion	vwa	VWA-domain proteins	emul	7.0	10663.0	6.565		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Echinococcus multilocularis	gene set	A		21.0	6	
+adhesion	vwa	VWA-domain proteins	egra	7.0	9985.0	7.011		census_counts (definition permissive, multilabel)	value	7	per_10k_genes	Echinococcus granulosus	gene set	A		21.0	7	
+adhesion	vwa	VWA-domain proteins	hmic	10.0	10139.0	9.863		census_counts (definition permissive, multilabel)	value	10	per_10k_genes	Hymenolepis microstoma	gene set	A		21.0	8	
+adhesion	vwa	VWA-domain proteins	mcor	8.0	14704.0	5.441		census_counts (definition permissive, multilabel)	value	5	per_10k_genes	Mesocestoides corti	gene set	A		21.0	9	
+adhesion	vwa	VWA-domain proteins	sman	9.0	9896.0	9.095		census_counts (definition permissive, multilabel)	value	9	per_10k_genes	Schistosoma mansoni	gene set	A		21.0	10	
+adhesion	vwa	VWA-domain proteins	smed	30.0	17294.0	17.347		census_counts (definition permissive, multilabel)	value	17	per_10k_genes	Schmidtea mediterranea	gene set	A		21.0	11	
+adhesion	vwa	VWA-domain proteins	mlig	164.0	49013.0	33.461		census_counts (definition permissive, multilabel)	value	33	per_10k_genes	Macrostomum lignano	gene set	A		21.0	12	
+adhesion	vwa	VWA-domain proteins	hsap	72.0	20647.0	34.872		census_counts (definition permissive, multilabel)	value	35	per_10k_genes	Homo sapiens	gene set	A		21.0	13	
+adhesion	vwa	VWA-domain proteins	sscr	72.0	22800.0	31.579		census_counts (definition permissive, multilabel)	value	32	per_10k_genes	Sus scrofa	gene set	A		21.0	14	
+adhesion	igsf	Ig-superfamily proteins	tsol_wbps	87.0	12356.0	70.411		census_counts (definition permissive, multilabel)	value	70	per_10k_genes	Taenia solium	WBPS19 gene set	A		22.0	0	
+adhesion	igsf	Ig-superfamily proteins	tsol_gb	86.0	11854.0	72.549		census_counts (definition permissive, multilabel)	value	73	per_10k_genes	Taenia solium	GenBank annotation	A		22.0	1	
+adhesion	igsf	Ig-superfamily proteins	tsag	68.0	13160.0	51.672		census_counts (definition permissive, multilabel)	value	52	per_10k_genes	Taenia saginata	gene set	A		22.0	2	
+adhesion	igsf	Ig-superfamily proteins	tasi	69.0	13322.0	51.794		census_counts (definition permissive, multilabel)	value	52	per_10k_genes	Taenia asiatica	gene set	A		22.0	3	
+adhesion	igsf	Ig-superfamily proteins	tmul	54.0	12502.0	43.193		census_counts (definition permissive, multilabel)	value	43	per_10k_genes	Taenia multiceps	gene set	A		22.0	4	
+adhesion	igsf	Ig-superfamily proteins	htae	79.0	11649.0	67.817		census_counts (definition permissive, multilabel)	value	68	per_10k_genes	Hydatigera taeniaeformis	gene set	A		22.0	5	
+adhesion	igsf	Ig-superfamily proteins	emul	66.0	10663.0	61.896		census_counts (definition permissive, multilabel)	value	62	per_10k_genes	Echinococcus multilocularis	gene set	A		22.0	6	
+adhesion	igsf	Ig-superfamily proteins	egra	61.0	9985.0	61.092		census_counts (definition permissive, multilabel)	value	61	per_10k_genes	Echinococcus granulosus	gene set	A		22.0	7	
+adhesion	igsf	Ig-superfamily proteins	hmic	74.0	10139.0	72.986		census_counts (definition permissive, multilabel)	value	73	per_10k_genes	Hymenolepis microstoma	gene set	A		22.0	8	
+adhesion	igsf	Ig-superfamily proteins	mcor	88.0	14704.0	59.848		census_counts (definition permissive, multilabel)	value	60	per_10k_genes	Mesocestoides corti	gene set	A		22.0	9	
+adhesion	igsf	Ig-superfamily proteins	sman	77.0	9896.0	77.809		census_counts (definition permissive, multilabel)	value	78	per_10k_genes	Schistosoma mansoni	gene set	A		22.0	10	
+adhesion	igsf	Ig-superfamily proteins	smed	142.0	17294.0	82.109		census_counts (definition permissive, multilabel)	value	82	per_10k_genes	Schmidtea mediterranea	gene set	A		22.0	11	
+adhesion	igsf	Ig-superfamily proteins	mlig	253.0	49013.0	51.619		census_counts (definition permissive, multilabel)	value	52	per_10k_genes	Macrostomum lignano	gene set	A		22.0	12	
+adhesion	igsf	Ig-superfamily proteins	hsap	736.0	20647.0	356.468		census_counts (definition permissive, multilabel)	value	356	per_10k_genes	Homo sapiens	gene set	A		22.0	13	
+adhesion	igsf	Ig-superfamily proteins	sscr	570.0	22800.0	250.0		census_counts (definition permissive, multilabel)	value	250	per_10k_genes	Sus scrofa	gene set	A		22.0	14	
+adhesion	fn3	FnIII-domain proteins	tsol_wbps	95.0	12356.0	76.886		census_counts (definition permissive, multilabel)	value	77	per_10k_genes	Taenia solium	WBPS19 gene set	A		23.0	0	
+adhesion	fn3	FnIII-domain proteins	tsol_gb	94.0	11854.0	79.298		census_counts (definition permissive, multilabel)	value	79	per_10k_genes	Taenia solium	GenBank annotation	A		23.0	1	
+adhesion	fn3	FnIII-domain proteins	tsag	174.0	13160.0	132.219		census_counts (definition permissive, multilabel)	value	132	per_10k_genes	Taenia saginata	gene set	A		23.0	2	
+adhesion	fn3	FnIII-domain proteins	tasi	159.0	13322.0	119.351		census_counts (definition permissive, multilabel)	value	119	per_10k_genes	Taenia asiatica	gene set	A		23.0	3	
+adhesion	fn3	FnIII-domain proteins	tmul	219.0	12502.0	175.172		census_counts (definition permissive, multilabel)	value	175	per_10k_genes	Taenia multiceps	gene set	A		23.0	4	
+adhesion	fn3	FnIII-domain proteins	htae	92.0	11649.0	78.977		census_counts (definition permissive, multilabel)	value	79	per_10k_genes	Hydatigera taeniaeformis	gene set	A		23.0	5	
+adhesion	fn3	FnIII-domain proteins	emul	42.0	10663.0	39.389		census_counts (definition permissive, multilabel)	value	39	per_10k_genes	Echinococcus multilocularis	gene set	A		23.0	6	
+adhesion	fn3	FnIII-domain proteins	egra	66.0	9985.0	66.099		census_counts (definition permissive, multilabel)	value	66	per_10k_genes	Echinococcus granulosus	gene set	A		23.0	7	
+adhesion	fn3	FnIII-domain proteins	hmic	55.0	10139.0	54.246		census_counts (definition permissive, multilabel)	value	54	per_10k_genes	Hymenolepis microstoma	gene set	A		23.0	8	
+adhesion	fn3	FnIII-domain proteins	mcor	89.0	14704.0	60.528		census_counts (definition permissive, multilabel)	value	61	per_10k_genes	Mesocestoides corti	gene set	A		23.0	9	
+adhesion	fn3	FnIII-domain proteins	sman	37.0	9896.0	37.389		census_counts (definition permissive, multilabel)	value	37	per_10k_genes	Schistosoma mansoni	gene set	A		23.0	10	
+adhesion	fn3	FnIII-domain proteins	smed	64.0	17294.0	37.007		census_counts (definition permissive, multilabel)	value	37	per_10k_genes	Schmidtea mediterranea	gene set	A		23.0	11	
+adhesion	fn3	FnIII-domain proteins	mlig	142.0	49013.0	28.972		census_counts (definition permissive, multilabel)	value	29	per_10k_genes	Macrostomum lignano	gene set	A		23.0	12	
+adhesion	fn3	FnIII-domain proteins	hsap	176.0	20647.0	85.242		census_counts (definition permissive, multilabel)	value	85	per_10k_genes	Homo sapiens	gene set	A		23.0	13	
+adhesion	fn3	FnIII-domain proteins	sscr	177.0	22800.0	77.632		census_counts (definition permissive, multilabel)	value	78	per_10k_genes	Sus scrofa	gene set	A		23.0	14	
+adhesion	egf	EGF-like domain proteins	tsol_wbps	50.0	12356.0	40.466		census_counts (definition permissive, multilabel)	value	40	per_10k_genes	Taenia solium	WBPS19 gene set	A		24.0	0	
+adhesion	egf	EGF-like domain proteins	tsol_gb	48.0	11854.0	40.493		census_counts (definition permissive, multilabel)	value	40	per_10k_genes	Taenia solium	GenBank annotation	A		24.0	1	
+adhesion	egf	EGF-like domain proteins	tsag	45.0	13160.0	34.195		census_counts (definition permissive, multilabel)	value	34	per_10k_genes	Taenia saginata	gene set	A		24.0	2	
+adhesion	egf	EGF-like domain proteins	tasi	45.0	13322.0	33.779		census_counts (definition permissive, multilabel)	value	34	per_10k_genes	Taenia asiatica	gene set	A		24.0	3	
+adhesion	egf	EGF-like domain proteins	tmul	42.0	12502.0	33.595		census_counts (definition permissive, multilabel)	value	34	per_10k_genes	Taenia multiceps	gene set	A		24.0	4	
+adhesion	egf	EGF-like domain proteins	htae	54.0	11649.0	46.356		census_counts (definition permissive, multilabel)	value	46	per_10k_genes	Hydatigera taeniaeformis	gene set	A		24.0	5	
+adhesion	egf	EGF-like domain proteins	emul	40.0	10663.0	37.513		census_counts (definition permissive, multilabel)	value	38	per_10k_genes	Echinococcus multilocularis	gene set	A		24.0	6	
+adhesion	egf	EGF-like domain proteins	egra	43.0	9985.0	43.065		census_counts (definition permissive, multilabel)	value	43	per_10k_genes	Echinococcus granulosus	gene set	A		24.0	7	
+adhesion	egf	EGF-like domain proteins	hmic	52.0	10139.0	51.287		census_counts (definition permissive, multilabel)	value	51	per_10k_genes	Hymenolepis microstoma	gene set	A		24.0	8	
+adhesion	egf	EGF-like domain proteins	mcor	47.0	14704.0	31.964		census_counts (definition permissive, multilabel)	value	32	per_10k_genes	Mesocestoides corti	gene set	A		24.0	9	
+adhesion	egf	EGF-like domain proteins	sman	43.0	9896.0	43.452		census_counts (definition permissive, multilabel)	value	43	per_10k_genes	Schistosoma mansoni	gene set	A		24.0	10	
+adhesion	egf	EGF-like domain proteins	smed	77.0	17294.0	44.524		census_counts (definition permissive, multilabel)	value	45	per_10k_genes	Schmidtea mediterranea	gene set	A		24.0	11	
+adhesion	egf	EGF-like domain proteins	mlig	291.0	49013.0	59.372		census_counts (definition permissive, multilabel)	value	59	per_10k_genes	Macrostomum lignano	gene set	A		24.0	12	
+adhesion	egf	EGF-like domain proteins	hsap	212.0	20647.0	102.678		census_counts (definition permissive, multilabel)	value	103	per_10k_genes	Homo sapiens	gene set	A		24.0	13	
+adhesion	egf	EGF-like domain proteins	sscr	224.0	22800.0	98.246		census_counts (definition permissive, multilabel)	value	98	per_10k_genes	Sus scrofa	gene set	A		24.0	14	
+adhesion	cam_named	CAM proteins (by name)	tsol_wbps	0.0	12356.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia solium	WBPS19 gene set	A		25.0	0	
+adhesion	cam_named	CAM proteins (by name)	tsol_gb	0.0	11854.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia solium	GenBank annotation	A		25.0	1	
+adhesion	cam_named	CAM proteins (by name)	tsag	0.0	13160.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia saginata	gene set	A		25.0	2	
+adhesion	cam_named	CAM proteins (by name)	tasi	0.0	13322.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia asiatica	gene set	A		25.0	3	
+adhesion	cam_named	CAM proteins (by name)	tmul	0.0	12502.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia multiceps	gene set	A		25.0	4	
+adhesion	cam_named	CAM proteins (by name)	htae	0.0	11649.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Hydatigera taeniaeformis	gene set	A		25.0	5	
+adhesion	cam_named	CAM proteins (by name)	emul	0.0	10663.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Echinococcus multilocularis	gene set	A		25.0	6	
+adhesion	cam_named	CAM proteins (by name)	egra	0.0	9985.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Echinococcus granulosus	gene set	A		25.0	7	
+adhesion	cam_named	CAM proteins (by name)	hmic	0.0	10139.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Hymenolepis microstoma	gene set	A		25.0	8	
+adhesion	cam_named	CAM proteins (by name)	mcor	0.0	14704.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Mesocestoides corti	gene set	A		25.0	9	
+adhesion	cam_named	CAM proteins (by name)	sman	0.0	9896.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Schistosoma mansoni	gene set	A		25.0	10	
+adhesion	cam_named	CAM proteins (by name)	smed	0.0	17294.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Schmidtea mediterranea	gene set	A		25.0	11	
+adhesion	cam_named	CAM proteins (by name)	mlig	0.0	49013.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Macrostomum lignano	gene set	A		25.0	12	
+adhesion	cam_named	CAM proteins (by name)	hsap	0.0	20647.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Homo sapiens	gene set	A		25.0	13	
+adhesion	cam_named	CAM proteins (by name)	sscr	0.0	22800.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Sus scrofa	gene set	A		25.0	14	
+adhesion	lectin_other	other lectins (by name)	tsol_wbps	0.0	12356.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia solium	WBPS19 gene set	A		26.0	0	
+adhesion	lectin_other	other lectins (by name)	tsol_gb	0.0	11854.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia solium	GenBank annotation	A		26.0	1	
+adhesion	lectin_other	other lectins (by name)	tsag	0.0	13160.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia saginata	gene set	A		26.0	2	
+adhesion	lectin_other	other lectins (by name)	tasi	0.0	13322.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia asiatica	gene set	A		26.0	3	
+adhesion	lectin_other	other lectins (by name)	tmul	0.0	12502.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Taenia multiceps	gene set	A		26.0	4	
+adhesion	lectin_other	other lectins (by name)	htae	0.0	11649.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Hydatigera taeniaeformis	gene set	A		26.0	5	
+adhesion	lectin_other	other lectins (by name)	emul	0.0	10663.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Echinococcus multilocularis	gene set	A		26.0	6	
+adhesion	lectin_other	other lectins (by name)	egra	0.0	9985.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Echinococcus granulosus	gene set	A		26.0	7	
+adhesion	lectin_other	other lectins (by name)	hmic	0.0	10139.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Hymenolepis microstoma	gene set	A		26.0	8	
+adhesion	lectin_other	other lectins (by name)	mcor	0.0	14704.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Mesocestoides corti	gene set	A		26.0	9	
+adhesion	lectin_other	other lectins (by name)	sman	0.0	9896.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Schistosoma mansoni	gene set	A		26.0	10	
+adhesion	lectin_other	other lectins (by name)	smed	0.0	17294.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Schmidtea mediterranea	gene set	A		26.0	11	
+adhesion	lectin_other	other lectins (by name)	mlig	0.0	49013.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Macrostomum lignano	gene set	A		26.0	12	
+adhesion	lectin_other	other lectins (by name)	hsap	0.0	20647.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Homo sapiens	gene set	A		26.0	13	
+adhesion	lectin_other	other lectins (by name)	sscr	0.0	22800.0	0.0	protein-name route only (no domain accession)	census_counts (definition permissive, multilabel)	not_assessed			Sus scrofa	gene set	A		26.0	14	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	tsol_wbps	70.0	12356.0	56.653		census_counts (definition permissive, multilabel)	value	57	per_10k_genes	Taenia solium	WBPS19 gene set	A		27.0	0	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	tsol_gb	72.0	11854.0	60.739		census_counts (definition permissive, multilabel)	value	61	per_10k_genes	Taenia solium	GenBank annotation	A		27.0	1	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	tsag	131.0	13160.0	99.544		census_counts (definition permissive, multilabel)	value	100	per_10k_genes	Taenia saginata	gene set	A		27.0	2	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	tasi	103.0	13322.0	77.316		census_counts (definition permissive, multilabel)	value	77	per_10k_genes	Taenia asiatica	gene set	A		27.0	3	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	tmul	166.0	12502.0	132.779		census_counts (definition permissive, multilabel)	value	133	per_10k_genes	Taenia multiceps	gene set	A		27.0	4	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	htae	66.0	11649.0	56.657		census_counts (definition permissive, multilabel)	value	57	per_10k_genes	Hydatigera taeniaeformis	gene set	A		27.0	5	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	emul	35.0	10663.0	32.824		census_counts (definition permissive, multilabel)	value	33	per_10k_genes	Echinococcus multilocularis	gene set	A		27.0	6	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	egra	50.0	9985.0	50.075		census_counts (definition permissive, multilabel)	value	50	per_10k_genes	Echinococcus granulosus	gene set	A		27.0	7	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	hmic	55.0	10139.0	54.246		census_counts (definition permissive, multilabel)	value	54	per_10k_genes	Hymenolepis microstoma	gene set	A		27.0	8	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	mcor	89.0	14704.0	60.528		census_counts (definition permissive, multilabel)	value	61	per_10k_genes	Mesocestoides corti	gene set	A		27.0	9	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	sman	37.0	9896.0	37.389		census_counts (definition permissive, multilabel)	value	37	per_10k_genes	Schistosoma mansoni	gene set	A		27.0	10	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	smed	64.0	17294.0	37.007		census_counts (definition permissive, multilabel)	value	37	per_10k_genes	Schmidtea mediterranea	gene set	A		27.0	11	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	mlig	142.0	49013.0	28.972		census_counts (definition permissive, multilabel)	value	29	per_10k_genes	Macrostomum lignano	gene set	A		27.0	12	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	hsap	176.0	20647.0	85.242		census_counts (definition permissive, multilabel)	value	85	per_10k_genes	Homo sapiens	gene set	A		27.0	13	
+adhesion	fn3_excl_onco_antigen	FnIII-domain proteins without OAF units	sscr	177.0	22800.0	77.632		census_counts (definition permissive, multilabel)	value	78	per_10k_genes	Sus scrofa	gene set	A		27.0	14	
+family	taeniid_onco_antigen	OAF	tsol_wbps	42.0	12356.0	33.992		census_counts (definition permissive, multilabel)	value	42		Taenia solium	WBPS19 gene set	A		28.0	0	
+family	taeniid_onco_antigen	OAF	tsol_gb	38.0	11854.0	32.057		census_counts (definition permissive, multilabel)	value	38		Taenia solium	GenBank annotation	A		28.0	1	
+family	taeniid_onco_antigen	OAF	tsag	59.0	13160.0	44.833		census_counts (definition permissive, multilabel)	value	59		Taenia saginata	gene set	A		28.0	2	
+family	taeniid_onco_antigen	OAF	tasi	71.0	13322.0	53.295		census_counts (definition permissive, multilabel)	value	71		Taenia asiatica	gene set	A		28.0	3	
+family	taeniid_onco_antigen	OAF	tmul	86.0	12502.0	68.789		census_counts (definition permissive, multilabel)	value	86		Taenia multiceps	gene set	A		28.0	4	
+family	taeniid_onco_antigen	OAF	htae	36.0	11649.0	30.904		census_counts (definition permissive, multilabel)	value	36		Hydatigera taeniaeformis	gene set	A		28.0	5	
+family	taeniid_onco_antigen	OAF	emul	16.0	10663.0	15.005		census_counts (definition permissive, multilabel)	value	16		Echinococcus multilocularis	gene set	A		28.0	6	
+family	taeniid_onco_antigen	OAF	egra	23.0	9985.0	23.035		census_counts (definition permissive, multilabel)	value	23		Echinococcus granulosus	gene set	A		28.0	7	
+family	taeniid_onco_antigen	OAF	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		28.0	8	
+family	taeniid_onco_antigen	OAF	mcor	0.0	14704.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Mesocestoides corti	gene set	A		28.0	9	
+family	taeniid_onco_antigen	OAF	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		28.0	10	
+family	taeniid_onco_antigen	OAF	smed	0.0	17294.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schmidtea mediterranea	gene set	A		28.0	11	
+family	taeniid_onco_antigen	OAF	mlig	0.0	49013.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Macrostomum lignano	gene set	A		28.0	12	
+family	taeniid_onco_antigen	OAF	hsap	0.0	20647.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Homo sapiens	gene set	A		28.0	13	
+family	taeniid_onco_antigen	OAF	sscr	0.0	22800.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Sus scrofa	gene set	A		28.0	14	
+family	oncA_like_FnIII_group	oncA-like FnIII group	tsol_wbps	18.0	12356.0	14.568		census_counts (definition permissive, multilabel)	value	18		Taenia solium	WBPS19 gene set	A		29.0	0	
+family	oncA_like_FnIII_group	oncA-like FnIII group	tsol_gb	17.0	11854.0	14.341		census_counts (definition permissive, multilabel)	value	17		Taenia solium	GenBank annotation	A		29.0	1	
+family	oncA_like_FnIII_group	oncA-like FnIII group	tsag	70.0	13160.0	53.191		census_counts (definition permissive, multilabel)	value	70		Taenia saginata	gene set	A		29.0	2	
+family	oncA_like_FnIII_group	oncA-like FnIII group	tasi	47.0	13322.0	35.28		census_counts (definition permissive, multilabel)	value	47		Taenia asiatica	gene set	A		29.0	3	
+family	oncA_like_FnIII_group	oncA-like FnIII group	tmul	89.0	12502.0	71.189		census_counts (definition permissive, multilabel)	value	89		Taenia multiceps	gene set	A		29.0	4	
+family	oncA_like_FnIII_group	oncA-like FnIII group	htae	19.0	11649.0	16.31		census_counts (definition permissive, multilabel)	value	19		Hydatigera taeniaeformis	gene set	A		29.0	5	
+family	oncA_like_FnIII_group	oncA-like FnIII group	emul	2.0	10663.0	1.876		census_counts (definition permissive, multilabel)	value	2		Echinococcus multilocularis	gene set	A		29.0	6	
+family	oncA_like_FnIII_group	oncA-like FnIII group	egra	13.0	9985.0	13.02		census_counts (definition permissive, multilabel)	value	13		Echinococcus granulosus	gene set	A		29.0	7	
+family	oncA_like_FnIII_group	oncA-like FnIII group	hmic	0.0	10139.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Hymenolepis microstoma	gene set	A		29.0	8	
+family	oncA_like_FnIII_group	oncA-like FnIII group	mcor	5.0	14704.0	3.4		census_counts (definition permissive, multilabel)	value	5		Mesocestoides corti	gene set	A		29.0	9	
+family	oncA_like_FnIII_group	oncA-like FnIII group	sman	0.0	9896.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schistosoma mansoni	gene set	A		29.0	10	
+family	oncA_like_FnIII_group	oncA-like FnIII group	smed	0.0	17294.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Schmidtea mediterranea	gene set	A		29.0	11	
+family	oncA_like_FnIII_group	oncA-like FnIII group	mlig	0.0	49013.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Macrostomum lignano	gene set	A		29.0	12	
+family	oncA_like_FnIII_group	oncA-like FnIII group	hsap	0.0	20647.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Homo sapiens	gene set	A		29.0	13	
+family	oncA_like_FnIII_group	oncA-like FnIII group	sscr	0.0	22800.0	0.0		census_counts (definition permissive, multilabel)	not_detected	0		Sus scrofa	gene set	A		29.0	14	
+host	tetraspanin	tetraspanins	tsol_wbps	38.0	12356.0	30.754		host_panel_counts (definition signature)	value	31	per_10k_genes	Taenia solium	WBPS19 gene set	A		30.0	0	
+host	tetraspanin	tetraspanins	tsol_gb	36.0	11854.0	30.369		host_panel_counts (definition signature)	value	30	per_10k_genes	Taenia solium	GenBank annotation	A		30.0	1	
+host	tetraspanin	tetraspanins	tsag	31.0	13160.0	23.556		host_panel_counts (definition signature)	value	24	per_10k_genes	Taenia saginata	gene set	A		30.0	2	
+host	tetraspanin	tetraspanins	tasi	31.0	13322.0	23.27		host_panel_counts (definition signature)	value	23	per_10k_genes	Taenia asiatica	gene set	A		30.0	3	
+host	tetraspanin	tetraspanins	tmul	29.0	12502.0	23.196		host_panel_counts (definition signature)	value	23	per_10k_genes	Taenia multiceps	gene set	A		30.0	4	
+host	tetraspanin	tetraspanins	htae	24.0	11649.0	20.603		host_panel_counts (definition signature)	value	21	per_10k_genes	Hydatigera taeniaeformis	gene set	A		30.0	5	
+host	tetraspanin	tetraspanins	emul	41.0	10663.0	38.451		host_panel_counts (definition signature)	value	38	per_10k_genes	Echinococcus multilocularis	gene set	A		30.0	6	
+host	tetraspanin	tetraspanins	egra	35.0	9985.0	35.053		host_panel_counts (definition signature)	value	35	per_10k_genes	Echinococcus granulosus	gene set	A		30.0	7	
+host	tetraspanin	tetraspanins	hmic	47.0	10139.0	46.356		host_panel_counts (definition signature)	value	46	per_10k_genes	Hymenolepis microstoma	gene set	A		30.0	8	
+host	tetraspanin	tetraspanins	mcor	38.0	14704.0	25.843		host_panel_counts (definition signature)	value	26	per_10k_genes	Mesocestoides corti	gene set	A		30.0	9	
+host	tetraspanin	tetraspanins	sman	52.0	9896.0	52.546		host_panel_counts (definition signature)	value	53	per_10k_genes	Schistosoma mansoni	gene set	A		30.0	10	
+host	tetraspanin	tetraspanins	smed	59.0	17294.0	34.116		host_panel_counts (definition signature)	value	34	per_10k_genes	Schmidtea mediterranea	gene set	A		30.0	11	
+host	tetraspanin	tetraspanins	mlig	170.0	49013.0	34.685		host_panel_counts (definition signature)	value	35	per_10k_genes	Macrostomum lignano	gene set	A		30.0	12	
+host	tetraspanin	tetraspanins	hsap	33.0	20647.0	15.983		host_panel_counts (definition signature)	value	16	per_10k_genes	Homo sapiens	gene set	A		30.0	13	
+host	tetraspanin	tetraspanins	sscr	35.0	22800.0	15.351		host_panel_counts (definition signature)	value	15	per_10k_genes	Sus scrofa	gene set	A		30.0	14	
+host	gp50	GP50	tsol_wbps	25.0	12356.0	20.233		host_panel_counts (definition signature)	value	20	per_10k_genes	Taenia solium	WBPS19 gene set	A		31.0	0	
+host	gp50	GP50	tsol_gb	24.0	11854.0	20.246		host_panel_counts (definition signature)	value	20	per_10k_genes	Taenia solium	GenBank annotation	A		31.0	1	
+host	gp50	GP50	tsag	83.0	13160.0	63.07		host_panel_counts (definition signature)	value	63	per_10k_genes	Taenia saginata	gene set	A		31.0	2	
+host	gp50	GP50	tasi	75.0	13322.0	56.298		host_panel_counts (definition signature)	value	56	per_10k_genes	Taenia asiatica	gene set	A		31.0	3	
+host	gp50	GP50	tmul	56.0	12502.0	44.793		host_panel_counts (definition signature)	value	45	per_10k_genes	Taenia multiceps	gene set	A		31.0	4	
+host	gp50	GP50	htae	9.0	11649.0	7.726		host_panel_counts (definition signature)	value	8	per_10k_genes	Hydatigera taeniaeformis	gene set	A		31.0	5	
+host	gp50	GP50	emul	24.0	10663.0	22.508		host_panel_counts (definition signature)	value	23	per_10k_genes	Echinococcus multilocularis	gene set	A		31.0	6	
+host	gp50	GP50	egra	7.0	9985.0	7.011		host_panel_counts (definition signature)	value	7	per_10k_genes	Echinococcus granulosus	gene set	A		31.0	7	
+host	gp50	GP50	hmic	41.0	10139.0	40.438		host_panel_counts (definition signature)	value	40	per_10k_genes	Hymenolepis microstoma	gene set	A		31.0	8	
+host	gp50	GP50	mcor	0.0	14704.0	0.0		host_panel_counts (definition signature)	not_detected	0		Mesocestoides corti	gene set	A		31.0	9	
+host	gp50	GP50	sman	0.0	9896.0	0.0		host_panel_counts (definition signature)	not_detected	0		Schistosoma mansoni	gene set	A		31.0	10	
+host	gp50	GP50	smed	0.0	17294.0	0.0		host_panel_counts (definition signature)	not_detected	0		Schmidtea mediterranea	gene set	A		31.0	11	
+host	gp50	GP50	mlig	0.0	49013.0	0.0		host_panel_counts (definition signature)	not_detected	0		Macrostomum lignano	gene set	A		31.0	12	
+host	gp50	GP50	hsap	0.0	20647.0	0.0		host_panel_counts (definition signature)	not_detected	0		Homo sapiens	gene set	A		31.0	13	
+host	gp50	GP50	sscr	0.0	22800.0	0.0		host_panel_counts (definition signature)	not_detected	0		Sus scrofa	gene set	A		31.0	14	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	tsol_wbps	11.0	12356.0	8.903		host_panel_counts (definition signature)	value	9	per_10k_genes	Taenia solium	WBPS19 gene set	A		32.0	0	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	tsol_gb	8.0	11854.0	6.749		host_panel_counts (definition signature)	value	7	per_10k_genes	Taenia solium	GenBank annotation	A		32.0	1	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	tsag	28.0	13160.0	21.277		host_panel_counts (definition signature)	value	21	per_10k_genes	Taenia saginata	gene set	A		32.0	2	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	tasi	14.0	13322.0	10.509		host_panel_counts (definition signature)	value	11	per_10k_genes	Taenia asiatica	gene set	A		32.0	3	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	tmul	37.0	12502.0	29.595		host_panel_counts (definition signature)	value	30	per_10k_genes	Taenia multiceps	gene set	A		32.0	4	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	htae	4.0	11649.0	3.434		host_panel_counts (definition signature)	value	3	per_10k_genes	Hydatigera taeniaeformis	gene set	A		32.0	5	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	emul	10.0	10663.0	9.378		host_panel_counts (definition signature)	value	9	per_10k_genes	Echinococcus multilocularis	gene set	A		32.0	6	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	egra	9.0	9985.0	9.014		host_panel_counts (definition signature)	value	9	per_10k_genes	Echinococcus granulosus	gene set	A		32.0	7	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	hmic	7.0	10139.0	6.904		host_panel_counts (definition signature)	value	7	per_10k_genes	Hymenolepis microstoma	gene set	A		32.0	8	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	mcor	1.0	14704.0	0.68		host_panel_counts (definition signature)	value	1	per_10k_genes	Mesocestoides corti	gene set	A		32.0	9	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	sman	0.0	9896.0	0.0		host_panel_counts (definition signature)	not_detected	0		Schistosoma mansoni	gene set	A		32.0	10	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	smed	0.0	17294.0	0.0		host_panel_counts (definition signature)	not_detected	0		Schmidtea mediterranea	gene set	A		32.0	11	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	mlig	0.0	49013.0	0.0		host_panel_counts (definition signature)	not_detected	0		Macrostomum lignano	gene set	A		32.0	12	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	hsap	0.0	20647.0	0.0		host_panel_counts (definition signature)	not_detected	0		Homo sapiens	gene set	A		32.0	13	
+host	taeniidae_antigen_8kDa	8-kDa antigens of taeniids	sscr	0.0	22800.0	0.0		host_panel_counts (definition signature)	not_detected	0		Sus scrofa	gene set	A		32.0	14	
+host	kunitz	Kunitz-type protease inhibitors	tsol_wbps	26.0	12356.0	21.042		host_panel_counts (definition signature)	value	21	per_10k_genes	Taenia solium	WBPS19 gene set	A		33.0	0	
+host	kunitz	Kunitz-type protease inhibitors	tsol_gb	26.0	11854.0	21.934		host_panel_counts (definition signature)	value	22	per_10k_genes	Taenia solium	GenBank annotation	A		33.0	1	
+host	kunitz	Kunitz-type protease inhibitors	tsag	22.0	13160.0	16.717		host_panel_counts (definition signature)	value	17	per_10k_genes	Taenia saginata	gene set	A		33.0	2	
+host	kunitz	Kunitz-type protease inhibitors	tasi	20.0	13322.0	15.013		host_panel_counts (definition signature)	value	15	per_10k_genes	Taenia asiatica	gene set	A		33.0	3	
+host	kunitz	Kunitz-type protease inhibitors	tmul	22.0	12502.0	17.597		host_panel_counts (definition signature)	value	18	per_10k_genes	Taenia multiceps	gene set	A		33.0	4	
+host	kunitz	Kunitz-type protease inhibitors	htae	20.0	11649.0	17.169		host_panel_counts (definition signature)	value	17	per_10k_genes	Hydatigera taeniaeformis	gene set	A		33.0	5	
+host	kunitz	Kunitz-type protease inhibitors	emul	22.0	10663.0	20.632		host_panel_counts (definition signature)	value	21	per_10k_genes	Echinococcus multilocularis	gene set	A		33.0	6	
+host	kunitz	Kunitz-type protease inhibitors	egra	15.0	9985.0	15.023		host_panel_counts (definition signature)	value	15	per_10k_genes	Echinococcus granulosus	gene set	A		33.0	7	
+host	kunitz	Kunitz-type protease inhibitors	hmic	21.0	10139.0	20.712		host_panel_counts (definition signature)	value	21	per_10k_genes	Hymenolepis microstoma	gene set	A		33.0	8	
+host	kunitz	Kunitz-type protease inhibitors	mcor	27.0	14704.0	18.362		host_panel_counts (definition signature)	value	18	per_10k_genes	Mesocestoides corti	gene set	A		33.0	9	
+host	kunitz	Kunitz-type protease inhibitors	sman	18.0	9896.0	18.189		host_panel_counts (definition signature)	value	18	per_10k_genes	Schistosoma mansoni	gene set	A		33.0	10	
+host	kunitz	Kunitz-type protease inhibitors	smed	5.0	17294.0	2.891		host_panel_counts (definition signature)	value	3	per_10k_genes	Schmidtea mediterranea	gene set	A		33.0	11	
+host	kunitz	Kunitz-type protease inhibitors	mlig	13.0	49013.0	2.652		host_panel_counts (definition signature)	value	3	per_10k_genes	Macrostomum lignano	gene set	A		33.0	12	
+host	kunitz	Kunitz-type protease inhibitors	hsap	17.0	20647.0	8.234		host_panel_counts (definition signature)	value	8	per_10k_genes	Homo sapiens	gene set	A		33.0	13	
+host	kunitz	Kunitz-type protease inhibitors	sscr	26.0	22800.0	11.404		host_panel_counts (definition signature)	value	11	per_10k_genes	Sus scrofa	gene set	A		33.0	14	
+host	papain_c1	papain-like cysteine proteases (C1)	tsol_wbps	10.0	12356.0	8.093		host_panel_counts (definition signature)	value	8	per_10k_genes	Taenia solium	WBPS19 gene set	A		34.0	0	
+host	papain_c1	papain-like cysteine proteases (C1)	tsol_gb	9.0	11854.0	7.592		host_panel_counts (definition signature)	value	8	per_10k_genes	Taenia solium	GenBank annotation	A		34.0	1	
+host	papain_c1	papain-like cysteine proteases (C1)	tsag	12.0	13160.0	9.119		host_panel_counts (definition signature)	value	9	per_10k_genes	Taenia saginata	gene set	A		34.0	2	
+host	papain_c1	papain-like cysteine proteases (C1)	tasi	12.0	13322.0	9.008		host_panel_counts (definition signature)	value	9	per_10k_genes	Taenia asiatica	gene set	A		34.0	3	
+host	papain_c1	papain-like cysteine proteases (C1)	tmul	13.0	12502.0	10.398		host_panel_counts (definition signature)	value	10	per_10k_genes	Taenia multiceps	gene set	A		34.0	4	
+host	papain_c1	papain-like cysteine proteases (C1)	htae	6.0	11649.0	5.151		host_panel_counts (definition signature)	value	5	per_10k_genes	Hydatigera taeniaeformis	gene set	A		34.0	5	
+host	papain_c1	papain-like cysteine proteases (C1)	emul	10.0	10663.0	9.378		host_panel_counts (definition signature)	value	9	per_10k_genes	Echinococcus multilocularis	gene set	A		34.0	6	
+host	papain_c1	papain-like cysteine proteases (C1)	egra	16.0	9985.0	16.024		host_panel_counts (definition signature)	value	16	per_10k_genes	Echinococcus granulosus	gene set	A		34.0	7	
+host	papain_c1	papain-like cysteine proteases (C1)	hmic	7.0	10139.0	6.904		host_panel_counts (definition signature)	value	7	per_10k_genes	Hymenolepis microstoma	gene set	A		34.0	8	
+host	papain_c1	papain-like cysteine proteases (C1)	mcor	8.0	14704.0	5.441		host_panel_counts (definition signature)	value	5	per_10k_genes	Mesocestoides corti	gene set	A		34.0	9	
+host	papain_c1	papain-like cysteine proteases (C1)	sman	14.0	9896.0	14.147		host_panel_counts (definition signature)	value	14	per_10k_genes	Schistosoma mansoni	gene set	A		34.0	10	
+host	papain_c1	papain-like cysteine proteases (C1)	smed	20.0	17294.0	11.565		host_panel_counts (definition signature)	value	12	per_10k_genes	Schmidtea mediterranea	gene set	A		34.0	11	
+host	papain_c1	papain-like cysteine proteases (C1)	mlig	28.0	49013.0	5.713		host_panel_counts (definition signature)	value	6	per_10k_genes	Macrostomum lignano	gene set	A		34.0	12	
+host	papain_c1	papain-like cysteine proteases (C1)	hsap	13.0	20647.0	6.296		host_panel_counts (definition signature)	value	6	per_10k_genes	Homo sapiens	gene set	A		34.0	13	
+host	papain_c1	papain-like cysteine proteases (C1)	sscr	13.0	22800.0	5.702		host_panel_counts (definition signature)	value	6	per_10k_genes	Sus scrofa	gene set	A		34.0	14	
+host	trypsin_s1	trypsin-like serine proteases (S1)	tsol_wbps	5.0	12356.0	4.047		host_panel_counts (definition signature)	value	4	per_10k_genes	Taenia solium	WBPS19 gene set	A		35.0	0	
+host	trypsin_s1	trypsin-like serine proteases (S1)	tsol_gb	5.0	11854.0	4.218		host_panel_counts (definition signature)	value	4	per_10k_genes	Taenia solium	GenBank annotation	A		35.0	1	
+host	trypsin_s1	trypsin-like serine proteases (S1)	tsag	5.0	13160.0	3.799		host_panel_counts (definition signature)	value	4	per_10k_genes	Taenia saginata	gene set	A		35.0	2	
+host	trypsin_s1	trypsin-like serine proteases (S1)	tasi	6.0	13322.0	4.504		host_panel_counts (definition signature)	value	5	per_10k_genes	Taenia asiatica	gene set	A		35.0	3	
+host	trypsin_s1	trypsin-like serine proteases (S1)	tmul	5.0	12502.0	3.999		host_panel_counts (definition signature)	value	4	per_10k_genes	Taenia multiceps	gene set	A		35.0	4	
+host	trypsin_s1	trypsin-like serine proteases (S1)	htae	5.0	11649.0	4.292		host_panel_counts (definition signature)	value	4	per_10k_genes	Hydatigera taeniaeformis	gene set	A		35.0	5	
+host	trypsin_s1	trypsin-like serine proteases (S1)	emul	6.0	10663.0	5.627		host_panel_counts (definition signature)	value	6	per_10k_genes	Echinococcus multilocularis	gene set	A		35.0	6	
+host	trypsin_s1	trypsin-like serine proteases (S1)	egra	6.0	9985.0	6.009		host_panel_counts (definition signature)	value	6	per_10k_genes	Echinococcus granulosus	gene set	A		35.0	7	
+host	trypsin_s1	trypsin-like serine proteases (S1)	hmic	10.0	10139.0	9.863		host_panel_counts (definition signature)	value	10	per_10k_genes	Hymenolepis microstoma	gene set	A		35.0	8	
+host	trypsin_s1	trypsin-like serine proteases (S1)	mcor	6.0	14704.0	4.081		host_panel_counts (definition signature)	value	4	per_10k_genes	Mesocestoides corti	gene set	A		35.0	9	
+host	trypsin_s1	trypsin-like serine proteases (S1)	sman	33.0	9896.0	33.347		host_panel_counts (definition signature)	value	33	per_10k_genes	Schistosoma mansoni	gene set	A		35.0	10	
+host	trypsin_s1	trypsin-like serine proteases (S1)	smed	27.0	17294.0	15.612		host_panel_counts (definition signature)	value	16	per_10k_genes	Schmidtea mediterranea	gene set	A		35.0	11	
+host	trypsin_s1	trypsin-like serine proteases (S1)	mlig	44.0	49013.0	8.977		host_panel_counts (definition signature)	value	9	per_10k_genes	Macrostomum lignano	gene set	A		35.0	12	
+host	trypsin_s1	trypsin-like serine proteases (S1)	hsap	119.0	20647.0	57.635		host_panel_counts (definition signature)	value	58	per_10k_genes	Homo sapiens	gene set	A		35.0	13	
+host	trypsin_s1	trypsin-like serine proteases (S1)	sscr	136.0	22800.0	59.649		host_panel_counts (definition signature)	value	60	per_10k_genes	Sus scrofa	gene set	A		35.0	14	
+completeness		complete BUSCO genes (%)	tsol_wbps					geneset_completeness (busco_C)	value	69		Taenia solium	WBPS19 gene set	A	69.05		0	
+completeness		complete BUSCO genes (%)	tsol_gb					geneset_completeness (busco_C)	value	65		Taenia solium	GenBank annotation	A	65.17999999999999		1	
+completeness		complete BUSCO genes (%)	tsag					geneset_completeness (busco_C)	value	67		Taenia saginata	gene set	A	66.81		2	
+completeness		complete BUSCO genes (%)	tasi					geneset_completeness (busco_C)	value	67		Taenia asiatica	gene set	A	66.52		3	
+completeness		complete BUSCO genes (%)	tmul					geneset_completeness (busco_C)	value	57		Taenia multiceps	gene set	A	56.55		4	
+completeness		complete BUSCO genes (%)	htae					geneset_completeness (busco_C)	value	56		Hydatigera taeniaeformis	gene set	A	56.1		5	
+completeness		complete BUSCO genes (%)	emul					geneset_completeness (busco_C)	value	75		Echinococcus multilocularis	gene set	A	75.44		6	
+completeness		complete BUSCO genes (%)	egra					geneset_completeness (busco_C)	value	76		Echinococcus granulosus	gene set	A	76.33999999999999		7	
+completeness		complete BUSCO genes (%)	hmic					geneset_completeness (busco_C)	value	72		Hymenolepis microstoma	gene set	A	72.02		8	
+completeness		complete BUSCO genes (%)	mcor					geneset_completeness (busco_C)	value	67		Mesocestoides corti	gene set	A	67.12		9	
+completeness		complete BUSCO genes (%)	sman					geneset_completeness (busco_C)	value	83		Schistosoma mansoni	gene set	A	83.49000000000001		10	
+completeness		complete BUSCO genes (%)	smed					geneset_completeness (busco_C)	value	86		Schmidtea mediterranea	gene set	A	86.16		11	
+completeness		complete BUSCO genes (%)	mlig					geneset_completeness (busco_C)	value	86		Macrostomum lignano	gene set	A	85.86		12	
+completeness		complete BUSCO genes (%)	hsap					geneset_completeness (busco_C)	value	100		Homo sapiens	gene set	A	100.0		13	
+completeness		complete BUSCO genes (%)	sscr					geneset_completeness (busco_C)	value	98		Sus scrofa	gene set	A	97.62		14	

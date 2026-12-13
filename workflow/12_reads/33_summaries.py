@@ -201,6 +201,7 @@ def tsol16_ab(pubs):
                     row[f"{run}_frac_B_base"] = round(c[b] / n, 3) if n and b in "ACGT" else np.nan
         rows.append(row)
     T = pd.DataFrame(rows)
+    T["count_definition"] = fc.R1_COUNT_DEFINITION   # labelled counts (final integration, 2026-12-13)
     T.to_csv(RES / "tsol16AB_distinguishing_positions.tsv", sep="\t", index=False)
     return T
 
@@ -410,12 +411,13 @@ def named_matrix(V):
     dp.columns = [f"DP_{c}" for c in dp.columns]
     cl = N.pivot_table(index=key, columns="run", values="class", aggfunc="first")
     cl.columns = [f"class_{c}" for c in cl.columns]
-    kn = N[N.run == "SRR524725"].set_index(key)[["nearest_k_over_n", "copies_per_diploid_est"]]
-    kn.columns = ["k_over_n_Mexico", "copies_per_diploid_Mexico"]
-    M = pd.concat([af, af20, dp, cl, kn], axis=1).reset_index()
+    # round-1 columns k_over_n_Mexico / copies_per_diploid_Mexico (integers from the GA IIx depth only, e.g. TSOL18 =
+    # 16 per diploid) are no longer written (final integration 2026-12-13; registered in r2_superseded_files.tsv)
+    M = pd.concat([af, af20, dp, cl], axis=1).reset_index()
     order = [f"AF_{r}" for r in fc.RUNS] + [f"AFq20_{r}" for r in fc.RUNS] + [f"DP_{r}" for r in fc.RUNS] + \
             [f"class_{r}" for r in fc.RUNS]
-    M = M[key + order + ["k_over_n_Mexico", "copies_per_diploid_Mexico"]]
+    M = M[key + order]
+    M["count_definition"] = fc.R1_COUNT_DEFINITION   # labelled counts (final integration, 2026-12-13)
     M.to_csv(RES / "named_antigen_site_matrix.tsv", sep="\t", index=False)
     # plot data: named antigens, all sites within the locus span (CDS sites carry protein positions)
     F = N[N.feature.isin(["CDS", "intron", "UTR_or_flank"])].copy()
@@ -431,6 +433,7 @@ def named_matrix(V):
     cls2 = N[N.run == "SRR646564"].set_index(["contig", "pos", "ref", "alt"])["class"]
     P["class_Mexico"] = [cls.get((r.contig, r.pos, r.ref, r.alt), "") for r in P.itertuples()]
     P["class_Peru_SRR646564"] = [cls2.get((r.contig, r.pos, r.ref, r.alt), "") for r in P.itertuples()]
+    P["count_definition"] = fc.R1_COUNT_DEFINITION   # AF_* = alt / depth under this rule (final integration, 2026-12-13)
     P.to_csv(RES / "fig_variant_map_data.tsv", sep="\t", index=False)
     return M
 
@@ -443,7 +446,7 @@ def psv_vs_depth(V, G):
             g.n_sample_specific_in_collapsed + g.n_library_discordant_in_collapsed
         g["intermediate_per_kb"] = g.n_intermediate / g.region_kb
         g = g[g.cds_depth_ratio.notna()]
-        rho, p = spearmanr(g.cds_depth_ratio, g.intermediate_per_kb)
+        rho = spearmanr(g.cds_depth_ratio, g.intermediate_per_kb)[0]  # effect size only; no p (round 2, S3-14)
         for lo, hi, lab in [(0, 0.5, "<0.5"), (0.5, 1.5, "0.5-1.5"), (1.5, 2.5, "1.5-2.5"), (2.5, 5, "2.5-5"),
                             (5, 1e9, ">=5")]:
             gg = g[(g.cds_depth_ratio >= lo) & (g.cds_depth_ratio < hi)]
@@ -452,7 +455,7 @@ def psv_vs_depth(V, G):
                              median_intermediate_per_kb=round(gg.intermediate_per_kb.median(), 3) if len(gg) else np.nan,
                              mean_intermediate_per_kb=round(gg.intermediate_per_kb.mean(), 3) if len(gg) else np.nan,
                              total_intermediate_sites=int(gg.n_intermediate.sum()),
-                             spearman_rho_all_loci=round(rho, 3), spearman_p=float(f"{p:.3g}"), n_loci_total=len(g)))
+                             spearman_rho_all_loci=round(rho, 3), n_loci_total=len(g)))  # round 2: no p
     T = pd.DataFrame(rows)
     T.to_csv(RES / "psv_vs_depth.tsv", sep="\t", index=False)
     return T

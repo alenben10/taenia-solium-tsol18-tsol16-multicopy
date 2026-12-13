@@ -1,0 +1,235 @@
+{
+ "table_id": "Table1",
+ "title": "Taenia solium material: assemblies, genomic libraries and RNA-seq libraries",
+ "parts": [
+  {
+   "key": "A",
+   "title": "A. Assemblies",
+   "n_rows": 4,
+   "n_columns": 9,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "assembly",
+    "genotype",
+    "accessions",
+    "size",
+    "nseq",
+    "n50",
+    "busco",
+    "reads",
+    "note"
+   ],
+   "widths_mm": [
+    32.0,
+    30.1,
+    52.8,
+    13.3,
+    20.5,
+    12.4,
+    25.3,
+    39.0,
+    41.5
+   ]
+  },
+  {
+   "key": "B",
+   "title": "B. Genomic libraries",
+   "n_rows": 7,
+   "n_columns": 10,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "genotype",
+    "library",
+    "run",
+    "material",
+    "sample",
+    "reads",
+    "bases",
+    "depth",
+    "host",
+    "used"
+   ],
+   "widths_mm": [
+    20.5,
+    22.7,
+    40.9,
+    39.3,
+    40.0,
+    13.2,
+    28.9,
+    14.7,
+    46.7
+   ]
+  },
+  {
+   "key": "C",
+   "title": "C. RNA-seq and EST libraries",
+   "n_rows": 10,
+   "n_columns": 7,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "study",
+    "stage",
+    "n",
+    "material",
+    "accessions",
+    "reads",
+    "note"
+   ],
+   "widths_mm": [
+    34.6,
+    16.1,
+    53.1,
+    61.6,
+    53.7,
+    47.9
+   ]
+  }
+ ],
+ "n_rows": 21,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "ts_genotypes"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {
+   "a": "Genotype labels follow the reads, not the records: libraries of one genotype carry the same homozygous bases at sites where the Mexican and Peruvian Illumina libraries are homozygous for different bases, and the 454 GS20 library carries both bases at such sites (a pool) ({ref:ts_genotypes}); the three Mexican libraries share one BioSample. 'Mexican' and 'Peruvian' name genotypes by the accession; the provenance of the Peruvian material cannot be verified.",
+   "b": "BioProject cited by the genome publication; it holds no runs.",
+   "c": "Mean read depth over the coding sequence of 678 single-copy genes (BUSCO metazoa odb10 set); second line: 95% bootstrap interval over genes. The five libraries used for read depth are the 'five interpretable libraries'; Mexican genotype A, GA IIx and the two Peruvian genotype 1 HiSeq libraries are the 'three Illumina libraries'.",
+   "d": "Share of all reads (or read pairs) assigned to pig or human, from a sample of the reads not mapped to the T. solium assembly.",
+   "e": "The TSOL18 unit of this run is at 29 times its single-copy depth, which is not explained; its count at the Y69 site shows only that Y69 is not at the fraction seen in the three genotypes with usable depth.",
+   "f": "Stool-derived eggs; the libraries contain the oncosphere and mostly genomic DNA. No oncosphere or adult RNA-seq of T. solium exists in the public archives; the genotype of the RNA-seq material was not determined."
+  },
+  "general": [
+   "SRA, ENA, GenBank and WormBase ParaSite records retrieved between 2026-12-11 and 2026-12-12."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "public_data_accessions",
+   "path": "manifests/public_data_accessions.tsv",
+   "kind": "tsv",
+   "sha256": "0fb109caaeea644ac61f8e90302e0b46eab1ef853b964cd1888199eaa361535c",
+   "mtime": "2026-12-13T10:56:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/repo_tools/build_public_data_accessions.py (WP2-D, S3-25)"
+  },
+  {
+   "name": "reads_provenance",
+   "path": "results/read_based/reads_provenance.tsv",
+   "kind": "tsv",
+   "sha256": "beb3d1bcb5e053bc948e32fc33b5f3367654572d0707df5ef0bf8a4c9fa63643",
+   "mtime": "2026-12-12T03:50:55-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/01_provenance.py"
+  },
+  {
+   "name": "sample_baselines",
+   "path": "results/read_based/sample_baselines.tsv",
+   "kind": "tsv",
+   "sha256": "87600afb47550a0260ec807f6fd7df4f89ab41a60c199135e4d553147d16fa40",
+   "mtime": "2026-12-13T10:39:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "collapsed_summary",
+   "path": "results/read_based/collapsed_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2d262a563d9c5a28818505d37276d60f23fa12d37ab244516283f4d485bfa1fe",
+   "mtime": "2026-12-13T10:45:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "rnaseq_samples",
+   "path": "manifests/rnaseq_samples.tsv",
+   "kind": "tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": "2026-12-11T23:33:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/build_manifest.py"
+  },
+  {
+   "name": "assembly_completeness_tsol",
+   "path": "results/assembly_qc/completeness.tsv",
+   "kind": "tsv",
+   "sha256": "3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5",
+   "mtime": "2026-12-11T18:50:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/07_run/summarize_completeness.py"
+  },
+  {
+   "name": "tsol18_locus_variants",
+   "path": "results/read_based/r2_fig_tsol18_locus_variants.tsv",
+   "kind": "tsv",
+   "sha256": "a0b08ec47e4c7ad0a7e1c075bec472fd02dfa156d8cb8ef773594b2c174ba70e",
+   "mtime": "2026-12-13T10:48:37-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/44_fig_tsol18_locus_data.py"
+  },
+  {
+   "name": "published_variant_read_support",
+   "path": "results/read_based/published_variant_read_support.tsv",
+   "kind": "tsv",
+   "sha256": "3a020da4eecf24b311010d10b13aa60ad6e2813d9ec2f9f4b08106744b94d898",
+   "mtime": "2026-12-13T10:48:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/33_summaries.py"
+  },
+  {
+   "name": "zambia_library_characterisation",
+   "path": "results/read_based/r2_zambia_library_characterisation.tsv",
+   "kind": "tsv",
+   "sha256": "d8823ab2b97309d479a13eb10baca56b849cbf9d9997e9ba51662d5b8bf91cd9",
+   "mtime": "2026-12-12T15:48:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04)"
+  }
+ ],
+ "time": "2026-12-13T11:20:01-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 3,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

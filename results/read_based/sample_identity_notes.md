@@ -34,7 +34,7 @@ The shared BioSample (SAMN01840458) and the 2015 paper's single Huancayo Illumin
   SRR644531-like genotype.
 * Its mitogenome differs from the Peruvian Illumina one at 7 positions (12,375 bp called) and from
   KT591612.2 ("Huancayo", assembled from SRR644531 per Jimenez-Avalos et al. 2023) at 1 position.
-* At the Mexico-Peru fixed differences, SRR644531 carries the Peru-Illumina allele at about half the sites where
+* At the homozygous differences between the Mexican and the Peruvian Illumina genotypes, SRR644531 carries the Peru-Illumina allele at about half the sites where
   the reference has the Mexican allele (ALT read fraction 0.51). Where the reference has the Peruvian allele it
   mostly carries that allele (ALT 0.16). It is a third genotype, not a Mexico/Peru-Illumina mixture.
 
@@ -63,7 +63,7 @@ at 0 differences; KT591612 "Huancayo" from SRR644531).
 * **Mitogenomes.** SRR522869 differs from SRR524725 at 36 positions. The WBPS19 mito contigs are closer to
   SRR524725 (8 differences) than to SRR522869 (43).
 * **Illumina libraries.** No admixture is detectable at sites where another known genotype differs. Minor-allele
-  read fraction at the fixed-difference site sets is 0.9e-4 to 2.7e-3 (8 of 9 values <= 8.7e-4; upper 95 %
+  read fraction at the site sets of homozygous differences between genotypes is 0.9e-4 to 2.7e-3 (8 of 9 values <= 8.7e-4; upper 95 %
   <= 4.3e-3), at sequencing-error level. Each Illumina library is one genotype, or several genetically identical cysts.
 
 ## (b) Which reads match which assembly?

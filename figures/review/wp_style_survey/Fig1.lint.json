@@ -1,0 +1,223 @@
+{
+ "figure_id": "Fig1",
+ "script": "workflow/18_figures/fig1_design.py",
+ "script_sha256": "d419ad3623a8577954aaf155e5292f3a02fc9fbf9fa2090da742fbeab9a51d41",
+ "width_mm": 170.0,
+ "height_mm": 160.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'genome'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'assembly'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'reads mapped\\nto the assembly'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'gene set in the census'",
+   "message": "45-degree heads 'published antigen se' and 'gene set in the cens' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'family search, gene set'",
+   "message": "45-degree heads 'gene set in the cens' and 'family search, gene ' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'family search, genome'",
+   "message": "45-degree heads 'family search, gene ' and 'family search, genom' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'positional comparison'",
+   "message": "45-degree heads 'family search, genom' and 'positional compariso' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'genomic short reads (runs)'",
+   "message": "45-degree heads 'positional compariso' and 'genomic short reads ' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'read counts at variant sites'",
+   "message": "45-degree heads 'used for depth' and 'read counts at varia' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'WBPS19 (PRJNA170813)'",
+   "message": "45-degree heads 'read counts at varia' and 'WBPS19 (PRJNA170813)' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'GCA_001870725.1'",
+   "message": "45-degree heads 'WBPS19 (PRJNA170813)' and 'GCA_001870725.1' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'GCA_002082475.1'",
+   "message": "45-degree heads 'GCA_001870725.1' and 'GCA_002082475.1' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'GCA_002221735.1'",
+   "message": "45-degree heads 'GCA_002082475.1' and 'GCA_002221735.1' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.0 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-ink",
+   "artist": "Text 'assembly built from the reads'",
+   "message": "text touches or crosses non-text ink: 4 px of other colours than #ffffff under its glyphs (at 145, 70 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text 'Peruvian genotype 1'",
+   "message": "glyphs touch or overlap text 'HiSeq paired-end' (at 118, 91 mm)"
+  }
+ ],
+ "n_errors": 16,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "figures/data/fig1_concept_spec.tsv",
+   "sha256": "7c815ddbbca363b590561c68b3ae1ebdfef6b66dfe0a8caee340e40374f32617",
+   "mtime": 1797113635.95692
+  },
+  {
+   "path": "manifests/public_data_accessions.tsv",
+   "sha256": "0fb109caaeea644ac61f8e90302e0b46eab1ef853b964cd1888199eaa361535c",
+   "mtime": 1797103890.8359506
+  },
+  {
+   "path": "manifests/data_proteome_summary.tsv",
+   "sha256": "01625caf56c1f8805ab425a89d908083cc01dfced9f8fd66dae8ef9f47a3885c",
+   "mtime": 1797013415.6087399
+  },
+  {
+   "path": "manifests/outgroup_manifest.tsv",
+   "sha256": "07319f2af2752e8d9285fbb42a37c4bf56317053c628ad4d2232eb8df8fcdf9c",
+   "mtime": 1797058327.9687953
+  },
+  {
+   "path": "results/antigen_family/absence_statement_by_species.tsv",
+   "sha256": "db3b5cb4e03d14c2c56519f1fceee438e49fe0464c8535a1d33e86a93f0800a3",
+   "mtime": 1797062390.26079
+  },
+  {
+   "path": "results/antigen_family/synteny_groups.tsv",
+   "sha256": "bdedbb56c23a81394c4dbad73f46870a9c825781b8c247dd4f6f2232dc03a677",
+   "mtime": 1797071962.9048274
+  },
+  {
+   "path": "results/antigen_family/r2_synteny_positional_absence.tsv",
+   "sha256": "861db5d2d567fcee089893c60feebbd0af793897e79b4a6a88d1205da83edf4a",
+   "mtime": 1797100088.3906765
+  },
+  {
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": 1797112119.1524107
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_read_stats.tsv",
+   "sha256": "99135694ca600c75dd76d487b5bd0aabc5806afd9a2aa0cd3840fcea26b4ac35",
+   "mtime": 1797105134.485702
+  },
+  {
+   "path": "results/xspecies_expression/qc_summary.tsv",
+   "sha256": "53dc93c2a66bf08d8bbc1de84018677d345d530175bc6e4eb9d7a1b58e2d53b9",
+   "mtime": 1797073308.527108
+  },
+  {
+   "path": "manifests/rnaseq_samples.tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": 1797050003.0817716
+  },
+  {
+   "path": "manifests/reads_runs.tsv",
+   "sha256": "785838d008424f9826e68a5aaeece938f79355b343c21cb32394fe30dba09b97",
+   "mtime": 1797065421.665654
+  },
+  {
+   "path": "results/read_based/reads_provenance.tsv",
+   "sha256": "beb3d1bcb5e053bc948e32fc33b5f3367654572d0707df5ef0bf8a4c9fa63643",
+   "mtime": 1797065455.8068292
+  },
+  {
+   "path": "results/read_based/sample_baselines.tsv",
+   "sha256": "87600afb47550a0260ec807f6fd7df4f89ab41a60c199135e4d553147d16fa40",
+   "mtime": 1797159006.923255
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_variants.tsv",
+   "sha256": "a0b08ec47e4c7ad0a7e1c075bec472fd02dfa156d8cb8ef773594b2c174ba70e",
+   "mtime": 1797159546.6483102
+  },
+  {
+   "path": "results/read_based/published_variant_read_support.tsv",
+   "sha256": "3a020da4eecf24b311010d10b13aa60ad6e2813d9ec2f9f4b08106744b94d898",
+   "mtime": 1797159549.0217905
+  }
+ ],
+ "files": {
+  "data": "Fig1_data.tsv",
+  "pdf": "Fig1.pdf",
+  "svg": "Fig1.svg",
+  "png": "Fig1.png",
+  "tif": "Fig1.tif"
+ },
+ "data_sha256": "8db5a174ca5472ffc7fb6407f0c41d9bc83e4dd1b68221590498da24e3340971",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig1.grey.png",
+  "protan": "previews/Fig1.protan.png",
+  "deutan": "previews/Fig1.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

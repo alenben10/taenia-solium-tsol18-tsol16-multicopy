@@ -1,0 +1,172 @@
+{
+ "table_id": "TableS21",
+ "title": "All family gene models: selected model, evidence, integrity, predictions, stage evidence, copy number",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 95,
+   "n_columns": 23,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "row_type",
+    "gene",
+    "loci",
+    "contig",
+    "family_class",
+    "named_type",
+    "name",
+    "model",
+    "protein_aa",
+    "introns",
+    "evidence",
+    "fragment",
+    "integrity",
+    "topology",
+    "egg",
+    "other_stages",
+    "depth_median",
+    "variant_forms",
+    "pub_name",
+    "pub_imm",
+    "pub_imm_ref",
+    "pub_loc",
+    "pub_loc_ref"
+   ],
+   "widths_mm": [
+    4.1,
+    7.1,
+    5.1,
+    5.4,
+    5.6,
+    9.0,
+    5.1,
+    5.2,
+    5.8,
+    11.6,
+    9.2,
+    7.4,
+    6.6,
+    7.5,
+    8.0,
+    5.7,
+    8.5,
+    7.6,
+    7.6,
+    9.7,
+    10.7,
+    8.4,
+    9.3
+   ]
+  }
+ ],
+ "n_rows": 95,
+ "orientation": "portrait",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "gene_models",
+  "ts_locus_copy_number"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "95 rows: 60 annotated gene models of the WBPS19 gene set (42 carry OAF units, 18 oncA-like units, 3 both; 3 carry no FnIII unit and are not counted) and 35 loci without a gene model.",
+   "Gene-model classes over all rows ({ref:gene_models.C}): RNA-supported 14; RNA-supported in part 8; contradicted by RNA 8; probable fragment of a gene split across contigs 16; homology only 34; single exon, not assessable 15. The column gives the class within each contig: RNA-supported 15; RNA-supported in part 15; contradicted by RNA 10; homology only 39; single exon, not assessable 16. Fragment flags: probable fragment of the same gene (joined by transcript evidence) 6; probable fragment of the same gene 10; possible fragment (model ends at a contig edge) 12.",
+   "Gene-model evidence class: RNA-supported, every intron supported by spliced RNA-seq reads, ESTs or published cDNA; RNA-supported in part, some introns; contradicted by RNA, an intron conflicts with spliced reads; homology only, no RNA support; single exon, not assessable.",
+   "WBPS19 versus curated homology models at 52 loci: 3 identical, 27 differ; RNA supports the curated model at 2 loci (L012; L050) and the WBPS19 model at 7 loci.",
+   "Predicted topology (DeepSig, TMbed, PredGPI) of the protein of the model used; no prediction is given for fragments or N-terminally incomplete models. TM, transmembrane; GPI, glycosylphosphatidylinositol; aa, amino acids.",
+   "Egg RNA evidence class of the selected model, from unique spliced fragments over its coding and untranslated-region introns in the two stool-derived egg libraries; no spliced read does not show that a gene is silent. Other stage groups: T. solium RNA-seq stage groups other than eggs with at least one unique spliced fragment on the model.",
+   "Depth relative to single-copy depth: median over the five interpretable libraries (per library in {ref:ts_locus_copy_number}).",
+   "Loci are identifiers of this study; contigs of the WBPS19 assembly.",
+   "Published results as curated from the cited papers (full text or abstract); the statistics of the cited papers are left out (house style)."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "family_member_table",
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "kind": "tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": "2026-12-13T11:04:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e08_member_table.py"
+  },
+  {
+   "name": "model_evidence_classes_r2",
+   "path": "results/integrated/gene_models/r2_model_evidence_classes.tsv",
+   "kind": "tsv",
+   "sha256": "0a6b87217ed126321a429b7ceb5b16e1d504ac1ac8bc6c33ce322e36803475f9",
+   "mtime": "2026-12-13T11:04:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e13_r2_grade.py (WP2-C, S2-03/S2-04; re-run 15:14)"
+  },
+  {
+   "name": "model_integrity",
+   "path": "results/integrated/gene_models/model_integrity.tsv",
+   "kind": "tsv",
+   "sha256": "d3fd6fecfda6f988245846663b9c280440e0c6eeb5af8ce5aaf058749db7f009",
+   "mtime": "2026-12-13T11:04:20-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e05_integrity.py"
+  },
+  {
+   "name": "wbps_vs_curated_summary",
+   "path": "results/integrated/gene_models/wbps_vs_curated_summary.tsv",
+   "kind": "tsv",
+   "sha256": "7460cc04948b727fdaf28e1b83d5f8bb9530d10dacaea5d9f9d956fb6807c9ea",
+   "mtime": "2026-12-13T11:03:46-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e06_wbps_vs_curated.py"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:20-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "portrait",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS21.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

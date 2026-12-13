@@ -1,0 +1,15 @@
+**Fig S20. Expression of the strict adhesion-domain genes of *Taenia solium*, one panel per RNA-seq study**
+
+Columns: the {num:adhesome_strict} annotated gene models of the strict adhesion-domain set of *T. solium* (WBPS19 gene set; adhesion-type domain predicted extracellular), grouped in blocks by primary adhesion-domain family in the order of the census (Table S19); each block is headed by a bracket with the family name and its number of gene models (headings at 45°, with leaders where they are fanned out). Within a block, gene models are ordered by their mean log10(mean TPM + 1) over the eight stage groups of panels B–D (an ordering only; studies are not compared); gene models whose TPM is not shown come last. Rows: stage groups in the fixed order, one panel per study; "n = k", libraries per stage group (plotted-data table). Only gene models with a published name in the nomenclature table are named (italic, below panel D).
+
+(A) Sadlowski et al. 2021, egg, stool-derived (two libraries; contains the oncosphere; mostly genomic DNA): egg RNA evidence class from unique spliced fragments on annotated introns (Table S17; key "A: egg RNA evidence class", from dark to light blue): spliced, both libraries, strong; spliced, both libraries; spliced, one library; grey, no spliced read (a multi-exon model without spliced fragment; not evidence that the gene is silent); hatched, single exon, not assessable, or exons not uniquely mappable (one gene model). TPM values of the egg libraries are not drawn.
+
+(B) Castaneda-Carpio et al. 2025: cysticerci not cultured, 6 h in culture (not evaginated), evaginated after 24–48 h and after 120 h in culture.
+
+(C) Orrego et al. 2024: vesicular cyst bladder wall, scolex, racemose cyst bladder wall.
+
+(D) Wang et al. 2021: cysticerci not cultured (second study, one library).
+
+In B–D: mean TPM over the libraries of the stage group (salmon), colour = log10(mean TPM + 1) on one sequential scale per study (the three colour bars in the key row under the panels, B, C and D from left to right, tick labels in TPM; values and the maximum of each scale in the plotted-data table); 0 TPM is the lightest step (key "0 TPM"). Hatched: TPM not shown for the gene models whose TPM was counted on a WBPS19 transcript that is contradicted by RNA or differs from the selected gene model (18 OAF gene models, including *TSOL18*; key "TPM not shown: unreliable gene model"; their spliced-read support per stage group is shown in Fig 6B).
+
+Colours are comparable within a panel only; studies differ in material, chemistry and depth. Data: module 11 (canonical strict set and expression-reliability flags), module 06 (stage-group means, egg RNA evidence classes); Tables S17 and S19. Abbreviations: RNA-seq, RNA sequencing; TPM, transcripts per million; OAF, FnIII-like oncosphere-antigen family; GPCR, G-protein-coupled receptor; CUB, complement C1r/C1s, Uegf, Bmp1 domain; LDL, low-density lipoprotein; TSP1, thrombospondin type 1; Ig, immunoglobulin; FnIII, fibronectin type III; WBPS19, WormBase ParaSite release 19.

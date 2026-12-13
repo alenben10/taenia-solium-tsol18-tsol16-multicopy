@@ -103,7 +103,7 @@ cysts, such as siblings from one selfed, homozygous tapeworm.
 | SRR524725 vs SRR646564 | 0.0345 (0.0270-0.0427), n = 2,789 / 80.9 Mb | 3.51e-5 (2.76-4.33e-5) | 3.45e-5 | 2.6e-5 | 2.1e-5 | 4.0e-5 |
 | SRR524725 vs SRR650708 | 0.0334 (0.0262-0.0414), n = 2,552 / 76.4 Mb | 3.42e-5 (2.70-4.21e-5) | 3.35e-5 | 2.8e-5 | 2.0e-5 | 3.9e-5 |
 
-Divergence is almost entirely fixed differences between homozygous genomes. For comparison, two TsM libraries
+Divergence is almost entirely homozygous differences between the (homozygous) genotypes. For comparison, two TsM libraries
 (the SRR524725 genotype vs the reference/SRR522869 genotype) differ at about 2e-5 per bp: within-Mexico
 material is not much less divergent than Mexico vs Peru.
 
@@ -193,7 +193,7 @@ GT het, QUAL >= 30, unique 74-mers, DP >= 8; het per kb, by the run's own window
 Het-looking sites are ~150-230x denser in windows >= 1.5x than in single-copy windows.
 
 **MQBZ.** MQBZ < -4 (ALT reads of lower mapping quality) flags 56-80 % of het-looking patterns, against 0-3 % of
-fixed differences.
+homozygous differences between genotypes.
 
 ## 9. Published comparisons (checked against the source unless stated)
 
@@ -219,7 +219,7 @@ fixed differences.
     with a number.
 
 **Consistency:** our numbers fit a predominantly selfing species whose individuals are almost completely
-homozygous. Divergence (2-3.5e-5) is carried by fixed differences between lineages, not by heterozygosity.
+homozygous. Divergence (2-3.5e-5) is carried by homozygous differences between the sequenced genotypes, not by heterozygosity.
 
 ## 10. Limits
 

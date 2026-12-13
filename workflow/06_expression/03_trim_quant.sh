@@ -8,7 +8,7 @@
 # Usage: 03_trim_quant.sh [RUN ...]     (default: all TRANSCRIPTOMIC runs)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 FR="$ROOT/manifests/rnaseq_ena_filereport.tsv"
 D="$ROOT/data/rnaseq"; FQ="$D/fastq"; TR="$D/trimmed"; Q="$D/salmon"; SC="$D/screen"; FPR="$D/fastp"; LOG="$D/logs"
 IDX="$D/index/salmon_wbps19_decoy"; SIDX="$D/index/salmon_screen"

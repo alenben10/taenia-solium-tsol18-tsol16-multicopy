@@ -1,0 +1,295 @@
+{
+ "figure_id": "FigS19",
+ "script": "workflow/18_figures/figS19_family_agnostic_screen.py",
+ "script_sha256": "31a2aa153b31014e967540e46d0ba8739c43c26f85d52244949fe26f07befa36",
+ "width_mm": 170.0,
+ "height_mm": 165.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000028'",
+   "message": "internal_id: \"OG0000028\" in \"OG0000028\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000050'",
+   "message": "internal_id: \"OG0000050\" in \"OG0000050\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000088'",
+   "message": "internal_id: \"OG0000088\" in \"OG0000088\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000106'",
+   "message": "internal_id: \"OG0000106\" in \"OG0000106\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000124'",
+   "message": "internal_id: \"OG0000124\" in \"OG0000124\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000157'",
+   "message": "internal_id: \"OG0000157\" in \"OG0000157\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000163'",
+   "message": "internal_id: \"OG0000163\" in \"OG0000163\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000167'",
+   "message": "internal_id: \"OG0000167\" in \"OG0000167\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000177 (OAF)'",
+   "message": "internal_id: \"OG0000177\" in \"OG0000177 (OAF)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000178'",
+   "message": "internal_id: \"OG0000178\" in \"OG0000178\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000179'",
+   "message": "internal_id: \"OG0000179\" in \"OG0000179\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000185'",
+   "message": "internal_id: \"OG0000185\" in \"OG0000185\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000216'",
+   "message": "internal_id: \"OG0000216\" in \"OG0000216\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000220'",
+   "message": "internal_id: \"OG0000220\" in \"OG0000220\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000239'",
+   "message": "internal_id: \"OG0000239\" in \"OG0000239\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000177 (OAF)'",
+   "message": "internal_id: \"OG0000177\" in \"OG0000177 (OAF)\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000028'",
+   "message": "internal_id: \"OG0000028\" in \"OG0000028\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000239'",
+   "message": "internal_id: \"OG0000239\" in \"OG0000239\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000050'",
+   "message": "internal_id: \"OG0000050\" in \"OG0000050\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000167'",
+   "message": "internal_id: \"OG0000167\" in \"OG0000167\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000157'",
+   "message": "internal_id: \"OG0000157\" in \"OG0000157\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000088'",
+   "message": "internal_id: \"OG0000088\" in \"OG0000088\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000106'",
+   "message": "internal_id: \"OG0000106\" in \"OG0000106\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000124'",
+   "message": "internal_id: \"OG0000124\" in \"OG0000124\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000163'",
+   "message": "internal_id: \"OG0000163\" in \"OG0000163\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000178'",
+   "message": "internal_id: \"OG0000178\" in \"OG0000178\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000179'",
+   "message": "internal_id: \"OG0000179\" in \"OG0000179\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000185'",
+   "message": "internal_id: \"OG0000185\" in \"OG0000185\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000216'",
+   "message": "internal_id: \"OG0000216\" in \"OG0000216\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'OG0000332'",
+   "message": "internal_id: \"OG0000332\" in \"OG0000332\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "warning",
+   "rule": "8 key-handles",
+   "artist": "key entry 'other unit, most gene models with\\npredicted signal peptide'",
+   "message": "the key shows a 'D' marker (face #808080, edge #ffffff) that the figure does not draw"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.2 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.2 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.2 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "log axis labels ['5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "log axis labels ['5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "10 log-ticks",
+   "artist": "x axis",
+   "message": "log axis labels ['5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks"
+  },
+  {
+   "level": "error",
+   "rule": "4 marker-shape",
+   "artist": "Line2D [other unit, most gene models with\npredicted signal peptide]",
+   "message": "'D' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)"
+  }
+ ],
+ "n_errors": 37,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "screen_taeniid_restricted_multicopy_root_ogs": 331,
+  "screen_oaf_superfamily_rank": "1/351 by taeniid copies; secretory 1/18"
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "118fe4464b27857fe73d1efdd90d26a00336a31c6db3b055759cd08fb372ae1e",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "acef828b0667a575450bc58b1704bf4a59b85d448495df525d7aae25336ca1e3"
+ },
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/orthology/taeniid_expansion_screen_units.tsv",
+   "sha256": "d3e2ab7d78db45506c3da68022cd38fc7589e285fbb06d9ad0ed40a34f625df8",
+   "mtime": 1797058504.867631
+  },
+  {
+   "path": "results/orthology/taeniid_expansion_screen_focal_summary.tsv",
+   "sha256": "5251964d38936ca8cfe3364109d8a67638695fc18a4c38534e62f96e840ab042",
+   "mtime": 1797058505.440584
+  },
+  {
+   "path": "results/orthology/figures/fig_expansion_screen.data.tsv",
+   "sha256": "6f5bf328251e87c37e75a3deb25c5d861b1bb8c16d995e771932330821e866ee",
+   "mtime": 1797058507.226699
+  }
+ ],
+ "files": {
+  "data": "FigS19_data.tsv",
+  "pdf": "FigS19.pdf",
+  "svg": "FigS19.svg",
+  "png": "FigS19.png",
+  "tif": "FigS19.tif"
+ },
+ "data_sha256": "e114de5aecc68e2b2af03240e44ec72cbe292f2f20c77ec793ad298a4097cc19",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS19.grey.png",
+  "protan": "previews/FigS19.protan.png",
+  "deutan": "previews/FigS19.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

@@ -31,8 +31,8 @@ loaded during the run, with a load average of 50–70 on 24 cores.
 | 8 | `07b_blast_presence.py` | presence of each *T. solium* gene in every species from OrthoFinder's own DIAMOND hits (E ≤ 1e-5), giving an orthogroup-independent phyletic class | 2 s |
 | 9 | `08_host_similarity.py` | host-similarity classes, null-calibrated peptide flag | 10 s |
 | 10 | `09_expansions_and_gene_table.py` | CAFE5 (nomination of orthogroups for manual checks only — see "CAFE5: scope"), expansion flags, artefact checks, host orthologues, final per-gene table | CAFE ~4 min (8 threads); rest < 1 min |
-| 11 | `10_family_and_antigen.py [--adhesome]` | adhesion-family view, candidate lists, antigen check; `adhesion_enrichment_tests.tsv` is a superseded descriptive table (circular and wrong-background rows deleted) | 10 s |
-| 11a | `13_enrichment_prespecified.py` | the ONE pre-specified lineage-specificity comparison (R3-15) → `adhesion_enrichment_prespecified.tsv` | 2 s (1 thread) |
+| 11 | `10_family_and_antigen.py [--adhesome]` | adhesion-family view, candidate lists, antigen check; `superseded/adhesion_enrichment_tests.tsv` is the withdrawn descriptive table (moved in round 2, S3-17; symlink at the old path for module 11 only) | 10 s |
+| 11a | `13_enrichment_prespecified.py` | the ONE lineage-specificity comparison defined in response to review (R3-15; S3-17) → `adhesion_enrichment_review_comparison.tsv` (+ compatibility copy `adhesion_enrichment_prespecified.tsv` read by module 11) | 2 s (1 thread) |
 | 12 | `11_figures.py`, `12_manifest.py` | figures (PNG+PDF+data), `manifests/orthology_{outputs,versions}.tsv` | 30 s |
 
 ## Exact OrthoFinder commands that produced the results
@@ -106,40 +106,43 @@ uncorrected CAFE p-values, recorded for traceability only; `tsol_branch_change` 
 on the *T. solium* branch; `expansion_artefact_check` = result of the manual checks, which is what any
 expansion statement rests on.
 
-## Lineage-specificity enrichment: ONE pre-specified comparison (R3-15; `13_enrichment_prespecified.py`)
+## Lineage-specificity: ONE comparison defined in response to review (R3-15, S3-17; `13_enrichment_prespecified.py`)
 
-Specified before the numbers were computed (the block of 21 uncorrected Fisher tests in
+Defined after round 1, in response to review R3-15; a referee had already computed the same comparison, and nothing
+under version control documents that it was fixed before any number was seen, so it is described only as "one
+comparison defined in response to review" (round 2, S3-17). The block of 21 uncorrected Fisher tests in
 `10_family_and_antigen.py` / module 11 is withdrawn; its circular test, which included the lineage-defined
-oncosphere-antigen family, and its "vs all other genes" rows, whose background mixed Pfam-annotated and
-unannotated genes, are deleted):
+oncosphere-antigen family, and its "vs all other genes" rows, whose background mixed Pfam-annotated and unannotated
+genes, are deleted.
 * **Universe**: *T. solium* genes with ≥ 1 Pfam-GA domain, minus the OAF members and the oncA-like genes
-  (membership tables `--oaf-members`, `--onca-like`; both groups are defined by lineage, so including them
+  (frozen membership, `--membership current|round0`; both groups are defined by lineage, so including them
   would be circular).
 * **Test set**: adhesion-family genes defined by Pfam-GA evidence (a Pfam-GA domain of a non-legacy family of
   `config/adhesion_families.tsv` + the module-08 supplement). **Background**: all other genes of the universe.
 * **Feature**: `phyletic_class_robust` cestode-specific or narrower (orthogroup and DIAMOND presence agree).
-* **Statistic**: odds ratio with exact conditional 95 % CI and two-sided Fisher p. One primary comparison →
-  no multiplicity correction.
-* Reported alongside: the same comparison in the second ascertainment stratum (genes without any Pfam-GA
-  domain; adhesion genes = permissive adhesome genes from the per-gene table), and the Mantel–Haenszel common OR
-  over the two strata (Robins–Breslow–Greenland CI; Breslow–Day homogeneity shown). Exactly two labelled
-  secondary rows, Holm-adjusted over the two: (i) excluding the OAF only (oncA-like genes kept: shows what
-  that group contributes), (ii) the strict adhesome. Comparisons made: 1 primary + 2 secondary (+ 1 descriptive
-  stratum + 1 stratified summary).
-* Reporting (round-1 integration): only the primary odds ratio with its exact CI is quoted, descriptively; the
-  p-values, the Holm adjustment and the Breslow–Day test that the script also writes are not quoted in any summary
-  (all enrichment and cross-species p-values are withdrawn).
-* Membership (an input): PRIMARY = the frozen round-1 antigen-family tables
-  (`data/orthology/membership_inputs/r1_20261212T0026/`); the round-0 snapshot is run as a baseline with
+* **Statistic**: odds ratio (conditional MLE) with exact conditional 95 % CI, descriptive. No test and no p-value
+  is computed or written (round 2: the Fisher p, the Holm adjustment and the Breslow–Day test were removed from the
+  script and the table). Result: 2/223 vs 120/7,438, OR 0.55 (0.07–2.06) — no excess; with two events nothing more.
+* Reported alongside (descriptive): the same comparison in the second ascertainment stratum (genes without any
+  Pfam-GA domain; adhesion genes = permissive adhesome genes from the per-gene table), the Mantel–Haenszel common
+  OR over the two strata (Robins–Breslow–Greenland CI; not a summary claim), and two labelled descriptive rows:
+  (i) excluding the OAF only (oncA-like genes kept; 10/236, OR 2.70 — the oncA-like group is lineage-defined like the
+  OAF, so this row is not read inferentially), (ii) the strict adhesome.
+* Outputs: `adhesion_enrichment_review_comparison{,.membership_round0}.tsv` (+ `.run.json`); the same content under the
+  old name `adhesion_enrichment_prespecified*.tsv` for `workflow/11_integration/05_orthology_recompute.py` (it calls
+  the script with `--out-tag .integrated_canonical` and moves the old-name files; no neutral copy is written for that
+  tag). Pre-round-2 versions: `results/orthology/superseded/r2_adhesion_enrichment_prespecified*`.
+* Membership (an input): PRIMARY = the frozen membership (`config/frozen/`, read only through `workflow/lib/family_membership.py`; S3-04); the round-0 snapshot is run as the named baseline `--membership round0` with
   `--out-tag .membership_round0` (`run_all.sh` does both). Paths and md5 are in the `.run.json` files.
-* Old file `results/orthology/adhesion_enrichment_tests.tsv`: kept only so that
-  `workflow/11_integration/07_consistency_checks.py` (C21) still runs; it now holds only the 12 like-for-like
-  (Pfam vs Pfam) rows, with a `status` column marking them as a superseded descriptive table.
+* Withdrawn file `results/orthology/superseded/adhesion_enrichment_tests.tsv` (moved in round 2; written there by
+  `10_family_and_antigen.py`): the old path `results/orthology/adhesion_enrichment_tests.tsv` is a symlink kept only
+  so that `workflow/11_integration` (intlib `m09_enrich_old`, consistency check C21) still runs; it holds the 12
+  like-for-like (Pfam vs Pfam) rows, with a `status` column marking them as superseded.
 
 ## Tests
 `python -m pytest -q workflow/09_orthology/tests/test_enrichment_prespecified.py` — Mantel–Haenszel on a
 hand-computed 2×2×2 table (checked against statsmodels), single-stratum and identical-strata cases, the
-like-for-like universe filter, Holm.
+like-for-like universe filter (the Holm test was removed with the p-values in round 2).
 
 ## Round-1 genome-wide screens (R1-10, R1-06; building block for R2-05): scripts 20–24
 
@@ -179,10 +182,9 @@ also rebuilt the DIAMOND link cache and the BAM evidence; the only exception is 
 `data/orthology/egg_evidence/*.bam_evidence.json`.
 
 **Membership inputs (swappable in every script):**
-* **Primary (default)** is the antigen team's round-1 tables, frozen by the team lead:
-  `data/orthology/membership_inputs/r1_20261212T0026/`.
-  - `--oaf-members proteome_family_members.tsv`, md5 623911b97e9646362afb29b4752c0f08.
-  - `--onca-like proteome_oncA_like.tsv`, md5 4b795ba9a2ea1cd4996f66435fb44064.
+* **Primary (default, `--membership current`)** is the frozen membership (`config/frozen/`, read only through `workflow/lib/family_membership.py`; S3-04); the freeze id and sha256 are recorded in every
+  `.run.json` (`family_membership`). The interim copy `data/orthology/membership_inputs/r1_20261212T0026/` is no
+  longer read. **Baseline**: `--membership round0` (named version, the round-0 snapshot).
   - Column `family_class`. The 24 `OAF_oncA_mixed` genes are listed in both tables and counted in BOTH groups
     (multi-label).
   - The constants are `screenlib.MEMBERSHIP_R1` and `DEFAULT_OAF` / `DEFAULT_ONCA`.
@@ -275,9 +277,9 @@ also rebuilt the DIAMOND link cache and the BAM evidence; the only exception is 
 
   | variant | gene link | OG pair merged if | role |
   |---|---|---|---|
-  | `SF_primary` | E ≤ 1e-5, alignment ≥ 50 % of the shorter and ≥ 30 % of the longer protein | ≥ 50 % of the smaller OG's cestode members linked; ≥ 2 linked pairs (1 if the smaller OG has 1 cestode member) | pre-specified primary |
-  | `SF_strict` | E ≤ 1e-10, ≥ 50 % of both proteins | as primary and ≥ 10 % of the larger OG's members linked | pre-specified sensitivity |
-  | `SF_lenient` | E ≤ 1e-5, ≥ 50 % of the shorter | ≥ 25 % of the smaller OG's members, ≥ 1 pair | pre-specified sensitivity |
+  | `SF_primary` | E ≤ 1e-5, alignment ≥ 50 % of the shorter and ≥ 30 % of the longer protein | ≥ 50 % of the smaller OG's cestode members linked; ≥ 2 linked pairs (1 if the smaller OG has 1 cestode member) | primary (first of the three rules written into the script) |
+  | `SF_strict` | E ≤ 1e-10, ≥ 50 % of both proteins | as primary and ≥ 10 % of the larger OG's members linked | sensitivity |
+  | `SF_lenient` | E ≤ 1e-5, ≥ 50 % of the shorter | ≥ 25 % of the smaller OG's members, ≥ 1 pair | sensitivity |
 
   * Guard: a component with more than 50 OGs or more than 2,000 cestode genes is flagged `giant_component`.
   * **The primary rule failed the guard.** It produced one component of 2,086 OGs and 23,119 cestode genes
@@ -386,3 +388,19 @@ oncosphere-antigen family. All tables are keyed on the WBPS gene id.
 `orthlib.py` holds the shared definitions: species, clades, phyletic rules, reference
 flatworms, the expected tree and the family-membership loaders.
 `species_tree_user_rooted.nwk` is the host-rooted topology used with `-s`.
+
+## Round 2 additions (S1-15, S3-10): scripts 25 and 26 (no new search)
+* `25_r2_large_family_share_statement.py` (run by `run_round1_screens.sh` after script 21): from
+  `large_family_share_focal_families.tsv` writes `r2_large_family_share_oaf_table.tsv` (OAF and oncA-like group x 7 species
+  x 3 references: observed / expected copies, ratio to the matched pooled and median share, percentile) and
+  `r2_large_family_share_statement_check.tsv` (which sentence part holds under which reference). Result: the T. solium
+  OAF is at >= 1x its size-matched expectation under every reference (1.60 / 1.48 / 1.12); "larger than size-matched
+  families predict in Echinococcus and Hydatigera" holds against both N7 references (1.9-6.1 / 1.7-6.1) but NOT against
+  root OGs (E. multilocularis 0.71). All on assembled gene models.
+* `26_r2_host_similarity_sensitivity.py` (run by `run_all.sh`; reads `tsol_host_similarity.tsv`, the canonical
+  `results/integrated/tsol_adhesome_master.tsv` and the 39b re-threshold tables of module 10): host classes under
+  E <= 1e-5 versus the database-size-independent rule of `39b_blast_presence_rethreshold.py` (E x 5.5e6 / host-proteome
+  residues), per gene set -> `r2_host_similarity_sensitivity.tsv` (use = supplementary sensitivity) and
+  `r2_host_similarity_definition.tsv` (the stated result: 0 of 356 adhesome genes high-identity full-length; highest
+  best-hit identity 57.6 %).
+* `results/orthology/SUMMARY.md` is hand-written; pre-round-2 copies of the changed files are in `results/orthology/superseded/`.

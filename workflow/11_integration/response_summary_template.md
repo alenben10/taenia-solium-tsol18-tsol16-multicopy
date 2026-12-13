@@ -1,8 +1,8 @@
 # Response to the referees, revision round 1: summary for the authors (draft)
 
 Rendered from `workflow/11_integration/response_summary_template.md` by `workflow/11_integration/12_render_response.py`.
-Every number below is a key of `results/integrated/key_numbers.tsv` (round-0 values: `withdrawn_r0__*` keys, or the
-`old_value` of `key_numbers_changes.tsv` / `key_numbers_removed.tsv`) or a count of the point-by-point table
+Every number below is a key of `results/integrated/key_numbers.tsv` (round-0 values: the `old_value` of
+`key_numbers_changes_round0.tsv` / `key_numbers_removed_round0.tsv`) or a count of the point-by-point table
 `reviews/round1/response_to_reviewers.tsv`. This is the authors' working summary, not the response letter.
 Decisions only the owner can take are in `reviews/round1/owner_decisions.md`.
 
@@ -32,7 +32,7 @@ Decisions only the owner can take are in `reviews/round1/owner_decisions.md`.
   the candidate tiers are replaced by a descriptive member table (R2-11, R2-12, R1-33, R1-34).
 * **Statistics policy.** No significance test across species: counts, ranges, rank among Taeniidae and gains and
   losses on the species tree. A depletion or expansion call must hold under every denominator, comparator set and
-  definition, and be polarised by outgroups. A single pre-specified like-for-like comparison replaces the
+  definition, and be polarised by outgroups. A single like-for-like comparison, defined in response to review, replaces the
   enrichment tests (R1-26, R3-12, R3-13, R3-14, R3-15, R1-22, R1-25, R1-27).
 * **Repository and reproducibility.** Numbers lint and key-based rendering, render-then-manifest order, distinct
   issue counts, named definitions (R3-27, R3-28, R3-30, R3-31); entry point and stage table, environment locks,
@@ -44,23 +44,23 @@ Decisions only the owner can take are in `reviews/round1/owner_decisions.md`.
 
 | quantity | round 0 | round 1 | points |
 |---|---|---|---|
-| OAF genes, *T. solium* WBPS19 | {{withdrawn_r0__oaf_members__tsol_wbps}} | {{oaf_members__tsol_wbps}} (OAF-only {{oaf_only__tsol_wbps}}, mixed {{oaf_oncA_mixed__tsol_wbps}}); oncA-like unit-bearing {{oncA_like_unit_bearing__tsol_wbps}}; union {{family_union__tsol_wbps}} | R1-04, R1-05 |
+| OAF genes, *T. solium* WBPS19 | {{old:oaf_members__tsol_wbps}} | {{oaf_members__tsol_wbps}} (OAF-only {{oaf_only__tsol_wbps}}, mixed {{oaf_oncA_mixed__tsol_wbps}}); oncA-like unit-bearing {{oncA_like_unit_bearing__tsol_wbps}}; union {{family_union__tsol_wbps}} | R1-04, R1-05 |
 | OAF genes, *T. multiceps* | {{old:oaf_members__tmul}} | {{oaf_members__tmul}}; Taeniidae range {{oaf_members_range__Taeniidae}}; non-taeniid gene sets with a member {{oaf_members_nontaeniid_gene_sets_detected}} | R1-04, R2-22 |
-| OAF genome loci, WBPS assembly (complete) | {{withdrawn_r0__oaf_genome_loci__tsol_wbps}} ({{old:oaf_genome_loci_complete__tsol_wbps}}) | {{oaf_genome_loci__tsol_wbps}} ({{oaf_genome_loci_complete__tsol_wbps}}) | R1-04 |
-| TSOL18 / TSOL16 copies per haploid genome | "single loci" (assembled loci per assembly {{tsol_18K_loci_per_assembly}}) | read depth {{readcn_tsol18_unit}} / {{readcn_tsol16_contig}} | R1-08, R2-17 |
-| Strict adhesome, *T. solium*, gene-level topology | {{withdrawn_r0__adhesome_strict}} | {{adhesome_strict}} (permissive {{adhesome_permissive}}, unchanged) | R3-31 |
-| Strict adhesome, uniform cross-species topology | {{withdrawn_r0__adhesome_strict_uniform}} | {{adhesome_strict_uniform}} | R3-31 |
-| OAF genes with egg evidence | {{withdrawn_r0__oaf_egg_evidence}} (TPM / exon-RPM) | spliced, strong {{oaf_egg_rna_evidence__spliced_replicated_strong}}; replicated {{oaf_egg_rna_evidence__spliced_replicated}}; single library {{oaf_egg_rna_evidence__spliced_one_library}} | R2-08 |
-| Extracellular adhesome genes with egg evidence | {{withdrawn_r0__surface_egg_detected}} "detected" | {{surface_egg_rna_evidence}} with spliced reads | R2-07 |
-| Egg-specific genes, calibrated (secreted or GPI; OAF among them) | {{withdrawn_r0__egg_specific_incl_unspliced_classes}} (unspliced classes counted) | {{egg_specific_calibrated_genes}} ({{egg_specific_calibrated_secreted_gpi}}; {{egg_specific_calibrated_secreted_gpi_oaf}}) | R2-05 |
-| Activation-responsive: genome / adhesome / extracellular adhesome | {{withdrawn_r0__activation_5contrast}} | {{activation_responsive_triple}} | R3-18 |
-| Lineage-specificity enrichment | circular test, OR {{withdrawn_r0__lineage_enrichment_circular_or}} | pre-specified, OR {{lineage_enrichment_prespecified_or}} | R3-15 |
+| OAF genome loci, WBPS assembly (complete) | {{old:oaf_genome_loci__tsol_wbps}} ({{old:oaf_genome_loci_complete__tsol_wbps}}) | {{oaf_genome_loci__tsol_wbps}} ({{oaf_genome_loci_complete__tsol_wbps}}) | R1-04 |
+| TSOL18 / TSOL16 copies per haploid genome | "single loci" (assembled loci per assembly {{tsol_18K_loci_per_assembly}}) | reads (round 2, joint estimates): TSOL18 {{r2read_headline_tsol18_copy_number}}; TSOL16 {{r2read_jl__TSOL16_contig__depth_allele_fraction_five_libraries__continuous_N}} | R1-08, R2-17 |
+| Strict adhesome, *T. solium*, gene-level topology | {{old:adhesome_strict}} | {{adhesome_strict}} (permissive {{adhesome_permissive}}, unchanged) | R3-31 |
+| Strict adhesome, uniform cross-species topology | {{old:adhesome_strict_uniform}} | {{adhesome_strict_uniform}} (supplement only in round 2) | R3-31 |
+| OAF genes with egg evidence | {{removed:oaf_egg_evidence}} (TPM / exon-RPM) | spliced, strong {{oaf_egg_rna_evidence__spliced_replicated_strong}}; replicated {{oaf_egg_rna_evidence__spliced_replicated}}; single library {{oaf_egg_rna_evidence__spliced_one_library}} | R2-08 |
+| Extracellular adhesome genes with egg evidence | {{removed:surface_egg_detected}} "detected" | {{surface_egg_rna_evidence}} with spliced reads | R2-07 |
+| Egg-specific genes, calibrated (secreted or GPI; OAF among them) | unspliced classes counted (withdrawn) | {{egg_specific_calibrated_genes}} ({{egg_specific_calibrated_secreted_gpi}}; {{egg_specific_calibrated_secreted_gpi_oaf}}) | R2-05 |
+| Activation-responsive: genome / adhesome / extracellular adhesome | hard-coded contrasts (withdrawn) | {{activation_responsive_triple}} | R3-18 |
+| Lineage-specificity enrichment | circular test (withdrawn) | the comparison defined in response to review, OR {{lineage_comparison_review_or}} | R3-15 |
 | *T. solium* among Taeniidae | "not an outlier" (standardised score, withdrawn) | OAF rank {{oaf_tsol_rank_taeniidae}} | R1-15, R3-13 |
-| Candidate Tier 1 | {{withdrawn_r0__candidates_Tier1}} genes (OAF {{withdrawn_r0__tier1_oaf}}) | withdrawn; member table of {{wpe_member_rows}} units | R1-33 |
+| Candidate Tier 1 | {{removed:candidates_Tier1}} genes | withdrawn; member table of {{wpe_member_rows}} units | R1-33 |
 | WBPS19 models "with wrong exon boundaries" | {{wpe_15loci__round0_label_wrong_exon_boundaries}} of {{wpe_15loci__loci_compared}} | correction supported by RNA at {{wpe_15loci__correction_of_WBPS_supported_by_RNA}}; WBPS19 supported against the curated model at {{wpe_15loci__RNA_supports_WBPS_against_curated}} | R2-12 |
-| Depleted families (strict) | {{withdrawn_r0__depleted_families_strict}} | call: {{depletion_families__retained_as_call}}; descriptive: {{depletion_families__retained_as_descriptive_only}} | R1-22, R3-14 |
-| Genome-wide loci, WBPS assembly | not available | {{loci__n_loci__tsol_wbps}} loci, {{loci__n_loci_high_confidence__tsol_wbps}} high-confidence, adhesome set {{loci__n_loci_adhesome_set__tsol_wbps}} (novel {{loci__n_loci_adhesome_set_novel__tsol_wbps}}) | R1-31 |
-| Locus caller on real genes | synthetic set only | recall {{locval_recall_pfam_genes__clean}}; family-label precision {{locval_family_label_precision}} | R1-31, R1-32 |
+| Depleted families (strict) | {{removed:depleted_families_strict}} | call: {{depletion_families__retained_as_call}}; descriptive: {{depletion_families__retained_as_descriptive_only}} | R1-22, R3-14 |
+| Genome-wide loci, WBPS assembly | not available | {{loci__n_loci__tsol_wbps}} loci, {{loci__n_loci_high_confidence__tsol_wbps}} high-confidence, domain-confirmed set {{loci__n_loci_domain_confirmed_set__tsol_wbps}} (fixed round-2 rule) | R1-31 |
+| Locus caller on real genes | synthetic set only | recall {{locval_recall_pfam_genes__clean}}; family-label precision {{locval_family_locus_precision}} (domain on the locus; inherited vote label {{locval_library_vote_label_precision}}) | R1-31, R1-32 |
 
 ## 3. What was withdrawn
 
@@ -68,11 +68,11 @@ The same items, in the same order, as section 5 of `results/integrated/SYNTHESIS
 
 * "The OAF is the only Taeniidae-specific expansion" and "the sole lineage-specific innovation" (R1-05, R1-06, R2-03).
 * "Taeniidae-restricted", "absent outside Taeniidae"; it becomes "not detected", with its detection limit (R1-03, R2-22).
-* The candidate tiers (first tier {{withdrawn_r0__candidates_Tier1}} genes, OAF {{withdrawn_r0__tier1_oaf}}), the
+* The candidate tiers (first tier {{removed:candidates_Tier1}} genes), the
   prioritisation headline claim and "priority vaccine or drug targets" (R1-33, R2-25, R3-16, R2-27).
 * Cross-species rank tests, BH-adjusted values, standardised scores, Cliff's delta and the outlier flag (R1-15, R1-26,
   R3-12, R3-13).
-* The lineage-enrichment test battery, including the circular test (OR {{withdrawn_r0__lineage_enrichment_circular_or}})
+* The lineage-enrichment test battery, including the circular test
   and the wrong-background tests (R3-15).
 * "A single TSOL18-type gene per *Taenia* genome"; "TSOL18 and TSOL16 are single-copy / single loci" (R1-13, R1-14, R2-17).
 * Assembly-based isolate variation; read-backed differences replace it (R2-18, R2-24).
@@ -155,5 +155,6 @@ assemblies; SignalP 6 and NetGPI by hand; letters to the depositors of the cyst 
 whether the 2024 draft was ever public; anchor rule and locus-code migration; deposit and licence; family naming;
 deletion of regenerable data.
 
-**Pending genomes.** The production search of GCA_001870725.1, GCA_002082475.1 and GCA_002221735.1 is still running; their
-loci, saturation checks and reciprocal presence calls are pending (GCA_001870725.1: {{loci__n_loci__tsol_mex}}).
+**Pending genomes.** Fixed-rule loci exist for WBPS and GCA_001870725.1 ({{loci__n_loci__tsol_mex}} loci); the Peruvian
+assemblies GCA_002082475.1 and GCA_002221735.1, the cross-assembly comparison of all
+assemblies and the GPU negative control are phase B ({{loci__n_loci__tsol_hua}} / {{loci__n_loci__tsol_pun}}).

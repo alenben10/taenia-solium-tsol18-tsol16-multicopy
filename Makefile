@@ -42,5 +42,39 @@ external-check:  ## MMseqs2-GPU, InterProScan, PredGPI, ProtT5, Pfam, compleasm 
 rewrite-dry-run:  ## diffs of the staged absolute-path rewrite (applies nothing)
 	$(PYTHON) -B workflow/repo_tools/rewrite_abs_paths.py
 
-deposit-manifest:  ## refresh manifests/repo_deposit_manifest.tsv (sizes, sha256 of files <= 500 MB)
-	nice -n 10 $(PYTHON) -B workflow/repo_tools/deposit_manifest.py
+deposit-manifest:  ## refresh manifests/deposit_manifest.tsv (S3-24; per file: size, sha256 of files <= 500 MB, record, licence)
+	nice -n 10 $(PYTHON) -B workflow/repo_tools/build_deposit_manifest.py
+
+.PHONY: integration-clean
+integration-clean:  ## module 11 from an EMPTY output dir (temp, --outdir), compared byte for byte with results/integrated (S3-01; minutes; env adhesome)
+	ADHESOME_RUN_SLOW=1 nice -n 10 $(PYTHON) -B -m pytest -q -p no:cacheprovider workflow/11_integration/tests/test_clean_state.py
+
+.PHONY: accessions accessions-check test-legacy
+accessions:  ## regenerate manifests/public_data_accessions.tsv from the manifests (S3-25; re-run after any team adds runs)
+	$(PYTHON) -B workflow/repo_tools/build_public_data_accessions.py
+
+accessions-check:  ## exit 1 if manifests/public_data_accessions.tsv is stale
+	$(PYTHON) -B workflow/repo_tools/build_public_data_accessions.py --check
+
+test-legacy:  ## 2024 BLASTX pipeline tests only (superseded; before or after the move to legacy/2024, docs/LEGACY.md)
+	@if [ -f legacy/2024/pytest.ini ]; then pytest legacy/2024; else ADHESOME_RUN_LEGACY=1 pytest tests/test_*.py; fi
+
+.PHONY: smoke smoke-local smoke-bundle smoke-check
+smoke:  ## module 11 from the frozen input bundle into an empty temp dir; key values vs tests/smoke/expected (S3-26; ~1 min; env adhesome)
+	bash tests/smoke/run_smoke.sh
+
+smoke-local:  ## re-pack the bundle from this working tree (inputs must still equal tests/smoke/MANIFEST.sha256), then make smoke
+	nice -n 10 $(PYTHON) -B workflow/repo_tools/build_smoke_bundle.py --pack-only && ADHESOME_SMOKE_ACCEPT_REPACK=1 bash tests/smoke/run_smoke.sh
+
+smoke-bundle:  ## RE-CUT the bundle from this working tree (trace module 11, new expected values, verify); final-integration lead, at the tag
+	nice -n 10 $(PYTHON) -B workflow/repo_tools/build_smoke_bundle.py
+
+smoke-check:  ## consistency of tests/smoke (manifest, expected files, BUNDLE.tsv); no run
+	$(PYTHON) -B workflow/repo_tools/build_smoke_bundle.py --check
+
+.PHONY: regenerate-dry-run consistency
+regenerate-dry-run:  ## what workflow/regenerate_all.sh would run after a freeze (pre-checks, passes 1 / 2 / verify); runs NOTHING (workflow/REGENERATE.md)
+	bash workflow/regenerate_all.sh --dry-run
+
+consistency:  ## module outputs vs frozen membership / key numbers / freeze stamp / retired labels (S3-04); STRICT=1: known-stale list must be empty
+	$(PYTHON) -B workflow/repo_tools/check_outputs_consistency.py $(if $(STRICT),--strict,)

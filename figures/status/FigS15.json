@@ -1,0 +1,82 @@
+{
+ "product_id": "FigS15",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "fig_s5_collapsed_nodes",
+   "path": "figures/derived/figS5_collapsed_nodes.tsv",
+   "kind": "tsv",
+   "sha256": "e0c6c0f3edd315a58edabd0f74abac46917a9611048f38194ce4e49ccd4a3e6a",
+   "mtime": "2026-12-13T11:06:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "derive/figS5_collapsed_tree.py"
+  },
+  {
+   "name": "fig_s5_collapsed_tree",
+   "path": "figures/derived/figS5_collapsed_tree.nwk",
+   "kind": "newick",
+   "sha256": "fe23b387afcb430b000042d8287cfdae45a31566ee68c0adad9ecb557af3a442",
+   "mtime": "2026-12-13T11:06:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "derive/figS5_collapsed_tree.py"
+  },
+  {
+   "name": "stable_bipartitions",
+   "path": "results/antigen_family/r2_phylogeny_stable_bipartitions.tsv",
+   "kind": "tsv",
+   "sha256": "370c9cb60d40bff784db1caed6c1681ec61925569e4a258f53609537cff53628",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  },
+  {
+   "name": "reference_clade_checks",
+   "path": "results/antigen_family/r2_phylogeny_reference_clade_checks.tsv",
+   "kind": "tsv",
+   "sha256": "bd70f5fbd3c32c46436dad6948a787584fefe6911837fe2ba62bd31d21d6a34e",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  },
+  {
+   "name": "key_numbers_r2_antigen",
+   "path": "results/antigen_family/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+   "mtime": "2026-12-13T05:40:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "assembled by the WP2-A lead (no generating script; see workflow/10_antigen_family/docs/r2_boundary_specificity_recall.md section 'Key numbers')"
+  }
+ ],
+ "notes": [
+  "ts_stable_bipartitions (tables/TableS14.tsv): maximal bipartitions per composition and the 18K row equal to the figure"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_stable_groups.py",
+ "time": "2026-12-13T11:19:23-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS15.lint.json",
+  "figures/final/FigS15.pdf",
+  "figures/final/FigS15.png",
+  "figures/final/FigS15.svg",
+  "figures/final/FigS15.tif",
+  "figures/final/FigS15_data.tsv"
+ ],
+ "superseded": []
+}

@@ -1,0 +1,69 @@
+{
+ "params": {
+  "anchor_mode": "bits",
+  "min_bits": 63.0,
+  "member_min_bits": 43.0,
+  "evalue": 1e-10,
+  "evalue_mode_min_bits": null,
+  "min_pident": 30.0,
+  "min_alnlen": 50,
+  "member_evalue": 0.001,
+  "member_min_pident": 0.0,
+  "strict_members": false,
+  "max_intron": 10000,
+  "max_genomic_overlap": 30,
+  "max_target_overlap_aa": 15,
+  "max_target_overlap_frac": 0.3,
+  "min_exon_overlap_frac": 0.2,
+  "split_min_tile_tcov": 0.5,
+  "split_score_margin": 1.0,
+  "top_k": 10,
+  "fs_max_gap_nt": 60,
+  "fs_codon_tol_nt": 15,
+  "edge_nt": 2000,
+  "edge_missing_frac": 0.1,
+  "lc_window": 12,
+  "lc_entropy": 2.2,
+  "lc_top3_window": 20,
+  "lc_top3_frac": 0.75,
+  "lc_flag_frac": 0.4,
+  "repeat_min_loci": 10,
+  "repeat_max_tcov": 0.2,
+  "mito_regex": "mitochondri|\\bmtDNA\\b|\\bchrM\\b|\\bMT\\b"
+ },
+ "hits": [
+  "data/search_validation/saturation/recheck_fixed_rule_r2/hits_plus_lost.tsv.gz",
+  "self=data/loci_next/tsol_wbps/rerun/input/tsol_wbps_self.hits.tsv.gz"
+ ],
+ "metadata": [
+  "data/library/library_metadata.tsv.gz",
+  "data/library/self_set_metadata.tsv"
+ ],
+ "genome": "data/genomes/raw/wbps/taenia_solium.PRJNA170813.WBPS19.genomic.fa.gz",
+ "meta_cols": {
+  "id": "accession",
+  "family": "primary_family",
+  "taxon": "taxon_group",
+  "organism": "organism_name|organism",
+  "description": "protein_name|description",
+  "self": "is_self",
+  "taxid": "taxid"
+ },
+ "self_taxid": "6204",
+ "self_organism_regex": "^Taenia solium\\b",
+ "anchor_mode": "bits",
+ "anchor_rule": "anchor HSP: bits >= 63 & identity >= 30 % & alignment >= 50 aa; member HSP: bits >= 43",
+ "search_space_statement": "MMseqs2 E-values are per ORF (query = stop-to-stop ORF, >= 30 codons) and per database: E = N_db * m_eff(ORF length, score) * 2^-bits (ALP finite-size correction). A bit score of 63 corresponds to per-ORF E = 1.4e-10 against c50 for a 150-codon ORF (2e-12 / 2e-8 for 50 / 1000 codons), 1.2e-13 against the self set, and ~4e-6 for a per-contig BLASTX search (68-kb contig, 2024 library); see results/loci_validation/thresholds_bitscore_derivation.md",
+ "db_residues": {
+  "main": 268904741.0,
+  "self": 237604.0
+ },
+ "ref_db_residues": 268904741,
+ "evalue_columns": {
+  "best_chain_evalue": "per-ORF E-value of the best chain's best HSP, in the search space of its own database (best_chain_evalue_db)",
+  "best_chain_evalue_std": "the same rescaled to ref_db_residues: E * ref_db_residues / db_residues[source]"
+ },
+ "support_clusters": "data/search_validation/support_clusters/support_clusters.tsv.gz",
+ "pilot_contigs": "data/search_validation/pilot/pilot_contigs.txt",
+ "output_columns": "v2"
+}

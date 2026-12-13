@@ -1,0 +1,96 @@
+{
+ "table_id": "TableS22",
+ "title": "Spliced-read check of the mixed-architecture gene models",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 24,
+   "n_columns": 10,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "species",
+    "gene",
+    "order",
+    "nbridge",
+    "b1",
+    "b2",
+    "b3",
+    "join",
+    "nlib",
+    "result"
+   ],
+   "widths_mm": [
+    26.8,
+    53.5,
+    20.5,
+    20.4,
+    20.4,
+    19.2,
+    31.8,
+    24.8,
+    49.5
+   ]
+  }
+ ],
+ "n_rows": 24,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {
+   "a": "Unique spliced fragments at the intron between an OAF unit and an oncA-like unit of the model, summed over the RNA-seq libraries of the species (Taenia solium: the libraries of the stage atlas with the two egg libraries at full depth).",
+   "b": "Fragments that connect the exons of the two kinds of unit, through the model introns or through another path.",
+   "c": "One transcript, verified: every bridge intron carries spliced fragments; partly supported: some do; contradicted: the reads join the units to other genes; not examinable: no reads of the gene, or no transcript data for the species."
+  },
+  "general": []
+ },
+ "inputs": [
+  {
+   "name": "mixed_architecture_check_r2",
+   "path": "results/integrated/gene_models/r2_mixed_architecture_evidence.tsv",
+   "kind": "tsv",
+   "sha256": "e40a65f390a6297d2ff049e72c96338a91d6c1ff5c3d74bcb22309f8a6fb8435",
+   "mtime": "2026-12-13T11:04:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e15_r2_mixed_architecture.py (WP2-C, S1-14)"
+  },
+  {
+   "name": "mixed_architecture_introns_r2",
+   "path": "results/integrated/gene_models/r2_mixed_architecture_introns.tsv",
+   "kind": "tsv",
+   "sha256": "c8b722c2c7144c45f03858d54bf9be541d371871102c3711dc97893bc2db41ea",
+   "mtime": "2026-12-13T11:04:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e15_r2_mixed_architecture.py (WP2-C, S1-14)"
+  }
+ ],
+ "time": "2026-12-13T11:20:21-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

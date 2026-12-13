@@ -1,0 +1,67 @@
+{
+ "figure_id": "GraphicalAbstract",
+ "script": "workflow/18_figures/graphical_abstract.py",
+ "script_sha256": "124e97482e9d5015e167c2811c839f4521e2b6505dcf0c8a38e73e660585f749",
+ "width_mm": 170.0,
+ "height_mm": 55.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'genome'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'assembly'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'reads mapped\\nto the assembly'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  }
+ ],
+ "n_errors": 3,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "figures/data/fig1_concept_spec.tsv",
+   "sha256": "7c815ddbbca363b590561c68b3ae1ebdfef6b66dfe0a8caee340e40374f32617",
+   "mtime": 1797113635.95692
+  }
+ ],
+ "files": {
+  "data": "GraphicalAbstract_data.tsv",
+  "pdf": "GraphicalAbstract.pdf",
+  "svg": "GraphicalAbstract.svg",
+  "png": "GraphicalAbstract.png",
+  "tif": "GraphicalAbstract.tif"
+ },
+ "data_sha256": "3618cb94b32d0be5f7f097a99c7966a2840e9f8f4edd772e7c888a797fd232bf",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/GraphicalAbstract.grey.png",
+  "protan": "previews/GraphicalAbstract.protan.png",
+  "deutan": "previews/GraphicalAbstract.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

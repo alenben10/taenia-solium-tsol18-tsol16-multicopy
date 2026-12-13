@@ -1,0 +1,17 @@
+$ /home/berg/anaconda3/envs/adhesome/bin/python -B /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/fig4_copy_number.py
+# cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures
+# exit 0 after 3.8 s
+--- stdout
+
+--- stderr
+3 joint estimates equal to tables/Table2_A.tsv
+39 per-library values equal to tables/Table2_B.tsv
+36 read counts equal to tables/TableS6_A.tsv (same counting rule)
+row 2 sub-figure 170.0 x 57.1 mm
+axes A: 93.0 x 41.9 mm
+axes B: 21.0 x 41.6 mm
+axes C T37M: 20.0 x 41.6 mm
+axes D: 47.7 x 35.4 mm
+axes E: 55.8 x 31.8 mm
+FINAL Fig4 -> figures/final
+

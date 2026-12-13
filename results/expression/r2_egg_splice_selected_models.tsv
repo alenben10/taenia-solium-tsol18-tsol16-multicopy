@@ -1,0 +1,191 @@
+unit_id	row_type	gene_id	locus_ids	family_class	library	run	selected_model	fragment_flag	n_coding_introns_scorable	n_introns_not_scorable	n_utr_introns	frag_coding_introns	frag_utr_introns	frag_coding_plus_utr	frag_other_junctions	n_other_junctions	coding_introns_per_intron_sum	wbps19_introns_spliced_unique
+TsM_000058400	gene	TsM_000058400	tsol_wbps:L003	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000058400	none	1	0	0	0	0	0	0	0	0	0
+TsM_000058400	gene	TsM_000058400	tsol_wbps:L003	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000058400	none	1	0	0	0	0	0	0	0	0	0
+TsM_000085200	gene	TsM_000085200	tsol_wbps:L028	OAF_member	egg_rep1	SRR14668032	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	proven_by_transcript	2	1	1	8	11	16	1	1	8	0
+TsM_000085200	gene	TsM_000085200	tsol_wbps:L028	OAF_member	egg_rep2	SRR14668033	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	proven_by_transcript	2	1	1	356	485	611	0	0	356	0
+TsM_000120000	gene	TsM_000120000	tsol_wbps:L084	OAF_member	egg_rep1	SRR14668032	r2:TsM_000120000:3prime_fragment_FnIII_tail	proven_by_transcript	1	0	1	8	11	16	1	1	8	8
+TsM_000120000	gene	TsM_000120000	tsol_wbps:L084	OAF_member	egg_rep2	SRR14668033	r2:TsM_000120000:3prime_fragment_FnIII_tail	proven_by_transcript	1	0	1	356	485	611	0	0	356	356
+TsM_000121200	gene	TsM_000121200	tsol_wbps:L062	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000121200	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	0
+TsM_000121200	gene	TsM_000121200	tsol_wbps:L062	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000121200	possible_contig_edge_only	0	0	0	0	0	0	38	1	0	0
+TsM_000130200	gene	TsM_000130200	tsol_wbps:L079	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000130200	none	2	0	1	1	2	3	0	0	1	1
+TsM_000130200	gene	TsM_000130200	tsol_wbps:L079	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000130200	none	2	0	1	0	183	183	0	0	0	0
+TsM_000195700	gene	TsM_000195700	tsol_wbps:L029	OAF_member	egg_rep1	SRR14668032	revised:TsM_000195700:read_corrected:WBPS:TsM_000195700	none	3	0	0	0	0	0	0	0	0	0
+TsM_000195700	gene	TsM_000195700	tsol_wbps:L029	OAF_member	egg_rep2	SRR14668033	revised:TsM_000195700:read_corrected:WBPS:TsM_000195700	none	3	0	0	0	0	0	0	0	0	0
+TsM_000203100	gene	TsM_000203100	tsol_wbps:L013;tsol_wbps:O157	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000203100	none	2	0	0	0	0	0	0	0	0	0
+TsM_000203100	gene	TsM_000203100	tsol_wbps:L013;tsol_wbps:O157	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000203100	none	2	0	0	0	0	0	0	0	0	0
+TsM_000203200	gene	TsM_000203200	tsol_wbps:L012	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L012	none	3	0	0	0	0	0	0	0	0	0
+TsM_000203200	gene	TsM_000203200	tsol_wbps:L012	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L012	none	3	0	0	0	0	0	0	0	0	0
+TsM_000235800	gene	TsM_000235800	tsol_wbps:S002	family_associated_noFnIII	egg_rep1	SRR14668032	WBPS:TsM_000235800	none	2	0	1	4	6	10	0	0	4	4
+TsM_000235800	gene	TsM_000235800	tsol_wbps:S002	family_associated_noFnIII	egg_rep2	SRR14668033	WBPS:TsM_000235800	none	2	0	1	12	41	47	0	0	12	12
+TsM_000303600	gene	TsM_000303600	tsol_wbps:S001	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000303600	none	2	0	1	0	0	0	0	0	0	0
+TsM_000303600	gene	TsM_000303600	tsol_wbps:S001	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000303600	none	2	0	1	0	0	0	0	0	0	0
+TsM_000308000	gene	TsM_000308000	tsol_wbps:L071;tsol_wbps:O176	family_associated_noFnIII	egg_rep1	SRR14668032	WBPS:TsM_000308000	none	1	0	0	0	0	0	0	0	0	0
+TsM_000308000	gene	TsM_000308000	tsol_wbps:L071;tsol_wbps:O176	family_associated_noFnIII	egg_rep2	SRR14668033	WBPS:TsM_000308000	none	1	0	0	0	0	0	0	0	0	0
+TsM_000321800	gene	TsM_000321800	tsol_wbps:L026	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000321800	none	2	0	0	0	0	0	0	0	0	0
+TsM_000321800	gene	TsM_000321800	tsol_wbps:L026	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000321800	none	2	0	0	0	0	0	0	0	0	0
+TsM_000334200	gene	TsM_000334200	tsol_wbps:L060	OAF_member	egg_rep1	SRR14668032	revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060	none	2	0	0	5	0	5	0	0	5	5
+TsM_000334200	gene	TsM_000334200	tsol_wbps:L060	OAF_member	egg_rep2	SRR14668033	revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060	none	2	0	0	275	0	275	0	0	275	275
+TsM_000383800	gene	TsM_000383800	tsol_wbps:L001	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000383800	none	1	0	0	0	0	0	0	0	0	0
+TsM_000383800	gene	TsM_000383800	tsol_wbps:L001	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000383800	none	1	0	0	0	0	0	0	0	0	0
+TsM_000385700	gene	TsM_000385700	tsol_wbps:L113	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000385700	none	1	0	0	0	0	0	0	0	0	0
+TsM_000385700	gene	TsM_000385700	tsol_wbps:L113	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000385700	none	1	0	0	0	0	0	0	0	0	0
+TsM_000390400	gene	TsM_000390400	tsol_wbps:L050	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L050	none	2	0	1	1200	1139	1798	314	1	1201	1165
+TsM_000390400	gene	TsM_000390400	tsol_wbps:L050	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L050	none	2	0	1	2334	2869	3856	126	1	2334	3114
+TsM_000406700	gene	TsM_000406700	tsol_wbps:O162	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000406700	none	2	0	1	52	216	248	0	0	52	52
+TsM_000406700	gene	TsM_000406700	tsol_wbps:O162	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000406700	none	2	0	1	1354	3047	3887	0	0	1354	1354
+TsM_000408700	gene	TsM_000408700	tsol_wbps:L049	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000408700	none	2	0	0	0	0	0	0	0	0	0
+TsM_000408700	gene	TsM_000408700	tsol_wbps:L049	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000408700	none	2	0	0	0	0	0	0	0	0	0
+TsM_000495600	gene	TsM_000495600	tsol_wbps:L042	OAF_oncA_mixed	egg_rep1	SRR14668032	WBPS:TsM_000495600	none	4	0	0	0	0	0	0	0	0	0
+TsM_000495600	gene	TsM_000495600	tsol_wbps:L042	OAF_oncA_mixed	egg_rep2	SRR14668033	WBPS:TsM_000495600	none	4	0	0	0	0	0	0	0	0	0
+TsM_000497000	gene	TsM_000497000	tsol_wbps:L006	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000497000	none	2	0	0	0	0	0	0	0	0	0
+TsM_000497000	gene	TsM_000497000	tsol_wbps:L006	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000497000	none	2	0	0	0	0	0	0	0	0	0
+TsM_000501100	gene	TsM_000501100	tsol_wbps:L004	family_associated_noFnIII	egg_rep1	SRR14668032	r2:TsM_000501100:3prime_fragment	proven_by_transcript	1	0	0	8	0	8	0	0	8	0
+TsM_000501100	gene	TsM_000501100	tsol_wbps:L004	family_associated_noFnIII	egg_rep2	SRR14668033	r2:TsM_000501100:3prime_fragment	proven_by_transcript	1	0	0	2	0	2	0	0	2	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000551300	probable	4	0	0	0	0	0	133	3	0	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000551300	probable	4	0	0	0	0	0	0	0	0	0
+TsM_000551900	gene	TsM_000551900	tsol_wbps:O182	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000551900	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	0
+TsM_000551900	gene	TsM_000551900	tsol_wbps:O182	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000551900	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	0
+TsM_000552000	gene	TsM_000552000	tsol_wbps:L072;tsol_wbps:L073	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000552000	none	3	0	0	0	0	0	0	0	0	0
+TsM_000552000	gene	TsM_000552000	tsol_wbps:L072;tsol_wbps:L073	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000552000	none	3	0	0	0	0	0	0	0	0	0
+TsM_000574100	gene	TsM_000574100	tsol_wbps:L041	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000574100	possible_contig_edge_only	2	0	0	0	0	0	1	1	0	0
+TsM_000574100	gene	TsM_000574100	tsol_wbps:L041	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000574100	possible_contig_edge_only	2	0	0	0	0	0	1	1	0	0
+TsM_000580600	gene	TsM_000580600	tsol_wbps:L087	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000580600	none	2	0	0	4	0	4	1	1	4	4
+TsM_000580600	gene	TsM_000580600	tsol_wbps:L087	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000580600	none	2	0	0	0	0	0	0	0	0	0
+TsM_000621200	gene	TsM_000621200	tsol_wbps:O175	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000621200	none	2	0	1	2	4	5	0	0	2	2
+TsM_000621200	gene	TsM_000621200	tsol_wbps:O175	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000621200	none	2	0	1	1	103	104	0	0	1	1
+TsM_000655300	gene	TsM_000655300	tsol_wbps:L027	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000655300	none	2	0	0	0	0	0	0	0	0	0
+TsM_000655300	gene	TsM_000655300	tsol_wbps:L027	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000655300	none	2	0	0	0	0	0	0	0	0	0
+TsM_000704700	gene	TsM_000704700	tsol_wbps:L066	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L066	none	1	0	0	0	0	0	0	0	0	0
+TsM_000704700	gene	TsM_000704700	tsol_wbps:L066	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L066	none	1	0	0	0	0	0	0	0	0	0
+TsM_000742100	gene	TsM_000742100	tsol_wbps:L022	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000742100	none	2	0	2	0	0	0	0	0	0	0
+TsM_000742100	gene	TsM_000742100	tsol_wbps:L022	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000742100	none	2	0	2	0	0	0	0	0	0	0
+TsM_000778800	gene	TsM_000778800	tsol_wbps:L021	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000778800	none	1	0	2	0	0	0	0	0	0	0
+TsM_000778800	gene	TsM_000778800	tsol_wbps:L021	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000778800	none	1	0	2	0	0	0	0	0	0	0
+TsM_000794200	gene	TsM_000794200	tsol_wbps:L014	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000794200	none	5	0	0	4	0	4	0	0	4	4
+TsM_000794200	gene	TsM_000794200	tsol_wbps:L014	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000794200	none	5	0	0	0	0	0	0	0	0	0
+TsM_000808400	gene	TsM_000808400	tsol_wbps:L086	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000808400	none	0	0	0	0	0	0	0	0	0	0
+TsM_000808400	gene	TsM_000808400	tsol_wbps:L086	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000808400	none	0	0	0	0	0	0	0	0	0	0
+TsM_000819700	gene	TsM_000819700	tsol_wbps:L111	OAF_member	egg_rep1	SRR14668032	r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	proven_by_transcript	1	2	0	0	0	0	0	0	0	0
+TsM_000819700	gene	TsM_000819700	tsol_wbps:L111	OAF_member	egg_rep2	SRR14668033	r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	proven_by_transcript	1	2	0	0	0	0	0	0	0	0
+TsM_000833000	gene	TsM_000833000	tsol_wbps:L122	OAF_member	egg_rep1	SRR14668032	revised:TsM_000833000:read_corrected:WBPS:TsM_000833000	none	1	0	0	0	0	0	0	0	0	0
+TsM_000833000	gene	TsM_000833000	tsol_wbps:L122	OAF_member	egg_rep2	SRR14668033	revised:TsM_000833000:read_corrected:WBPS:TsM_000833000	none	1	0	0	0	0	0	0	0	0	0
+TsM_000855200	gene	TsM_000855200	tsol_wbps:L053;tsol_wbps:O172	OAF_oncA_mixed	egg_rep1	SRR14668032	WBPS:TsM_000855200	none	4	0	0	0	0	0	0	0	0	0
+TsM_000855200	gene	TsM_000855200	tsol_wbps:L053;tsol_wbps:O172	OAF_oncA_mixed	egg_rep2	SRR14668033	WBPS:TsM_000855200	none	4	0	0	0	0	0	0	0	0	0
+TsM_000881300	gene	TsM_000881300	tsol_wbps:L091	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000881300	none	1	0	0	0	0	0	0	0	0	0
+TsM_000881300	gene	TsM_000881300	tsol_wbps:L091	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000881300	none	1	0	0	0	0	0	0	0	0	0
+TsM_000885400	gene	TsM_000885400	tsol_wbps:L038	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L038	none	1	0	0	0	0	0	0	0	0	0
+TsM_000885400	gene	TsM_000885400	tsol_wbps:L038	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L038	none	1	0	0	0	0	0	0	0	0	0
+TsM_000905300	gene	TsM_000905300	tsol_wbps:L015	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000905300	none	3	0	1	0	0	0	0	0	0	0
+TsM_000905300	gene	TsM_000905300	tsol_wbps:L015	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000905300	none	3	0	1	0	0	0	0	0	0	0
+TsM_000912200	gene	TsM_000912200	tsol_wbps:L033;tsol_wbps:L034	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L034	none	2	0	1	0	0	0	0	0	0	0
+TsM_000912200	gene	TsM_000912200	tsol_wbps:L033;tsol_wbps:L034	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L034	none	2	0	1	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_000955400	none	5	0	1	0	3	3	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_000955400	none	5	0	1	1	180	181	1	1	1	1
+TsM_000958000	gene	TsM_000958000	tsol_wbps:L152	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_000958000	none	0	0	0	0	0	0	0	0	0	0
+TsM_000958000	gene	TsM_000958000	tsol_wbps:L152	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_000958000	none	0	0	0	0	0	0	0	0	0	0
+TsM_001003000	gene	TsM_001003000	tsol_wbps:L093	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L093	none	1	0	0	0	0	0	0	0	0	0
+TsM_001003000	gene	TsM_001003000	tsol_wbps:L093	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L093	none	1	0	0	0	0	0	0	0	0	0
+TsM_001033500	gene	TsM_001033500	tsol_wbps:L076	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L076	none	2	0	0	0	0	0	0	0	0	0
+TsM_001033500	gene	TsM_001033500	tsol_wbps:L076	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L076	none	2	0	0	0	0	0	0	0	0	0
+TsM_001033600	gene	TsM_001033600	tsol_wbps:L077	OAF_member	egg_rep1	SRR14668032	r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	probable	1	2	0	0	0	0	0	0	0	0
+TsM_001033600	gene	TsM_001033600	tsol_wbps:L077	OAF_member	egg_rep2	SRR14668033	r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	probable	1	2	0	0	0	0	0	0	0	0
+TsM_001064500	gene	TsM_001064500	tsol_wbps:L019	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L019	none	2	0	0	0	0	0	0	0	0	0
+TsM_001064500	gene	TsM_001064500	tsol_wbps:L019	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L019	none	2	0	0	0	0	0	0	0	0	0
+TsM_001066600	gene	TsM_001066600	tsol_wbps:O170	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_001066600	none	3	0	0	0	0	0	0	0	0	0
+TsM_001066600	gene	TsM_001066600	tsol_wbps:O170	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_001066600	none	3	0	0	0	0	0	1	1	0	0
+TsM_001069200	gene	TsM_001069200	tsol_wbps:L088	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_001069200	none	1	0	0	0	0	0	0	0	0	0
+TsM_001069200	gene	TsM_001069200	tsol_wbps:L088	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_001069200	none	1	0	0	0	0	0	0	0	0	0
+TsM_001083500	gene	TsM_001083500	tsol_wbps:L030	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L030	none	2	0	0	0	0	0	0	0	0	0
+TsM_001083500	gene	TsM_001083500	tsol_wbps:L030	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L030	none	2	0	0	0	0	0	0	0	0	0
+TsM_001089500	gene	TsM_001089500	tsol_wbps:L011	OAF_member	egg_rep1	SRR14668032	r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	proven_by_transcript	2	2	0	0	0	0	1	1	0	0
+TsM_001089500	gene	TsM_001089500	tsol_wbps:L011	OAF_member	egg_rep2	SRR14668033	r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	proven_by_transcript	2	2	0	0	0	0	0	0	0	0
+TsM_001089600	gene	TsM_001089600	tsol_wbps:L047	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_001089600	none	3	0	0	0	0	0	0	0	0	0
+TsM_001089600	gene	TsM_001089600	tsol_wbps:L047	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_001089600	none	3	0	0	0	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	OAF_oncA_mixed	egg_rep1	SRR14668032	WBPS:TsM_001105300	none	5	0	1	0	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	OAF_oncA_mixed	egg_rep2	SRR14668033	WBPS:TsM_001105300	none	5	0	1	0	0	0	0	0	0	0
+TsM_001163500	gene	TsM_001163500	tsol_wbps:O181	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_001163500	none	0	0	0	0	0	0	0	0	0	0
+TsM_001163500	gene	TsM_001163500	tsol_wbps:O181	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_001163500	none	0	0	0	0	0	0	0	0	0	0
+TsM_001169900	gene	TsM_001169900	tsol_wbps:L078	OAF_member	egg_rep1	SRR14668032	revised:TsM_001169900:read_corrected:locus_model:tsol_wbps:L078	none	3	0	0	0	0	0	0	0	0	0
+TsM_001169900	gene	TsM_001169900	tsol_wbps:L078	OAF_member	egg_rep2	SRR14668033	revised:TsM_001169900:read_corrected:locus_model:tsol_wbps:L078	none	3	0	0	0	0	0	0	0	0	0
+TsM_001171300	gene	TsM_001171300	tsol_wbps:L023	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L023	none	2	0	0	0	0	0	0	0	0	0
+TsM_001171300	gene	TsM_001171300	tsol_wbps:L023	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L023	none	2	0	0	0	0	0	0	0	0	0
+TsM_001183600	gene	TsM_001183600	tsol_wbps:L063	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_001183600	none	1	0	0	0	0	0	0	0	0	0
+TsM_001183600	gene	TsM_001183600	tsol_wbps:L063	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_001183600	none	1	0	0	0	0	0	0	0	0	0
+TsM_001192600	gene	TsM_001192600	tsol_wbps:L048	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_001192600	none	2	0	0	0	0	0	0	0	0	0
+TsM_001192600	gene	TsM_001192600	tsol_wbps:L048	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_001192600	none	2	0	0	0	0	0	0	0	0	0
+TsM_001204400	gene	TsM_001204400	tsol_wbps:L008	oncA_like	egg_rep1	SRR14668032	WBPS:TsM_001204400	none	2	0	0	0	0	0	0	0	0	0
+TsM_001204400	gene	TsM_001204400	tsol_wbps:L008	oncA_like	egg_rep2	SRR14668033	WBPS:TsM_001204400	none	2	0	0	0	0	0	0	0	0	0
+TsM_001215100	gene	TsM_001215100	tsol_wbps:L141	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_001215100	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	0
+TsM_001215100	gene	TsM_001215100	tsol_wbps:L141	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_001215100	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	0
+TsM_001221200	gene	TsM_001221200	tsol_wbps:O163	OAF_member	egg_rep1	SRR14668032	WBPS:TsM_001221200	none	2	0	0	0	0	0	0	0	0	0
+TsM_001221200	gene	TsM_001221200	tsol_wbps:O163	OAF_member	egg_rep2	SRR14668033	WBPS:TsM_001221200	none	2	0	0	0	0	0	0	0	0	0
+tsol_wbps:L007	locus_without_gene_model		tsol_wbps:L007	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L007	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L007	locus_without_gene_model		tsol_wbps:L007	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L007	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L018	locus_without_gene_model		tsol_wbps:L018	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L018	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L018	locus_without_gene_model		tsol_wbps:L018	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L018	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L020	locus_without_gene_model		tsol_wbps:L020	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L020	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L020	locus_without_gene_model		tsol_wbps:L020	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L020	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L039	locus_without_gene_model		tsol_wbps:L039	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L039	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L039	locus_without_gene_model		tsol_wbps:L039	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L039	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L046	locus_without_gene_model		tsol_wbps:L046	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L046	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L046	locus_without_gene_model		tsol_wbps:L046	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L046	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L052	locus_without_gene_model		tsol_wbps:L052	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L052	none	2	0	0	0	0	0	0	0	0	
+tsol_wbps:L052	locus_without_gene_model		tsol_wbps:L052	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L052	none	2	0	0	0	0	0	0	0	0	
+tsol_wbps:L056	locus_without_gene_model		tsol_wbps:L056	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L056	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L056	locus_without_gene_model		tsol_wbps:L056	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L056	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L064	locus_without_gene_model		tsol_wbps:L064	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L064	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L064	locus_without_gene_model		tsol_wbps:L064	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L064	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L065	locus_without_gene_model		tsol_wbps:L065	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L065	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L065	locus_without_gene_model		tsol_wbps:L065	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L065	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L069	locus_without_gene_model		tsol_wbps:L069	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L069	none	3	0	0	0	0	0	0	0	0	
+tsol_wbps:L069	locus_without_gene_model		tsol_wbps:L069	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L069	none	3	0	0	0	0	0	0	0	0	
+tsol_wbps:L072	locus_without_gene_model		tsol_wbps:L072	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L072	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L072	locus_without_gene_model		tsol_wbps:L072	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L072	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L080	locus_without_gene_model		tsol_wbps:L080	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L080	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L080	locus_without_gene_model		tsol_wbps:L080	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L080	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L083	locus_without_gene_model		tsol_wbps:L083	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L083	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L083	locus_without_gene_model		tsol_wbps:L083	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L083	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L085	locus_without_gene_model		tsol_wbps:L085	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L085	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L085	locus_without_gene_model		tsol_wbps:L085	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L085	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L092	locus_without_gene_model		tsol_wbps:L092	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L092	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L092	locus_without_gene_model		tsol_wbps:L092	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L092	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L098	locus_without_gene_model		tsol_wbps:L098	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L098	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L098	locus_without_gene_model		tsol_wbps:L098	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L098	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L099	locus_without_gene_model		tsol_wbps:L099	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L099	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L099	locus_without_gene_model		tsol_wbps:L099	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L099	none	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L100	locus_without_gene_model		tsol_wbps:L100	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L100	possible_contig_edge_only	2	0	0	0	0	0	0	0	0	
+tsol_wbps:L100	locus_without_gene_model		tsol_wbps:L100	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L100	possible_contig_edge_only	2	0	0	0	0	0	0	0	0	
+tsol_wbps:L104	locus_without_gene_model		tsol_wbps:L104	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L104	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L104	locus_without_gene_model		tsol_wbps:L104	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L104	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L105	locus_without_gene_model		tsol_wbps:L105	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L105	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L105	locus_without_gene_model		tsol_wbps:L105	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L105	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L106	locus_without_gene_model		tsol_wbps:L106	OAF_member	egg_rep1	SRR14668032	revised:tsol_wbps:L106:read_corrected:curated:tsol_wbps:L106	none	1	0	1	0	0	0	0	0	0	
+tsol_wbps:L106	locus_without_gene_model		tsol_wbps:L106	OAF_member	egg_rep2	SRR14668033	revised:tsol_wbps:L106:read_corrected:curated:tsol_wbps:L106	none	1	0	1	0	0	0	0	0	0	
+tsol_wbps:L107	locus_without_gene_model		tsol_wbps:L107	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L107	probable	2	0	0	0	0	0	0	0	0	
+tsol_wbps:L107	locus_without_gene_model		tsol_wbps:L107	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L107	probable	2	0	0	0	0	0	0	0	0	
+tsol_wbps:L108	locus_without_gene_model		tsol_wbps:L108	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L108	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L108	locus_without_gene_model		tsol_wbps:L108	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L108	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L112	locus_without_gene_model		tsol_wbps:L112	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L112	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L112	locus_without_gene_model		tsol_wbps:L112	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L112	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L114	locus_without_gene_model		tsol_wbps:L114	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L114	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L114	locus_without_gene_model		tsol_wbps:L114	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L114	none	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L118	locus_without_gene_model		tsol_wbps:L118	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L118	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L118	locus_without_gene_model		tsol_wbps:L118	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L118	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L119	locus_without_gene_model		tsol_wbps:L119	OAF_member	egg_rep1	SRR14668032	r2:tsol_wbps:L119:5prime_fragment_SP_FnIII	proven_by_transcript	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L119	locus_without_gene_model		tsol_wbps:L119	OAF_member	egg_rep2	SRR14668033	r2:tsol_wbps:L119:5prime_fragment_SP_FnIII	proven_by_transcript	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L124	locus_without_gene_model		tsol_wbps:L124	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L124	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L124	locus_without_gene_model		tsol_wbps:L124	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L124	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L126	locus_without_gene_model		tsol_wbps:L126	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L126	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L126	locus_without_gene_model		tsol_wbps:L126	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L126	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L127	locus_without_gene_model		tsol_wbps:L127	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L127	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L127	locus_without_gene_model		tsol_wbps:L127	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L127	possible_contig_edge_only	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L130	locus_without_gene_model		tsol_wbps:L130	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L130	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L130	locus_without_gene_model		tsol_wbps:L130	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L130	possible_contig_edge_only	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L131	locus_without_gene_model		tsol_wbps:L131	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L131	probable	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L131	locus_without_gene_model		tsol_wbps:L131	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L131	probable	0	0	0	0	0	0	0	0	0	
+tsol_wbps:L134	locus_without_gene_model		tsol_wbps:L134	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L134	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L134	locus_without_gene_model		tsol_wbps:L134	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L134	probable	1	0	0	0	0	0	0	0	0	
+tsol_wbps:L147	locus_without_gene_model		tsol_wbps:L147	OAF_member	egg_rep1	SRR14668032	curated:tsol_wbps:L147	none	3	0	0	0	0	0	0	0	0	
+tsol_wbps:L147	locus_without_gene_model		tsol_wbps:L147	OAF_member	egg_rep2	SRR14668033	curated:tsol_wbps:L147	none	3	0	0	0	0	0	0	0	0	
+tsol_wbps:L148	locus_without_gene_model		tsol_wbps:L148	OAF_member	egg_rep1	SRR14668032	locus_model:tsol_wbps:L148	possible_contig_edge_only	2	0	0	0	0	0	2	2	0	
+tsol_wbps:L148	locus_without_gene_model		tsol_wbps:L148	OAF_member	egg_rep2	SRR14668033	locus_model:tsol_wbps:L148	possible_contig_edge_only	2	0	0	0	0	0	0	0	0	

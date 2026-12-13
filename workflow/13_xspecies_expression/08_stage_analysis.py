@@ -19,9 +19,13 @@ Definitions (also written to results/xspecies_expression/definitions.tsv)
     other_stage_max:<stage>           log2_onc_enrichment <= -1, or onc_tpm < 1 while another stage >= 1
   Sensitivity: the same call at 4-fold (FC = 2) and 8-fold (FC = 3) is reported in family_vs_baseline.tsv.
 
-Usage: python3 -I 08_stage_analysis.py <repo_root> [--members proteome_family_members.tsv] [--onca proteome_oncA_like.tsv]
+Usage: python3 -I 08_stage_analysis.py <repo_root> [--membership current|round0]
        [--adhesome all_species_adhesome_genes.tsv] [--loci family_loci.tsv] [--loci-additions family_loci_r1_additions.tsv]
-(membership tables are inputs: a revised list is applied by re-running this script with new paths)
+(gene membership is read ONLY through the frozen-membership loader workflow/lib/family_membership.py (config/frozen,
+S3-04); a revised list is applied by re-running this script after a new freeze. Gene sets follow the counting rule:
+OAF_all = OAF unit-bearing genes (OAF_only + OAF_oncA_mixed), oncA_like_all = oncA-like unit-bearing genes
+(oncA_like_only + mixed), family_union_all = each gene once; OAF_only_all / OAF_oncA_mixed_all / oncA_like_only_all
+are the exclusive classes.)
 Fix-back C wave 2 additions: revised-class columns (family_class, canonical_small_antigen, nearest_named_type,
 named_type_call of the membership tables) appended to family_members_by_stage.tsv; family_calls_by_revised_class.tsv
 (genes by revised class with the genome baseline); family_vs_baseline.tsv rows '2-fold_excl_egg_libs' (tmul);
@@ -32,17 +36,17 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from scipy.stats import fisher_exact
 
 ap = argparse.ArgumentParser()
 ap.add_argument("root", nargs="?", default=str(Path(__file__).resolve().parents[2]))
-ap.add_argument("--members", default=None); ap.add_argument("--onca", default=None)
+ap.add_argument("--membership", default="current", choices=("current", "round0"),
+                help="family membership version (frozen loader; round0 = named baseline)")
 ap.add_argument("--adhesome", default=None); ap.add_argument("--loci", default=None)
 ap.add_argument("--loci-additions", dest="loci_additions", default=None)
 A = ap.parse_args()
 root = Path(A.root)
-MEM = Path(A.members or root / "results/antigen_family/proteome_family_members.tsv")
-ONCA = Path(A.onca or root / "results/antigen_family/proteome_oncA_like.tsv")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "workflow" / "lib"))
+import family_membership as fmem  # noqa: E402  (frozen family membership, S3-04)
 ADH = Path(A.adhesome or root / "data/interpro/adhesome_work/all_species_adhesome_genes.tsv")
 LOCI = Path(A.loci or root / "results/antigen_family/family_loci.tsv")
 LOCI_ADD = Path(A.loci_additions or root / "results/antigen_family/family_loci_r1_additions.tsv")
@@ -150,7 +154,7 @@ def read_membership():
     proteins appear in both tables and get member_set 'OAF_oncA_mixed'). Returns (OAF table, oncA-like table) with
     columns tag, gene_id, member_set, best_subfamily_hmm, confidence, length."""
     import hashlib
-    mem = pd.read_csv(MEM, sep="\t"); onca = pd.read_csv(ONCA, sep="\t")
+    mem = fmem.oaf_members_frame(version=A.membership); onca = fmem.onca_like_frame(version=A.membership)
     if "family_class" in mem.columns:
         lab = {"OAF_member": "OAF", "OAF_oncA_mixed": "OAF_oncA_mixed", "oncA_like": "oncA_like"}
         for t in (mem, onca):
@@ -163,7 +167,10 @@ def read_membership():
         schema = "round-0 (best_subfamily_hmm)"
     with open(OUT / "inputs_used.tsv", "w") as o:
         o.write("input\tpath\tmd5\tschema\n")
-        for nm, p in [("members", MEM), ("oncA_like", ONCA), ("adhesome", ADH), ("loci", LOCI), ("loci_r1_additions", LOCI_ADD)]:
+        prov = fmem.provenance(A.membership)
+        o.write(f"family_membership\t{prov['path']}\t{prov['sha256']}\t{schema}; freeze {prov['freeze_id']} "
+                f"(sha256, frozen-membership loader)\n")
+        for nm, p in [("adhesome", ADH), ("loci", LOCI), ("loci_r1_additions", LOCI_ADD)]:
             o.write(f"{nm}\t{p.relative_to(root) if p.is_relative_to(root) else p}\t{hashlib.md5(open(p, 'rb').read()).hexdigest()}\t"
                     f"{schema if nm in ('members', 'oncA_like') else ''}\n")
     return mem, onca
@@ -353,8 +360,17 @@ def main():
         allg = s; expr = s[s.max_stage_mean_tpm >= EXPR_MIN]
         sets = {"genome_all_genes": allg.index, "genome_expressed_genes": expr.index}
         fmt = fm[(fm.species_tag == tag) & (fm.in_tpm_matrix == "yes")]
+        # counting rule (one gene = one class; mixed genes once in each unit-bearing set and once in the union)
+        cls = fmt.member_set
+        sets["OAF_all"] = fmt[cls.isin(["OAF", "OAF_oncA_mixed"])].gene_id
+        sets["oncA_like_all"] = fmt[cls.isin(["oncA_like", "OAF_oncA_mixed"])].gene_id
+        sets["OAF_only_all"] = fmt[cls == "OAF"].gene_id
+        sets["OAF_oncA_mixed_all"] = fmt[cls == "OAF_oncA_mixed"].gene_id
+        sets["oncA_like_only_all"] = fmt[cls == "oncA_like"].gene_id
+        sets["family_union_all"] = fmt[cls.isin(["OAF", "OAF_oncA_mixed", "oncA_like"])].gene_id.drop_duplicates()
         for ms in fmt.member_set.unique():
-            sets[f"{ms}_all"] = fmt[fmt.member_set == ms].gene_id
+            if ms not in ("OAF", "OAF_oncA_mixed", "oncA_like"):
+                sets[f"{ms}_all"] = fmt[fmt.member_set == ms].gene_id
             for sf in fmt[fmt.member_set == ms].best_subfamily_hmm.unique():
                 sets[f"{ms}:{sf}"] = fmt[(fmt.member_set == ms) & (fmt.best_subfamily_hmm == sf)].gene_id
         adt = ad[(ad.species_tag == tag) & ad.gene_id.isin(s.index)]
@@ -371,16 +387,13 @@ def main():
                 ne = int((s.loc[ids, "max_stage_mean_tpm"] >= EXPR_MIN).sum())
                 bg_k, bg_n = int(gw.sum()), len(s)
                 bg_ke = int((gw & (s.max_stage_mean_tpm >= EXPR_MIN)).sum()); bg_ne = int((s.max_stage_mean_tpm >= EXPR_MIN).sum())
-                p = (fisher_exact([[ke, ne - ke], [bg_ke - ke, (bg_ne - ne) - (bg_ke - ke)]], alternative="greater")[1]
-                     if not nm.startswith("genome") and ne > 0 else np.nan)
                 base_rows.append(dict(species_tag=tag, threshold=lab, gene_set=nm, n_genes=n, n_enriched=k,
                                       frac_enriched=round(k / n, 4) if n else np.nan, n_expressed=ne, n_enriched_expressed=ke,
                                       frac_enriched_of_expressed=round(ke / ne, 4) if ne else np.nan,
                                       genome_frac_enriched_of_expressed=round(bg_ke / bg_ne, 4),
                                       ratio_to_genome=round((ke / ne) / (bg_ke / bg_ne), 3) if ne and bg_ke else np.nan,
-                                      fisher_p_greater_vs_rest_of_expressed_genome=(float(f"{p:.3g}") if p == p else np.nan),
                                       n_per_stage=s.n_per_stage.iloc[0],
-                                      note=("gene-set composition test conditional on DESCRIPTIVE per-gene calls; it does not model "
+                                      note=("counts of DESCRIPTIVE per-gene calls (no test; round 2, S3-18); they do not model "
                                             "biological replication (n per stage above)")))
     pd.DataFrame(base_rows).to_csv(OUT / "family_vs_baseline.tsv", sep="\t", index=False)
     revised_class_genes(fm, summaries)
@@ -495,7 +508,9 @@ def revised_class_genes(fm, summaries):
     pd.DataFrame(rows).to_csv(OUT / "family_calls_by_revised_class.tsv", sep="\t", index=False)
 
 
-NAMED_TSOL = {"TsM_000390400": "TSOL18", "TsM_000130200": "TSOL16", "TsM_000203200": "Tso31", "TsM_001089500": "TSO45-4B",
+# TsM_001089500: label of module 11 (workflow/11_integration/intlib.py NAMED_ANTIGENS); 'TSO45-4B' names only the
+# 152-aa cDNA record (Q9BKD7 / AF267124), never this gene (S3-04 / R2-19; tested in tests/v2/test_family_membership.py)
+NAMED_TSOL = {"TsM_000390400": "TSOL18", "TsM_000130200": "TSOL16", "TsM_000203200": "Tso31", "TsM_001089500": "TSO45-4-type two-FnIII product (contig-edge model)",
               "TsM_001089600": "TSO45-like", "TsM_000794200": "TSO45-like pseudogene"}
 
 
@@ -721,7 +736,7 @@ def write_definitions():
         ("log2_onc_enrichment", "log2((onc_tpm + 1) / (other_max_tpm + 1)); DESCRIPTIVE"),
         ("log2_onc_enrichment_excl_egg_libs", "as above with egg-containing comparator libraries removed (tmul gravid proglottids and whole adult; egra adult -> NA)"),
         ("call: not_expressed", "every stage mean < 1 TPM"),
-        ("call: oncosphere_enriched", "onc_tpm >= 1 and log2_onc_enrichment >= 1 (>= 2-fold above every other stage, pseudocount 1)"),
+        ("call: oncosphere_enriched", "'oncosphere-enriched': onc_tpm >= 1 and log2_onc_enrichment >= 1, i.e. two-fold over every other stage (pseudocount 1); one library per stage (emul: two non-activated oncosphere libraries); descriptive, not a tested difference. For egra the same rule compares the activated-oncosphere library with the only (egg-containing adult) library and is written 'expressed in activated oncospheres'; the tmul oncosphere library is hatched oncospheres (activation not stated)"),
         ("call: oncosphere_expressed_not_enriched", "onc_tpm >= 1 and -1 < log2_onc_enrichment < 1"),
         ("call: other_stage_max:<stage>", "log2_onc_enrichment <= -1, or onc_tpm < 1 while another stage mean >= 1 TPM"),
         ("call_fc4 / call_fc8", "same rule at 4-fold / 8-fold (sensitivity)"),
@@ -734,7 +749,6 @@ def write_definitions():
         ("orthology_type", "from the counts of T. solium and comparator genes in the HOG: 1:1, 1:many (1 T. solium : n comparator), many:1, many:many"),
         ("orthofinder_pairwise_ortholog", "yes if the pair is also listed in OrthoFinder Orthologs/tsol_wbps.tsv.gz (gene-tree orthology)"),
         ("expression percentile (pct__<run>)", "percentile rank (0-100) of the gene's TPM among all genes of the species in that library"),
-        ("family_vs_baseline Fisher p", "one-sided Fisher exact test of enriched vs not among expressed genes, gene set vs rest of the expressed genome; conditional on the descriptive calls; does not model biological replication"),
         ("locus exon_fpm", "fragments (pairs counted once; primary alignments) overlapping the locus exons per million genome-mapped fragments; first 10 M pairs; HISAT2 --max-intronlen 20000"),
         ("locus set (locus_counts.tsv)", "union of results/antigen_family/family_loci.tsv (round-0 rows, with the round-1 class columns) and family_loci_r1_additions.tsv (final-OAF loci not in family_loci.tsv), keyed on coordinates (locus_key = tag:contig:start-end:strand); counted on the genome-wide HISAT2 BAMs"),
         ("locus_call_excl_egg_libs / call_excl_egg_libs", "the same rule with egg-containing comparator libraries removed (tmul: gravid proglottids, whole adult); egra: NA (its only comparator library, adult, contains eggs)"),

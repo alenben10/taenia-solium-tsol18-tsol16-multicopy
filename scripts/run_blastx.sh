@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 # Run NCBI BLASTX against a protein BLAST database and output XML (-outfmt 5).
 set -euo pipefail
 

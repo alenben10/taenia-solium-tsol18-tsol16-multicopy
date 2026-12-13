@@ -10,11 +10,11 @@ script while it runs. Nothing in this directory touches `data/search/` or `data/
 |---|---|---|
 | `loci_lib.py` | `workflow/04_loci/loci_lib.py` | bits/evalue anchor modes, `standardise_evalues`, `annotate_loci_v2`, `build_chains(with_anchor_bits=)` |
 | `hsp_to_loci.py` | `workflow/04_loci/hsp_to_loci.py` | new options below; default = bits mode |
-| `annotate_loci.py` | `workflow/04_loci/annotate_loci.py` | unchanged code (copied so the directory is self-contained) |
+| `annotate_loci.py` | `workflow/04_loci/annotate_loci.py` | copied so the directory is self-contained; since 13 Dec (FIXED_RULE.md amendment 3) it also writes a schema-correct table for zero loci |
 | `validate_synth.py` | `workflow/04_loci/validate_synth.py` | unchanged |
 | `README.md` | `workflow/04_loci/README.md` | wording: no "published thresholds"; bit-score derivation; support clusters |
 | `validate_loci.py` | `workflow/07_run/validate_loci.py` | **rebased on the production version of 12 Dec 02:18** (all operator changes merged, see §5); on top: hc v0/v1/v2 (+ `adhesome_set_v0/v1/v2`), standardised E, `--hc-tcov-column`, `--locus-domains`, `--te-desc-regex`, region split, path-configurable, no hard-wired `data/loci` write |
-| `locus_domains.py` | `workflow/07_run/locus_domains.py` | unchanged copy (re-checked 12 Dec: byte-identical to production) |
+| `locus_domains.py` | `workflow/07_run/locus_domains.py` | byte-identical to production on 12 Dec; since 13 Dec (FIXED_RULE.md amendment 3) zero loci give header-only tables instead of a crash |
 | `rerun_dataset.sh` step 3b | `workflow/07_run/postprocess_domains.sh` | `locus_domains.py` (1 hmmer thread, `DOMAIN_CPUS`) on each mode's loci before validation |
 | `derive_bitscore_thresholds.py`, `build_support_clusters.py`, `compare_loci_runs.py`, `support_report.py`, `threshold_sweep.py`, `rerun_dataset.sh` | (new) | move to `workflow/04_loci/` (or keep as `04_loci_next` tools); they import `loci_lib`, `hsp_to_loci`, `annotate_loci`, `validate_loci` from their own directory |
 
@@ -155,3 +155,27 @@ settings' tables, which were validated with the old definition and have no locus
 `locus_domains.py` per setting, ~6 min each); its `all`/`clean` rows do not depend on hc.
 TE filter and cross-assembly placement were repeated on the bits loci (tag `tsol_wbps_bits`;
 `data/search_validation/te_filter/run_tsol_wbps_bits.sh`).
+
+## 6. Post-driver migration as staged (2026-12-12; executed by `workflow/03_search_next/run_post_driver.sh` step `migrate`)
+
+The migration is a deterministic copy/patch driven by `migration_staging/STAGING_MANIFEST.tsv` (every target with the
+sha256 of the base it applies to and of the result; the step refuses on any mismatch; regenerate the staging with
+`migration_staging/make_staging_manifest.py` if a base or `_next` source changes). Order: (a) path rewrite R3-02
+group 3 (`rewrite_abs_paths.py --apply --allow-driver-dirs --only 'workflow/03_search/*' --only 'workflow/07_run/*'`),
+(b) the file replacement of section 1 + the staged driver files, (c) the legacy-test patch, (d) optional retarget of
+the legacy-equivalence test. Default `MIGRATE=preflight` only touches scratch copies. Deviations from sections 1-2:
+* step 6 calls `workflow/07_run/locus_domains.py` and `workflow/07_run/validate_loci.py` (section 1 puts them in
+  07_run; the `04_loci/` paths of section 2 do not exist after the migration);
+* the pilot/rest split is optional in the driver (`PILOT_CONTIGS=<list>`; default none): the list is a
+  03_search_next output and a literal default would be an undeclared back edge of `workflow/stages.tsv`
+  (`tests/v2/test_stage_graph.py` fails on it). It only adds the `region` reporting column;
+* the superseded production files go to `workflow/04_loci/superseded_production_evalue/` (README with sha256); the
+  two 07_run scripts there carry the suffix `.superseded` (not scanned as stage-04 code); the pre-rewrite driver
+  scripts are NOT copied there (machine paths), only into the backup tarball;
+* `tests/v2/test_next_e2e.py::test_legacy_equivalence_on_synthetic_fixtures` compares `workflow/04_loci/hsp_to_loci.py`
+  with the `_next` legacy mode; after the migration it must point at the superseded caller
+  (`migration_staging/next_e2e_old_code_path.patch`, needs `ALLOW_E2E_RETARGET=1`). The preflight of 12 Dec
+  (`results/loci_next/migration_preflight.tsv`) shows exactly the three predicted legacy failures plus this one,
+  and none with both patches;
+* after the path rewrite the driver takes mmseqs from `MMSEQS_BIN`, else `ADHESOME_TOOL_MMSEQS`, else `mmseqs` on
+  PATH: set `ADHESOME_TOOL_MMSEQS` to the GPU build before re-running the driver.

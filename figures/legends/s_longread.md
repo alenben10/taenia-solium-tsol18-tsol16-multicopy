@@ -1,0 +1,5 @@
+***Taenia multiceps* long reads over the 18K array, and a predicted digest of the unit**
+
+(A) Segments of PacBio reads of the sequenced *T. multiceps* sample: the 30 reads with the longest runs of units, then one read per class of array end (25 reads). Each read is turned so that most of its units point right; J segments are typed by sequence as in {ref:unit_species.E}. Single molecules carry up to six consecutive head-to-tail units. Reads placed on the assembled second arm are not support for it: its units are near-identical to those of the first arm, and reads carry only one form of the J sequence that tells the arms apart ({ref:unit_species.C}).
+
+(B) Predicted fragments of the *Taenia solium* unit for 40 six-base cutters, by the share of the *TSOL18* coding sequence on each fragment; the 15 enzymes without a site leave all units joined head to tail in one fragment. An enzyme cutting once gives one unit-length fragment from every unit, so a genomic Southern blot with one band is compatible with several copies. A prediction from the sequence, not a measurement.

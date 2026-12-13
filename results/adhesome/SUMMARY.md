@@ -10,7 +10,11 @@ Methods, versions, rules: `workflow/08_adhesome/README.md`; columns: `data_dicti
 | definition | genes | per 10k genes |
 |---|---|---|
 | **permissive** — ≥ 1 non-legacy adhesion family at any evidence level | **356** | 288 |
-| **strict** — high-confidence family **and** class ∈ {oncosphere antigen, classical CAM, adhesion GPCR, ECM, lectin, junction-cytoplasmic} | **168** (161 with the uniform cross-species topology) | 136 (130.3) |
+| **strict** — high-confidence family **and** class ∈ {oncosphere antigen, classical CAM, adhesion GPCR, ECM, lectin, junction-cytoplasmic} | **168** | 136 |
+
+The strict count (168) uses *T. solium*'s own gene-level topology (TMbed); it is a *T. solium*-only number and is
+never set beside a cross-species value. Cross-species statements use the permissive, topology-independent layer
+(§3; round 2, S3-11).
 
 All counts in this section are the canonical round-1 recount with the oncosphere-antigen family (OAF) defined by module 10's unit-level rule (`results/integrated/tsol_adhesome_master.tsv`, `results/integrated/key_numbers.tsv`). Module 08's own per-gene outputs (`tsol_adhesome_genes.tsv`, `tsol_class_counts.tsv`, `summary_numbers.json`, `figures/fig2_*`) still carry the round-0 OAF homology call (strict 167, OAF class 40) and are to be regenerated.
 
@@ -96,7 +100,20 @@ HOGs; complete incl. duplicated: Taeniidae 82–99 %, *T. solium* 96 %, other fl
 clusters 87 %; `flatworm_core_completeness.tsv`). The flatworm core is a better yardstick between flatworm
 annotations than BUSCO but is defined from the same annotations (caveats in the README).
 
-**Whole adhesome — not expanded, on any denominator.** Strict genes per 10k: Taeniidae 123–178 (122–164;
+**Whole adhesome — not expanded (cross-species statement on the permissive, topology-independent layer; round 2,
+S3-11).** Permissive adhesion-domain genes per 10,000 gene models: Taeniidae 222–358 (*T. solium* 283, rank 5/7; the
+cross-species set of 350 *T. solium* genes leaves out 6 secretome-only InterPro genes for uniformity), other flatworms
+220–290 (*H. microstoma*, *M. corti*, *S. mansoni*, *S. mediterranea*, *M. lignano* raw gene set); log2(mean Taeniidae /
+mean other flatworms) +0.14 (+0.07 with *M. lignano* as 95 % clusters, +0.17 without it); hosts 617–753 (log2 −1.26).
+Recomputed from `family_counts_by_species_v2.tsv` (ALL_ADHESOME) by `workflow/08_adhesome/58_r2_cross_species_layers.py`
+→ `r2_cross_species_layers.tsv` (species × layer, column `use`) and `r2_cross_species_layers_summary.tsv`; the log2
+values equal `comparative_effects.tsv` (`log2_taeniidae_vs_otherflat__per_10k_genes__mlig_raw` 0.138 /
+`__mlig_collapsed` 0.07 / `__mlig_excluded` 0.174).
+
+*Supplementary only — strict cross-species values; topology by a hydrophobicity fallback calibrated on T. solium
+(DeepSig + Kyte–Doolittle, `40_topology_classify.py`, column `in_strict_uniform`); not for the main text and not
+comparable with the T. solium strict count of 168 on its own topology:* strict log2(Taeniidae / other flatworms) with the
+*M. lignano* raw gene set +0.11 (`r2_cross_species_layers_summary.tsv`). Strict genes per 10k: Taeniidae 123–178 (122–164;
 *T. solium* 130 (125), rank 6/7, lowest of the 4 *Taenia*), other cestodes 98–131, *S. mansoni* 143, free-living
 165–173 (*M. lignano* clusters / *S. mediterranea*), hosts 328–387. log2(Taeniidae / other flatworms), strict:
 +0.05 per 10k (−0.02), +0.34 BUSCO-adjusted (+0.26), −0.05 per complete BUSCO (−0.12), −0.41 per complete core HOG
@@ -113,7 +130,7 @@ oncA-like members are not in the table (counted in the oncA-like row only). Ever
 `membership_changes.tsv`. An intermediate antigen-team version (12 Dec 00:03) had 2 *M. corti* OAF members; the
 frozen 00:26 version has none (it lists 5 *M. corti* oncA-like genes instead).
 
-**Expanded in Taeniidae — among the 22 pre-specified adhesion-domain families, only the oncosphere-antigen
+**Expanded in Taeniidae — among the 22 adhesion-domain families of `config/adhesion_families.tsv`, only the oncosphere-antigen
 family (OAF) has a call that survives every condition.** OAF genes: *T. solium* 42 (34), *T. saginata* 59 (45),
 *T. asiatica* 71 (51), *T. multiceps* 86 (67), *H. taeniaeformis* 36 (28), *E. multilocularis* 16 (15),
 *E. granulosus* 23 (23); 0 in every other set (15.0–68.8 per 10k in Taeniidae; 14.1–53.6). Present in 7/7
@@ -131,7 +148,7 @@ and in *M. corti* (5; 3): Dollo places its gain on the Cestoda stem (N5) with on
 versions; the legacy expansion rule fails because *E. multilocularis* (2) is not above *M. corti*, so it holds in
 only 32/232 conditions — a cestode-level, taeniid-enriched group. FnIII genes outside the OAF and the oncA-like group
 are not expanded (permissive Taeniidae 32.8–65.6 per 10k (32.8–94.4) vs other flatworms 37–57; log2 +0.05 (+0.31);
-strict −0.42 (−0.24)). The host-interface panel pushed through the same rules
+strict, supplementary only (hydrophobicity-fallback topology): −0.42 (−0.24)). The host-interface panel pushed through the same rules
 (`results/host_interface/panel_calls_same_rules.tsv`) adds no further Taeniidae expansion: GP50 (PF18997) and the
 8-kDa antigen (PF05596) are cestode-restricted but *H. microstoma* carries them too (41 and 7 genes), so they are
 cestode-level innovations, not taeniid expansions (16/232 and 32/232 conditions).
@@ -183,12 +200,13 @@ mgig / lgig / ctel | hsap / sscr), BUSCO-adjusted means per 10k in brackets:
 * Pfam-only counts are 0.35–1.0 × the pipeline permissive counts per family (median; VWA 0.35, LDLa 0.52, TSP1
   0.57, C-type lectin 0.75, claudin / CUB / adhesion GPCR ≈ 1): the outgroup layer is a narrower, InterProScan-free
   definition, used for polarity only.
-**Genome-wide context for these family counts (module 09, `results/orthology/SUMMARY.md` §6b).** (i) Species differences in family size follow the genome-wide profile of large families: in Taeniidae-level orthogroups with ≥ 56 copies *T. solium* holds 7.6 % of copies, *T. saginata* / *T. asiatica* / *T. multiceps* 25–32 % each, *Hydatigera* and *Echinococcus* 2–3 % each; against size-matched orthogroups the *T. solium* OAF count is 1.6 × its expected share, so neither the lower *T. solium* count nor *Taenia* > *Echinococcus* is a property of the family. (ii) A family-agnostic screen of all orthogroups finds 331 Taeniidae-restricted multi-copy orthogroups (20 with mostly predicted-secreted members); the OAF superfamily is the largest, and three non-OAF groups are supported by complete, transcribed *T. solium* models. "Only" therefore holds only within the 22 pre-specified adhesion-domain families. (iii) The host-interface comparator panel (GP50, 8-kDa antigen, tetraspanins, Kunitz, peptidases, ...) is in `results/host_interface/SUMMARY.md`; it is context and is not part of any adhesome count.
+**Genome-wide context for these family counts (module 09, `results/orthology/SUMMARY.md` §6b).** (i) In Taeniidae-level orthogroups with ≥ 56 copies *T. solium* holds 7.6 % of copies, *T. saginata* / *T. asiatica* / *T. multiceps* 25–32 % each, *Hydatigera* and *Echinococcus* 2–3 % each (assembled gene models). The lower OAF count of *T. solium* follows this genome-wide deficit in large families (1.6 times its expected share against size-matched Taeniidae-level orthogroups); in *Echinococcus* and *Hydatigera* the OAF is larger than size-matched Taeniidae-level orthogroups predict (1.9–6.1 times), but not against root-level orthogroups (*E. multilocularis* 0.71 times) (round 2, S1-15; `results/orthology/r2_large_family_share_oaf_table.tsv`). No statement of relative family size between species is made from assembled gene models. (ii) A family-agnostic screen of all orthogroups finds 331 Taeniidae-restricted multi-copy orthogroups (20 with mostly predicted-secreted members); the OAF superfamily is the largest, and three non-OAF groups are supported by complete, transcribed *T. solium* models. "Only" therefore holds only within the 22 adhesion-domain families of `config/adhesion_families.tsv`. (iii) The host-interface comparator panel (GP50, 8-kDa antigen, tetraspanins, Kunitz, peptidases, ...) is in `results/host_interface/SUMMARY.md`; it is context and is not part of any adhesome count.
 
 **T. solium vs the other Taeniidae.** Reported as rank and range (no z-scores): `comparative_effects.tsv`
 columns `tsol_rank_among_taeniidae__*`, `tsol_rank_among_taenia__*`, `others_range_*`. *T. solium* is never
 the most extreme taeniid for the OAF; for the whole strict adhesome and for FnIII outside the OAF it is the
-lowest *Taenia* (strict FnIII outside the OAF: lowest of all 7 Taeniidae), consistent with its fragmented 2013
+lowest *Taenia* (strict FnIII outside the OAF: lowest of all 7 Taeniidae; strict ranks are supplementary only,
+hydrophobicity-fallback topology; permissive whole adhesome: rank 5/7), consistent with its fragmented 2013
 annotation (flatworm core: 190 of 2,302 core HOGs scored "duplicated" in *T. solium* vs 30–67 in the other
 *Taenia*; we have not checked how many of these are split models).
 
@@ -210,7 +228,7 @@ the calls, only already-dropped ones depend on it (adhesion GPCR, LDLa); the C-t
 1. **"Secreted FN-III paralogues"** — *supported only in a narrower, specific form.* T. solium has 111
    FnIII-carrying genes (high-confidence FnIII family or OAF unit-bearing; canonical round-1 recount); 39 are
    predicted secreted or GPI-anchored on the WBPS19 models, and 26 of those 39 are OAF unit-bearing genes
-   (`results/integrated/tsol_adhesome_master.tsv`). Among the 22 pre-specified adhesion-domain families the OAF is
+   (`results/integrated/tsol_adhesome_master.tsv`). Among the 22 adhesion-domain families of `config/adhesion_families.tsv` the OAF is
    the only one with a stable "expanded in Taeniidae" call (one gain on the Taeniidae stem; tandem arrays in other
    *Taenia*; not detected outside Taeniidae, with the detection limit of §3); the oncA-like FnIII group is
    taeniid-enriched but also present in *M. corti*. Generic FnIII proteins are not expanded. Defensible wording:
@@ -297,7 +315,10 @@ the calls, only already-dropped ones depend on it (adhesion GPCR, LDLa); the C-t
 `tree_count_reconstruction.tsv` · `flatworm_core_completeness.tsv` · `withdrawn_statistics.tsv` (documentation
 only) · `ips_ascertainment.tsv` (+ `_call_check.tsv`, `.run.json`) · `artefact_checks.tsv` · `proteome_completeness.tsv` · `claims_check.tsv` ·
 `lectin_domains_by_species.tsv` · `onco_antigen_homology.tsv` · `positive_controls.tsv` · `tsol_class_counts.tsv`
-· `topology_method_concordance.tsv` · `summary_numbers.json` · `data_dictionary.tsv` · `figures/` (Fig. 1
-family × species heatmaps with completeness strip, strict and permissive; Fig. 2 T. solium composition; Fig. 3
+· `topology_method_concordance.tsv` · `summary_numbers.json` · `data_dictionary.tsv` · `r2_cross_species_layers.tsv` and
+`r2_cross_species_layers_summary.tsv` (round 2, S3-11: cross-species values by layer with a `use` column) ·
+`superseded/r2_SUMMARY.md` (this file before the round-2 edits) · `figures/` (Fig. 1
+family × species heatmaps with completeness strip, strict and permissive — the strict heatmap is supplementary only,
+topology by a hydrophobicity fallback calibrated on T. solium; Fig. 2 T. solium composition; Fig. 3
 architecture schematics; Fig. 4 expression heatmap of the strict adhesome; `fig_counts_on_tree` counts and
 Dollo gains/losses on the species tree — PNG, PDF and `.data.tsv` each).

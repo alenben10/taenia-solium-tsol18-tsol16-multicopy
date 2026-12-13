@@ -1,0 +1,352 @@
+{
+ "figure_id": "FigS20",
+ "script": "workflow/18_figures/figS_other_gene_structures.py",
+ "script_sha256": "71f497d6b846396f56af86a180ce837af5f61031ea384f44d951927d474c4f47",
+ "width_mm": 170.0,
+ "height_mm": 145.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   53.1,
+   15.2
+  ],
+  "words": 128,
+  "max_annotation_words": 9,
+  "counted_texts": [
+   {
+    "text": "TSOL16A, TsM_000130200; 16K type",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "egg, stool-derived",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "not cultured",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "6 h in culture, not evaginated",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 24\u201348 h",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 120 h",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "scolex",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, not cultured, second study",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "WBPS19 (= curated)",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "true stop",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "3\u2032-UTR intron",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_000794200; 45W type",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "egg, stool-derived",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "WBPS19",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "curated",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_001033600; OAF, unnamed",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "cysticercus",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "not cultured",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "6 h in culture, not evaginated",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 24\u201348 h",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "evaginated, 120 h",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "vesicular cyst, bladder wall",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "scolex",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "racemose cyst, bladder wall",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, not cultured, second study",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "WBPS19",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "curated",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "contig end; continues on MIEF01007566.1",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "selected model, filled in the colour of its type",
+    "words": 9,
+    "kind": "text"
+   },
+   {
+    "text": "other model (curated), open",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "junction: unique spliced fragments in the stage group",
+    "words": 8,
+    "kind": "text"
+   },
+   {
+    "text": "junction of the selected model, no spliced read",
+    "words": 8,
+    "kind": "text"
+   },
+   {
+    "text": "true stop",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "stage groups (of 9) without a spliced fragment at the",
+    "words": 9,
+    "kind": "text"
+   },
+   {
+    "text": "model are not drawn; egg: 2 libraries at full depth,",
+    "words": 9,
+    "kind": "text"
+   },
+   {
+    "text": "other groups: 10 million pairs per library",
+    "words": 6,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text '$\\\\mathit{TSOL16A}$, TsM_000130200; 16K t'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'TsM_000794200; 45W type'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'TsM_001033600; OAF, unnamed'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'contig end; continues\\non MIEF01007566.1'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'selected model, filled in the colour of '",
+   "message": "9 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'stage groups (of 9) without a spliced fr'",
+   "message": "9 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'model are not drawn; egg: 2 libraries at'",
+   "message": "9 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'model are not drawn; egg: 2 libraries at'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "128 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 9.0,
+   "source": "T. solium stage groups of the RNA-seq libraries (stage registry)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz",
+   "sha256": "a1f33bff6893c69affa75659cf2caa320a003e55d41d53589799bf5c99a774e5",
+   "mtime": 1797006905.886467
+  },
+  {
+   "path": "results/antigen_family/tsol_curated.gff3",
+   "sha256": "966c4b7ec299046e0f17668583ddcd181d3b1c097748ee62552ed21a602a45b7",
+   "mtime": 1797158425.1462607
+  },
+  {
+   "path": "results/expression/splice_evidence/junctions_genomewide.tsv.gz",
+   "sha256": "24195f46c7c547ffbd87d25a320a41093be5756cf1d793204fe591edcf3615ed",
+   "mtime": 1797075925.2764988
+  },
+  {
+   "path": "results/expression/splice_evidence/libraries.tsv",
+   "sha256": "e29b8ed1111e08dfee89289baca4344e6def03a51dbcd3f4dcddf1305652166f",
+   "mtime": 1797075917.598327
+  },
+  {
+   "path": "results/integrated/gene_models/model_selection.tsv",
+   "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
+   "mtime": 1797177860.397518
+  },
+  {
+   "path": "results/integrated/gene_models/r2_model_evidence_classes.tsv",
+   "sha256": "0a6b87217ed126321a429b7ceb5b16e1d504ac1ac8bc6c33ce322e36803475f9",
+   "mtime": 1797177852.6881397
+  },
+  {
+   "path": "results/integrated/gene_models/model_intron_evidence.tsv",
+   "sha256": "1f6e78ec3c5f0c0663633e7337e0d686e2a37f62a0acd175b21cd492c1e068fe",
+   "mtime": 1797177820.0795405
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": 1797177858.7384365
+  },
+  {
+   "path": "results/integrated/gene_models/r2_joined_models.tsv",
+   "sha256": "a4349e08d8d351dc80a9af0b8f8f41f98d499c4a0730806c5a76af10bea12583",
+   "mtime": 1797177851.6923053
+  },
+  {
+   "path": "results/integrated/gene_models/nomenclature_synonyms.tsv",
+   "sha256": "e53fd4850e91126a70aeecd893c8496828e67c74a0f583eb53ab63dd66d4717f",
+   "mtime": 1797177857.318941
+  }
+ ],
+ "files": {
+  "data": "FigS20_data.tsv",
+  "pdf": "FigS20.pdf",
+  "svg": "FigS20.svg",
+  "png": "FigS20.png",
+  "tif": "FigS20.tif"
+ },
+ "data_sha256": "877cd49d0e0a918aabe3b1c45747765f060319a99de71c3ebcb9d9996cf3b146",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS20.grey.png",
+  "protan": "previews/FigS20.protan.png",
+  "deutan": "previews/FigS20.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

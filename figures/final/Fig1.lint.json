@@ -1,0 +1,482 @@
+{
+ "figure_id": "Fig1",
+ "script": "workflow/18_figures/fig1_design.py",
+ "script_sha256": "4f4c6694843698937e0d91a1f5dd6199f2ce761be5e86977b50aa1121d922eac",
+ "width_mm": 170.0,
+ "height_mm": 190.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "main",
+  "panels": 3,
+  "gutter_mm": 9.0,
+  "smallest_area_mm": [
+   54.8,
+   104.2
+  ],
+  "words": 149,
+  "max_annotation_words": 9,
+  "counted_texts": [
+   {
+    "text": "used (number: runs)",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "not assessed",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "no mark: not used",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "Taenia",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "other Taeniidae",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "other cestodes",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "trematodes and monogeneans",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "free-living flatworms",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "outgroups",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "hosts",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "Genome",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "Assembly",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "Reads mapped to the assembly",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "n near-identical copies of a unit; order not drawn",
+    "words": 9,
+    "kind": "text"
+   },
+   {
+    "text": "one locus in the assembly",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "n \u00d7 single-copy depth",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "single-copy depth",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "copy difference on a minority of reads",
+    "words": 7,
+    "kind": "text"
+   },
+   {
+    "text": "read joined head to tail",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "\u2192 WBPS19, GCA_001870725.1",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "\u2192 GCA_002221735.1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "\u2192 GCA_002082475.1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Sadlowski et al. 2021",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Castaneda-Carpio et al. 2025",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Orrego et al. 2024",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Wang et al. 2021",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Mexican reference genotype",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "454 Titanium",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Mexican genotype A",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "GA IIx",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Mexican pool",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "454 GS20",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Peruvian genotype 1",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "HiSeq paired-end",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "HiSeq mate-pair",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Peruvian genotype 2",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Zambian material",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "genomic run",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "egg library 1",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "RNA-seq",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "egg library 2",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "RNA-seq",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "RNA-seq libraries",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "one library",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "egg, stool-derived",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, not cultured",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, 6 h in culture, not evaginated",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, evaginated, 24\u201348 h",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, evaginated, 120 h",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "vesicular cyst, bladder wall",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "scolex",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "racemose cyst, bladder wall",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "cysticercus, not cultured, second study",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "Genomic libraries",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "single-copy depth",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "used for depth",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "variant sites",
+    "words": 2,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   3,
+   7
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 55 x 104 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'n near-identical copies of a unit; order'",
+   "message": "9 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'n near-identical copies of a unit; order'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "axes",
+   "message": "11 numeric annotations in one axes (main figures: at most 6; the axis conveys the values)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "axes",
+   "message": "8 numeric annotations in one axes (main figures: at most 6; the axis conveys the values)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "149 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "7 entries in one key (at most 5; explain the rest in the legend)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "2 keys in one figure (one key where possible): used (number: runs), not assessed, no mark: not used; Taenia, other Taeniidae, other cestodes"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "figures/data/fig1_concept_spec.tsv",
+   "sha256": "efc6d59425de488d3c3ff0e3b3425fb4f783d027466ec3174d8577a35d7d1a3c",
+   "mtime": 1797177503.9407263
+  },
+  {
+   "path": "manifests/public_data_accessions.tsv",
+   "sha256": "0fb109caaeea644ac61f8e90302e0b46eab1ef853b964cd1888199eaa361535c",
+   "mtime": 1797177398.8894145
+  },
+  {
+   "path": "manifests/data_proteome_summary.tsv",
+   "sha256": "01625caf56c1f8805ab425a89d908083cc01dfced9f8fd66dae8ef9f47a3885c",
+   "mtime": 1797013415.6087399
+  },
+  {
+   "path": "manifests/outgroup_manifest.tsv",
+   "sha256": "07319f2af2752e8d9285fbb42a37c4bf56317053c628ad4d2232eb8df8fcdf9c",
+   "mtime": 1797058327.9687953
+  },
+  {
+   "path": "results/antigen_family/absence_statement_by_species.tsv",
+   "sha256": "db3b5cb4e03d14c2c56519f1fceee438e49fe0464c8535a1d33e86a93f0800a3",
+   "mtime": 1797062390.26079
+  },
+  {
+   "path": "results/antigen_family/synteny_groups.tsv",
+   "sha256": "bdedbb56c23a81394c4dbad73f46870a9c825781b8c247dd4f6f2232dc03a677",
+   "mtime": 1797071962.9048274
+  },
+  {
+   "path": "results/antigen_family/r2_synteny_positional_absence.tsv",
+   "sha256": "861db5d2d567fcee089893c60feebbd0af793897e79b4a6a88d1205da83edf4a",
+   "mtime": 1797100088.3906765
+  },
+  {
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": 1797112119.1524107
+  },
+  {
+   "path": "results/read_based/r2_thyd_kmer_qc.tsv",
+   "sha256": "83ee4e690f86fa9a1f7326086581f4ef018fda9229ba9e76b8f3eb94041da146",
+   "mtime": 1797177098.7121675
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_read_stats.tsv",
+   "sha256": "99135694ca600c75dd76d487b5bd0aabc5806afd9a2aa0cd3840fcea26b4ac35",
+   "mtime": 1797105134.485702
+  },
+  {
+   "path": "results/xspecies_expression/qc_summary.tsv",
+   "sha256": "53dc93c2a66bf08d8bbc1de84018677d345d530175bc6e4eb9d7a1b58e2d53b9",
+   "mtime": 1797176136.6704745
+  },
+  {
+   "path": "manifests/rnaseq_samples.tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": 1797050003.0817716
+  },
+  {
+   "path": "manifests/reads_runs.tsv",
+   "sha256": "785838d008424f9826e68a5aaeece938f79355b343c21cb32394fe30dba09b97",
+   "mtime": 1797065421.665654
+  },
+  {
+   "path": "results/read_based/reads_provenance.tsv",
+   "sha256": "beb3d1bcb5e053bc948e32fc33b5f3367654572d0707df5ef0bf8a4c9fa63643",
+   "mtime": 1797065455.8068292
+  },
+  {
+   "path": "results/read_based/sample_baselines.tsv",
+   "sha256": "87600afb47550a0260ec807f6fd7df4f89ab41a60c199135e4d553147d16fa40",
+   "mtime": 1797176365.0331721
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_variants.tsv",
+   "sha256": "a0b08ec47e4c7ad0a7e1c075bec472fd02dfa156d8cb8ef773594b2c174ba70e",
+   "mtime": 1797176917.8890293
+  },
+  {
+   "path": "results/read_based/published_variant_read_support.tsv",
+   "sha256": "3a020da4eecf24b311010d10b13aa60ad6e2813d9ec2f9f4b08106744b94d898",
+   "mtime": 1797176920.751377
+  }
+ ],
+ "files": {
+  "data": "Fig1_data.tsv",
+  "pdf": "Fig1.pdf",
+  "svg": "Fig1.svg",
+  "png": "Fig1.png",
+  "tif": "Fig1.tif"
+ },
+ "data_sha256": "2cf5d7bfa34ebd7b64358402b94cbc420414a7015853b49f4cdcb8f68f73305b",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig1.grey.png",
+  "protan": "previews/Fig1.protan.png",
+  "deutan": "previews/Fig1.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

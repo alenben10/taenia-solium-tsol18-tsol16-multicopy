@@ -1,0 +1,177 @@
+{
+ "figure_id": "FigS14",
+ "script": "workflow/18_figures/figS14_other_gene_structures.py",
+ "script_sha256": "2b021b940ff64e51160c68ad088d35e46f606b3503f13c08a9fec11d465657e7",
+ "width_mm": 170.0,
+ "height_mm": 215.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Annotation '$\\\\mathit{TSOL16A}$, TsM_000130200, L079;'",
+   "message": "internal_id: \"L079\" in \"TSOL16A, TsM_000130200, L079; 16K type\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Annotation 'TsM_000794200, L014; 45W type'",
+   "message": "internal_id: \"L014\" in \"TsM_000794200, L014; 45W type\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Annotation 'TsM_001033600, L077; OAF, unnamed'",
+   "message": "internal_id: \"L077\" in \"TsM_001033600, L077; OAF, unnamed\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '$\\\\mathbfit{Taenia\\\\ solium}$ (WBPS19)'",
+   "message": "names: \"Taenia solium\" in \"Taenia solium (WBPS19)\": figures write the short form (\"T. solium\")"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '$\\\\mathbfit{Taenia\\\\ solium}$ (GenBank ann'",
+   "message": "names: \"Taenia solium\" in \"Taenia solium (GenBank annotation)\": figures write the short form (\"T. solium\")"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '$\\\\mathit{Taenia\\\\ saginata}$'",
+   "message": "names: \"Taenia saginata\" in \"Taenia saginata\": figures write the short form (\"T. saginata\")"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '$\\\\mathit{Taenia\\\\ asiatica}$'",
+   "message": "names: \"Taenia asiatica\" in \"Taenia asiatica\": figures write the short form (\"T. asiatica\")"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '$\\\\mathit{Taenia\\\\ multiceps}$'",
+   "message": "names: \"Taenia multiceps\" in \"Taenia multiceps\": figures write the short form (\"T. multiceps\")"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '$\\\\mathit{Echinococcus\\\\ multilocularis}$'",
+   "message": "names: \"Echinococcus multilocularis\" in \"Echinococcus multilocularis\": figures write the short form (\"E. multilocularis\")"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "error",
+   "rule": "4 marker-shape",
+   "artist": "Line2D",
+   "message": "'^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)"
+  }
+ ],
+ "n_errors": 10,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz",
+   "sha256": "a1f33bff6893c69affa75659cf2caa320a003e55d41d53589799bf5c99a774e5",
+   "mtime": 1797006905.886467
+  },
+  {
+   "path": "results/antigen_family/tsol_curated.gff3",
+   "sha256": "966c4b7ec299046e0f17668583ddcd181d3b1c097748ee62552ed21a602a45b7",
+   "mtime": 1797158425.1462607
+  },
+  {
+   "path": "results/expression/splice_evidence/junctions_genomewide.tsv.gz",
+   "sha256": "24195f46c7c547ffbd87d25a320a41093be5756cf1d793204fe591edcf3615ed",
+   "mtime": 1797075925.2764988
+  },
+  {
+   "path": "results/expression/splice_evidence/libraries.tsv",
+   "sha256": "e29b8ed1111e08dfee89289baca4344e6def03a51dbcd3f4dcddf1305652166f",
+   "mtime": 1797075917.598327
+  },
+  {
+   "path": "results/integrated/gene_models/model_selection.tsv",
+   "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
+   "mtime": 1797159532.890003
+  },
+  {
+   "path": "results/integrated/gene_models/r2_model_evidence_classes.tsv",
+   "sha256": "0a6b87217ed126321a429b7ceb5b16e1d504ac1ac8bc6c33ce322e36803475f9",
+   "mtime": 1797159523.679553
+  },
+  {
+   "path": "results/integrated/gene_models/model_intron_evidence.tsv",
+   "sha256": "1f6e78ec3c5f0c0663633e7337e0d686e2a37f62a0acd175b21cd492c1e068fe",
+   "mtime": 1797159487.0597644
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "b122d10eda3982a21e3ea1a12514b87bb43b199fa27a7e1ef222316a9196b3cf",
+   "mtime": 1797159530.615892
+  },
+  {
+   "path": "results/integrated/gene_models/r2_joined_models.tsv",
+   "sha256": "a4349e08d8d351dc80a9af0b8f8f41f98d499c4a0730806c5a76af10bea12583",
+   "mtime": 1797159522.7505078
+  },
+  {
+   "path": "results/integrated/gene_models/nomenclature_synonyms.tsv",
+   "sha256": "e53fd4850e91126a70aeecd893c8496828e67c74a0f583eb53ab63dd66d4717f",
+   "mtime": 1797159528.8728068
+  },
+  {
+   "path": "results/integrated/gene_models/r2_mixed_architecture_evidence.tsv",
+   "sha256": "e40a65f390a6297d2ff049e72c96338a91d6c1ff5c3d74bcb22309f8a6fb8435",
+   "mtime": 1797159528.1137695
+  },
+  {
+   "path": "results/integrated/gene_models/r2_mixed_architecture_introns.tsv",
+   "sha256": "c8b722c2c7144c45f03858d54bf9be541d371871102c3711dc97893bc2db41ea",
+   "mtime": 1797159528.1267703
+  }
+ ],
+ "files": {
+  "data": "FigS14_data.tsv",
+  "pdf": "FigS14.pdf",
+  "svg": "FigS14.svg",
+  "png": "FigS14.png",
+  "tif": "FigS14.tif"
+ },
+ "data_sha256": "5d25541829f07462c916c7b4f11afd03d09d7107d87d5c9511f8391fec774b97",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS14.grey.png",
+  "protan": "previews/FigS14.protan.png",
+  "deutan": "previews/FigS14.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

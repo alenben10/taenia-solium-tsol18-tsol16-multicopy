@@ -1,0 +1,553 @@
+panel	species	tag	column	value	state	gene_set	feature	n_runs	runs	dosage_lo	dosage_hi	n_loci	length_bp	type	subs_per_site	n	n_called	recall	recall_cp95_lo	recall_cp95_hi	isotonic_fit	logistic_fit	mean_identity_to_ancestor	n_ancestors	recall_pct	recall_cp95_lo_pct	recall_cp95_hi_pct	split	expected_subs_per_site	iqr_rates_subs_per_site_lo	iqr_rates_subs_per_site_hi	predicted_recall_pct	recall_over_iqr_lo_pct	recall_over_iqr_hi_pct	n_pairs	analysis	label	k	upper95	upper95_pct	group	track	id	family_type	x_start_kb	x_end_kb	orthogroup	interval_len_bp	n_anchors_left	n_anchors_right	n_anchors	n_genes	n_candidates	n_genes_fnIII_like_signal	best_six_frame_bits	heading	loci_by_class	n_family_loci	genera_positional	taenia_species_positional	echinococcus_rows_positional	window_kb_tmul	window_kb_hmic	hmic_reversed
+A	Taenia solium	tsol	18K type	1.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	16K type	1.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	45W type	3.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	Tso31 type	1.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	EG95 type	0.0	not_detected	tsol_wbps																																																										
+A	Taenia solium	tsol	oncB type	0.0	not_detected	tsol_wbps																																																										
+A	Taenia solium	tsol	OAF, unnamed	36.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	all OAF models	42.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	of which mixed	3.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	oncA-like only	15.0	count	tsol_wbps																																																										
+A	Taenia solium	tsol	genome search		detected																																																											
+A	Taenia solium	tsol	BUSCO completeness (%)	69.05	value																																																											
+A	Taenia saginata	tsag	18K type	1.0	count	tsag																																																										
+A	Taenia saginata	tsag	16K type	1.0	count	tsag																																																										
+A	Taenia saginata	tsag	45W type	14.0	count	tsag																																																										
+A	Taenia saginata	tsag	Tso31 type	1.0	count	tsag																																																										
+A	Taenia saginata	tsag	EG95 type	0.0	not_detected	tsag																																																										
+A	Taenia saginata	tsag	oncB type	0.0	not_detected	tsag																																																										
+A	Taenia saginata	tsag	OAF, unnamed	42.0	count	tsag																																																										
+A	Taenia saginata	tsag	all OAF models	59.0	count	tsag																																																										
+A	Taenia saginata	tsag	of which mixed	6.0	count	tsag																																																										
+A	Taenia saginata	tsag	oncA-like only	64.0	count	tsag																																																										
+A	Taenia saginata	tsag	genome search		detected																																																											
+A	Taenia saginata	tsag	BUSCO completeness (%)	66.81	value																																																											
+A	Taenia asiatica	tasi	18K type	2.0	count	tasi																																																										
+A	Taenia asiatica	tasi	16K type	1.0	count	tasi																																																										
+A	Taenia asiatica	tasi	45W type	12.0	count	tasi																																																										
+A	Taenia asiatica	tasi	Tso31 type	2.0	count	tasi																																																										
+A	Taenia asiatica	tasi	EG95 type	0.0	not_detected	tasi																																																										
+A	Taenia asiatica	tasi	oncB type	0.0	not_detected	tasi																																																										
+A	Taenia asiatica	tasi	OAF, unnamed	54.0	count	tasi																																																										
+A	Taenia asiatica	tasi	all OAF models	71.0	count	tasi																																																										
+A	Taenia asiatica	tasi	of which mixed	6.0	count	tasi																																																										
+A	Taenia asiatica	tasi	oncA-like only	41.0	count	tasi																																																										
+A	Taenia asiatica	tasi	genome search		detected																																																											
+A	Taenia asiatica	tasi	BUSCO completeness (%)	66.52	value																																																											
+A	Taenia multiceps	tmul	18K type	4.0	count	tmul																																																										
+A	Taenia multiceps	tmul	16K type	4.0	count	tmul																																																										
+A	Taenia multiceps	tmul	45W type	8.0	count	tmul																																																										
+A	Taenia multiceps	tmul	Tso31 type	2.0	count	tmul																																																										
+A	Taenia multiceps	tmul	EG95 type	0.0	not_detected	tmul																																																										
+A	Taenia multiceps	tmul	oncB type	0.0	not_detected	tmul																																																										
+A	Taenia multiceps	tmul	OAF, unnamed	68.0	count	tmul																																																										
+A	Taenia multiceps	tmul	all OAF models	86.0	count	tmul																																																										
+A	Taenia multiceps	tmul	of which mixed	5.0	count	tmul																																																										
+A	Taenia multiceps	tmul	oncA-like only	84.0	count	tmul																																																										
+A	Taenia multiceps	tmul	genome search		detected																																																											
+A	Taenia multiceps	tmul	BUSCO completeness (%)	56.55	value																																																											
+A	Taenia hydatigena	thyd	18K type		no_gene_set																																																											
+A	Taenia hydatigena	thyd	16K type		no_gene_set																																																											
+A	Taenia hydatigena	thyd	45W type		no_gene_set																																																											
+A	Taenia hydatigena	thyd	Tso31 type		no_gene_set																																																											
+A	Taenia hydatigena	thyd	EG95 type		no_gene_set																																																											
+A	Taenia hydatigena	thyd	oncB type		no_gene_set																																																											
+A	Taenia hydatigena	thyd	OAF, unnamed		no_gene_set																																																											
+A	Taenia hydatigena	thyd	all OAF models		no_gene_set																																																											
+A	Taenia hydatigena	thyd	of which mixed		no_gene_set																																																											
+A	Taenia hydatigena	thyd	oncA-like only		no_gene_set																																																											
+A	Taenia hydatigena	thyd	genome search		detected																																																											
+A	Taenia hydatigena	thyd	BUSCO completeness (%)		no_gene_set																																																											
+A	Taenia pisiformis	tpis	18K type		no_gene_set																																																											
+A	Taenia pisiformis	tpis	16K type		no_gene_set																																																											
+A	Taenia pisiformis	tpis	45W type		no_gene_set																																																											
+A	Taenia pisiformis	tpis	Tso31 type		no_gene_set																																																											
+A	Taenia pisiformis	tpis	EG95 type		no_gene_set																																																											
+A	Taenia pisiformis	tpis	oncB type		no_gene_set																																																											
+A	Taenia pisiformis	tpis	OAF, unnamed		no_gene_set																																																											
+A	Taenia pisiformis	tpis	all OAF models		no_gene_set																																																											
+A	Taenia pisiformis	tpis	of which mixed		no_gene_set																																																											
+A	Taenia pisiformis	tpis	oncA-like only		no_gene_set																																																											
+A	Taenia pisiformis	tpis	genome search		detected																																																											
+A	Taenia pisiformis	tpis	BUSCO completeness (%)		no_gene_set																																																											
+A	Taenia crassiceps	tcra	18K type		not_assessed	tcra																																																										
+A	Taenia crassiceps	tcra	16K type		not_assessed	tcra																																																										
+A	Taenia crassiceps	tcra	45W type		not_assessed	tcra																																																										
+A	Taenia crassiceps	tcra	Tso31 type		not_assessed	tcra																																																										
+A	Taenia crassiceps	tcra	EG95 type		not_assessed	tcra																																																										
+A	Taenia crassiceps	tcra	oncB type		not_assessed	tcra																																																										
+A	Taenia crassiceps	tcra	OAF, unnamed		not_assessed	tcra																																																										
+A	Taenia crassiceps	tcra	all OAF models	19.0	count	tcra																																																										
+A	Taenia crassiceps	tcra	of which mixed	2.0	count	tcra																																																										
+A	Taenia crassiceps	tcra	oncA-like only	9.0	count	tcra																																																										
+A	Taenia crassiceps	tcra	genome search		detected																																																											
+A	Taenia crassiceps	tcra	BUSCO completeness (%)		not_assessed																																																											
+A	Hydatigera taeniaeformis	htae	18K type	0.0	not_detected	htae																																																										
+A	Hydatigera taeniaeformis	htae	16K type	0.0	not_detected	htae																																																										
+A	Hydatigera taeniaeformis	htae	45W type	0.0	not_detected	htae																																																										
+A	Hydatigera taeniaeformis	htae	Tso31 type	0.0	not_detected	htae																																																										
+A	Hydatigera taeniaeformis	htae	EG95 type	0.0	not_detected	htae																																																										
+A	Hydatigera taeniaeformis	htae	oncB type	1.0	count	htae																																																										
+A	Hydatigera taeniaeformis	htae	OAF, unnamed	35.0	count	htae																																																										
+A	Hydatigera taeniaeformis	htae	all OAF models	36.0	count	htae																																																										
+A	Hydatigera taeniaeformis	htae	of which mixed	0.0	not_detected	htae																																																										
+A	Hydatigera taeniaeformis	htae	oncA-like only	19.0	count	htae																																																										
+A	Hydatigera taeniaeformis	htae	genome search		detected																																																											
+A	Hydatigera taeniaeformis	htae	BUSCO completeness (%)	56.1	value																																																											
+A	Echinococcus multilocularis	emul	18K type	0.0	not_detected	emul																																																										
+A	Echinococcus multilocularis	emul	16K type	0.0	not_detected	emul																																																										
+A	Echinococcus multilocularis	emul	45W type	0.0	not_detected	emul																																																										
+A	Echinococcus multilocularis	emul	Tso31 type	0.0	not_detected	emul																																																										
+A	Echinococcus multilocularis	emul	EG95 type	3.0	count	emul																																																										
+A	Echinococcus multilocularis	emul	oncB type	0.0	not_detected	emul																																																										
+A	Echinococcus multilocularis	emul	OAF, unnamed	13.0	count	emul																																																										
+A	Echinococcus multilocularis	emul	all OAF models	16.0	count	emul																																																										
+A	Echinococcus multilocularis	emul	of which mixed	1.0	count	emul																																																										
+A	Echinococcus multilocularis	emul	oncA-like only	1.0	count	emul																																																										
+A	Echinococcus multilocularis	emul	genome search		detected																																																											
+A	Echinococcus multilocularis	emul	BUSCO completeness (%)	75.44	value																																																											
+A	Echinococcus granulosus	egra	18K type	0.0	not_detected	egra																																																										
+A	Echinococcus granulosus	egra	16K type	0.0	not_detected	egra																																																										
+A	Echinococcus granulosus	egra	45W type	0.0	not_detected	egra																																																										
+A	Echinococcus granulosus	egra	Tso31 type	0.0	not_detected	egra																																																										
+A	Echinococcus granulosus	egra	EG95 type	4.0	count	egra																																																										
+A	Echinococcus granulosus	egra	oncB type	0.0	not_detected	egra																																																										
+A	Echinococcus granulosus	egra	OAF, unnamed	19.0	count	egra																																																										
+A	Echinococcus granulosus	egra	all OAF models	23.0	count	egra																																																										
+A	Echinococcus granulosus	egra	of which mixed	0.0	not_detected	egra																																																										
+A	Echinococcus granulosus	egra	oncA-like only	13.0	count	egra																																																										
+A	Echinococcus granulosus	egra	genome search		detected																																																											
+A	Echinococcus granulosus	egra	BUSCO completeness (%)	76.33999999999999	value																																																											
+A	Hymenolepis microstoma	hmic	18K type	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	16K type	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	45W type	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	Tso31 type	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	EG95 type	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	oncB type	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	OAF, unnamed	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	all OAF models	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	of which mixed	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	oncA-like only	0.0	not_detected	hmic																																																										
+A	Hymenolepis microstoma	hmic	genome search		not_detected																																																											
+A	Hymenolepis microstoma	hmic	BUSCO completeness (%)	72.02	value																																																											
+A	Hymenolepis diminuta	hdim	18K type	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	16K type	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	45W type	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	Tso31 type	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	EG95 type	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	oncB type	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	OAF, unnamed	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	all OAF models	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	of which mixed	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	oncA-like only	0.0	not_detected	hdim;hdim_wbps																																																										
+A	Hymenolepis diminuta	hdim	genome search		not_detected																																																											
+A	Hymenolepis diminuta	hdim	BUSCO completeness (%)		not_assessed																																																											
+A	Hymenolepis nana	hnan	18K type	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	16K type	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	45W type	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	Tso31 type	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	EG95 type	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	oncB type	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	OAF, unnamed	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	all OAF models	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	of which mixed	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	oncA-like only	0.0	not_detected	hnan																																																										
+A	Hymenolepis nana	hnan	genome search		not_detected																																																											
+A	Hymenolepis nana	hnan	BUSCO completeness (%)		not_assessed																																																											
+A	Dipylidium caninum	dcan	18K type		no_gene_set																																																											
+A	Dipylidium caninum	dcan	16K type		no_gene_set																																																											
+A	Dipylidium caninum	dcan	45W type		no_gene_set																																																											
+A	Dipylidium caninum	dcan	Tso31 type		no_gene_set																																																											
+A	Dipylidium caninum	dcan	EG95 type		no_gene_set																																																											
+A	Dipylidium caninum	dcan	oncB type		no_gene_set																																																											
+A	Dipylidium caninum	dcan	OAF, unnamed		no_gene_set																																																											
+A	Dipylidium caninum	dcan	all OAF models		no_gene_set																																																											
+A	Dipylidium caninum	dcan	of which mixed		no_gene_set																																																											
+A	Dipylidium caninum	dcan	oncA-like only		no_gene_set																																																											
+A	Dipylidium caninum	dcan	genome search		not_detected_after_contaminant_removal																																																											
+A	Dipylidium caninum	dcan	BUSCO completeness (%)		no_gene_set																																																											
+A	Moniezia expansa	mexp	18K type		no_gene_set																																																											
+A	Moniezia expansa	mexp	16K type		no_gene_set																																																											
+A	Moniezia expansa	mexp	45W type		no_gene_set																																																											
+A	Moniezia expansa	mexp	Tso31 type		no_gene_set																																																											
+A	Moniezia expansa	mexp	EG95 type		no_gene_set																																																											
+A	Moniezia expansa	mexp	oncB type		no_gene_set																																																											
+A	Moniezia expansa	mexp	OAF, unnamed		no_gene_set																																																											
+A	Moniezia expansa	mexp	all OAF models		no_gene_set																																																											
+A	Moniezia expansa	mexp	of which mixed		no_gene_set																																																											
+A	Moniezia expansa	mexp	oncA-like only		no_gene_set																																																											
+A	Moniezia expansa	mexp	genome search		not_detected																																																											
+A	Moniezia expansa	mexp	BUSCO completeness (%)		no_gene_set																																																											
+A	Mesocestoides corti	mcor	18K type	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	16K type	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	45W type	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	Tso31 type	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	EG95 type	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	oncB type	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	OAF, unnamed	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	all OAF models	0.0	undecided	mcor																																																										
+A	Mesocestoides corti	mcor	of which mixed	0.0	not_detected	mcor																																																										
+A	Mesocestoides corti	mcor	oncA-like only	5.0	count	mcor																																																										
+A	Mesocestoides corti	mcor	genome search		not_detected																																																											
+A	Mesocestoides corti	mcor	BUSCO completeness (%)	67.12	value																																																											
+A	Schistocephalus solidus	ssol	18K type		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	16K type		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	45W type		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	Tso31 type		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	EG95 type		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	oncB type		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	OAF, unnamed		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	all OAF models		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	of which mixed		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	oncA-like only		no_gene_set																																																											
+A	Schistocephalus solidus	ssol	genome search		not_detected																																																											
+A	Schistocephalus solidus	ssol	BUSCO completeness (%)		no_gene_set																																																											
+A	Schistosoma mansoni	sman	18K type	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	16K type	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	45W type	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	Tso31 type	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	EG95 type	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	oncB type	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	OAF, unnamed	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	all OAF models	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	of which mixed	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	oncA-like only	0.0	not_detected	sman																																																										
+A	Schistosoma mansoni	sman	genome search		not_assessed																																																											
+A	Schistosoma mansoni	sman	BUSCO completeness (%)	83.49000000000001	value																																																											
+A	Schmidtea mediterranea	smed	18K type	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	16K type	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	45W type	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	Tso31 type	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	EG95 type	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	oncB type	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	OAF, unnamed	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	all OAF models	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	of which mixed	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	oncA-like only	0.0	not_detected	smed																																																										
+A	Schmidtea mediterranea	smed	genome search		not_assessed																																																											
+A	Schmidtea mediterranea	smed	BUSCO completeness (%)	86.16	value																																																											
+A	Macrostomum lignano	mlig	18K type	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	16K type	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	45W type	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	Tso31 type	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	EG95 type	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	oncB type	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	OAF, unnamed	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	all OAF models	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	of which mixed	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	oncA-like only	0.0	not_detected	mlig																																																										
+A	Macrostomum lignano	mlig	genome search		not_assessed																																																											
+A	Macrostomum lignano	mlig	BUSCO completeness (%)	85.86	value																																																											
+A	Homo sapiens	hsap	18K type	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	16K type	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	45W type	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	Tso31 type	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	EG95 type	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	oncB type	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	OAF, unnamed	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	all OAF models	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	of which mixed	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	oncA-like only	0.0	not_detected	hsap																																																										
+A	Homo sapiens	hsap	genome search		not_assessed																																																											
+A	Homo sapiens	hsap	BUSCO completeness (%)	100.0	value																																																											
+A	Sus scrofa	sscr	18K type	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	16K type	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	45W type	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	Tso31 type	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	EG95 type	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	oncB type	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	OAF, unnamed	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	all OAF models	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	of which mixed	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	oncA-like only	0.0	not_detected	sscr																																																										
+A	Sus scrofa	sscr	genome search		not_assessed																																																											
+A	Sus scrofa	sscr	BUSCO completeness (%)	97.62	value																																																											
+A	Taenia solium	tsol					OAF sequence in reads / assembled (25-mers, usable runs)	2.0	SRR646564;SRR650708	3.594	3.819	88.0																																																				
+A	Taenia saginata	tsag					OAF sequence in reads / assembled (25-mers, usable runs)	2.0	SRR2890401;SRR2890402	1.584	1.67	167.0																																																				
+A	Taenia asiatica	tasi					OAF sequence in reads / assembled (25-mers, usable runs)	2.0	SRR2890209;SRR2890205	2.104	2.188	187.0																																																				
+A	Taenia multiceps	tmul					OAF sequence in reads / assembled (25-mers, usable runs)	1.0	SRR3103080	1.124	1.124	234.0																																																				
+A				6.0			undecided gene models (Mesocestoides corti)																																																									
+A				659.0			Dipylidium caninum contigs of T. multiceps sequence removed						2497541.0																																																			
+B														all_OAF_core	0.0	50.0	50.0	1.0	0.9289	1.0	1.0	0.9983	100.0	50.0	100.0	92.89	100.0																																					
+B														all_OAF_core	0.1	200.0	200.0	1.0	0.9817	1.0	1.0	0.9977	91.61	50.0	100.0	98.17	100.0																																					
+B														all_OAF_core	0.25	200.0	200.0	1.0	0.9817	1.0	1.0	0.9965	79.83	50.0	100.0	98.17	100.0																																					
+B														all_OAF_core	0.5	200.0	200.0	1.0	0.9817	1.0	1.0	0.9928	67.75	50.0	100.0	98.17	100.0																																					
+B														all_OAF_core	0.75	200.0	198.0	0.99	0.9643	0.9988	0.99	0.9854	60.31	50.0	99.0	96.43	99.88																																					
+B														all_OAF_core	1.0	200.0	193.0	0.965	0.9292	0.9858	0.965	0.9706	53.62	50.0	96.5	92.92	98.58																																					
+B														all_OAF_core	1.25	200.0	187.0	0.935	0.8914	0.9649	0.935	0.9415	48.68	50.0	93.5	89.14	96.49																																					
+B														all_OAF_core	1.5	200.0	180.0	0.9	0.8498	0.9378	0.9	0.8872	45.35	50.0	90.0	84.98	93.78																																					
+B														all_OAF_core	1.75	200.0	158.0	0.79	0.7269	0.8443	0.79	0.7936	41.38	50.0	79.0	72.69	84.43																																					
+B														all_OAF_core	2.0	200.0	123.0	0.615	0.5438	0.6828	0.615	0.6526	38.66	50.0	61.5	54.379999999999995	68.28																																					
+B														all_OAF_core	2.5	200.0	64.0	0.32	0.256	0.3895	0.32	0.3096	34.3	50.0	32.0	25.6	38.95																																					
+B														all_OAF_core	3.0	200.0	21.0	0.105	0.0662	0.156	0.105	0.0967	30.59	50.0	10.5	6.619999999999999	15.6																																					
+B														all_OAF_core	3.5	200.0	6.0	0.03	0.0111	0.0642	0.03	0.0249	27.63	50.0	3.0	1.11	6.419999999999999																																					
+B														all_OAF_core	4.0	200.0	0.0	0.0	0.0	0.0183	0.0025	0.0061	25.9	50.0	0.0	0.0	1.83																																					
+B														all_OAF_core	5.0	200.0	1.0	0.005	0.0001	0.0275	0.0025	0.0003	22.74	50.0	0.5	0.01	2.75																																					
+B																												Taeniidae-Mesocestoididae	2.987	2.29	4.27	11.06	0.13999999999999999	44.440000000000005	20.0																													
+B																												Taeniidae-Hymenolepididae	3.361	2.58	4.81	5.09	0.4	28.749999999999996	20.0																													
+B							held-out units called OAF									2509.0																				i_leave_one_noncestode_species_out	non-cestode species	0.0	0.001193	0.1193																								
+B							held-out units called OAF									1537.0																				iii_outgroup_gene_sets_never_used	outgroup gene sets	0.0	0.001947	0.19469999999999998																								
+B							held-out units called OAF									1265.0																				iv_cestode_outside_Taeniidae_frozen	non-taeniid cestodes	0.0	0.002365	0.2365																								
+C							family locus																																		SG001	T. multiceps	tmul:L001	45W type	464.228	466.013																		
+C							family locus																																		SG001	T. multiceps	tmul:L003	45W type	469.261	480.362																		
+C							family locus																																		SG001	T. multiceps	tmul:L004	45W type	473.892	475.677																		
+C							family locus																																		SG001	T. multiceps	tmul:L006	OAF, unnamed	487.185	487.603																		
+C							family locus																																		SG001	T. multiceps	tmul:L007	45W type	495.142	496.891																		
+C							family locus																																		SG001	T. multiceps	tmul:L008	Tso31 type	510.49	512.641																		
+C							family locus																																		SG001	T. multiceps	tmul:L009	Tso31 type	520.618	521.192																		
+C							family locus																																		SG001	T. multiceps	tmul:L010	OAF, unnamed	522.173	522.718																		
+C							family locus																																		SG001	T. multiceps	tmul:L011	45W type	535.432	537.566																		
+C							family locus																																		SG001	T. multiceps	tmul:L012	45W type	548.399	556.994																		
+C							family locus																																		SG001	T. multiceps	tmul:L013	OAF, unnamed	563.206	567.652																		
+C							family locus																																		SG001	T. multiceps	tmul:L015	45W type	571.36	575.28																		
+C							family locus																																		SG001	T. multiceps	tmul:L016	OAF, unnamed	578.835	582.003																		
+C							family locus																																		SG001	T. multiceps	tmul:L018	45W type	585.558	589.371																		
+C							family locus																																		SG001	T. multiceps	tmul:L019	OAF, unnamed	592.936	597.382																		
+C							family locus																																		SG001	T. multiceps	tmul:L021	45W type	601.09	605.01																		
+C							family locus																																		SG001	T. multiceps	tmul:L022	OAF, unnamed	608.565	611.733																		
+C							family locus																																		SG001	T. multiceps	tmul:L024	45W type	615.288	619.102																		
+C							family locus																																		SG001	T. multiceps	tmul:L025	OAF, unnamed	622.658	627.103																		
+C							family locus																																		SG001	T. multiceps	tmul:L027	45W type	630.809	634.729																		
+C							family locus																																		SG001	T. multiceps	tmul:L028	OAF, unnamed	638.284	641.452																		
+C							family locus																																		SG001	T. multiceps	tmul:L030	45W type	645.007	648.82																		
+C							family locus																																		SG001	T. multiceps	tmul:L031	OAF, unnamed	654.668	655.218																		
+C							family locus																																		SG001	T. multiceps	tmul:L032	45W type	658.463	662.619																		
+C							family locus																																		SG001	T. multiceps	tmul:L033	OAF, unnamed	665.988	669.156																		
+C							family locus																																		SG001	T. multiceps	tmul:L035	45W type	672.711	676.621																		
+C							family locus																																		SG001	T. multiceps	tmul:O435	OAF, unnamed	500.202	501.732																		
+C							anchor																																		SG001	T. multiceps	Tm1G000153		266.336	268.751	OG0003988																	
+C							anchor																																		SG001	T. multiceps	Tm1G000150		258.901	261.44	OG0003413																	
+C							anchor																																		SG001	T. multiceps	Tm1G000148		248.883	250.521	OG0004599																	
+C							anchor																																		SG001	T. multiceps	Tm1G000146		199.258	224.409	OG0003543																	
+C							anchor																																		SG001	T. multiceps	Tm1G000137		53.559	57.581	OG0002812																	
+C							anchor																																		SG001	T. multiceps	Tm1G000136		29.215	31.788	OG0003920																	
+C							anchor																																		SG001	T. multiceps	Tm1G000135		25.877	28.251	OG0007195																	
+C							anchor																																		SG001	T. multiceps	Tm1G000134		13.029	22.461	OG0004600																	
+C							anchor																																		SG001	T. multiceps	Tm1G000133		7.852	12.126	OG0000999																	
+C							anchor																																		SG001	T. multiceps	Tm1G000132		0.0	4.671	OG0000999																	
+C							anchor																																		SG001	T. multiceps	Tm1G000169		677.929	684.042	OG0004098																	
+C							anchor																																		SG001	T. multiceps	Tm1G000170		686.745	692.136	OG0003210																	
+C							anchor																																		SG001	T. multiceps	Tm1G000172		744.326	751.01	OG0003022																	
+C							anchor																																		SG001	T. multiceps	Tm1G000177		814.904	816.109	OG0004598																	
+C							anchor																																		SG001	T. multiceps	Tm1G000179		839.403	839.752	OG0003411																	
+C							anchor																																		SG001	T. multiceps	Tm1G000180		845.222	845.599	OG0003411																	
+C							anchor																																		SG001	T. multiceps	Tm1G000181		849.332	850.578	OG0005486																	
+C							anchor																																		SG001	T. multiceps	Tm1G000182		851.761	853.549	OG0005486																	
+C							anchor																																		SG001	T. multiceps	Tm1G000183		856.459	858.067	OG0007672																	
+C							anchor																																		SG001	T. multiceps	Tm1G000192		1175.309	1181.438	OG0005821																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000272900		2016.395	2018.751	OG0007195																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000273500		1824.086	1826.072	OG0004599																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000273800		1754.118	1782.4859999999999	OG0003543																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_002031500		1570.859	1572.127	OG0007672																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000275500		1562.706	1563.05	OG0005486																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000275600		1554.358	1554.7069999999999	OG0003411																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000275700		1549.469	1549.825	OG0003411																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000276400		1473.5529999999999	1475.934	OG0004598																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000994100		1307.271	1316.0230000000001	OG0003210																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_002164400		1278.309	1286.2730000000001	OG0004098																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000634800		1098.1689999999999	1101.3980000000001	OG0003920																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000634100		949.0229999999999	954.4559999999999	OG0002812																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000633600		886.22	888.5029999999999	OG0003413																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000832700		671.6099999999999	674.4590000000001	OG0003988																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_003018350		35.22199999999998	38.60500000000002	OG0004600																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000793800		21.135999999999967	35.164999999999964	OG0004600																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000793700		12.473999999999933	19.998000000000047	OG0000999																	
+C							anchor																																		SG001	Hymenolepis microstoma	HmN_000793600		0.0	1.872000000000071	OG0000999																	
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000635800		1211.742	1239.8319999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003017960		1187.973	1203.5230000000001																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003017970		1174.538	1186.283																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000635600		1152.6109999999999	1163.395																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000635500		1138.021	1149.533																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000635400		1133.975	1135.6100000000001																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003017980		1128.761	1131.061																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003017990		1121.6309999999999	1123.884																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018000		1116.609	1118.532																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018010		1111.4119999999998	1116.185																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000635000		1110.4209999999998	1111.176																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000634900		1102.827	1104.8690000000001																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018020		1093.2150000000001	1097.095																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018030		1084.454	1086.5059999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018040		1079.647	1083.688																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018050		1077.184	1077.603																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018060		1071.882	1073.431																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018070		1064.641	1068.467																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018080		1055.886	1057.938																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018090		1051.079	1055.12																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018100		1048.616	1049.0349999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018110		1043.309	1044.858																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018120		1036.067	1039.893																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018130		1033.779	1034.12																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018150		1020.496	1024.482																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018160		1008.1279999999999	1011.934																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018180		992.0709999999999	993.605																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018190		984.3340000000001	988.2729999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018200		976.519	978.0529999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018210		964.2829999999999	972.7339999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018220		960.8340000000001	963.242																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000634200		955.8779999999999	957.74																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633900		898.1610000000001	923.0529999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633800		894.392	896.806																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633700		892.6120000000001	893.691																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633500		873.9680000000001	879.769																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633400		866.075	870.8899999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633300		863.873	865.75																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633200		857.912	862.758																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633100		851.344	855.829																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000633000		817.366	849.722																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000632900		815.3050000000001	815.778																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000632800		810.488	814.654																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000632700		801.4749999999999	810.0249999999999																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018230		798.615	799.635																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000632600		790.759	794.05																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018240		765.866	769.114																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018250		759.413	759.777																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_001020800		755.3029999999999	758.595																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018260		752.124	753.105																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018270		748.49	751.413																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000833000		744.5609999999999	746.47																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000832900		739.2719999999999	742.652																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_003018280		682.3720000000001	685.046																		
+C							gene in the interval																																		SG001	Hymenolepis microstoma	HmN_000832800		677.079	677.4649999999999																		
+C							bracketed interval																																		SG001	Hymenolepis microstoma	HMN_02_pilon:7081768-7685618		674.4590000000001	1278.309		603851.0	9.0	6.0	15.0	60.0	0.0	0.0	0.0	45W/Tso31 array	45W type:14;Tso31 type:2;OAF, unnamed:11	27.0	Taenia	T. multiceps;T. saginata;T. solium	none	1181.439	2018.752	True
+C							family locus																																		SG023	T. multiceps	tmul:L067	OAF, unnamed	168.129	169.428																		
+C							family locus																																		SG023	T. multiceps	tmul:L068	OAF, unnamed	177.318	177.729																		
+C							family locus																																		SG023	T. multiceps	tmul:L069	OAF, unnamed	188.744	189.934																		
+C							family locus																																		SG023	T. multiceps	tmul:L070	OAF, unnamed	197.796	198.207																		
+C							family locus																																		SG023	T. multiceps	tmul:L071	OAF, unnamed	209.235	210.38																		
+C							family locus																																		SG023	T. multiceps	tmul:L072	OAF, unnamed	224.725	225.87																		
+C							family locus																																		SG023	T. multiceps	tmul:L073	OAF, unnamed	236.189	237.437																		
+C							family locus																																		SG023	T. multiceps	tmul:L074	OAF, unnamed	277.513	278.58																		
+C							family locus																																		SG023	T. multiceps	tmul:L075	OAF, unnamed	310.8	311.839																		
+C							family locus																																		SG023	T. multiceps	tmul:L076	OAF, unnamed	332.854	334.096																		
+C							family locus																																		SG023	T. multiceps	tmul:L077	OAF, unnamed	339.274	340.516																		
+C							family locus																																		SG023	T. multiceps	tmul:L078	OAF, unnamed	349.977	350.945																		
+C							family locus																																		SG023	T. multiceps	tmul:L079	OAF, unnamed	371.981	373.069																		
+C							family locus																																		SG023	T. multiceps	tmul:L080	OAF, unnamed	417.722	418.162																		
+C							family locus																																		SG023	T. multiceps	tmul:L081	OAF, unnamed	439.682	439.993																		
+C							family locus																																		SG023	T. multiceps	tmul:O440	OAF, unnamed	175.836	176.111																		
+C							family locus																																		SG023	T. multiceps	tmul:O441	OAF, unnamed	196.335	196.61																		
+C							anchor																																		SG023	T. multiceps	Tm1G005073		156.154	156.68	OG0004497																	
+C							anchor																																		SG023	T. multiceps	Tm1G005072		142.999	154.688	OG0002967																	
+C							anchor																																		SG023	T. multiceps	Tm1G005071		138.477	141.823	OG0004498																	
+C							anchor																																		SG023	T. multiceps	Tm1G005070		136.033	138.301	OG0007138																	
+C							anchor																																		SG023	T. multiceps	Tm1G005069		129.792	135.388	OG0005439																	
+C							anchor																																		SG023	T. multiceps	Tm1G005068		125.333	127.926	OG0003165																	
+C							anchor																																		SG023	T. multiceps	Tm1G005067		92.398	124.153	OG0001874																	
+C							anchor																																		SG023	T. multiceps	Tm1G005063		28.635	31.703	OG0001759																	
+C							anchor																																		SG023	T. multiceps	Tm1G005062		26.51	27.352	OG0003827																	
+C							anchor																																		SG023	T. multiceps	Tm1G005060		0.0	2.585	OG0002155																	
+C							anchor																																		SG023	T. multiceps	Tm1G005084		475.007	477.805	OG0009719																	
+C							anchor																																		SG023	T. multiceps	Tm1G005088		498.573	498.914	OG0009720																	
+C							anchor																																		SG023	T. multiceps	Tm1G005095		526.22	534.866	OG0000688																	
+C							anchor																																		SG023	T. multiceps	Tm1G005127		1458.822	1459.37	OG0001542																	
+C							anchor																																		SG023	T. multiceps	Tm1G005128		1460.248	1460.992	OG0006291																	
+C							anchor																																		SG023	T. multiceps	Tm1G005131		1624.467	1625.015	OG0001542																	
+C							anchor																																		SG023	T. multiceps	Tm1G005132		1625.893	1626.637	OG0006291																	
+C							anchor																																		SG023	T. multiceps	Tm1G005213		3418.482	3420.341	OG0004732																	
+C							anchor																																		SG023	T. multiceps	Tm1G005236		3925.55	3927.401	OG0004496																	
+C							anchor																																		SG023	T. multiceps	Tm1G005237		3930.785	3942.093	OG0003826																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000643800		1296.6290000000001	1298.989	OG0004496																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000643700		1285.881	1295.852	OG0003826																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_002272800		430.26	433.3670000000001	OG0002155																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_002104500		403.17500000000007	403.961	OG0003827																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_002104400		397.654	400.62800000000004	OG0001759																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000844700		271.616	272.549	OG0004497																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000844600		255.36300000000006	271.38200000000006	OG0002967																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000844300		198.73199999999997	200.89800000000014	OG0007138																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000761100		126.61200000000008	131.49099999999999	OG0000688																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000760100		28.911000000000058	63.62699999999995	OG0001874																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000759800		6.148000000000138	12.968000000000075	OG0005439																	
+C							anchor																																		SG023	Hymenolepis microstoma	HmN_000759700		0.0	5.406999999999925	OG0003165																	
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000844500		215.4290000000001	248.95800000000008																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000844400		201.20600000000013	205.336																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000760400		180.34699999999998	196.9290000000001																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000760500		174.13400000000001	174.51999999999998																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000760600		164.48199999999997	164.84400000000005																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000760700		156.452	156.86000000000013																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000760800		153.42499999999995	153.79300000000012																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000760900		147.79099999999994	148.87200000000007																		
+C							gene in the interval																																		SG023	Hymenolepis microstoma	HmN_000761000		133.98500000000013	134.5340000000001																		
+C							bracketed interval																																		SG023	Hymenolepis microstoma	HMN_04_pilon:24241219-24381344		131.49099999999999	271.616		140126.0	9.0	3.0	12.0	13.0	0.0	0.0	0.0	Array of unnamed OAF loci	OAF, unnamed:17	17.0	Taenia;Echinococcus	T. asiatica;T. multiceps;T. saginata;T. solium	egra(strong;12);emul(strong;14)	3942.094	1298.99	True
+C							family locus																																		SG129	T. multiceps	tmul:L343	OAF, unnamed	2384.493	2385.679																		
+C							family locus																																		SG129	T. multiceps	tmul:L344	OAF, unnamed	2438.009	2439.063																		
+C							family locus																																		SG129	T. multiceps	tmul:L345	OAF, unnamed	2472.729	2475.073																		
+C							family locus																																		SG129	T. multiceps	tmul:L346	OAF, unnamed	2480.47	2491.026																		
+C							family locus																																		SG129	T. multiceps	tmul:L347	OAF, unnamed	2549.577	2556.831																		
+C							family locus																																		SG129	T. multiceps	tmul:L348	OAF, unnamed	2592.425	2599.519																		
+C							family locus																																		SG129	T. multiceps	tmul:L349	OAF, unnamed	2617.767	2625.708																		
+C							family locus																																		SG129	T. multiceps	tmul:L350	OAF, unnamed	2640.629	2646.21																		
+C							family locus																																		SG129	T. multiceps	tmul:L351	OAF, unnamed	2652.72	2660.628																		
+C							family locus																																		SG129	T. multiceps	tmul:L352	OAF, unnamed	2671.54	2674.759																		
+C							family locus																																		SG129	T. multiceps	tmul:L353	OAF, unnamed	2691.825	2693.652																		
+C							family locus																																		SG129	T. multiceps	tmul:L354	OAF, unnamed	2736.208	2737.626																		
+C							family locus																																		SG129	T. multiceps	tmul:L355	OAF, unnamed	2764.776	2766.194																		
+C							family locus																																		SG129	T. multiceps	tmul:L356	OAF, unnamed	2776.525	2778.381																		
+C							family locus																																		SG129	T. multiceps	tmul:L357	18K type	3107.505	3108.649																		
+C							family locus																																		SG129	T. multiceps	tmul:L358	OAF, unnamed	3120.813	3125.515																		
+C							family locus																																		SG129	T. multiceps	tmul:O471	OAF, unnamed	2362.64	2362.993																		
+C							family locus																																		SG129	T. multiceps	tmul:O472	OAF, unnamed	2714.792	2715.139																		
+C							family locus																																		SG129	T. multiceps	tmul:O474	OAF, unnamed	3162.34	3162.582																		
+C							family locus																																		SG129	T. multiceps	tmul:O500	OAF, unnamed	2410.559	2410.888																		
+C							family locus																																		SG129	T. multiceps	tmul:O501	OAF, unnamed	2699.765	2700.196																		
+C							family locus																																		SG129	T. multiceps	tmul:O502	OAF, unnamed	3141.615	3141.794																		
+C							family locus																																		SG129	T. multiceps	tmul:O503	OAF, unnamed	3152.111	3152.503																		
+C							anchor																																		SG129	T. multiceps	Tm5G011516		2316.174	2317.808	OG0006451																	
+C							anchor																																		SG129	T. multiceps	Tm5G011515		2299.876	2303.854	OG0000928																	
+C							anchor																																		SG129	T. multiceps	Tm5G011512		2238.517	2252.663	OG0000654																	
+C							anchor																																		SG129	T. multiceps	Tm5G011507		2120.054	2123.371	OG0007704																	
+C							anchor																																		SG129	T. multiceps	Tm5G011504		2106.102	2108.173	OG0007705																	
+C							anchor																																		SG129	T. multiceps	Tm5G011500		2073.714	2079.644	OG0002491																	
+C							anchor																																		SG129	T. multiceps	Tm5G011492		1980.009	1986.634	OG0004677																	
+C							anchor																																		SG129	T. multiceps	Tm5G011491		1978.434	1979.204	OG0001621																	
+C							anchor																																		SG129	T. multiceps	Tm5G011490		1972.945	1978.354	OG0001621																	
+C							anchor																																		SG129	T. multiceps	Tm5G011425		0.0	2.826	OG0008221																	
+C							anchor																																		SG129	T. multiceps	Tm5G011560		3178.822	3183.446	OG0005512																	
+C							anchor																																		SG129	T. multiceps	Tm5G011562		3189.67	3192.108	OG0004154																	
+C							anchor																																		SG129	T. multiceps	Tm5G011563		3193.485	3196.519	OG0002259																	
+C							anchor																																		SG129	T. multiceps	Tm5G011564		3203.446	3214.075	OG0003983																	
+C							anchor																																		SG129	T. multiceps	Tm5G011565		3228.231	3228.95	OG0004674																	
+C							anchor																																		SG129	T. multiceps	Tm5G011566		3230.016	3233.09	OG0005209																	
+C							anchor																																		SG129	T. multiceps	Tm5G011567		3234.111	3239.44	OG0004144																	
+C							anchor																																		SG129	T. multiceps	Tm5G011568		3242.483	3252.652	OG0004144																	
+C							anchor																																		SG129	T. multiceps	Tm5G011569		3253.926	3281.125	OG0001204																	
+C							anchor																																		SG129	T. multiceps	Tm5G011587		3554.586	3561.141	OG0001913																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_003000460		0.0	0.667	OG0000928																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_003000470		1.277	3.322	OG0000928																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000915000		136.365	150.7	OG0000654																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000626000		352.383	357.324	OG0005512																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000625800		370.367	374.01	OG0004154																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000625700		375.44	380.566	OG0002259																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000625600		387.77	400.524	OG0003983																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000625400		417.321	418.039	OG0004674																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000625300		418.585	420.91	OG0005209																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000625200		421.962	424.508	OG0004144																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000625100		426.25	433.318	OG0004144																	
+C							anchor																																		SG129	Hymenolepis microstoma	HmN_000624600		498.022	525.555	OG0001204																	
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_002225300		5.479	12.316																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000490		15.515	18.257																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000500		19.484	27.285																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000510		29.069	29.647																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000520		37.325	39.328																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000530		48.276	48.854																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000540		50.638	58.439																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000550		59.666	62.408																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000560		65.373	66.985																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000570		67.078	67.493																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000590		72.024	74.027																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000914900		108.436	116.851																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000600		116.865	119.43																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000915100		160.241	162.62																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000627100		193.751	206.243																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000610		209.727	215.424																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000620		230.849	236.47																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_003000630		250.255	255.948																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000627000		265.979	266.83																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000626900		271.005	271.534																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000626800		273.759	276.425																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000626700		281.842	288.803																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000626600		295.955	296.848																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000626500		310.962	323.258																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000626400		326.573	332.763																		
+C							gene in the interval																																		SG129	Hymenolepis microstoma	HmN_000626100		347.046	350.676																		
+C							bracketed interval																																		SG129	Hymenolepis microstoma	HMN_01_pilon:1729952-2081668		0.667	352.383		351717.0	2.0	8.0	10.0	30.0	0.0	0.0	11.1	Array of unnamed OAF loci	18K type:1;OAF, unnamed:22	23.0	Taenia;Echinococcus	T. asiatica;T. multiceps;T. saginata	egra(strong;14)	3561.142	525.556	False

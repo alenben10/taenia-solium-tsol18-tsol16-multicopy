@@ -23,7 +23,8 @@ deposit plan exist; the machine-path rewrite has been applied to every module ex
 4. **Machine paths**: `cp config/paths.local.yml.example config/paths.local.yml`, edit (at least `conda_base`,
    `tool_mmseqs`, `scratch_dir`), then `python workflow/lib/adhesome_paths.py --check` (`config/paths.README.md`).
 5. **Smoke test, no data, no GPU (≈ 1 min)**: `make demo` (= `pytest tests/v2 -q -k synth`: the synthetic truth set
-   through the CPU search and locus code) and `pytest` (default safe collection).
+   through the CPU search and locus code) and `pytest` (default safe collection). With the smoke bundle (deposit
+   item): `make smoke` runs the integration itself from frozen inputs (section "Smoke test of the integration").
 6. **Plan**: `bash workflow/run_all.sh --list` and `bash workflow/run_all.sh --dry-run` (inputs present/missing per
    stage, tools resolved; runs nothing).
 7. **Inputs**: either download the deposit (Zenodo records Z1–Z3, `docs/DEPOSIT_PLAN.md`) into the same paths and
@@ -49,6 +50,58 @@ deposit plan exist; the machine-path rewrite has been applied to every module ex
   versions on its FTP; md5 pinned); the deposited `.ips.tsv.gz` (Z3) avoid it.
 * Analyses quoted without a recorded command (R3-41 checklist in `docs/METHODS_STATEMENTS.md`).
 * Raw reads are not deposited (SRA/ENA; run accessions with md5 in `manifests/{rnaseq,xspecies,reads}_*`).
+
+## Smoke test of the integration (S3-26, reduced form)
+
+`make smoke` (= `bash tests/smoke/run_smoke.sh`; env `adhesome` active: python, pandas, numpy, scipy, statsmodels;
+no minimap2, DeepSig/TMbed, GPU or network; about 1 min on one core) runs workflow/11_integration from a frozen
+bundle of its inputs and checks the result. Stages, each printed as PASS/FAIL, the first FAIL stops the run:
+
+1. **bundle**: `data/smoke/adhesome_smoke_bundle.tar.xz` (or `ADHESOME_SMOKE_BUNDLE=<archive or extracted dir>`)
+   must have the sha256 of `tests/smoke/BUNDLE.tsv`. Missing archive: exit 2 with instructions (nothing is fetched).
+2. **manifest**: a new temporary run root = a copy of the clone's `workflow/` (code only; documents such as
+   `README*.md` are scanned by module 11 as inputs and come from the bundle) + the extracted bundle; every one of the
+   388 bundle files must match `tests/smoke/MANIFEST.sha256`. Code that differs from `tests/smoke/CODE.sha256` is
+   listed as a warning only.
+3. **run**: `bash workflow/11_integration/run_all.sh --outdir <empty temp dir> --skip-mapping` in the run root,
+   without any `ADHESOME_*` override: every input is read from the verified bundle, never from the live `results/` or
+   `data/` of the clone (checked: the smoke run passes with the clone's `results/` and `data/` removed). Exit status
+   and last step must equal `tests/smoke/expected/outcome.tsv`.
+4. **values**: every key value equals `tests/smoke/expected/key_numbers.tsv` (1,029 keys).
+5. **outputs**: sha256 of 11 outputs (`tests/smoke/expected/outputs.sha256`: family counts by species, adhesome
+   classes, master table and data dictionary, comparative statistics, antigen-family counts, consistency issues,
+   figure/table plan, numbers-lint report and summary, SYNTHESIS.md).
+
+Exit 0 PASS, 1 FAIL, 2 not run. Wall time measured on the study machine: about 40 s (31-38 s of it module 11).
+
+**The bundle.** Cut by `workflow/repo_tools/build_smoke_bundle.py`: module 11 is run once under a Python
+file-access tracer; every file it opens, stats or matches with a glob below the repository root (also through the
+shadow roots of the module-08/09 scripts) forms the read closure: 72 code files under `workflow/` (from the clone)
+and 388 input files, 512 MB uncompressed (results tables of modules 05-15, proteomes and topology predictions of
+the comparator species, the WBPS genome and annotation, the DIAMOND/minimap2 caches of module 11, `config/frozen/`,
+manifests, documents) = 139 MB as tar.xz, too large for git (> 25 MB): the archive is a deposit item (row
+`data/smoke/*.tar.xz` in `workflow/repo_tools/deposit_blocks.tsv`, record Z5). Inputs are not reduced to extracts:
+module 11 aggregates over whole proteomes and tables, and its code paths are not changed for the smoke test.
+`tests/smoke/CLOSURE.tsv` lists every closure file with bytes, sha256, class (input/code), git status at the cut
+(tracked / commit candidate / ignored) and the kind of access. Current cut (`tests/smoke/BUNDLE.tsv`): inputs of the
+T0 snapshot of 2026-12-12 13:24 (results/, manifests/, reviews/, docs/; data/ files verified unchanged since T0 by
+mtime) with the current code and `config/frozen` (freeze1). In that consistent state step 11 (numbers lint) stops
+with exit 1 on three stale claim anchors (C092, C094, C096 on `results/antigen_family/SUMMARY.md`); this is recorded
+as the expected outcome (`expected/outcome.tsv`, with the reason), so steps 12 and 9b and the module tests are not
+reached by this cut. The figure-data check of `workflow/18_figures` (`check_numbers.py`) is not part of the smoke
+run: it compares the lint records under `figures/` and `tables/` with the live key-number tables at fixed repository
+paths (no output-root override), and those records did not exist at the cut.
+
+**Re-cut (final-integration lead, at the tag):** `make smoke-bundle` (= `build_smoke_bundle.py` on the working tree:
+traced run into a temp dir, new `MANIFEST.sha256`/`CODE.sha256`/`CLOSURE.tsv`/`BUNDLE.tsv`/`expected/`, new
+archive, verification run; `tests/smoke/` is replaced only if the verification passes; about 5 min, of which 3-4 min
+are xz compression). Until it is re-cut, `make smoke` fails legitimately when (i) module-11 code, or a script it runs
+(module 08 `51_comparative_effects.py`, module 09 `13_enrichment_prespecified.py`), changes a key value or one of the
+11 listed outputs, (ii) the lint outcome changes (e.g. after the three claims are re-anchored: step 11 then passes
+and the run goes further than the recorded last step), or (iii) the bundle is replaced. `make smoke-local` re-packs
+the archive from the working tree, but only while every input still matches `MANIFEST.sha256` (it names the
+changed files otherwise). `make smoke-check` checks the internal consistency of `tests/smoke/` (also a default test:
+`tests/v2/test_smoke_bundle.py`; the full run: `ADHESOME_RUN_SLOW=1 pytest tests/v2/test_smoke_bundle.py`).
 
 ## Rewrite of absolute paths (R3-02) — applied 2026-12-12 except module 11 and the driver directories
 
@@ -87,7 +140,7 @@ machine unchanged (same binaries of the same environments, resolved from `ADHESO
 `conda info --base`/`CONDA_EXE`, overridable per tool with `ADHESOME_TOOL_<NAME>`).
 
 Tested 2026-12-12 on a scratch copy (code only; log:
-`/tmp/claude-1000/-media-berg-ba5636bc-c880-4dcb-99bf-7ff8711e8633-taenia-solium-adhesome/90d1919d-1495-4f51-86d0-fc449d5062c5/scratchpad/repoB/work/scratch_test.log`):
+`<session scratchpad>/repoB/work/scratch_test.log`, not kept):
 112 files / 128 lines rewritten + 15 `import os` lines added; all 36 changed `.py` compile, all 59 changed `.sh` pass
 `bash -n`; second run changes nothing; residual absolute paths only in 3 keep-as-record lines; identical result
 with Python 3.11 (conda) and 3.13 (system). `pytest tests/v2` on the same fresh copy: 129 passed / 4 skipped before

@@ -1,0 +1,73 @@
+regex	hint	scope	id	species	source
+(?i)\babsen(?:t|ce)\b	write "not detected", "no candidate" or "not seen in (k/n)"	figure,legend,table	absent		STYLE_GUIDE 8.3; consistency 6; CONTRIBUTING 4.5
+(?i)\badhesomes?\b	write "adhesion-domain repertoire" / "adhesion-domain genes"	figure,legend,table	adhesome		STYLE_GUIDE 8.3; consistency 6
+(?<![\w.])[pPqQzZ]\s*(?:=|<|>|≤|≥)	no p, q or z value on any figure or caption	figure,legend,table	p_value		STYLE_GUIDE 8.3; consistency 6; CONTRIBUTING 4.5
+(?i)\b[pqz][- ]values?\b|\bFDR\b	no p, q or z value on any figure or caption	figure,legend,table	p_value_word		consistency 6
+(?:^|\s)\*{1,4}(?=$|\s)|(?:^|\s)n\.s\.(?=$|\s)	no significance stars or "ns"	figure,legend	stars		STYLE_GUIDE 10.6
+(?i)\bsignifican(?:t|tly|ce)\b	no inferential wording	figure,legend,table	significant		STYLE_GUIDE 8.3; CONTRIBUTING 4.5
+(?i)\btandem(?:ly)?[- ]arrays?\b|\ba single array\b	write "unit joined head to tail" / "head-to-tail repeated unit"	figure,legend,table	tandem_array		STYLE_GUIDE 8.3; consistency 6
+(?i)\bfixed differences?\b	write "homozygous differences between the two sequenced genotypes"	figure,legend,table	fixed_difference		STYLE_GUIDE 8.3; consistency 6
+(?i)\bisolates?\b|\bstrains?\b	write "genotype" (with accession)	figure,legend,table	isolate		STYLE_GUIDE 8.3; consistency 6
+(?i)\bpopulations?\b	write "homozygous differences between the two sequenced genotypes"	figure,legend,table	population		STYLE_GUIDE 8.3; consistency 6
+(?i)\bdiversity\b	write "homozygous differences between the two sequenced genotypes"	figure,legend,table	diversity		consistency 6
+(?i)\brestricted\b	write "not detected" / "found only in taeniid gene sets"	figure,legend,table	restricted		STYLE_GUIDE 8.3; consistency 6
+(?i)\bspecific to\b|(?<=\w)-specific\b	write "found only in taeniid gene sets (orthogroups of the screen)"	figure,legend,table	specific_to		STYLE_GUIDE 8.3; consistency 6
+(?i)\bdeplet(?:ed|ion)\b	descriptive comparison only	figure,legend,table	depleted		STYLE_GUIDE 8.3
+(?i)\bexpanded in\b	descriptive comparison only	figure,legend,table	expanded_in		STYLE_GUIDE 8.3
+(?i)(?<!\bno )\bcandidates?\b	no "candidate" for a family member or protein ("no candidate in 604 kb" is fine)	figure	candidate		STYLE_GUIDE 8.3; consistency 6
+(?i)\bcandidate members?\b|\bnot a member\b|\bsurface candidates?\b	write "undecided by sequence and by predicted structure"	figure,legend,table	candidate_member		consistency 6
+(?i)(?<!family )\bmembers\b	write "annotated gene models carrying OAF units"	figure	members_alone		consistency 6 (S2-04)
+(?i)\b\d+ genes\b	write "annotated gene models"	figure,legend	genes_count		consistency 6 (S2-04)
+(?i)\bsurface\b	write "predicted secreted" / "predicted GPI-anchored"	figure,legend,table	surface		STYLE_GUIDE 8.3; W1, W2
+(?i)(?<!predicted )\bsecreted\b	write "predicted secreted"	figure,legend	secreted_unqualified		consistency 6 (W1)
+(?i)\brestored\b|\bcorrected model\b	write "RNA-supported" / "RNA-supported in part"	figure,legend,table	restored		STYLE_GUIDE 8.3; consistency 6 (W8)
+(?i)\begg[- ](?:expressed|detected)\b|\begg TPM\b	write "egg RNA evidence class (unique spliced fragments)"	figure,legend,table	egg_expressed		STYLE_GUIDE 8.3; W7
+(?i)\bonly TSOL18 is expressed\b	write "transcribed in eggs (TSOL18, with the two fragment counts)"	figure,legend,table	only_tsol18		consistency 6
+(?i)\benrich(?:ed|ment)\b	E. granulosus genes are "expressed in activated oncospheres", never "enriched"	figure,legend	enriched_egra	^egra$	STYLE_GUIDE 8.3; consistency 5
+(?i)\bactivat(?:ed|ion)\b	T. multiceps oncospheres are "hatched", never "activated"	figure,legend	activated_tmul	^tmul$	STYLE_GUIDE 8.3; consistency 5
+(?i)\bactivated oncospheres?\b|\boncospheres?,? activated\b	in T. solium data "activation" means in-vitro culture of cysts, never oncospheres	figure,legend	activated_tsol	^tsol	consistency 5
+\bN\s*=\s*\d+	write "4–5 complete units per haploid genome" (no integer copy number)	figure,legend,table	copy_number_N		STYLE_GUIDE 8.3; consistency 6; CONTRIBUTING 4.5
+(?i)(?<!about )(?<![\d.–-])\b\d+\s+(?:complete\s+)?(?:copies|units)\b(?!\s+in\b)(?! per haploid)	no integer copy number (write a range, "about four copies" for TSOL16)	figure,legend	integer_copies		STYLE_GUIDE 8.3; consistency 6
+TSO45-4B(?![^;]*\b152\b)	TSO45-4B labels only the 152-aa transcript (say 152 aa in the same text)	figure,legend,table	tso45_4b		W4; CONTRIBUTING 4.5
+(?i)\bTSO45[- ](?:family|like)\b	write the type name (45W type) or TSO45-n with splice letter	figure,legend,table	tso45_family		consistency 6 (W5)
+TSOL16B[^;]*\b(?:re-?interpreted|recovered)\b	write "a copy carrying the two coding differences of TSOL16B"	figure,legend,table	tsol16b_recovered		consistency 6
+(?i)\bgene (?:number|copies)\b	write "sequence dosage"	figure,legend,table	gene_number		consistency 6 (S1-18)
+(?i)\bcoverage ratio\b|\bfold coverage\b	write "depth relative to single-copy depth"	figure,legend,table	coverage_ratio		consistency 6
+(?i)\bduplicated\b|\bamplified (?:genes?|loci|locus|famil(?:y|ies)|cop(?:y|ies)|units?|regions?|arrays?)\b	write "collapsed (at or above 1.5 times single-copy depth)"	figure,legend,table	duplicated		consistency 6
+(?i)\bparalogues?\b	write "copy" / "array copy" for near-identical units	figure,legend,table	paralogue		consistency 6
+(?i)\balleles?\b	write "paralogous sequence variant"	figure,legend,table	allele		consistency 6 (ruling 5)
+(?i)\bpseudogenes?\b	write "probable fragment of the same gene"	figure,legend,table	pseudogene		consistency 6 (S2-04)
+(?i)\bsubfamil(?:y|ies)\b	write "named type (rule-based)"	figure,legend,table	subfamily		consistency 6 (S2-13)
+(?i)\bsupported clades?\b|\bmonophyletic in\b	write "stable bipartition"	figure,legend,table	supported_clade		consistency 6 (S1-12)
+(?i)\b\d+ of \d+ arrays\b	write "two synteny groups with positional evidence in two genera"	figure,legend,table	arrays_shared		consistency 6 (S1-28)
+(?i)\bpre-?specified\b	write "one comparison defined in response to review"	figure,legend,table	prespecified		consistency 6 (S3-17)
+(?i)\bE-?values?\b	write "bit score (bits)"	figure,legend	evalue		STYLE_GUIDE 8.3; consistency 6 (R3-05)
+(?i)\badhesins?\b|\badhesion molecules?\b|\battachment\b|\binvasion\b	no function word for the family	figure,legend	function_word		consistency 6
+(?i)\btier\s*\d?\b|\bprioriti[sz]ation\b|\bbest-supported\b|\bcriteria met\b	no ranking, tier or score for a family member	figure,legend,table	tier		consistency 6 (W6)
+(?i)\bno (?:host|human) homologues?\b	see nomenclature_wording_rules W3	figure,legend,table	host_homologue		W3
+\bTAF\b|(?<!oncosphere-)(?i:\bantigen family\b)|(?i:\bOAF core family\b)	write "FnIII-like oncosphere-antigen family (OAF)"	figure,legend,table	taf		consistency 3, 6
+\bOAF(?:htA|htB|95|18|16|31|45W)\b	profile labels are not type names; use the named type	figure,legend,table	profile_label		consistency 3
+(?i)\b18-kDa type\b	write "18K type"	figure,legend,table	kda_type		consistency 3
+(?i)\bEG95[- ]type\b	never "EG95-type" for a Taenia gene, locus, array or clade	figure,legend	eg95_taenia	^t(?:sol|sag|asi|mul|ovi|hyd|pis|cra)	consistency 3
+(?i)\b2024\b[^;]*\bdraft\b|\bdraft\b[^;]*\b2024\b	no reference to the 2024 draft	figure,legend,table	draft_2024		CONTRIBUTING 4.6
+\b(?:Hyd|Hym|Mes|Sch|Schm|Mac|Dip|Mon|Fas|Gyr|Cap|Lot|Mag)\.\s|\b[HMSDFGCL]\.\s?(?:\\,)?(?:taeniaeformis|microstoma|diminuta|nana|corti|mansoni|mediterranea|lignano|sapiens|scrofa|caninum|expansa|solidus|hepatica|salaris|teleta|gigantea|gigas)\b	only Taenia and Echinococcus are abbreviated; write the genus in full	figure,legend,table	genus_abbreviation		CONTRIBUTING 4.1
+\b(?:Mexico|Peru)(?: reference)? (?:genotype|pool)\b|\b(?:Huancayo|Puno|pooled Peru)\b|\bTsM \(Mexico\)	write "Mexican …" / "Peruvian …" genotype; assemblies by accession	figure,legend,table	country_genotype		CONTRIBUTING 4.1; consistency 2
+pathogen_TSM_	contigs are written "contig_01408", without the prefix	figure,legend,table	contig_prefix		consistency 6
+\b(?:tsol_wbps|tsol_gb|tsol_mex|tsol_hua|tsol_pun|tsag|tasi|tmul|tovi|thyd|tpis|tcra|htae|emul|egra|hmic|hdim|hdim_wbps|hnan|dcan|mexp|mcor|ssol|sman|fhep|gsal|smed|mlig|ctel|lgig|mgig|hsap|sscr)\b	species tags are never printed; use the species name	figure,legend	species_tag		consistency 1
+\b(?!contig_\d)[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b	no snake_case key in a figure or legend	figure,legend	snake_case		STYLE_GUIDE 3.3, 9.3 rule 10
+\b[\w-]+\.(?:tsv|csv|py|sh|pdf|png|fasta|faa|fna|gff3?|json|txt|nwk|treefile)\b	no file names	figure,legend	file_name		STYLE_GUIDE 8.3
+\b(?:L\d{3}|SG\d{2,4}|A\d{3}|SE\d{3}|O\d{3}|N\d{1,3}(?:\.H?OG\d*)?|H?OG\d{7}|S\d{3}|U\d{3})\b|\bHMN_\w+|\bround-?[0-2]\b|\bfrozen rule\b|\bLOTO\b|\bLOGO\b	internal identifiers are not text for readers (a supplementary figure may print an identifier only if its companion table prints it: data/supplementary_id_allowlist.tsv)	figure	internal_id		STYLE_GUIDE 3.3; CONTRIBUTING 4.5; STYLE_AMENDMENTS 12 (A-009)
+(?i)\b(?:HMMER|hmmsearch|BLAST[NPX]?|MAFFT|IQ-TREE|DIAMOND|OrthoFinder|salmon|HISAT2|version)\b	no tool names, versions or method parameters in a figure	figure	method_parameter		STYLE_GUIDE 8.3
+(?i)\badult\b	nothing about the adult worm of T. solium	figure,legend	title_case_adult_tsol	^tsol	consistency 5, 6
+(?s)(?=.*\bTSOL16)(?i:.*\btandem)	no "tandem" for TSOL16: write "about four copies"	figure,legend,table	tandem_tsol16		consistency 6 (ruling 4)
+[–-]\s*(?:6\.5|8\.0)\b	6.5 or 8.0 is never the end of a range: write "4–5 complete units per haploid genome"	figure,legend,table	range_end_copies		consistency 6 (ruling 4)
+(?<![\w.])\d+(?:\.\d+)?x\b	"x" alone is not a unit: write "depth relative to single-copy depth"	figure,legend,table	fold_x		consistency 6
+(?i)\bdivergence between\b	write "homozygous differences between the two sequenced genotypes"	figure,legend,table	divergence_between		consistency 6 (claim 4)
+^(?!.*\bpredicted\b).*\bSP\b	"SP" needs "predicted" in the same text ("predicted signal peptide")	figure,legend	sp_unqualified		consistency 6 (W1, W2; S2-18)
+(?i)^(?!.*\bpredicted\b).*\b(?:signal peptides?|GPI[- ]anchor(?:ed|s)?|GPI|transmembrane|TM (?:helix|helices|domain|segment)s?)\b	topology terms need "predicted" in the same text element	figure,legend	topology_unqualified		STYLE_GUIDE 8.3; consistency 6 (W1, W2)
+(?i)\bwrong_exon_boundaries\b	write "contradicted by RNA" / "RNA-supported in part"	figure,legend,table	wrong_exon_boundaries		consistency 6 (W8)
+(?i)\b(?:18K|16K|45W|Tso31|EG95|oncB)(?: type)? clades?\b	a named type is a "named type (rule-based)", not a clade	figure,legend,table	type_clade		consistency 6 (S2-13)
+(?i)\b(?:candidate |not a )?members?\b	the M. corti group is "undecided by sequence and by predicted structure"; never member / not a member	figure,legend	member_mcor	^mcor$	consistency 6 (ruling 6)
+\bOG\d{3,6}\b	orthogroup IDs are internal identifiers	figure	internal_og		CONTRIBUTING 4.5
+(?i)\bround[- ]?[0-2]\b|\bfreeze(?:\s*\d)?\b|\bfrozen (?:rule|margin|floor|locus list|list|membership)\b|(?<!link-)(?<!link )\bmodule(?:\s*\d+)?\b|\bregistry\b|\bread team\b|\bplotted-data table\b|\btest draft\b	process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')	figure,legend,table	process_word		CONTRIBUTING 7.4; STYLE_AMENDMENTS 12 (A-009)
+\b\d[\d,]*\s+of\s+(?:at least\s+)?\d[\d,]*\b|\b\d[\d,]*\s+/\s+\d[\d,]*\b	read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac)	figure,legend,table	fraction_kn		STYLE_AMENDMENTS 12 (A-012)

@@ -1,113 +1,98 @@
-# Commit plan for the v2 tree (R3-01, R3-35) — PROPOSAL, nothing has been committed
+# Commit plan for the v2 tree after the checkpoint commit — PROPOSAL (round 2, S3-06 / S3-05)
 
-**The repository owner must approve and run these commands. No agent has run `git add` or `git commit`.**
+**The repository owner approves and runs every git command below. No agent runs `git add`, `git commit` or `git tag`.**
+Status 2026-12-12 15:45 (WP2-D, `d2_smoke_hygiene`): the owner made the checkpoint commit `db8a989` (12 Dec 13:22,
+branch `redesign`) that tracks the whole v2 tree as it stood before round 2. This plan covers what has changed since.
 
-## Can committing disturb the running production search?
+## Safety while the production search runs
 
-* `git add` and `git commit` only **read** working-tree files. They write only inside `.git/` (objects, index,
-  refs). They do not change, move or re-time any file under `workflow/03_search`, `workflow/04_loci`,
-  `workflow/07_run`, `data/search` or `data/loci`.
-* The driver calls git in one place: `run_translated_search.sh` runs `git rev-parse HEAD` and
-  `git status --porcelain -- .` once per search invocation, and writes the result to `logs/versions.txt`
-  (informational). This line is not part of `run.params`, so a new commit does not change the resume
-  fingerprint. A search step started after the commit logs the new commit id, and that commit then really
-  contains the code. If `git status` hits a concurrent `index.lock`, only that informational line is
-  affected: under `set -e` a failing command substitution inside an `echo` does not abort the script.
-* **Do not** run `git checkout`, `switch`, `stash`, `reset`, `rebase`, `git rm` or `git clean` while
-  `data/search/driver.pid` is alive. These rewrite working-tree files that the driver reads later
-  (`hsp_to_loci.py`, `loci_lib.py` and `annotate_loci.py` have not run yet for any dataset).
+* `git add` and `git commit` only read working-tree files and write inside `.git/`; they never touch
+  `workflow/03_search`, `workflow/04_loci`, `workflow/07_run`, `data/search` or `data/loci`. The driver calls git only
+  for an informational line in `logs/versions.txt` (`git rev-parse HEAD`, `git status --porcelain`), which is not part
+  of the resume fingerprint.
+* **Do not** run `git checkout`, `switch`, `stash`, `reset`, `rebase`, `rm`, `mv` or `clean` while
+  `data/search/driver.pid` is alive: they rewrite files the driver still reads.
 
-## What would be committed
+## What has changed since `db8a989`
 
-`manifests/repo_commit_candidates.tsv` lists exactly what `git add -A` would stage under the new
-`.gitignore`: path, bytes, area, whether already tracked. Regenerate it immediately before committing,
-because other teams are still writing files:
+`manifests/repo_commit_candidates.tsv` (written by `python -B workflow/repo_tools/commit_candidates.py`; read-only git
+commands, no `git add -n`) lists every path with `status` (new / modified / deleted / typechange), `bytes`, `owner`
+(best effort, from the round-2 ownership) and a `recommendation`. Regenerate it immediately before committing: the
+teams are still writing. State at 15:43:
 
-    python -B workflow/repo_tools/commit_candidates.py
+* **1,403 paths, 172.8 MB**: 1,026 new, 174 modified, 202 deleted, 1 type change.
+* By recommendation: **commit** 1,104 paths / 82.3 MB; **too large - deposit** 5 / 73.1 MB; **scratch** 91 / 17.3 MB;
+  **commit (check)** 1; **resolve first** 202.
+* By owner (paths / MB): figures team 406 / 47.0; WP2-E 486 / 31.4; WP2-B 116 / 39.4; module owner
+  (`results/xspecies_expression`) 11 / 31.6; WP2-C 98 / 14.7; WP2-D 139 / 6.4 (+ 71 shared with the wording team);
+  WP2-A 17 / 1.0; legacy banners 24 / 0.4; review round 2 35 / 0.3.
 
-State at 2026-12-12T02:22:43-05:00 (before: `git add -n -A` wanted 1,302 files / 484.6 MB, plus PredGPI as an embedded repository; the 20 largest were 10–52 MB tables and DIAMOND/SAM work files):
+To decide before the commit (none of these is in `.gitignore`, because the owners still write them):
 
-* **After the new .gitignore:** 1543 files (13 modified tracked, 1530 new), 170.4 MB
+| path | MB | why | proposal |
+|---|---:|---|---|
+| `results/xspecies_expression/tsol_orthologue_stage_evidence.tsv` | 18.2 | > 10 MB (repository policy) | deposit; add to `.gitignore` |
+| `tables/draft/TableS26.tsv` | 16.0 | > 10 MB, figures team draft | deposit or compress; owner decides |
+| `results/read_based/collapsed_regions_genomewide.tsv` | 13.8 | > 10 MB (WP2-B) | deposit; add to `.gitignore` |
+| `results/xspecies_expression/tsol_stage_evidence_digest.tsv` | 13.1 | > 10 MB | deposit; add to `.gitignore` |
+| `results/read_based/variants_family_loci.tsv` | 12.0 | > 10 MB (WP2-B) | deposit; add to `.gitignore` |
+| `workflow/18_figures/tests/out/` (91 files) | 17.3 | test outputs of the figures team | `.gitignore` line `workflow/18_figures/tests/out/` once the team confirms they are not reference files |
+| `results/orthology/adhesion_enrichment_tests.tsv` | 0.0 | regular file in `db8a989`, now a symlink | check the link target is inside the repository, then commit |
+| `results/loci_validation/` (202 deletions) | — | moved to `results/loci/loci_validation/` at 13:26; module 11 still reads the old path (9 failing tests) | **resolve first**: repoint module 11 (or move back), then commit the deletions together with the additions so git records renames |
 
-| area | files | MB |
-|---|---:|---:|
-| results | 528 | 150.0 |
-| data | 525 | 14.7 |
-| workflow | 370 | 3.6 |
-| manifests | 52 | 1.2 |
-| reviews | 16 | 0.5 |
-| tests | 20 | 0.3 |
-| (root) | 8 | 0.0 |
-| config | 4 | 0.0 |
-| legacy | 13 | 0.0 |
-| docs | 3 | 0.0 |
-| src | 1 | 0.0 |
-| analysis | 1 | 0.0 |
-| scripts | 1 | 0.0 |
-| notebooks | 1 | 0.0 |
+**Ignored in round 2** (appended to `.gitignore`; `git ls-files -ci --exclude-standard` = 0, i.e. no tracked file is
+affected; none of `config/frozen/**`, `tests/smoke/**`, `manifests/*.tsv` except the long-ignored
+`manifests/rnaseq_est_records.tsv`, `workflow/**` is ignored — `git check-ignore --no-index` on every file):
+`results/integrated/gene_models/work/` (64 files, 34 MB of tool caches and logs with machine paths; reviewer S3-06),
+`*.lock` (transient lock files, e.g. `results/loci_next/r2_key_numbers.tsv.lock`; no lock file is tracked),
+`results/expression/splice_evidence/junctions_genomewide.tsv.gz` (30.7 MB). Never committed, as before: `data/**`
+except the provenance whitelist (the smoke bundle `data/smoke/*.tar.xz` is a deposit item), `results/integrated/work/`,
+the > 10 MB tables listed at the top of `.gitignore`, `config/paths.local.yml`, `reviews/**/scratch/`, byte-code.
+Notable ignored items with sizes and destinations: `manifests/repo_ignored_notable.tsv`. Checked: no `__pycache__`,
+`.pyc`, BAM/SAM, key/credential file or file > 50 MB among the candidates.
 
-Files > 5 MB that remain tracked (all < 10 MB):
-* 9.4 MB  results/read_based/collapsed_regions_genomewide.tsv
-* 7.4 MB  results/xspecies_expression/tsol_stage_evidence_digest.tsv
-* 7.4 MB  results/expression/egg_evidence_genes.tsv
-* 7.1 MB  results/orthology/tsol_gene_annotation_genomewide.tsv
-* 6.6 MB  results/expression/splice_evidence/junctions_genomewide.tsv.gz
-* 6.6 MB  results/xspecies_expression/tsol_orthologue_stage_evidence.tsv
-* 5.2 MB  results/antigen_family/recall_vs_identity.tsv
-* 5.1 MB  results/orthology/tsol_host_similarity.tsv
+## Order of the next commits (owner; after the other teams have finished and the final regeneration has run)
 
-The 13 modified tracked files are .gitignore, README.md, CITATION.cff, environment.yml, pyproject.toml, requirements.txt, data/README.md and tests/{conftest,test_*}.py (banners, markers, GPU gate).
+    python -B workflow/repo_tools/commit_candidates.py              # refresh; no 'resolve first' / 'too large' / 'scratch' left
+    python -B workflow/repo_tools/write_search_code_manifest.py --check   # 0 differences for the driver's code
+    python -B workflow/repo_tools/abs_path_audit.py --check         # no machine path outside manifests/repo_abs_paths_exceptions.tsv
+    make smoke-bundle && make smoke                                  # re-cut the smoke bundle on the final state (docs/REPRODUCE.md)
+    pytest                                                           # default collection green
 
-Ignored and notable (with size, reason and destination: deposit or regenerable):
-`manifests/repo_ignored_notable.tsv`. This includes the nested PredGPI clone `data/topology/predgpi` (it
-would otherwise be added as a gitlink), `results/integrated/work/`, `reviews/**/scratch/` (a full copy of the
-repository), the > 10 MB tables (`de_results.tsv` 49 MB, `host_decoy_gene_effect.tsv` 52 MB, ...), the salmon
-count/TPM matrices and the Pfam per-domain tables. These files are not moved, compressed or deleted;
-module 11 and the figure scripts keep reading them in place. They go to the Zenodo deposit (review §7E).
+1. **Repository tooling and documentation**: `.gitignore`, `Makefile`, `README.md`, `CITATION.cff`, `ENVIRONMENTS.md`,
+   `LICENSE-DATA.md`, `docs/`, `envs/`, `config/` (incl. `config/frozen/`), `workflow/lib/`, `workflow/repo_tools/`,
+   `tests/` (incl. `tests/smoke/`), `manifests/` (incl. `search_code_manifest.tsv`, `repo_*`). About 1 MB.
+2. **Workflow code per module** (`workflow/` except the above), after the pending patches of
+   `reviews/round2/implementation/wp2d_parts/patches/` have been applied or rejected. About 31 MB (of which 6 MB
+   gene-model inputs of WP2-C and the figure-test outputs, if kept).
+3. **Results, tables and figures of the final regeneration** (`results/`, `tables/`, `figures/`, the small
+   `data/` provenance files), together with the resolution of `results/loci_validation/`. About 135 MB before the
+   five > 10 MB tables are moved to the deposit.
+4. **Review round 2** (`reviews/round2/`).
+5. **Tag the frozen state** (S3-05): `git tag -a v2-freeze-<YYYY-MM-DD> -m "frozen state of the manuscript numbers
+   (freeze <id>, config/frozen/VERSION)"`; the code-availability statement cites this tag. Record the tag in
+   `tests/smoke/BUNDLE.tsv` by re-cutting the bundle at the tag (`make smoke-bundle`, then commit `tests/smoke/`).
 
-## Suggested sequence (on branch `redesign`; do NOT run without the owner's approval)
+**Legacy relocation: a separate commit, run by the owner after 1-4** (the script refuses while moved or edited files
+are uncommitted; it stages but never commits):
 
-    cd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2
-    python -B workflow/repo_tools/commit_candidates.py              # refresh the list; check it
-    git add -n -A | wc -l                                           # must equal the rows of the TSV
+    bash workflow/repo_tools/relocate_legacy_2024.sh                # dry run: 19 moves, the files it writes
+    bash workflow/repo_tools/relocate_legacy_2024.sh --execute --verify
+    git commit -m "Move the 2024 BLASTX pipeline to legacy/2024 (S3-12)"
 
-    # 1. repository hygiene (safe defaults first, so no later clone runs a GPU test)
-    git add .gitignore pytest.ini conftest.py pyproject.toml tests/README.md tests/conftest.py tests/test_*.py \
-            README.md environment.yml requirements.txt CITATION.cff data/README.md \
-            src/LEGACY.md analysis/LEGACY.md scripts/LEGACY.md notebooks/LEGACY.md docs/
-    git commit -m "Repository hygiene: safe default pytest, .gitignore for v2, legacy banners (R3-34/35/37)"
+**After the production driver has finished** (`data/search/driver.pid` gone; a separate commit):
 
-    # 2. the v2 code and configuration that the production run executes, plus its tests
-    git add workflow/ config/ tests/v2/ legacy/
-    git commit -m "v2 workflow code (modules 00-14), configs and tests"
+    python -B workflow/repo_tools/rewrite_abs_paths.py --only 'workflow/03_search/*' --only 'workflow/07_run/*'   # review the diff (6 files, 8 lines)
+    python -B workflow/repo_tools/rewrite_abs_paths.py --apply --quiet --allow-driver-dirs --only 'workflow/03_search/*' --only 'workflow/07_run/*'
+    python -B workflow/repo_tools/write_search_code_manifest.py      # re-fingerprint (the rewrite changes 6 driver files)
+    python -B workflow/repo_tools/abs_path_audit.py --check
+    git commit -m "Driver directories: machine paths through config/paths.yml (R3-02, S3-23)"
 
-    # 3. provenance manifests (incl. manifests/search_code_manifest.tsv)
-    git add manifests/
-    git commit -m "Manifests: data, tool versions, search code provenance (R3-01)"
+and add the two missing packages to env `adhesome` (S3-23; never while the driver runs, it uses this environment):
 
-    # 4. results and small data provenance records
-    git add results/ data/
-    git commit -m "v2 results (tidy tables, figures) and data provenance records"
+    conda install -n adhesome --dry-run --freeze-installed -c conda-forge -c bioconda minimap2=2.28 pyyaml=6.0.2
+    conda install -n adhesome --freeze-installed -c conda-forge -c bioconda minimap2=2.28 pyyaml=6.0.2
+    python -B workflow/repo_tools/sync_envs.py --write && python -B workflow/repo_tools/sync_envs.py --check
 
-    # 5. review round 1 (reports, triage; scratch is ignored)
-    git add reviews/
-    git commit -m "Review round 1: reports and triage"
-
-    git status --short | wc -l                                      # expect 0 (other teams' new files aside)
-    git tag -a v2-search-run-2026-12-11 -m "code of the production search started 2026-12-11T15:51:04-05:00"
-
-Commit 2 must contain `workflow/03_search`, `workflow/04_loci` and `workflow/07_run` exactly as hashed in
-`manifests/search_code_manifest.tsv`. Check before tagging:
-
-    python -B workflow/repo_tools/write_search_code_manifest.py --check --code-only   # expect 0 differences
-    for f in workflow/03_search/run_translated_search.sh workflow/03_search/lib/search_tools.py; do
-      git show HEAD:$f | sha256sum; done        # must equal script_sha256 / tools_sha256 in data/search/*/logs/versions.txt
-
-## After the run (round 2)
-
-* Re-run `write_search_code_manifest.py --check` and compare the committed blobs with every `versions.txt`
-  (all four datasets).
-* Write the sha256 of `hsp_to_loci.py`, `loci_lib.py`, `annotate_loci.py`, `validate_loci.py` and
-  `run_all_genomes.sh` into each `data/loci/<ds>/<ds>.params.json` (R3-01).
-* Move the 2024 pipeline to `legacy/2024/` (`docs/LEGACY.md`) and replace `README.md`, `CITATION.cff` and
-  `pyproject.toml` with v2 versions (R3-34).
+Then `make integration-clean` without `--skip-mapping` and the pyyaml test (`tests/v2/test_repo_paths.py`) run instead
+of skipping; commit the refreshed locks in `envs/`.

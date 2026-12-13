@@ -1,0 +1,8 @@
+$ /home/berg/anaconda3/envs/adhesome/bin/python -B /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/derive/fig4b_dosage_ecdf.py
+# cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2
+# exit 0 after 0.4 s
+--- stdout
+wrote figures/derived/fig4b_dosage_ecdf.tsv: {'all': 12299, 'large': 1131, 'mixed': 5, 'oaf_only': 88, 'onca': 38}; frozen mixed-class loci 0, mixed genes 3; membership equal to workflow/lib/family_membership.py
+
+--- stderr
+

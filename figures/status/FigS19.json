@@ -1,0 +1,106 @@
+{
+ "product_id": "FigS19",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "census_counts",
+   "path": "results/integrated/family_counts_by_species_canonical.tsv",
+   "kind": "tsv",
+   "sha256": "7a27be881b04986a93c27d7b6c960d8f86768f79996e9df171561fb049fe2620",
+   "mtime": "2026-12-13T11:04:56-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/03_recompute_adhesome.py"
+  },
+  {
+   "name": "adhesion_families_config",
+   "path": "config/adhesion_families.tsv",
+   "kind": "tsv",
+   "sha256": "91bb6a9410bd4bbe5c2796c41fd00e639c9e7555a02cc93414a2cef9fdc58cb6",
+   "mtime": "2026-12-11T21:41:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "config (hand-curated; read by workflow/09_orthology/orthlib.py and module 08)"
+  },
+  {
+   "name": "host_panel_counts",
+   "path": "results/host_interface/panel_counts_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "c6e9ca34cf733339a826713dfbd8704cb402b77abd103775fddcc660b654929b",
+   "mtime": "2026-12-13T10:32:13-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/14_host_interface/20_panel_membership.py"
+  },
+  {
+   "name": "geneset_completeness",
+   "path": "results/adhesome/proteome_completeness.tsv",
+   "kind": "tsv",
+   "sha256": "035dc8a3093820bfb740d74808cba5fb3a68307a4a419903486a92cdd8a07ae3",
+   "mtime": "2026-12-13T10:31:11-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/08_adhesome/50_comparative.py"
+  },
+  {
+   "name": "adhesome_counts_canonical",
+   "path": "results/integrated/adhesome_counts_canonical.tsv",
+   "kind": "tsv",
+   "sha256": "4492dd58201daf62c602e8f40ff4cdde314b48e57d81dc3be18e9352bf547ddf",
+   "mtime": "2026-12-13T11:04:56-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/03_recompute_adhesome.py"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "ips_ascertainment",
+   "path": "results/adhesome/ips_ascertainment.tsv",
+   "kind": "tsv",
+   "sha256": "94d12830de832c68e76fda246ce0550cbaa60ba69676eeb1db60e78731808e03",
+   "mtime": "2026-12-13T10:31:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/08_adhesome/55_ips_ascertainment.py"
+  }
+ ],
+ "notes": [
+  "family matrix (final/Fig5_data.tsv): OAF and oncA-like counts of 14 gene sets equal",
+  "ts_census (tables/TableS19.tsv): 450 cells equal (counts and rates)",
+  "ts_host_panel (tables/TableS20.tsv): 90 cells equal (counts and rates)"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_adhesion_census.py",
+ "time": "2026-12-13T11:19:35-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS19.lint.json",
+  "figures/final/FigS19.pdf",
+  "figures/final/FigS19.png",
+  "figures/final/FigS19.svg",
+  "figures/final/FigS19.tif",
+  "figures/final/FigS19_data.tsv"
+ ],
+ "superseded": []
+}

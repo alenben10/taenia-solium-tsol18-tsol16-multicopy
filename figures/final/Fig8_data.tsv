@@ -1,0 +1,105 @@
+species_tag	stage	stage_label	n_libraries	runs	stage_flag	low_mapping	excluded_run	contains_eggs	row_class	row_label	n_models_in_tpm_matrix	n_models_frozen	n_models_split_or_disrupted	contributing_classes	state	summed_tpm	log10_summed_tpm_plus_1	column_order	row_order	cell_text	split_k	split_n	panel
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	18k	18K type	3	4	0	18k	value	154648.6408	5.189348915617833	0	0	155k	0	3	A
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	16k	16K type	4	4	4	16k	value	3772.3139	3.5767229354335184	0	1	3.8k	4	4	A
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	45w	45W type	6	8	5	45w	value	13933.557999999999	4.144093197577102	0	2	14k	5	6	A
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	tso31	Tso31 type	2	2	0	tso31	value	751.9062	2.876740873465145	0	3	752	0	2	A
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	eg95	EG95 type	0	0	0		not applicable			0	4		0	7	A
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	divergent	divergent, nearest type	28	29	12	divergent_16k;divergent_18k;divergent_45w;divergent_tso31	value	8804.6319	3.9447605267809998	0	5	8.8k	12	37	A
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	oaf	OAF, unnamed	27	34	7	oaf	value	17944.7974	4.253962760452814	0	6	18k	7	45	A
+tmul	oncosphere	hatched oncospheres	1	SRR5032914		False	False	False	mixed	mixed	5	5	0	mixed	value	1226.5399	3.0890356173475144	0	7	1.2k	0	6	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	18k	18K type	3	4	0	18k	value	33.2154	1.5342216215434163	1	0	33	0	3	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	16k	16K type	4	4	4	16k	value	0.2169	0.0852548911038768	1	1	0.2	4	4	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	45w	45W type	6	8	5	45w	value	2.7156000000000002	0.5700289542066548	1	2	2.7	5	6	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	tso31	Tso31 type	2	2	0	tso31	value	0.0	0.0	1	3	0	0	2	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	eg95	EG95 type	0	0	0		not applicable			1	4		0	7	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	divergent	divergent, nearest type	28	29	12	divergent_16k;divergent_18k;divergent_45w;divergent_tso31	value	1424.1483	3.1538600590957806	1	5	1.4k	12	37	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	oaf	OAF, unnamed	27	34	7	oaf	value	1016.0352	3.0073359842907017	1	6	1k	7	45	A
+tmul	protoscolex	protoscolex	1	SRR5032916		False	False	False	mixed	mixed	5	5	0	mixed	value	1.5472000000000001	0.40606304605757504	1	7	1.5	0	6	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	18k	18K type	3	4	0	18k	value	64.2927	1.81486462802943	2	0	64	0	3	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	16k	16K type	4	4	4	16k	value	4.3796	0.7307499849134167	2	1	4.4	4	4	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	45w	45W type	6	8	5	45w	value	17.715	1.2721898314504407	2	2	18	5	6	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	tso31	Tso31 type	2	2	0	tso31	value	0.0	0.0	2	3	0	0	2	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	eg95	EG95 type	0	0	0		not applicable			2	4		0	7	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	divergent	divergent, nearest type	28	29	12	divergent_16k;divergent_18k;divergent_45w;divergent_tso31	value	145.63309999999998	2.1662320161765476	2	5	146	12	37	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	oaf	OAF, unnamed	27	34	7	oaf	value	447.03099999999995	2.6513080645855553	2	6	447	7	45	A
+tmul	cyst_wall	cyst wall	1	SRR5032918	low_mapping:SRR5032918	True	False	False	mixed	mixed	5	5	0	mixed	value	0.3397	0.12700755737132682	2	7	0.3	0	6	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	18k	18K type	3	4	0	18k	value	0.3145	0.11876059044238153	3	0	0.3	0	3	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	16k	16K type	4	4	4	16k	value	0.1968	0.07802158052038617	3	1	0.2	4	4	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	45w	45W type	6	8	5	45w	value	0.3077	0.11650812373734643	3	2	0.3	5	6	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	tso31	Tso31 type	2	2	0	tso31	value	0.0	0.0	3	3	0	0	2	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	eg95	EG95 type	0	0	0		not applicable			3	4		0	7	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	divergent	divergent, nearest type	28	29	12	divergent_16k;divergent_18k;divergent_45w;divergent_tso31	value	3.7849999999999997	0.6798819421128623	3	5	3.8	12	37	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	oaf	OAF, unnamed	27	34	7	oaf	value	648.9685	2.812892309554126	3	6	649	7	45	A
+tmul	adult_scolex_neck	adult, scolex and neck	1	SRR5032912		False	False	False	mixed	mixed	5	5	0	mixed	value	0.0435	0.018492453401472875	3	7	<0.1	0	6	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	18k	18K type	3	4	0	18k	value	800.4157	2.9038578461533042	4	0	800	0	3	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	16k	16K type	4	4	4	16k	value	0.8983	0.2783648477376886	4	1	0.9	4	4	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	45w	45W type	6	8	5	45w	value	6.850300000000001	0.8948862536694625	4	2	6.9	5	6	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	tso31	Tso31 type	2	2	0	tso31	value	9.3298	1.014091913026181	4	3	9.3	0	2	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	eg95	EG95 type	0	0	0		not applicable			4	4		0	7	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	divergent	divergent, nearest type	28	29	12	divergent_16k;divergent_18k;divergent_45w;divergent_tso31	value	24.1643	1.4007848540510366	4	5	24	12	37	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	oaf	OAF, unnamed	27	34	7	oaf	value	411.7799	2.6157185414979907	4	6	412	7	45	A
+tmul	adult_immature_mature_proglottids	adult, immature and mature segments	1	SRR5032915		False	False	False	mixed	mixed	5	5	0	mixed	value	3.993	0.6983615660551098	4	7	4.0	0	6	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	18k	18K type	3	4	0	18k	value	3759.803	3.5752805846179023	5	0	3.8k	0	3	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	16k	16K type	4	4	4	16k	value	85.49249999999999	1.9369784502413354	5	1	85	4	4	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	45w	45W type	6	8	5	45w	value	302.09119999999996	2.481573327172896	5	2	302	5	6	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	tso31	Tso31 type	2	2	0	tso31	value	24.0518	1.398838935871235	5	3	24	0	2	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	eg95	EG95 type	0	0	0		not applicable			5	4		0	7	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	divergent	divergent, nearest type	28	29	12	divergent_16k;divergent_18k;divergent_45w;divergent_tso31	value	366.23339999999996	2.5649421735532747	5	5	366	12	37	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	oaf	OAF, unnamed	27	34	7	oaf	value	630.4223999999999	2.8003199846259426	5	6	630	7	45	A
+tmul	adult_gravid_proglottids	adult, gravid segments (contains eggs)	1	SRR5032917		False	False	True	mixed	mixed	5	5	0	mixed	value	28.9358	1.4761908686598586	5	7	29	0	6	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	18k	18K type	3	4	0	18k	value	744.3675000000001	2.872370452439321	6	0	744	0	3	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	16k	16K type	4	4	4	16k	value	7.8369	0.9462999404643454	6	1	7.8	4	4	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	45w	45W type	6	8	5	45w	value	19.9203	1.3205679080829227	6	2	20	5	6	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	tso31	Tso31 type	2	2	0	tso31	value	13.4518	1.1599219426899645	6	3	13	0	2	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	eg95	EG95 type	0	0	0		not applicable			6	4		0	7	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	divergent	divergent, nearest type	28	29	12	divergent_16k;divergent_18k;divergent_45w;divergent_tso31	value	59.1494	1.7792312995397241	6	5	59	12	37	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	oaf	OAF, unnamed	27	34	7	oaf	value	502.2502	2.7017839561565773	6	6	502	7	45	A
+tmul	adult_whole	whole adult (contains eggs)	1	SRR5032913		False	False	True	mixed	mixed	5	5	0	mixed	value	6.522	0.8763333290863804	6	7	6.5	0	6	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	18k	18K type	0	0	0		not applicable			7	0		0	3	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	16k	16K type	0	0	0		not applicable			7	1		4	4	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	45w	45W type	0	0	0		not applicable			7	2		5	6	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	tso31	Tso31 type	0	0	0		not applicable			7	3		0	2	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	eg95	EG95 type	3	3	0	eg95	value	10528.1561	4.022393564366853	7	4	11k	0	7	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	divergent	divergent, nearest type	3	3	0	divergent_eg95	value	8083.2798999999995	3.907641341572745	7	5	8.1k	12	37	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	oaf	OAF, unnamed	8	9	0	oaf	value	905.6431	2.9574363607046377	7	6	906	7	45	A
+emul	oncosphere_nonactivated	non-activated oncospheres	2	DRR030365;DRR030368		False	False	False	mixed	mixed	1	1	0	mixed	value	7.8872	0.9487649537610486	7	7	7.9	0	6	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	18k	18K type	0	0	0		not applicable			8	0		0	3	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	16k	16K type	0	0	0		not applicable			8	1		4	4	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	45w	45W type	0	0	0		not applicable			8	2		5	6	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	tso31	Tso31 type	0	0	0		not applicable			8	3		0	2	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	eg95	EG95 type	3	3	0	eg95	value	17727.5495	4.248673204302811	8	4	18k	0	7	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	divergent	divergent, nearest type	3	3	0	divergent_eg95	value	9144.6534	3.9612147385579255	8	5	9.1k	12	37	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	oaf	OAF, unnamed	8	9	0	oaf	value	1822.9527	3.261013571714246	8	6	1.8k	7	45	A
+emul	oncosphere_activated	activated oncospheres	1	DRR030369		False	False	False	mixed	mixed	1	1	0	mixed	value	0.8481	0.2667254670319199	8	7	0.8	0	6	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	18k	18K type	0	0	0		not applicable			9	0		0	3	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	16k	16K type	0	0	0		not applicable			9	1		4	4	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	45w	45W type	0	0	0		not applicable			9	2		5	6	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	tso31	Tso31 type	0	0	0		not applicable			9	3		0	2	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	eg95	EG95 type	3	3	0	eg95	value	4.1538	0.7121275611722597	9	4	4.2	0	7	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	divergent	divergent, nearest type	3	3	0	divergent_eg95	value	1961.5079	3.2928114136565267	9	5	2k	12	37	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	oaf	OAF, unnamed	8	9	0	oaf	value	0.5773	0.19791430331841806	9	6	0.6	7	45	A
+emul	metacestode_cultured	metacestode, cultured	1	DRR030367		False	False	False	mixed	mixed	1	1	0	mixed	value	0.0	0.0	9	7	0	0	6	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	18k	18K type	0	0	0		not applicable			10	0		0	3	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	16k	16K type	0	0	0		not applicable			10	1		4	4	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	45w	45W type	0	0	0		not applicable			10	2		5	6	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	tso31	Tso31 type	0	0	0		not applicable			10	3		0	2	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	eg95	EG95 type	3	3	0		excluded run			10	4		0	7	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	divergent	divergent, nearest type	3	3	0		excluded run			10	5		12	37	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	oaf	OAF, unnamed	8	9	0		excluded run			10	6		7	45	A
+emul	metacestode_4wk_in_vivo	metacestode, 4 weeks in vivo (excluded run)	0	DRR030366	excluded_run:DRR030366;low_mapping:DRR030366	True	True	False	mixed	mixed	1	1	0		excluded run			10	7		0	6	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	18k	18K type	0	0	0		not applicable			11	0		0	3	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	16k	16K type	0	0	0		not applicable			11	1		4	4	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	45w	45W type	0	0	0		not applicable			11	2		5	6	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	tso31	Tso31 type	0	0	0		not applicable			11	3		0	2	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	eg95	EG95 type	4	4	0	eg95	value	29171.212799999998	4.464969372912648	11	4	29k	0	7	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	divergent	divergent, nearest type	6	7	0	divergent_eg95	value	15730.0052	4.196756474617261	11	5	16k	12	37	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	oaf	OAF, unnamed	10	12	0	oaf	value	75514.0405	4.878033459650576	11	6	76k	7	45	A
+egra	oncosphere_activated	activated oncospheres	1	SRR15522578		False	False	False	mixed	mixed	0	0	0		no gene model			11	7		0	6	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	18k	18K type	0	0	0		not applicable			12	0		0	3	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	16k	16K type	0	0	0		not applicable			12	1		4	4	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	45w	45W type	0	0	0		not applicable			12	2		5	6	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	tso31	Tso31 type	0	0	0		not applicable			12	3		0	2	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	eg95	EG95 type	4	4	0	eg95	value	3.0965	0.6124129591954145	12	4	3.1	0	7	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	divergent	divergent, nearest type	6	7	0	divergent_eg95	value	309.0436	2.4914227709567274	12	5	309	12	37	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	oaf	OAF, unnamed	10	12	0	oaf	value	172.3235	2.2388574503562166	12	6	172	7	45	A
+egra	adult	adult	1	SRR15522579	low_mapping:SRR15522579	True	False	True	mixed	mixed	0	0	0		no gene model			12	7		0	6	A

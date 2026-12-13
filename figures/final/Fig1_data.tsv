@@ -1,0 +1,324 @@
+element	track	kind	x0	x1	y	h	label	panel	species_key	species	group	row	layer	layer_label	column	used	state	runs	block	accession	order	genotype_key	genotype	platform	depth	depth_printed	used_for_depth	variant_read_counts	assemblies	libraries	stage_group	stage_label	stage_note	study	paper	study_label	item	value
+h_genome	genome	head	27.0	27.0	5.2	0.0	Genome	A																														
+h_assembly	assembly	head	27.0	27.0	12.0	0.0	Assembly	A																														
+h_reads	reads	head	27.0	27.0	21.6	0.0	Reads mapped\nto the assembly	A																														
+g_seg_1	genome	segment	29.0	49.0	5.2	0.0		A																														
+g_seg_2	genome	segment	53.0	73.0	5.2	0.0		A																														
+g_seg_3	genome	segment	77.0	97.0	5.2	0.0		A																														
+g_copy_1	genome	copy	33.0	45.0	5.2	2.6		A																														
+g_copy_2	genome	copy	57.0	69.0	5.2	2.6		A																														
+g_copy_3	genome	copy	81.0	93.0	5.2	2.6		A																														
+g_variant	genome	variant	64.0	64.0	5.2	2.6		A																														
+g_ellipsis	genome	ellipsis	99.0	105.0	5.2	0.0	…	A																														
+g_copies	genome	bracket	33.0	105.0	1.6	0.0	n near-identical copies of a unit; order not drawn	A																														
+c_collapse_1	genome	converge	39.0	59.0	6.9	4.0		A																														
+c_collapse_2	genome	converge	63.0	63.0	6.9	4.0		A																														
+c_collapse_3	genome	converge	87.0	67.0	6.9	4.0		A																														
+a_flank_left	assembly	flank	29.0	57.0	12.0	0.0		A																														
+a_locus	assembly	locus	57.0	69.0	12.0	2.6		A																														
+a_flank_right	assembly	flank	69.0	97.0	12.0	0.0		A																														
+a_one_locus	assembly	annotation	110.0	110.0	12.0	0.0	one locus in the assembly	A																														
+r_depth_left	reads	depth	29.0	57.0	21.4	1.6		A																														
+r_depth_unit	reads	depth	57.0	69.0	21.4	5.8		A																														
+r_depth_right	reads	depth	69.0	97.0	21.4	1.6		A																														
+r_n_copies	reads	reference2	69.0	108.0	15.6	0.0	n × single-copy depth	A																														
+r_single_copy	reads	reference	29.0	108.0	19.8	0.0	single-copy depth	A																														
+r_read_01	reads	read	30.0	38.0	22.7	0.0		A																														
+r_read_02	reads	read	40.5	48.5	22.7	0.0		A																														
+r_read_03	reads	read	50.0	56.0	22.7	0.0		A																														
+r_read_04	reads	read	60.0	68.0	22.7	0.0		A																														
+r_read_05	reads	read	71.0	79.0	22.7	0.0		A																														
+r_read_06	reads	read	81.0	89.0	22.7	0.0		A																														
+r_read_07	reads	read	90.5	96.5	22.7	0.0		A																														
+r_read_08	reads	read	35.0	43.0	23.8	0.0		A																														
+r_read_09	reads	read	45.0	53.0	23.8	0.0		A																														
+r_read_10	reads	read	59.0	67.0	23.8	0.0		A																														
+r_read_11	reads	read	76.5	85.0	23.8	0.0		A																														
+r_read_12	reads	read	88.0	96.0	23.8	0.0		A																														
+r_read_13	reads	read	57.5	65.5	24.9	0.0		A																														
+r_read_14	reads	read	58.0	66.5	26.0	0.0		A																														
+r_read_15	reads	read	61.5	69.0	27.1	0.0		A																														
+r_variant_06	reads	read_variant	64.0	64.0	23.8	0.0		A																														
+r_variant_10	reads	read_variant	64.0	64.0	26.0	0.0		A																														
+r_variant_key	reads	key	109.0	109.0	23.8	0.0	copy difference on a minority of reads	A																														
+r_split_end	reads	split_read	65.0	69.0	28.4	0.0		A																														
+r_split_start	reads	split_read	57.0	61.0	28.4	0.0		A																														
+r_joined	reads	junction_arc	69.0	57.0	28.2	1.5	read joined head to tail	A																														
+								B	tsol	Taenia solium	Taenia	1.0	published	published antigens	0.0	True	used																					
+								B	tsol	Taenia solium	Taenia	1.0	census	census gene set	1.0	True	used																					
+								B	tsol	Taenia solium	Taenia	1.0	search_geneset	gene-set search	2.0	True	used																					
+								B	tsol	Taenia solium	Taenia	1.0	search_genome	genome search	3.0	True	used																					
+								B	tsol	Taenia solium	Taenia	1.0	positional	synteny position	4.0	True	used																					
+								B	tsol	Taenia solium	Taenia	1.0	short_reads	short reads	5.0	True	used	7.0																				
+								B	tsol	Taenia solium	Taenia	1.0	long_reads	long reads	6.0	False	not_used																					
+								B	tsol	Taenia solium	Taenia	1.0	rnaseq	RNA-seq	7.0	True	used	33.0																				
+								B	tsol	Taenia solium	Taenia	1.0	heldout	held-out test	8.0	False	not_used																					
+								B	tsag	Taenia saginata	Taenia	2.0	published	published antigens	0.0	True	used																					
+								B	tsag	Taenia saginata	Taenia	2.0	census	census gene set	1.0	True	used																					
+								B	tsag	Taenia saginata	Taenia	2.0	search_geneset	gene-set search	2.0	True	used																					
+								B	tsag	Taenia saginata	Taenia	2.0	search_genome	genome search	3.0	True	used																					
+								B	tsag	Taenia saginata	Taenia	2.0	positional	synteny position	4.0	True	used																					
+								B	tsag	Taenia saginata	Taenia	2.0	short_reads	short reads	5.0	True	used	2.0																				
+								B	tsag	Taenia saginata	Taenia	2.0	long_reads	long reads	6.0	False	not_used																					
+								B	tsag	Taenia saginata	Taenia	2.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	tsag	Taenia saginata	Taenia	2.0	heldout	held-out test	8.0	False	not_used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	published	published antigens	0.0	True	used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	census	census gene set	1.0	True	used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	search_geneset	gene-set search	2.0	True	used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	search_genome	genome search	3.0	True	used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	positional	synteny position	4.0	True	used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	short_reads	short reads	5.0	True	used	2.0																				
+								B	tasi	Taenia asiatica	Taenia	3.0	long_reads	long reads	6.0	False	not_used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	tasi	Taenia asiatica	Taenia	3.0	heldout	held-out test	8.0	False	not_used																					
+								B	tmul	Taenia multiceps	Taenia	4.0	published	published antigens	0.0	True	used																					
+								B	tmul	Taenia multiceps	Taenia	4.0	census	census gene set	1.0	True	used																					
+								B	tmul	Taenia multiceps	Taenia	4.0	search_geneset	gene-set search	2.0	True	used																					
+								B	tmul	Taenia multiceps	Taenia	4.0	search_genome	genome search	3.0	True	used																					
+								B	tmul	Taenia multiceps	Taenia	4.0	positional	synteny position	4.0	True	used																					
+								B	tmul	Taenia multiceps	Taenia	4.0	short_reads	short reads	5.0	True	used	1.0																				
+								B	tmul	Taenia multiceps	Taenia	4.0	long_reads	long reads	6.0	True	used	3.0																				
+								B	tmul	Taenia multiceps	Taenia	4.0	rnaseq	RNA-seq	7.0	True	used	7.0																				
+								B	tmul	Taenia multiceps	Taenia	4.0	heldout	held-out test	8.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	published	published antigens	0.0	True	used																					
+								B	tovi	Taenia ovis	Taenia	5.0	census	census gene set	1.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	search_genome	genome search	3.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	positional	synteny position	4.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	short_reads	short reads	5.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	long_reads	long reads	6.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	tovi	Taenia ovis	Taenia	5.0	heldout	held-out test	8.0	False	not_used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	published	published antigens	0.0	False	not_used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	census	census gene set	1.0	False	not_used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	search_genome	genome search	3.0	True	used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	positional	synteny position	4.0	False	not_used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	short_reads	short reads	5.0	True	used	1.0																				
+								B	thyd	Taenia hydatigena	Taenia	6.0	long_reads	long reads	6.0	False	not_used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	thyd	Taenia hydatigena	Taenia	6.0	heldout	held-out test	8.0	False	not_used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	published	published antigens	0.0	True	used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	census	census gene set	1.0	False	not_used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	search_genome	genome search	3.0	True	used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	positional	synteny position	4.0	False	not_used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	short_reads	short reads	5.0	False	not_used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	long_reads	long reads	6.0	False	not_used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	tpis	Taenia pisiformis	Taenia	7.0	heldout	held-out test	8.0	False	not_used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	published	published antigens	0.0	False	not_used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	census	census gene set	1.0	False	not_used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	search_geneset	gene-set search	2.0	True	used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	search_genome	genome search	3.0	True	used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	positional	synteny position	4.0	False	not_used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	short_reads	short reads	5.0	False	not_used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	long_reads	long reads	6.0	False	not_used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	tcra	Taenia crassiceps	Taenia	8.0	heldout	held-out test	8.0	False	not_used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	published	published antigens	0.0	True	used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	census	census gene set	1.0	True	used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	search_geneset	gene-set search	2.0	True	used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	search_genome	genome search	3.0	True	used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	positional	synteny position	4.0	True	used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	short_reads	short reads	5.0	False	not_used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	long_reads	long reads	6.0	False	not_used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	htae	Hydatigera taeniaeformis	other Taeniidae	9.0	heldout	held-out test	8.0	False	not_used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	published	published antigens	0.0	True	used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	census	census gene set	1.0	True	used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	search_geneset	gene-set search	2.0	True	used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	search_genome	genome search	3.0	True	used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	positional	synteny position	4.0	True	used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	short_reads	short reads	5.0	False	not_used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	long_reads	long reads	6.0	False	not_used																					
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	rnaseq	RNA-seq	7.0	True	used	5.0																				
+								B	emul	Echinococcus multilocularis	other Taeniidae	10.0	heldout	held-out test	8.0	False	not_used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	published	published antigens	0.0	True	used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	census	census gene set	1.0	True	used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	search_geneset	gene-set search	2.0	True	used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	search_genome	genome search	3.0	True	used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	positional	synteny position	4.0	True	used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	short_reads	short reads	5.0	False	not_used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	long_reads	long reads	6.0	False	not_used																					
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	rnaseq	RNA-seq	7.0	True	used	2.0																				
+								B	egra	Echinococcus granulosus	other Taeniidae	11.0	heldout	held-out test	8.0	False	not_used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	published	published antigens	0.0	False	not_used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	census	census gene set	1.0	True	used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	search_geneset	gene-set search	2.0	True	used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	search_genome	genome search	3.0	True	used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	positional	synteny position	4.0	True	used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	short_reads	short reads	5.0	False	not_used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	long_reads	long reads	6.0	False	not_used																					
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	rnaseq	RNA-seq	7.0	True	used	12.0																				
+								B	hmic	Hymenolepis microstoma	other cestodes	12.0	heldout	held-out test	8.0	False	not_used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	published	published antigens	0.0	False	not_used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	census	census gene set	1.0	False	not_used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	search_geneset	gene-set search	2.0	True	used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	search_genome	genome search	3.0	True	used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	positional	synteny position	4.0	False	not_used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	short_reads	short reads	5.0	False	not_used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	long_reads	long reads	6.0	False	not_used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	hdim	Hymenolepis diminuta	other cestodes	13.0	heldout	held-out test	8.0	False	not_used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	published	published antigens	0.0	False	not_used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	census	census gene set	1.0	False	not_used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	search_geneset	gene-set search	2.0	True	used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	search_genome	genome search	3.0	True	used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	positional	synteny position	4.0	False	not_used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	short_reads	short reads	5.0	False	not_used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	long_reads	long reads	6.0	False	not_used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	hnan	Hymenolepis nana	other cestodes	14.0	heldout	held-out test	8.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	published	published antigens	0.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	census	census gene set	1.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	search_genome	genome search	3.0	True	used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	positional	synteny position	4.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	short_reads	short reads	5.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	long_reads	long reads	6.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	dcan	Dipylidium caninum	other cestodes	15.0	heldout	held-out test	8.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	published	published antigens	0.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	census	census gene set	1.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	search_genome	genome search	3.0	True	used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	positional	synteny position	4.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	short_reads	short reads	5.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	long_reads	long reads	6.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	mexp	Moniezia expansa	other cestodes	16.0	heldout	held-out test	8.0	False	not_used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	published	published antigens	0.0	False	not_used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	census	census gene set	1.0	True	used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	search_geneset	gene-set search	2.0	True	used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	search_genome	genome search	3.0	True	used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	positional	synteny position	4.0	False	not_assessed																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	short_reads	short reads	5.0	False	not_used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	long_reads	long reads	6.0	False	not_used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	mcor	Mesocestoides corti	other cestodes	17.0	heldout	held-out test	8.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	published	published antigens	0.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	census	census gene set	1.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	search_genome	genome search	3.0	True	used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	positional	synteny position	4.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	short_reads	short reads	5.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	long_reads	long reads	6.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	ssol	Schistocephalus solidus	other cestodes	18.0	heldout	held-out test	8.0	False	not_used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	published	published antigens	0.0	False	not_used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	census	census gene set	1.0	True	used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	search_geneset	gene-set search	2.0	True	used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	search_genome	genome search	3.0	False	not_used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	positional	synteny position	4.0	False	not_used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	short_reads	short reads	5.0	False	not_used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	long_reads	long reads	6.0	False	not_used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	sman	Schistosoma mansoni	trematodes and monogeneans	19.0	heldout	held-out test	8.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	published	published antigens	0.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	census	census gene set	1.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	search_genome	genome search	3.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	positional	synteny position	4.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	short_reads	short reads	5.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	long_reads	long reads	6.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	fhep	Fasciola hepatica	trematodes and monogeneans	20.0	heldout	held-out test	8.0	True	used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	published	published antigens	0.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	census	census gene set	1.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	search_genome	genome search	3.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	positional	synteny position	4.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	short_reads	short reads	5.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	long_reads	long reads	6.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	gsal	Gyrodactylus salaris	trematodes and monogeneans	21.0	heldout	held-out test	8.0	True	used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	published	published antigens	0.0	False	not_used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	census	census gene set	1.0	True	used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	search_geneset	gene-set search	2.0	True	used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	search_genome	genome search	3.0	False	not_used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	positional	synteny position	4.0	False	not_used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	short_reads	short reads	5.0	False	not_used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	long_reads	long reads	6.0	False	not_used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	smed	Schmidtea mediterranea	free-living flatworms	22.0	heldout	held-out test	8.0	False	not_used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	published	published antigens	0.0	False	not_used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	census	census gene set	1.0	True	used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	search_geneset	gene-set search	2.0	True	used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	search_genome	genome search	3.0	False	not_used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	positional	synteny position	4.0	False	not_used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	short_reads	short reads	5.0	False	not_used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	long_reads	long reads	6.0	False	not_used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	mlig	Macrostomum lignano	free-living flatworms	23.0	heldout	held-out test	8.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	published	published antigens	0.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	census	census gene set	1.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	search_genome	genome search	3.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	positional	synteny position	4.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	short_reads	short reads	5.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	long_reads	long reads	6.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	ctel	Capitella teleta	outgroups	24.0	heldout	held-out test	8.0	True	used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	published	published antigens	0.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	census	census gene set	1.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	search_genome	genome search	3.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	positional	synteny position	4.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	short_reads	short reads	5.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	long_reads	long reads	6.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	lgig	Lottia gigantea	outgroups	25.0	heldout	held-out test	8.0	True	used																					
+								B	mgig	Magallana gigas	outgroups	26.0	published	published antigens	0.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	census	census gene set	1.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	search_geneset	gene-set search	2.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	search_genome	genome search	3.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	positional	synteny position	4.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	short_reads	short reads	5.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	long_reads	long reads	6.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	mgig	Magallana gigas	outgroups	26.0	heldout	held-out test	8.0	True	used																					
+								B	hsap	Homo sapiens	hosts	27.0	published	published antigens	0.0	False	not_used																					
+								B	hsap	Homo sapiens	hosts	27.0	census	census gene set	1.0	True	used																					
+								B	hsap	Homo sapiens	hosts	27.0	search_geneset	gene-set search	2.0	True	used																					
+								B	hsap	Homo sapiens	hosts	27.0	search_genome	genome search	3.0	False	not_used																					
+								B	hsap	Homo sapiens	hosts	27.0	positional	synteny position	4.0	False	not_used																					
+								B	hsap	Homo sapiens	hosts	27.0	short_reads	short reads	5.0	False	not_used																					
+								B	hsap	Homo sapiens	hosts	27.0	long_reads	long reads	6.0	False	not_used																					
+								B	hsap	Homo sapiens	hosts	27.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	hsap	Homo sapiens	hosts	27.0	heldout	held-out test	8.0	False	not_used																					
+								B	sscr	Sus scrofa	hosts	28.0	published	published antigens	0.0	False	not_used																					
+								B	sscr	Sus scrofa	hosts	28.0	census	census gene set	1.0	True	used																					
+								B	sscr	Sus scrofa	hosts	28.0	search_geneset	gene-set search	2.0	True	used																					
+								B	sscr	Sus scrofa	hosts	28.0	search_genome	genome search	3.0	False	not_used																					
+								B	sscr	Sus scrofa	hosts	28.0	positional	synteny position	4.0	False	not_used																					
+								B	sscr	Sus scrofa	hosts	28.0	short_reads	short reads	5.0	False	not_used																					
+								B	sscr	Sus scrofa	hosts	28.0	long_reads	long reads	6.0	False	not_used																					
+								B	sscr	Sus scrofa	hosts	28.0	rnaseq	RNA-seq	7.0	False	not_used																					
+								B	sscr	Sus scrofa	hosts	28.0	heldout	held-out test	8.0	False	not_used																					
+		genomic					Mexican reference genotype, 454 Titanium	C											libraries	SRR522869	1.0	mex_ref	Mexican reference genotype	454 Titanium	9.251	9.3	True	True	tsol_wbps;tsol_mex									
+		genomic					Mexican genotype A, GA IIx	C											libraries	SRR524725	2.0	mex_a	Mexican genotype A	GA IIx	32.2258	32.2	True	True	tsol_wbps;tsol_mex									
+		genomic					Mexican pool, 454 GS20	C											libraries	SRR522868	3.0	mex_pool	Mexican pool	454 GS20	5.346	5.3	True	True	tsol_wbps;tsol_mex									
+		genomic					Peruvian genotype 1, HiSeq paired-end	C											libraries	SRR646564	4.0	peru_1	Peruvian genotype 1	HiSeq paired-end	21.4323	21.4	True	True	tsol_hua;tsol_pun									
+		genomic					Peruvian genotype 1, HiSeq mate-pair	C											libraries	SRR650708	5.0	peru_1	Peruvian genotype 1	HiSeq mate-pair	15.4335	15.4	True	True	tsol_hua;tsol_pun									
+		genomic					Peruvian genotype 2, 454	C											libraries	SRR644531	6.0	peru_2	Peruvian genotype 2	454	4.1066	4.1	False	True	tsol_pun									
+		genomic					Zambian genomic run	C											libraries	SRR14668031	7.0	zambia	Zambian material	genomic run	0.4293	0.4	False	True										
+		rna					Zambian egg library 1	C											libraries	SRR14668032	8.0	zambia	Zambian material	egg library 1		RNA-seq	False	True										
+		rna					Zambian egg library 2	C											libraries	SRR14668033	9.0	zambia	Zambian material	egg library 2		RNA-seq	False	True										
+							→ WBPS19, GCA_001870725.1	C											assembly brackets										WBPS19 (PRJNA170813);GCA_001870725.1	SRR522869;SRR524725;SRR522868								
+							→ GCA_002221735.1	C											assembly brackets										GCA_002221735.1	SRR646564;SRR650708;SRR644531								
+							→ GCA_002082475.1	C											assembly brackets										GCA_002082475.1	SRR646564;SRR650708								
+								C										2.0	rnaseq		1.0										egg	egg, stool-derived	contains the oncosphere; mostly genomic DNA	Sadlowski2021_egg	Sadlowski H et al. 2021 PLoS Negl Trop Dis 15:e0009787	Sadlowski et al. 2021		
+								C										3.0	rnaseq		2.0										cyst_noncultured	cysticercus, not cultured		CastanedaCarpio2025_activation	Castaneda-Carpio D et al. 2025 Sci Data 12:808	Castaneda-Carpio et al. 2025		
+								C										6.0	rnaseq		3.0										cyst_activated_6h_nonevaginated	cysticercus, 6 h in culture, not evaginated		CastanedaCarpio2025_activation	Castaneda-Carpio D et al. 2025 Sci Data 12:808	Castaneda-Carpio et al. 2025		
+								C										6.0	rnaseq		4.0										cyst_evaginated_24-48h	cysticercus, evaginated, 24–48 h		CastanedaCarpio2025_activation	Castaneda-Carpio D et al. 2025 Sci Data 12:808	Castaneda-Carpio et al. 2025		
+								C										6.0	rnaseq		5.0										cyst_evaginated_120h	cysticercus, evaginated, 120 h		CastanedaCarpio2025_activation	Castaneda-Carpio D et al. 2025 Sci Data 12:808	Castaneda-Carpio et al. 2025		
+								C										3.0	rnaseq		6.0										vesicular_cyst_bladderwall	vesicular cyst, bladder wall		Orrego2024_cysttypes	Orrego MA et al. 2024 Sci Rep 14:11833	Orrego et al. 2024		
+								C										3.0	rnaseq		7.0										scolex	scolex		Orrego2024_cysttypes	Orrego MA et al. 2024 Sci Rep 14:11833	Orrego et al. 2024		
+								C										3.0	rnaseq		8.0										racemose_cyst_bladderwall	racemose cyst, bladder wall		Orrego2024_cysttypes	Orrego MA et al. 2024 Sci Rep 14:11833	Orrego et al. 2024		
+								C										1.0	rnaseq		9.0										cyst_noncultured_china	cysticercus, not cultured, second study	labelled by its study	Wang2021_methylome	Wang X et al. 2021 Hereditas 158:28	Wang et al. 2021		
+								C											totals																		n_genomic_libraries	7.0
+								C											totals																		n_interpretable	5.0
+								C											totals																		n_rnaseq_runs	33.0
+								C											totals																		n_stage_groups	9.0
+								C											totals																		n_studies	4.0

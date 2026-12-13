@@ -150,61 +150,73 @@
 | species_tag | threshold | gene_set | n_genes | n_expressed | n_enriched_expressed | frac_enriched_of_expressed | genome_frac_enriched_of_expressed | ratio_to_genome |
 |---|---|---|---|---|---|---|---|---|
 | tmul | 2-fold | genome_expressed_genes | 9247 | 9247 | 461 | 0.0499 | 0.0499 | 1.0 |
-| tmul | 2-fold | OAF_all | 70 | 60 | 35 | 0.5833 | 0.0499 | 11.701 |
+| tmul | 2-fold | OAF_all | 75 | 64 | 39 | 0.6094 | 0.0499 | 12.223 |
+| tmul | 2-fold | oncA_like_all | 83 | 42 | 32 | 0.7619 | 0.0499 | 15.283 |
 | tmul | 2-fold | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0499 | 20.059 |
-| tmul | 2-fold | oncA_like_all | 78 | 38 | 28 | 0.7368 | 0.0499 | 14.78 |
-| tmul | 2-fold | adhesome_all | 419 | 319 | 73 | 0.2288 | 0.0499 | 4.59 |
+| tmul | 2-fold | adhesome_all | 425 | 324 | 74 | 0.2284 | 0.0499 | 4.581 |
 | tmul | 4-fold | genome_expressed_genes | 9247 | 9247 | 220 | 0.0238 | 0.0238 | 1.0 |
-| tmul | 4-fold | OAF_all | 70 | 60 | 34 | 0.5667 | 0.0238 | 23.818 |
+| tmul | 4-fold | OAF_all | 75 | 64 | 38 | 0.5938 | 0.0238 | 24.956 |
+| tmul | 4-fold | oncA_like_all | 83 | 42 | 31 | 0.7381 | 0.0238 | 31.023 |
 | tmul | 4-fold | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0238 | 42.032 |
-| tmul | 4-fold | oncA_like_all | 78 | 38 | 27 | 0.7105 | 0.0238 | 29.865 |
-| tmul | 4-fold | adhesome_all | 419 | 319 | 69 | 0.2163 | 0.0238 | 9.092 |
+| tmul | 4-fold | adhesome_all | 425 | 324 | 70 | 0.216 | 0.0238 | 9.081 |
 | tmul | 8-fold | genome_expressed_genes | 9247 | 9247 | 142 | 0.0154 | 0.0154 | 1.0 |
-| tmul | 8-fold | OAF_all | 70 | 60 | 31 | 0.5167 | 0.0154 | 33.645 |
+| tmul | 8-fold | OAF_all | 75 | 64 | 35 | 0.5469 | 0.0154 | 35.612 |
+| tmul | 8-fold | oncA_like_all | 83 | 42 | 28 | 0.6667 | 0.0154 | 43.413 |
 | tmul | 8-fold | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0154 | 65.12 |
-| tmul | 8-fold | oncA_like_all | 78 | 38 | 24 | 0.6316 | 0.0154 | 41.128 |
-| tmul | 8-fold | adhesome_all | 419 | 319 | 61 | 0.1912 | 0.0154 | 12.452 |
+| tmul | 8-fold | adhesome_all | 425 | 324 | 62 | 0.1914 | 0.0154 | 12.461 |
 | tmul | 2-fold_excl_egg_libs | genome_expressed_genes | 9247 | 9247 | 510 | 0.0552 | 0.0552 | 1.0 |
-| tmul | 2-fold_excl_egg_libs | OAF_all | 70 | 60 | 36 | 0.6 | 0.0552 | 10.879 |
+| tmul | 2-fold_excl_egg_libs | OAF_all | 75 | 64 | 40 | 0.625 | 0.0552 | 11.332 |
+| tmul | 2-fold_excl_egg_libs | oncA_like_all | 83 | 42 | 32 | 0.7619 | 0.0552 | 13.814 |
 | tmul | 2-fold_excl_egg_libs | OAF_oncA_mixed_all | 5 | 4 | 4 | 1.0 | 0.0552 | 18.131 |
-| tmul | 2-fold_excl_egg_libs | oncA_like_all | 78 | 38 | 28 | 0.7368 | 0.0552 | 13.36 |
-| tmul | 2-fold_excl_egg_libs | adhesome_all | 419 | 319 | 75 | 0.2351 | 0.0552 | 4.263 |
+| tmul | 2-fold_excl_egg_libs | adhesome_all | 425 | 324 | 76 | 0.2346 | 0.0552 | 4.253 |
 | emul | 2-fold | genome_expressed_genes | 8062 | 8062 | 1846 | 0.229 | 0.229 | 1.0 |
-| emul | 2-fold | OAF_all | 14 | 13 | 11 | 0.8462 | 0.229 | 3.695 |
+| emul | 2-fold | OAF_all | 15 | 14 | 12 | 0.8571 | 0.229 | 3.743 |
+| emul | 2-fold | oncA_like_all | 2 | 2 | 2 | 1.0 | 0.229 | 4.367 |
 | emul | 2-fold | OAF_oncA_mixed_all | 1 | 1 | 1 | 1.0 | 0.229 | 4.367 |
-| emul | 2-fold | oncA_like_all | 1 | 1 | 1 | 1.0 | 0.229 | 4.367 |
 | emul | 2-fold | adhesome_all | 236 | 177 | 37 | 0.209 | 0.229 | 0.913 |
 | emul | 4-fold | genome_expressed_genes | 8062 | 8062 | 680 | 0.0843 | 0.0843 | 1.0 |
-| emul | 4-fold | OAF_all | 14 | 13 | 10 | 0.7692 | 0.0843 | 9.12 |
+| emul | 4-fold | OAF_all | 15 | 14 | 11 | 0.7857 | 0.0843 | 9.315 |
+| emul | 4-fold | oncA_like_all | 2 | 2 | 2 | 1.0 | 0.0843 | 11.856 |
 | emul | 4-fold | OAF_oncA_mixed_all | 1 | 1 | 1 | 1.0 | 0.0843 | 11.856 |
-| emul | 4-fold | oncA_like_all | 1 | 1 | 1 | 1.0 | 0.0843 | 11.856 |
 | emul | 4-fold | adhesome_all | 236 | 177 | 22 | 0.1243 | 0.0843 | 1.474 |
 | emul | 8-fold | genome_expressed_genes | 8062 | 8062 | 284 | 0.0352 | 0.0352 | 1.0 |
-| emul | 8-fold | OAF_all | 14 | 13 | 8 | 0.6154 | 0.0352 | 17.469 |
+| emul | 8-fold | OAF_all | 15 | 14 | 9 | 0.6429 | 0.0352 | 18.249 |
+| emul | 8-fold | oncA_like_all | 2 | 2 | 2 | 1.0 | 0.0352 | 28.387 |
 | emul | 8-fold | OAF_oncA_mixed_all | 1 | 1 | 1 | 1.0 | 0.0352 | 28.387 |
-| emul | 8-fold | oncA_like_all | 1 | 1 | 1 | 1.0 | 0.0352 | 28.387 |
 | emul | 8-fold | adhesome_all | 236 | 177 | 11 | 0.0621 | 0.0352 | 1.764 |
 | egra | 2-fold | genome_expressed_genes | 8173 | 8173 | 1076 | 0.1317 | 0.1317 | 1.0 |
 | egra | 2-fold | OAF_all | 20 | 19 | 17 | 0.8947 | 0.1317 | 6.796 |
 | egra | 2-fold | oncA_like_all | 12 | 5 | 4 | 0.8 | 0.1317 | 6.077 |
-| egra | 2-fold | adhesome_all | 254 | 211 | 30 | 0.1422 | 0.1317 | 1.08 |
+| egra | 2-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.1317 |  |
+| egra | 2-fold | adhesome_all | 255 | 212 | 31 | 0.1462 | 0.1317 | 1.111 |
 | egra | 4-fold | genome_expressed_genes | 8173 | 8173 | 502 | 0.0614 | 0.0614 | 1.0 |
 | egra | 4-fold | OAF_all | 20 | 19 | 17 | 0.8947 | 0.0614 | 14.567 |
 | egra | 4-fold | oncA_like_all | 12 | 5 | 3 | 0.6 | 0.0614 | 9.769 |
-| egra | 4-fold | adhesome_all | 254 | 211 | 23 | 0.109 | 0.0614 | 1.775 |
+| egra | 4-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0614 |  |
+| egra | 4-fold | adhesome_all | 255 | 212 | 24 | 0.1132 | 0.0614 | 1.843 |
 | egra | 8-fold | genome_expressed_genes | 8173 | 8173 | 252 | 0.0308 | 0.0308 | 1.0 |
 | egra | 8-fold | OAF_all | 20 | 19 | 17 | 0.8947 | 0.0308 | 29.019 |
 | egra | 8-fold | oncA_like_all | 12 | 5 | 3 | 0.6 | 0.0308 | 19.46 |
-| egra | 8-fold | adhesome_all | 254 | 211 | 21 | 0.0995 | 0.0308 | 3.228 |
+| egra | 8-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0308 |  |
+| egra | 8-fold | adhesome_all | 255 | 212 | 22 | 0.1038 | 0.0308 | 3.366 |
 | hmic | 2-fold | genome_expressed_genes | 8875 | 8875 | 720 | 0.0811 | 0.0811 | 1.0 |
+| hmic | 2-fold | OAF_all | 0 | 0 | 0 |  | 0.0811 |  |
+| hmic | 2-fold | oncA_like_all | 0 | 0 | 0 |  | 0.0811 |  |
+| hmic | 2-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0811 |  |
 | hmic | 2-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like_all | 2 | 2 | 0 | 0.0 | 0.0811 | 0.0 |
 | hmic | 2-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like:none (no hmic member; N0 HOG OG0000011) | 2 | 2 | 0 | 0.0 | 0.0811 | 0.0 |
 | hmic | 2-fold | adhesome_all | 257 | 223 | 19 | 0.0852 | 0.0811 | 1.05 |
 | hmic | 4-fold | genome_expressed_genes | 8875 | 8875 | 394 | 0.0444 | 0.0444 | 1.0 |
+| hmic | 4-fold | OAF_all | 0 | 0 | 0 |  | 0.0444 |  |
+| hmic | 4-fold | oncA_like_all | 0 | 0 | 0 |  | 0.0444 |  |
+| hmic | 4-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0444 |  |
 | hmic | 4-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like_all | 2 | 2 | 0 | 0.0 | 0.0444 | 0.0 |
 | hmic | 4-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like:none (no hmic member; N0 HOG OG0000011) | 2 | 2 | 0 | 0.0 | 0.0444 | 0.0 |
 | hmic | 4-fold | adhesome_all | 257 | 223 | 7 | 0.0314 | 0.0444 | 0.707 |
 | hmic | 8-fold | genome_expressed_genes | 8875 | 8875 | 247 | 0.0278 | 0.0278 | 1.0 |
+| hmic | 8-fold | OAF_all | 0 | 0 | 0 |  | 0.0278 |  |
+| hmic | 8-fold | oncA_like_all | 0 | 0 | 0 |  | 0.0278 |  |
+| hmic | 8-fold | OAF_oncA_mixed_all | 0 | 0 | 0 |  | 0.0278 |  |
 | hmic | 8-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like_all | 2 | 2 | 0 | 0.0 | 0.0278 | 0.0 |
 | hmic | 8-fold | hmic_in_N0_HOG_of_tsol_OAF_or_oncA_like:none (no hmic member; N0 HOG OG0000011) | 2 | 2 | 0 | 0.0 | 0.0278 | 0.0 |
 | hmic | 8-fold | adhesome_all | 257 | 223 | 4 | 0.0179 | 0.0278 | 0.645 |
@@ -268,9 +280,9 @@
 | oncA_like | 15 | emul | 1 | 0 | 0 | 0 | 0 | 14 | 0 |
 | oncA_like | 15 | egra | 3 | 1 | 0 | 0 | 0 | 11 | 0 |
 | oncA_like | 15 | hmic | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| adhesome | 356 | tmul | 29 | 39 | 172 | 9 | 4 | 103 | 0 |
-| adhesome | 356 | emul | 55 | 51 | 106 | 60 | 0 | 84 | 0 |
-| adhesome | 356 | egra | 36 | 22 | 170 | 36 | 0 | 92 | 0 |
+| adhesome | 356 | tmul | 29 | 39 | 172 | 10 | 5 | 101 | 0 |
+| adhesome | 356 | emul | 54 | 51 | 106 | 60 | 0 | 85 | 0 |
+| adhesome | 356 | egra | 34 | 22 | 170 | 36 | 0 | 94 | 0 |
 | adhesome | 356 | hmic | 13 | 71 | 136 | 24 | 0 | 112 | 0 |
 | all_genes | 12356 | tmul | 355 | 3474 | 3538 | 337 | 5 | 4647 | 0 |
 | all_genes | 12356 | emul | 1694 | 4277 | 2092 | 1488 | 0 | 2805 | 0 |

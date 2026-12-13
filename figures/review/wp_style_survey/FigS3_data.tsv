@@ -1,0 +1,147 @@
+panel	group	held_out	label	outcome	k	n	pct	wilson95_lo_pct	wilson95_hi_pct	frac_OAF	frac_generic_FnIII	frac_unassigned	order	rate_basis	rate_basis_display	split	n_pairs	n_species_pairs	rate_ratio_median	expected_subs_per_site	iqr_rates_subs_per_site_lo	iqr_rates_subs_per_site_hi	predicted_recall_pct	boot95_recall_lo_pct	boot95_recall_hi_pct	recall_curve	type	subs_per_site	n_called	recall	recall_cp95_lo	recall_cp95_hi	isotonic_fit	logistic_fit	mean_identity_to_ancestor	n_ancestors	series_display	recall_pct	recall_cp95_lo_pct	recall_cp95_hi_pct	feature
+A	type	18K	18K type	called OAF	28.0	29.0	96.55172413793103	82.82447812067973	99.38867857072374	0.9655	0.0	0.0345	0.0																												
+A	type	16K	16K type	called OAF	12.0	12.0	100.0	75.75059933447594	100.0	1.0	0.0	0.0	1.0																												
+A	type	45W_d1	45W d1	called OAF	46.0	46.0	100.0	92.29264369144195	100.0	1.0	0.0	0.0	2.0																												
+A	type	45W_d2+Tso31	45W d2 and Tso31 type	called OAF	117.0	125.0	93.6	87.87845562822072	96.72164204041323	0.936	0.0	0.064	3.0																												
+A	type	EG95+oncB	EG95 and oncB types	called OAF	212.0	243.0	87.24279835390946	82.46124163820386	90.86517640548409	0.8724	0.0	0.1276	4.0																												
+A	genus	Taenia	Taenia	called in their own class	545.0	666.0	81.83183183183183	78.72360666103606	84.57495367986665	0.491	0.0	0.1817	10.0																												
+A	genus	Hydatigera	Hydatigera	called in their own class	87.0	90.0	96.66666666666667	90.65271396961013	98.85996097771937	0.5556	0.0	0.0333	11.0																												
+A	genus	Echinococcus	Echinococcus	called in their own class	102.0	105.0	97.14285714285714	91.93437093626845	99.02361609612976	0.619	0.0	0.0286	12.0																												
+A	control	oncA_like	oncA-like group	called OAF	0.0	388.0	0.0	0.0	0.9803604836138506	0.0	0.6881	0.3119	20.0																												
+B														all_types:within_genus_orthologues	all named types, within-genus orthologues	Taeniidae-Hymenolepididae	20.0	7.0	6.471	3.361	2.58	4.81	5.09	0.84	16.21	frozen-rule simulation, type all_OAF_core, FnIII units															
+B														all_types:within_genus_orthologues	all named types, within-genus orthologues	Taeniidae-Mesocestoididae	20.0	7.0	6.471	2.987	2.29	4.27	11.06	3.73	29.459999999999997	frozen-rule simulation, type all_OAF_core, FnIII units															
+B														all_types:cross_genus_EG95_rbh	all named types, EG95 type across genera	Taeniidae-Hymenolepididae	66.0	9.0	17.511	9.093	8.61	11.48	0.25	0.0	0.75	frozen-rule simulation, type all_OAF_core, FnIII units															
+B														all_types:cross_genus_EG95_rbh	all named types, EG95 type across genera	Taeniidae-Mesocestoididae	66.0	9.0	17.511	8.082	7.66	10.2	0.25	0.0	0.75	frozen-rule simulation, type all_OAF_core, FnIII units															
+B														18K:named_orthologue_set	18K type, named orthologues	Taeniidae-Hymenolepididae	2.0	2.0	14.881	7.728	6.76	8.7	0.0	0.0	0.0	frozen-rule simulation, type 18K, FnIII units															
+B														18K:named_orthologue_set	18K type, named orthologues	Taeniidae-Mesocestoididae	2.0	2.0	14.881	6.868	6.01	7.73	0.0	0.0	0.0	frozen-rule simulation, type 18K, FnIII units															
+B														16K:named_orthologue_set	16K type, named orthologues	Taeniidae-Hymenolepididae	6.0	6.0	5.927	3.078	2.77	3.32	8.83	1.35	34.0	frozen-rule simulation, type 16K, FnIII units															
+B														16K:named_orthologue_set	16K type, named orthologues	Taeniidae-Mesocestoididae	6.0	6.0	5.927	2.735	2.46	2.95	20.580000000000002	6.29	56.510000000000005	frozen-rule simulation, type 16K, FnIII units															
+B														Tso31:named_orthologue_set	Tso31 type, named orthologues	Taeniidae-Hymenolepididae	10.0	5.0	6.471	3.361	2.36	4.89	3.49	0.0	29.95	frozen-rule simulation, type 45W_d2+Tso31, FnIII units															
+B														Tso31:named_orthologue_set	Tso31 type, named orthologues	Taeniidae-Mesocestoididae	10.0	5.0	6.471	2.987	2.1	4.34	12.959999999999999	0.0	50.39	frozen-rule simulation, type 45W_d2+Tso31, FnIII units															
+B														EG95:within_Echinococcus_rbh	EG95 type, within $\mathit{Echinococcus}$	Taeniidae-Hymenolepididae	2.0	1.0	5.826	3.025	2.21	3.84	7.12	0.0	18.25	frozen-rule simulation, type EG95+oncB, FnIII units															
+B														EG95:within_Echinococcus_rbh	EG95 type, within $\mathit{Echinococcus}$	Taeniidae-Mesocestoididae	2.0	1.0	5.826	2.689	1.96	3.42	23.06	11.559999999999999	36.41	frozen-rule simulation, type EG95+oncB, FnIII units															
+B														EG95:cross_genus_rbh	EG95 type, across genera	Taeniidae-Hymenolepididae	66.0	9.0	17.511	9.093	8.61	11.48	0.0	0.0	0.0	frozen-rule simulation, type EG95+oncB, FnIII units															
+B														EG95:cross_genus_rbh	EG95 type, across genera	Taeniidae-Mesocestoididae	66.0	9.0	17.511	8.082	7.66	10.2	0.0	0.0	0.0	frozen-rule simulation, type EG95+oncB, FnIII units															
+C						10.0																					16K	0.0	10.0	1.0	0.6915	1.0	1.0	0.9998	100.0	10.0	16K type	100.0	69.15	100.0	
+C						40.0																					16K	0.1	40.0	1.0	0.9119	1.0	1.0	0.9997	91.97	10.0	16K type	100.0	91.19	100.0	
+C						40.0																					16K	0.25	40.0	1.0	0.9119	1.0	1.0	0.9994	80.11	10.0	16K type	100.0	91.19	100.0	
+C						40.0																					16K	0.5	40.0	1.0	0.9119	1.0	1.0	0.9986	66.83	10.0	16K type	100.0	91.19	100.0	
+C						40.0																					16K	0.75	40.0	1.0	0.9119	1.0	1.0	0.9966	59.56	10.0	16K type	100.0	91.19	100.0	
+C						40.0																					16K	1.0	40.0	1.0	0.9119	1.0	1.0	0.9916	52.87	10.0	16K type	100.0	91.19	100.0	
+C						40.0																					16K	1.25	40.0	1.0	0.9119	1.0	1.0	0.9793	47.75	10.0	16K type	100.0	91.19	100.0	
+C						40.0																					16K	1.5	38.0	0.95	0.8308	0.9939	0.95	0.95	45.4	10.0	16K type	95.0	83.08	99.39	
+C						40.0																					16K	1.75	34.0	0.85	0.7016	0.9429	0.85	0.8842	41.07	10.0	16K type	85.0	70.16	94.28999999999999	
+C						40.0																					16K	2.0	30.0	0.75	0.588	0.8731	0.75	0.7544	39.34	10.0	16K type	75.0	58.8	87.31	
+C						40.0																					16K	2.5	12.0	0.3	0.1656	0.4653	0.3	0.332	34.01	10.0	16K type	30.0	16.56	46.53	
+C						40.0																					16K	3.0	4.0	0.1	0.0279	0.2366	0.1	0.0744	31.06	10.0	16K type	10.0	2.79	23.66	
+C						40.0																					16K	3.5	1.0	0.025	0.0006	0.1316	0.025	0.0128	28.29	10.0	16K type	2.5	0.06	13.16	
+C						40.0																					16K	4.0	0.0	0.0	0.0	0.0881	0.0	0.0021	25.82	10.0	16K type	0.0	0.0	8.81	
+C						40.0																					16K	5.0	0.0	0.0	0.0	0.0881	0.0	0.0001	22.3	10.0	16K type	0.0	0.0	8.81	
+C						10.0																					18K	0.0	10.0	1.0	0.6915	1.0	1.0	0.9969	100.0	10.0	18K type	100.0	69.15	100.0	
+C						40.0																					18K	0.1	40.0	1.0	0.9119	1.0	1.0	0.996	91.01	10.0	18K type	100.0	91.19	100.0	
+C						40.0																					18K	0.25	40.0	1.0	0.9119	1.0	1.0	0.9941	79.77	10.0	18K type	100.0	91.19	100.0	
+C						40.0																					18K	0.5	40.0	1.0	0.9119	1.0	1.0	0.9888	68.65	10.0	18K type	100.0	91.19	100.0	
+C						40.0																					18K	0.75	40.0	1.0	0.9119	1.0	1.0	0.979	59.3	10.0	18K type	100.0	91.19	100.0	
+C						40.0																					18K	1.0	39.0	0.975	0.8684	0.9994	0.975	0.9608	52.72	10.0	18K type	97.5	86.83999999999999	99.94	
+C						40.0																					18K	1.25	38.0	0.95	0.8308	0.9939	0.95	0.9281	49.93	10.0	18K type	95.0	83.08	99.39	
+C						40.0																					18K	1.5	34.0	0.85	0.7016	0.9429	0.85	0.8719	46.31	10.0	18K type	85.0	70.16	94.28999999999999	
+C						40.0																					18K	1.75	29.0	0.725	0.5611	0.854	0.725	0.7819	40.87	10.0	18K type	72.5	56.11000000000001	85.39999999999999	
+C						40.0																					18K	2.0	24.0	0.6	0.4333	0.7514	0.6	0.6538	38.64	10.0	18K type	60.0	43.33	75.14	
+C						40.0																					18K	2.5	14.0	0.35	0.2063	0.5168	0.35	0.3439	34.09	10.0	18K type	35.0	20.630000000000003	51.68000000000001	
+C						40.0																					18K	3.0	5.0	0.125	0.0419	0.268	0.125	0.127	30.45	10.0	18K type	12.5	4.19	26.8	
+C						40.0																					18K	3.5	4.0	0.1	0.0279	0.2366	0.1	0.0388	27.97	10.0	18K type	10.0	2.79	23.66	
+C						40.0																					18K	4.0	0.0	0.0	0.0	0.0881	0.0	0.0111	26.48	10.0	18K type	0.0	0.0	8.81	
+C						40.0																					18K	5.0	0.0	0.0	0.0	0.0881	0.0	0.0009	21.82	10.0	18K type	0.0	0.0	8.81	
+C						10.0																					45W_d1	0.0	10.0	1.0	0.6915	1.0	1.0	0.9977	100.0	10.0	45W d1	100.0	69.15	100.0	
+C						40.0																					45W_d1	0.1	40.0	1.0	0.9119	1.0	1.0	0.9969	91.17	10.0	45W d1	100.0	91.19	100.0	
+C						40.0																					45W_d1	0.25	40.0	1.0	0.9119	1.0	1.0	0.9954	79.22	10.0	45W d1	100.0	91.19	100.0	
+C						40.0																					45W_d1	0.5	40.0	1.0	0.9119	1.0	1.0	0.9909	67.45	10.0	45W d1	100.0	91.19	100.0	
+C						40.0																					45W_d1	0.75	40.0	1.0	0.9119	1.0	1.0	0.9821	62.19	10.0	45W d1	100.0	91.19	100.0	
+C						40.0																					45W_d1	1.0	38.0	0.95	0.8308	0.9939	0.95	0.965	53.52	10.0	45W d1	95.0	83.08	99.39	
+C						40.0																					45W_d1	1.25	37.0	0.925	0.7961	0.9843	0.925	0.9327	48.91	10.0	45W d1	92.5	79.61	98.42999999999999	
+C						40.0																					45W_d1	1.5	36.0	0.9	0.7634	0.9721	0.9	0.8746	43.96	10.0	45W d1	90.0	76.34	97.21	
+C						40.0																					45W_d1	1.75	34.0	0.85	0.7016	0.9429	0.85	0.7782	43.03	10.0	45W d1	85.0	70.16	94.28999999999999	
+C						40.0																					45W_d1	2.0	20.0	0.5	0.338	0.662	0.5	0.6385	38.26	10.0	45W d1	50.0	33.800000000000004	66.2	
+C						40.0																					45W_d1	2.5	13.0	0.325	0.1857	0.4913	0.325	0.309	34.93	10.0	45W d1	32.5	18.57	49.13	
+C						40.0																					45W_d1	3.0	4.0	0.1	0.0279	0.2366	0.1	0.1018	31.25	10.0	45W d1	10.0	2.79	23.66	
+C						40.0																					45W_d1	3.5	1.0	0.025	0.0006	0.1316	0.025	0.0279	27.74	10.0	45W d1	2.5	0.06	13.16	
+C						40.0																					45W_d1	4.0	0.0	0.0	0.0	0.0881	0.0125	0.0072	25.55	10.0	45W d1	0.0	0.0	8.81	
+C						40.0																					45W_d1	5.0	1.0	0.025	0.0006	0.1316	0.0125	0.0005	22.73	10.0	45W d1	2.5	0.06	13.16	
+C						10.0																					45W_d2+Tso31	0.0	10.0	1.0	0.6915	1.0	1.0	0.9998	100.0	10.0	45W d2 and Tso31 types	100.0	69.15	100.0	
+C						40.0																					45W_d2+Tso31	0.1	40.0	1.0	0.9119	1.0	1.0	0.9998	91.66	10.0	45W d2 and Tso31 types	100.0	91.19	100.0	
+C						40.0																					45W_d2+Tso31	0.25	40.0	1.0	0.9119	1.0	1.0	0.9996	79.13	10.0	45W d2 and Tso31 types	100.0	91.19	100.0	
+C						40.0																					45W_d2+Tso31	0.5	40.0	1.0	0.9119	1.0	1.0	0.9989	67.63	10.0	45W d2 and Tso31 types	100.0	91.19	100.0	
+C						40.0																					45W_d2+Tso31	0.75	40.0	1.0	0.9119	1.0	1.0	0.9973	59.49	10.0	45W d2 and Tso31 types	100.0	91.19	100.0	
+C						40.0																					45W_d2+Tso31	1.0	40.0	1.0	0.9119	1.0	1.0	0.993	54.35	10.0	45W d2 and Tso31 types	100.0	91.19	100.0	
+C						40.0																					45W_d2+Tso31	1.25	39.0	0.975	0.8684	0.9994	0.975	0.9823	48.03	10.0	45W d2 and Tso31 types	97.5	86.83999999999999	99.94	
+C						40.0																					45W_d2+Tso31	1.5	39.0	0.975	0.8684	0.9994	0.975	0.9557	45.16	10.0	45W d2 and Tso31 types	97.5	86.83999999999999	99.94	
+C						40.0																					45W_d2+Tso31	1.75	36.0	0.9	0.7634	0.9721	0.9	0.8936	40.97	10.0	45W d2 and Tso31 types	90.0	76.34	97.21	
+C						40.0																					45W_d2+Tso31	2.0	29.0	0.725	0.5611	0.854	0.725	0.7657	39.87	10.0	45W d2 and Tso31 types	72.5	56.11000000000001	85.39999999999999	
+C						40.0																					45W_d2+Tso31	2.5	12.0	0.3	0.1656	0.4653	0.3	0.3313	33.52	10.0	45W d2 and Tso31 types	30.0	16.56	46.53	
+C						40.0																					45W_d2+Tso31	3.0	5.0	0.125	0.0419	0.268	0.125	0.0699	30.09	10.0	45W d2 and Tso31 types	12.5	4.19	26.8	
+C						40.0																					45W_d2+Tso31	3.5	0.0	0.0	0.0	0.0881	0.0	0.0113	26.78	10.0	45W d2 and Tso31 types	0.0	0.0	8.81	
+C						40.0																					45W_d2+Tso31	4.0	0.0	0.0	0.0	0.0881	0.0	0.0017	25.56	10.0	45W d2 and Tso31 types	0.0	0.0	8.81	
+C						40.0																					45W_d2+Tso31	5.0	0.0	0.0	0.0	0.0881	0.0	0.0	22.87	10.0	45W d2 and Tso31 types	0.0	0.0	8.81	
+C						10.0																					EG95+oncB	0.0	10.0	1.0	0.6915	1.0	1.0	0.994	100.0	10.0	EG95 and oncB types	100.0	69.15	100.0	
+C						40.0																					EG95+oncB	0.1	40.0	1.0	0.9119	1.0	1.0	0.9923	92.24	10.0	EG95 and oncB types	100.0	91.19	100.0	
+C						40.0																					EG95+oncB	0.25	40.0	1.0	0.9119	1.0	1.0	0.9887	80.91	10.0	EG95 and oncB types	100.0	91.19	100.0	
+C						40.0																					EG95+oncB	0.5	40.0	1.0	0.9119	1.0	1.0	0.979	68.17	10.0	EG95 and oncB types	100.0	91.19	100.0	
+C						40.0																					EG95+oncB	0.75	38.0	0.95	0.8308	0.9939	0.95	0.9612	61.01	10.0	EG95 and oncB types	95.0	83.08	99.39	
+C						40.0																					EG95+oncB	1.0	36.0	0.9	0.7634	0.9721	0.9	0.9295	54.64	10.0	EG95 and oncB types	90.0	76.34	97.21	
+C						40.0																					EG95+oncB	1.25	33.0	0.825	0.6722	0.9266	0.825	0.875	48.81	10.0	EG95 and oncB types	82.5	67.22	92.66	
+C						40.0																					EG95+oncB	1.5	33.0	0.825	0.6722	0.9266	0.825	0.7882	45.89	10.0	EG95 and oncB types	82.5	67.22	92.66	
+C						40.0																					EG95+oncB	1.75	25.0	0.625	0.458	0.7727	0.625	0.6641	40.95	10.0	EG95 and oncB types	62.5	45.800000000000004	77.27000000000001	
+C						40.0																					EG95+oncB	2.0	20.0	0.5	0.338	0.662	0.5	0.5123	37.22	10.0	EG95 and oncB types	50.0	33.800000000000004	66.2	
+C						40.0																					EG95+oncB	2.5	13.0	0.325	0.1857	0.4913	0.325	0.2287	34.95	10.0	EG95 and oncB types	32.5	18.57	49.13	
+C						40.0																					EG95+oncB	3.0	3.0	0.075	0.0157	0.2039	0.075	0.0772	30.11	10.0	EG95 and oncB types	7.5	1.5699999999999998	20.39	
+C						40.0																					EG95+oncB	3.5	0.0	0.0	0.0	0.0881	0.0	0.0231	27.38	10.0	EG95 and oncB types	0.0	0.0	8.81	
+C						40.0																					EG95+oncB	4.0	0.0	0.0	0.0	0.0881	0.0	0.0066	26.1	10.0	EG95 and oncB types	0.0	0.0	8.81	
+C						40.0																					EG95+oncB	5.0	0.0	0.0	0.0	0.0881	0.0	0.0005	23.97	10.0	EG95 and oncB types	0.0	0.0	8.81	
+C						50.0																					all_OAF_core	0.0	50.0	1.0	0.9289	1.0	1.0	0.9983	100.0	50.0	All named types, pooled	100.0	92.89	100.0	
+C						200.0																					all_OAF_core	0.1	200.0	1.0	0.9817	1.0	1.0	0.9977	91.61	50.0	All named types, pooled	100.0	98.17	100.0	
+C						200.0																					all_OAF_core	0.25	200.0	1.0	0.9817	1.0	1.0	0.9965	79.83	50.0	All named types, pooled	100.0	98.17	100.0	
+C						200.0																					all_OAF_core	0.5	200.0	1.0	0.9817	1.0	1.0	0.9928	67.75	50.0	All named types, pooled	100.0	98.17	100.0	
+C						200.0																					all_OAF_core	0.75	198.0	0.99	0.9643	0.9988	0.99	0.9854	60.31	50.0	All named types, pooled	99.0	96.43	99.88	
+C						200.0																					all_OAF_core	1.0	193.0	0.965	0.9292	0.9858	0.965	0.9706	53.62	50.0	All named types, pooled	96.5	92.92	98.58	
+C						200.0																					all_OAF_core	1.25	187.0	0.935	0.8914	0.9649	0.935	0.9415	48.68	50.0	All named types, pooled	93.5	89.14	96.49	
+C						200.0																					all_OAF_core	1.5	180.0	0.9	0.8498	0.9378	0.9	0.8872	45.35	50.0	All named types, pooled	90.0	84.98	93.78	
+C						200.0																					all_OAF_core	1.75	158.0	0.79	0.7269	0.8443	0.79	0.7936	41.38	50.0	All named types, pooled	79.0	72.69	84.43	
+C						200.0																					all_OAF_core	2.0	123.0	0.615	0.5438	0.6828	0.615	0.6526	38.66	50.0	All named types, pooled	61.5	54.379999999999995	68.28	
+C						200.0																					all_OAF_core	2.5	64.0	0.32	0.256	0.3895	0.32	0.3096	34.3	50.0	All named types, pooled	32.0	25.6	38.95	
+C						200.0																					all_OAF_core	3.0	21.0	0.105	0.0662	0.156	0.105	0.0967	30.59	50.0	All named types, pooled	10.5	6.619999999999999	15.6	
+C						200.0																					all_OAF_core	3.5	6.0	0.03	0.0111	0.0642	0.03	0.0249	27.63	50.0	All named types, pooled	3.0	1.11	6.419999999999999	
+C						200.0																					all_OAF_core	4.0	0.0	0.0	0.0	0.0183	0.0025	0.0061	25.9	50.0	All named types, pooled	0.0	0.0	1.83	
+C						200.0																					all_OAF_core	5.0	1.0	0.005	0.0001	0.0275	0.0025	0.0003	22.74	50.0	All named types, pooled	0.5	0.01	2.75	
+C						10.0																					generic_FnIII_human	0.0	0.0	0.0	0.0	0.3085	0.0	0.0	100.0	10.0	Human generic FnIII (control)	0.0	0.0	30.85	
+C						40.0																					generic_FnIII_human	0.1	0.0	0.0	0.0	0.0881	0.0	0.0	91.71	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	0.25	0.0	0.0	0.0	0.0881	0.0	0.0	81.78	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	0.5	0.0	0.0	0.0	0.0881	0.0	0.0	69.98	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	0.75	0.0	0.0	0.0	0.0881	0.0	0.0	59.5	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	1.0	0.0	0.0	0.0	0.0881	0.0	0.0	55.13	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	1.25	0.0	0.0	0.0	0.0881	0.0	0.0	50.65	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	1.5	0.0	0.0	0.0	0.0881	0.0	0.0	45.52	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	1.75	0.0	0.0	0.0	0.0881	0.0	0.0	39.72	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	2.0	0.0	0.0	0.0	0.0881	0.0	0.0	38.34	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	2.5	0.0	0.0	0.0	0.0881	0.0	0.0	33.62	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	3.0	0.0	0.0	0.0	0.0881	0.0	0.0	31.84	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	3.5	0.0	0.0	0.0	0.0881	0.0	0.0	29.33	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	4.0	0.0	0.0	0.0	0.0881	0.0	0.0	26.93	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						40.0																					generic_FnIII_human	5.0	0.0	0.0	0.0	0.0881	0.0	0.0	22.27	10.0	Human generic FnIII (control)	0.0	0.0	8.81	
+C						10.0																					oncA_like	0.0	10.0	1.0	0.6915	1.0	1.0	0.9879	100.0	10.0	oncA-like, called oncA-like	100.0	69.15	100.0	
+C						40.0																					oncA_like	0.1	40.0	1.0	0.9119	1.0	1.0	0.9837	91.04	10.0	oncA-like, called oncA-like	100.0	91.19	100.0	
+C						40.0																					oncA_like	0.25	39.0	0.975	0.8684	0.9994	0.975	0.9746	81.31	10.0	oncA-like, called oncA-like	97.5	86.83999999999999	99.94	
+C						40.0																					oncA_like	0.5	35.0	0.875	0.732	0.9581	0.875	0.9474	67.99	10.0	oncA-like, called oncA-like	87.5	73.2	95.81	
+C						40.0																					oncA_like	0.75	35.0	0.875	0.732	0.9581	0.875	0.8944	60.45	10.0	oncA-like, called oncA-like	87.5	73.2	95.81	
+C						40.0																					oncA_like	1.0	32.0	0.8	0.6435	0.9095	0.8	0.7993	53.32	10.0	oncA-like, called oncA-like	80.0	64.35	90.95	
+C						40.0																					oncA_like	1.25	28.0	0.7	0.5347	0.8344	0.7	0.6518	49.37	10.0	oncA-like, called oncA-like	70.0	53.47	83.44	
+C						40.0																					oncA_like	1.5	21.0	0.525	0.3613	0.6849	0.525	0.4681	45.43	10.0	oncA-like, called oncA-like	52.5	36.13	68.49	
+C						40.0																					oncA_like	1.75	15.0	0.375	0.2273	0.542	0.375	0.2927	40.33	10.0	oncA-like, called oncA-like	37.5	22.73	54.2	
+C						40.0																					oncA_like	2.0	2.0	0.05	0.0061	0.1692	0.05	0.1629	37.67	10.0	oncA-like, called oncA-like	5.0	0.61	16.919999999999998	
+C						40.0																					oncA_like	2.5	2.0	0.05	0.0061	0.1692	0.05	0.0412	34.45	10.0	oncA-like, called oncA-like	5.0	0.61	16.919999999999998	
+C						40.0																					oncA_like	3.0	0.0	0.0	0.0	0.0881	0.0	0.0094	32.67	10.0	oncA-like, called oncA-like	0.0	0.0	8.81	
+C						40.0																					oncA_like	3.5	0.0	0.0	0.0	0.0881	0.0	0.0021	28.32	10.0	oncA-like, called oncA-like	0.0	0.0	8.81	
+C						40.0																					oncA_like	4.0	0.0	0.0	0.0	0.0881	0.0	0.0005	25.1	10.0	oncA-like, called oncA-like	0.0	0.0	8.81	
+C						40.0																					oncA_like	5.0	0.0	0.0	0.0	0.0881	0.0	0.0	22.56	10.0	oncA-like, called oncA-like	0.0	0.0	8.81	
+C																Taeniidae-Hymenolepididae				3.361	2.58	4.81																			expected divergence, pooled within-genus rate basis
+C																Taeniidae-Mesocestoididae				2.987																					expected divergence, pooled within-genus rate basis
+B																												5.0													end of the simulated divergence range

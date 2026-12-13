@@ -1,0 +1,11 @@
+# Registry of keyed documents rendered by workflow/11_integration/13_render_keyed_docs.py (rendered in this order).
+# kind: md | tsv | counts. source: repository-relative source file (counts: doc_id of an earlier tsv document).
+# output: repository-relative LOGICAL output path. validator: optional structural check (see VALIDATORS in the script).
+# options: name=value;... (counts: value=<column>;dims=<col>,<col>+<col>;order=<level>|<level>...).
+# To add a document (e.g. results/integrated/WRITERS_BRIEF.md): one row here, a source with double-brace keys.
+doc_id	kind	source	output	validator	options
+response_r2	tsv	workflow/11_integration/keyed_docs/response_to_reviewers_r2.src.tsv	reviews/round2/response_to_reviewers.tsv	response_r2	
+response_r2_counts	counts	response_r2	reviews/round2/response_status_counts.tsv		value=status;dims=round,reviewer,round+reviewer,final_decision,work_package;order=done|done_differently|partly|not_done_ruled_out|writing_stage|figure_stage|limitation|owner_decision|superseded|rejected|pending_phase_B
+response_r2_summary	md	workflow/11_integration/keyed_docs/response_summary_r2.src.md	reviews/round2/response_summary.md		
+figure_inputs_handover	md	workflow/11_integration/keyed_docs/FIGURE_INPUTS_HANDOVER.src.md	results/integrated/FIGURE_INPUTS_HANDOVER.md		
+writers_brief	md	workflow/11_integration/keyed_docs/WRITERS_BRIEF.src.md	results/integrated/WRITERS_BRIEF.md		

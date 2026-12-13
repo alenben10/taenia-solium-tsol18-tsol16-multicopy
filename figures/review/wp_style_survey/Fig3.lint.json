@@ -1,0 +1,262 @@
+{
+ "figure_id": "Fig3",
+ "script": "workflow/18_figures/fig3_tsol18_locus.py",
+ "script_sha256": "2e30b0043287b41146a5ba4e351c80563a55f8ed3054ede44c54bda93c58ad19",
+ "width_mm": 170.0,
+ "height_mm": 210.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Annotation 'unassembled\\n0.57 (0.25\u20131.21)'",
+   "message": "overlaps or touches text 'contig_05389, reversed\\n1.40 (0.81\u20132.44)'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Annotation 'unassembled\\n0.26 (0.07\u20130.70)'",
+   "message": "overlaps or touches text 'contig_05397\\n0.64 (0.30\u20131.30)'"
+  },
+  {
+   "level": "error",
+   "rule": "1 size",
+   "artist": "figure",
+   "message": "main figure Fig3 is 210 mm high: main figures are at most 180 mm (split the figure)"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\ncontig_01408 (kb)'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Annotation 'homolog of the\\n$\\\\mathit{T.\\\\,solium}$ fla'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Annotation 'homolog of the\\n$\\\\mathit{T.\\\\,solium}$ fla'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-missing",
+   "artist": "figure",
+   "message": "'divergent, nearest type 18K' is drawn (lighter tint) but has no key entry or direct label (LocusFigure.gene_handles)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.8 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.8 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.8 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.8 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.8 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "figure",
+   "message": "non-text ink within 0.5 mm of the page edge (at 169.5, 165.4 mm from the top left)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'Mexican reference genotype\\n454 Titanium'",
+   "message": "text within 1.0 mm of the page edge (at 152, 10 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'GC (%)'",
+   "message": "text within 1.0 mm of the page edge (at 2, 73 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-ink",
+   "artist": "Annotation 'H69Y'",
+   "message": "text touches or crosses non-text ink: 18 px of other colours than #ffffff under its glyphs (at 19, 81 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Annotation 'compatible, not resolved'",
+   "message": "text within 1.0 mm of the page edge (at 16, 127 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Annotation 'fits the junction counts;\\nexcluded by re'",
+   "message": "text within 1.0 mm of the page edge (at 16, 132 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-ink",
+   "artist": "Annotation '0 carry the one assembled here'",
+   "message": "text touches or crosses non-text ink: 527 px of other colours than #ffffff under its glyphs (at 97, 200 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'reads per J sequence'",
+   "message": "text within 1.0 mm of the page edge (at 14, 197 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'Position on $\\\\mathit{T.\\\\,multiceps}$ LG5'",
+   "message": "text within 1.0 mm of the page edge (at 99, 208 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Annotation 'unassembled\\n0.26 (0.07\u20130.70)'",
+   "message": "glyphs touch or overlap text 'contig_05397\\n0.64 (0.30\u20131.30)' (at 108, 100 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'track'",
+   "message": "value 'reads typed to a J allele (legend)': allele: \"allele\" in \"reads typed to a J allele (legend)\": write \"paralogous sequence variant\""
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'feature'",
+   "message": "value 'J (inner; reads carry the J_arm2 allele here)': allele: \"allele\" in \"J (inner; reads carry the J arm2 allele here)\": write \"paralogous sequence variant\""
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'kmer_usable'",
+   "message": "value 'no: 454 homopolymer errors and <= 9x depth': fold_x: \"9x\" in \"no: 454 homopolymer errors and <= 9x depth\": \"x\" alone is not a unit: write \"depth relative to single-copy depth\""
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'read_support'",
+   "message": "value 'long reads (PacBio molecules of the assembled isolate)': isolate: \"isolate\" in \"long reads (PacBio molecules of the assembled isolate)\": write \"genotype\" (with accession)"
+  }
+ ],
+ "n_errors": 22,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_depth.tsv",
+   "sha256": "d56f7f03d2204725c3110f2f9688a1ebdba546ed41f04aaafb80543f3552822b",
+   "mtime": 1797159544.9805932
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
+   "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
+   "mtime": 1797159546.6497905
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_junction_arcs.tsv",
+   "sha256": "9054dd5e94e1890afb795f984d5131ba320329ec4ac058677ecd54da05e10add",
+   "mtime": 1797159545.015326
+  },
+  {
+   "path": "results/read_based/r2_tsol18_clip_clusters.tsv",
+   "sha256": "bb27704c1633b88a9595ddec22c5068776b81617a042b8600e38afe644dd0140",
+   "mtime": 1797104202.8241951
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_models_schematic.tsv",
+   "sha256": "7ef93e9212862d28de481147872214bec52e0eae409591d9eff048579f2b0657",
+   "mtime": 1797159546.7016773
+  },
+  {
+   "path": "results/read_based/r2_tsol18_arrangement_models.tsv",
+   "sha256": "4a51d07e33fae734874c61b979408e0db3d584f9573828a9688ec045bab1e3cb",
+   "mtime": 1797108249.1269374
+  },
+  {
+   "path": "results/read_based/r2_fig_xsp_18K_locus_alignment.tsv",
+   "sha256": "3d4cf30d1b9c0f032542d7e6b05b429c316e33720c005e6ade5b14e741bf949e",
+   "mtime": 1797126798.085303
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "b122d10eda3982a21e3ea1a12514b87bb43b199fa27a7e1ef222316a9196b3cf",
+   "mtime": 1797159530.615892
+  },
+  {
+   "path": "results/assembly_qc/completeness.tsv",
+   "sha256": "3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5",
+   "mtime": 1797033012.686401
+  },
+  {
+   "path": "results/read_based/r2_xsp_18K_architecture_comparison.tsv",
+   "sha256": "125a7c32d40a98da914d10415dacfc7a147e010027498990080f1599bae734ad",
+   "mtime": 1797126797.9734144
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_array_summary.tsv",
+   "sha256": "9abe6bdaa190d1511df193516c351f97abc725f430bc85cb61e1603f3c17d895",
+   "mtime": 1797105141.3961315
+  },
+  {
+   "path": "results/read_based/r2_xspecies_reconcile_thyd_headlines.md",
+   "sha256": "26127698f81fa55fd9f3f87bdc20e4dd0d70999c499b0848bf6e1f5a59934c52",
+   "mtime": 1797158766.256077
+  }
+ ],
+ "files": {
+  "data": "Fig3_data.tsv",
+  "pdf": "Fig3.pdf",
+  "svg": "Fig3.svg",
+  "png": "Fig3.png",
+  "tif": "Fig3.tif"
+ },
+ "data_sha256": "27beef524fb5e295f88bf8b566694c83a838db1b9e03b64c47bd1ba6f3cfc562",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig3.grey.png",
+  "protan": "previews/Fig3.protan.png",
+  "deutan": "previews/Fig3.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

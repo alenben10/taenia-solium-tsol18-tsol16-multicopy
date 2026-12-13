@@ -1,0 +1,346 @@
+A	B	target_set	window_subset	n	check	stat	value	extra	sample_id	gm_bin	median_dup_fraction	depression_factor_dedup_vs_withdup_relative_to_1x
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	overall	median log2(A/B)	0.0039	frac A<B 0.493				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	ratio dependence	Spearman rho(d, log2 gm)	0.1880	p=0				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	GC	Spearman rho(d, GC)	0.1052	p=5.5e-230				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	GC	median d, GC low tercile (GC 0.31-0.41)	-0.0202	n=31761				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	GC	median d, GC mid tercile (GC 0.41-0.44)	-0.0015	n=31844				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	GC	median d, GC high tercile (GC 0.44-0.62)	0.0361	n=30520				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	mappability/repeat	median d, map74 >= 0.95	0.0011	n=92020				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	mappability/repeat	median d, map74 < 0.95	0.1593	n=2105				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	mappability/repeat	median d, repeat_frac < 0.5	0.0021	n=89543				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	mappability/repeat	median d, repeat_frac >= 0.5	0.0410	n=4582				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0005	n=94125				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.0038	n=94100				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.0931	n=94125				
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR650708	0.0322					
+SRR650708	SRR646564	window_1kb	gm 0.8-1.2	94125	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0376					
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	overall	median log2(A/B)	0.1488	frac A<B 0.213				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	ratio dependence	Spearman rho(d, log2 gm)	-0.1373	p=4.3e-76				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	GC	Spearman rho(d, GC)	0.2382	p=1.6e-229				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	GC	median d, GC low tercile (GC 0.31-0.43)	0.0965	n=5971				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	GC	median d, GC mid tercile (GC 0.43-0.45)	0.1449	n=6083				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	GC	median d, GC high tercile (GC 0.45-0.62)	0.2159	n=5859				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	mappability/repeat	median d, map74 >= 0.95	0.1547	n=10338				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	mappability/repeat	median d, map74 < 0.95	0.1400	n=7575				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	mappability/repeat	median d, repeat_frac < 0.5	0.1549	n=11364				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	mappability/repeat	median d, repeat_frac >= 0.5	0.1382	n=6549				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.1535	n=17913				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	0.0192	n=17838				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.0998	n=17913				
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR650708	0.0409					
+SRR650708	SRR646564	window_1kb	gm >= 2	17913	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0377					
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	overall	median log2(A/B)	0.1634	frac A<B 0.195				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	ratio dependence	Spearman rho(d, log2 gm)	-0.0695	p=7.8e-17				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	GC	Spearman rho(d, GC)	0.2304	p=3.8e-172				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	GC	median d, GC low tercile (GC 0.31-0.43)	0.1092	n=4869				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	GC	median d, GC mid tercile (GC 0.43-0.45)	0.1600	n=4710				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	GC	median d, GC high tercile (GC 0.45-0.62)	0.2284	n=4770				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	mappability/repeat	median d, map74 >= 0.95	0.1687	n=8538				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	mappability/repeat	median d, map74 < 0.95	0.1548	n=5811				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	mappability/repeat	median d, repeat_frac < 0.5	0.1682	n=9301				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	mappability/repeat	median d, repeat_frac >= 0.5	0.1553	n=5048				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.1667	n=14349				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	0.0363	n=14276				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.1159	n=14349				
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR650708	0.0390					
+SRR650708	SRR646564	window_1kb	gm 2-10	14349	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0355					
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	overall	median log2(A/B)	-0.0204	frac A<B 0.519				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	ratio dependence	Spearman rho(d, log2 gm)	0.0832	p=6.2e-128				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	GC	Spearman rho(d, GC)	-0.1240	p=2.9e-283				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	GC	median d, GC low tercile (GC 0.31-0.41)	0.0399	n=27827				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	GC	median d, GC mid tercile (GC 0.41-0.44)	-0.0255	n=28343				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	GC	median d, GC high tercile (GC 0.44-0.62)	-0.0805	n=27251				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	mappability/repeat	median d, map74 >= 0.95	-0.0146	n=81369				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	mappability/repeat	median d, map74 < 0.95	-0.3040	n=2052				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	mappability/repeat	median d, repeat_frac < 0.5	-0.0140	n=79160				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	mappability/repeat	median d, repeat_frac >= 0.5	-0.1472	n=4261				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.0175	n=83421				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.0176	n=83372				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.1406	n=83421				
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522869	0.1673					
+SRR522869	SRR524725	window_1kb	gm 0.8-1.2	83421	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0600					
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	overall	median log2(A/B)	-0.3720	frac A<B 0.758				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	ratio dependence	Spearman rho(d, log2 gm)	0.1022	p=7.3e-39				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	GC	Spearman rho(d, GC)	-0.1072	p=1.4e-42				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	GC	median d, GC low tercile (GC 0.31-0.43)	-0.3028	n=5408				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	GC	median d, GC mid tercile (GC 0.43-0.45)	-0.3738	n=5423				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	GC	median d, GC high tercile (GC 0.45-0.62)	-0.4304	n=5350				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	mappability/repeat	median d, map74 >= 0.95	-0.3521	n=9138				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	mappability/repeat	median d, map74 < 0.95	-0.4004	n=7043				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	mappability/repeat	median d, repeat_frac < 0.5	-0.3803	n=10101				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	mappability/repeat	median d, repeat_frac >= 0.5	-0.3534	n=6080				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.3723	n=16181				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.3720	n=16109				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.3517	n=16181				
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522869	0.2054					
+SRR522869	SRR524725	window_1kb	gm >= 2	16181	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0754					
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	overall	median log2(A/B)	-0.3850	frac A<B 0.774				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	ratio dependence	Spearman rho(d, log2 gm)	0.0740	p=1.6e-17				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	GC	Spearman rho(d, GC)	-0.1039	p=4.2e-33				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	GC	median d, GC low tercile (GC 0.31-0.43)	-0.3140	n=4411				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	GC	median d, GC mid tercile (GC 0.43-0.46)	-0.3880	n=4471				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	GC	median d, GC high tercile (GC 0.46-0.62)	-0.4415	n=4348				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	mappability/repeat	median d, map74 >= 0.95	-0.3668	n=7602				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	mappability/repeat	median d, map74 < 0.95	-0.4105	n=5628				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	mappability/repeat	median d, repeat_frac < 0.5	-0.3924	n=8398				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	mappability/repeat	median d, repeat_frac >= 0.5	-0.3685	n=4832				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.3901	n=13230				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.3845	n=13159				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.3767	n=13230				
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522869	0.1919					
+SRR522869	SRR524725	window_1kb	gm 2-10	13230	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0697					
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	overall	median log2(A/B)	0.0253	frac A<B 0.472				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	ratio dependence	Spearman rho(d, log2 gm)	-0.1876	p=0				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	GC	Spearman rho(d, GC)	-0.1376	p=0				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	GC	median d, GC low tercile (GC 0.31-0.41)	0.0809	n=29890				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	GC	median d, GC mid tercile (GC 0.41-0.44)	0.0244	n=30184				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	GC	median d, GC high tercile (GC 0.44-0.62)	-0.0316	n=29145				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	mappability/repeat	median d, map74 >= 0.95	0.0277	n=87205				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	mappability/repeat	median d, map74 < 0.95	-0.1005	n=2014				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	mappability/repeat	median d, repeat_frac < 0.5	0.0298	n=84768				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	mappability/repeat	median d, repeat_frac >= 0.5	-0.0565	n=4451				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0274	n=89219				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	0.0232	n=89164				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.1008	n=89219				
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522868	0.1389					
+SRR522868	SRR524725	window_1kb	gm 0.8-1.2	89219	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0598					
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	overall	median log2(A/B)	-0.3888	frac A<B 0.805				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	ratio dependence	Spearman rho(d, log2 gm)	-0.1675	p=1.7e-107				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	GC	Spearman rho(d, GC)	-0.1743	p=2.3e-116				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	GC	median d, GC low tercile (GC 0.31-0.43)	-0.2962	n=5755				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	GC	median d, GC mid tercile (GC 0.43-0.45)	-0.4037	n=5661				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	GC	median d, GC high tercile (GC 0.45-0.62)	-0.4643	n=5628				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	mappability/repeat	median d, map74 >= 0.95	-0.3594	n=9660				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	mappability/repeat	median d, map74 < 0.95	-0.4302	n=7384				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	mappability/repeat	median d, repeat_frac < 0.5	-0.3960	n=10681				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	mappability/repeat	median d, repeat_frac >= 0.5	-0.3747	n=6363				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.2975	n=17044				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.5325	n=16953				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.3862	n=17044				
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522868	0.2099					
+SRR522868	SRR524725	window_1kb	gm >= 2	17044	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0743					
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	overall	median log2(A/B)	-0.3560	frac A<B 0.794				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	ratio dependence	Spearman rho(d, log2 gm)	-0.0743	p=5.5e-19				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	GC	Spearman rho(d, GC)	-0.1777	p=5.3e-102				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	GC	median d, GC low tercile (GC 0.31-0.43)	-0.2628	n=4818				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	GC	median d, GC mid tercile (GC 0.43-0.45)	-0.3671	n=4736				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	GC	median d, GC high tercile (GC 0.45-0.62)	-0.4331	n=4773				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	mappability/repeat	median d, map74 >= 0.95	-0.3362	n=8241				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	mappability/repeat	median d, map74 < 0.95	-0.3876	n=6086				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	mappability/repeat	median d, repeat_frac < 0.5	-0.3677	n=9094				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	mappability/repeat	median d, repeat_frac >= 0.5	-0.3356	n=5233				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.2974	n=14327				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.4967	n=14240				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.3545	n=14327				
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522868	0.1952					
+SRR522868	SRR524725	window_1kb	gm 2-10	14327	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0693					
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	overall	median log2(A/B)	0.0482	frac A<B 0.447				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	ratio dependence	Spearman rho(d, log2 gm)	-0.2600	p=0				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	GC	Spearman rho(d, GC)	-0.0104	p=0.0021				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	GC	median d, GC low tercile (GC 0.30-0.41)	0.0526	n=29842				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	GC	median d, GC mid tercile (GC 0.41-0.44)	0.0505	n=28545				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	GC	median d, GC high tercile (GC 0.44-0.62)	0.0411	n=28802				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	mappability/repeat	median d, map74 >= 0.95	0.0453	n=84729				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	mappability/repeat	median d, map74 < 0.95	0.1661	n=2460				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	mappability/repeat	median d, repeat_frac < 0.5	0.0463	n=82588				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	mappability/repeat	median d, repeat_frac >= 0.5	0.0778	n=4601				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0502	n=87189				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	0.0402	n=87115				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.0350	n=87189				
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522868	0.1391					
+SRR522868	SRR522869	window_1kb	gm 0.8-1.2	87189	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522869	0.1671					
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	overall	median log2(A/B)	-0.0541	frac A<B 0.557				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	ratio dependence	Spearman rho(d, log2 gm)	-0.2828	p=7e-257				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	GC	Spearman rho(d, GC)	-0.0557	p=3.9e-11				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	GC	median d, GC low tercile (GC 0.31-0.43)	-0.0307	n=4705				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	GC	median d, GC mid tercile (GC 0.43-0.45)	-0.0630	n=4738				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	GC	median d, GC high tercile (GC 0.45-0.62)	-0.0698	n=4619				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	mappability/repeat	median d, map74 >= 0.95	-0.0569	n=7455				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	mappability/repeat	median d, map74 < 0.95	-0.0522	n=6607				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	mappability/repeat	median d, repeat_frac < 0.5	-0.0515	n=8399				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	mappability/repeat	median d, repeat_frac >= 0.5	-0.0593	n=5663				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0581	n=14062				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.2028	n=13982				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.0669	n=14062				
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522868	0.2225					
+SRR522868	SRR522869	window_1kb	gm >= 2	14062	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522869	0.2086					
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	overall	median log2(A/B)	-0.0068	frac A<B 0.508				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	ratio dependence	Spearman rho(d, log2 gm)	-0.1466	p=2.1e-57				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	GC	Spearman rho(d, GC)	-0.0624	p=1.3e-11				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	GC	median d, GC low tercile (GC 0.31-0.43)	0.0279	n=3919				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	GC	median d, GC mid tercile (GC 0.43-0.45)	-0.0154	n=3923				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	GC	median d, GC high tercile (GC 0.45-0.62)	-0.0245	n=3904				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	mappability/repeat	median d, map74 >= 0.95	-0.0108	n=6184				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	mappability/repeat	median d, map74 < 0.95	-0.0011	n=5562				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	mappability/repeat	median d, repeat_frac < 0.5	-0.0118	n=7043				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	mappability/repeat	median d, repeat_frac >= 0.5	0.0012	n=4703				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0686	n=11746				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.1508	n=11668				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.0118	n=11746				
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522868	0.2068					
+SRR522868	SRR522869	window_1kb	gm 2-10	11746	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR522869	0.1973					
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	overall	median log2(A/B)	-0.1621	frac A<B 0.609				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	ratio dependence	Spearman rho(d, log2 gm)	0.5425	p=0				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	GC	Spearman rho(d, GC)	-0.0240	p=0.00014				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	GC	median d, GC low tercile (GC 0.31-0.42)	-0.1374	n=8395				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	GC	median d, GC mid tercile (GC 0.42-0.45)	-0.1863	n=8571				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	GC	median d, GC high tercile (GC 0.45-0.62)	-0.1637	n=8217				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	mappability/repeat	median d, map74 >= 0.95	-0.1303	n=23312				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	mappability/repeat	median d, map74 < 0.95	-1.4609	n=1871				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	mappability/repeat	median d, repeat_frac < 0.5	-0.1319	n=23144				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	mappability/repeat	median d, repeat_frac >= 0.5	-0.7403	n=2039				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.2232	n=25183				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.1660	n=24994				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.3675	n=25183				
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR644531	0.2419					
+SRR644531	SRR646564	window_1kb	gm 0.8-1.2	25183	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0352					
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	overall	median log2(A/B)	0.0280	frac A<B 0.496				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	ratio dependence	Spearman rho(d, log2 gm)	-0.4396	p=0				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	GC	Spearman rho(d, GC)	-0.1507	p=2.8e-75				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	GC	median d, GC low tercile (GC 0.31-0.42)	0.9194	n=4929				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	GC	median d, GC mid tercile (GC 0.42-0.45)	-0.2029	n=4923				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	GC	median d, GC high tercile (GC 0.45-0.62)	-0.1715	n=4813				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	mappability/repeat	median d, map74 >= 0.95	1.4741	n=9849				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	mappability/repeat	median d, map74 < 0.95	-1.2054	n=4816				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	mappability/repeat	median d, repeat_frac < 0.5	1.1048	n=10435				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	mappability/repeat	median d, repeat_frac >= 0.5	-1.1667	n=4230				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0417	n=14665				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.0116	n=14608				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.2112	n=14665				
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR644531	0.2948					
+SRR644531	SRR646564	window_1kb	gm >= 2	14665	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0395					
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	overall	median log2(A/B)	0.2181	frac A<B 0.472				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	ratio dependence	Spearman rho(d, log2 gm)	-0.4577	p=0				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	GC	Spearman rho(d, GC)	-0.1601	p=1.2e-75				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	GC	median d, GC low tercile (GC 0.31-0.42)	1.5664	n=4455				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	GC	median d, GC mid tercile (GC 0.42-0.45)	-0.1192	n=4252				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	GC	median d, GC high tercile (GC 0.45-0.62)	-0.0290	n=4348				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	mappability/repeat	median d, map74 >= 0.95	1.7900	n=9018				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	mappability/repeat	median d, map74 < 0.95	-1.3653	n=4037				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	mappability/repeat	median d, repeat_frac < 0.5	1.5953	n=9525				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	mappability/repeat	median d, repeat_frac >= 0.5	-1.2851	n=3530				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.2139	n=13055				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	0.1864	n=13001				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.4387	n=13055				
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR644531	0.2899					
+SRR644531	SRR646564	window_1kb	gm 2-10	13055	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0382					
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	overall	median log2(A/B)	0.0207	frac A<B 0.467				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	ratio dependence	Spearman rho(d, log2 gm)	-0.4078	p=0				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	GC	Spearman rho(d, GC)	-0.1457	p=0				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	GC	median d, GC low tercile (GC 0.31-0.41)	0.0580	n=29429				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	GC	median d, GC mid tercile (GC 0.41-0.44)	0.0245	n=29531				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	GC	median d, GC high tercile (GC 0.44-0.62)	-0.0266	n=28266				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	mappability/repeat	median d, map74 >= 0.95	0.0225	n=85275				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	mappability/repeat	median d, map74 < 0.95	-0.0744	n=1951				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	mappability/repeat	median d, repeat_frac < 0.5	0.0225	n=82915				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	mappability/repeat	median d, repeat_frac >= 0.5	-0.0176	n=4311				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0228	n=87226				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	0.0246	n=87194				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.1940	n=87226				
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0376					
+SRR646564	SRR524725	window_1kb	gm 0.8-1.2	87226	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0598					
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	overall	median log2(A/B)	-0.1688	frac A<B 0.681				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	ratio dependence	Spearman rho(d, log2 gm)	0.1792	p=2.6e-126				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	GC	Spearman rho(d, GC)	-0.1918	p=1e-144				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	GC	median d, GC low tercile (GC 0.31-0.43)	-0.0820	n=5904				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	GC	median d, GC mid tercile (GC 0.43-0.45)	-0.1871	n=5821				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	GC	median d, GC high tercile (GC 0.45-0.62)	-0.2479	n=5787				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	mappability/repeat	median d, map74 >= 0.95	-0.1781	n=10018				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	mappability/repeat	median d, map74 < 0.95	-0.1566	n=7494				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	mappability/repeat	median d, repeat_frac < 0.5	-0.1935	n=11079				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	mappability/repeat	median d, repeat_frac >= 0.5	-0.1225	n=6433				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.2029	n=17512				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.1342	n=17439				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.0932	n=17512				
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0377					
+SRR646564	SRR524725	window_1kb	gm >= 2	17512	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0741					
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	overall	median log2(A/B)	-0.1959	frac A<B 0.718				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	ratio dependence	Spearman rho(d, log2 gm)	0.0813	p=3.3e-22				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	GC	Spearman rho(d, GC)	-0.2124	p=4.5e-144				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	GC	median d, GC low tercile (GC 0.31-0.43)	-0.1067	n=4725				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	GC	median d, GC mid tercile (GC 0.43-0.46)	-0.2042	n=4773				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	GC	median d, GC high tercile (GC 0.46-0.62)	-0.2811	n=4658				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	mappability/repeat	median d, map74 >= 0.95	-0.2022	n=8323				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	mappability/repeat	median d, map74 < 0.95	-0.1838	n=5833				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	mappability/repeat	median d, repeat_frac < 0.5	-0.2174	n=9149				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	mappability/repeat	median d, repeat_frac >= 0.5	-0.1489	n=5007				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.2161	n=14156				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.1616	n=14085				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.1260	n=14156				
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR646564	0.0355					
+SRR646564	SRR524725	window_1kb	gm 2-10	14156	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0681					
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	overall	median log2(A/B)	0.0245	frac A<B 0.458				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	ratio dependence	Spearman rho(d, log2 gm)	-0.2493	p=0				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	GC	Spearman rho(d, GC)	-0.0486	p=5.7e-44				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	GC	median d, GC low tercile (GC 0.31-0.41)	0.0375	n=27947				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	GC	median d, GC mid tercile (GC 0.41-0.44)	0.0235	n=27004				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	GC	median d, GC high tercile (GC 0.44-0.62)	0.0126	n=26803				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	mappability/repeat	median d, map74 >= 0.95	0.0236	n=80178				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	mappability/repeat	median d, map74 < 0.95	0.0878	n=1576				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	mappability/repeat	median d, repeat_frac < 0.5	0.0245	n=77982				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	mappability/repeat	median d, repeat_frac >= 0.5	0.0244	n=3772				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	0.0231	n=81754				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	0.0213	n=81710				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.0977	n=81754				
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR650708	0.0321					
+SRR650708	SRR524725	window_1kb	gm 0.8-1.2	81754	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0600					
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	overall	median log2(A/B)	-0.0125	frac A<B 0.518				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	ratio dependence	Spearman rho(d, log2 gm)	0.0878	p=1.5e-32				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	GC	Spearman rho(d, GC)	-0.0637	p=6.7e-18				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	GC	median d, GC low tercile (GC 0.31-0.43)	0.0189	n=6106				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	GC	median d, GC mid tercile (GC 0.43-0.45)	-0.0272	n=6078				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	GC	median d, GC high tercile (GC 0.45-0.62)	-0.0301	n=6073				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	mappability/repeat	median d, map74 >= 0.95	-0.0112	n=10431				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	mappability/repeat	median d, map74 < 0.95	-0.0154	n=7826				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	mappability/repeat	median d, repeat_frac < 0.5	-0.0279	n=11591				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	mappability/repeat	median d, repeat_frac >= 0.5	0.0156	n=6666				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.0392	n=18257				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.0984	n=18183				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	0.0042	n=18257				
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR650708	0.0409					
+SRR650708	SRR524725	window_1kb	gm >= 2	18257	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0733					
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	overall	median log2(A/B)	-0.0252	frac A<B 0.535				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	ratio dependence	Spearman rho(d, log2 gm)	0.0166	p=0.045				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	GC	Spearman rho(d, GC)	-0.0803	p=1.8e-22				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	GC	median d, GC low tercile (GC 0.31-0.43)	0.0074	n=4908				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	GC	median d, GC mid tercile (GC 0.43-0.46)	-0.0342	n=4947				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	GC	median d, GC high tercile (GC 0.46-0.62)	-0.0484	n=4844				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	mappability/repeat	median d, map74 >= 0.95	-0.0232	n=8656				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	mappability/repeat	median d, map74 < 0.95	-0.0293	n=6043				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	mappability/repeat	median d, repeat_frac < 0.5	-0.0406	n=9528				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	mappability/repeat	median d, repeat_frac >= 0.5	0.0086	n=5171				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	duplicates/MAPQ/GC model	median log2(A/B), duplicates kept (both libraries)	-0.0404	n=14699				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	duplicates/MAPQ/GC model	median log2(A/B), MAPQ >= 20 only	-0.1087	n=14630				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	duplicates/MAPQ/GC model	median log2(A/B), raw, no GC correction	-0.0117	n=14699				
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR650708	0.0391					
+SRR650708	SRR524725	window_1kb	gm 2-10	14699	duplicates/MAPQ/GC model	median duplicate fraction of depth, SRR524725	0.0672					
+				70519	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR524725	0.8-1.2	0.0599	1.0000
+				8139	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR524725	1.5-2.5	0.0586	1.0014
+				7739	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR524725	2.5-5	0.0639	0.9958
+				4643	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR524725	5-10	0.0803	0.9783
+				4259	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR524725	>10	0.1185	0.9376
+				59896	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522869	0.8-1.2	0.1640	1.0000
+				11146	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522869	1.5-2.5	0.2086	0.9466
+				5381	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522869	2.5-5	0.1928	0.9655
+				3634	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522869	5-10	0.2132	0.9410
+				3426	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522869	>10	0.2634	0.8810
+				77463	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522868	0.8-1.2	0.1353	1.0000
+				9217	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522868	1.5-2.5	0.1641	0.9668
+				5873	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522868	2.5-5	0.1940	0.9322
+				4017	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522868	5-10	0.2476	0.8702
+				3589	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR522868	>10	0.3619	0.7380
+				92474	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR646564	0.8-1.2	0.0373	1.0000
+				8455	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR646564	1.5-2.5	0.0327	1.0048
+				5618	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR646564	2.5-5	0.0357	1.0016
+				4075	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR646564	5-10	0.0395	0.9977
+				3950	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR646564	>10	0.0479	0.9890
+				83540	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR650708	0.8-1.2	0.0318	1.0000
+				7446	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR650708	1.5-2.5	0.0360	0.9957
+				7368	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR650708	2.5-5	0.0388	0.9928
+				4545	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR650708	5-10	0.0406	0.9909
+				4468	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR650708	>10	0.0531	0.9780
+				13097	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR644531	0.8-1.2	0.2628	1.0000
+				14746	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR644531	1.5-2.5	0.3005	0.9488
+				13584	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR644531	2.5-5	0.3172	0.9261
+				4919	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR644531	5-10	0.3425	0.8919
+				1598	duplicate fraction by ratio (withdup ratio bins; 1-kb windows)				SRR644531	>10	0.3491	0.8829

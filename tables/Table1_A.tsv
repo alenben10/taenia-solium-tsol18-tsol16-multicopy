@@ -1,0 +1,5 @@
+assembly	genotype	accessions	size	nseq	n50	busco	reads	note
+WBPS19 (PRJNA170813)	Mexican reference genotype	BioProject PRJNA170813; publication: PRJNA16816	122.393951	11237	68.027	71.91	SRR522869, SRR524725, SRR522868	reference assembly and gene set
+GCA_001870725.1	Mexican reference genotype	BioProject PRJNA170813; BioSample SAMN01090682	129.649264	12834	165.96	72.53	SRR522869, SRR524725, SRR522868	not applicable
+GCA_002082475.1	Peruvian material	BioProject PRJNA183343; BioSample SAMN01840458	114.43528	17126	39.82	71.17	SRR646564, SRR650708	not applicable
+GCA_002221735.1	Peruvian material	BioProject PRJNA183343; BioSample SAMN03144737	116.377769	17275	44.046	70.65	SRR646564, SRR650708, SRR644531	not independent of GCA_002082475.1

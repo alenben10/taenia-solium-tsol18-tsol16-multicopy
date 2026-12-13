@@ -1,0 +1,124 @@
+{
+ "figure_id": "FigS23",
+ "script": "workflow/18_figures/figS_adhesion_expression.py",
+ "script_sha256": "efff148c8690c2ff21d8463ef065a3fa34d67155e149f0cb451cbfdb9f7c2596",
+ "width_mm": 170.0,
+ "height_mm": 190.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 102.0,
+  "smallest_area_mm": [
+   35.0,
+   61.2
+  ],
+  "words": 20,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "genes per egg RNA evidence class",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "Genes with TPM \u2265 1 (%)",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "libraries (n)",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Castaneda-Carpio et al. 2025",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Orrego et al. 2024",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Wang et al. 2021",
+    "words": 3,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "adhesome_strict": 168
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
+ },
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/integrated/tsol_adhesome_master.tsv",
+   "sha256": "76c896a54b7b0ef7a200df56ab6e9e0b8d974e5d9fa83f267ed971cf3c5d6143",
+   "mtime": 1797177907.2528148
+  },
+  {
+   "path": "results/integrated/adhesome_counts_canonical.tsv",
+   "sha256": "4492dd58201daf62c602e8f40ff4cdde314b48e57d81dc3be18e9352bf547ddf",
+   "mtime": 1797177896.4931061
+  },
+  {
+   "path": "config/adhesion_families.tsv",
+   "sha256": "91bb6a9410bd4bbe5c2796c41fd00e639c9e7555a02cc93414a2cef9fdc58cb6",
+   "mtime": 1797043274.7665737
+  },
+  {
+   "path": "results/expression/gene_stage_summary.tsv",
+   "sha256": "58a3929cac1b6996a4ec88fadfcc5d245c023d253b3a0928433522eb1f5cfba0",
+   "mtime": 1797175845.4294834
+  },
+  {
+   "path": "results/expression/egg_evidence_genes.tsv",
+   "sha256": "80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583",
+   "mtime": 1797175780.2873664
+  },
+  {
+   "path": "manifests/rnaseq_samples.tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": 1797050003.0817716
+  }
+ ],
+ "files": {
+  "data": "FigS23_data.tsv",
+  "pdf": "FigS23.pdf",
+  "svg": "FigS23.svg",
+  "png": "FigS23.png",
+  "tif": "FigS23.tif"
+ },
+ "data_sha256": "fecf06361c3dad9fab5a54ac7d329d35fb1205aba9c1ad9dd8415f71af5ef939",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS23.grey.png",
+  "protan": "previews/FigS23.protan.png",
+  "deutan": "previews/FigS23.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

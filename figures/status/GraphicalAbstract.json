@@ -1,0 +1,102 @@
+{
+ "product_id": "GraphicalAbstract",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "ga_concept_spec",
+   "path": "figures/data/ga_concept_spec.tsv",
+   "kind": "tsv",
+   "sha256": "284f2be109aeaf7c79a1e2d5f29dc97929df51fa498029c19e63c0c0c5ba83cf",
+   "mtime": "2026-12-13T10:34:56-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "figure team (hand-written specification; WP-1, graphical abstract left half)"
+  },
+  {
+   "name": "tsol18_locus_depth",
+   "path": "results/read_based/r2_fig_tsol18_locus_depth.tsv",
+   "kind": "tsv",
+   "sha256": "d56f7f03d2204725c3110f2f9688a1ebdba546ed41f04aaafb80543f3552822b",
+   "mtime": "2026-12-13T10:48:36-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/44_fig_tsol18_locus_data.py"
+  },
+  {
+   "name": "tsol18_locus_features",
+   "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
+   "kind": "tsv",
+   "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
+   "mtime": "2026-12-13T10:48:37-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/44_fig_tsol18_locus_data.py"
+  },
+  {
+   "name": "copy_number_named_loci",
+   "path": "results/read_based/copy_number_cross_library.tsv",
+   "kind": "tsv",
+   "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
+   "mtime": "2026-12-13T10:45:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/16_cross_library.py"
+  },
+  {
+   "name": "variant_fractions_r2",
+   "path": "results/read_based/r2_fig_variant_fractions.tsv",
+   "kind": "tsv",
+   "sha256": "a0c1d378edb05f6fc12d5d14a4c369064d89e69c3c525f31ff5eef8d469f48ac",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04)"
+  },
+  {
+   "name": "joint_copy_number_supported_sets",
+   "path": "results/read_based/r2_copy_number_supported_sets.tsv",
+   "kind": "tsv",
+   "sha256": "edacc49bd3b949efed4171a301296fa0df6e5d115131e26f962445b5dcc05553",
+   "mtime": "2026-12-13T10:51:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/52_joint_copy_number.py (WP2-B, B1; S1-02 with S3-13)"
+  }
+ ],
+ "notes": [],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/graphical_abstract.py",
+ "time": "2026-12-13T11:20:00-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/graphical_abstract",
+ "outputs": [
+  "figures/graphical_abstract/GraphicalAbstract.lint.json",
+  "figures/graphical_abstract/GraphicalAbstract.pdf",
+  "figures/graphical_abstract/GraphicalAbstract.png",
+  "figures/graphical_abstract/GraphicalAbstract.svg",
+  "figures/graphical_abstract/GraphicalAbstract.tif",
+  "figures/graphical_abstract/GraphicalAbstract_1328x531.png",
+  "figures/graphical_abstract/GraphicalAbstract_920x300.png",
+  "figures/graphical_abstract/GraphicalAbstract_data.tsv"
+ ],
+ "superseded": [],
+ "extra_product": true
+}

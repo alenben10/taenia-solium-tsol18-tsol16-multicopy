@@ -64,7 +64,37 @@ REASONS = {
     "n_gap_in_b_site": "the B interval between the flanks contains an N-gap",
     "site_spanned_sequence_divergent": "flanks spanned but the inter-flank B interval is not shorter than the locus; "
                                        "sequence there does not match (replacement, not a deletion)",
+    # round 2: whole-assembly alignment (WGA) required for `absent`
+    "wga_not_spanning": "flank rule says clean deletion, but the whole-assembly alignment does not span the site "
+                        "with the locus deleted (state other than wga_spanned_deletion)",
+    "wga_site_discordant": "flank rule and whole-assembly alignment both say deletion, but at different B sites",
 }
+
+# Whole-assembly alignment (WGA) site states (round 2; CROSS_ASSEMBLY.md "Round 2").  Window W = the A locus
+# footprint F = [start, end] plus --wga-flank bp on each side; WL / WR = the two flank windows.  Only primary
+# alignments (PAF tp:A:P / tp:A:I) are used for spanning; a window is "covered" by an alignment when >= --wga-min-flank-frac
+# of its bases are aligned (CIGAR M/=/X) in that alignment.  Evaluated in this order:
+WGA_STATES = {
+    "wga_not_run": "no whole-assembly alignment given",
+    "wga_n_gap_in_site": "W spanned (one chain or two collinear chains) but the B interval contains an N-gap",
+    "wga_spanned_contiguous": "ONE primary chain covers WL and WR on one B contig and aligns >= --wga-locus-frac of F",
+    "wga_spanned_deletion": "WL and WR collinear on one B contig (one chain, or two chains <= F + max-site-extra apart), "
+                            "< --wga-locus-frac of F aligned, B interval between them < (1 - absent-frac) x |F|, no N",
+    "wga_spanned_two_chains": "WL and WR covered by two collinear chains on one B contig; >= --wga-locus-frac of F aligned",
+    "wga_flanks_collinear_site_unaligned": "WL and WR collinear, F not aligned, but the B interval is not shorter "
+                                           "(replacement / unalignable insertion, not a deletion)",
+    "wga_flanks_discordant": "WL and WR covered by chains on different B contigs / strands / not collinear",
+    "wga_multi": "not spanned; F aligned (>= 0.8) by >= 2 alignments (primary or secondary) = several equivalent B copies",
+    "wga_a_flank_short": "not spanned; the A locus lies < --wga-flank from an A contig end (W cannot be built; "
+                         "wga_locus_aligned_frac still tells whether F itself aligned)",
+    "wga_locus_aligned_partial": "not spanned; >= degraded-min-cov of F aligned by primary chains (a chain ends inside "
+                                 "W, e.g. at a B contig end or a break in the alignment)",
+    "wga_flank_only_one_side": "not spanned; F not aligned; only one of WL / WR covered",
+    "wga_unaligned": "no primary chain covers WL, WR or F",
+}
+WGA_PRESENT_STATES = ("wga_spanned_contiguous", "wga_spanned_two_chains")
+WGA_ABSENT_STATE = "wga_spanned_deletion"
+CROSSASM_MODE = "reciprocal_wga_r2"
 
 
 # ----------------------------------------------------------------------------------------------- IO
@@ -187,6 +217,11 @@ class Params:
     edge_slop: int = 200          # "runs into a B contig end": within this of the end
     collinear_slop: int = 500     # allowed overlap of the two flank alignments in B
     identical_ident: float = 0.98  # nucleotide identity above which a full-length B copy counts as the same sequence
+    wga_flank: int = 1000          # round 2: WGA window = footprint +- this
+    wga_min_flank_frac: float = 0.8  # a WGA flank window is covered if >= this fraction is aligned by one chain
+    wga_locus_frac: float = 0.5    # >= this fraction of the footprint aligned -> locus aligned in the WGA
+    wga_copy_frac: float = 0.8     # an alignment covering >= this fraction of the footprint counts as a WGA copy
+    wga_site_tol: int = 2000       # WGA site and flank-rule site must agree within this (bp) for `absent`
 
 
 def build_queries(loci: pd.DataFrame, genome: dict[str, str], p: Params):
@@ -412,6 +447,20 @@ def classify_locus(ev: dict, p: Params) -> dict:
     if st != "spanned":
         return dict(state="not_assessable", subtype="", reason=st, synteny="", n_copies=0)
     if site["site_len"] < (1 - p.absent_frac) * ev["a_len"]:
+        wga = ev.get("wga")
+        if wga is not None:
+            # round 2 (R1-29): `absent` also needs a contiguous whole-assembly alignment spanning the site with the
+            # locus deleted; otherwise the flank evidence alone is not enough -> not_assessable
+            wst = wga if isinstance(wga, str) else wga.get("wga_state")
+            if wst != WGA_ABSENT_STATE:
+                return dict(state="not_assessable", subtype="", reason="wga_not_spanning", synteny="spanned",
+                            n_copies=0, reason_pre_wga="clean_deletion")
+            if isinstance(wga, dict) and wga.get("wga_contig") is not None and (
+                    wga["wga_contig"] != site["site_contig"]
+                    or abs(wga["wga_site_start"] - site["site_start"]) > p.wga_site_tol
+                    or abs(wga["wga_site_end"] - site["site_end"]) > p.wga_site_tol):
+                return dict(state="not_assessable", subtype="", reason="wga_site_discordant", synteny="spanned",
+                            n_copies=0, reason_pre_wga="clean_deletion")
         return dict(state="absent", subtype="", reason="clean_deletion", synteny="spanned", n_copies=0)
     return dict(state="not_assessable", subtype="", reason="site_spanned_sequence_divergent", synteny="spanned",
                 n_copies=0)
@@ -479,6 +528,175 @@ def reciprocal_links(corr_ab: pd.DataFrame, loci_a: pd.DataFrame, loci_b: pd.Dat
     return out
 
 
+# -------------------------------------------------------------------------------------- whole-assembly alignment
+
+_CG = re.compile(r"(\d+)([MIDNSHP=X])")
+
+
+class WgaRec:
+    """One PAF record of a whole-assembly alignment (query = assembly A, target = assembly B) with its CIGAR.
+
+    Coordinates as in PAF: 0-based half-open.  For a '-' record the CIGAR walks the target forwards and the query
+    backwards from qe - 1 (minimap2 convention)."""
+    __slots__ = ("qname", "qlen", "qs", "qe", "strand", "tname", "tlen", "ts", "te", "tp", "cg", "_bl")
+
+    def __init__(self, qname, qlen, qs, qe, strand, tname, tlen, ts, te, tp="P", cg=""):
+        self.qname, self.qlen, self.qs, self.qe, self.strand = qname, int(qlen), int(qs), int(qe), strand
+        self.tname, self.tlen, self.ts, self.te, self.tp, self.cg = tname, int(tlen), int(ts), int(te), tp, cg
+        self._bl = None
+
+    @property
+    def primary(self) -> bool:
+        return self.tp in ("P", "I")
+
+    def blocks(self):
+        """aligned (M/=/X) blocks as arrays (query offset along the CIGAR walk, target offset, length)."""
+        if self._bl is None:
+            if not self.cg:   # no CIGAR (PAF without -c): treat the record as one gap-free block
+                n = min(self.qe - self.qs, self.te - self.ts)
+                self._bl = (np.array([0]), np.array([0]), np.array([n]))
+            else:
+                qo = to = 0
+                Q, T, L = [], [], []
+                for n, op in _CG.findall(self.cg):
+                    n = int(n)
+                    if op in "M=X":
+                        Q.append(qo); T.append(to); L.append(n); qo += n; to += n
+                    elif op == "I":
+                        qo += n
+                    elif op in "DN":
+                        to += n
+                self._bl = (np.array(Q, dtype=np.int64), np.array(T, dtype=np.int64), np.array(L, dtype=np.int64))
+        return self._bl
+
+    def _walk(self, lo, hi):
+        return (lo - self.qs, hi - self.qs) if self.strand == "+" else (self.qe - hi, self.qe - lo)
+
+    def aligned(self, lo: int, hi: int) -> int:
+        """number of query bases of [lo, hi) (0-based, forward query coordinates) aligned (M) in this record."""
+        lo, hi = max(lo, self.qs), min(hi, self.qe)
+        if hi <= lo:
+            return 0
+        a, b = self._walk(lo, hi)
+        Q, _, L = self.blocks()
+        ov = np.minimum(Q + L, b) - np.maximum(Q, a)
+        return int(ov[ov > 0].sum())
+
+    def project(self, q: int) -> int:
+        """0-based target position of query base q (forward query coordinate; clipped to the record).  A base inside
+        an insertion maps to the last aligned target base before it (in CIGAR-walk order)."""
+        q = min(max(q, self.qs), self.qe - 1)
+        o = q - self.qs if self.strand == "+" else self.qe - 1 - q
+        Q, T, L = self.blocks()
+        i = int(np.searchsorted(Q, o, side="right")) - 1
+        if i < 0:
+            return self.ts
+        if o < Q[i] + L[i]:
+            return int(self.ts + T[i] + (o - Q[i]))
+        return int(self.ts + T[i] + L[i] - 1)
+
+
+def read_wga_paf(path: str | Path, contigs: set | None = None) -> dict[str, list[WgaRec]]:
+    """PAF (plain or .gz) -> {A contig: [WgaRec, ...]} (all records, primary and secondary)."""
+    op = gzip.open if str(path).endswith(".gz") else open
+    out: dict[str, list[WgaRec]] = {}
+    with op(path, "rt") as fh:
+        for ln in fh:
+            f = ln.rstrip("\n").split("\t")
+            if len(f) < 12 or (contigs is not None and f[0] not in contigs):
+                continue
+            tags = {t[:2]: t[5:] for t in f[12:] if len(t) > 5 and t[2] == ":"}
+            out.setdefault(f[0], []).append(WgaRec(f[0], f[1], f[2], f[3], f[4], f[5], f[6], f[7], f[8],
+                                                   tags.get("tp", "P"), tags.get("cg", "")))
+    return out
+
+
+def wga_records_from_lines(lines) -> dict[str, list[WgaRec]]:
+    """same as read_wga_paf for in-memory PAF lines (tests)."""
+    out: dict[str, list[WgaRec]] = {}
+    for ln in lines:
+        f = ln.rstrip("\n").split("\t")
+        if len(f) < 12:
+            continue
+        tags = {t[:2]: t[5:] for t in f[12:] if len(t) > 5 and t[2] == ":"}
+        out.setdefault(f[0], []).append(WgaRec(f[0], f[1], f[2], f[3], f[4], f[5], f[6], f[7], f[8],
+                                               tags.get("tp", "P"), tags.get("cg", "")))
+    return out
+
+
+def wga_site_state(recs: list[WgaRec], start: int, end: int, contig_len: int, gaps_b: dict, p: Params) -> dict:
+    """WGA state of the A locus [start, end] (1-based inclusive) on an A contig of length contig_len, from the
+    whole-assembly alignment records of that contig.  See WGA_STATES for the definitions and their order."""
+    W = p.wga_flank
+    F0 = (start - 1, end)                       # 0-based half-open footprint
+    WL, WR = (start - 1 - W, start - 1), (end, end + W)
+    flen = end - start + 1
+    need = p.wga_min_flank_frac * W
+    a_short = start - 1 < W or contig_len - end < W
+    out = dict(wga_state="wga_unaligned", wga_contig=None, wga_strand=None, wga_site_start=np.nan,
+               wga_site_end=np.nan, wga_site_len_b=np.nan, wga_site_n_bp=np.nan, wga_locus_aligned_frac=0.0,
+               wga_n_copies=0, wga_n_chains=0)
+    near = [r for r in recs if r.qe > WL[0] and r.qs < WR[1]]
+    prim = [r for r in near if r.primary]
+    out["wga_n_copies"] = sum(1 for r in near if r.aligned(*F0) >= p.wga_copy_frac * flen)
+    lf_union = min(1.0, sum(r.aligned(*F0) for r in prim) / flen)
+    out["wga_locus_aligned_frac"] = round(lf_union, 4)
+
+    def finish(state, rl, rr, tl, tr, w_lo, w_hi, lf, n_chains):
+        """tl / tr: 0-based B positions of the last base of WL and the first base of WR."""
+        lo, hi = sorted((tl, tr))
+        gap = hi - lo - 1
+        site_len = max(0, gap)
+        wlo, whi = sorted((w_lo, w_hi))
+        nbp = overlap_bp([(wlo + 1, whi + 1)], gaps_b.get(rl.tname, []))
+        out.update(wga_contig=rl.tname, wga_strand=rl.strand, wga_site_start=lo + 2, wga_site_end=hi,
+                   wga_site_len_b=site_len, wga_site_n_bp=nbp, wga_locus_aligned_frac=round(min(1.0, lf), 4),
+                   wga_n_chains=n_chains)
+        if nbp > 0:
+            out["wga_state"] = "wga_n_gap_in_site"
+        elif lf >= p.wga_locus_frac:
+            out["wga_state"] = state
+        elif site_len < (1 - p.absent_frac) * flen:
+            out["wga_state"] = "wga_spanned_deletion"
+        else:
+            out["wga_state"] = "wga_flanks_collinear_site_unaligned"
+        return out
+
+    Ls = Rs = []
+    if not a_short:
+        both = [r for r in prim if r.aligned(*WL) >= need and r.aligned(*WR) >= need]
+        if both:
+            r = max(both, key=lambda x: (x.aligned(*F0), x.aligned(*WL) + x.aligned(*WR)))
+            return finish("wga_spanned_contiguous", r, r, r.project(start - 2), r.project(end),
+                          r.project(WL[0]), r.project(WR[1] - 1), r.aligned(*F0) / flen, 1)
+        Ls = [r for r in prim if r.aligned(*WL) >= need]
+        Rs = [r for r in prim if r.aligned(*WR) >= need]
+        if Ls and Rs:
+            rl = max(Ls, key=lambda x: x.aligned(*WL))
+            rr = max(Rs, key=lambda x: x.aligned(*WR))
+            tl, tr = rl.project(start - 2), rr.project(end)
+            gap = (tr - tl - 1) if rl.strand == "+" else (tl - tr - 1)
+            if rl.tname != rr.tname or rl.strand != rr.strand or gap < -p.collinear_slop or \
+                    gap > flen + p.max_site_extra:
+                out.update(wga_state="wga_flanks_discordant", wga_contig=rl.tname, wga_strand=rl.strand, wga_n_chains=2)
+                return out
+            return finish("wga_spanned_two_chains", rl, rr, tl, tr, rl.project(WL[0]), rr.project(WR[1] - 1),
+                          (rl.aligned(*F0) + rr.aligned(*F0)) / flen, 2)
+    best = max(prim, key=lambda x: x.aligned(*F0)) if prim else None
+    if best is not None and best.aligned(*F0) > 0:
+        out.update(wga_contig=best.tname, wga_strand=best.strand)
+    if out["wga_n_copies"] >= 2:
+        out["wga_state"] = "wga_multi"
+    elif a_short:
+        out["wga_state"] = "wga_a_flank_short"
+    elif lf_union >= p.degraded_min_cov:
+        out["wga_state"] = "wga_locus_aligned_partial"
+    elif Ls or Rs:
+        r = (Ls or Rs)[0]
+        out.update(wga_state="wga_flank_only_one_side", wga_contig=r.tname, wga_strand=r.strand)
+    return out
+
+
 # -------------------------------------------------------------------------------------- tools
 
 def tool(name: str, env: str) -> str:
@@ -510,7 +728,9 @@ def miniprot_map(target, prot_fa, out_paf, log):
 def correspond(loci_a: pd.DataFrame, genome_a: dict, genome_b_path: str, workdir: Path, name_a: str, name_b: str,
                p: Params, protein_a: str | None = None, target_b_nuc: str | None = None,
                target_b_prot: str | None = None, gaps_b: dict | None = None, preset: str = "asm10",
-               log: Path | None = None) -> pd.DataFrame:
+               log: Path | None = None, wga: dict | None = None, wga_sens: dict | None = None) -> pd.DataFrame:
+    """wga / wga_sens: {A contig: [WgaRec]} of the whole-assembly alignment A -> B (decision: wga, e.g. asm5;
+    sensitivity: wga_sens, e.g. asm10).  Without wga the round-1 decision is used (wga_state = wga_not_run)."""
     workdir.mkdir(parents=True, exist_ok=True)
     log = log or workdir / f"{name_a}__vs__{name_b}.log"
     recs, info = build_queries(loci_a, genome_a, p)
@@ -549,7 +769,15 @@ def correspond(loci_a: pd.DataFrame, genome_a: dict, genome_b_path: str, workdir
                   repeat_or_lc=bool(getattr(r, "repeat_like", False)) or bool(getattr(r, "low_complexity", False)),
                   a_frameshift=bool(getattr(r, "frame_shift_or_stop", False)),
                   a_len=int(r.end) - int(r.start) + 1, nuc=nuc, prot=prot, site=site)
-        c = classify_locus(ev, p)
+        c0 = classify_locus(ev, p)                                   # flank / placement evidence only (round 1)
+        clen_a = inf.get("contig_len_a", 0)
+        w5 = wga_site_state(wga.get(r.contig, []), int(r.start), int(r.end), clen_a, gaps_b, p) if wga is not None \
+            else dict(wga_state="wga_not_run")
+        w10 = wga_site_state(wga_sens.get(r.contig, []), int(r.start), int(r.end), clen_a, gaps_b, p) \
+            if wga_sens is not None else None
+        c = classify_locus({**ev, "wga": w5}, p) if wga is not None else c0
+        c10 = classify_locus({**ev, "wga": w10}, p) if w10 is not None else None
+        c.pop("reason_pre_wga", None)
         bn = next((x for x in nuc if x["ident"] >= p.min_nuc_ident), nuc[0] if nuc else None)
         bp = prot[0] if prot else None
         best = bn if (bn and bn["exon_cov"] >= p.degraded_min_cov) else (bp if bp and bp["ident"] >= p.min_prot_ident else None)
@@ -576,6 +804,13 @@ def correspond(loci_a: pd.DataFrame, genome_a: dict, genome_b_path: str, workdir
         row.update(site_status=site["site_status"], site_contig=site["site_contig"], site_start=site["site_start"],
                    site_end=site["site_end"], site_len_b=site["site_len"], site_n_bp=site["site_n_bp"])
         row["len_ratio_b_over_a"] = round(site["site_len"] / row["length_nt"], 4) if site["site_len"] == site["site_len"] else np.nan
+        row.update(state_flank_rule=c0["state"], reason_flank_rule=c0["reason"])
+        for k in ("wga_state", "wga_contig", "wga_strand", "wga_site_start", "wga_site_end", "wga_site_len_b",
+                  "wga_site_n_bp", "wga_locus_aligned_frac", "wga_n_copies", "wga_n_chains"):
+            row[k] = w5.get(k, np.nan if k not in ("wga_state",) else "wga_not_run")
+        row["wga_asm10_state"] = w10["wga_state"] if w10 is not None else "wga_not_run"
+        row["state_if_wga_asm10"] = c10["state"] if c10 is not None else ""
+        row["reason_if_wga_asm10"] = c10["reason"] if c10 is not None else ""
         rows.append(row)
     out = pd.DataFrame(rows)
     out["subtype"] = np.where(out.state.str.startswith("present") & (out.subtype == ""), "sequence_only_no_locus_table",
@@ -584,8 +819,11 @@ def correspond(loci_a: pd.DataFrame, genome_a: dict, genome_b_path: str, workdir
     return out
 
 
-PASS = ["clean", "high_confidence", "adhesome_set", "family", "domain_family", "annotation_status", "repeat_like",
-        "low_complexity", "self_only", "partial_at_contig_edge", "frame_shift_or_stop", "mito_contig"]
+PASS = ["clean", "high_confidence", "domain_confirmed", "domain_confirmed_set", "family_locus", "locus_rule_id",
+        "annotation_status", "repeat_like", "low_complexity", "self_only", "partial_at_contig_edge",
+        "frame_shift_or_stop", "mito_contig",
+        # round-1 columns, passed through only when the loci table still has them
+        "adhesome_set", "family", "domain_family"]
 
 
 def best_placements_back(loci_b, genome_b, genome_a_target, workdir, name_b, name_a, p, preset):
@@ -611,19 +849,25 @@ def best_placements_back(loci_b, genome_b, genome_a_target, workdir, name_b, nam
     return pd.DataFrame(rows, columns=["locus_id", "contig", "start", "end", "strand"])
 
 
-def summarise(corr: pd.DataFrame, pilot: set | None = None, family_col: str = "family") -> pd.DataFrame:
-    """state x reason counts for subsets all / clean / high_confidence / adhesome_set / each family, split by region."""
+SUBSETS = ("clean", "high_confidence", "domain_confirmed_set", "adhesome_set")
+
+
+def summarise(corr: pd.DataFrame, pilot: set | None = None, family_col: str | None = None,
+              subsets: tuple = SUBSETS) -> pd.DataFrame:
+    """state x reason counts for subsets all + `subsets` (boolean columns present in corr), split by region
+    (all / pilot / rest; only `all` when no pilot contigs are given).  Per-family subsets only with family_col
+    (round 2: off for anything that goes to results/ -- the paper reports no per-family locus counts)."""
     c = corr.copy()
     c["region"] = np.where(c.contig.isin(pilot or set()), "pilot", "rest")
-    subsets = {"all": np.ones(len(c), bool)}
-    for col in ("clean", "high_confidence", "adhesome_set"):
+    sets0 = {"all": np.ones(len(c), bool)}
+    for col in subsets:
         if col in c:
-            subsets[col] = c[col].fillna(False).astype(bool).values
+            sets0[col] = _as_bool(c[col]).values
     rows = []
-    for region in ("all", "pilot", "rest"):
+    for region in (("all", "pilot", "rest") if pilot else ("all",)):
         rm = np.ones(len(c), bool) if region == "all" else (c.region == region).values
-        sets = dict(subsets)
-        if family_col in c:
+        sets = dict(sets0)
+        if family_col and family_col in c:
             for f in sorted(c[family_col].dropna().unique()):
                 sets[f"family:{f}"] = (c[family_col] == f).values
         for sname, m in sets.items():
@@ -640,19 +884,119 @@ def summarise(corr: pd.DataFrame, pilot: set | None = None, family_col: str = "f
     return pd.DataFrame(rows)
 
 
-def presence_matrix(tables: list[pd.DataFrame]) -> pd.DataFrame:
-    """wide matrix: one row per A locus, state__<B>, reason__<B>, subtype__<B>, locus_id__<B>."""
+def _as_bool(s: pd.Series) -> pd.Series:
+    if s.dtype == bool:
+        return s
+    return s.map(lambda v: str(v).strip().lower() in ("true", "1", "yes")).astype(bool)
+
+
+def wga_concordance(corr: pd.DataFrame, subsets: tuple = SUBSETS) -> pd.DataFrame:
+    """placement/flank state (final) x WGA state, per subset: concordance of the two lines of evidence."""
+    rows = []
+    sets = {"all": np.ones(len(corr), bool)}
+    for col in subsets:
+        if col in corr:
+            sets[col] = _as_bool(corr[col]).values
+    for sname, m in sets.items():
+        sub = corr[m]
+        n = len(sub)
+        if n == 0:
+            continue
+        for (st, ws), k in sub.groupby(["state", "wga_state"]).size().items():
+            agree = ("concordant" if (st.startswith("present") and ws in WGA_PRESENT_STATES) or
+                     (st == "absent" and ws == WGA_ABSENT_STATE) else
+                     "discordant" if (st.startswith("present") and ws == WGA_ABSENT_STATE) or
+                     (st == "absent" and ws in WGA_PRESENT_STATES) else "uninformative")
+            rows.append(dict(subset=sname, n_loci=n, state=st, wga_state=ws, n=int(k), frac=round(k / n, 4),
+                             evidence=agree))
+    return pd.DataFrame(rows)
+
+
+MATRIX_BASE = ["locus_id", "contig", "start", "end", "strand", "high_confidence", "domain_confirmed_set",
+               "family_locus", "locus_rule_id"]
+
+
+def presence_matrix(tables: list[pd.DataFrame], loci_a: pd.DataFrame | None = None,
+                    mode: str | None = None) -> pd.DataFrame:
+    """wide matrix: one row per A locus; per B: state__, reason__, subtype__, reciprocal__, locus_id__, wga__ (when
+    the tables have them); n_present (= present + present_degraded, as in round 1), n_present_degraded (subset of
+    n_present), n_absent, n_not_assessable.  With loci_a the A columns MATRIX_BASE (+ crossasm_mode) come first."""
     out = None
     for t in tables:
         b = t.assembly_b.iloc[0]
-        w = t[["locus_id", "state", "reason", "subtype", "locus_id_b"]].rename(columns={
-            "state": f"state__{b}", "reason": f"reason__{b}", "subtype": f"subtype__{b}", "locus_id_b": f"locus_id__{b}"})
+        ren = {"state": f"state__{b}", "reason": f"reason__{b}", "subtype": f"subtype__{b}",
+               "reciprocal": f"reciprocal__{b}", "locus_id_b": f"locus_id__{b}", "wga_state": f"wga__{b}"}
+        keep = [k for k in ren if k in t.columns]
+        w = t[["locus_id"] + keep].rename(columns=ren)
+        if f"reciprocal__{b}" in w:
+            w[f"reciprocal__{b}"] = _as_bool(w[f"reciprocal__{b}"])
         out = w if out is None else out.merge(w, on="locus_id", how="outer")
+    if loci_a is not None:
+        base = loci_a[[c for c in MATRIX_BASE if c in loci_a.columns]].copy()
+        if mode:
+            base["crossasm_mode"] = mode
+        out = base.merge(out, on="locus_id", how="left")
     sc = [c for c in out.columns if c.startswith("state__")]
     out["n_present"] = out[sc].apply(lambda r: sum(str(v).startswith("present") for v in r), axis=1)
+    out["n_present_degraded"] = (out[sc] == "present_degraded").sum(axis=1)
     out["n_absent"] = (out[sc] == "absent").sum(axis=1)
     out["n_not_assessable"] = (out[sc] == "not_assessable").sum(axis=1)
     return out
+
+
+def cp_upper(k: int, n: int, conf: float = 0.95) -> float:
+    """exact one-sided Clopper-Pearson upper confidence bound for k events in n trials (k = 0: 1 - (1-conf)^(1/n))."""
+    if n <= 0:
+        return float("nan")
+    if k <= 0:
+        return 1.0 - (1.0 - conf) ** (1.0 / n)
+    if k >= n:
+        return 1.0
+    from scipy.stats import beta
+    return float(beta.ppf(conf, k + 1, n - k))
+
+
+CALIB_SUBSETS = ("all", "clean", "high_confidence", "domain_confirmed_set")
+
+
+def calibration(corr: pd.DataFrame, subsets: tuple = CALIB_SUBSETS) -> pd.DataFrame:
+    """same-isolate calibration rows for one direction (A -> B): every `absent` between two assemblies of one isolate
+    lineage is a method / assembly error, so absent / assessable is the false-absent rate."""
+    a, b = corr.assembly_a.iloc[0], corr.assembly_b.iloc[0]
+    rows = []
+    for sname in subsets:
+        m = np.ones(len(corr), bool) if sname == "all" else _as_bool(corr[sname]).values if sname in corr else None
+        if m is None:
+            continue
+        s = corr[m]
+        n = len(s)
+        k = {st: int((s.state == st).sum()) for st in STATES}
+        assess = k["present"] + k["present_degraded"] + k["absent"]
+        pres = s.state.astype(str).str.startswith("present").astype(bool)
+        rec = _as_bool(s.reciprocal) if "reciprocal" in s else pd.Series(False, index=s.index)
+        nlb = s.n_loci_b.fillna(0).astype(int) if "n_loci_b" in s else pd.Series(0, index=s.index)
+        placed = (s.best_contig_b.apply(lambda x: isinstance(x, str)).astype(bool) if "best_contig_b" in s else pres)
+        n_pres = int(pres.sum())
+        row = dict(direction=f"{a}__vs__{b}", assembly_a=a, assembly_b=b, subset=sname, n_loci=n,
+                   present=k["present"], present_degraded=k["present_degraded"], absent=k["absent"],
+                   not_assessable=k["not_assessable"], assessable=assess,
+                   false_absent_rate=round(k["absent"] / assess, 6) if assess else np.nan,
+                   false_absent_ub95=round(cp_upper(k["absent"], assess), 6) if assess else np.nan,
+                   frac_not_assessable=round(k["not_assessable"] / n, 6) if n else np.nan,
+                   absent_flank_rule_only=int((s.state_flank_rule == "absent").sum()) if "state_flank_rule" in s else np.nan,
+                   absent_if_wga_asm10=int((s.state_if_wga_asm10 == "absent").sum()) if "state_if_wga_asm10" in s else np.nan,
+                   n_present_any=n_pres,
+                   reciprocal=int((pres & rec).sum()),
+                   locus_in_b_not_reciprocal=int((pres & ~rec & (nlb > 0)).sum()),
+                   sequence_only_no_locus_in_b=int((pres & (nlb == 0) & placed).sum()),
+                   present_no_placement_coords=int((pres & ~placed).sum()))
+        row["reciprocal_frac_of_present"] = round(row["reciprocal"] / n_pres, 6) if n_pres else np.nan
+        if "wga_state" in s:
+            row["wga_spanned_contiguous"] = int((s.wga_state == "wga_spanned_contiguous").sum())
+            row["present_and_wga_present"] = int((pres & s.wga_state.isin(WGA_PRESENT_STATES)).sum())
+            row["present_and_wga_deletion"] = int((pres & (s.wga_state == WGA_ABSENT_STATE)).sum())
+        rows.append(row)
+    return pd.DataFrame(rows)
 
 
 def edge_table(loci: pd.DataFrame, contig_len: dict) -> pd.DataFrame:
@@ -662,6 +1006,56 @@ def edge_table(loci: pd.DataFrame, contig_len: dict) -> pd.DataFrame:
     d["dist_right"] = d.contig_len - d.end
     d["dist_end_min"] = d[["dist_left", "dist_right"]].min(axis=1)
     return d
+
+
+SAME_ISOLATE = frozenset({"tsol_wbps", "tsol_mex"})   # WBPS19 and GCA_001870725.1: one isolate lineage (TsM)
+
+
+def key_number_rows(corr: pd.DataFrame, short: dict, source: str) -> list[dict]:
+    """rows for results/loci_next/r2_key_numbers.tsv for one ordered pair (subsets all and high_confidence)."""
+    a, b = corr.assembly_a.iloc[0], corr.assembly_b.iloc[0]
+    cal = calibration(corr, subsets=("all", "high_confidence")).set_index("subset")
+    same = {a, b} <= SAME_ISOLATE
+    rows = []
+    for sname, tag, label in (("all", "", "all loci"), ("high_confidence", "_hc", "high_confidence loci")):
+        if sname not in cal.index:
+            continue
+        r = cal.loc[sname]
+        pre = f"crossasm_{short.get(a, a)}_vs_{short.get(b, b)}{tag}"
+        what = f"{a} loci ({label}, fixed rule) placed in {b} (cross_assembly.py, mode {CROSSASM_MODE})"
+        vals = [("n_loci", int(r.n_loci), f"{what}: number of loci"),
+                ("present", int(r.present), f"{what}: state present"),
+                ("present_degraded", int(r.present_degraded), f"{what}: state present_degraded"),
+                ("absent", int(r.absent), f"{what}: state absent (flank-spanned clean deletion AND whole-assembly "
+                                          f"alignment wga_spanned_deletion)"),
+                ("not_assessable", int(r.not_assessable), f"{what}: state not_assessable"),
+                ("not_assessable_frac", round(float(r.frac_not_assessable), 4),
+                 f"{what}: fraction not_assessable"),
+                ("absent_ub95", round(float(r.false_absent_ub95), 6),
+                 f"{what}: one-sided 95 % Clopper-Pearson upper bound of absent / assessable"),
+                ("reciprocal_frac", round(float(r.reciprocal_frac_of_present), 4),
+                 f"{what}: fraction of present/present_degraded loci whose best B placement overlaps a B locus that "
+                 f"maps back onto the A locus with consistent strand (reciprocal locus pair)")]
+        if same:
+            vals.append(("false_absent_ub95", round(float(r.false_absent_ub95), 6),
+                         f"{what}: same isolate lineage, so every absent call is a method/assembly error; one-sided "
+                         f"95 % Clopper-Pearson upper bound of the false-absent rate absent / assessable"))
+        for k, v, d in vals:
+            val = str(int(v)) if isinstance(v, (int, np.integer)) else f"{float(v):.6g}"
+            rows.append(dict(name=f"{pre}_{k}", value=val, definition=d, source_file=source))
+    return rows
+
+
+def _write_tsv(df: pd.DataFrame, path) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    df.to_csv(tmp, sep="\t", index=False)
+    os.replace(tmp, path)
+
+
+def _read_loci(path) -> pd.DataFrame:
+    return pd.read_csv(path, sep="\t", low_memory=False)
 
 
 def main(argv=None):
@@ -678,17 +1072,51 @@ def main(argv=None):
     a.add_argument("--index-a", help="prebuilt minimap2 index of A for the B->A back-placement")
     a.add_argument("--ids", help="file with A locus_ids to restrict to"); a.add_argument("--preset", default="asm10")
     a.add_argument("--pilot-contigs"); a.add_argument("--summary-out")
+    a.add_argument("--wga-paf", help="round 2: whole-assembly alignment A (query) -> B (target), PAF with cg "
+                                     "(minimap2 -c), plain or .gz; makes `absent` require wga_spanned_deletion")
+    a.add_argument("--wga-paf-sens", help="sensitivity WGA (e.g. asm10): reported as wga_asm10_state / "
+                                          "state_if_wga_asm10, not used for the decision")
+    a.add_argument("--concordance-out", help="placement state x WGA state table (needs --wga-paf)")
+    a.add_argument("--family-summaries", action="store_true",
+                   help="add per-family subsets to the summary (off: no per-family locus counts in results/)")
     for k, v in asdict(Params()).items():
         a.add_argument(f"--{k.replace('_', '-')}", type=type(v), default=v)
     m = sp.add_parser("matrix")
     m.add_argument("--tables", nargs="+", required=True); m.add_argument("--out", required=True)
+    m.add_argument("--loci-a", help="A loci table: adds the A columns of the round-2 contract first")
+    m.add_argument("--mode", default=None, help=f"crossasm_mode value (round 2: {CROSSASM_MODE})")
+    c = sp.add_parser("calibrate", help="same-isolate calibration table from correspondence tables (both directions)")
+    c.add_argument("--tables", nargs="+", required=True); c.add_argument("--out", required=True)
+    k = sp.add_parser("keynumbers", help="key-number rows (name value definition source_file) for upsert-tsv")
+    k.add_argument("--tables", nargs="+", required=True); k.add_argument("--out", required=True)
+    k.add_argument("--short", action="append", default=[], help="dataset=short name, e.g. tsol_wbps=wbps")
+    k.add_argument("--source", default="results/loci_next/crossasm/calibration_same_isolate.tsv")
     e = sp.add_parser("edges")
     e.add_argument("--loci-a", required=True); e.add_argument("--genome-a", required=True)
     e.add_argument("--out", required=True)
     args = ap.parse_args(argv)
 
+    if args.cmd == "keynumbers":
+        short = dict(x.split("=", 1) for x in args.short)
+        rows = []
+        for t in args.tables:
+            corr = pd.read_csv(t, sep="\t", low_memory=False)
+            a, b = corr.assembly_a.iloc[0], corr.assembly_b.iloc[0]
+            src = args.source if {a, b} <= SAME_ISOLATE else f"results/loci_next/crossasm/{a}__vs__{b}.summary.tsv"
+            rows += key_number_rows(corr, short, src)
+        _write_tsv(pd.DataFrame(rows, columns=["name", "value", "definition", "source_file"]), args.out)
+        return
+
     if args.cmd == "matrix":
-        presence_matrix([pd.read_csv(t, sep="\t") for t in args.tables]).to_csv(args.out, sep="\t", index=False)
+        loci_a = _read_loci(args.loci_a) if args.loci_a else None
+        _write_tsv(presence_matrix([pd.read_csv(t, sep="\t", low_memory=False) for t in args.tables], loci_a,
+                                   args.mode), args.out)
+        return
+    if args.cmd == "calibrate":
+        cal = pd.concat([calibration(pd.read_csv(t, sep="\t", low_memory=False)) for t in args.tables],
+                        ignore_index=True)
+        _write_tsv(cal, args.out)
+        print(cal.to_string(index=False))
         return
     if args.cmd == "edges":
         loci = pd.read_csv(args.loci_a, sep="\t")
@@ -707,7 +1135,7 @@ def main(argv=None):
         return
 
     p = Params(**{k: getattr(args, k) for k in asdict(Params())})
-    loci = pd.read_csv(args.loci_a, sep="\t")
+    loci = _read_loci(args.loci_a)
     if args.ids:
         keep = set(Path(args.ids).read_text().split())
         loci = loci[loci.locus_id.isin(keep)].copy()
@@ -716,10 +1144,14 @@ def main(argv=None):
     ga = read_fasta(args.genome_a)
     gb = read_fasta(args.genome_b)
     gaps_b = {c: n_gaps(s) for c, s in gb.items()}
+    contigs_a = set(loci.contig)
+    wga = read_wga_paf(args.wga_paf, contigs_a) if args.wga_paf else None
+    wga_sens = read_wga_paf(args.wga_paf_sens, contigs_a) if args.wga_paf_sens else None
     corr = correspond(loci, ga, args.genome_b, out, args.name_a, args.name_b, p, protein_a=args.protein_a,
-                      target_b_nuc=args.index_b, target_b_prot=args.miniprot_index_b, gaps_b=gaps_b, preset=args.preset)
+                      target_b_nuc=args.index_b, target_b_prot=args.miniprot_index_b, gaps_b=gaps_b, preset=args.preset,
+                      wga=wga, wga_sens=wga_sens)
     if args.loci_b:
-        lb = pd.read_csv(args.loci_b, sep="\t")
+        lb = _read_loci(args.loci_b)
         back = best_placements_back(lb, gb, args.index_a or args.genome_a, out, args.name_b, args.name_a, p, args.preset)
         corr = reciprocal_links(corr, loci, lb, back)
     for c in PASS:
@@ -727,12 +1159,18 @@ def main(argv=None):
             corr[c] = corr.locus_id.map(loci.set_index("locus_id")[c])
     pilot = set(Path(args.pilot_contigs).read_text().split()) if args.pilot_contigs else set()
     corr["region"] = np.where(corr.contig.isin(pilot), "pilot", "rest")
+    corr["crossasm_mode"] = CROSSASM_MODE if (args.wga_paf and args.loci_b) else \
+        ("placement_wga" if args.wga_paf else ("placement_reciprocal" if args.loci_b else "placement"))
     fn = out / f"{args.name_a}__vs__{args.name_b}.locus_correspondence.tsv"
-    corr.to_csv(fn, sep="\t", index=False)
-    s = summarise(corr, pilot)
-    s.to_csv(args.summary_out or out / f"{args.name_a}__vs__{args.name_b}.summary.tsv", sep="\t", index=False)
+    s = summarise(corr, pilot, family_col="family_locus" if args.family_summaries else None)
+    _write_tsv(s, args.summary_out or out / f"{args.name_a}__vs__{args.name_b}.summary.tsv")
+    if args.concordance_out and args.wga_paf:
+        _write_tsv(wga_concordance(corr), args.concordance_out)
+    _write_tsv(corr, fn)        # written last: its presence marks a finished run
     print(fn)
     print(corr.groupby(["state", "reason"]).size().to_string())
+    if args.wga_paf:
+        print(corr.groupby(["state", "wga_state"]).size().to_string())
 
 
 if __name__ == "__main__":

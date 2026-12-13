@@ -1,0 +1,207 @@
+figure	panel	genome	element	contig	start	end	contig_length	segment	strand	read_support	identity	unit_positions	j_homology	source	locus	row	x_offset_kb	padding_bp	value	q_start	q_end	aln_columns	n	length_bp	reads	reads_mapq20	label	units	measure	reads_total	molecules	reads_spanning_left_edge	reads_spanning_right_edge	species	unit_hits_minimap2	unit_length_hits	section	quantity	technology	method	estimate	null_or_interval	definition
+Fig3	A	tsol_wbps	contig end	pathogen_TSM_contig_01408	1.0	1.0	18098.0																																				
+Fig3	A	tsol_wbps	contig end	pathogen_TSM_contig_01408	18098.0	18098.0	18098.0																																				
+Fig3	A	tsol_wbps	unit	pathogen_TSM_contig_01408	1.0	5363.0		tsol_unit hit (unit-length (>= 90 % of probe))	+	assembly only	1.0	1-5363		unit-probe hits																													
+Fig3	A	tsol_wbps	flank	pathogen_TSM_contig_01408	5365.0	18098.0		tsol_flank hit (flank segment)	+	assembly only	1.0	2-12735		unit-probe hits																													
+Fig3	A	tsol_wbps	18K-type gene model	pathogen_TSM_contig_01408	1843.0	2986.0			+						tsol_wbps:L050																												
+Fig3	A	tsol_wbps	window	pathogen_TSM_contig_01408	1.0	18098.0	18098.0									0.0	0.0	1000.0																									
+Fig3	A	tsag	contig end	Scaffold00136	189305.0	189305.0	189305.0																																				
+Fig3	A	tsag	partial	Scaffold00136	188097.0	189113.0		partial unit	-	assembly only	0.8989	T. solium 4336-5354; T. multiceps frame 4323-5357 (id 0.968 to the T. multiceps unit)		architecture table																													
+Fig3	A	tsag	other	Scaffold00136	188055.0	188096.0		other (no T. solium unit/flank homology)		assembly only				architecture table																													
+Fig3	A	tsag	unit	Scaffold00136	182593.0	188054.0		unit	-	assembly only	0.8668	T. solium 2-5360; T. multiceps frame 1-5363 (id 0.946 to the T. multiceps unit)		architecture table																													
+Fig3	A	tsag	J	Scaffold00136	177824.0	182592.0		other (no T. solium unit/flank homology)		assembly only			aligned to the T. multiceps J over 4749 bp at 0.951	architecture table																													
+Fig3	A	tsag	flank	Scaffold00136	164690.0	177823.0		flank homolog	-	assembly only	0.7727			architecture table																													
+Fig3	A	tsag	other	Scaffold00136	159714.0	164689.0		other (no T. solium unit/flank homology)		assembly only				architecture table																													
+Fig3	A	tsag	flank	Scaffold00136	158937.0	159713.0		flank homolog	-	assembly only	0.8483			architecture table																													
+Fig3	A	tsag	18K-type gene model	Scaffold00136	184845.0	186252.0			-						tsag:L115																												
+Fig3	A	tsag	window	Scaffold00136	157937.0	189305.0	189305.0									1.0	0.0	1000.0																									
+Fig3	A	tsag	scaffolds in the row																1.0																								
+Fig3	A	tasi	contig end	Scaffold01640	1.0	1.0	10330.0																																				
+Fig3	A	tasi	contig end	Scaffold01640	10330.0	10330.0	10330.0																																				
+Fig3	A	tasi	partial	Scaffold01640	1.0	910.0		partial unit	-	assembly only	0.8925	T. solium 3815-4725; T. multiceps frame 3756-4728 (id 0.962 to the T. multiceps unit)		architecture table																													
+Fig3	A	tasi	other	Scaffold01640	911.0	1062.0		other (no T. solium unit/flank homology)		assembly only				architecture table																													
+Fig3	A	tasi	unit	Scaffold01640	1063.0	6274.0		unit	+	assembly only	0.8779	T. solium 174-5360; T. multiceps frame 169-5363 (id 0.961 to the T. multiceps unit)		architecture table																													
+Fig3	A	tasi	J	Scaffold01640	6275.0	10330.0		scaffold end		assembly only			aligned to the T. multiceps J over 4032 bp at 0.952	architecture table																													
+Fig3	A	tasi	18K-type gene model	Scaffold01640	2661.0	4068.0			+						tasi:L294																												
+Fig3	A	tasi	window	Scaffold01640	1.0	10330.0	10330.0									2.0	0.0	1000.0																									
+Fig3	A	tasi	contig end	Scaffold00375	68369.0	68369.0	68369.0																																				
+Fig3	A	tasi	partial	Scaffold00375	67890.0	68369.0		partial unit	-	assembly only	0.9208	T. solium 4883-5363; T. multiceps frame 4887-5366 (id 0.977 to the T. multiceps unit)		architecture table																													
+Fig3	A	tasi	other	Scaffold00375	67889.0	67889.0		other (no T. solium unit/flank homology)		assembly only				architecture table																													
+Fig3	A	tasi	partial	Scaffold00375	62899.0	67888.0		partial unit	-	assembly only	0.8344	T. solium 2-4725; T. multiceps frame 1-4728 (id 0.913 to the T. multiceps unit)		architecture table																													
+Fig3	A	tasi	other	Scaffold00375	62892.0	62898.0		other (no T. solium unit/flank homology)		assembly only				architecture table																													
+Fig3	A	tasi	partial	Scaffold00375	61523.0	62891.0		partial unit	-	assembly only	0.8899	T. solium 3815-5184		architecture table																													
+Fig3	A	tasi	J	Scaffold00375	56706.0	61522.0		other (no T. solium unit/flank homology)		assembly only			aligned to the T. multiceps J over 4785 bp at 0.953	architecture table																													
+Fig3	A	tasi	flank	Scaffold00375	43965.0	56705.0		flank homolog	-	assembly only	0.787			architecture table																													
+Fig3	A	tasi	18K-type gene model	Scaffold00375	64491.0	65898.0			-						tasi:L195																												
+Fig3	A	tasi	window	Scaffold00375	42965.0	68369.0	68369.0									2.0	14.329	1000.0																									
+Fig3	A	tasi	contig end	Scaffold03730	1.0	1.0	2040.0																																				
+Fig3	A	tasi	contig end	Scaffold03730	2040.0	2040.0	2040.0																																				
+Fig3	A	tasi	partial	Scaffold03730	68.0	2035.0		tsol_unit hit (partial)	-	assembly only	0.88333	174-2146		unit-probe hits																													
+Fig3	A	tasi	window	Scaffold03730	1.0	2040.0	2040.0									2.0	43.733000000000004	1000.0																									
+Fig3	A	tasi	contig end	Scaffold05081	1.0	1.0	1087.0																																				
+Fig3	A	tasi	contig end	Scaffold05081	1087.0	1087.0	1087.0																																				
+Fig3	A	tasi	partial	Scaffold05081	49.0	1087.0		tsol_unit hit (partial)	+	assembly only	0.8875	3687-4725		unit-probe hits																													
+Fig3	A	tasi	window	Scaffold05081	1.0	1087.0	1087.0									2.0	49.772000000000006	1000.0																									
+Fig3	A	tasi	scaffolds in the row																4.0																								
+Fig3	A	tmul	other	LG5	18152076.0	18159674.0		other (no T. solium homology; outer-copy homolog of the spacer end next to gap 1, >= 0.99)	-	long reads				architecture table																													
+Fig3	A	tmul	flank	LG5	18159675.0	18172344.0		flank homolog R (outer copy)	-	long reads	0.7801			architecture table																													
+Fig3	A	tmul	J	LG5	18172345.0	18177140.0		J (J_left)	-	long reads				architecture table																													
+Fig3	A	tmul	partial	LG5	18177141.0	18178752.0		partial unit X4	-	long reads	0.8949	T. multiceps frame 3755-5366; T. solium frame 3751-5363		architecture table																													
+Fig3	A	tmul	other	LG5	18178753.0	18178838.0		linker		long reads				architecture table																													
+Fig3	A	tmul	partial	LG5	18178839.0	18184032.0		partial unit A1-1 (first array unit)	+	long reads	0.88	T. multiceps frame 173-5366; T. solium frame 173-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18184033.0	18189398.0		unit A1-2	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18189399.0	18194764.0		unit A1-3	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18194765.0	18200130.0		unit A1-4	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18200131.0	18205496.0		unit A1-5	+	long reads	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	J	LG5	18205497.0	18210258.0		J (inner; reads carry the J_arm2 allele here)	+	long reads				architecture table																													
+Fig3	A	tmul	flank	LG5	18210259.0	18221957.0		flank homolog R (inner copy = spacer)	+	long reads	0.8564			architecture table																													
+Fig3	A	tmul	other	LG5	18221958.0	18229559.0		spacer: other (no T. solium homology; >= 0.99 to the outer R / tig00000413_pilon)	+	long reads				architecture table																													
+Fig3	A	tmul	gap	LG5	18229560.0	18229659.0		gap		gap				architecture table																													
+Fig3	A	tmul	J	LG5	18229660.0	18234753.0		J (J_arm2, assembled)	-	not supported				architecture table																													
+Fig3	A	tmul	unit	LG5	18234754.0	18240119.0		unit A2-5 (assembled)	-	not supported	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18240120.0	18245485.0		unit A2-4 (assembled)	-	not supported	0.8804	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18245486.0	18250850.0		unit A2-3 (assembled)	-	not supported	0.8802	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18250851.0	18256213.0		unit A2-2 (assembled)	-	not supported	0.8801	T. multiceps frame 1-5366; T. solium frame 37 (first aligned T. solium base)-5363		architecture table																													
+Fig3	A	tmul	unit	LG5	18256214.0	18260103.0		unit A2-1 (assembled)	-	not supported	0.8801	T. multiceps frame 1476-5366; T. solium frame 1487-5363		architecture table																													
+Fig3	A	tmul	gap	LG5	18260104.0	18260203.0		gap		gap				architecture table																													
+Fig3	A	tmul	18K-type gene model	LG5	18180498.0	18181642.0			+						tmul:L363																												
+Fig3	A	tmul	18K-type gene model	LG5	18185864.0	18187008.0			+						tmul:L364																												
+Fig3	A	tmul	18K-type gene model	LG5	18191230.0	18192374.0			+						tmul:L365																												
+Fig3	A	tmul	18K-type gene model	LG5	18196596.0	18197740.0			+						tmul:L366																												
+Fig3	A	tmul	18K-type gene model	LG5	18201962.0	18203106.0			+						tmul:L367																												
+Fig3	A	tmul	18K-type gene model	LG5	18237144.0	18238288.0			-	not supported					tmul:L369																												
+Fig3	A	tmul	18K-type gene model	LG5	18242510.0	18243654.0			-	not supported					tmul:L370																												
+Fig3	A	tmul	18K-type gene model	LG5	18247876.0	18249020.0			-	not supported					tmul:L371																												
+Fig3	A	tmul	18K-type gene model	LG5	18253239.0	18254383.0			-	not supported					tmul:L372																												
+Fig3	A	tmul	18K-type gene model	LG5	18258603.0	18259747.0			-	not supported					tmul:L373																												
+Fig3	A	tmul	window	LG5	18150000.0	18261203.0	21577917.0									3.0	0.0	1000.0																									
+Fig3	A	tmul	label: assembled, not supported by reads	LG5	18229660.0	18260103.0																																					
+Fig3	A	tmul	partial	LG5	15442303.0	15446415.0		tsol_unit hit (partial)	+	assembly only	0.87966	1265-5363		unit-probe hits																													
+Fig3	A	tmul	flank	LG5	15451212.0	15458954.0		tsol_flank hit (flank segment)	+	assembly only	0.85262	954-8846		unit-probe hits																													
+Fig3	A	tmul	flank	LG5	15459524.0	15463829.0		tsol_flank hit (flank segment)	+	assembly only	0.83156	8359-12726		unit-probe hits																													
+Fig3	A	tmul	18K-type gene model	LG5	15442881.0	15444025.0			+						tmul:L357																												
+Fig3	A	tmul	window	LG5	15441303.0	15464829.0	21577917.0									4.0	0.0	1000.0																									
+Fig3	A	tmul	unit	LG5	18103005.0	18108202.0		tsol_unit hit (unit-length (>= 90 % of probe))	+	assembly only	0.85777	174-5363		unit-probe hits																													
+Fig3	A	tmul	partial	LG5	18101300.0	18102931.0		tsol_unit hit (partial)	-	assembly only	0.88685	3736-5363		unit-probe hits																													
+Fig3	A	tmul	flank	LG5	18097651.0	18099499.0		tsol_flank hit (flank segment)	-	assembly only	0.84097	7848-9668		unit-probe hits																													
+Fig3	A	tmul	flank	LG5	18110003.0	18111851.0		tsol_flank hit (flank segment)	+	assembly only	0.84097	7848-9668		unit-probe hits																													
+Fig3	A	tmul	flank	LG5	18099555.0	18101075.0		tsol_flank hit (flank segment)	-	assembly only	0.7865	185-1774		unit-probe hits																													
+Fig3	A	tmul	flank	LG5	18108427.0	18109947.0		tsol_flank hit (flank segment)	+	assembly only	0.7865	185-1774		unit-probe hits																													
+Fig3	A	tmul	window	LG5	18096651.0	18112851.0	21577917.0									4.0	27.526	1000.0																									
+Fig3	A	tmul	partial	tig00000413_pilon	61602.0	65668.0		tsol_unit hit (partial)	+	assembly only	0.8783	1308-5363		unit-probe hits																													
+Fig3	A	tmul	18K-type gene model	tig00000413_pilon	62136.0	63278.0			+						tmul:L423																												
+Fig3	A	tmul	window	tig00000413_pilon	60602.0	66668.0	67323.0									4.0	47.726	1000.0																									
+Fig3	B		alignment		18200167.0	18205918.0		unit A1-5,J	+	supported by long reads	0.869									37.0	5750.0	5785.0																					
+Fig3	B		alignment		18234615.0	18240083.0		J,unit A2-5	-	assembled, not supported by reads (arm 2)	0.8793									37.0	5507.0	5502.0																					
+Fig3	B		alignment		18240120.0	18245449.0		unit A2-4	-	assembled, not supported by reads (arm 2)	0.8808									37.0	5363.0	5359.0																					
+Fig3	B		alignment		18194801.0	18200130.0		unit A1-4	+	supported by long reads	0.8808									37.0	5363.0	5359.0																					
+Fig3	B		alignment		18189435.0	18194764.0		unit A1-3	+	supported by long reads	0.8808									37.0	5363.0	5359.0																					
+Fig3	B		alignment		18184069.0	18189398.0		unit A1-2	+	supported by long reads	0.8808									37.0	5363.0	5359.0																					
+Fig3	B		alignment		18245486.0	18250814.0		unit A2-3	-	assembled, not supported by reads (arm 2)	0.8806									37.0	5363.0	5359.0																					
+Fig3	B		alignment		18250851.0	18256177.0		unit A2-2	-	assembled, not supported by reads (arm 2)	0.8804									37.0	5363.0	5359.0																					
+Fig3	B		alignment		18178840.0	18184032.0		partial unit A1-1	+	supported by long reads	0.8803									174.0	5363.0	5222.0																					
+Fig3	B		alignment		18256214.0	18260103.0		unit A2-1	-	assembled, not supported by reads (arm 2)	0.8805									1487.0	5363.0	3908.0																					
+Fig3	B		alignment		18177002.0	18178754.0		J,partial unit X4,linker	-	supported by long reads	0.8903									3749.0	5507.0	1760.0																					
+Fig3	B		alignment		18159675.0	18172344.0		flank homolog R	-	supported by long reads	0.7802									6317.0	18089.0	12918.0																					
+Fig3	B		alignment		18210259.0	18221957.0		flank homolog R	+	supported by long reads	0.8565									6329.0	18089.0	11847.0																					
+Fig3	B		x strip: unit, assembled, not supported by reads		18234754.0	18240119.0																																					
+Fig3	B		x strip: unit, assembled, not supported by reads		18240120.0	18245485.0																																					
+Fig3	B		x strip: unit, assembled, not supported by reads		18245486.0	18250850.0																																					
+Fig3	B		x strip: unit, assembled, not supported by reads		18250851.0	18256213.0																																					
+Fig3	B		x strip: unit, assembled, not supported by reads		18256214.0	18260103.0																																					
+Fig3	B		x strip: unit		18177141.0	18178752.0																																					
+Fig3	B		x strip: unit		18178839.0	18184032.0																																					
+Fig3	B		x strip: unit		18184033.0	18189398.0																																					
+Fig3	B		x strip: unit		18189399.0	18194764.0																																					
+Fig3	B		x strip: unit		18194765.0	18200130.0																																					
+Fig3	B		x strip: unit		18200131.0	18205496.0																																					
+Fig3	B		x strip: flank		18159675.0	18172344.0																																					
+Fig3	B		x strip: flank		18210259.0	18221957.0																																					
+Fig3	B		y strip: unit																	1.0	5363.0																						
+Fig3	B		y strip: flank																	5365.0	18098.0																						
+Fig3	B		y strip: 18k																	1843.0	1894.0																						
+Fig3	B		y strip: 18k																	2088.0	2393.0																						
+Fig3	B		y strip: 18k																	2952.0	2986.0																						
+Fig3	B		gap		18229560.0	18229659.0																																					
+Fig3	B		gap		18260104.0	18260203.0																																					
+Fig3	B		T. solium unit length (bp)																5363.0																								
+Fig3	B		T. multiceps unit length (bp)																5366.0																								
+Fig3	B		identity of the T. solium unit to read-supported complete T. multiceps units (median of full-length alignments)																0.8808	37.0	5363.0		3.0																				
+Fig3	C		gap		18229560.0	18229659.0																																					
+Fig3	C		gap		18260104.0	18260203.0																																					
+Fig3	C		assembly		18152076.0	18159674.0		other (no T. solium homology; outer-copy homolog of the spacer end next to gap 1, >= 0.99)	-	supported by long reads														7599.0																			
+Fig3	C		assembly		18159675.0	18172344.0		flank homolog R (outer copy)	-	supported by long reads														12670.0																			
+Fig3	C		assembly		18172345.0	18177140.0		J (J_left)	-	supported by long reads														4796.0																			
+Fig3	C		assembly		18177141.0	18178752.0		partial unit X4	-	supported by long reads														1612.0																			
+Fig3	C		assembly		18178753.0	18178838.0		linker		supported by long reads														86.0																			
+Fig3	C		assembly		18178839.0	18184032.0		partial unit A1-1 (first array unit)	+	supported by long reads														5194.0																			
+Fig3	C		assembly		18184033.0	18189398.0		unit A1-2	+	supported by long reads														5366.0																			
+Fig3	C		assembly		18189399.0	18194764.0		unit A1-3	+	supported by long reads														5366.0																			
+Fig3	C		assembly		18194765.0	18200130.0		unit A1-4	+	supported by long reads														5366.0																			
+Fig3	C		assembly		18200131.0	18205496.0		unit A1-5	+	supported by long reads														5366.0																			
+Fig3	C		assembly		18205497.0	18210258.0		J (inner; reads carry the J_arm2 allele here)	+	supported by long reads														4762.0																			
+Fig3	C		assembly		18210259.0	18221957.0		flank homolog R (inner copy = spacer)	+	supported by long reads														11699.0																			
+Fig3	C		assembly		18221958.0	18229559.0		spacer: other (no T. solium homology; >= 0.99 to the outer R / tig00000413_pilon)	+	supported by long reads														7602.0																			
+Fig3	C		assembly		18229660.0	18234753.0		J (J_arm2, assembled)	-	assembled, not supported by reads (arm 2)														5094.0																			
+Fig3	C		assembly		18234754.0	18240119.0		unit A2-5 (assembled)	-	assembled, not supported by reads (arm 2)														5366.0																			
+Fig3	C		assembly		18240120.0	18245485.0		unit A2-4 (assembled)	-	assembled, not supported by reads (arm 2)														5366.0																			
+Fig3	C		assembly		18245486.0	18250850.0		unit A2-3 (assembled)	-	assembled, not supported by reads (arm 2)														5365.0																			
+Fig3	C		assembly		18250851.0	18256213.0		unit A2-2 (assembled)	-	assembled, not supported by reads (arm 2)														5363.0																			
+Fig3	C		assembly		18256214.0	18260103.0		unit A2-1 (assembled)	-	assembled, not supported by reads (arm 2)														3890.0																			
+Fig3	C		reads spanning the junction to the previous segment		18152076.0			other (no T. solium homology; outer-copy homolog of the spacer end next to gap 1, >= 0.99)		long reads (PacBio molecules of the assembled isolate)															116.0	69.0																	
+Fig3	C		reads spanning the junction to the previous segment		18159675.0			flank homolog R (outer copy)		long reads (PacBio molecules of the assembled isolate)															89.0	81.0																	
+Fig3	C		reads spanning the junction to the previous segment		18172345.0			J (J_left)		long reads (PacBio molecules of the assembled isolate)															64.0	39.0																	
+Fig3	C		reads spanning the junction to the previous segment		18177141.0			partial unit X4		long reads (PacBio molecules of the assembled isolate)															61.0	56.0																	
+Fig3	C		reads spanning the junction to the previous segment		18178753.0			linker		long reads (PacBio molecules of the assembled isolate)															65.0	62.0																	
+Fig3	C		reads spanning the junction to the previous segment		18178839.0			partial unit A1-1 (first array unit)		long reads (PacBio molecules of the assembled isolate)															66.0	63.0																	
+Fig3	C		reads spanning the junction to the previous segment		18184033.0			unit A1-2		long reads (PacBio molecules of the assembled isolate)															53.0	34.0																	
+Fig3	C		reads spanning the junction to the previous segment		18189399.0			unit A1-3		long reads (PacBio molecules of the assembled isolate)															39.0	18.0																	
+Fig3	C		reads spanning the junction to the previous segment		18194765.0			unit A1-4		long reads (PacBio molecules of the assembled isolate)															41.0	13.0																	
+Fig3	C		reads spanning the junction to the previous segment		18200131.0			unit A1-5		long reads (PacBio molecules of the assembled isolate)															36.0	14.0																	
+Fig3	C		reads spanning the junction to the previous segment		18205497.0			J (inner; reads carry the J_arm2 allele here)		long reads (PacBio molecules of the assembled isolate)															31.0	19.0																	
+Fig3	C		reads spanning the junction to the previous segment		18210259.0			flank homolog R (inner copy = spacer)		long reads (PacBio molecules of the assembled isolate)															35.0	30.0																	
+Fig3	C		reads spanning the junction to the previous segment		18221958.0			spacer: other (no T. solium homology; >= 0.99 to the outer R / tig00000413_pilon)		long reads (PacBio molecules of the assembled isolate)															27.0	24.0																	
+Fig3	C		reads spanning the junction to the previous segment		18229660.0			J (J_arm2, assembled)		assembled, not supported by reads															0.0	0.0																	
+Fig3	C		reads spanning the junction to the previous segment		18234754.0			unit A2-5 (assembled)		assembled, not supported by reads															24.0	6.0																	
+Fig3	C		reads spanning the junction to the previous segment		18240120.0			unit A2-4 (assembled)		assembled, not supported by reads															31.0	4.0																	
+Fig3	C		reads spanning the junction to the previous segment		18245486.0			unit A2-3 (assembled)		assembled, not supported by reads															24.0	0.0																	
+Fig3	C		reads spanning the junction to the previous segment		18250851.0			unit A2-2 (assembled)		assembled, not supported by reads															22.0	0.0																	
+Fig3	C		reads spanning the junction to the previous segment		18256214.0			unit A2-1 (assembled)		assembled, not supported by reads															7.0	0.0																	
+Fig3	C		J sequence		18172345.0			J_left																	139.0		outer J																
+Fig3	C		J sequence		18205497.0			J_arm2											1.03				1711.0		55.0		arm-2 sequence																
+Fig3	C		J sequence		18205497.0			J_arm1											0.0				1034.0		0.0		sequence assembled here																
+Fig3	D		units per read																						196.0			1.0	unit hits on the read	435.0													
+Fig3	D		units per read																						283.0			1.0	longest head-to-tail run	435.0													
+Fig3	D		units per read																						142.0			2.0	unit hits on the read	435.0													
+Fig3	D		units per read																						77.0			2.0	longest head-to-tail run	435.0													
+Fig3	D		units per read																						55.0			3.0	unit hits on the read	435.0													
+Fig3	D		units per read																						52.0			3.0	longest head-to-tail run	435.0													
+Fig3	D		units per read																						23.0			4.0	unit hits on the read	435.0													
+Fig3	D		units per read																						15.0			4.0	longest head-to-tail run	435.0													
+Fig3	D		units per read																						11.0			5.0	unit hits on the read	435.0													
+Fig3	D		units per read																						5.0			5.0	longest head-to-tail run	435.0													
+Fig3	D		units per read																						8.0			6.0	unit hits on the read	435.0													
+Fig3	D		units per read																						3.0			6.0	longest head-to-tail run	435.0													
+Fig3	E		reads typed to a J sequence					J_left																	139.0		outer J				110.0												
+Fig3	E		reads typed to a J sequence					J_arm1																	0.0		inner J as assembled				0.0												
+Fig3	E		reads typed to a J sequence					J_arm2																	55.0		inner J, arm-2 sequence				46.0												
+Fig3	E		reads typed to a J sequence					J_ambiguous																	102.0		J, not decided				92.0												
+Fig3	F		reads spanning an interval in one alignment		18175000.0	18192000.0		J_left..X4..A1-1..A1-3																	6.0		outer J to units																
+Fig3	F		reads spanning an interval in one alignment		18196000.0	18212500.0		A1-4..A1-5..J_arm1..spacer 2 kb																	7.0		units to inner J and spacer																
+Fig3	F		reads spanning an interval in one alignment		18177500.0	18206500.0		whole arm 1 from X4 to J_arm1																	0.0		whole arm 1, end to end																
+Fig3	F		reads spanning an interval in one alignment		18212000.0	18228000.0		spacer unique part																	4.0		spacer, unique part																
+Fig3	F		reads spanning an interval in one alignment		18230000.0	18246000.0		J_arm2..A2-5..A2-3																	2.0		arm 2: J to units																
+Fig3	F		reads spanning an interval in one alignment		18246000.0	18259000.0		A2-3..A2-1																	2.0		arm 2: units																
+Fig3	F		reads spanning an interval in one alignment		18261000.0	18270000.0		right of gap 2																	12.0		beyond gap 2																
+Fig3	F		reads spanning an interval in one alignment		18229559.0	18229660.0		gap 1 edges																	0.0		gap 1, either edge					0.0	0.0										
+Fig3	F		reads spanning an interval in one alignment		18260103.0	18260204.0		gap 2 edges																	0.0		gap 2, either edge					0.0	0.0										
+Fig3	A	tcra	genome without an assembled unit (not drawn)																															Taenia crassiceps	0.0	0.0							
+Fig3	A	tpis	genome without an assembled unit (not drawn)																															Taenia pisiformis	0.0	0.0							
+Fig3	A	thyd	genome without an assembled unit (not drawn)																															Taenia hydatigena	0.0	0.0							
+Fig3	A	htae	genome without an assembled unit (not drawn)																															Hydatigera taeniaeformis	0.0	0.0							
+Fig3	A	egra	genome without an assembled unit (not drawn)																															Echinococcus granulosus	0.0	0.0							
+Fig3	A	emul	genome without an assembled unit (not drawn)																															Echinococcus multilocularis	0.0	0.0							
+Fig3	-		reconciled array statement (cited, not drawn)											this table																							c. reconciled	array units per haploid genome	PacBio	four definitions	positions 1-172 + 1 5.34; HT junctions + 1 5.33; aligned bases minus non-array 5.81; aligned bases (>= 0.80) minus X1, X4 5.97; assembly-based depth (script 66) 5.42	per definition above	
+Fig3	-		reconciled array statement (cited, not drawn)											this table																							c. reconciled	array units per haploid genome	Illumina	four definitions + mapping	positions 1-172 + 1 5.85; HT junction reads + 1 6.77; mean 25-mer g minus X1, X4 7.82; positions 173-1253 7.64; mapping 'both arms' 7.37 (= all unit-like 10.14 x 9.69/12.80)	per definition above	
+Fig3	-		reconciled array statement (cited, not drawn)											this table																							c. reconciled	array units, Illumina values re-expressed on a non-coding (random-window) baseline	Illumina	value / 1.077 (Illumina random windows relative to BUSCO CDS); PacBio values / 0.992	Illumina positions 1-172 + 1 5.43; HT junction reads + 1 6.29; mean 25-mer g minus X1, X4 7.26; positions 173-1253 7.10 | PacBio positions 1-172 + 1 5.38; HT junctions + 1 5.38; aligned bases minus non-array 5.85; aligned bases (>= 0.80) minus X1, X4 6.02	as above	tests whether the offset is a baseline-definition effect
+Fig3	-		reconciled array statement (cited, not drawn)											this table																							c. reconciled	array units: reconciled range	both	range over the eight definitions	5.3-7.8; same definition (1-172 + 1): PacBio 5.3, Illumina 5.8; whole unit minus non-array: PacBio 5.8, Illumina 7.8; Illumina/PacBio profile ratio 1.08	each value carries its technology's null (+-25-35 %)	see README / headlines for the statement

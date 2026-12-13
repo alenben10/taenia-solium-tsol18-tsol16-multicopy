@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 # Build a protein MMseqs2 database (GPU-padded by default) from a reference adhesin FASTA file.
 set -euo pipefail
 
@@ -94,11 +95,11 @@ resolve_mmseqs() {
     command -v mmseqs
     return 0
   fi
-  if [[ -f "/home/berg/bin/mmseqs" && -x "/home/berg/bin/mmseqs" ]]; then
-    echo "/home/berg/bin/mmseqs"
+  if [[ -f "${HOME}/bin/mmseqs" && -x "${HOME}/bin/mmseqs" ]]; then
+    echo "${HOME}/bin/mmseqs"
     return 0
   fi
-  echo "Error: 'mmseqs' not found in PATH (or /home/berg/bin/mmseqs). Install MMseqs2 or set MMSEQS_BIN." >&2
+  echo "Error: 'mmseqs' not found in PATH (or ~/bin/mmseqs). Install MMseqs2 or set MMSEQS_BIN." >&2
   return 1
 }
 

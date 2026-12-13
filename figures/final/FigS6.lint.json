@@ -1,0 +1,137 @@
+{
+ "figure_id": "FigS6",
+ "script": "workflow/18_figures/figS_copy_number_onca.py",
+ "script_sha256": "69766555606bf84e00f3aac500a438125aeb9e700e9a96ada6eec222edca9e0a",
+ "width_mm": 85.0,
+ "height_mm": 195.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   43.6,
+   149.8
+  ],
+  "words": 48,
+  "max_annotation_words": 12,
+  "counted_texts": [
+   {
+    "text": "read depth, range of the four interpretable libraries other than GA IIx",
+    "words": 12,
+    "kind": "key"
+   },
+   {
+    "text": "median of the four (rows ordered by it)",
+    "words": 8,
+    "kind": "key"
+   },
+   {
+    "text": "Mexican genotype A, GA IIx, read depth",
+    "words": 7,
+    "kind": "key"
+   },
+   {
+    "text": "25-mers, range of the two Peruvian genotype 1 libraries",
+    "words": 8,
+    "kind": "key"
+   },
+   {
+    "text": "libraries discordant (beyond the technical interval)",
+    "words": 6,
+    "kind": "key"
+   },
+   {
+    "text": "single-copy depth",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "collapse threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "oncA-like loci (n = 38)",
+    "words": 3,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   5
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'read depth, range of the four interpreta'",
+   "message": "12 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'membership_freeze'",
+   "message": "value 'freeze2': process_word: \"freeze2\" in \"freeze2\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.5,
+   "source": "collapse threshold of the study (consistency_rules section 4)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_family_loci_depth_summary.tsv",
+   "sha256": "f62857ace7e911c54c2798d0e5baecca56213b6fa747ec19318bbe34614e69a6",
+   "mtime": 1797176882.8715422
+  },
+  {
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": 1797176880.0644062
+  },
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  }
+ ],
+ "files": {
+  "data": "FigS6_data.tsv",
+  "pdf": "FigS6.pdf",
+  "svg": "FigS6.svg",
+  "png": "FigS6.png",
+  "tif": "FigS6.tif"
+ },
+ "data_sha256": "3548fa079c81c06fab1c9e205e157ddff75e0bfb5a04844161568c1ad0e7ba27",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS6.grey.png",
+  "protan": "previews/FigS6.protan.png",
+  "deutan": "previews/FigS6.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

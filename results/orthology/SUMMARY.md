@@ -76,11 +76,22 @@ The rules are in `orthlib.py` and `07_orthogroup_tables.py`.
 
 ## 3. Host similarity (DIAMOND `--ultra-sensitive`, independent of orthogroups)
 
-The class is taken from the better of the human and pig best hits.
+**Round 2 (S3-10).** The stated result of this section is the full-length identity statement: **no adhesion-domain
+gene has high identity to a host protein over its full length (0 of the 356 canonical adhesome genes;** identity ≥ 60 %
+and query and subject coverage ≥ 70 % of the best DIAMOND `--ultra-sensitive` hit, E ≤ 1e-5, in the human or the pig
+UniProt reference proteome, each host checked separately; the highest best-hit identity of any adhesome gene is
+57.6 %; `r2_host_similarity_definition.tsv`). The class counts below are **supplementary sensitivity; depends on
+database size; not for the main text**: the E ≤ 1e-5 cut scales with the size of each host proteome. Under the
+database-size-independent rule of `workflow/10_antigen_family/39b_blast_presence_rethreshold.py` (E × 5.5e6 /
+host-proteome residues ≤ 1e-5) 71 of 12,356 genes change class (all from "no hit" to a hit class); per gene set in
+`r2_host_similarity_sensitivity.tsv` (script `26_r2_host_similarity_sensitivity.py`; no new search).
+
+The class is taken from the better of the human and pig best hits (supplementary sensitivity; depends on database
+size; not for the main text).
 
 | class | rule | genes |
 |---|---|---:|
-| no detectable host homologue | no hit with E ≤ 1e-5 | **4,998 (40.4 %)** |
+| no host hit at E ≤ 1e-5 (class code `no_detectable_host_homologue`) | no hit with E ≤ 1e-5 | **4,998 (40.4 %)** |
 | remote / domain-level | E ≤ 1e-5, but query coverage < 50 % or identity < 30 % | 2,838 (23.0 %) |
 | moderate | query coverage ≥ 50 % and identity ≥ 30 % | 4,027 (32.6 %) |
 | high identity, full length | identity ≥ 60 %, query and subject coverage ≥ 70 % | 493 (4.0 %) |
@@ -93,8 +104,8 @@ The class is taken from the better of the human and pig best hits.
   - OrthoFinder orthologues exist in human for 7,846 genes and in pig for 7,683.
 * **What the high-identity class contains:** ultra-conserved proteins such as dynein light
   chain (16 genes), tubulins, histones, actins, HSP70 and ubiquitin.
-* **Shared-peptide heuristic.** This is a crude cross-reactivity/mimicry indicator, not an
-  epitope prediction.
+* **Shared-peptide heuristic (supplementary; not for the main text, S3-10).** This is a crude
+  cross-reactivity/mimicry indicator, not an epitope prediction.
   - Calibration: composition-shuffled *T. solium* proteins never share an identical stretch
     longer than 12 aa with either host, and never more than 5 complex 9-mers (≥ 5 distinct
     residues).
@@ -113,36 +124,44 @@ canonical table.
   22 taeniid-specific, 12 Neodermata-specific, 9 *T. solium*-specific, 8 *Taenia*-specific, 1 host-shared patchy.
   Robust class (older of the orthogroup and DIAMOND calls): 271 widespread, 29 taeniid-specific, 24 flatworm-specific,
   18 cestode-specific, 10 host-shared patchy, 4 Neodermata-specific.
-* **Host similarity:** 196 remote/domain-level, 111 without a host hit at E ≤ 1e-5, 49 moderate.
-  **No adhesion-type gene is high-identity full-length to a host protein.**
+* **Host similarity:** 196 remote/domain-level, 111 without a host hit at E ≤ 1e-5, 49 moderate — supplementary
+  sensitivity; depends on database size; not for the main text (database-size-independent rule: 204 / 102 / 50; OAF
+  unit-bearing genes 7 / 33 / 2 of 42 at E ≤ 1e-5 and 8 / 32 / 2 under the fixed-database rule;
+  `r2_host_similarity_sensitivity.tsv`).
+  **Stated result: no adhesion-domain gene has high identity to a host protein over its full length (0 of 356;
+  definition in §3).**
 
-**Lineage-specificity: one pre-specified comparison** (`adhesion_enrichment_prespecified.tsv`; definition in
-`workflow/09_orthology/README.md`, written before the numbers; OAF and oncA-like members removed from the universe,
-membership = the frozen round-1 antigen-family tables; round-0 values, `adhesion_enrichment_prespecified.membership_round0.tsv`,
-in parentheses; feature = `phyletic_class_robust` cestode-specific or narrower):
+**Lineage-specificity: one comparison defined in response to review** (round 2, S3-17;
+`adhesion_enrichment_review_comparison.tsv`, also written as `adhesion_enrichment_prespecified.tsv` for module 11;
+definition in `workflow/09_orthology/README.md`; OAF and oncA-like members removed from the universe, membership = the
+frozen round-1 antigen-family tables; round-0 values, `adhesion_enrichment_review_comparison.membership_round0.tsv`,
+in parentheses; feature = `phyletic_class_robust` cestode-specific or narrower). Descriptive: odds ratio and exact
+95 % CI only; no test and no p-value is computed:
 * **Primary** (Pfam-GA genes on both sides): adhesion-family genes defined by Pfam-GA evidence 2/223 (0.9 %)
   (4/230) vs all other Pfam-GA genes 120/7,438 (1.6 %); **OR 0.55 (95 % CI 0.07–2.06)**
-  (OR 1.08, 0.29–2.88) — no enrichment under either membership. The one pre-specified comparison, reported
-  descriptively (odds ratio and exact CI only; no p-value).
-* Second ascertainment stratum (genes without any Pfam-GA domain; descriptive): adhesome genes 6/51 (11.8 %)
-  (3/47) vs 1,897/4,587 (41.4 %) of other genes, OR 0.19 (0.07–0.45) (0.10): unannotated genes are mostly
-  lineage-specific, which is why the earlier "vs all genes" background was wrong. The two strata are differently
-  ascertained and are read separately (no pooled odds ratio or heterogeneity test is reported); the primary
-  comparison is the Pfam-GA stratum.
-* Secondary, labelled (descriptive): excluding the OAF only, i.e. keeping the oncA-like FnIII genes,
-  10/236 (4.2 %), OR 2.70 (1.24–5.23) (11/244, OR 2.88) — the apparent excess is carried entirely by the
-  oncA-like group (oncA-like genes with a Pfam-GA fn3 domain that are cestode-specific or narrower); strict
-  adhesome 1/108, OR 0.57 (0.01–3.33).
+  (OR 1.08, 0.29–2.88) — no excess under either membership. With two events in the test set the estimate
+  supports nothing beyond "no excess".
+* Second ascertainment stratum (genes without any Pfam-GA domain; descriptive): adhesome genes 4/49 (8.2 %)
+  (5/49) vs 1,899/4,589 (41.4 %) of other genes, OR 0.13 (0.03–0.35) (0.16): unannotated genes are mostly
+  lineage-specific, which is why the earlier "vs all genes" background was wrong. (Re-run 12 Dec 13:44 on the current
+  canonical adhesome table; the 01:53 run had 6/51 (3/47); the primary row is unchanged.) The two strata are
+  differently ascertained and are read separately (no pooled odds ratio or heterogeneity test is reported); the
+  primary comparison is the Pfam-GA stratum.
+* Labelled descriptive row, not read inferentially: excluding the OAF only, i.e. keeping the oncA-like FnIII genes,
+  10/236 (4.2 %), OR 2.70 (1.24–5.23) (11/244, OR 2.88). The oncA-like group is lineage-defined in the same way as
+  the OAF, so this row is circular and says nothing about adhesion genes. Strict adhesome 1/108, OR 0.57 (0.01–3.33).
 * Check against the referee's like-for-like recomputation (permissive adhesome genes that have any Pfam-GA
   domain, a broader test set than ours): with the round-0 membership the referee used, reproduced exactly, 11/272
   (OR 2.56) excluding the OAF and 4/258 (OR 0.96) excluding the OAF and oncA-like genes
   (`adhesion_enrichment_prespecified.membership_round0.run.json`); with round 1, 10/264 (OR 2.39) and 2/251 (OR 0.49).
   Our primary test set is narrower because it requires the Pfam-GA domain to be one of an adhesion family.
 * Deleted: the test including the lineage-defined antigen family (circular), the "vs all other genes" rows
-  (wrong background), and the uncorrected post-hoc subsets as results. `adhesion_enrichment_tests.tsv` keeps 12
-  like-for-like rows marked `superseded` only for `workflow/11_integration` (consistency check C21).
+  (wrong background), and the uncorrected post-hoc subsets as results. The withdrawn table
+  (`adhesion_enrichment_tests.tsv`, 12 like-for-like rows marked `superseded`) is moved to `superseded/` (round 2); the
+  old path is a symlink kept only for `workflow/11_integration` (consistency check C21) until it reads the new path.
 
-**(a) Parasite-specific adhesion-type genes** (this module's rule applied to the canonical adhesome:
+**(a) Parasite-specific adhesion-type genes** — supplementary sensitivity; depends on database size; not for the
+main text (classes 1 and 2 require "no host hit at E ≤ 1e-5"; S3-10). (This module's rule applied to the canonical adhesome:
 `results/integrated/parasite_specific_adhesion_canonical.tsv`; `candidates_parasite_specific_adhesion.tsv` here is the
 round-0 interim list). Three descriptive classes (column `tier` of the table), not a ranking of candidates:
 * **class 1, 47 genes:** lineage-specific by both orthogroup and DIAMOND, with no host hit at E ≤ 1e-5.
@@ -155,7 +174,8 @@ round-0 interim list). Three descriptive classes (column `tier` of the table), n
 * **class 2, 10 genes:** lineage-specific orthogroup and no host hit, but with flatworm homologues.
 * **class 3, 22 genes:** lineage-specific orthogroup with remote host similarity.
 
-**(b) Host-like adhesion-type genes** (`candidates_host_like_adhesion.tsv`, 32 genes of the round-0 interim set; in
+**(b) Host-like adhesion-type genes** — supplementary; the shared-peptide flag is not for the main text (S3-10).
+(`candidates_host_like_adhesion.tsv`, 32 genes of the round-0 interim set; in
 the canonical adhesome 39 genes exceed the shuffled-null shared-peptide maxima):
 * None is high-identity full-length; every one is flagged only by the shared-peptide heuristic.
 * Collagens (COL4A5/COL4A2-, COL1/3/5-like): the shared stretches are largely Gly-X-Y repeats.
@@ -328,8 +348,8 @@ summed over the 7 taeniids.
 | ≥ 56 | 47 | .076 | .272 | .255 | .323 | .018 | .024 | .032 |
 
 The shift towards *T. saginata*, *T. asiatica* and *T. multiceps*, and away from *T. solium*, *Hydatigera* and
-*Echinococcus*, grows with family size. It is genome-wide: present with and without TE-derived HOGs, and at
-root-OG level.
+*Echinococcus*, grows with family size. This profile of large families is present with and without TE-derived HOGs,
+and at root-OG level; it is a property of these assembled gene sets, not of any one family.
 
 **Focal families versus the 50 size-matched N7 HOGs** (`large_family_share_focal_families.tsv`, reference
 `N7_excl_TE_excl_focal`). Each cell gives observed copies, observed share as a ratio to the matched pooled share,
@@ -345,21 +365,35 @@ and P = percentile of the observed share among the matched HOGs.
 | kunitz (147) | 26, 2.3×, P90 | 22, 0.56×, P16 | 20, 0.54×, P12 | 22, 0.45×, P18 | 20, 7.7×, P100 | 22, 8.4×, P98 | 15, 2.8×, P94 |
 
 The other 9 panel families are small (≤ 1–22 genes per species) and are in the table. Against **root-OG**
-references (the reviewer's level):
-* OAF: *T. solium* 1.12× (P44); other *Taenia* 0.77–1.00×; *Hydatigera* 1.87×; *Echinococcus* 0.71× and 1.19×.
+references (sensitivity; all values in `r2_large_family_share_oaf_table.tsv`):
+* OAF: *T. solium* 1.12× (P44); other *Taenia* 0.77–1.00×; *H. taeniaeformis* 1.87× (P78); *E. multilocularis*
+  0.71× (P40); *E. granulosus* 1.19× (P66).
 * oncA-like: *T. solium* 0.62× (P28); *E. multilocularis* 0.11× (P2).
 
-**Answer to R1-10:**
-* The *T. solium* OAF deficit relative to the other *Taenia* (42 vs 59–86 genes under r1; 34 vs 45–67 under
-  round 0) is the genome-wide behaviour of large families in these gene sets.
-  - *T. solium* holds at least its size-matched expected share: P74 at N7 level, P44 at root level.
-* The *Taenia* > *Echinococcus* difference cannot be told apart from the genome-wide profile either.
-  - The OAF is, if anything, less *Taenia*-skewed than matched large families.
-* Every panel family shows the same pattern: *Taenia* shares at or below expectation, *Hydatigera* and
-  *Echinococcus* at or above.
-  - Large single N7 HOGs are dominated by *T. saginata*, *T. asiatica* and *T. multiceps* copies. That is a
-    property of those gene sets, not of any family.
-* Suggested wording: "species differences in family size follow the genome-wide profile of large families".
+**Answer to R1-10 (corrected in round 2, S1-15).** Tables: `r2_large_family_share_oaf_table.tsv` (OAF and oncA-like
+group; 7 species × 3 references: observed and expected copies, ratio to the matched pooled and to the matched median
+share, percentile; script `workflow/09_orthology/25_r2_large_family_share_statement.py`) and
+`r2_large_family_share_statement_check.tsv` (which part of the sentence holds under which reference). The matched sets
+are the 50 orthogroups nearest in size; all of them are smaller than the 333-gene OAF (N7: 50–185 copies; root: 72–272).
+* The lower OAF count of *T. solium* follows its genome-wide deficit in large families: against the primary reference
+  (size-matched N7 HOGs, TE-derived and family HOGs removed) the *T. solium* OAF holds 1.6 times its expected share
+  (P74). It holds at least its expected share under every reference (1.48× against all N7 HOGs, 1.12× against root OGs).
+* In *Echinococcus* and *Hydatigera* the OAF is larger than size-matched families predict against the two N7
+  references (primary: *H. taeniaeformis* 6.1×, P98; *E. multilocularis* 2.7×, P92; *E. granulosus* 1.9×, P90; all N7
+  HOGs: 1.7–6.1×). **This does not survive the root-OG reference:** *E. multilocularis* 0.71× (P40), *E. granulosus*
+  1.19× (P66), *H. taeniaeformis* 1.87× (P78). A sentence using it must name the N7 reference and state this.
+* The other *Taenia* are at or below their expected share under every reference (0.66–0.86× N7; 0.77–1.00× root).
+* The oncA-like group follows no common pattern across references (e.g. *E. multilocularis* 0.43× / 0.27× / 0.11×).
+* Panel families: per-family values in the table; no general rule across them is claimed.
+* Withdrawn in round 2: "species differences in family size are genome-wide", "follow the genome-wide profile of
+  large families" and "the *Taenia* > *Echinococcus* difference cannot be told apart from the genome-wide profile". The
+  control explains the *T. solium* deficit; it does not explain the *Echinococcus* and *Hydatigera* counts.
+* Every value here is on assembled, annotated gene models (the *T. solium* read analysis of module 12 finds the
+  assembled family count too low). No statement of relative family size between species is made from them.
+* Wording for the paper: "The lower OAF count of *T. solium* follows its genome-wide deficit in large families
+  (1.6 times its expected share against size-matched Taeniidae-level orthogroups); in *Echinococcus* and *Hydatigera*
+  the family is larger than size-matched Taeniidae-level orthogroups predict (1.9–6.1 times), but not against
+  root-level orthogroups (*E. multilocularis* 0.71 times). All values are from assembled gene models."
 
 Figure: `figures/fig_large_family_share.{png,pdf,data.tsv}`.
 
@@ -367,7 +401,7 @@ Figure: `figures/fig_large_family_share.{png,pdf,data.tsv}`.
 
 **Units.**
 * 14,651 root OGs with a taeniid member; 12,264 N7 HOGs.
-* Superfamilies: `SF_strict` (12,437) is the operative L2 unit. The pre-specified primary merge rule failed its
+* Superfamilies: `SF_strict` (12,437) is the operative L2 unit. The primary merge rule (`SF_primary`, the first of three rules written into the script) failed its
   giant-component guard (one component of 2,086 OGs).
 * Counts per class (all / secretory-majority / clean):
 
@@ -464,14 +498,15 @@ Source: `taeniid_restricted_secretory_families.tsv`, one row per unit. The asses
   itself; 10 with no *T. solium* member.
 
 **Consequence for the wording.** "The OAF is the largest of about 20 Taeniidae-restricted, multi-copy,
-predicted-secreted families" is accurate as a count of screen units. It overstates the evidence behind the
+predicted-secreted families" (round-1 wording, withdrawn: "Taeniidae-restricted" may not be said of the family -
+it was not detected outside Taeniidae, which is not absence; module 10 §5) counted screen units correctly. It overstates the evidence behind the
 others: only 3 of the 17 non-OAF units are supported beyond gene models in *T. solium*, and 2 of these are
 cyst-expressed, not egg-expressed. A safer sentence:
 
-"A family-agnostic screen found 20 Taeniidae-restricted, multi-copy orthogroups with mostly predicted-secreted
-members; the OAF orthogroups are the largest of these (and the OAF superfamily ranks first among 351
-Taeniidae-restricted multi-copy superfamilies), and only three non-OAF groups (OG0000088, OG0002748, OG0007978)
-are supported by complete, transcribed *T. solium* models."
+"A family-agnostic screen found 20 multi-copy orthogroups with mostly predicted-secreted members and no member
+detected outside Taeniidae (phyletic class of the screen; not detected is not absent); the OAF orthogroups are the
+largest of these (and the OAF superfamily ranks first among 351 such multi-copy superfamilies), and only three
+non-OAF groups (OG0000088, OG0002748, OG0007978) are supported by complete, transcribed *T. solium* models."
 
 **Class (iii) secretory and named families.** All are "cannot tell" by the rule:
 * **8-kDa antigen OG0000031:** 10 of 11 *T. solium* members are strongly cyst-expressed (up to 32,060 TPM).
@@ -511,16 +546,18 @@ genes of any root OG (76). OAF membership is therefore no longer confined to Tae
 ## 7. What can and cannot be claimed
 
 * **Can be claimed:**
-  - 40 % of *T. solium* genes have no human or pig hit at E ≤ 1e-5 at sequence level, even with DIAMOND
-    `--ultra-sensitive`.
+  - No adhesion-domain gene has high identity to a host protein over its full length (0 of 356; identity ≥ 60 % and
+    query and subject coverage ≥ 70 % of the best human or pig hit; §3).
   - The validated oncosphere vaccine antigens belong to multi-copy FnIII subfamilies that were not detected
-    outside Taeniidae (with module 10's detection limit) and have no host hit at E ≤ 1e-5.
-  - No adhesion-type gene is a high-identity full-length copy of a host protein.
+    outside Taeniidae (with module 10's detection limit).
+* **Supplementary sensitivity only (depends on database size; not for the main text; S3-10):** every count or
+  fraction of genes without a host hit at E ≤ 1e-5 (genome 4,998 / 12,356; adhesome 111 / 356; OAF unit-bearing genes
+  33 / 42), the host-similarity classes, the parasite-specific classes (a) and the shared-peptide flag.
 * **Cannot be claimed:**
-  - That adhesion genes in general are enriched among lineage-specific genes: in the one pre-specified
-    like-for-like comparison (Pfam-GA genes on both sides, OAF and oncA-like genes removed) the OR is 0.55
-    (95 % CI 0.07–2.06) with the round-1 membership and 1.08 (0.29–2.88) with round 0; the only excess comes from
-    the oncA-like FnIII group.
+  - That adhesion genes in general are in excess among lineage-specific genes: in the one comparison defined in
+    response to review (Pfam-GA genes on both sides, OAF and oncA-like genes removed) the odds ratio is 0.55
+    (95 % CI 0.07–2.06) with the round-1 membership and 1.08 (0.29–2.88) with round 0 — no excess. The row that keeps
+    the oncA-like genes is descriptive and is not read inferentially.
   - Any CAFE-based expansion: CAFE only nominated orthogroups for manual checking.
   - Mimicry or cross-reactivity from the shared-peptide heuristic alone.
   - That *T. solium* orphans are real genes without further evidence: 71 % are under 100 aa.

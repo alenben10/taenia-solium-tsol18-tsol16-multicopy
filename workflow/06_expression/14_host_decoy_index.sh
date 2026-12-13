@@ -11,7 +11,7 @@
 # Usage: 14_host_decoy_index.sh            (THREADS=2 default; run through slots.py 2)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 REF="$ROOT/data/rnaseq/ref"; H="$REF/host"; PFX=taenia_solium.PRJNA170813.WBPS19
 IDX="$ROOT/data/rnaseq/index/salmon_wbps19_hostdecoy"; T="${THREADS:-2}"
 WORK="$ROOT/data/rnaseq/host_decoy/ref"; mkdir -p "$WORK"

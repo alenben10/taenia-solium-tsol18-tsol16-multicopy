@@ -1,0 +1,65 @@
+metric	value	definition
+assembly_bp	308586157	thyd.fa
+n_sequences	1921	
+n_sequences_lt_1Mb	1910	
+bp_on_sequences_lt_1Mb	97545107	
+paf_lines	25696	thyd.self.asm10.c.paf.gz; identity = matches / columns
+n_blocks	1714	>= 10 kb, >= 0.97
+frac_assembly_in_blocks_other_sequence	0.04800000798480406	fraction of assembly bp covered by >= 0.97 / >= 10 kb blocks whose partner is a different sequence (both members counted)
+frac_assembly_in_blocks_same_sequence	0.041745602347288704	off-diagonal blocks on the same sequence
+frac_lt1Mb_bp_in_blocks_other_sequence	0.1442355586323771	
+frac_ge1Mb_bp_in_blocks_other_sequence	0.003519054705233887	
+haplotig_candidates_ge50pct_n	163	sequences with >= 50 % of their length in blocks of ONE longer sequence
+haplotig_candidates_ge50pct_bp	4142120	
+haplotig_candidates_ge80pct_n	76	>= 80 %
+haplotig_candidates_ge80pct_bp	1477814	
+haplotig_candidates_ge50pct_list	JADWOT020001373.1(77131)~JADWOT020001372.1:0.58;JADWOT020001271.1(76000)~JADWOT020001427.1:0.64;JADWOT020001883.1(65853)~JADWOT020001885.1:0.60;JADWOT020001279.1(59157)~JADWOT020001280.1:0.69;JADWOT020001328.1(55805)~JADWOT020001331.1:0.52;JADWOT020001296.1(54000)~JADWOT020001295.1:0.50;JADWOT020000283.1(50715)~JADWOT020000174.1:0.60;JADWOT020001352.1(49000)~JADWOT020001353.1:0.58;JADWOT020001843.1(49000)~JADWOT020001844.1:0.65;JADWOT020000691.1(48075)~JADWOT020000001.1:0.53;JADWOT020001125.1(48000)~JADWOT020001340.1:0.54;JADWOT020000455.1(47081)~JADWOT020000420.1:0.60;JADWOT020001370.1(45769)~JADWOT020001372.1:0.94;JADWOT020001819.1(45647)~JADWOT020001818.1:0.59;JADWOT020001178.1(44000)~JADWOT020001175.1:0.55;JADWOT020000125.1(42000)~JADWOT020001233.1:0.58;JADWOT020001136.1(41000)~JADWOT020000001.1:0.52;JADWOT020001466.1(40000)~JADWOT020001467.1:0.58;JADWOT020001622.1(39686)~JADWOT020001621.1:0.55;JADWOT020001389.1(39000)~JADWOT020001390.1:0.82;JADWOT020000229.1(37000)~JADWOT020000009.1:0.64;JADWOT020000229.1(37000)~JADWOT020001491.1:0.52;JADWOT020001456.1(36615)~JADWOT020001457.1:0.70;JADWOT020001509.1(36000)~JADWOT020001293.1:0.52;JADWOT020001695.1(35204)~JADWOT020001694.1:0.52;JADWOT020000050.1(35000)~JADWOT020001410.1:0.51;JADWOT020000106.1(35000)~JADWOT020000002.1:0.69;JADWOT020001329.1(35000)~JADWOT020001331.1:0.70;JADWOT020001831.1(35000)~JADWOT020001830.1:0.96;JADWOT020000434.1(34191)~JADWOT020000004.1:1.00;JADWOT020001102.1(33942)~JADWOT020000637.1:0.52;JADWOT020001920.1(33053)~JADWOT020000030.1:0.51;JADWOT020001866.1(33000)~JADWOT020001865.1:0.75;JADWOT020000986.1(32947)~JADWOT020000569.1:0.67;JADWOT020001836.1(32000)~JADWOT020001839.1:0.55;JADWOT020000039.1(32000)~JADWOT020000001.1:0.97;JADWOT020001868.1(32000)~JADWOT020001867.1:0.70;JADWOT020000206.1(31128)~JADWOT020000771.1:0.66;JADWOT020001653.1(30687)~JADWOT020001752.1:0.77;JADWOT020001653.1(30687)~JADWOT020001755.1:0.51	first 40 by length: candidate(length)~partner:covered fraction
+OAF_member_n_loci	715	
+OAF_member_loci_duplicated_with_flanks_other_sequence	5	
+OAF_member_loci_duplicated_with_flanks_same_sequence	26	
+OAF_member_loci_copy_without_its_flanks	265	
+OAF_member_loci_no_assembled_copy	419	
+OAF_member_loci_on_sequences_lt_1Mb	193	
+OAF_member_loci_on_haplotig_candidates_ge50pct	2	
+OAF_bearing_bp_merged	830766	merged locus spans
+frac_OAF_bp_duplicated_with_flanks_other_sequence	0.0033956613534978563	criterion H3 (OAF) of the verdict rule in 78_thyd_kmer.py
+frac_OAF_bp_on_sequences_in_blocks_other_sequence	0.007538825613951462	fraction of the locus bp that lies inside any >= 0.97 / >= 10 kb inter-sequence block
+oncA_like_n_loci	318	
+oncA_like_loci_duplicated_with_flanks_other_sequence	3	
+oncA_like_loci_duplicated_with_flanks_same_sequence	4	
+oncA_like_loci_copy_without_its_flanks	133	
+oncA_like_loci_no_assembled_copy	178	
+oncA_like_loci_on_sequences_lt_1Mb	155	
+oncA_like_loci_on_haplotig_candidates_ge50pct	8	
+oncA_bearing_bp_merged	333907	merged locus spans
+frac_oncA_bp_duplicated_with_flanks_other_sequence	0.004833681234595262	criterion H3 (OAF) of the verdict rule in 78_thyd_kmer.py
+frac_oncA_bp_on_sequences_in_blocks_other_sequence	0.05090339525676311	fraction of the locus bp that lies inside any >= 0.97 / >= 10 kb inter-sequence block
+crosscheck_dv_paf_lines	2792072	thyd.self.asm10.paf.gz; identity = 1 - dv (approximate)
+crosscheck_dv_n_blocks	6339	>= 10 kb, >= 0.97
+crosscheck_dv_frac_assembly_in_blocks_other_sequence	0.13867123987677776	fraction of assembly bp covered by >= 0.97 / >= 10 kb blocks whose partner is a different sequence (both members counted)
+crosscheck_dv_frac_assembly_in_blocks_same_sequence	0.13300199658664533	off-diagonal blocks on the same sequence
+crosscheck_dv_frac_lt1Mb_bp_in_blocks_other_sequence	0.3806930367096732	
+crosscheck_dv_frac_ge1Mb_bp_in_blocks_other_sequence	0.026806547825648137	
+crosscheck_dv_haplotig_candidates_ge50pct_n	431	sequences with >= 50 % of their length in blocks of ONE longer sequence
+crosscheck_dv_haplotig_candidates_ge50pct_bp	14746074	
+crosscheck_dv_haplotig_candidates_ge80pct_n	229	>= 80 %
+crosscheck_dv_haplotig_candidates_ge80pct_bp	6398454	
+crosscheck_dv_haplotig_candidates_ge50pct_list	JADWOT020001724.1(128000)~JADWOT020001725.1:0.52;JADWOT020001305.1(107000)~JADWOT020001304.1:0.59;JADWOT020001374.1(104000)~JADWOT020001375.1:0.67;JADWOT020001564.1(103000)~JADWOT020001571.1:0.58;JADWOT020001459.1(100000)~JADWOT020001427.1:0.52;JADWOT020001459.1(100000)~JADWOT020001449.1:0.52;JADWOT020001878.1(98000)~JADWOT020001879.1:0.69;JADWOT020001581.1(94726)~JADWOT020001582.1:1.00;JADWOT020001864.1(92000)~JADWOT020001768.1:0.81;JADWOT020001244.1(91597)~JADWOT020001247.1:1.00;JADWOT020001524.1(89000)~JADWOT020001300.1:0.65;JADWOT020000305.1(88157)~JADWOT020000854.1:0.78;JADWOT020000305.1(88157)~JADWOT020000002.1:0.59;JADWOT020001224.1(88000)~JADWOT020001225.1:0.52;JADWOT020001877.1(88000)~JADWOT020001878.1:0.77;JADWOT020001396.1(86926)~JADWOT020001397.1:0.81;JADWOT020001330.1(84195)~JADWOT020001331.1:0.84;JADWOT020001733.1(82843)~JADWOT020001744.1:0.57;JADWOT020001559.1(81000)~JADWOT020000002.1:0.63;JADWOT020001193.1(79385)~JADWOT020001196.1:0.58;JADWOT020001193.1(79385)~JADWOT020001195.1:0.56;JADWOT020001373.1(77131)~JADWOT020001372.1:0.93;JADWOT020001522.1(77000)~JADWOT020001300.1:0.56;JADWOT020000931.1(76000)~JADWOT020000001.1:0.73;JADWOT020001460.1(76000)~JADWOT020001459.1:0.67;JADWOT020001271.1(76000)~JADWOT020001427.1:0.66;JADWOT020001271.1(76000)~JADWOT020001327.1:0.85;JADWOT020001271.1(76000)~JADWOT020001459.1:0.54;JADWOT020001271.1(76000)~JADWOT020001449.1:0.56;JADWOT020001246.1(76000)~JADWOT020001247.1:0.90;JADWOT020001246.1(76000)~JADWOT020001244.1:0.97;JADWOT020001253.1(76000)~JADWOT020001332.1:0.66;JADWOT020001253.1(76000)~JADWOT020001524.1:0.53;JADWOT020001253.1(76000)~JADWOT020001300.1:0.58;JADWOT020001660.1(74645)~JADWOT020001658.1:0.74;JADWOT020001257.1(74000)~JADWOT020001332.1:0.86;JADWOT020001257.1(74000)~JADWOT020001253.1:0.71;JADWOT020001173.1(73991)~JADWOT020001172.1:0.77;JADWOT020001173.1(73991)~JADWOT020001175.1:0.55;JADWOT020001850.1(71548)~JADWOT020001849.1:0.74	first 40 by length: candidate(length)~partner:covered fraction
+crosscheck_dv_OAF_member_n_loci	715	
+crosscheck_dv_OAF_member_loci_duplicated_with_flanks_other_sequence	41	
+crosscheck_dv_OAF_member_loci_duplicated_with_flanks_same_sequence	93	
+crosscheck_dv_OAF_member_loci_copy_without_its_flanks	533	
+crosscheck_dv_OAF_member_loci_no_assembled_copy	48	
+crosscheck_dv_OAF_member_loci_on_haplotig_candidates_ge50pct	24	
+crosscheck_dv_OAF_bearing_bp_merged	830766	merged locus spans
+crosscheck_dv_frac_OAF_bp_duplicated_with_flanks_other_sequence	0.061003940941251805	criterion H3 (OAF) of the verdict rule in 78_thyd_kmer.py
+crosscheck_dv_frac_OAF_bp_on_sequences_in_blocks_other_sequence	0.11048478151489108	fraction of the locus bp that lies inside any >= 0.97 / >= 10 kb inter-sequence block
+crosscheck_dv_oncA_like_n_loci	318	
+crosscheck_dv_oncA_like_loci_duplicated_with_flanks_other_sequence	32	
+crosscheck_dv_oncA_like_loci_duplicated_with_flanks_same_sequence	22	
+crosscheck_dv_oncA_like_loci_copy_without_its_flanks	243	
+crosscheck_dv_oncA_like_loci_no_assembled_copy	21	
+crosscheck_dv_oncA_like_loci_on_haplotig_candidates_ge50pct	28	
+crosscheck_dv_oncA_bearing_bp_merged	333907	merged locus spans
+crosscheck_dv_frac_oncA_bp_duplicated_with_flanks_other_sequence	0.0754731107763539	criterion H3 (OAF) of the verdict rule in 78_thyd_kmer.py
+crosscheck_dv_frac_oncA_bp_on_sequences_in_blocks_other_sequence	0.2046048750101076	fraction of the locus bp that lies inside any >= 0.97 / >= 10 kb inter-sequence block

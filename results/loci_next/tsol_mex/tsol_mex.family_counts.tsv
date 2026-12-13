@@ -1,0 +1,20 @@
+dataset	family_locus	precedence	basis	n_loci	n_clean	n_hc	n_domain_confirmed_set	n_novel	n_domain_confirmed_set_novel	n_domain_confirmed_set_novel_te_pass	n_loci_with_family_on_locus	n_hc_with_family_on_locus
+tsol_mex	taeniid_onco_antigen	1.0	oaf_unit_rule	80	67	40	40	43	14	2	80	40
+tsol_mex	protocadherin	2.0	pfam_domain	12	12	12	12	0	0	0	12	12
+tsol_mex	cadherin	3.0	pfam_domain	27	27	27	27	1	1	1	38	38
+tsol_mex	integrin	4.0	pfam_domain	4	4	4	4	0	0	0	4	4
+tsol_mex	adhesion_gpcr	6.0	pfam_domain	1	1	1	1	0	0	0	1	1
+tsol_mex	claudin	8.0	pfam_domain	2	2	2	2	0	0	0	2	2
+tsol_mex	laminin	9.0	pfam_domain	5	5	5	5	0	0	0	5	5
+tsol_mex	lectin_ctype	13.0	pfam_domain	2	2	2	2	0	0	0	2	2
+tsol_mex	collagen	16.0	pfam_domain	12	2	12	12	1	1	1	12	12
+tsol_mex	vinculin_talin	19.0	pfam_domain	4	4	4	4	0	0	0	4	4
+tsol_mex	tsp1	20.0	pfam_domain	7	7	6	6	2	1	1	7	6
+tsol_mex	cub	21.0	pfam_domain	7	7	7	7	3	3	3	7	7
+tsol_mex	ldla	22.0	pfam_domain	6	6	6	6	1	1	0	7	7
+tsol_mex	vwa	23.0	pfam_domain	2	2	2	2	0	0	0	2	2
+tsol_mex	igsf	24.0	pfam_domain	46	46	46	46	3	3	3	50	50
+tsol_mex	oncA_like_fn3	24.5	oncA_like_unit_rule	41	41	24	24	27	10	8	41	24
+tsol_mex	fn3	25.0	pfam_domain	20	20	19	19	5	4	2	75	67
+tsol_mex	egf	26.0	pfam_domain	23	23	22	22	2	1	1	27	26
+tsol_mex	family_unconfirmed		none	5952	3540	1244	0	2643	0	0		

@@ -1,0 +1,161 @@
+{
+ "table_id": "TableS19",
+ "title": "Adhesion-domain census: family definitions, counts per gene set, the one comparison",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 511,
+   "n_columns": 10,
+   "printed": "excerpt",
+   "excerpt": 49,
+   "columns": [
+    "part",
+    "family",
+    "definition",
+    "species",
+    "gene_set",
+    "perm_n",
+    "perm_10k",
+    "strict_n",
+    "strict_10k",
+    "detail"
+   ],
+   "widths_mm": [
+    48.1,
+    42.0,
+    26.9,
+    20.2,
+    19.1,
+    25.9,
+    17.2,
+    19.5,
+    48.1
+   ]
+  }
+ ],
+ "n_rows": 511,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Permissive: at least one adhesion family by any evidence; strict: the genes of the permissive set with an adhesion-type domain predicted extracellular under one topology rule applied to every gene set (predicted signal peptide or TM segment). Family counts count a gene in every family it carries; part B counts each gene once. Per 10,000 genes: per 10,000 annotated gene models of the gene set.",
+   "T. solium strict set: 168 annotated gene models; by units carried: no FnIII-like unit 114; OAF units 39; generic FnIII units 12; OAF and oncA-like units 3.",
+   "Call stability: the call of the family (higher or lower per 10,000 genes in taeniid gene sets than in the other gene sets, or no difference) repeated under every combination of definition, normalisation and comparison set; the number of conditions giving the call is shown. Descriptive; no inference.",
+   "Part C: one comparison defined in response to review, with its odds ratio and exact conditional 95 % interval; no other comparison was made.",
+   "Part D (each family in every other gene set) is in the TSV file. Species are named in full; T. solium gene sets: WBPS19 gene set (PRJNA170813) and GenBank annotation.",
+   "Pfam gathering-threshold evidence: domain hits at or above the Pfam gathering threshold. TM, transmembrane."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "adhesion_families_config",
+   "path": "config/adhesion_families.tsv",
+   "kind": "tsv",
+   "sha256": "91bb6a9410bd4bbe5c2796c41fd00e639c9e7555a02cc93414a2cef9fdc58cb6",
+   "mtime": "2026-12-11T21:41:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "config (hand-curated; read by workflow/09_orthology/orthlib.py and module 08)"
+  },
+  {
+   "name": "census_counts",
+   "path": "results/integrated/family_counts_by_species_canonical.tsv",
+   "kind": "tsv",
+   "sha256": "7a27be881b04986a93c27d7b6c960d8f86768f79996e9df171561fb049fe2620",
+   "mtime": "2026-12-13T11:04:56-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/03_recompute_adhesome.py"
+  },
+  {
+   "name": "adhesome_counts_canonical",
+   "path": "results/integrated/adhesome_counts_canonical.tsv",
+   "kind": "tsv",
+   "sha256": "4492dd58201daf62c602e8f40ff4cdde314b48e57d81dc3be18e9352bf547ddf",
+   "mtime": "2026-12-13T11:04:56-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/03_recompute_adhesome.py"
+  },
+  {
+   "name": "adhesion_comparison",
+   "path": "results/integrated/adhesion_enrichment_prespecified_canonical.tsv",
+   "kind": "tsv",
+   "sha256": "fa853f2d750faa92930e44a2c5c0a62b1b7ad02f36d60bacf3ac0edc129bc5eb",
+   "mtime": "2026-12-13T11:05:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/05_orthology_recompute.py"
+  },
+  {
+   "name": "census_call_stability",
+   "path": "results/adhesome/call_stability.tsv",
+   "kind": "tsv",
+   "sha256": "413b5a8f8908a8b4b3de5675babb76e210c08fdf6150cf667f10a4468bc6c5a0",
+   "mtime": "2026-12-13T10:31:48-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/08_adhesome/51_comparative_effects.py"
+  },
+  {
+   "name": "adhesome_master",
+   "path": "results/integrated/tsol_adhesome_master.tsv",
+   "kind": "tsv",
+   "sha256": "76c896a54b7b0ef7a200df56ab6e9e0b8d974e5d9fa83f267ed971cf3c5d6143",
+   "mtime": "2026-12-13T11:05:07-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/04_build_master.py"
+  },
+  {
+   "name": "ips_ascertainment",
+   "path": "results/adhesome/ips_ascertainment.tsv",
+   "kind": "tsv",
+   "sha256": "94d12830de832c68e76fda246ce0550cbaa60ba69676eeb1db60e78731808e03",
+   "mtime": "2026-12-13T10:31:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/08_adhesome/55_ips_ascertainment.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:18-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 2,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS19.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

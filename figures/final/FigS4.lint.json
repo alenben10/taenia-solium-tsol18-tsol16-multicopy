@@ -1,0 +1,143 @@
+{
+ "figure_id": "FigS4",
+ "script": "workflow/18_figures/figS_longread.py",
+ "script_sha256": "7e534e93a65574eafde81d12691ca5e880f88f7f0be6551932d2ad64377497d2",
+ "width_mm": 170.0,
+ "height_mm": 175.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 2,
+  "gutter_mm": 15.5,
+  "smallest_area_mm": [
+   78.0,
+   41.8
+  ],
+  "words": 46,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "unit (arrow: orientation)",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "other sequence on the read",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "outer J",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "inner J, arm-2 sequence",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "J, not decided",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "whole TSOL18 coding sequence",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "part of it",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "none of it",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "longest runs of units n = 30",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "one read per array-end class n = 25",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "uncut: one fragment of all units",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "unit length",
+    "words": 2,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   5,
+   3
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "2 keys in one figure (one key where possible): unit (arrow: orienta, other sequence on th, outer J; whole $\\mathit{TSOL1, part of it, none of it"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_fig_tmul_array_longreads.tsv",
+   "sha256": "608cb6142a3b4a50c62f005003bb9dceb021cd6dea98ad4ef6b08b7c6a8881b2",
+   "mtime": 1797105141.4069471
+  },
+  {
+   "path": "results/read_based/r2_tsol18_unit_insilico_digest.tsv",
+   "sha256": "8cf100bb2659f2139fb1d90f1efe7de9276770f68311152d0425354977dd1c32",
+   "mtime": 1797101014.6230466
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_array_summary.tsv",
+   "sha256": "9abe6bdaa190d1511df193516c351f97abc725f430bc85cb61e1603f3c17d895",
+   "mtime": 1797105141.3961315
+  }
+ ],
+ "files": {
+  "data": "FigS4_data.tsv",
+  "pdf": "FigS4.pdf",
+  "svg": "FigS4.svg",
+  "png": "FigS4.png",
+  "tif": "FigS4.tif"
+ },
+ "data_sha256": "da02d171c1f46149d67467c4aa5120e2a4ac57d1bf5fe0ca6d54a5b0736b7529",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS4.grey.png",
+  "protan": "previews/FigS4.protan.png",
+  "deutan": "previews/FigS4.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

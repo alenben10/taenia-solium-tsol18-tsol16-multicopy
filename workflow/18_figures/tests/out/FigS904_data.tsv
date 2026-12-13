@@ -1,0 +1,97 @@
+panel	x0_bp	y0_bp	x1_bp	y1_bp	reverse	row	start_bp	end_bp	length_bp	library	donor_bp	acceptor_bp	unique_spliced_fragments	group	tm_score_difference
+dotplot	0.0	0.0	1650.0	1580.0	False										
+dotplot	1700.0	1650.0	3050.0	2950.0	False										
+dotplot	3100.0	3050.0	5360.0	5100.0	False										
+dotplot	4200.0	900.0	4800.0	300.0	True										
+array						tsol	0.0	700000.0							
+array						tmul	1000000.0	1720000.0							
+array						egra	20000.0	700000.0							
+array						hmic	0.0	690000.0							
+array						interval	48000.0	652000.0	604000.0						
+splice_arcs										egg library 1	1120.0	1400.0	1165.0		
+splice_arcs										egg library 1	1700.0	2100.0	3114.0		
+splice_arcs										egg library 2	1120.0	1400.0	412.0		
+splice_arcs										egg library 2	1700.0	2100.0	0.0		
+strip														oaf	0.13
+strip														oaf	0.138
+strip														oaf	0.123
+strip														oaf	0.107
+strip														oaf	0.118
+strip														oaf	0.104
+strip														oaf	0.132
+strip														oaf	0.165
+strip														oaf	0.117
+strip														oaf	0.114
+strip														oaf	0.143
+strip														oaf	0.139
+strip														oaf	0.133
+strip														oaf	0.106
+strip														oaf	0.129
+strip														oaf	0.148
+strip														oaf	0.095
+strip														oaf	0.118
+strip														oaf	0.081
+strip														oaf	0.096
+strip														oaf	0.082
+strip														oaf	0.124
+strip														oaf	0.097
+strip														oaf	0.137
+strip														oaf	0.134
+strip														oaf	0.125
+strip														generic	-0.181
+strip														generic	-0.148
+strip														generic	-0.135
+strip														generic	-0.155
+strip														generic	-0.132
+strip														generic	-0.152
+strip														generic	-0.133
+strip														generic	-0.113
+strip														generic	-0.168
+strip														generic	-0.145
+strip														generic	-0.162
+strip														generic	-0.147
+strip														generic	-0.181
+strip														generic	-0.165
+strip														generic	-0.155
+strip														generic	-0.127
+strip														generic	-0.12
+strip														generic	-0.184
+strip														generic	-0.171
+strip														generic	-0.133
+strip														generic	-0.202
+strip														generic	-0.162
+strip														onca	-0.095
+strip														onca	-0.144
+strip														onca	-0.101
+strip														onca	-0.154
+strip														onca	-0.163
+strip														onca	-0.118
+strip														onca	-0.133
+strip														onca	-0.106
+strip														onca	-0.052
+strip														onca	-0.132
+strip														onca	-0.126
+strip														onca	-0.105
+strip														onca	-0.097
+strip														onca	-0.115
+strip														onca	-0.115
+strip														onca	-0.092
+strip														onca	-0.096
+strip														onca	-0.137
+strip														onca	-0.112
+strip														onca	-0.109
+strip														onca	-0.137
+strip														onca	-0.103
+strip														onca	-0.132
+strip														onca	-0.085
+strip														mixed	-0.001
+strip														mixed	0.004
+strip														mixed	-0.013
+strip														mixed	0.053
+strip														mixed	0.016
+strip														mixed	0.045
+strip														undecided	-0.01
+strip														undecided	-0.028
+strip														undecided	-0.018
+strip														undecided	-0.025
+strip														undecided	-0.01

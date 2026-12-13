@@ -1,0 +1,12 @@
+--- a/workflow/03_search/README.md
++++ b/workflow/03_search/README.md
+@@ -131,6 +131,9 @@
+ 
+ ### Runtime and disk (measured; machine shared, see caveat)
+ 
++> The runtime numbers of this section are a development measurement without a kept run record (S3-28); not quoted in the manuscript; the cap
++> simulation above is scripted (`bench/saturation_reference.sh`, `bench/simulate_caps.py`).
++
+ 5.1 Mb slice vs Swiss-Prot (0.58 M seqs), 24 threads, RTX 5090:
+ 
+ | K | prefilter (GPU) | pass-1 align | pass 2 | total wall | saturated ORFs | alignments |

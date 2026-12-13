@@ -1,0 +1,340 @@
+{
+ "figure_id": "Fig8",
+ "script": "workflow/18_figures/fig8_stage_taeniids.py",
+ "script_sha256": "97b6cc27f3758b1c6857e871d7a55e2f8e966e3da022eef7905ac4f82b2074dd",
+ "width_mm": 170.0,
+ "height_mm": 105.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "main",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   97.5,
+   36.0
+  ],
+  "words": 55,
+  "max_annotation_words": 4,
+  "counted_texts": [
+   {
+    "text": "155k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "3.8k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "3.8k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "14k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "11k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "18k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "29k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "8.8k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1.4k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "8.1k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "9.1k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "2k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "16k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "18k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1.8k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "76k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1.2k",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 0",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "library contains eggs",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "low mapping rate",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "E. multilocularis",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "split or disrupted",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "measured zero (TPM 0)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "excluded run: not assessed",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "not applicable",
+    "words": 2,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 97 x 36 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'library contains eggs'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/3'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '4/4'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '5/6'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/2'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/7'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '12/37'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '7/45'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/6'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "matrix",
+   "message": "matrix of 8 x 13 cells in a main figure (at most 12 rows x 6 columns; the full matrix is a supplementary figure)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "55 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 0.1,
+   "source": "display floor of the cell numerals: a summed TPM above 0 and below 0.05 is printed '<0.1' (value in the plotted data)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "figures/derived/fig8_type_sums.tsv",
+   "sha256": "bb2fbc9978c7576480a698348ec0ab9dfcc4b1c5f466fb0ead7e2046a4a12d0c",
+   "mtime": 1797177938.9433675
+  }
+ ],
+ "files": {
+  "data": "Fig8_data.tsv",
+  "pdf": "Fig8.pdf",
+  "svg": "Fig8.svg",
+  "png": "Fig8.png",
+  "tif": "Fig8.tif"
+ },
+ "data_sha256": "e8521611613da61b1ded868ec1f08948f1f2693c5b65f3eafea5e1268c82c7cf",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig8.grey.png",
+  "protan": "previews/Fig8.protan.png",
+  "deutan": "previews/Fig8.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

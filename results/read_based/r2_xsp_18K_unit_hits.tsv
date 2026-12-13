@@ -1,0 +1,205 @@
+genome	species	probe	method	contig	contig_length	t_start	t_end	strand	q_start	q_end	probe_coverage	aln_columns	matches	identity	mapq	tp	unit_class	dist_to_contig_start	dist_to_contig_end	n_runs_within_1kb	anchor_pos3000	spacing_to_previous_same_strand_unit	flank_adjacent	gene_loci_overlapping
+tsol_wbps	Taenia solium (WBPS19, control)	tsol_unit	minimap2 asm20 -N 1000 -p 0	pathogen_TSM_contig_01408	18098	1	5363	+	1	5363	1.00000	5361	5361	1.00000	60	P	unit-length (>= 90 % of probe)	0	12735	4610-4610;5062-5062;5364-5364	3000	NA	5365-18098(flank 2-12735,1.0,gap 1 bp)	tsol_wbps:L050(18K,+)
+tsol_wbps	Taenia solium (WBPS19, control)	tsol_flank	minimap2 asm20 -N 1000 -p 0	pathogen_TSM_contig_01408	18098	5365	18098	+	2	12735	0.99990	12733	12733	1.00000	60	P	flank segment	5364	0	4610-4610;5062-5062;5364-5364;17559-17559	NA	NA	NA	none
+tsol_wbps	Taenia solium (WBPS19, control)	tmul_refunit	minimap2 asm20 -N 1000 -p 0	pathogen_TSM_contig_01408	18098	37	5363	+	37	5366	0.99330	5359	4720	0.88076	60	P	unit-length (>= 90 % of probe)	36	12735	4610-4610;5062-5062;5364-5364	2996	NA	NA	tsol_wbps:L050(18K,+)
+tsol_wbps	Taenia solium (WBPS19, control)	tsol_unit	blastn megablast evalue 1e-20	pathogen_TSM_contig_01408	18098	1	5363	+	1	5363	1.00000	5363	5363	1.00000	NA	NA	unit-length (>= 90 % of probe)	0	12735	NA	NA	NA	NA	NA
+tsol_wbps	Taenia solium (WBPS19, control)	tsol_unit	blastn dc-megablast evalue 1e-10	pathogen_TSM_contig_01408	18098	1	5363	+	1	5363	1.00000	5363	5363	1.00000	NA	NA	unit-length (>= 90 % of probe)	0	12735	NA	NA	NA	NA	NA
+tsol_wbps	Taenia solium (WBPS19, control)	tsol_unit	blastn dc-megablast evalue 1e-10	pathogen_TSM_contig_01534	15382	2935	3425	-	2356	2855	0.09320	500	371	0.74200	NA	NA	partial	2934	11957	NA	NA	NA	NA	NA
+tsol_wbps	Taenia solium (WBPS19, control)	tsol_unit	blastn dc-megablast evalue 1e-10	pathogen_TSM_scaffold_02621	6365	1696	2189	-	2357	2846	0.09140	495	364	0.73535	NA	NA	partial	1695	4176	NA	NA	NA	NA	NA
+tsol_mex	Taenia solium (Mexico)	tsol_unit	minimap2 asm20 -N 1000 -p 0	MIEF01007865.1	26440	587	5947	+	1	5363	1.00000	5361	5361	1.00000	60	P	unit-length (>= 90 % of probe)	586	20493	none	3586	previous hit on - strand, start-to-start 549	5948-18538(flank 2-12593,1.0,gap 0 bp)	tsol_mex:L115(18K,+)
+tsol_mex	Taenia solium (Mexico)	tsol_unit	minimap2 asm20 -N 1000 -p 0	MIEF01007865.1	26440	38	338	-	5063	5363	0.05610	301	301	1.00000	0	S	partial	37	26102	none	NA	NA	no	none
+tsol_mex	Taenia solium (Mexico)	tsol_flank	minimap2 asm20 -N 1000 -p 0	MIEF01007865.1	26440	5948	18538	+	2	12593	0.98880	12591	12591	1.00000	60	P	flank segment	5947	7902	none	NA	NA	NA	none
+tsol_mex	Taenia solium (Mexico)	tmul_refunit	minimap2 asm20 -N 1000 -p 0	MIEF01007865.1	26440	623	5947	+	37	5366	0.99330	5359	4720	0.88076	60	P	unit-length (>= 90 % of probe)	622	20493	none	3582	NA	NA	tsol_mex:L115(18K,+)
+tsol_mex	Taenia solium (Mexico)	tmul_refunit	minimap2 asm20 -N 1000 -p 0	MIEF01007865.1	26440	38	334	-	5070	5366	0.05530	297	280	0.94276	0	S	partial	37	26106	none	NA	NA	NA	none
+tsol_mex	Taenia solium (Mexico)	tsol_unit	blastn megablast evalue 1e-20	gb|MIEF01007865.1|	26440	587	5947	+	1	5363	1.00000	5363	5361	0.99963	NA	NA	unit-length (>= 90 % of probe)	586	20493	NA	NA	NA	NA	NA
+tsol_mex	Taenia solium (Mexico)	tsol_unit	blastn megablast evalue 1e-20	gb|MIEF01007865.1|	26440	38	338	-	5063	5363	0.05610	301	301	1.00000	NA	NA	partial	37	26102	NA	NA	NA	NA	NA
+tsol_mex	Taenia solium (Mexico)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|MIEF01007865.1|	26440	587	5947	+	1	5363	1.00000	5363	5361	0.99963	NA	NA	unit-length (>= 90 % of probe)	586	20493	NA	NA	NA	NA	NA
+tsol_mex	Taenia solium (Mexico)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|MIEF01007865.1|	26440	38	338	-	5063	5363	0.05610	301	301	1.00000	NA	NA	partial	37	26102	NA	NA	NA	NA	NA
+tsol_mex	Taenia solium (Mexico)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|MIEF01007865.1|	26440	21746	22235	-	2357	2846	0.09140	491	366	0.74542	NA	NA	partial	21745	4205	NA	NA	NA	NA	NA
+tsol_mex	Taenia solium (Mexico)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|MIEF01012313.1|	91069	43356	43846	-	2356	2855	0.09320	500	371	0.74200	NA	NA	partial	43355	47223	NA	NA	NA	NA	NA
+tsol_mex	Taenia solium (Mexico)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|MIEF01010842.1|	63521	3179	3490	-	2536	2846	0.05800	312	224	0.71795	NA	NA	partial	3178	60031	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	minimap2 asm20 -N 1000 -p 0	AOMU01001494.1	4721	57	4721	+	1	4666	0.87000	4665	4665	1.00000	60	P	partial	56	0	none	3056	NA	no	tsol_hua:L021(18K,+)
+tsol_hua	Taenia solium (Huang)	tsol_unit	minimap2 asm20 -N 1000 -p 0	AOMU01015853.1	507	1	507	-	4611	5118	0.09470	507	507	1.00000	60	P	partial	0	0	none	NA	NA	no	none
+tsol_hua	Taenia solium (Huang)	tsol_flank	minimap2 asm20 -N 1000 -p 0	AOMU01000703.1	7338	2	7338	-	5398	12735	0.57620	7337	7335	0.99973	60	P	flank segment	1	0	none	NA	NA	NA	none
+tsol_hua	Taenia solium (Huang)	tsol_flank	minimap2 asm20 -N 1000 -p 0	AOMU01001709.1	5497	57	5497	+	2	5442	0.42720	5441	5441	1.00000	60	P	flank segment	56	0	none	NA	NA	NA	none
+tsol_hua	Taenia solium (Huang)	tmul_refunit	minimap2 asm20 -N 1000 -p 0	AOMU01001494.1	4721	93	4721	+	37	4669	0.86340	4662	4094	0.87816	60	P	partial	92	0	none	3052	NA	NA	tsol_hua:L021(18K,+)
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn megablast evalue 1e-20	gb|AOMU01001494.1|	4721	57	4721	+	1	4666	0.87000	4666	4665	0.99979	NA	NA	partial	56	0	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn megablast evalue 1e-20	gb|AOMU01015853.1|	507	1	507	-	4611	5118	0.09470	508	507	0.99803	NA	NA	partial	0	0	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|AOMU01001494.1|	4721	57	4721	+	1	4666	0.87000	4666	4665	0.99979	NA	NA	partial	56	0	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|AOMU01015853.1|	507	1	507	-	4611	5118	0.09470	508	507	0.99803	NA	NA	partial	0	0	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|AOMU01001540.1|	13242	9449	9939	+	2356	2855	0.09320	500	371	0.74200	NA	NA	partial	9448	3303	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|AOMU01003728.1|	4575	4231	4574	+	2357	2700	0.06410	345	264	0.76522	NA	NA	partial	4230	1	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|AOMU01003728.1|	4575	3848	4115	+	1926	2189	0.04920	272	185	0.68015	NA	NA	partial	3847	460	NA	NA	NA	NA	NA
+tsol_hua	Taenia solium (Huang)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|AOMU01008087.1|	1595	1395	1595	-	2646	2846	0.03750	201	143	0.71144	NA	NA	partial	1394	0	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	minimap2 asm20 -N 1000 -p 0	JSUL01003484.1	4721	1	4665	-	1	4666	0.87000	4665	4665	1.00000	60	P	partial	0	56	none	1666	NA	no	tsol_pun:L059(18K,-)
+tsol_pun	Taenia solium (Puno)	tsol_unit	minimap2 asm20 -N 1000 -p 0	JSUL01014035.1	507	1	507	-	4611	5118	0.09470	507	507	1.00000	60	P	partial	0	0	none	NA	NA	no	none
+tsol_pun	Taenia solium (Puno)	tsol_flank	minimap2 asm20 -N 1000 -p 0	JSUL01002047.1	12790	57	12789	+	2	12735	0.99990	12733	12732	0.99992	60	P	flank segment	56	1	none	NA	NA	NA	none
+tsol_pun	Taenia solium (Puno)	tmul_refunit	minimap2 asm20 -N 1000 -p 0	JSUL01003484.1	4721	1	4629	-	37	4669	0.86340	4662	4094	0.87816	60	P	partial	0	92	none	1670	NA	NA	tsol_pun:L059(18K,-)
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn megablast evalue 1e-20	gb|JSUL01003484.1|	4721	1	4665	-	1	4666	0.87000	4666	4665	0.99979	NA	NA	partial	0	56	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn megablast evalue 1e-20	gb|JSUL01014035.1|	507	1	507	-	4611	5118	0.09470	508	507	0.99803	NA	NA	partial	0	0	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JSUL01003484.1|	4721	1	4665	-	1	4666	0.87000	4666	4665	0.99979	NA	NA	partial	0	56	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JSUL01014035.1|	507	1	507	-	4611	5118	0.09470	508	507	0.99803	NA	NA	partial	0	0	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JSUL01001766.1|	16313	11528	12018	+	2356	2855	0.09320	500	371	0.74200	NA	NA	partial	11527	4295	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JSUL01002716.1|	7777	4231	4720	+	2357	2846	0.09140	491	364	0.74134	NA	NA	partial	4230	3057	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JSUL01002716.1|	7777	3848	4115	+	1926	2189	0.04920	272	185	0.68015	NA	NA	partial	3847	3662	NA	NA	NA	NA	NA
+tsol_pun	Taenia solium (Puno)	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JSUL01000715.1|	44239	3061	3372	-	2536	2846	0.05800	312	224	0.71795	NA	NA	partial	3060	40867	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18234754	18240083	-	37	5363	0.99330	5359	4720	0.88076	0	P	unit-length (>= 90 % of probe)	18234753	3337834	none	18237113	previous hit on + strand, start-to-start 34587	no	tmul:L369(18K,-)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18240120	18245449	-	37	5363	0.99330	5359	4720	0.88076	0	S	unit-length (>= 90 % of probe)	18240119	3332468	none	18242479	5366	no	tmul:L370(18K,-)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18194801	18200130	+	37	5363	0.99330	5359	4720	0.88076	0	S	unit-length (>= 90 % of probe)	18194800	3377787	none	18197771	5366	no	tmul:L366(18K,+)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18200167	18205496	+	37	5363	0.99330	5359	4720	0.88076	0	S	unit-length (>= 90 % of probe)	18200166	3372421	none	18203137	5366	18210259-18221957(flank 966-12726,0.8565,gap 4762 bp)	tmul:L367(18K,+)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18184069	18189398	+	37	5363	0.99330	5359	4720	0.88076	0	S	unit-length (>= 90 % of probe)	18184068	3388519	none	18187039	5366	no	tmul:L364(18K,+)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18189435	18194764	+	37	5363	0.99330	5359	4720	0.88076	0	S	unit-length (>= 90 % of probe)	18189434	3383153	none	18192405	5366	no	tmul:L365(18K,+)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18245486	18250814	-	37	5363	0.99330	5359	4719	0.88057	0	S	unit-length (>= 90 % of probe)	18245485	3327103	none	18247845	5366	no	tmul:L371(18K,-)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18250851	18256177	-	37	5363	0.99330	5359	4718	0.88039	0	S	unit-length (>= 90 % of probe)	18250850	3321740	none	18253208	5363	no	tmul:L372(18K,-)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18178840	18184032	+	174	5363	0.96770	5222	4597	0.88031	0	S	unit-length (>= 90 % of probe)	18178839	3393885	none	18181673	previous hit on - strand, start-to-start 1699	no	tmul:L363(18K,+)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	15442303	15446415	+	1265	5363	0.76430	4130	3633	0.87966	0	S	partial	15442302	6131502	none	15444056	NA	15451212-15458954(flank 954-8846,0.85262,gap 4796 bp);15459524-15463829(flank 8359-12726,0.83156,gap 13108 bp);15459524-15463829(flank 8359-12726,0.83156,gap 13108 bp)	tmul:L357(18K,+)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	tig00000413_pilon	67323	61602	65668	+	1308	5363	0.75630	4092	3594	0.87830	0	S	partial	61601	1655	none	63309	NA	no	tmul:L423(18K,+)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18256214	18260103	-	1487	5363	0.72290	3908	3441	0.88050	0	S	partial	18256213	3317814	18260104-18260203	18258572	5364	no	tmul:L373(18K,-)
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18103005	18108202	+	174	5363	0.96770	5224	4481	0.85777	0	S	unit-length (>= 90 % of probe)	18103004	3469715	none	18105838	previous hit on - strand, start-to-start 1705	18110003-18111851(flank 7848-9668,0.84097,gap 1800 bp);18108427-18109947(flank 185-1774,0.7865,gap 224 bp)	none
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18177141	18178754	-	3749	5363	0.30110	1617	1449	0.89610	0	S	partial	18177140	3399163	none	NA	previous hit on + strand, start-to-start 74136	18159675-18172344(flank 954-12726,0.78015,gap 4796 bp)	none
+tmul	Taenia multiceps	tsol_unit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18101300	18102931	-	3736	5363	0.30360	1635	1450	0.88685	0	S	partial	18101299	3474986	none	NA	previous hit on + strand, start-to-start 2658997	18097651-18099499(flank 7848-9668,0.84097,gap 1800 bp);18099555-18101075(flank 185-1774,0.7865,gap 224 bp)	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18210259	18221957	+	966	12726	0.92350	11847	10147	0.85650	51	P	flank segment	18210258	3355960	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18159675	18172344	-	954	12726	0.92450	12918	10078	0.78015	0	S	flank segment	18159674	3405573	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	15451212	15458954	+	954	8846	0.61980	7932	6763	0.85262	0	S	flank segment	15451211	6118963	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	15459524	15463829	+	8359	12726	0.34300	4417	3673	0.83156	0	S	flank segment	15459523	6114088	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	15459524	15463829	+	8359	12726	0.34300	4417	3673	0.83156	0	S	flank segment	15459523	6114088	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18097651	18099499	-	7848	9668	0.14300	1855	1560	0.84097	0	S	flank segment	18097650	3478418	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18110003	18111851	+	7848	9668	0.14300	1855	1560	0.84097	0	S	flank segment	18110002	3466066	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18099555	18101075	-	185	1774	0.12490	1630	1282	0.78650	1	P	flank segment	18099554	3476842	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_flank	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18108427	18109947	+	185	1774	0.12490	1630	1282	0.78650	0	S	flank segment	18108426	3467970	none	NA	NA	NA	none
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18240120	18245485	-	1	5366	1.00000	5366	5366	1.00000	0	P	unit-length (>= 90 % of probe)	18240119	3332432	none	18242486	NA	NA	tmul:L370(18K,-)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18189399	18194764	+	1	5366	1.00000	5366	5366	1.00000	0	S	unit-length (>= 90 % of probe)	18189398	3383153	none	18192398	NA	NA	tmul:L365(18K,+)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18194765	18200130	+	1	5366	1.00000	5366	5366	1.00000	0	S	unit-length (>= 90 % of probe)	18194764	3377787	none	18197764	NA	NA	tmul:L366(18K,+)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18184033	18189398	+	1	5366	1.00000	5366	5366	1.00000	0	S	unit-length (>= 90 % of probe)	18184032	3388519	none	18187032	NA	NA	tmul:L364(18K,+)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18234754	18240119	-	1	5366	1.00000	5366	5365	0.99981	0	S	unit-length (>= 90 % of probe)	18234753	3337798	none	18237120	NA	NA	tmul:L369(18K,-)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18200131	18205496	+	1	5366	1.00000	5366	5365	0.99981	0	S	unit-length (>= 90 % of probe)	18200130	3372421	none	18203130	NA	NA	tmul:L367(18K,+)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18245486	18250850	-	1	5366	1.00000	5366	5365	0.99981	0	S	unit-length (>= 90 % of probe)	18245485	3327067	none	18247852	NA	NA	tmul:L371(18K,-)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18250851	18256213	-	1	5366	1.00000	5366	5363	0.99944	0	S	unit-length (>= 90 % of probe)	18250850	3321704	none	18253215	NA	NA	tmul:L372(18K,-)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18178839	18184032	+	173	5366	0.96790	5194	5194	1.00000	0	S	unit-length (>= 90 % of probe)	18178838	3393885	none	18181666	NA	NA	tmul:L363(18K,+)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	15442303	15446415	+	1254	5366	0.76650	4113	4112	0.99976	0	S	partial	15442302	6131502	none	15444049	NA	NA	tmul:L357(18K,+)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18256214	18260103	-	1476	5366	0.72510	3891	3890	0.99974	0	S	partial	18256213	3317814	18260104-18260203	18258579	NA	NA	tmul:L373(18K,-)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	tig00000413_pilon	67323	61555	65668	+	1254	5366	0.76650	4122	4102	0.99515	0	S	partial	61554	1655	none	63302	NA	NA	tmul:L423(18K,+)
+tmul	Taenia multiceps	tmul_refunit	minimap2 asm20 -N 1000 -p 0	LG5	21577917	18177141	18178752	-	3755	5366	0.30040	1612	1609	0.99814	0	S	partial	18177140	3399165	none	NA	NA	NA	none
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18184034	18189398	+	2	5363	0.99980	5395	4750	0.88044	NA	NA	unit-length (>= 90 % of probe)	18184033	3388519	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18189400	18194764	+	2	5363	0.99980	5395	4750	0.88044	NA	NA	unit-length (>= 90 % of probe)	18189399	3383153	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18194766	18200130	+	2	5363	0.99980	5395	4750	0.88044	NA	NA	unit-length (>= 90 % of probe)	18194765	3377787	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18200132	18205496	+	2	5363	0.99980	5395	4750	0.88044	NA	NA	unit-length (>= 90 % of probe)	18200131	3372421	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18234754	18240118	-	2	5363	0.99980	5395	4750	0.88044	NA	NA	unit-length (>= 90 % of probe)	18234753	3337799	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18240120	18245484	-	2	5363	0.99980	5395	4750	0.88044	NA	NA	unit-length (>= 90 % of probe)	18240119	3332433	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18245486	18250849	-	2	5363	0.99980	5395	4749	0.88026	NA	NA	unit-length (>= 90 % of probe)	18245485	3327068	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18250851	18256212	-	2	5363	0.99980	5395	4748	0.88007	NA	NA	unit-length (>= 90 % of probe)	18250850	3321705	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18178816	18184032	+	149	5363	0.97240	5249	4618	0.87979	NA	NA	unit-length (>= 90 % of probe)	18178815	3393885	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18102982	18108202	+	151	5363	0.97200	5255	4511	0.85842	NA	NA	unit-length (>= 90 % of probe)	18102981	3469715	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	15442303	15446415	+	1265	5363	0.76430	4131	3636	0.88017	NA	NA	partial	15442302	6131502	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18256214	18260103	-	1487	5363	0.72290	3909	3444	0.88104	NA	NA	partial	18256213	3317814	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18177141	18178754	-	3749	5363	0.30110	1619	1449	0.89500	NA	NA	partial	18177140	3399163	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	LG5	21577917	18101300	18102931	-	3736	5363	0.30360	1637	1450	0.88577	NA	NA	partial	18101299	3474986	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn megablast evalue 1e-20	tig00000413_pilon	67323	61555	65668	+	1265	5363	0.76430	4140	3632	0.87729	NA	NA	partial	61554	1655	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18184034	18189398	+	2	5363	0.99980	5396	4747	0.87973	NA	NA	unit-length (>= 90 % of probe)	18184033	3388519	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18189400	18194764	+	2	5363	0.99980	5396	4747	0.87973	NA	NA	unit-length (>= 90 % of probe)	18189399	3383153	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18194766	18200130	+	2	5363	0.99980	5396	4747	0.87973	NA	NA	unit-length (>= 90 % of probe)	18194765	3377787	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18200132	18205496	+	2	5363	0.99980	5396	4747	0.87973	NA	NA	unit-length (>= 90 % of probe)	18200131	3372421	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18234754	18240118	-	2	5363	0.99980	5396	4747	0.87973	NA	NA	unit-length (>= 90 % of probe)	18234753	3337799	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18240120	18245484	-	2	5363	0.99980	5396	4747	0.87973	NA	NA	unit-length (>= 90 % of probe)	18240119	3332433	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18245486	18250849	-	2	5363	0.99980	5396	4746	0.87954	NA	NA	unit-length (>= 90 % of probe)	18245485	3327068	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18250851	18256212	-	2	5363	0.99980	5396	4745	0.87936	NA	NA	unit-length (>= 90 % of probe)	18250850	3321705	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18178816	18184032	+	149	5363	0.97240	5249	4613	0.87883	NA	NA	unit-length (>= 90 % of probe)	18178815	3393885	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18102982	18108202	+	151	5363	0.97200	5249	4497	0.85673	NA	NA	unit-length (>= 90 % of probe)	18102981	3469715	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	15442303	15446415	+	1265	5363	0.76430	4132	3633	0.87924	NA	NA	partial	15442302	6131502	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18256214	18260103	-	1487	5363	0.72290	3910	3441	0.88005	NA	NA	partial	18256213	3317814	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18177141	18178754	-	3749	5363	0.30110	1619	1449	0.89500	NA	NA	partial	18177140	3399163	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18101300	18102934	-	3733	5363	0.30410	1640	1452	0.88537	NA	NA	partial	18101299	3474983	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	LG5	21577917	18224776	18225100	-	2530	2855	0.06080	327	235	0.71865	NA	NA	partial	18224775	3352817	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	tig00000413_pilon	67323	61555	65668	+	1265	5363	0.76430	4141	3629	0.87636	NA	NA	partial	61554	1655	NA	NA	NA	NA	NA
+tmul	Taenia multiceps	tsol_unit	blastn dc-megablast evalue 1e-10	tig00000413_pilon	67323	23342	23666	-	2530	2855	0.06080	327	235	0.71865	NA	NA	partial	23341	43657	NA	NA	NA	NA	NA
+tsag	Taenia saginata	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold00136	189305	182593	188054	-	2	5360	0.99930	5486	4755	0.86675	60	P	unit-length (>= 90 % of probe)	182592	1251	none	185012	NA	164690-177823(flank 954-12726,0.77267,gap 4769 bp)	tsag:L115(18K,-)
+tsag	Taenia saginata	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold00136	189305	188097	189113	-	4336	5354	0.19000	1019	916	0.89892	0	S	partial	188096	192	none	NA	previous hit on - strand, start-to-start 5504	no	none
+tsag	Taenia saginata	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00136	189305	164690	177823	-	954	12726	0.92450	13302	10278	0.77267	60	P	flank segment	164689	11482	168066-168066	NA	NA	NA	none
+tsag	Taenia saginata	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00999	17403	1	3058	+	9541	12726	0.25020	3223	2666	0.82718	0	S	flank segment	0	14345	none	NA	NA	NA	none
+tsag	Taenia saginata	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00136	189305	158937	159713	-	8925	9676	0.05900	778	660	0.84833	0	S	flank segment	158936	29592	none	NA	NA	NA	none
+tsag	Taenia saginata	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold00136	189305	182593	188055	-	1	5363	0.99940	5465	5172	0.94639	60	P	unit-length (>= 90 % of probe)	182592	1250	none	185019	NA	NA	tsag:L115(18K,-)
+tsag	Taenia saginata	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold00136	189305	188097	189131	-	4323	5357	0.19290	1035	1002	0.96812	0	S	partial	188096	174	none	NA	NA	NA	none
+tsag	Taenia saginata	tsol_unit	blastn megablast evalue 1e-20	Scaffold00136	189305	184209	187854	-	170	3806	0.67820	3670	3218	0.87684	NA	NA	partial	184208	1451	NA	NA	NA	NA	NA
+tsag	Taenia saginata	tsol_unit	blastn megablast evalue 1e-20	Scaffold00136	189305	182590	183703	-	4248	5363	0.20810	1118	996	0.89088	NA	NA	partial	182589	5602	NA	NA	NA	NA	NA
+tsag	Taenia saginata	tsol_unit	blastn megablast evalue 1e-20	Scaffold00136	189305	188097	189131	-	4318	5354	0.19340	1039	930	0.89509	NA	NA	partial	188096	174	NA	NA	NA	NA	NA
+tsag	Taenia saginata	tsol_unit	blastn megablast evalue 1e-20	Scaffold00136	189305	183706	184195	-	3788	4277	0.09140	491	443	0.90224	NA	NA	partial	183705	5110	NA	NA	NA	NA	NA
+tsag	Taenia saginata	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00136	189305	182590	188054	-	2	5363	0.99980	5491	4760	0.86687	NA	NA	unit-length (>= 90 % of probe)	182589	1251	NA	NA	NA	NA	NA
+tsag	Taenia saginata	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00136	189305	188097	189131	-	4318	5354	0.19340	1039	930	0.89509	NA	NA	partial	188096	174	NA	NA	NA	NA	NA
+tsag	Taenia saginata	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00136	189305	161540	161858	+	2536	2855	0.05970	323	236	0.73065	NA	NA	partial	161539	27447	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold01640	10330	1063	6274	+	174	5360	0.96720	5234	4595	0.87791	60	P	unit-length (>= 90 % of probe)	1062	4056	none	3901	previous hit on - strand, start-to-start 1062	no	tasi:L294(18K,+)
+tasi	Taenia asiatica	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold00375	68369	62899	67888	-	2	4725	0.88090	5007	4178	0.83443	0	S	partial	62898	481	66260-66260	64658	previous hit on - strand, start-to-start 1376	no	tasi:L195(18K,-)
+tasi	Taenia asiatica	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold03730	2040	68	2035	-	174	2146	0.36790	1980	1749	0.88333	0	S	partial	67	5	none	NA	NA	no	none
+tasi	Taenia asiatica	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold00375	68369	61523	62891	-	3815	5184	0.25550	1371	1220	0.88986	0	S	partial	61522	5478	none	NA	NA	43965-56705(flank 954-12726,0.78699,gap 4817 bp)	none
+tasi	Taenia asiatica	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold05081	1087	49	1087	+	3687	4725	0.19370	1040	923	0.88750	0	S	partial	48	0	171-171	NA	NA	no	none
+tasi	Taenia asiatica	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold01640	10330	1	910	-	3815	4725	0.16990	912	814	0.89254	0	S	partial	0	9420	none	NA	NA	no	none
+tasi	Taenia asiatica	tsol_unit	minimap2 asm20 -N 1000 -p 0	Scaffold00375	68369	67890	68369	-	4883	5363	0.08970	480	442	0.92083	0	S	partial	67889	0	none	NA	previous hit on - strand, start-to-start 4991	no	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00723	32501	4847	19147	+	954	12726	0.92450	14449	10287	0.71195	26	P	flank segment	4846	13354	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00375	68369	43965	56705	-	954	12726	0.92450	12943	10186	0.78699	0	S	flank segment	43964	11664	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00398	63968	56205	63966	+	986	8801	0.61370	8070	6548	0.81140	0	S	flank segment	56204	2	59984-59984	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold02608	4497	6	4495	+	7747	12247	0.35340	4572	3905	0.85411	0	S	flank segment	5	2	106-106	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00971	23416	1123	3866	+	5542	8283	0.21530	2757	2387	0.86580	0	S	flank segment	1122	19550	3868-4866	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold04355	1383	4	1381	-	6168	7537	0.10760	1383	1185	0.85683	0	S	flank segment	3	2	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold05352	1024	3	1024	-	11132	12247	0.08760	1118	903	0.80769	0	S	flank segment	2	0	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold04361	1381	4	1379	-	6168	7537	0.10760	1381	1182	0.85590	0	S	flank segment	3	2	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00971	23416	20	1105	-	4939	6075	0.08930	1141	950	0.83260	0	S	flank segment	19	22311	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00723	32501	14062	15195	+	8334	9466	0.08900	1135	980	0.86344	0	S	flank segment	14061	17306	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold00398	63968	50806	51581	-	8925	9676	0.05900	778	660	0.84833	0	S	flank segment	50805	12387	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold05330	1029	17	965	+	5542	6492	0.07470	957	816	0.85266	0	S	flank segment	16	64	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_flank	minimap2 asm20 -N 1000 -p 0	Scaffold06399	624	155	562	+	8420	8827	0.03200	408	370	0.90686	0	S	flank segment	154	62	102-145;148-148	NA	NA	NA	none
+tasi	Taenia asiatica	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold01640	10330	1058	6274	+	169	5363	0.96810	5219	5015	0.96091	60	P	unit-length (>= 90 % of probe)	1057	4056	none	3894	NA	NA	tasi:L294(18K,+)
+tasi	Taenia asiatica	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold00375	68369	62899	67889	-	1	4728	0.88110	4992	4556	0.91266	0	S	partial	62898	480	66260-66260	64665	NA	NA	tasi:L195(18K,-)
+tasi	Taenia asiatica	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold03730	2040	1	2040	-	169	2202	0.37910	2040	1964	0.96275	0	S	partial	0	0	none	NA	NA	NA	none
+tasi	Taenia asiatica	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold05081	1087	35	1087	+	3677	4728	0.19600	1053	1008	0.95726	0	S	partial	34	0	171-171	NA	NA	NA	none
+tasi	Taenia asiatica	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold01640	10330	1	972	-	3756	4728	0.18130	973	936	0.96197	0	S	partial	0	9358	none	NA	NA	NA	none
+tasi	Taenia asiatica	tmul_refunit	minimap2 asm20 -N 1000 -p 0	Scaffold00375	68369	67890	68369	-	4887	5366	0.08950	480	469	0.97708	0	S	partial	67889	0	none	NA	NA	NA	none
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold01640	10330	1037	6274	+	149	5360	0.97180	5269	4629	0.87853	NA	NA	unit-length (>= 90 % of probe)	1036	4056	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold01640	10330	1	980	-	3744	4725	0.18310	986	873	0.88540	NA	NA	partial	0	9350	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold00375	68369	64008	66259	-	1418	3653	0.41690	2266	1977	0.87246	NA	NA	partial	64007	2110	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold00375	68369	66261	67888	-	2	1636	0.30490	1637	1448	0.88454	NA	NA	partial	66260	481	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold00375	68369	61523	62891	-	3815	5184	0.25550	1375	1222	0.88873	NA	NA	partial	61522	5478	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold00375	68369	62899	63991	-	3631	4725	0.20420	1099	977	0.88899	NA	NA	partial	62898	4378	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold00375	68369	67890	68369	-	4883	5363	0.08970	481	442	0.91892	NA	NA	partial	67889	0	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold03730	2040	1	2039	-	170	2213	0.38110	2054	1807	0.87975	NA	NA	partial	0	1	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn megablast evalue 1e-20	Scaffold05081	1087	46	1087	+	3684	4725	0.19430	1047	927	0.88539	NA	NA	partial	45	0	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold01640	10330	1037	6277	+	149	5363	0.97240	5265	4615	0.87654	NA	NA	unit-length (>= 90 % of probe)	1036	4053	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold01640	10330	1	980	-	3744	4725	0.18310	984	871	0.88516	NA	NA	partial	0	9350	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00375	68369	62899	66269	-	1408	4725	0.61870	3381	2931	0.86690	NA	NA	partial	62898	2100	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00375	68369	66261	67888	-	2	1636	0.30490	1637	1448	0.88454	NA	NA	partial	66260	481	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00375	68369	61523	62891	-	3815	5184	0.25550	1373	1220	0.88857	NA	NA	partial	61522	5478	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00375	68369	67890	68369	-	4883	5363	0.08970	481	442	0.91892	NA	NA	partial	67889	0	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold00375	68369	40281	40599	+	2536	2855	0.05970	323	240	0.74303	NA	NA	partial	40280	27770	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold03730	2040	1	2039	-	170	2213	0.38110	2051	1801	0.87811	NA	NA	partial	0	1	NA	NA	NA	NA	NA
+tasi	Taenia asiatica	tsol_unit	blastn dc-megablast evalue 1e-10	Scaffold05081	1087	35	1087	+	3673	4725	0.19630	1056	932	0.88258	NA	NA	partial	34	0	NA	NA	NA	NA	NA
+tcra	Taenia crassiceps	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JAKROA010000015.1|	1683992	1403086	1403940	-	1662	2493	0.15510	862	592	0.68677	NA	NA	partial	1403085	280052	NA	NA	NA	NA	NA
+tcra	Taenia crassiceps	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JAKROA010000015.1|	1683992	1410692	1411546	+	1662	2493	0.15510	862	592	0.68677	NA	NA	partial	1410691	272446	NA	NA	NA	NA	NA
+tcra	Taenia crassiceps	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JAKROA010000015.1|	1683992	1443529	1444344	+	1938	2754	0.15230	831	566	0.68111	NA	NA	partial	1443528	239648	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5550280	5551255	-	1754	2765	0.18870	1019	677	0.66438	NA	NA	partial	5550279	8425874	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5553223	5554198	+	1754	2765	0.18870	1019	677	0.66438	NA	NA	partial	5553222	8422931	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5585651	5586625	-	1754	2765	0.18870	1019	673	0.66045	NA	NA	partial	5585650	8390504	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5601727	5602473	-	1754	2506	0.14040	760	517	0.68026	NA	NA	partial	5601726	8374656	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5607861	5608607	+	1754	2506	0.14040	760	517	0.68026	NA	NA	partial	5607860	8368522	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5648495	5649213	+	1653	2405	0.14040	770	505	0.65584	NA	NA	partial	5648494	8327916	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5723988	5724706	+	1653	2405	0.14040	770	505	0.65584	NA	NA	partial	5723987	8252423	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5729609	5730327	-	1653	2405	0.14040	770	509	0.66104	NA	NA	partial	5729608	8246802	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5697915	5698633	-	1653	2405	0.14040	770	508	0.65974	NA	NA	partial	5697914	8278496	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5704481	5704731	+	1653	1904	0.04700	252	187	0.74206	NA	NA	partial	5704480	8272398	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043737.1|	13977129	5615981	5616259	+	1673	1955	0.05280	286	204	0.71329	NA	NA	partial	5615980	8360870	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043730.1|	41655467	42010	42728	+	1653	2405	0.14040	770	505	0.65584	NA	NA	partial	42009	41612739	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043730.1|	41655467	47631	48349	-	1653	2405	0.14040	770	509	0.66104	NA	NA	partial	47630	41607118	NA	NA	NA	NA	NA
+tpis	Taenia pisiformis	tsol_unit	blastn dc-megablast evalue 1e-10	gb|CM043730.1|	41655467	66122	66836	+	1653	2405	0.14040	771	505	0.65499	NA	NA	partial	66121	41588631	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23595636	23599327	+	1557	5205	0.68040	3792	2560	0.67511	NA	NA	partial	23595635	13336351	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23589051	23592754	-	1557	5205	0.68040	3803	2557	0.67236	NA	NA	partial	23589050	13342924	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23944273	23946879	-	1557	4205	0.49390	2715	1839	0.67735	NA	NA	partial	23944272	12988799	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23949063	23951669	+	1557	4205	0.49390	2715	1839	0.67735	NA	NA	partial	23949062	12984009	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23578516	23580435	-	1556	3477	0.35840	1944	1375	0.70730	NA	NA	partial	23578515	13355243	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23539701	23541006	+	1541	2865	0.24710	1335	935	0.70037	NA	NA	partial	23539700	13394672	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23536020	23537299	-	1541	2865	0.24710	1335	913	0.68390	NA	NA	partial	23536019	13398379	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23618436	23618877	-	2314	2756	0.08260	443	336	0.75847	NA	NA	partial	23618435	13316801	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23593017	23593837	+	148	986	0.15640	861	572	0.66434	NA	NA	partial	23593016	13341841	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23943242	23944003	-	4461	5205	0.13890	764	504	0.65969	NA	NA	partial	23943241	12991675	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23947142	23947386	+	148	391	0.04550	246	186	0.75610	NA	NA	partial	23947141	12988292	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23948556	23948800	-	148	391	0.04550	246	186	0.75610	NA	NA	partial	23948555	12986878	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23617874	23618128	-	3082	3339	0.04810	259	190	0.73359	NA	NA	partial	23617873	13317550	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23595129	23595373	-	148	391	0.04550	246	181	0.73577	NA	NA	partial	23595128	13340305	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23548205	23548471	-	3072	3342	0.05050	272	195	0.71691	NA	NA	partial	23548204	13387207	NA	NA	NA	NA	NA
+thyd	Taenia hydatigena	tsol_unit	blastn dc-megablast evalue 1e-10	gb|JADWOT020000001.1|	36935678	23538888	23539107	-	1256	1477	0.04140	222	153	0.68919	NA	NA	partial	23538887	13396571	NA	NA	NA	NA	NA

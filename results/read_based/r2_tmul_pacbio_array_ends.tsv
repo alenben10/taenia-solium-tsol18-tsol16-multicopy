@@ -1,0 +1,370 @@
+read	molecule	read_len	unit_strand	unit_probe_boundary	unit_side	nonunit_read_interval	nonunit_len	nonunit_label	nonunit_location	nonunit_jtype	end_class
+SRR6902695.7824	SRR6902695.7824	17290	-	5366	3' (probe end)	0-8756	8756	X2/X3 locus (diverged unit + flank pieces)	LG5:18099810(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.7824	SRR6902695.7824	17290	+	5366	3' (probe end)	15643-17290	1647	X2/X3 locus (diverged unit + flank pieces)	LG5:18108996(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.13814	SRR6902695.13814	27926	+	5363	3' (probe end)	4833-27926	23093	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447792(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.19186	SRR6902695.19186	12710	-	1257	5' (probe start)	728-12710	11982	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441021(-,mq9)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.21830	SRR6902695.21830	18909	-	5136	3' (probe end)	0-12407	12407	J_arm1	LG5:18206716(-,mq60)	J_arm2	unit 3' (probe end) @~5100 -> J_arm2
+SRR6902695.33995	SRR6902695.33995	33757	-	5364	3' (probe end)	0-16890	16890	J_arm1	LG5:18207018(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.34923	SRR6902695.34923	12186	-	5366	3' (probe end)	0-8468	8468	J_arm1	LG5:18206941(-,mq45)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.34924	SRR6902695.34923	8331	+	5366	3' (probe end)	3569-8331	4762	J_arm2	LG5:18233208(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.34972	SRR6902695.34972	14576	-	5366	3' (probe end)	0-7538	7538	J_left	LG5:18175491(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.34973	SRR6902695.34972	15416	+	5366	3' (probe end)	6770-15416	8646	J_left	LG5:18175626(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.34974	SRR6902695.34972	15907	-	5366	3' (probe end)	0-8909	8909	J_left	LG5:18175660(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.36688	SRR6902695.36688	29792	-	5366	3' (probe end)	0-6017	6017	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447931(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.36688	SRR6902695.36688	29792	-	1256	5' (probe start)	10129-29792	19663	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440876(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.40705	SRR6902695.40705	33527	-	5366	3' (probe end)	0-19363	19363	X2/X3 locus (diverged unit + flank pieces)	LG5:18099910(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.40705	SRR6902695.40705	33527	+	5366	3' (probe end)	26307-33527	7220	X2/X3 locus (diverged unit + flank pieces)	LG5:18109807(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.40706	SRR6902695.40705	7955	-	5366	3' (probe end)	0-7431	7431	X2/X3 locus (diverged unit + flank pieces)	LG5:18099837(+,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.45669	SRR6902695.45669	61248	-	5364	3' (probe end)	0-51097	51097	J_left	LG5:18175670(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.46249	SRR6902695.46249	29206	-	5366	3' (probe end)	0-4863	4863	J_left	LG5:18175791(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.46906	SRR6902695.46906	8970	-	5365	3' (probe end)	0-2971	2971	J_arm2	LG5:18233282(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.46907	SRR6902695.46906	17335	+	5365	3' (probe end)	5902-17335	11433	J_arm1	LG5:18206998(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.48523	SRR6902695.48523	26503	+	4589	3' (probe end)	18864-20825	1961	unaligned	NA	none	unit 3' (probe end) @~4600 -> unaligned
+SRR6902695.48523	SRR6902695.48523	26503	+	711	5' (probe start)	18864-20825	1961	unaligned	NA	none	unit 5' (probe start) @~700 -> unaligned
+SRR6902695.49098	SRR6902695.49098	21638	-	5366	3' (probe end)	0-12595	12595	J_arm1	LG5:18207077(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.49124	SRR6902695.49124	13632	+	1258	5' (probe start)	0-11176	11176	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440821(+,mq18)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.49125	SRR6902695.49124	13034	-	1256	5' (probe start)	2460-13034	10574	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440744(-,mq9)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.57337	SRR6902695.57337	9418	+	5361	3' (probe end)	5079-9418	4339	X2/X3 locus (diverged unit + flank pieces)	LG5:18109737(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.60991	SRR6902695.60991	22772	-	5354	3' (probe end)	0-2605	2605	X2/X3 locus (diverged unit + flank pieces)	LG5:18100038(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.60991	SRR6902695.60991	22772	+	5361	3' (probe end)	9516-22772	13256	X2/X3 locus (diverged unit + flank pieces)	LG5:18109668(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.92110	SRR6902695.92110	23055	+	5362	3' (probe end)	11456-23055	11599	J_left	LG5:18175799(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.92111	SRR6902695.92110	20857	-	5362	3' (probe end)	0-11197	11197	J_left	LG5:18175629(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.92663	SRR6902695.92663	10059	-	1254	5' (probe start)	4456-10059	5603	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440745(-,mq14)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.93887	SRR6902695.93887	14570	+	5366	3' (probe end)	3863-14570	10707	J_left	LG5:18175701(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.97394	SRR6902695.97394	22246	-	5366	3' (probe end)	0-10465	10465	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15448053(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.97394	SRR6902695.97394	22246	-	1257	5' (probe start)	14686-22246	7560	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441242(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.97435	SRR6902695.97435	18028	+	8	5' (probe start)	0-13516	13516	unaligned	NA	none	unit 5' (probe start) @~0 -> unaligned
+SRR6902695.97435	SRR6902695.97435	18028	+	981	3' (probe end)	14741-18028	3287	unaligned	NA	none	unit 3' (probe end) @~1000 -> unaligned
+SRR6902695.105323	SRR6902695.105323	29369	-	5366	3' (probe end)	0-2014	2014	X2/X3 locus (diverged unit + flank pieces)	LG5:18109271(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.105323	SRR6902695.105323	29369	+	5366	3' (probe end)	9105-29369	20264	X2/X3 locus (diverged unit + flank pieces)	LG5:18100059(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.105736	SRR6902695.105736	21078	-	5366	3' (probe end)	0-15487	15487	X2/X3 locus (diverged unit + flank pieces)	LG5:18109662(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.113831	SRR6902695.113831	23551	-	5365	3' (probe end)	0-20053	20053	J_left	LG5:18175643(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.113832	SRR6902695.113831	5574	+	5366	3' (probe end)	3638-5574	1936	J_left	LG5:18176120(-,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902695.117917	SRR6902695.117917	13639	+	5366	3' (probe end)	600-13639	13039	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447903(+,mq10)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.123873	SRR6902695.123873	8743	-	5354	3' (probe end)	0-7492	7492	X2/X3 locus (diverged unit + flank pieces)	LG5:18099767(+,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.135803	SRR6902695.135803	28718	-	5366	3' (probe end)	0-10975	10975	X2/X3 locus (diverged unit + flank pieces)	LG5:18099920(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.135803	SRR6902695.135803	28718	+	5366	3' (probe end)	17868-28718	10850	X2/X3 locus (diverged unit + flank pieces)	LG5:18109796(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.147005	SRR6902695.147005	12696	-	5366	3' (probe end)	0-4801	4801	J_arm2	LG5:18233185(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.148755	SRR6902695.148755	19723	-	5344	3' (probe end)	0-6103	6103	X2/X3 locus (diverged unit + flank pieces)	LG5:18109757(-,mq60)	none	unit 3' (probe end) @~5300 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.148755	SRR6902695.148755	19723	+	5365	3' (probe end)	13082-19723	6641	X2/X3 locus (diverged unit + flank pieces)	LG5:18099775(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.150000	SRR6902695.150000	18413	+	5366	3' (probe end)	1128-18413	17285	X2/X3 locus (diverged unit + flank pieces)	LG5:18099821(-,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.161151	SRR6902695.161151	8106	-	175	5' (probe start)	7019-8106	1087	X2/X3 locus (diverged unit + flank pieces)	LG5:18102521(-,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.180348	SRR6902695.180348	9255	-	5366	3' (probe end)	0-6567	6567	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447769(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.181476	SRR6902695.181476	9683	+	5366	3' (probe end)	2428-9683	7255	J_arm1	LG5:18207040(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.187638	SRR6902695.187638	21094	-	5353	3' (probe end)	0-10186	10186	X2/X3 locus (diverged unit + flank pieces)	LG5:18100053(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.187638	SRR6902695.187638	21094	+	5363	3' (probe end)	17198-21094	3896	X2/X3 locus (diverged unit + flank pieces)	LG5:18109778(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.189027	SRR6902695.189027	19868	+	5366	3' (probe end)	13087-19868	6781	J_left	LG5:18175642(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.194769	SRR6902695.194769	13421	+	5366	3' (probe end)	2330-13421	11091	J_left	LG5:18175764(-,mq41)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.228285	SRR6902695.228285	19373	-	5354	3' (probe end)	0-3118	3118	X2/X3 locus (diverged unit + flank pieces)	LG5:18099610(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.228285	SRR6902695.228285	19373	-	4406	5' (probe start)	4077-6515	2438	X2/X3 locus (diverged unit + flank pieces)	LG5:18102707(+,mq60)	none	unit 5' (probe start) @~4400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.228285	SRR6902695.228285	19373	+	155	5' (probe start)	4077-6515	2438	X2/X3 locus (diverged unit + flank pieces)	LG5:18102707(+,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.228285	SRR6902695.228285	19373	+	5364	3' (probe end)	11850-19373	7523	X2/X3 locus (diverged unit + flank pieces)	LG5:18109488(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.243885	SRR6902695.243885	29633	-	1259	5' (probe start)	1439-29633	28194	X5 tig00000413_pilon	tig00000413_pilon:60066(-,mq60)	none	unit 5' (probe start) @~1300 -> X5 tig00000413_pilon
+SRR6902695.245081	SRR6902695.245081	15165	+	5366	3' (probe end)	3175-15165	11990	X2/X3 locus (diverged unit + flank pieces)	LG5:18109715(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.245082	SRR6902695.245081	16730	-	5365	3' (probe end)	0-12099	12099	X2/X3 locus (diverged unit + flank pieces)	LG5:18109618(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.245083	SRR6902695.245081	10087	+	5363	3' (probe end)	4752-10087	5335	X2/X3 locus (diverged unit + flank pieces)	LG5:18109679(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.245494	SRR6902695.245494	11205	+	5361	3' (probe end)	4495-11205	6710	J_arm1	LG5:18206886(+,mq33)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.269040	SRR6902695.269040	17381	+	5366	3' (probe end)	7710-17381	9671	J_arm1	LG5:18207055(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.275316	SRR6902695.275316	29243	-	5366	3' (probe end)	0-15292	15292	J_arm1	LG5:18206972(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.283845	SRR6902695.283845	7792	+	764	5' (probe start)	0-3212	3212	X2/X3 locus (diverged unit + flank pieces)	LG5:18102493(+,mq60)	none	unit 5' (probe start) @~800 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.285592	SRR6902695.285592	28857	-	5365	3' (probe end)	0-17611	17611	J_left	LG5:18175657(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.288197	SRR6902695.288197	5383	-	5249	3' (probe end)	0-3117	3117	X2/X3 locus (diverged unit + flank pieces)	LG5:18100122(+,mq60)	none	unit 3' (probe end) @~5200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.293779	SRR6902695.293779	11267	+	1254	5' (probe start)	0-8228	8228	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440967(+,mq13)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.293780	SRR6902695.293779	4736	-	1254	5' (probe start)	2966-4736	1770	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441412(-,mq12)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.296386	SRR6902695.296386	18393	+	845	5' (probe start)	0-2007	2007	unaligned	NA	none	unit 5' (probe start) @~800 -> unaligned
+SRR6902695.306499	SRR6902695.306498	1911	+	5023	3' (probe end)	771-1911	1140	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15446476(+,mq1)	none	unit 3' (probe end) @~5000 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.308199	SRR6902695.308199	14911	+	5362	3' (probe end)	11911-14911	3000	J_arm2	LG5:18233183(-,mq25)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.315556	SRR6902695.315556	12043	+	5366	3' (probe end)	5201-12043	6842	J_arm1	LG5:18206910(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.315558	SRR6902695.315558	11728	-	5362	3' (probe end)	0-5715	5715	J_arm2	LG5:18233209(+,mq1)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.315559	SRR6902695.315558	13025	+	5366	3' (probe end)	6302-13025	6723	J_arm1	LG5:18206997(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.316457	SRR6902695.316457	46495	-	5364	3' (probe end)	0-10169	10169	X2/X3 locus (diverged unit + flank pieces)	LG5:18099998(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.316457	SRR6902695.316457	46495	+	5366	3' (probe end)	17101-46495	29394	X2/X3 locus (diverged unit + flank pieces)	LG5:18109869(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.348474	SRR6902695.348474	18687	-	5320	3' (probe end)	0-5104	5104	J_arm2	LG5:18233621(+,mq23)	J_arm2	unit 3' (probe end) @~5300 -> J_arm2
+SRR6902695.363513	SRR6902695.363513	23975	-	5364	3' (probe end)	0-8997	8997	J_left	LG5:18175702(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.382640	SRR6902695.382640	14152	+	1254	5' (probe start)	0-12724	12724	X5 tig00000413_pilon	tig00000413_pilon:60219(+,mq8)	none	unit 5' (probe start) @~1300 -> X5 tig00000413_pilon
+SRR6902695.382641	SRR6902695.382640	5937	-	1254	5' (probe start)	1399-5937	4538	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440812(-,mq9)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.400737	SRR6902695.400737	24856	+	5366	3' (probe end)	11939-24856	12917	J_arm1	LG5:18206863(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.403434	SRR6902695.403434	9798	+	5364	3' (probe end)	5701-9798	4097	X2/X3 locus (diverged unit + flank pieces)	LG5:18109752(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.403435	SRR6902695.403434	9972	-	5366	3' (probe end)	0-4230	4230	X2/X3 locus (diverged unit + flank pieces)	LG5:18109667(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.403436	SRR6902695.403434	7257	+	5366	3' (probe end)	5686-7257	1571	X2/X3 locus (diverged unit + flank pieces)	LG5:18108972(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.407773	SRR6902695.407773	33802	-	5341	3' (probe end)	0-15207	15207	X2/X3 locus (diverged unit + flank pieces)	LG5:18100019(+,mq60)	none	unit 3' (probe end) @~5300 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.407773	SRR6902695.407773	33802	+	5366	3' (probe end)	22116-33802	11686	X2/X3 locus (diverged unit + flank pieces)	LG5:18109856(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.410377	SRR6902695.410377	17020	-	5366	3' (probe end)	0-10213	10213	J_left	LG5:18176105(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.419187	SRR6902695.419187	3329	-	3539	3' (probe end)	0-1872	1872	unaligned	NA	none	unit 3' (probe end) @~3500 -> unaligned
+SRR6902695.420863	SRR6902695.420863	24046	-	5366	3' (probe end)	0-7359	7359	X2/X3 locus (diverged unit + flank pieces)	LG5:18109754(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.420863	SRR6902695.420863	24046	-	176	5' (probe start)	12576-24046	11470	X2/X3 locus (diverged unit + flank pieces)	LG5:18101548(-,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.437730	SRR6902695.437730	9988	+	1254	5' (probe start)	0-1482	1482	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441608(+,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.437730	SRR6902695.437730	9988	+	5366	3' (probe end)	5635-9988	4353	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447941(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.437731	SRR6902695.437730	9932	-	5366	3' (probe end)	0-4277	4277	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447939(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.437731	SRR6902695.437730	9932	-	1254	5' (probe start)	8317-9932	1615	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441474(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.447729	SRR6902695.447729	22941	+	5366	3' (probe end)	18033-22941	4908	J_arm2	LG5:18233239(-,mq25)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.459450	SRR6902695.459450	11953	+	174	5' (probe start)	0-1179	1179	X2/X3 locus (diverged unit + flank pieces)	LG5:18102622(+,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.459450	SRR6902695.459450	11953	+	5363	3' (probe end)	6628-11953	5325	X2/X3 locus (diverged unit + flank pieces)	LG5:18109899(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.462549	SRR6902695.462549	40920	+	5087	3' (probe end)	6740-8587	1847	arm 1 units	LG5:18189395(+,mq0)	none	unit 3' (probe end) @~5100 -> arm 1 units
+SRR6902695.462549	SRR6902695.462549	40920	+	816	5' (probe start)	6740-8587	1847	arm 1 units	LG5:18189395(+,mq0)	none	unit 5' (probe start) @~800 -> arm 1 units
+SRR6902695.462549	SRR6902695.462549	40920	+	5357	3' (probe end)	14628-40920	26292	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447312(+,mq50)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.464010	SRR6902695.464010	11373	-	5366	3' (probe end)	0-5050	5050	J_arm2	LG5:18233191(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.469231	SRR6902695.469231	20078	-	5366	3' (probe end)	0-15776	15776	X2/X3 locus (diverged unit + flank pieces)	LG5:18109703(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.477803	SRR6902695.477803	6913	-	5364	3' (probe end)	0-6420	6420	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447781(-,mq1)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.494750	SRR6902695.494750	22279	-	5366	3' (probe end)	0-16079	16079	X2/X3 locus (diverged unit + flank pieces)	LG5:18109683(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.494751	SRR6902695.494750	22519	+	5366	3' (probe end)	6132-22519	16387	X2/X3 locus (diverged unit + flank pieces)	LG5:18109788(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.510364	SRR6902695.510364	15050	+	3890	5' (probe start)	0-3390	3390	elsewhere	LG3:23155142(+,mq60)	none	unit 5' (probe start) @~3900 -> elsewhere
+SRR6902695.510364	SRR6902695.510364	15050	+	5350	3' (probe end)	4918-15050	10132	J_left	LG5:18175646(-,mq2)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.529006	SRR6902695.529006	38582	+	5212	3' (probe end)	6797-8027	1230	arm 1 units	LG5:18200742(+,mq60)	none	unit 3' (probe end) @~5200 -> arm 1 units
+SRR6902695.529006	SRR6902695.529006	38582	+	378	5' (probe start)	6797-8027	1230	arm 1 units	LG5:18200742(+,mq60)	none	unit 5' (probe start) @~400 -> arm 1 units
+SRR6902695.529006	SRR6902695.529006	38582	+	5366	3' (probe end)	13957-38582	24625	J_arm1	LG5:18208211(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.535246	SRR6902695.535246	2773	-	5354	3' (probe end)	0-1984	1984	X2/X3 locus (diverged unit + flank pieces)	LG5:18100324(+,mq0)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902695.545187	SRR6902695.545187	17013	-	5366	3' (probe end)	0-13331	13331	X2/X3 locus (diverged unit + flank pieces)	LG5:18099874(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.548512	SRR6902695.548512	25118	+	5366	3' (probe end)	21376-25118	3742	J_left	LG5:18175621(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.548513	SRR6902695.548512	4040	-	5366	3' (probe end)	0-3631	3631	J_left	LG5:18175576(+,mq1)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.549098	SRR6902695.549098	16805	+	5366	3' (probe end)	9234-16805	7571	J_arm1	LG5:18206964(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902695.552145	SRR6902695.552145	16608	+	5366	3' (probe end)	15049-16608	1559	J_arm1	LG5:18206278(+,mq1)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902695.553646	SRR6902695.553646	2704	+	155	5' (probe start)	0-1381	1381	X2/X3 locus (diverged unit + flank pieces)	LG5:18102307(+,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.553647	SRR6902695.553646	13410	+	5366	3' (probe end)	3007-13410	10403	X2/X3 locus (diverged unit + flank pieces)	LG5:18099863(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.564384	SRR6902695.564384	16084	-	5366	3' (probe end)	0-5045	5045	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15448006(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.564384	SRR6902695.564384	16084	-	1256	5' (probe start)	9082-16084	7002	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440816(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.566634	SRR6902695.566634	30164	-	5366	3' (probe end)	0-24455	24455	X2/X3 locus (diverged unit + flank pieces)	LG5:18109110(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902695.598457	SRR6902695.598457	16661	-	5366	3' (probe end)	0-4003	4003	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447461(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902695.598457	SRR6902695.598457	16661	-	1253	5' (probe start)	8099-16661	8562	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440624(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902695.605274	SRR6902695.605274	13873	+	5366	3' (probe end)	362-13873	13511	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447855(+,mq1)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.587	SRR6902696.587	11134	-	5366	3' (probe end)	0-8698	8698	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447984(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.8182	SRR6902696.8182	6936	+	5364	3' (probe end)	5128-6936	1808	X2/X3 locus (diverged unit + flank pieces)	LG5:18109073(+,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.13165	SRR6902696.13165	19493	-	5366	3' (probe end)	0-10788	10788	X2/X3 locus (diverged unit + flank pieces)	LG5:18099832(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.13165	SRR6902696.13165	19493	+	5366	3' (probe end)	17684-19493	1809	X2/X3 locus (diverged unit + flank pieces)	LG5:18109138(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.15008	SRR6902696.15008	12569	-	5366	3' (probe end)	0-2841	2841	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447836(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.15008	SRR6902696.15008	12569	-	1254	5' (probe start)	6994-12569	5575	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440863(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.18693	SRR6902696.18693	23651	+	5366	3' (probe end)	5074-23651	18577	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447919(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.23037	SRR6902696.23037	16561	+	5363	3' (probe end)	5541-16561	11020	J_left	LG5:18175707(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.23038	SRR6902696.23037	18503	-	5366	3' (probe end)	0-10801	10801	J_left	LG5:18175074(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.23038	SRR6902696.23037	18503	-	3755	5' (probe start)	12398-13687	1289	X4 inverted partial unit	LG5:18178600(+,mq60)	none	unit 5' (probe start) @~3800 -> X4 inverted partial unit
+SRR6902696.23038	SRR6902696.23037	18503	+	207	5' (probe start)	12398-13687	1289	X4 inverted partial unit	LG5:18178600(+,mq60)	none	unit 5' (probe start) @~200 -> X4 inverted partial unit
+SRR6902696.23039	SRR6902696.23037	11078	+	5366	3' (probe end)	6627-11078	4451	J_left	LG5:18175625(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.41817	SRR6902696.41817	14953	+	5366	3' (probe end)	2509-14953	12444	X2/X3 locus (diverged unit + flank pieces)	LG5:18109693(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.42916	SRR6902696.42916	20789	-	5356	3' (probe end)	0-6860	6860	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447868(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.42916	SRR6902696.42916	20789	-	1255	5' (probe start)	11178-20789	9611	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440774(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.42917	SRR6902696.42916	17358	+	1259	5' (probe start)	0-9260	9260	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440693(+,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.42917	SRR6902696.42916	17358	+	5366	3' (probe end)	13316-17358	4042	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447768(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.44961	SRR6902696.44961	27210	-	5314	3' (probe end)	0-7492	7492	J_left	LG5:18175660(+,mq60)	J_left	unit 3' (probe end) @~5300 -> J_left
+SRR6902696.46128	SRR6902696.46128	24560	-	5366	3' (probe end)	0-12850	12850	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15448014(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.46128	SRR6902696.46128	24560	-	1254	5' (probe start)	16971-24560	7589	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440873(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.46129	SRR6902696.46128	10304	+	1254	5' (probe start)	0-7594	7594	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440795(+,mq1)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.48519	SRR6902696.48519	29357	-	5366	3' (probe end)	0-14057	14057	J_arm1	LG5:18206910(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.51188	SRR6902696.51188	22109	+	5363	3' (probe end)	2359-22109	19750	J_arm1	LG5:18206895(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.56612	SRR6902696.56612	12771	-	5365	3' (probe end)	0-8293	8293	X2/X3 locus (diverged unit + flank pieces)	LG5:18099664(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.56755	SRR6902696.56755	25833	-	5366	3' (probe end)	0-20957	20957	X2/X3 locus (diverged unit + flank pieces)	LG5:18099835(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.58865	SRR6902696.58865	11815	+	5366	3' (probe end)	6163-11815	5652	J_left	LG5:18175732(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.59166	SRR6902696.59166	22511	+	5313	3' (probe end)	7282-22511	15229	X2/X3 locus (diverged unit + flank pieces)	LG5:18109579(+,mq60)	none	unit 3' (probe end) @~5300 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.88899	SRR6902696.88899	29794	+	5366	3' (probe end)	3144-29794	26650	X2/X3 locus (diverged unit + flank pieces)	LG5:18109463(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.94838	SRR6902696.94838	8683	-	1262	5' (probe start)	1751-8683	6932	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440829(-,mq3)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.96777	SRR6902696.96777	10718	-	5366	3' (probe end)	0-7960	7960	X2/X3 locus (diverged unit + flank pieces)	LG5:18099809(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.122141	SRR6902696.122141	14031	-	5364	3' (probe end)	0-8879	8879	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447873(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.122141	SRR6902696.122141	14031	-	1253	5' (probe start)	12884-14031	1147	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441694(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.132942	SRR6902696.132942	26022	-	5366	3' (probe end)	0-4727	4727	J_left	LG5:18175607(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.143365	SRR6902696.143365	13510	-	5364	3' (probe end)	0-10821	10821	X2/X3 locus (diverged unit + flank pieces)	LG5:18109678(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.143984	SRR6902696.143984	10420	+	5302	3' (probe end)	3139-10420	7281	X2/X3 locus (diverged unit + flank pieces)	LG5:18109707(+,mq60)	none	unit 3' (probe end) @~5300 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.151975	SRR6902696.151975	8622	-	5366	3' (probe end)	0-7896	7896	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447942(-,mq1)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.157963	SRR6902696.157963	10187	+	4668	3' (probe end)	8703-9876	1173	arm 1 units	LG5:18199701(+,mq0)	none	unit 3' (probe end) @~4700 -> arm 1 units
+SRR6902696.157963	SRR6902696.157963	10187	+	1	5' (probe start)	8703-9876	1173	arm 1 units	LG5:18199701(+,mq0)	none	unit 5' (probe start) @~0 -> arm 1 units
+SRR6902696.157964	SRR6902696.157963	5150	-	4583	3' (probe end)	0-1477	1477	unaligned	NA	none	unit 3' (probe end) @~4600 -> unaligned
+SRR6902696.161308	SRR6902696.161308	12821	-	5366	3' (probe end)	0-8583	8583	X2/X3 locus (diverged unit + flank pieces)	LG5:18109775(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.166988	SRR6902696.166988	26115	-	5364	3' (probe end)	0-20289	20289	J_arm1	LG5:18207045(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.180632	SRR6902696.180632	38071	-	5366	3' (probe end)	0-12386	12386	J_left	LG5:18175669(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.186033	SRR6902696.186033	38277	-	5366	3' (probe end)	0-25129	25129	X2/X3 locus (diverged unit + flank pieces)	LG5:18099961(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.186033	SRR6902696.186033	38277	+	5365	3' (probe end)	32084-38277	6193	X2/X3 locus (diverged unit + flank pieces)	LG5:18109759(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.189306	SRR6902696.189306	21896	+	5361	3' (probe end)	1154-21896	20742	J_left	LG5:18175769(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.200400	SRR6902696.200400	9401	-	5362	3' (probe end)	0-3095	3095	J_arm2	LG5:18233646(+,mq15)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.201910	SRR6902696.201910	11845	+	5363	3' (probe end)	3720-11845	8125	J_left	LG5:18175694(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.209200	SRR6902696.209200	15882	+	161	5' (probe start)	0-2419	2419	X2/X3 locus (diverged unit + flank pieces)	LG5:18101783(+,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.209200	SRR6902696.209200	15882	+	5366	3' (probe end)	7668-15882	8214	X2/X3 locus (diverged unit + flank pieces)	LG5:18109662(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.209201	SRR6902696.209200	17956	-	5366	3' (probe end)	0-8832	8832	X2/X3 locus (diverged unit + flank pieces)	LG5:18109346(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.209201	SRR6902696.209200	17956	+	5366	3' (probe end)	15883-17956	2073	X2/X3 locus (diverged unit + flank pieces)	LG5:18100490(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.209202	SRR6902696.209200	4102	-	5354	3' (probe end)	0-2088	2088	X2/X3 locus (diverged unit + flank pieces)	LG5:18100538(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.218479	SRR6902696.218479	10418	+	5364	3' (probe end)	7144-10418	3274	X2/X3 locus (diverged unit + flank pieces)	LG5:18109741(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.242018	SRR6902696.242018	10896	-	5362	3' (probe end)	0-10184	10184	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447895(-,mq17)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.248032	SRR6902696.248032	16410	-	5364	3' (probe end)	0-5886	5886	J_arm2	LG5:18233277(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.257360	SRR6902696.257360	20136	+	1497	3' (probe end)	8623-10580	1957	arm 1 units	LG5:18186057(+,mq60)	none	unit 3' (probe end) @~1500 -> arm 1 units
+SRR6902696.257360	SRR6902696.257360	20136	+	2446	5' (probe start)	8623-10580	1957	arm 1 units	LG5:18186057(+,mq60)	none	unit 5' (probe start) @~2400 -> arm 1 units
+SRR6902696.263114	SRR6902696.263114	15267	+	5366	3' (probe end)	4876-15267	10391	X2/X3 locus (diverged unit + flank pieces)	LG5:18099740(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.265624	SRR6902696.265624	16445	+	5364	3' (probe end)	14720-16445	1725	J_left	LG5:18176264(-,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.272448	SRR6902696.272448	28101	-	5361	3' (probe end)	0-6244	6244	X2/X3 locus (diverged unit + flank pieces)	LG5:18099802(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.272448	SRR6902696.272448	28101	+	5366	3' (probe end)	13224-28101	14877	X2/X3 locus (diverged unit + flank pieces)	LG5:18109739(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.273191	SRR6902696.273191	16246	-	5364	3' (probe end)	0-9866	9866	X2/X3 locus (diverged unit + flank pieces)	LG5:18099776(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.273192	SRR6902696.273191	19561	+	5366	3' (probe end)	6174-19561	13387	X2/X3 locus (diverged unit + flank pieces)	LG5:18100736(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.281234	SRR6902696.281234	18572	+	5364	3' (probe end)	4382-18572	14190	J_arm1	LG5:18206929(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.283468	SRR6902696.283468	15609	+	5362	3' (probe end)	4387-15609	11222	X2/X3 locus (diverged unit + flank pieces)	LG5:18109639(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.288651	SRR6902696.288651	10129	-	1778	3' (probe end)	0-1519	1519	elsewhere	LG3:21932446(+,mq60)	none	unit 3' (probe end) @~1800 -> elsewhere
+SRR6902696.290137	SRR6902696.290137	18061	-	5366	3' (probe end)	0-6039	6039	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447862(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.290137	SRR6902696.290137	18061	-	1253	5' (probe start)	10258-18061	7803	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440829(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.299220	SRR6902696.299220	12625	+	5366	3' (probe end)	2991-12625	9634	J_left	LG5:18175627(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.309125	SRR6902696.309125	17671	+	5362	3' (probe end)	2397-17671	15274	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447819(+,mq30)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.315185	SRR6902696.315185	28607	-	5353	3' (probe end)	0-5200	5200	J_arm2	LG5:18233280(+,mq50)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.327226	SRR6902696.327226	10791	+	5366	3' (probe end)	6766-10791	4025	X2/X3 locus (diverged unit + flank pieces)	LG5:18099825(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.327227	SRR6902696.327226	11657	-	5358	3' (probe end)	0-3906	3906	X2/X3 locus (diverged unit + flank pieces)	LG5:18099714(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.327228	SRR6902696.327226	11625	+	5365	3' (probe end)	7627-11625	3998	X2/X3 locus (diverged unit + flank pieces)	LG5:18099811(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.327229	SRR6902696.327226	11570	-	5366	3' (probe end)	0-3949	3949	X2/X3 locus (diverged unit + flank pieces)	LG5:18099775(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.353333	SRR6902696.353333	10060	-	5366	3' (probe end)	0-5818	5818	J_arm2	LG5:18233241(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.353334	SRR6902696.353333	5999	+	5364	3' (probe end)	4265-5999	1734	J_arm1	LG5:18206414(+,mq0)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.357844	SRR6902696.357844	17711	-	5366	3' (probe end)	0-7805	7805	X2/X3 locus (diverged unit + flank pieces)	LG5:18109742(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.357844	SRR6902696.357844	17711	+	5366	3' (probe end)	14684-17711	3027	X2/X3 locus (diverged unit + flank pieces)	LG5:18099791(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.357845	SRR6902696.357844	6909	-	5363	3' (probe end)	0-3046	3046	X2/X3 locus (diverged unit + flank pieces)	LG5:18099803(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.360152	SRR6902696.360152	15963	+	5365	3' (probe end)	6036-15963	9927	X2/X3 locus (diverged unit + flank pieces)	LG5:18099689(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.360153	SRR6902696.360152	11508	-	5354	3' (probe end)	0-10506	10506	X2/X3 locus (diverged unit + flank pieces)	LG5:18099949(+,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.363269	SRR6902696.363269	31374	+	3659	3' (probe end)	24489-31374	6885	arm 2 units	LG5:18235223(-,mq28)	none	unit 3' (probe end) @~3700 -> arm 2 units
+SRR6902696.363270	SRR6902696.363269	5441	-	5366	3' (probe end)	0-4702	4702	J_arm2	LG5:18233221(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.365995	SRR6902696.365995	15137	-	5366	3' (probe end)	0-10327	10327	J_left	LG5:18175694(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.365996	SRR6902696.365995	22025	+	5366	3' (probe end)	4868-22025	17157	J_left	LG5:18175640(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.366078	SRR6902696.366078	32452	-	5365	3' (probe end)	0-22007	22007	J_left	LG5:18175612(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.405163	SRR6902696.405163	11634	-	5366	3' (probe end)	0-3041	3041	X2/X3 locus (diverged unit + flank pieces)	LG5:18109747(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.405163	SRR6902696.405163	11634	+	5366	3' (probe end)	9877-11634	1757	X2/X3 locus (diverged unit + flank pieces)	LG5:18100399(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.405164	SRR6902696.405163	2884	-	5366	3' (probe end)	0-1791	1791	X2/X3 locus (diverged unit + flank pieces)	LG5:18109093(-,mq13)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.424073	SRR6902696.424073	49347	-	1	5' (probe start)	8417-9832	1415	arm 1 units	LG5:18194158(-,mq60)	none	unit 5' (probe start) @~0 -> arm 1 units
+SRR6902696.424073	SRR6902696.424073	49347	-	4540	3' (probe end)	8417-9832	1415	arm 1 units	LG5:18194158(-,mq60)	none	unit 3' (probe end) @~4500 -> arm 1 units
+SRR6902696.424073	SRR6902696.424073	49347	+	5366	3' (probe end)	26956-49347	22391	J_left	LG5:18175260(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.425705	SRR6902696.425705	16507	-	5365	3' (probe end)	0-8750	8750	X2/X3 locus (diverged unit + flank pieces)	LG5:18099861(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.425706	SRR6902696.425705	14072	+	5366	3' (probe end)	7632-14072	6440	X2/X3 locus (diverged unit + flank pieces)	LG5:18099761(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.427152	SRR6902696.427152	19517	+	5366	3' (probe end)	5865-19517	13652	X2/X3 locus (diverged unit + flank pieces)	LG5:18099713(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.430208	SRR6902696.430208	8747	-	619	5' (probe start)	589-8747	8158	elsewhere	LG2:13677960(+,mq60)	none	unit 5' (probe start) @~600 -> elsewhere
+SRR6902696.443069	SRR6902696.443069	16639	+	1254	5' (probe start)	0-12215	12215	X5 tig00000413_pilon	tig00000413_pilon:60102(+,mq16)	none	unit 5' (probe start) @~1300 -> X5 tig00000413_pilon
+SRR6902696.461260	SRR6902696.461260	14809	-	5366	3' (probe end)	0-4446	4446	J_left	LG5:18175859(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.479753	SRR6902696.479753	26066	-	5366	3' (probe end)	0-21644	21644	J_arm1	LG5:18206802(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.480740	SRR6902696.480740	15088	-	5366	3' (probe end)	0-13260	13260	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447911(-,mq23)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.490049	SRR6902696.490049	11317	-	5365	3' (probe end)	0-8209	8209	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447878(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.492167	SRR6902696.492167	5996	+	5366	3' (probe end)	4230-5996	1766	X2/X3 locus (diverged unit + flank pieces)	LG5:18109064(+,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.493410	SRR6902696.493410	28530	-	5366	3' (probe end)	0-14923	14923	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447902(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.493410	SRR6902696.493410	28530	-	1256	5' (probe start)	19103-28530	9427	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440762(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.493411	SRR6902696.493410	19520	+	1254	5' (probe start)	0-9195	9195	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440722(+,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.493411	SRR6902696.493410	19520	+	5366	3' (probe end)	13242-19520	6278	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447903(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.500197	SRR6902696.500197	22315	-	5366	3' (probe end)	0-6840	6840	X2/X3 locus (diverged unit + flank pieces)	LG5:18109652(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.500197	SRR6902696.500197	22315	+	5366	3' (probe end)	13654-22315	8661	X2/X3 locus (diverged unit + flank pieces)	LG5:18099809(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.503400	SRR6902696.503400	9657	+	5364	3' (probe end)	3309-9657	6348	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447938(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.503534	SRR6902696.503534	18387	-	5366	3' (probe end)	0-13596	13596	X2/X3 locus (diverged unit + flank pieces)	LG5:18099808(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.504575	SRR6902696.504575	38100	-	5366	3' (probe end)	0-1850	1850	J_arm2	LG5:18234010(+,mq1)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.507668	SRR6902696.507668	13394	+	5365	3' (probe end)	4886-13394	8508	J_left	LG5:18175688(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.509277	SRR6902696.509277	13466	-	5366	3' (probe end)	0-6848	6848	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447870(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.509277	SRR6902696.509277	13466	-	1261	5' (probe start)	10984-13466	2482	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441154(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.520911	SRR6902696.520911	25611	-	5364	3' (probe end)	0-17410	17410	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447893(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.520911	SRR6902696.520911	25611	-	1254	5' (probe start)	21573-25611	4038	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440835(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.521494	SRR6902696.521494	14806	+	5366	3' (probe end)	10629-14806	4177	J_arm2	LG5:18233214(-,mq58)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.521495	SRR6902696.521494	10727	-	5366	3' (probe end)	0-4049	4049	J_arm2	LG5:18233200(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.536881	SRR6902696.536881	8915	-	5343	3' (probe end)	0-2396	2396	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447457(-,mq58)	J_ambiguous	unit 3' (probe end) @~5300 -> J_ambiguous
+SRR6902696.536881	SRR6902696.536881	8915	-	1256	5' (probe start)	7045-8915	1870	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441286(-,mq58)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.541742	SRR6902696.541742	9527	-	5365	3' (probe end)	0-6541	6541	X2/X3 locus (diverged unit + flank pieces)	LG5:18109692(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.559259	SRR6902696.559259	15105	+	5361	3' (probe end)	6804-15105	8301	J_left	LG5:18175679(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.573507	SRR6902696.573507	12691	+	5366	3' (probe end)	2306-12691	10385	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447923(+,mq47)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.573508	SRR6902696.573507	13532	-	5366	3' (probe end)	0-10182	10182	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447960(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.573509	SRR6902696.573507	13857	+	5366	3' (probe end)	3446-13857	10411	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447939(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.573510	SRR6902696.573507	12498	-	5366	3' (probe end)	0-10192	10192	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447935(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.586563	SRR6902696.586563	12576	+	5366	3' (probe end)	3686-12576	8890	J_arm1	LG5:18206935(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.608223	SRR6902696.608223	16699	+	5366	3' (probe end)	10356-16699	6343	J_left	LG5:18175614(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.608224	SRR6902696.608223	6348	-	5366	3' (probe end)	0-6115	6115	J_left	LG5:18175611(+,mq9)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.608742	SRR6902696.608742	39934	+	5366	3' (probe end)	4581-39934	35353	X2/X3 locus (diverged unit + flank pieces)	LG5:18109739(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.620785	SRR6902696.620785	35701	-	5366	3' (probe end)	0-9392	9392	X2/X3 locus (diverged unit + flank pieces)	LG5:18109954(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.620785	SRR6902696.620785	35701	+	5364	3' (probe end)	16291-35701	19410	X2/X3 locus (diverged unit + flank pieces)	LG5:18100746(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.621135	SRR6902696.621135	10433	-	5366	3' (probe end)	0-3095	3095	J_left	LG5:18175681(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.621136	SRR6902696.621135	11645	+	5366	3' (probe end)	6860-11645	4785	J_left	LG5:18175661(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.621137	SRR6902696.621135	12029	-	5363	3' (probe end)	0-4985	4985	J_left	LG5:18175752(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.621138	SRR6902696.621135	11782	+	5363	3' (probe end)	6964-11782	4818	J_left	LG5:18175656(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.629591	SRR6902696.629591	9594	-	5366	3' (probe end)	0-2210	2210	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447411(-,mq47)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.629591	SRR6902696.629591	9594	-	1257	5' (probe start)	6266-9594	3328	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440797(-,mq47)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902696.630076	SRR6902696.630076	17439	-	5366	3' (probe end)	0-3021	3021	J_left	LG5:18175593(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902696.639139	SRR6902696.639139	5864	-	5366	3' (probe end)	0-4792	4792	J_arm2	LG5:18233537(+,mq3)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902696.643516	SRR6902696.643516	23573	-	5366	3' (probe end)	0-17346	17346	X2/X3 locus (diverged unit + flank pieces)	LG5:18109524(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.643516	SRR6902696.643516	23573	-	174	5' (probe start)	22547-23573	1026	X2/X3 locus (diverged unit + flank pieces)	LG5:18102469(-,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902696.645484	SRR6902696.645484	19360	+	5365	3' (probe end)	18105-19360	1255	J_left	LG5:18176528(-,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902696.649135	SRR6902696.649135	14828	+	5366	3' (probe end)	9900-14828	4928	J_left	LG5:18175697(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.3660	SRR6902697.3660	24441	-	5364	3' (probe end)	0-4496	4496	X2/X3 locus (diverged unit + flank pieces)	LG5:18109689(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.3660	SRR6902697.3660	24441	+	5366	3' (probe end)	11621-24441	12820	X2/X3 locus (diverged unit + flank pieces)	LG5:18099814(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.10405	SRR6902697.10405	28931	-	5365	3' (probe end)	0-18896	18896	J_arm1	LG5:18206880(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902697.17727	SRR6902697.17727	24634	-	5366	3' (probe end)	0-16549	16549	J_left	LG5:18176475(+,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.24283	SRR6902697.24283	11674	-	5365	3' (probe end)	0-10121	10121	X2/X3 locus (diverged unit + flank pieces)	LG5:18109671(-,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.24284	SRR6902697.24283	10338	+	5366	3' (probe end)	1595-10338	8743	X2/X3 locus (diverged unit + flank pieces)	LG5:18099746(-,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.25411	SRR6902697.25411	5957	+	5366	3' (probe end)	672-5957	5285	X2/X3 locus (diverged unit + flank pieces)	LG5:18099825(-,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.28130	SRR6902697.28130	20029	-	5366	3' (probe end)	0-6136	6136	J_left	LG5:18175435(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.28566	SRR6902697.28566	16215	-	5366	3' (probe end)	0-3318	3318	J_left	LG5:18175633(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.28567	SRR6902697.28566	14139	+	5366	3' (probe end)	12849-14139	1290	J_left	LG5:18176480(-,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.45757	SRR6902697.45757	5972	-	5356	3' (probe end)	0-1915	1915	J_arm1	LG5:18206316(-,mq1)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.59749	SRR6902697.59749	17471	+	5366	3' (probe end)	6874-17471	10597	J_arm1	LG5:18206931(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902697.78124	SRR6902697.78124	23372	-	5360	3' (probe end)	0-5495	5495	J_left	LG5:18175692(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.85177	SRR6902697.85177	12943	-	1254	5' (probe start)	1388-12943	11555	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440791(-,mq4)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.100234	SRR6902697.100234	15113	+	5364	3' (probe end)	1354-15113	13759	X2/X3 locus (diverged unit + flank pieces)	LG5:18100368(-,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.109370	SRR6902697.109370	10434	-	5366	3' (probe end)	0-6911	6911	X2/X3 locus (diverged unit + flank pieces)	LG5:18109705(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.118282	SRR6902697.118282	12256	-	5365	3' (probe end)	0-5729	5729	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447711(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.118282	SRR6902697.118282	12256	-	1254	5' (probe start)	10291-12256	1965	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441420(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.124385	SRR6902697.124385	13776	+	5365	3' (probe end)	1866-13776	11910	J_arm1	LG5:18206964(+,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902697.135672	SRR6902697.135672	9134	+	5364	3' (probe end)	6206-9134	2928	X2/X3 locus (diverged unit + flank pieces)	LG5:18099885(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.180907	SRR6902697.180907	49142	-	5366	3' (probe end)	0-1681	1681	X5 tig00000413_pilon	tig00000413_pilon:66529(-,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.180907	SRR6902697.180907	49142	-	1254	5' (probe start)	5914-49142	43228	X5 tig00000413_pilon	tig00000413_pilon:60255(-,mq60)	none	unit 5' (probe start) @~1300 -> X5 tig00000413_pilon
+SRR6902697.182490	SRR6902697.182490	32154	-	160	5' (probe start)	2098-32154	30056	X2/X3 locus (diverged unit + flank pieces)	LG5:18107913(+,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.182949	SRR6902697.182949	11635	+	5366	3' (probe end)	5597-11635	6038	J_left	LG5:18175763(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.182950	SRR6902697.182949	14868	-	5365	3' (probe end)	0-5850	5850	J_left	LG5:18175689(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.183572	SRR6902697.183572	4817	+	5366	3' (probe end)	990-4817	3827	J_left	LG5:18175702(-,mq1)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.184011	SRR6902697.184011	15221	-	5366	3' (probe end)	0-3767	3767	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447961(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.184011	SRR6902697.184011	15221	-	1254	5' (probe start)	8239-15221	6982	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440706(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.184012	SRR6902697.184011	10698	+	1264	5' (probe start)	0-6903	6903	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440832(+,mq10)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.184666	SRR6902697.184666	14714	+	155	5' (probe start)	0-11351	11351	X2/X3 locus (diverged unit + flank pieces)	LG5:18101539(+,mq60)	none	unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.205700	SRR6902697.205700	30796	+	5366	3' (probe end)	22738-30796	8058	J_left	LG5:18175695(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.224568	SRR6902697.224568	8131	-	5362	3' (probe end)	0-1993	1993	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447329(-,mq47)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.224568	SRR6902697.224568	8131	-	1254	5' (probe start)	6661-8131	1470	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441574(-,mq47)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.231763	SRR6902697.231763	4774	-	5366	3' (probe end)	0-2218	2218	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447522(-,mq1)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.239259	SRR6902697.239259	9565	+	4689	5' (probe start)	0-1664	1664	unaligned	NA	none	unit 5' (probe start) @~4700 -> unaligned
+SRR6902697.247763	SRR6902697.247763	10318	+	5366	3' (probe end)	4982-10318	5336	X2/X3 locus (diverged unit + flank pieces)	LG5:18109582(+,mq59)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.256194	SRR6902697.256194	28329	+	5366	3' (probe end)	5621-28329	22708	X2/X3 locus (diverged unit + flank pieces)	LG5:18109631(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.262208	SRR6902697.262208	25219	-	5354	3' (probe end)	0-21776	21776	X2/X3 locus (diverged unit + flank pieces)	LG5:18109614(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.262639	SRR6902697.262639	37438	-	5366	3' (probe end)	0-3586	3586	X2/X3 locus (diverged unit + flank pieces)	LG5:18109660(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.262639	SRR6902697.262639	37438	+	5151	3' (probe end)	10438-37438	27000	X2/X3 locus (diverged unit + flank pieces)	LG5:18100331(-,mq60)	none	unit 3' (probe end) @~5200 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.264350	SRR6902697.264350	14723	-	5366	3' (probe end)	0-1360	1360	J_left	LG5:18176464(+,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.266668	SRR6902697.266668	24505	-	5364	3' (probe end)	0-16731	16731	X2/X3 locus (diverged unit + flank pieces)	LG5:18099620(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.266668	SRR6902697.266668	24505	+	2504	3' (probe end)	21180-24505	3325	X2/X3 locus (diverged unit + flank pieces)	LG5:18106169(+,mq60)	none	unit 3' (probe end) @~2500 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.269641	SRR6902697.269641	16830	+	1254	5' (probe start)	0-2879	2879	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440969(+,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.269641	SRR6902697.269641	16830	+	5366	3' (probe end)	7067-16830	9763	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447875(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.276813	SRR6902697.276813	36140	-	5366	3' (probe end)	0-27884	27884	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447885(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.276813	SRR6902697.276813	36140	-	1254	5' (probe start)	31989-36140	4151	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440800(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.276814	SRR6902697.276813	5953	+	1264	5' (probe start)	0-4131	4131	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440790(+,mq1)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.284467	SRR6902697.284467	14498	-	5364	3' (probe end)	0-1794	1794	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447182(-,mq12)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.284467	SRR6902697.284467	14498	-	1254	5' (probe start)	5999-14498	8499	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440833(-,mq12)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.287881	SRR6902697.287881	11407	+	5364	3' (probe end)	6434-11407	4973	X2/X3 locus (diverged unit + flank pieces)	LG5:18109631(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.305637	SRR6902697.305637	42083	-	4622	3' (probe end)	0-33863	33863	unaligned	NA	none	unit 3' (probe end) @~4600 -> unaligned
+SRR6902697.315381	SRR6902697.315381	17832	+	1265	5' (probe start)	0-15087	15087	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440941(+,mq1)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.335141	SRR6902697.335141	6770	-	5364	3' (probe end)	0-4711	4711	X2/X3 locus (diverged unit + flank pieces)	LG5:18109568(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.339104	SRR6902697.339104	8913	+	5366	3' (probe end)	1536-8913	7377	X2/X3 locus (diverged unit + flank pieces)	LG5:18109656(+,mq6)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.353977	SRR6902697.353977	16025	-	5366	3' (probe end)	0-5862	5862	X2/X3 locus (diverged unit + flank pieces)	LG5:18109787(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.353977	SRR6902697.353977	16025	+	5364	3' (probe end)	13064-16025	2961	X2/X3 locus (diverged unit + flank pieces)	LG5:18099958(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.353978	SRR6902697.353977	6697	-	5366	3' (probe end)	0-2835	2835	X2/X3 locus (diverged unit + flank pieces)	LG5:18099889(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.354081	SRR6902697.354081	5607	-	5366	3' (probe end)	0-2135	2135	J_left	LG5:18176111(+,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.355870	SRR6902697.355870	10775	+	5366	3' (probe end)	5402-10775	5373	X2/X3 locus (diverged unit + flank pieces)	LG5:18109745(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.367862	SRR6902697.367862	24025	-	4928	3' (probe end)	0-7392	7392	X2/X3 locus (diverged unit + flank pieces)	LG5:18100500(+,mq60)	none	unit 3' (probe end) @~4900 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.367862	SRR6902697.367862	24025	+	5365	3' (probe end)	14050-24025	9975	X2/X3 locus (diverged unit + flank pieces)	LG5:18109836(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.372621	SRR6902697.372621	6915	+	1254	5' (probe start)	0-2351	2351	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441126(+,mq36)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.375882	SRR6902697.375882	1786	-	1256	5' (probe start)	566-1786	1220	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441720(-,mq21)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.378750	SRR6902697.378750	17072	+	5363	3' (probe end)	6922-17072	10150	J_left	LG5:18175703(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.383890	SRR6902697.383890	4216	+	5365	3' (probe end)	1725-4216	2491	X2/X3 locus (diverged unit + flank pieces)	LG5:18109419(+,mq7)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.405847	SRR6902697.405847	20227	-	5366	3' (probe end)	0-17052	17052	X2/X3 locus (diverged unit + flank pieces)	LG5:18109696(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.405848	SRR6902697.405847	13399	+	5366	3' (probe end)	3206-13399	10193	X2/X3 locus (diverged unit + flank pieces)	LG5:18109791(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.408111	SRR6902697.408111	9217	-	5366	3' (probe end)	0-3050	3050	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447875(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.408111	SRR6902697.408111	9217	-	1254	5' (probe start)	7346-9217	1871	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441449(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.411275	SRR6902697.411275	11442	-	5364	3' (probe end)	0-3830	3830	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447947(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.411275	SRR6902697.411275	11442	-	1254	5' (probe start)	7995-11442	3447	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440794(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.412027	SRR6902697.412027	12607	-	5366	3' (probe end)	0-5311	5311	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447909(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.412027	SRR6902697.412027	12607	-	1254	5' (probe start)	9478-12607	3129	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440832(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.430681	SRR6902697.430681	36667	-	1256	5' (probe start)	4186-36667	32481	X5 tig00000413_pilon	tig00000413_pilon:60632(-,mq60)	none	unit 5' (probe start) @~1300 -> X5 tig00000413_pilon
+SRR6902697.446129	SRR6902697.446129	32138	-	5366	3' (probe end)	0-13454	13454	J_arm1	LG5:18206969(-,mq60)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902697.448484	SRR6902697.448484	22170	-	5366	3' (probe end)	0-16014	16014	X2/X3 locus (diverged unit + flank pieces)	LG5:18109704(-,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.458185	SRR6902697.458185	21002	-	5362	3' (probe end)	0-11015	11015	X2/X3 locus (diverged unit + flank pieces)	LG5:18099905(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.458185	SRR6902697.458185	21002	+	5361	3' (probe end)	18007-21002	2995	X2/X3 locus (diverged unit + flank pieces)	LG5:18109683(+,mq60)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.461141	SRR6902697.461141	11363	+	5363	3' (probe end)	7756-11363	3607	J_left	LG5:18175698(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.475165	SRR6902697.475165	13325	+	1254	5' (probe start)	0-5007	5007	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440837(+,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.475165	SRR6902697.475165	13325	+	5364	3' (probe end)	9188-13325	4137	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447774(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.476372	SRR6902697.476372	30988	-	5366	3' (probe end)	0-22621	22621	J_left	LG5:18175347(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.482323	SRR6902697.482322	14452	+	5366	3' (probe end)	10191-14452	4261	J_arm2	LG5:18233212(-,mq53)	J_arm2	unit 3' (probe end) @~5400 -> J_arm2
+SRR6902697.485484	SRR6902697.485484	12509	+	5366	3' (probe end)	10679-12509	1830	J_arm1	LG5:18206373(+,mq1)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.486108	SRR6902697.486108	30857	+	5366	3' (probe end)	1567-30857	29290	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447731(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.493240	SRR6902697.493240	19290	-	5364	3' (probe end)	0-5285	5285	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447967(-,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left
+SRR6902697.493240	SRR6902697.493240	19290	-	1259	5' (probe start)	9491-19290	9799	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15440941(-,mq60)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.493241	SRR6902697.493240	14840	+	1264	5' (probe start)	0-10081	10081	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441069(+,mq15)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.499581	SRR6902697.499581	14149	-	5353	3' (probe end)	0-12599	12599	X2/X3 locus (diverged unit + flank pieces)	LG5:18109593(-,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.499582	SRR6902697.499581	7559	+	5366	3' (probe end)	1550-7559	6009	X2/X3 locus (diverged unit + flank pieces)	LG5:18099798(-,mq1)	none	unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)
+SRR6902697.508964	SRR6902697.508964	18801	-	5366	3' (probe end)	0-2346	2346	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15447609(-,mq33)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.508964	SRR6902697.508964	18801	-	1254	5' (probe start)	6564-18801	12237	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15441076(-,mq33)	none	unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)
+SRR6902697.523392	SRR6902697.523392	2337	+	5365	3' (probe end)	977-2337	1360	J_arm1	LG5:18206174(+,mq0)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.525226	SRR6902697.525226	15188	+	5366	3' (probe end)	13711-15188	1477	J_left	LG5:18176409(-,mq60)	J_ambiguous	unit 3' (probe end) @~5400 -> J_ambiguous
+SRR6902697.526261	SRR6902697.526261	15738	+	5363	3' (probe end)	4907-15738	10831	X1 locus L357 (unit + flank, LG5:15.44 Mb)	LG5:15448252(+,mq60)	J_left	unit 3' (probe end) @~5400 -> J_left

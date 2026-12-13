@@ -24,7 +24,7 @@ belong to agent C.
   `topo` — with the functions taken unchanged from `workflow/08_adhesome/40_topology_classify.py` (extracted with
   `ast`, because importing that script would rerun module 08). `secreted_or_membrane` = SP or GPI or >= 1 TM.
 * Reference rows: the OAF and oncA-like groups are taken from the antigen team's membership tables
-  (`--oaf-members`, `--onca-like`; path + md5 recorded in `*.run.json`); not assessed in the outgroups -> NA.
+  (frozen membership via `workflow/lib/family_membership.py`, `--membership`; freeze id + sha256 in `*.run.json`); not assessed in the outgroups -> NA.
 * GP50 turned out to have a Pfam family, PF18997 (DUF5727; every UniProt GP50 entry carries it), so it is defined
   like the others. GP50 and PF05596 are Pfam models built from cestode sequences (UniProt 2026_04: cestode-only),
   i.e. they carry the same ascertainment circularity as the OAF. `10_seeded_family_calibration.py` reports, for both,
@@ -39,8 +39,8 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 # prerequisite: the outgroup layer (bash workflow/08_adhesome/outgroups/run_all.sh)
 nice -n 10 python -I workflow/14_host_interface/00_fetch_gp50_seeds.py        # network; UniProt GP50 sequences
 nice -n 10 python -I workflow/14_host_interface/01_verify_references.py       # network; PubMed check of all PMIDs
-nice -n 10 python -I workflow/14_host_interface/20_panel_membership.py        # [--oaf-members F] [--onca-like F]
-nice -n 10 python -I workflow/14_host_interface/21_panel_tsol_genes.py        # [--oaf-members F] [--onca-like F]
+nice -n 10 python -I workflow/14_host_interface/20_panel_membership.py        # [--membership current|round0]
+nice -n 10 python -I workflow/14_host_interface/21_panel_tsol_genes.py        # [--membership current|round0]
 nice -n 10 python -I workflow/14_host_interface/22_panel_lineage_summary.py
 nice -n 10 python -I workflow/14_host_interface/10_seeded_family_calibration.py   # needs 20_ output
 nice -n 10 python -I workflow/14_host_interface/23_write_summary.py           # reviewer check + SUMMARY.md
@@ -110,9 +110,9 @@ python -m pytest -q workflow/14_host_interface/tests/test_30_egg_tiers.py workfl
 ```
 
 Wave 2: everything, including the round-0 sensitivity, is run by `bash workflow/09_orthology/run_round1_screens.sh`.
-Membership defaults to the frozen round-1 tables in `data/orthology/membership_inputs/r1_20261212T0026/`. The 24
-genes listed in both tables count as OAF and as oncA-like. `--focal-only-suffix .membership_round0` together with
-the round-0 tables writes only `egg_specific_family_summary.membership_round0.tsv` (the OAF and oncA-like rows)
+Membership: frozen membership (`config/frozen/` via `workflow/lib/family_membership.py`, `--membership`). The 24
+OAF_oncA_mixed genes count as OAF and as oncA-like. `--focal-only-suffix .membership_round0` together with
+`--membership round0` writes only `egg_specific_family_summary.membership_round0.tsv` (the OAF and oncA-like rows)
 and its run.json. `host_interface_family` comes from agent A's panel table (15 families), and the family summary
 has a `host_interface_panel` grouping.
 
@@ -126,7 +126,7 @@ has a `host_interface_panel` grouping.
 * `--rule-json <json>` overrides any key of `INTERIM_RULE`. The effective rule is written to
   `results/host_interface/egg_table.run.json`.
 * Other inputs:
-  - `--oaf-members` and `--onca-like` (membership is recomputed from these tables);
+  - `--membership current|round0` (frozen-membership loader; membership is recomputed from it);
   - `--panel-membership` (agent A's table, picked up when present);
   - `--annotation` (`results/orthology/tsol_gene_annotation_genomewide.tsv`);
   - `--superfamilies` (`results/orthology/superfamily_components.tsv`).
@@ -205,6 +205,17 @@ giant-component guard (see `workflow/09_orthology/README.md, section "Round-1 ge
 **Versions:** python 3.11.18, pandas 3.1.2, numpy 2.4.6, samtools 1.21 / htslib 1.24. Outputs are deterministic
 (re-run checked byte for byte). The only exception is `runtime_s` in the BAM-evidence `.json` files in `data/`.
 
+### Fragment rule (final integration, membership freeze 2)
+
+A gene whose frozen annotation says its annotated protein is a fragment (`config/frozen/family_membership.tsv` column
+`sp_gpi_topology_call_r2 == not_called_fragment`: protein prediction status fragment, or unresolved with a
+transcript-proven fragment flag; TsM_000085200, TsM_000120000, TsM_000501100, TsM_000551300) gets `not_called_fragment`
+in every signal-peptide / GPI / TM / topology column and is in neither the secreted / GPI nor the TM-flagged subset
+(`fragment_genes()` / `mask_fragment_calls()` in `30_egg_specific_table.py`; the step stops on a freeze without the
+column). Effect: TsM_000120000 leaves `egg_specific_secreted.calibrated.tsv` (TM-flagged 4 -> 3) and, with
+TsM_000501100, `egg_specific_secreted.tsv`; gene counts and the secreted / GPI counts are unchanged. Test:
+`tests/test_30_fragment_rule.py`.
+
 ### Calibrated mode (wave 3)
 
 ```bash
@@ -227,14 +238,22 @@ membership (`--focal-only-suffix .membership_round0`).
   the intergenic null predicts and are not RNA evidence. Effect: 64 -> 16 calibrated egg-specific genes, 10 -> 8
   secreted / GPI, OAF among them 5 -> 5 (`results/host_interface/egg_results.fragment.md`).
 * The cyst side stays ours: < `--max-cyst-tpm` (2) TPM in all 31 cyst libraries.
+* Final integration (review S-006): for the 60 WBPS19 family genes the external class is REPLACED by the class counted
+  on the selected gene model (coding + UTR introns; `results/expression/r2_egg_splice_selected_models_classes.tsv`,
+  column `egg_evidence_class_selected_model`, written by `workflow/06_expression/31_egg_splice_selected_models.py`),
+  by default (`--egg-evidence-selected-models`); the external value is kept in `egg_evidence_class_wbps19_introns`,
+  the basis in `egg_evidence_class_basis`. `--no-selected-models` reproduces the earlier outputs byte for byte. Effect:
+  egg-specific 16 -> 18 genes, secreted / GPI unchanged (8), replicated secreted / GPI 6 -> 7; previous files in
+  `results/host_interface/superseded/r2_egg_wbps19_introns/`. Test: `tests/test_30_selected_model_override.py`.
 * The family summary uses "replicated" (a, b1) in place of strict, and "eggevidence" (a, b1, b2) in
   place of strict + lenient.
 
 **Outputs:**
 * `egg_specific_genes.calibrated.tsv`, `egg_specific_secreted.calibrated.tsv`,
   `egg_specific_family_summary.calibrated[.membership_round0].tsv`, `egg_named_genes_check.calibrated.tsv` and
-  `egg_table.calibrated[.membership_round0].run.json`. The run.json records the source path, md5 and mtime, the
-  frozen-copy md5 and the class list.
+  `egg_table.calibrated[.membership_round0].run.json`. The run.json records the source path and md5 (no file time
+  since the final integration: step 17 rewrites the source with identical bytes, and a time made identical runs
+  differ), the frozen-copy md5, the class list and the selected-model replacement (`selected_models_override`).
 * `egg_interim_vs_calibrated_crosstab.tsv` and `egg_named_genes_interim_vs_calibrated.tsv`.
 * The interim-only diagnostics (sensitivity grid, count distribution, discordance) are not written in this mode.
 

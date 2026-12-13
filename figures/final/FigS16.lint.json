@@ -1,0 +1,289 @@
+{
+ "figure_id": "FigS16",
+ "script": "workflow/18_figures/figS_recall.py",
+ "script_sha256": "80d49a7907ca796a3123ca82cde0f5195a7fb839c8f7408e2c728e0438d53444",
+ "width_mm": 170.0,
+ "height_mm": 210.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 11.1,
+  "smallest_area_mm": [
+   74.3,
+   6.7
+  ],
+  "words": 78,
+  "max_annotation_words": 5,
+  "counted_texts": [
+   {
+    "text": "Taeniidae\u2013Hymenolepididae split",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Taeniidae\u2013Mesocestoididae split",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "inter-quartile range of rates",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "95% bootstrap interval",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Simulated divergence (substitutions per site)",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "Simulated units recovered (%)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Clopper\u2013Pearson 95% interval",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "inter-quartile range of rates",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "Taeniidae\u2013Hymenolepididae split",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Taeniidae\u2013Mesocestoididae split",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Named type left out",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "Genus left out",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "0/388 (at most 0.8%, one-sided 95%)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "oncA-like group left out (control)",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "beyond the simulated range",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "n = 20",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 66",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 6",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 10",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 66",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "18K type",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "45W d1",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "45W/Tso31 type (45W d2, Tso31)",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "EG95/oncB type",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "All named types, pooled",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "oncA-like, called oncA-like",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "Human generic FnIII (control)",
+    "words": 4,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   4,
+   4
+  ]
+ },
+ "compact": [
+  {
+   "axes": "axes 5",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  },
+  {
+   "axes": "axes 6",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  },
+  {
+   "axes": "axes 7",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  },
+  {
+   "axes": "axes 8",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  },
+  {
+   "axes": "axes 9",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  },
+  {
+   "axes": "axes 10",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  },
+  {
+   "axes": "axes 11",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  },
+  {
+   "axes": "axes 12",
+   "reason": "small multiples: one recall curve per named type, pool and control (8), shared axes"
+  }
+ ],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "78 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "2 keys in one figure (one key where possible): Taeniidae\u2013Hymenolepi, Taeniidae\u2013Mesocestoi, inter-quartile range; Clopper\u2013Pearson 95% , inter-quartile range, Taeniidae\u2013Hymenolepi"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "r2_recall_logo_taenia": "545/666",
+  "r2_recall_logo_echinococcus": "102/105",
+  "r2_recall_logo_hydatigera": "87/90",
+  "r2_recall_TaeHym_expected_subs_per_site": 3.361,
+  "r2_recall_TaeHym_point_pct": 5,
+  "r2_recall_TaeHym_boot95_pct": "1-16",
+  "r2_recall_rate_n_pairs": 20
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
+ },
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/antigen_family/detection_limit.tsv",
+   "sha256": "7a5db06ea5914baff1f83ab84ce2c8a16fb0f3cc5dfc17c5f6559c03d1fca6bb",
+   "mtime": 1797062282.4258285
+  },
+  {
+   "path": "results/antigen_family/figF_recall_calibration_data.tsv",
+   "sha256": "ddf78257e1c486b66bfbda950412b1a2012ce51fc85c89372f68a4323f00bb70",
+   "mtime": 1797062282.9301436
+  },
+  {
+   "path": "results/antigen_family/r2_recall_statement.tsv",
+   "sha256": "574878169c26bf89e563194756dc8d3c027c338e0578019b402345521573ce52",
+   "mtime": 1797098489.010346
+  },
+  {
+   "path": "results/antigen_family/r2_recall_curve.tsv",
+   "sha256": "b46d8de79c962e79920b7a52e2337ea4f2e292927c6ab7bf27affa6ad70a0e2a",
+   "mtime": 1797098468.3862076
+  }
+ ],
+ "files": {
+  "data": "FigS16_data.tsv",
+  "pdf": "FigS16.pdf",
+  "svg": "FigS16.svg",
+  "png": "FigS16.png",
+  "tif": "FigS16.tif"
+ },
+ "data_sha256": "9a734301a09826d0ffe0f91275a9371de1052b10c370ac01b40fbf91414fc891",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS16.grey.png",
+  "protan": "previews/FigS16.protan.png",
+  "deutan": "previews/FigS16.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

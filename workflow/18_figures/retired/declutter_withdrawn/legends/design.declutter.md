@@ -1,0 +1,3 @@
+**Collapsed copies in reads: the generic case (schematic, not data)**
+
+Grey boxes, near-identical copies of a unit at separate places in the genome (dots, more copies; drawn without order or orientation); black bar, a difference carried by one copy. The copies are assembled as one locus. Reads mapped to it reach n times single-copy depth (dashed line, single-copy depth), carry the copy difference on a minority of reads, and include reads that join the unit end to its start (joined head to tail). The *TSOL18* locus is more complex ({ref:locus}). Species, data and *Taenia solium* material of the study: {ref:s_material}, {ref:ts_data_sources}, {ref:ts_nomenclature}, {ref:t_material}.

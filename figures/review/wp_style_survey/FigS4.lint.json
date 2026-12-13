@@ -1,0 +1,126 @@
+{
+ "figure_id": "FigS4",
+ "script": "workflow/18_figures/figS4_structure_test.py",
+ "script_sha256": "86ce988ff95c0f5e3801387a7adbbcdd215f414ee182cc2abe4682e717913bdd",
+ "width_mm": 170.0,
+ "height_mm": 140.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "8 key-position",
+   "artist": "key at 'outside upper center'",
+   "message": "a key stands below or right of the panel it explains (STYLE_AMENDMENTS 10)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'group'",
+   "message": "value 'M. corti candidates': genus_abbreviation: \"M. corti\" in \"M. corti candidates\": only Taenia and Echinococcus are abbreviated; write the genus in full"
+  }
+ ],
+ "n_errors": 1,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "r2_struct_t_hi": 0.078,
+  "r2_struct_t_lo": -0.0731
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "118fe4464b27857fe73d1efdd90d26a00336a31c6db3b055759cd08fb372ae1e",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "acef828b0667a575450bc58b1704bf4a59b85d448495df525d7aae25336ca1e3"
+ },
+ "declared_numbers": [
+  {
+   "value": 36.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 28.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 43.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 10.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 12.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 13.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 12.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 5.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 70.0,
+   "source": "confidence threshold of the structure decision rule (workflow/15_structure/DECISION_RULE.md: mean pLDDT over the unit >= 70)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/structure/fig_structure_delta_data.tsv",
+   "sha256": "4b6f6da4ebf0af419770cea11b9f8cc66a8067cd587679909f8ad7c3314cdbb8",
+   "mtime": 1797159826.1170917
+  },
+  {
+   "path": "results/structure/candidate_units.tsv",
+   "sha256": "c081ebefff2533f4a9eedcbd55ce2d8e37fabd7af92cc1c6653962859e4d7503",
+   "mtime": 1797159825.7340221
+  },
+  {
+   "path": "results/structure/calibration.tsv",
+   "sha256": "ec845bb6ffa4d68ccc0df309c172e46337152d072eac4d223cfcfaec42c46227",
+   "mtime": 1797159825.7343345
+  },
+  {
+   "path": "results/structure/verdict.tsv",
+   "sha256": "8847820a7932ae524553c2fa949d0cb5c41c658e0a89b2cb7146a9c28b8fba28",
+   "mtime": 1797159825.7325733
+  },
+  {
+   "path": "results/structure/plddt_filter_counts.tsv",
+   "sha256": "b546f4e8f298501cb6f878875a964e13aaf57784aae11d5a9c48074995587ed7",
+   "mtime": 1797159815.1682138
+  }
+ ],
+ "files": {
+  "data": "FigS4_data.tsv",
+  "pdf": "FigS4.pdf",
+  "svg": "FigS4.svg",
+  "png": "FigS4.png",
+  "tif": "FigS4.tif"
+ },
+ "data_sha256": "f371009387fff8bc00b78caa30403e87324852c778bd065d0368f09d11aac6c8",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS4.grey.png",
+  "protan": "previews/FigS4.protan.png",
+  "deutan": "previews/FigS4.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

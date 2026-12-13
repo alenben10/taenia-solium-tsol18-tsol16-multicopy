@@ -1,0 +1,107 @@
+key	value	definition
+reads_total	1793873	SRA spots (subreads) in SRR6902695-97
+bases_total	18347930030	
+read_N50	15392	
+read_max	72832	
+coverage_x	76.26000	total bases / assembly length 240610560
+baseline_depth_busco_mq0	64.91000	median per-gene mean depth, 367 single-copy BUSCO genes; 5-95 pct 50.93-80.36
+baseline_depth_busco_mq1	64.91000	as above, MAPQ>=1; 5-95 pct 50.93-80.36
+unit_reads	435	reads with >= 1 hit of the T. multiceps unit probe
+unit_molecules	337	unit reads collapsed to molecules (consecutive spots of a run)
+unit_hits_total	840	
+units_per_read_distribution	1:196;2:142;3:55;4:23;5:11;6:8	n_unit_hits:n_reads
+max_head_to_tail_distribution	1:283;2:77;3:52;4:15;5:5;6:3	longest head-to-tail chain per read:n_reads
+max_head_to_tail_units_one_read	6	
+reads_ge3_head_to_tail	75	
+molecules_ge3_head_to_tail	63	
+period_on_reads_median	5442	n=149; 5-95 pct 5309-6114 (raw-read indels included)
+read_span_per_probe_bp_complete_units_median	1.01040	read bases per probe base over complete unit hits (n=258); raw-read insertion excess
+period_on_reads_calibrated_median	5386	median period on reads / median read-per-probe ratio (expected 5,366 if the period equals one probe length)
+molecules_with_6_head_to_tail_units	2	SRR6902696.104158;SRR6902696.583354 (terminal units truncated by the read ends are counted: each is a separate copy abutting its neighbour head to tail)
+reads_with_both_orientations	124	unit hits of both orientations on one read
+cn_unit_probe	7.81000	ALL unit-like copies (array + X1-X5): median per-base coverage of the T. multiceps unit probe over all reads / median over 40 control windows of their median per-base coverage (64.0); null control_i/median 5-95 pct 0.718-1.172
+cn_unit_probe_range	6.67-10.88	CN / q95 .. CN / q05 of the control null
+cn_unit_probe_null_minmax	0.656-1.172	control_i / median(control), median-coverage version
+cn_unit_probe_coverage_profile_5_50_95	424;500;620	per-base coverage along the unit probe (5th pct; median; 95th pct)
+cn_unit_probe_totalbases_version	7.89000	total aligned probe bases / median control total; control null 5-95 pct 0.71-21.15 (inflated by repeats inside some windows; not used)
+cn_tsol_probe	7.17000	T. solium unit probe alone against the baited reads (370 reads, 663 hits): median per-base coverage / control median coverage
+cn_probe_segment_200_1200	6.81000	median per-base coverage of probe positions 200-1200 / control median; copies covering this segment: array units + X3
+cn_array_from_segment_200_1200	5.81000	segment CN minus 1 single-copy non-array copies (X3); range 4.81-8.49 (control null)
+cn_probe_segment_1300_3700	7.78000	median per-base coverage of probe positions 1300-3700 / control median; copies covering this segment: array units + X1, X3
+cn_array_from_segment_1300_3700	5.78000	segment CN minus 2 single-copy non-array copies (X1, X3); range 4.64-8.84 (control null)
+cn_probe_segment_3800_5300	9.64000	median per-base coverage of probe positions 3800-5300 / control median; copies covering this segment: array units + X1, X2, X3, X4
+cn_array_from_segment_3800_5300	5.64000	segment CN minus 4 single-copy non-array copies (X1, X2, X3, X4); range 4.23-9.43 (control null)
+jtype_reads_J_arm1	0	read segments assigned to J_arm1; molecules 0
+jtype_reads_J_arm2	55	read segments assigned to J_arm2; molecules 46
+jtype_reads_J_left	139	read segments assigned to J_left; molecules 110
+jtype_reads_J_ambiguous	102	read segments assigned to J_ambiguous; molecules 92
+array_end:unit 3' (probe end) @~5400 -> X2/X3 locus (diverged unit + flank pieces)	110	reads; molecules 72
+array_end:unit 3' (probe end) @~5400 -> J_left	95	reads; molecules 77
+array_end:unit 5' (probe start) @~1300 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)	46	reads; molecules 37
+array_end:unit 3' (probe end) @~5400 -> J_arm2	40	reads; molecules 36
+array_end:unit 3' (probe end) @~5400 -> J_ambiguous	24	reads; molecules 24
+array_end:unit 5' (probe start) @~200 -> X2/X3 locus (diverged unit + flank pieces)	9	reads; molecules 9
+array_end:unit 5' (probe start) @~1300 -> X5 tig00000413_pilon	5	reads; molecules 5
+array_end:unit 3' (probe end) @~5300 -> X2/X3 locus (diverged unit + flank pieces)	4	reads; molecules 4
+array_end:unit 3' (probe end) @~4600 -> unaligned	3	reads; molecules 3
+array_end:unit 3' (probe end) @~5200 -> X2/X3 locus (diverged unit + flank pieces)	2	reads; molecules 2
+array_end:unit 5' (probe start) @~0 -> arm 1 units	2	reads; molecules 2
+array_end:unit 3' (probe end) @~5100 -> J_arm2	1	reads; molecules 1
+array_end:unit 5' (probe start) @~700 -> unaligned	1	reads; molecules 1
+array_end:unit 5' (probe start) @~0 -> unaligned	1	reads; molecules 1
+array_end:unit 3' (probe end) @~1000 -> unaligned	1	reads; molecules 1
+array_end:unit 5' (probe start) @~4400 -> X2/X3 locus (diverged unit + flank pieces)	1	reads; molecules 1
+array_end:unit 5' (probe start) @~800 -> X2/X3 locus (diverged unit + flank pieces)	1	reads; molecules 1
+array_end:unit 5' (probe start) @~800 -> unaligned	1	reads; molecules 1
+array_end:unit 3' (probe end) @~5000 -> X1 locus L357 (unit + flank, LG5:15.44 Mb)	1	reads; molecules 1
+array_end:unit 3' (probe end) @~5300 -> J_arm2	1	reads; molecules 1
+array_end:unit 3' (probe end) @~3500 -> unaligned	1	reads; molecules 1
+array_end:unit 3' (probe end) @~5100 -> arm 1 units	1	reads; molecules 1
+array_end:unit 5' (probe start) @~800 -> arm 1 units	1	reads; molecules 1
+array_end:unit 5' (probe start) @~3900 -> elsewhere	1	reads; molecules 1
+array_end:unit 3' (probe end) @~5200 -> arm 1 units	1	reads; molecules 1
+array_end:unit 5' (probe start) @~400 -> arm 1 units	1	reads; molecules 1
+array_end:unit 5' (probe start) @~3800 -> X4 inverted partial unit	1	reads; molecules 1
+array_end:unit 5' (probe start) @~200 -> X4 inverted partial unit	1	reads; molecules 1
+array_end:unit 3' (probe end) @~5300 -> J_left	1	reads; molecules 1
+array_end:unit 3' (probe end) @~4700 -> arm 1 units	1	reads; molecules 1
+array_end:unit 3' (probe end) @~1500 -> arm 1 units	1	reads; molecules 1
+array_end:unit 5' (probe start) @~2400 -> arm 1 units	1	reads; molecules 1
+array_end:unit 3' (probe end) @~1800 -> elsewhere	1	reads; molecules 1
+array_end:unit 3' (probe end) @~3700 -> arm 2 units	1	reads; molecules 1
+array_end:unit 3' (probe end) @~4500 -> arm 1 units	1	reads; molecules 1
+array_end:unit 5' (probe start) @~600 -> elsewhere	1	reads; molecules 1
+array_end:unit 3' (probe end) @~5300 -> J_ambiguous	1	reads; molecules 1
+array_end:unit 5' (probe start) @~4700 -> unaligned	1	reads; molecules 1
+array_end:unit 3' (probe end) @~2500 -> X2/X3 locus (diverged unit + flank pieces)	1	reads; molecules 1
+array_end:unit 3' (probe end) @~4900 -> X2/X3 locus (diverged unit + flank pieces)	1	reads; molecules 1
+arm_diff_SNV_sites_assessed	59	SNV differences between arm 1 and arm 2 (mirror register)
+arm_diff_SNV_both_supported_mq1	2	majority at arm-1 position = arm-1 allele AND majority at arm-2 position = arm-2 allele (MAPQ>=1)
+arm_diff_median_depth_arm1pos_mq1	35.00000	
+arm_diff_median_depth_arm2pos_mq1	17.00000	
+arm_diff_median_own_allele_fraction_arm1pos	0.08800	
+arm_diff_median_own_allele_fraction_arm2pos	0.94100	
+gap_edge:gap1_left_edge	spanning_by_one_alignment=0; 1 reads end within 10 kb with >= 1 kb clip; with unit hits in the clipped part: 0	elsewhere (LG1:67239621) x1
+gap_edge:gap1_right_edge	spanning_by_one_alignment=0; 3 reads end within 10 kb with >= 1 kb clip; with unit hits in the clipped part: 1	spacer unique part (LG5:18219604) x2; elsewhere (tig00009122_pilon:27621) x1
+gap_edge:gap2_left_edge	spanning_by_one_alignment=0; 2 reads end within 10 kb with >= 1 kb clip; with unit hits in the clipped part: 1	unaligned x2
+gap_edge:gap2_right_edge	spanning_by_one_alignment=0; 5 reads end within 10 kb with >= 1 kb clip; with unit hits in the clipped part: 0	elsewhere (LG5:17840706) x1; elsewhere (LG5:18897938) x1; elsewhere (LG5:18898814) x1; elsewhere (LG4:20315013) x1; unaligned x1
+reads_spanning:J_left..X4..A1-1..A1-3 (18175000-18192000)	6	one alignment covers the whole interval; MAPQ>=1: 6; MAPQ>=20: 6
+reads_spanning:A1-4..A1-5..J_arm1..spacer 2 kb (18196000-18212500)	7	one alignment covers the whole interval; MAPQ>=1: 7; MAPQ>=20: 7
+reads_spanning:whole arm 1 from X4 to J_arm1 (18177500-18206500)	0	one alignment covers the whole interval; MAPQ>=1: 0; MAPQ>=20: 0
+reads_spanning:spacer unique part (18212000-18228000)	4	one alignment covers the whole interval; MAPQ>=1: 4; MAPQ>=20: 4
+reads_spanning:J_arm2..A2-5..A2-3 (18230000-18246000)	2	one alignment covers the whole interval; MAPQ>=1: 2; MAPQ>=20: 2
+reads_spanning:A2-3..A2-1 (18246000-18259000)	2	one alignment covers the whole interval; MAPQ>=1: 2; MAPQ>=20: 1
+reads_spanning:right of gap 2 (18261000-18270000)	12	one alignment covers the whole interval; MAPQ>=1: 12; MAPQ>=20: 8
+inverted_junction:X4-type (inverted partial unit edge ~3,750 | unit start ~170) @ arm 1 units	68	reads; molecules 55
+inverted_junction:X4-type (inverted partial unit edge ~3,750 | unit start ~170) @ X2/X3 locus (diverged unit + flank pieces)	53	reads; molecules 45
+inverted_junction:tail-to-tail (unit end | unit end) @ arm 1 units	1	reads; molecules 1
+inverted_junction:other (internal~4400 | start) @ X2/X3 locus (diverged unit + flank pieces)	1	reads; molecules 1
+inverted_junction:X4-type (inverted partial unit edge ~3,750 | unit start ~170) @ arm 2 units	1	reads; molecules 1
+inverted_junction:other (internal~3800 | start) @ X2/X3 locus (diverged unit + flank pieces)	1	reads; molecules 1
+inverted_junction:other (internal~800 | internal~800) @ arm 1 units	1	reads; molecules 1
+inverted_junction:X4-type (inverted partial unit edge ~3,750 | unit start ~170) @ X4 inverted partial unit	1	reads; molecules 1
+reads_flagged_missed_adapter	1	SRR6902695.46249
+arm_diff_SNV_majority_arm2allele_at_arm1pos_mq1	54	SNV sites where reads aligned at the ARM-1 position carry the ARM-2 allele in the majority
+arm_diff_SNV_majority_arm2allele_at_arm2pos_mq1	56	SNV sites where reads aligned at the arm-2 position carry the arm-2 allele in the majority
+arm_diff_reads_total_arm1allele_mq1	381	sum over SNV sites and both positions of read bases equal to the arm-1 allele
+arm_diff_reads_total_arm2allele_mq1	2275	same for the arm-2 allele

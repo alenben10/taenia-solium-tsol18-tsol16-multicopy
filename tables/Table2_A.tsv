@@ -1,0 +1,18 @@
+target	locus	estimate	value	supported	n
+TSOL18_unit_body	TSOL18 unit body (positions 1–4,609; target of the joint estimate)	Read depth and Y69 read fraction, five interpretable libraries	4.3 (3.6–5.2)	4–5	5
+TSOL18_unit_body	TSOL18 unit body (positions 1–4,609; target of the joint estimate)	Read depth, Y69 read fraction and head-to-tail junctions, five interpretable libraries	4.3 (3.6–5.3)	4–5	5
+TSOL18_unit_body	TSOL18 unit body (positions 1–4,609; target of the joint estimate)	Read depth, five interpretable libraries	4.6 (3.6–5.9)	4–5	5
+TSOL18_unit_body	TSOL18 unit body (positions 1–4,609; target of the joint estimate)	Read depth, four libraries without GA IIx	4.3 (3.2–5.6)	4–5	4
+TSOL18_unit_body	TSOL18 unit body (positions 1–4,609; target of the joint estimate)	k-mers, three Illumina libraries	5.6 (4.0–7.8)	5–7	3
+TSOL18_unit_body	TSOL18 unit body (positions 1–4,609; target of the joint estimate)	k-mers, two Illumina libraries without GA IIx	5.1 (3.4–7.5)	4–7	2
+TSOL18_flank_control	Flank of the TSOL18 unit	Read depth, five interpretable libraries	2.3 (1.8–2.9)	2	5
+TSOL18_flank_control	Flank of the TSOL18 unit	k-mers, three Illumina libraries	2.7 (1.9–3.7)	2–3	3
+TSOL18_CDS_span	TSOL18 coding sequence	Read depth and Y69 read fraction, five interpretable libraries	4.4 (3.6–5.9)	4–6	5
+TSOL18_CDS_span	TSOL18 coding sequence	Read depth, five interpretable libraries	4.8 (3.8–6.3)	4–6	5
+TSOL18_CDS_span	TSOL18 coding sequence	k-mers, three Illumina libraries	6.1 (4.4–8.5)	5–8	3
+TSOL16_contig	TSOL16 contig (contig_02541)	Read depth and TSOL16B-type read fraction, five interpretable libraries	3.9 (3.3–4.9)	4	5
+TSOL16_contig	TSOL16 contig (contig_02541)	Read depth, five interpretable libraries	4.2 (3.3–5.2)	4–5	5
+TSOL16_contig	TSOL16 contig (contig_02541)	k-mers, three Illumina libraries	4.8 (3.4–6.6)	4–6	3
+TSOL16_contig	TSOL16 contig (contig_02541)	k-mers, two Illumina libraries without GA IIx	4.5 (3.1–6.7)	4–6	2
+Tso31_L012_control	Tso31, single-copy control	Read depth, five interpretable libraries	1.1 (1.0–1.4)	1	5
+Tso31_L012_control	Tso31, single-copy control	k-mers, three Illumina libraries	1.0 (1.0–1.4)	1	3

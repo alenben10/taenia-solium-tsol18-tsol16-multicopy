@@ -1,0 +1,102 @@
+{
+ "product_id": "TableS9",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "family_counts_by_species",
+   "path": "results/integrated/antigen_family_counts_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "a42ff25651225f62f75915d8ba38bc9d5dc7024f40ce782f16120e770a434629",
+   "mtime": "2026-12-13T11:04:52-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/02_antigen_reconcile.py"
+  },
+  {
+   "name": "extra_species_counts",
+   "path": "results/antigen_family/extra_species_family_counts.tsv",
+   "kind": "tsv",
+   "sha256": "8366fd206352d204f271beb27979964a0d839e84323bdf2104a150050898e383",
+   "mtime": "2026-12-12T02:59:49-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/31c_extra_species_calls.py"
+  },
+  {
+   "name": "named_type_counts",
+   "path": "results/antigen_family/oaf_named_type_counts_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "4e69b81e07e65492bd87e95711d00a56c2e1823960e654035bb9a405b7e5067a",
+   "mtime": "2026-12-12T05:23:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/41_tip_loci.py"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "key_numbers_r2_conservation",
+   "path": "results/conservation/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "3c05d5a094488f9767121a271a810f2c79fb50bf94573b8f5f02e3446c559955",
+   "mtime": "2026-12-13T11:04:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/17_conservation/10_dcaninum_contamination.py"
+  },
+  {
+   "name": "freeze_version",
+   "path": "config/frozen/VERSION",
+   "kind": "json",
+   "sha256": "5f455d5098bd40bbbb9b663d341b9e3b702fadb3314ddf47295a94d70db8806e",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "mcorti_candidates",
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "kind": "tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  }
+ ],
+ "notes": [
+  "TableS9: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_complement.py",
+ "time": "2026-12-13T11:20:11-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS9.docx",
+  "tables/TableS9.lint.json",
+  "tables/TableS9.md",
+  "tables/TableS9.tsv"
+ ],
+ "superseded": []
+}

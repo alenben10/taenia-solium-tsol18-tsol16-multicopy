@@ -1,0 +1,3 @@
+**The *TSOL18* locus of *Taenia solium* in full**
+
+(A) The contig carrying *TSOL18* in each of the four assemblies: assembled loci, not copy numbers. (B) Depth (200-bp windows) relative to single-copy depth (dashed line) in the five libraries usable for depth; grey band, the unit; flank, 1.8–2.7 times single-copy depth in the four libraries other than GA IIx (the GA IIx excess is GC-linked at this locus); GC row; ticks, N in the assembly; triangle, H69Y. (C) Copies per haploid genome of every split-read junction in the Peruvian genotype 1 paired-end library (95% interval; {ref:ts_junctions}). (D) The compatible arrangement and one excluded by read linkage; //, more units; dotted box, spacer; light grey, continuing contig.

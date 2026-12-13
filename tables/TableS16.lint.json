@@ -1,0 +1,144 @@
+{
+ "table_id": "TableS16",
+ "title": "Synteny groups with positional evidence and the outgroup intervals",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 166,
+   "n_columns": 14,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "part",
+    "group",
+    "ref",
+    "types",
+    "taenia",
+    "echino",
+    "hyd",
+    "ngen",
+    "interval",
+    "anchors",
+    "genes",
+    "loci",
+    "sixframe",
+    "verdict"
+   ],
+   "widths_mm": [
+    22.7,
+    22.1,
+    17.0,
+    25.1,
+    27.0,
+    23.9,
+    22.5,
+    17.5,
+    15.2,
+    21.9,
+    18.5,
+    21.6,
+    12.0
+   ]
+  }
+ ],
+ "n_rows": 166,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "149 synteny groups are placed on the T. multiceps reference; 2 of them have positional OAF evidence in two genera (Taenia and Echinococcus): two, not three.",
+   "Positional evidence: the group's array sits between anchor genes shared with the reference array ('strong', 'moderate'); 'inherited' and 'projection only' rows are not positional. Part B: the outgroup interval is the stretch between the outermost anchor genes on both sides; genes, family loci and a six-frame translated search of the interval are reported.",
+   "OAF, FnIII-like oncosphere-antigen family; kb, kilobases."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "synteny_groups_positional",
+   "path": "results/antigen_family/r2_synteny_groups_positional.tsv",
+   "kind": "tsv",
+   "sha256": "21f2b3d85719997b92bc6304fc99ca321c0f5cf8bb15645587903ce28401c5d7",
+   "mtime": "2026-12-12T13:27:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "positional_absence_summary",
+   "path": "results/antigen_family/r2_synteny_positional_absence.tsv",
+   "kind": "tsv",
+   "sha256": "861db5d2d567fcee089893c60feebbd0af793897e79b4a6a88d1205da83edf4a",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "positional_interval_genes",
+   "path": "results/antigen_family/r2_synteny_interval_genes.tsv",
+   "kind": "tsv",
+   "sha256": "0a76a065b968316fba105b5526caebccd94a20016d24f952215516e46c70478d",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "mcorti_gene_positions",
+   "path": "results/antigen_family/r2_synteny_mcorti_gene_positions.tsv",
+   "kind": "tsv",
+   "sha256": "f97d4e2a2e01dd59584fb223fedc9c1aa8ba5bf65d8c0b0223cff0180e0d8750",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "key_numbers_r2_synteny",
+   "path": "results/antigen_family/r2_synteny_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "54b5ef8d726db87d3c4bb38bbed229dd723117c7e73068d8f6ef77183393b4a3",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:15-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS16.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

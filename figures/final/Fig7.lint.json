@@ -1,0 +1,361 @@
+{
+ "figure_id": "Fig7",
+ "script": "workflow/18_figures/fig7_stage_tsol.py",
+ "script_sha256": "c94fa19acf07a0ec9136e0d1b04a04c858eddfc99e6df095754b2678ce9bbf2a",
+ "width_mm": 170.0,
+ "height_mm": 150.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "main",
+  "panels": 3,
+  "gutter_mm": 10.0,
+  "smallest_area_mm": [
+   34.0,
+   11.0
+  ],
+  "words": 86,
+  "max_annotation_words": 7,
+  "counted_texts": [
+   {
+    "text": "Sadlowski et al. 2021, egg",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "Castaneda-Carpio et al. 2025, cysticercus",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "Orrego et al. 2024",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "Wang et al. 2021, cysticercus",
+    "words": 4,
+    "kind": "head"
+   },
+   {
+    "text": "chosen k",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_000621200",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL16A",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL18",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_000406700",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_000085200 and TsM_000120000 (one joined model)",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_000334200",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 3",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "18K type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "45W/Tso31 type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "lighter: divergent, nearest type",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "filled: coding introns",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "open: 3\u2032-UTR introns",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "other genes, strong class",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "29 models, no spliced fragment",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "18K",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "16K",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "45W/Tso31",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "nearest type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "mixed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 3",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 6",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 6",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 6",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 3",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 3",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 3",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "spliced fragment in \u2265 2 libraries of the group",
+    "words": 7,
+    "kind": "text"
+   },
+   {
+    "text": "0: no spliced fragment",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "not drawn: 15 models without fragments, 4 single-exon",
+    "words": 6,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 42 x 42 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 34 x 11 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 118 x 4 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 118 x 14 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 118 x 11 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 118 x 4 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "matrix",
+   "message": "matrix of 1 x 23 cells in a main figure (at most 12 rows x 6 columns; the full matrix is a supplementary figure)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "matrix",
+   "message": "matrix of 4 x 23 cells in a main figure (at most 12 rows x 6 columns; the full matrix is a supplementary figure)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "matrix",
+   "message": "matrix of 3 x 23 cells in a main figure (at most 12 rows x 6 columns; the full matrix is a supplementary figure)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "matrix",
+   "message": "matrix of 1 x 23 cells in a main figure (at most 12 rows x 6 columns; the full matrix is a supplementary figure)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "86 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/expression/fig_egg_evidence_spliced_data.tsv",
+   "sha256": "544b48209206b718c8f22e14804346b8a5c13da1669e68e4a166127ec463bd4e",
+   "mtime": 1797175857.8300774
+  },
+  {
+   "path": "results/expression/egg_spliced_support_ladder.tsv",
+   "sha256": "541d61fc7e6c367a342942b350da07151d56dbf9fe7b326e9e887e1d0510f52c",
+   "mtime": 1797175780.1343591
+  },
+  {
+   "path": "results/expression/egg_background_composition.tsv",
+   "sha256": "d5bd3708d61ee9be8e9b0d0ebb9a100ac65cdbf21c62cdd1203a3d875e57905c",
+   "mtime": 1797053330.5471506
+  },
+  {
+   "path": "results/expression/r2_egg_splice_selected_models_classes.tsv",
+   "sha256": "bd91d5a54584e2349f7651a48390d723151c6b1b02c0ce9b96ff7f7c83757c0f",
+   "mtime": 1797175845.2194734
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": 1797177858.7384365
+  },
+  {
+   "path": "figures/derived/fig7_selected_model_counts.tsv",
+   "sha256": "b138fa5c703da868b9efc178e03c6258db42a02a5db225a2a1fb32e346f1a4c2",
+   "mtime": 1797177938.3773398
+  },
+  {
+   "path": "manifests/rnaseq_samples.tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": 1797050003.0817716
+  }
+ ],
+ "files": {
+  "data": "Fig7_data.tsv",
+  "pdf": "Fig7.pdf",
+  "svg": "Fig7.svg",
+  "png": "Fig7.png",
+  "tif": "Fig7.tif"
+ },
+ "data_sha256": "661a0c03b192d2886b455784e2f8cf70b1d38710e3948d6ace5425b06ac4f866",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig7.grey.png",
+  "protan": "previews/Fig7.protan.png",
+  "deutan": "previews/Fig7.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

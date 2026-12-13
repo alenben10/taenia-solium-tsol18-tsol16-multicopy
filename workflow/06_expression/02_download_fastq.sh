@@ -5,7 +5,7 @@
 # Usage: 02_download_fastq.sh [N_PARALLEL=3] [RUN ...]
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 FR="$ROOT/manifests/rnaseq_ena_filereport.tsv"; OUT="$ROOT/data/rnaseq/fastq"; mkdir -p "$OUT"
 NPAR="${1:-3}"; shift || true
 UA="generic-client/1.0"

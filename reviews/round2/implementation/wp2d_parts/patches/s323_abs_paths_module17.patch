@@ -1,0 +1,18 @@
+--- a/workflow/17_conservation/10_dcaninum_contamination.py
++++ b/workflow/17_conservation/10_dcaninum_contamination.py
+@@ -83,11 +83,10 @@
+ LOWER_ID_PP = 0.10
+ ACCESSION = "GCA_017562135.1"
+ 
+-_base = os.environ.get("ADHESOME_CONDA_BASE") or (
+-    os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])) if os.environ.get("CONDA_EXE") else
+-    os.path.expanduser("~/anaconda3"))
+-MM2 = os.environ.get("ADHESOME_TOOL_MINIMAP2") or os.path.join(_base, "envs/adhesome-antigen/bin/minimap2")
+-MPROT = os.environ.get("ADHESOME_TOOL_MINIPROT") or os.path.join(_base, "envs/adhesome/bin/miniprot")
++sys.path.insert(0, str(ROOT / "workflow" / "lib"))
++import adhesome_paths as _ap  # noqa: E402  (conda prefix, env names and tools from config/paths.yml; S3-23)
++MM2 = _ap.env_tool("minimap2", "adhesome-antigen")
++MPROT = _ap.env_tool("miniprot", "adhesome")
+ 
+ 
+ def rel(p):

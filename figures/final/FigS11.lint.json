@@ -1,0 +1,255 @@
+{
+ "figure_id": "FigS11",
+ "script": "workflow/18_figures/figS_boundary.py",
+ "script_sha256": "5cfaf836df22077ef09510bc8cd0f1b21dbc4309b376f54e5a65b937b43a5907",
+ "width_mm": 170.0,
+ "height_mm": 170.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 6.8,
+  "smallest_area_mm": [
+   46.7,
+   36.1
+  ],
+  "words": 90,
+  "max_annotation_words": 9,
+  "counted_texts": [
+   {
+    "text": "taeniid units",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "non-taeniid units",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "component of the OAF prototypes",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "the same, without the bridging unit",
+    "words": 6,
+    "kind": "key"
+   },
+   {
+    "text": "oncA-like FnIII group, taeniid units (5-bit grid)",
+    "words": 7,
+    "kind": "key"
+   },
+   {
+    "text": "the same, non-taeniid units",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "boundary band, 28\u201332 bits",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "29.6 bits: first non-cestode unit, bridging unit removed",
+    "words": 7,
+    "kind": "key"
+   },
+   {
+    "text": "29.8 bits: first Mesocestoides corti unit, bridging unit removed",
+    "words": 8,
+    "kind": "key"
+   },
+   {
+    "text": "31.8 bits: first outside unit, through one bridging unit",
+    "words": 8,
+    "kind": "key"
+   },
+   {
+    "text": "first non-cestode unit",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "Hymenolepis microstoma unit",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "Mesocestoides corti unit (undecided group)",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "boundary band, 28\u201332 bits",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "rule used in this study: floor 32 bits, margin 10 bits",
+    "words": 9,
+    "kind": "key"
+   },
+   {
+    "text": "boundary band, 28\u201332 bits",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "rule floor",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "rule floor",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "join levels under single linkage, not a phylogeny",
+    "words": 8,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   10,
+   5,
+   2
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 2 and 3 are 6.8 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'rule used in this study:\\nfloor 32 bits, '",
+   "message": "9 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Annotation 'join levels under single linkage, not a '",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "90 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "10 entries in one key (at most 5; explain the rest in the legend)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "3 keys in one figure (one key where possible): taeniid units, non-taeniid units, component of the OAF; first non-cestode un, $\\mathit{Hymenolepis, $\\mathit{Mesocestoid; boundary band, 28\u201332, rule floor"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "r2_L_OAF_all_units": 31.8,
+  "r2_L_mcorti_without_bridge": 29.8,
+  "r2_L_noncestode_without_bridge": 29.6
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
+ },
+ "declared_numbers": [
+  {
+   "value": 1.0,
+   "source": "number of a join level in the key of panel A"
+  },
+  {
+   "value": 2.0,
+   "source": "number of a join level in the key of panel A"
+  },
+  {
+   "value": 3.0,
+   "source": "number of a join level in the key of panel A"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "data/antigen_family/r2/boundary/node_minimax.tsv",
+   "sha256": "02e44849ccb25f9c46d0b8a2cb9a733a005112c0c6d2f8ca1f22d8e6b56dcc3b",
+   "mtime": 1797098420.721068
+  },
+  {
+   "path": "results/antigen_family/fn3_unit_clusters.tsv",
+   "sha256": "2e739ee90a3ad475c91744270b2696d830dbda71bf27717a93783143e1b9a5df",
+   "mtime": 1797056718.5127218
+  },
+  {
+   "path": "results/antigen_family/figE_panelC_data.tsv",
+   "sha256": "511007a71a275417b9652dda467fa65bd7ef39bf998248548d01840b6238b934",
+   "mtime": 1797057746.7398188
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_linkage.tsv",
+   "sha256": "47ddcbafeab901e81bb1dab5a23f5e46368cf081592147758c90db49b32da0de",
+   "mtime": 1797098431.537587
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": 1797098419.922193
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": 1797098435.1078317
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": 1797098419.922193
+  },
+  {
+   "path": "results/antigen_family/fn3_type_bottlenecks.tsv",
+   "sha256": "7be6abfd6f3e33383b036a848978e5f509f651509f8b25a8c63de511427e4e86",
+   "mtime": 1797056727.8042746
+  }
+ ],
+ "files": {
+  "data": "FigS11_data.tsv",
+  "pdf": "FigS11.pdf",
+  "svg": "FigS11.svg",
+  "png": "FigS11.png",
+  "tif": "FigS11.tif"
+ },
+ "data_sha256": "7aae998df73b9ab7c08fc893c6254ccf0503d074052bec65d64acc4c1af4fb7a",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS11.grey.png",
+  "protan": "previews/FigS11.protan.png",
+  "deutan": "previews/FigS11.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

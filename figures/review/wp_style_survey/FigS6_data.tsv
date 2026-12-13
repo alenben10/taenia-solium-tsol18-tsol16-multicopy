@@ -1,0 +1,618 @@
+panel	groups	row_rule	row	tag	species	assembly	row_kind	contig	sequence	win_start	win_end	window_kb	reversed	oriented_by	evidence	shared_anchors	arrays	feature	id	orthogroup	start	end	named_type_call	family	family_label	freeze_id	interval_len_bp	n_candidates	n_genes	reason	panel_letter	row_to	scale_bar_kb	heading	genera_positional
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	row													A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	anchor gene	mp:Tm1G000169	OG0004098	204914.0	210996.0									A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	anchor gene	TSMEX_009705	OG0003023	208122.0	208678.0									A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	anchor gene	mp:TSAs00073g07705	OG0006260	204403.0	204642.0									A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	anchor gene	TSMEX_009704	OG0003210	197836.0	202183.0									A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	anchor gene	TSMEX_009701	OG0003022	138921.0	139651.0									A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	anchor gene	TSMEX_009700	OG0003022	128399.0	129464.0									A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	anchor gene	mp:Tm3G008009	OG0005192	125456.0	126934.0									A				
+SG001	SG001	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01008989.1	MIEF01008989.1	93307.0	217389.0	124.1	True	tmul	strong	5.0	tsol_mex:A092	family locus	tsol_mex:L145		213307.0	214664.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	row													A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	anchor gene	TSAs00073g07705	OG0006260	257549.0	261845.0									A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	anchor gene	TSAs00073g07706	OG0003023	257938.0	258144.0									A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	anchor gene	TSAs00073g07707	OG0004098	258231.0	261334.0									A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	anchor gene	TSAs00073g07708	OG0003210	264062.0	270303.0									A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	anchor gene	TSAs00073g07710	OG0003022	321690.0	337792.0									A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	anchor gene	TSAs00073g07715	OG0004598	389185.0	392938.0									A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L057		56742.0	58510.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L058		61699.0	63910.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L059		69996.0	76087.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L061		74347.0	87852.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L062		80912.0	81981.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L064		95313.0	97041.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L065		107338.0	109204.0	Tso31_d1	tso31	Tso31 type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L066		110860.0	115041.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L067		124183.0	125242.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L069		135434.0	137645.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L070		143664.0	144697.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L072		152320.0	154066.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L073		163800.0	165939.0	Tso31_d2	tso31	Tso31 type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L074		174076.0	178488.0	Tso31_d1	tso31	Tso31 type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L076		186342.0	186630.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L077		186776.0	187813.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L078		190536.0	195598.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L080		214329.0	214824.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L081		218820.0	222830.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L082		230995.0	231542.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L083		234795.0	238629.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L084		242277.0	246221.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:L085		249875.0	253927.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:O345		120260.0	120553.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:O346		130569.0	130766.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:O349		201515.0	202951.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:O350		208481.0	208876.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:O353		127934.0	128134.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	1.0	tsag	Taenia saginata		array	Scaffold00073	Scaffold00073	1.0	392938.0	392.9	False	tmul	strong	6.0	tsag:A010	family locus	tsag:O354		198725.0	198904.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	row													A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000153	OG0003988	1976508.0	1978923.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000150	OG0003413	1969073.0	1971612.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000148	OG0004599	1959055.0	1960693.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000146	OG0003543	1909430.0	1934581.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000169	OG0004098	2388101.0	2394214.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000170	OG0003210	2396917.0	2402308.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000172	OG0003022	2454498.0	2461182.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000177	OG0004598	2525076.0	2526281.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000179	OG0003411	2549575.0	2549924.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	anchor gene	Tm1G000180	OG0003411	2555394.0	2555771.0									A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L001		2174400.0	2176185.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L003		2179433.0	2190534.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L004		2184064.0	2185849.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L006		2197357.0	2197775.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L007		2205314.0	2207063.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L008		2220662.0	2222813.0	Tso31_d2	tso31	Tso31 type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L009		2230790.0	2231364.0	Tso31_d1	tso31	Tso31 type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L010		2232345.0	2232890.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L011		2245604.0	2247738.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L012		2258571.0	2267166.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L013		2273378.0	2277824.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L015		2281532.0	2285452.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L016		2289007.0	2292175.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L018		2295730.0	2299543.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L019		2303108.0	2307554.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L021		2311262.0	2315182.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L022		2318737.0	2321905.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L024		2325460.0	2329274.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L025		2332830.0	2337275.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L027		2340981.0	2344901.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L028		2348456.0	2351624.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L030		2355179.0	2358992.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L031		2364840.0	2365390.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L032		2368635.0	2372791.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L033		2376160.0	2379328.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:L035		2382883.0	2386793.0	45W_d2	45w	45W type	freeze2					A				
+SG001	SG001	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	1774400.0	2555771.0	781.4	False	reference row	reference	6.0	tmul:A001	family locus	tmul:O435		2210374.0	2211904.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		row													A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003210	OG0003210	12722186.0	12722186.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0006260	OG0006260	12726974.0	12726974.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0004098	OG0004098	12728898.0	12728898.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003023	OG0003023	12731032.0	12731032.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0005083	OG0005083	12839552.0	12839552.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003988	OG0003988	12842031.0	12842031.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003413	OG0003413	12850110.0	12850110.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0004599	OG0004599	12860171.0	12860171.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0006411	OG0006411	12864833.0	12864833.0									A				
+SG001	SG001	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_03	scaffold 03	12680465.0	12890999.0	210.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003543	OG0003543	12898057.0	12898057.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		row													A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003210	OG0003210	13239430.0	13239430.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0004098	OG0004098	13246270.0	13246270.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003023	OG0003023	13249077.0	13249077.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0005083	OG0005083	13339158.0	13339158.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003413	OG0003413	13350850.0	13350850.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0004599	OG0004599	13361789.0	13361789.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0006411	OG0006411	13366737.0	13366737.0									A				
+SG001	SG001	positional	4.0	egra	Echinococcus granulosus		interval	5	chromosome 5	13198077.0	13399544.0	201.5	True	tmul	bracketed interval	16.0		anchor gene	OG0003543	OG0003543	13403269.0	13403269.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		row													A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_002031500	OG0007672	6787950.0	6789218.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000275500	OG0005486	6797027.0	6797371.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000275600	OG0003411	6805370.0	6805719.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000275700	OG0003411	6810252.0	6810608.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000276400	OG0004598	6884143.0	6886524.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000994100	OG0003210	7044054.0	7052806.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_002164400	OG0004098	7073804.0	7081768.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000634800	OG0003920	7258679.0	7261908.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000634100	OG0002812	7405621.0	7411054.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000633600	OG0003413	7471574.0	7473857.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		anchor gene	HmN_000832700	OG0003988	7685618.0	7688467.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		bracketed interval			7081768.0	7685618.0					603851.0	0.0	60.0		A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000635800		7120245.0	7148335.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003017960		7156554.0	7172104.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003017970		7173794.0	7185539.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000635600		7196682.0	7207466.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000635500		7210544.0	7222056.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000635400		7224467.0	7226102.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003017980		7229016.0	7231316.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003017990		7236193.0	7238446.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018000		7241545.0	7243468.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018010		7243892.0	7248665.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000635000		7248901.0	7249656.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000634900		7255208.0	7257250.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018020		7262982.0	7266862.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018030		7273571.0	7275623.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018040		7276389.0	7280430.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018050		7282474.0	7282893.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018060		7286646.0	7288195.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018070		7291610.0	7295436.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018080		7302139.0	7304191.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018090		7304957.0	7308998.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018100		7311042.0	7311461.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018110		7315219.0	7316768.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018120		7320184.0	7324010.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018130		7325957.0	7326298.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018150		7335595.0	7339581.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018160		7348143.0	7351949.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018180		7366472.0	7368006.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018190		7371804.0	7375743.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018200		7382024.0	7383558.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018210		7387343.0	7395794.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018220		7396835.0	7399243.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000634200		7402337.0	7404199.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633900		7437024.0	7461916.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633800		7463271.0	7465685.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633700		7466386.0	7467465.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633500		7480308.0	7486109.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633400		7489187.0	7494002.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633300		7494327.0	7496204.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633200		7497319.0	7502165.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633100		7504248.0	7508733.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000633000		7510355.0	7542711.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000632900		7544299.0	7544772.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000632800		7545423.0	7549589.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000632700		7550052.0	7558602.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018230		7560442.0	7561462.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000632600		7566027.0	7569318.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018240		7590963.0	7594211.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018250		7600300.0	7600664.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_001020800		7601482.0	7604774.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018260		7606972.0	7607953.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018270		7608664.0	7611587.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000833000		7613607.0	7615516.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000832900		7617425.0	7620805.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_003018280		7675031.0	7677705.0									A				
+SG001	SG001	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_02_pilon	HMN_02_pilon	6681768.0	7805618.0	1123.9	True	tmul	bracketed interval	15.0		gene in the interval	HmN_000832800		7682612.0	7682998.0									A				
+SG001	SG001	positional		tsol_wbps	Taenia solium	WBPS19 (PRJNA170813)									moderate			row not drawn												T. solium drawn by GCA_001870725.1	A				
+SG001	SG001	positional		tasi	Taenia asiatica										inherited			row not drawn												evidence class 'inherited': no positional evidence	A				
+SG001	SG001	positional		htae	Hydatigera taeniaeformis										inherited			row not drawn												evidence class 'inherited': no positional evidence	A				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	row													B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000765	OG0011454	360205.0	361284.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000764	OG0004497	357509.0	358407.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000763	OG0002967	344662.0	356413.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000762	OG0004498	340114.0	342673.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000761	OG0007138	337661.0	339707.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000760	OG0005439	334244.0	337035.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000759	OG0005439	331282.0	332642.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000758	OG0003165	326666.0	327559.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000757	OG0001874	293889.0	325490.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	anchor gene	TSMEX_000756	OG0008817	293115.0	293336.0									B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	family locus	tsol_mex:L010		374763.0	376077.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	0.0	tsol_mex	Taenia solium	GCA_001870725.1	array	MIEF01001578.1	MIEF01001578.1	254763.0	397427.0	142.7	False	tmul	strong	7.0	tsol_mex:A005	family locus	tsol_mex:L011		385539.0	385999.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	row													B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05203	OG0011454	92263.0	92631.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05204	OG0004497	94337.0	95346.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05205	OG0002967	95553.0	108064.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05206	OG0004498	109233.0	112592.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05207	OG0007138	112902.0	114699.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05208	OG0005439	115676.0	122504.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05209	OG0001874	122343.0	159002.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	anchor gene	TSAs00035g05211	OG0008817	158493.0	159773.0									B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	family locus	tsag:L035		5662.0	6768.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	family locus	tsag:L036		25419.0	26790.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	family locus	tsag:L037		39967.0	42073.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	family locus	tsag:L038		39967.0	40672.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	family locus	tsag:L039		72669.0	73107.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	1.0	tsag	Taenia saginata		array	Scaffold00035	Scaffold00035	1.0	203597.0	203.6	True	tmul	strong	8.0	tsag:A004	family locus	tsag:L040		82292.0	83597.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	row													B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005073	OG0004497	68622832.0	68623358.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005072	OG0002967	68609677.0	68621366.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005071	OG0004498	68605155.0	68608501.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005070	OG0007138	68602711.0	68604979.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005069	OG0005439	68596470.0	68602066.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005068	OG0003165	68592011.0	68594604.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005067	OG0001874	68559076.0	68590831.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005084	OG0009719	68941685.0	68944483.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005088	OG0009720	68965251.0	68965592.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	anchor gene	Tm1G005095	OG0000688	68992898.0	69001544.0									B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L067		68634807.0	68636106.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L068		68643996.0	68644407.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L069		68655422.0	68656612.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L070		68664474.0	68664885.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L071		68675913.0	68677058.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L072		68691403.0	68692548.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L073		68702867.0	68704115.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L074		68744191.0	68745258.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L075		68777478.0	68778517.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L076		68799532.0	68800774.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L077		68805952.0	68807194.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L078		68816655.0	68817623.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L079		68838659.0	68839747.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L080		68884400.0	68884840.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:L081		68906360.0	68906671.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:O440		68642514.0	68642789.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	2.0	tmul	Taenia multiceps		array	LG1	LG1	68514807.0	69306671.0	791.9	False	reference row	reference	14.0	tmul:A012	family locus	tmul:O441		68663013.0	68663288.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	row													B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000940000	OG0004497	1648104.0	1649001.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000939900	OG0002967	1634166.0	1647872.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000939700	OG0004498	1629336.0	1632945.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000939600	OG0007138	1626390.0	1628567.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000939500	OG0005439	1619389.0	1625698.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000939400	OG0003165	1614310.0	1618457.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000939300	OG0001874	1578982.0	1612975.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000939200	OG0008817	1578199.0	1578543.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000940700	OG0009720	1714483.0	1714822.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000941500	OG0000688	1745370.0	1751693.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000941600	OG0000688	1752902.0	1754496.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000943200	OG0004496	2074191.0	2075720.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	anchor gene	EmuJ_000940100	OG0009719	1663851.0	1664265.0									B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	family locus	emul:L007		1673536.0	1674677.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	family locus	emul:L008		1680057.0	1681198.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	family locus	emul:O029		1655335.0	1655817.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	3.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_02	scaffold 02	1535335.0	2090117.0	554.8	False	tmul	strong	14.0	emul:A003	family locus	emul:O032		1689926.0	1690117.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	row													B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04936	OG0000688	17854600.0	17861108.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04935	OG0000688	17851784.0	17854131.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04940	OG0004497	17990750.0	17991647.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04941	OG0002967	17991879.0	18006152.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04942	OG0004498	18007374.0	18011035.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04943	OG0007138	18011740.0	18013980.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04944	OG0005439	18014658.0	18021009.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04945	OG0003165	18021975.0	18026129.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04946	OG0001874	18027454.0	18061806.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	anchor gene	ECG_04947	OG0008817	18062245.0	18062589.0									B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	family locus	egra:L027		17926286.0	17927794.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	family locus	egra:L028		17954211.0	17955494.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	family locus	egra:L029		17984059.0	17984331.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	family locus	egra:O103		17917495.0	17917689.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	4.0	egra	Echinococcus granulosus		array	3	chromosome 3	17517495.0	18104331.0	586.8	True	tmul	strong	12.0	egra:A015	family locus	egra:O104		17936563.0	17937081.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		row													B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		anchor gene	HmN_000844700	OG0004497	24240286.0	24241219.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		anchor gene	HmN_000844600	OG0002967	24241453.0	24257472.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		anchor gene	HmN_000844300	OG0007138	24311937.0	24314103.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		anchor gene	HmN_000761100	OG0000688	24381344.0	24386223.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		anchor gene	HmN_000760100	OG0001874	24449208.0	24483924.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		anchor gene	HmN_000759800	OG0005439	24499867.0	24506687.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		anchor gene	HmN_000759700	OG0003165	24507428.0	24512835.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		bracketed interval			24241219.0	24381344.0					140126.0	0.0	13.0		B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000844500		24263877.0	24297406.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000844400		24307499.0	24311629.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000760400		24315906.0	24332488.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000760500		24338315.0	24338701.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000760600		24347991.0	24348353.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000760700		24355975.0	24356383.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000760800		24359042.0	24359410.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000760900		24363963.0	24365044.0									B				
+SG023	SG023	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_04_pilon	HMN_04_pilon	24121219.0	24512835.0	391.6	True	tmul	bracketed interval	12.0		gene in the interval	HmN_000761000		24378301.0	24378850.0									B				
+SG023	SG023	positional		tsol_wbps	Taenia solium	WBPS19 (PRJNA170813)									inherited			row not drawn												evidence class 'inherited': no positional evidence	B				
+SG023	SG023	positional		tsol_hua	Taenia solium	GCA_002082475.1									moderate			row not drawn												T. solium drawn by GCA_001870725.1	B				
+SG023	SG023	positional		tsol_pun	Taenia solium	GCA_002221735.1									moderate			row not drawn												T. solium drawn by GCA_001870725.1	B				
+SG023	SG023	positional		tasi	Taenia asiatica										strong			row not drawn												more than six rows qualify; sister species T. saginata is drawn	B				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	row													C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	anchor gene	TSAs00078g07907	OG0006451	108872.0	110195.0									C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	anchor gene	TSAs00078g07910	OG0000928	120031.0	121319.0									C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	anchor gene	TSAs00078g07911	OG0000928	121993.0	126300.0									C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	anchor gene	TSAs00078g07915	OG0000654	173629.0	187771.0									C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	anchor gene	TSAs00078g07922	OG0007705	315022.0	322268.0									C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	anchor gene	TSAs00078g07923	OG0007705	321039.0	324759.0									C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	family locus	tsag:L088		14145.0	15213.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	family locus	tsag:L089		17590.0	18447.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	family locus	tsag:L090		33672.0	34862.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	family locus	tsag:L091		53264.0	53605.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	0.0	tsag	Taenia saginata		array	Scaffold00078	Scaffold00078	1.0	324759.0	324.8	True	tmul	strong	7.0	tsag:A013	family locus	tsag:O355		71202.0	71567.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	row													C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	anchor gene	TASs00079g06740	OG0006451	382307.0	383630.0									C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	anchor gene	TASs00079g06737	OG0000928	371180.0	372469.0									C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	anchor gene	TASs00079g06736	OG0000928	366554.0	370254.0									C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	anchor gene	TASs00079g06731	OG0000654	301914.0	316055.0									C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	anchor gene	TASs00079g06722	OG0002491	118159.0	141130.0									C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	anchor gene	TASs00079g06715	OG0004677	59852.0	67009.0									C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	family locus	tasi:L032		450372.0	451560.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	1.0	tasi	Taenia asiatica		array	Scaffold00079	Scaffold00079	59852.0	454725.0	394.9	False	tmul	strong	8.0	tasi:A009	family locus	tasi:O341		432541.0	432906.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	row													C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011516	OG0006451	14651550.0	14653184.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011515	OG0000928	14635252.0	14639230.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011512	OG0000654	14573893.0	14588039.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011507	OG0007704	14455430.0	14458747.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011504	OG0007705	14441478.0	14443549.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011500	OG0002491	14409090.0	14415020.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011560	OG0005512	15514198.0	15518822.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011562	OG0004154	15525046.0	15527484.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011563	OG0002259	15528861.0	15531895.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011564	OG0003983	15538822.0	15549451.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011565	OG0004674	15563607.0	15564326.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011566	OG0005209	15565392.0	15568466.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011567	OG0004144	15569487.0	15574816.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011568	OG0004144	15577859.0	15588028.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	anchor gene	Tm5G011569	OG0001204	15589302.0	15616501.0									C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L343		14719869.0	14721055.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L344		14773385.0	14774439.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L345		14808105.0	14810449.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L346		14815846.0	14826402.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L347		14884953.0	14892207.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L348		14927801.0	14934895.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L349		14953143.0	14961084.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L350		14976005.0	14981586.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L351		14988096.0	14996004.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L352		15006916.0	15010135.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L353		15027201.0	15029028.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L354		15071584.0	15073002.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L355		15100152.0	15101570.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L356		15111901.0	15113757.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L357		15442881.0	15444025.0	18K	18k	18K type	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:L358		15456189.0	15460891.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:O471		14698016.0	14698369.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:O472		15050168.0	15050515.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:O474		15497716.0	15497958.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:O500		14745935.0	14746264.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:O501		15035141.0	15035572.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:O502		15476991.0	15477170.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	2.0	tmul	Taenia multiceps		array	LG5	LG5	14409090.0	15617958.0	1208.9	False	reference row	reference	14.0	tmul:A103;tmul:A104;tmul:A105	family locus	tmul:O503		15487487.0	15487879.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		row													C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		anchor gene	OG0003983	OG0003983	3970429.0	3970429.0									C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		anchor gene	OG0002259	OG0002259	3987909.0	3987909.0									C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		anchor gene	OG0004154	OG0004154	3991959.0	3991959.0									C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		anchor gene	OG0005512	OG0005512	4007326.0	4007326.0									C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		anchor gene	OG0005513	OG0005513	4010761.0	4010761.0									C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		anchor gene	OG0006451	OG0006451	4152863.0	4152863.0									C				
+SG129	SG129	positional	3.0	emul	Echinococcus multilocularis		interval	pathogen_EmW_scaffold_08	scaffold 08	3959759.0	4201226.0	241.5	True	tmul	bracketed interval	18.0		anchor gene	OG0000928	OG0000928	4170174.0	4170174.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	row													C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09671	OG0005513	4411468.0	4411969.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09670	OG0005512	4405251.0	4410636.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09668	OG0004154	4394969.0	4397887.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09667	OG0002259	4391229.0	4393715.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09666	OG0003983	4368588.0	4380890.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09665	OG0004674	4359198.0	4360241.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09664	OG0005209	4356296.0	4358617.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09663	OG0004144	4349232.0	4355332.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09662	OG0005986	4348612.0	4349190.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09661	OG0004144	4339669.0	4347663.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09693	OG0000928	4749805.0	4751203.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09701	OG0007704	4937166.0	4945774.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09705	OG0007705	4962886.0	4966968.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	anchor gene	ECG_09709	OG0002491	4991841.0	4997220.0									C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	family locus	egra:L087		4449896.0	4450159.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	family locus	egra:O134		4429009.0	4429290.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	family locus	egra:O135		4448922.0	4449260.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	family locus	egra:O136		4656496.0	4657760.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	family locus	egra:O139		4569679.0	4570943.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	family locus	egra:O140		4631994.0	4633248.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	4.0	egra	Echinococcus granulosus		array	9	chromosome 9	4309009.0	5057760.0	748.8	True	tmul	strong	14.0	egra:A046;egra:A047;egra:A048	family locus	egra:S001		4421586.0	4424589.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		row													C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_003000460	OG0000928	1729285.0	1729952.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_003000470	OG0000928	1730562.0	1732607.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000915000	OG0000654	1865650.0	1879985.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000626000	OG0005512	2081668.0	2086609.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000625800	OG0004154	2099652.0	2103295.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000625700	OG0002259	2104725.0	2109851.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000625600	OG0003983	2117055.0	2129809.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000625400	OG0004674	2146606.0	2147324.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000625300	OG0005209	2147870.0	2150195.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000625200	OG0004144	2151247.0	2153793.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		anchor gene	HmN_000625100	OG0004144	2155535.0	2162603.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		bracketed interval			1729952.0	2081668.0					351717.0	0.0	30.0		C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_002225300		1734764.0	1741601.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000490		1744800.0	1747542.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000500		1748769.0	1756570.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000510		1758354.0	1758932.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000520		1766610.0	1768613.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000530		1777561.0	1778139.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000540		1779923.0	1787724.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000550		1788951.0	1791693.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000560		1794658.0	1796270.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000570		1796363.0	1796778.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000590		1801309.0	1803312.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000914900		1837721.0	1846136.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000600		1846150.0	1848715.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000915100		1889526.0	1891905.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000627100		1923036.0	1935528.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000610		1939012.0	1944709.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000620		1960134.0	1965755.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_003000630		1979540.0	1985233.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000627000		1995264.0	1996115.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000626900		2000290.0	2000819.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000626800		2003044.0	2005710.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000626700		2011127.0	2018088.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000626600		2025240.0	2026133.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000626500		2040247.0	2052543.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000626400		2055858.0	2062048.0									C				
+SG129	SG129	positional	5.0	hmic	Hymenolepis microstoma		outgroup interval	HMN_01_pilon	HMN_01_pilon	1609952.0	2201668.0	591.7	False	tmul	bracketed interval	10.0		gene in the interval	HmN_000626100		2076331.0	2079961.0									C				
+SG129	SG129	positional		htae	Hydatigera taeniaeformis										inherited			row not drawn												evidence class 'inherited': no positional evidence	C				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	row													D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	anchor gene	Tm5G011767	OG0007705	18422970.0	18425041.0									D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	anchor gene	Tm5G011772	OG0002491	18451514.0	18457443.0									D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L360		18045485.0	18047314.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L361		18104666.0	18110993.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L362		18162613.0	18167368.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L363		18180498.0	18181642.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L364		18185864.0	18187008.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L365		18191230.0	18192374.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L366		18196596.0	18197740.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L367		18201962.0	18203106.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L368		18215297.0	18219064.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L369		18237144.0	18238288.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L370		18242510.0	18243654.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L371		18247876.0	18249020.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L372		18253239.0	18254383.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:L373		18258603.0	18259747.0	18K	18k	18K type	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:O475		18038934.0	18039365.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					D				
+SG133	SG133	carrying	0.0	tmul	Taenia multiceps		array	LG5	LG5	17762613.0	18659747.0	897.1	False	reference row	reference	0.0	tmul:A108	family locus	tmul:O476		18074727.0	18075074.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					D				
+SG133	SG133	carrying		tsag	Taenia saginata													row not drawn												no array of the group: module 10 placed an anchor interval (bracketed, 8 anchors)	D				
+SG133	SG133	carrying		egra	Echinococcus granulosus													row not drawn												no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)	D				
+SG133	SG133	carrying		emul	Echinococcus multilocularis													row not drawn												no array of the group: module 10 placed an anchor interval (bracketed, 13 anchors)	D				
+SG133	SG133	carrying		hmic	Hymenolepis microstoma													row not drawn												no array of the group: module 10 placed an anchor interval (bracketed, 10 anchors)	D				
+SG138–SG140	SG138;SG139;SG140	carrying	0.0	tmul	Taenia multiceps		array	LG6	LG6	9648116.0	10439022.0	790.9	False	reference row	reference	0.0	tmul:A113;tmul:A114;tmul:A115	row													E				
+SG138–SG140	SG138;SG139;SG140	carrying	0.0	tmul	Taenia multiceps		array	LG6	LG6	9648116.0	10439022.0	790.9	False	reference row	reference	0.0	tmul:A113;tmul:A114;tmul:A115	anchor gene	Tm6G012426	OG0003214	10332848.0	10334161.0									E				
+SG138–SG140	SG138;SG139;SG140	carrying	0.0	tmul	Taenia multiceps		array	LG6	LG6	9648116.0	10439022.0	790.9	False	reference row	reference	0.0	tmul:A113;tmul:A114;tmul:A115	family locus	tmul:L403		10048116.0	10050651.0	16K	16k	16K type	freeze2					E				
+SG138–SG140	SG138;SG139;SG140	carrying	0.0	tmul	Taenia multiceps		array	LG6	LG6	9648116.0	10439022.0	790.9	False	reference row	reference	0.0	tmul:A113;tmul:A114;tmul:A115	family locus	tmul:L404		10096435.0	10098970.0	16K	16k	16K type	freeze2					E				
+SG138–SG140	SG138;SG139;SG140	carrying	0.0	tmul	Taenia multiceps		array	LG6	LG6	9648116.0	10439022.0	790.9	False	reference row	reference	0.0	tmul:A113;tmul:A114;tmul:A115	family locus	tmul:L405		10149830.0	10152388.0	16K	16k	16K type	freeze2					E				
+SG138–SG140	SG138;SG139;SG140	carrying	0.0	tmul	Taenia multiceps		array	LG6	LG6	9648116.0	10439022.0	790.9	False	reference row	reference	0.0	tmul:A113;tmul:A114;tmul:A115	family locus	tmul:L406		10266924.0	10269469.0	16K	16k	16K type	freeze2					E				
+SG138–SG140	SG138;SG139;SG140	carrying	0.0	tmul	Taenia multiceps		array	LG6	LG6	9648116.0	10439022.0	790.9	False	reference row	reference	0.0	tmul:A113;tmul:A114;tmul:A115	family locus	tmul:L407		10316327.0	10319022.0	16K	16k	16K type	freeze2					E				
+SG138–SG140	SG138;SG139;SG140	carrying		egra	Echinococcus granulosus													row not drawn												no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)	E				
+SG138–SG140	SG138;SG139;SG140	carrying		emul	Echinococcus multilocularis													row not drawn												no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)	E				
+SG138–SG140	SG138;SG139;SG140	carrying		hmic	Hymenolepis microstoma													row not drawn												no array of the group: module 10 placed an anchor interval (bracketed, 9 anchors)	E				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	row													F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	anchor gene	ECG_02116	OG0006692	1148077.0	1149044.0									F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	anchor gene	ECG_02117	OG0002339	1149133.0	1159112.0									F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	anchor gene	ECG_02118	OG0005391	1159848.0	1160978.0									F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	anchor gene	ECG_02123	OG0007089	1215683.0	1217878.0									F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	anchor gene	ECG_02124	OG0000802	1226210.0	1229378.0									F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	anchor gene	ECG_02125	OG0007603	1230554.0	1231960.0									F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	family locus	egra:L005		599484.0	600757.0	EG95	eg95	EG95 type	freeze2					F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	family locus	egra:L006		698480.0	698994.0	EG95	eg95	EG95 type	freeze2					F				
+SG014–SG015	SG014;SG015	carrying	0.0	egra	Echinococcus granulosus		array	2	chromosome 2	479484.0	1231960.0	752.5	False	reference row	projection_only	0.0	egra:A004;egra:A005;egra:A006	family locus	egra:L007		950063.0	951336.0	EG95	eg95	EG95 type	freeze2					F				
+SG014–SG015	SG014;SG015	carrying		tmul	Taenia multiceps													row not drawn												no array of the group: module 10 placed an anchor interval (one_sided, 5 anchors)	F				
+SG014–SG015	SG014;SG015	carrying		tsag	Taenia saginata													row not drawn												no array of the group: module 10 placed an anchor interval (one_sided, 9 anchors)	F				
+SG014–SG015	SG014;SG015	carrying		emul	Echinococcus multilocularis													row not drawn												no array of the group: module 10 placed an anchor interval (one_sided, 10 anchors)	F				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	row													G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000516300	OG0005107	1822900.0	1828150.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000517000	OG0007243	1846912.0	1858781.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000517100	OG0005680	1863852.0	1866238.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000517300	OG0004831	1869424.0	1871998.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000517350	OG0004192	1876644.0	1878281.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000517400	OG0005106	1878490.0	1878708.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000517550	OG0003568	1889642.0	1895127.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	anchor gene	EmuJ_000517700	OG0003957	1910166.0	1914448.0									G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	family locus	emul:L014		1687883.0	1689781.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					G				
+SG078	SG078	carrying	0.0	emul	Echinococcus multilocularis		array	pathogen_EmW_scaffold_07	scaffold 07	1287883.0	1915495.0	627.6	False	reference row	projection_only	0.0	emul:A007;emul:A008	family locus	emul:L015		1793747.0	1795495.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	row													G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08257	OG0008105	4127087.0	4129893.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08255	OG0007684	4120157.0	4120976.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08253	OG0005827	4080091.0	4081067.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08250	OG0001785	4015719.0	4017662.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08249	OG0002286	4008193.0	4013550.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08248	OG0002286	4002173.0	4005832.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08270	OG0008010	4296259.0	4299081.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08276	OG0001846	4345363.0	4348024.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08277	OG0001846	4348153.0	4351330.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08278	OG0003646	4351903.0	4357196.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08283	OG0001786	4380838.0	4396467.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08285	OG0006998	4412532.0	4418893.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	anchor gene	ECG_08287	OG0002424	4430887.0	4432807.0									G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	family locus	egra:L075		4325546.0	4326788.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	family locus	egra:L076		4328949.0	4330083.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	family locus	egra:O116		4223240.0	4223509.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	family locus	egra:O117		4229548.0	4229823.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					G				
+SG078	SG078	carrying	1.0	egra	Echinococcus granulosus		array	7	chromosome 7	4002173.0	4450083.0	447.9	False	none (fewer than two shared anchors)	projection_only	0.0	egra:A033;egra:A034	family locus	egra:O128		4318774.0	4319013.0	divergent_unnamed	oaf	OAF, unnamed	freeze2					G				
+SG078	SG078	carrying		tmul	Taenia multiceps													row not drawn												no array of the group: module 10 placed an anchor interval (one_sided, 7 anchors)	G				
+SG078	SG078	carrying		tsag	Taenia saginata													row not drawn												no array of the group: module 10 placed an anchor interval (one_sided, 7 anchors)	G				
+SG078	SG078	carrying		hmic	Hymenolepis microstoma													row not drawn												no array of the group: module 10 placed an anchor interval (one_sided, 7 anchors)	G				
+SG001			0.0															link		OG0003022												1.0			
+SG001			0.0															link		OG0003022												1.0			
+SG001			0.0															link		OG0003023												1.0			
+SG001			0.0															link		OG0003210												1.0			
+SG001			0.0															link		OG0004098												1.0			
+SG001			0.0															link		OG0006260												1.0			
+SG001			1.0															link		OG0003022												2.0			
+SG001			1.0															link		OG0003210												2.0			
+SG001			1.0															link		OG0004098												2.0			
+SG001			1.0															link		OG0004598												2.0			
+SG001			2.0															link		OG0003210												3.0			
+SG001			2.0															link		OG0003413												3.0			
+SG001			2.0															link		OG0003543												3.0			
+SG001			2.0															link		OG0003988												3.0			
+SG001			2.0															link		OG0004098												3.0			
+SG001			2.0															link		OG0004599												3.0			
+SG001			3.0															link		OG0003023												4.0			
+SG001			3.0															link		OG0003210												4.0			
+SG001			3.0															link		OG0003413												4.0			
+SG001			3.0															link		OG0003543												4.0			
+SG001			3.0															link		OG0004098												4.0			
+SG001			3.0															link		OG0004599												4.0			
+SG001			3.0															link		OG0005083												4.0			
+SG001			3.0															link		OG0006411												4.0			
+SG001			4.0															link		OG0003210												5.0			
+SG001			4.0															link		OG0003413												5.0			
+SG001			4.0															link		OG0004098												5.0			
+SG001																		scale bar															250.0		
+SG001																		heading																45W/Tso31 array (SG001), shared among $\mathbfit{Taenia}$ species	Taenia
+SG023			0.0															link		OG0001874												1.0			
+SG023			0.0															link		OG0002967												1.0			
+SG023			0.0															link		OG0004497												1.0			
+SG023			0.0															link		OG0004498												1.0			
+SG023			0.0															link		OG0005439												1.0			
+SG023			0.0															link		OG0005439												1.0			
+SG023			0.0															link		OG0007138												1.0			
+SG023			0.0															link		OG0008817												1.0			
+SG023			0.0															link		OG0011454												1.0			
+SG023			1.0															link		OG0001874												2.0			
+SG023			1.0															link		OG0002967												2.0			
+SG023			1.0															link		OG0004497												2.0			
+SG023			1.0															link		OG0004498												2.0			
+SG023			1.0															link		OG0005439												2.0			
+SG023			1.0															link		OG0007138												2.0			
+SG023			2.0															link		OG0000688												3.0			
+SG023			2.0															link		OG0000688												3.0			
+SG023			2.0															link		OG0001874												3.0			
+SG023			2.0															link		OG0002967												3.0			
+SG023			2.0															link		OG0003165												3.0			
+SG023			2.0															link		OG0004497												3.0			
+SG023			2.0															link		OG0004498												3.0			
+SG023			2.0															link		OG0005439												3.0			
+SG023			2.0															link		OG0007138												3.0			
+SG023			2.0															link		OG0009719												3.0			
+SG023			2.0															link		OG0009720												3.0			
+SG023			3.0															link		OG0000688												4.0			
+SG023			3.0															link		OG0000688												4.0			
+SG023			3.0															link		OG0000688												4.0			
+SG023			3.0															link		OG0000688												4.0			
+SG023			3.0															link		OG0001874												4.0			
+SG023			3.0															link		OG0002967												4.0			
+SG023			3.0															link		OG0003165												4.0			
+SG023			3.0															link		OG0004497												4.0			
+SG023			3.0															link		OG0004498												4.0			
+SG023			3.0															link		OG0005439												4.0			
+SG023			3.0															link		OG0007138												4.0			
+SG023			3.0															link		OG0008817												4.0			
+SG023			4.0															link		OG0000688												5.0			
+SG023			4.0															link		OG0000688												5.0			
+SG023			4.0															link		OG0001874												5.0			
+SG023			4.0															link		OG0002967												5.0			
+SG023			4.0															link		OG0003165												5.0			
+SG023			4.0															link		OG0004497												5.0			
+SG023			4.0															link		OG0005439												5.0			
+SG023			4.0															link		OG0007138												5.0			
+SG023																		scale bar															100.0		
+SG023																		heading																array of unnamed OAF loci (SG023), shared by $\mathbfit{Taenia}$ and $\mathbfit{Echinococcus}$	Echinococcus;Taenia
+SG129			0.0															link		OG0000654												1.0			
+SG129			0.0															link		OG0000928												1.0			
+SG129			0.0															link		OG0000928												1.0			
+SG129			0.0															link		OG0000928												1.0			
+SG129			0.0															link		OG0000928												1.0			
+SG129			0.0															link		OG0006451												1.0			
+SG129			1.0															link		OG0000654												2.0			
+SG129			1.0															link		OG0000928												2.0			
+SG129			1.0															link		OG0000928												2.0			
+SG129			1.0															link		OG0002491												2.0			
+SG129			1.0															link		OG0006451												2.0			
+SG129			2.0															link		OG0000928												3.0			
+SG129			2.0															link		OG0002259												3.0			
+SG129			2.0															link		OG0003983												3.0			
+SG129			2.0															link		OG0004154												3.0			
+SG129			2.0															link		OG0005512												3.0			
+SG129			2.0															link		OG0006451												3.0			
+SG129			3.0															link		OG0000928												4.0			
+SG129			3.0															link		OG0002259												4.0			
+SG129			3.0															link		OG0003983												4.0			
+SG129			3.0															link		OG0004154												4.0			
+SG129			3.0															link		OG0005512												4.0			
+SG129			3.0															link		OG0005513												4.0			
+SG129			4.0															link		OG0000928												5.0			
+SG129			4.0															link		OG0000928												5.0			
+SG129			4.0															link		OG0002259												5.0			
+SG129			4.0															link		OG0003983												5.0			
+SG129			4.0															link		OG0004144												5.0			
+SG129			4.0															link		OG0004144												5.0			
+SG129			4.0															link		OG0004144												5.0			
+SG129			4.0															link		OG0004144												5.0			
+SG129			4.0															link		OG0004154												5.0			
+SG129			4.0															link		OG0004674												5.0			
+SG129			4.0															link		OG0005209												5.0			
+SG129			4.0															link		OG0005512												5.0			
+SG129																		scale bar															250.0		
+SG129																		heading																unnamed OAF and 18K type loci (SG129), shared by $\mathbfit{Taenia}$ and $\mathbfit{Echinococcus}$	Echinococcus;Taenia
+SG133																		scale bar															200.0		
+SG133																		heading																18K type, unnamed OAF loci (SG133); positional evidence in $\mathbfit{T.\,multiceps}$ only	Taenia
+SG138–SG140																		scale bar															100.0		
+SG138–SG140																		heading																16K type loci (SG138–SG140); positional evidence in $\mathbfit{T.\,multiceps}$ only	Taenia
+SG014–SG015																		scale bar															100.0		
+SG014–SG015																		heading																EG95 type loci (SG014–SG015); projection only, no positional evidence	none
+SG078																		scale bar															100.0		
+SG078																		heading																unnamed OAF loci (SG078); projection only, no positional evidence	none

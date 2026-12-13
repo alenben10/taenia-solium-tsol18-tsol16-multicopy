@@ -1,0 +1,123 @@
+{
+ "product_id": "FigS10",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "xsp_kmer_qc",
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "kind": "tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2)"
+  },
+  {
+   "name": "tmul_pacbio_read_stats",
+   "path": "results/read_based/r2_tmul_pacbio_read_stats.tsv",
+   "kind": "tsv",
+   "sha256": "99135694ca600c75dd76d487b5bd0aabc5806afd9a2aa0cd3840fcea26b4ac35",
+   "mtime": "2026-12-12T14:52:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py (WP2-B, B2)"
+  },
+  {
+   "name": "xsp_named_type_copy_number",
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "kind": "tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2; S2-06)"
+  },
+  {
+   "name": "xsp_named_type_depth",
+   "path": "results/read_based/r2_xsp_named_type_depth.tsv",
+   "kind": "tsv",
+   "sha256": "a905aa11a66d1603fca663c34717bede9e9c3cd4ece463a66c0cf62167dbcc75",
+   "mtime": "2026-12-12T17:04:13-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/74_xsp_depth_named.py (WP2-B, B2; S2-06)"
+  },
+  {
+   "name": "key_numbers_r2_reads",
+   "path": "results/read_based/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d",
+   "mtime": "2026-12-13T10:51:49-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/90_r2_key_numbers.py"
+  },
+  {
+   "name": "joint_copy_number_supported_sets",
+   "path": "results/read_based/r2_copy_number_supported_sets.tsv",
+   "kind": "tsv",
+   "sha256": "edacc49bd3b949efed4171a301296fa0df6e5d115131e26f962445b5dcc05553",
+   "mtime": "2026-12-13T10:51:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/52_joint_copy_number.py (WP2-B, B1; S1-02 with S3-13)"
+  },
+  {
+   "name": "xsp_kmer_copy_number_loci",
+   "path": "results/read_based/r2_xsp_kmer_copy_number_loci.tsv",
+   "kind": "tsv",
+   "sha256": "9670ff4b07e66d82904ee5f08eee0119267f991d76dd60aaef8b6c64ff0a918e",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2; S2-06)"
+  },
+  {
+   "name": "xsp_named_type_copy_number",
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "kind": "tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": "2026-12-12T16:48:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/72_xsp_kmer_copy_number.py (WP2-B, B2; S2-06)"
+  }
+ ],
+ "notes": [
+  "133 named-type loci equal to the per-locus values of xsp_named_type_copy_number"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_xsp_copy_number.py",
+ "time": "2026-12-13T11:18:33-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS10.lint.json",
+  "figures/final/FigS10.pdf",
+  "figures/final/FigS10.png",
+  "figures/final/FigS10.svg",
+  "figures/final/FigS10.tif",
+  "figures/final/FigS10_data.tsv"
+ ],
+ "superseded": []
+}

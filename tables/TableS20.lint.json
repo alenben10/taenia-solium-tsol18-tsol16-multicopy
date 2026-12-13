@@ -1,0 +1,102 @@
+{
+ "table_id": "TableS20",
+ "title": "Host-interface comparator panel",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 340,
+   "n_columns": 8,
+   "printed": "excerpt",
+   "excerpt": 136,
+   "columns": [
+    "family",
+    "group",
+    "species",
+    "gene_set",
+    "n_sig",
+    "k_sig",
+    "n_sec",
+    "k_sec"
+   ],
+   "widths_mm": [
+    42.8,
+    52.3,
+    29.3,
+    22.6,
+    32.7,
+    19.7,
+    33.6,
+    34.0
+   ]
+  }
+ ],
+ "n_rows": 340,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "ts_census"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Gene models with the family signature (Pfam / InterPro domains or the family rule of this study for OAF and the oncA-like group), and of these the gene models with a predicted signal peptide or TM segment. Per 10,000 genes: per 10,000 annotated gene models of the gene set. Counts are of annotated gene models, not copies.",
+   "Calls under the same rules as the adhesion-domain census ({ref:ts_census}), family signature, number of robustness conditions that give the call: tetraspanins: no difference called under any of 232 conditions; GP50: higher per 10,000 genes in taeniid gene sets under 16/232 conditions; 8-kDa antigens of taeniids: higher per 10,000 genes in taeniid gene sets under 32/232 conditions; Kunitz-type protease inhibitors: no difference called under any of 232 conditions; papain-like cysteine proteases (C1): no difference called under any of 232 conditions; trypsin-like serine proteases (S1): lower per 10,000 genes in taeniid gene sets under 190/224 conditions; fasciclins: lower per 10,000 genes in taeniid gene sets under 9/224 conditions; glypicans: lower per 10,000 genes in taeniid gene sets under 5/224 conditions; syndecans: lower per 10,000 genes in taeniid gene sets under 30/224 conditions; CD36 family: no difference called under any of 232 conditions; innexins: no difference called under any of 232 conditions; neurexin IV / Caspr: lower per 10,000 genes in taeniid gene sets under 6/224 conditions; enolase: no difference called under any of 232 conditions; annexins: no difference called under any of 232 conditions; 14-3-3 proteins: no difference called under any of 232 conditions; FnIII-like oncosphere-antigen family (OAF): higher per 10,000 genes in taeniid gene sets under 232/232 conditions; oncA-like FnIII group: higher per 10,000 genes in taeniid gene sets under 24/232 conditions. Descriptive; no inference.",
+   "This rendering lists the taeniid gene sets (Taenia and other Taeniidae); every gene set is in the TSV file. TM, transmembrane."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "host_panel_counts",
+   "path": "results/host_interface/panel_counts_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "c6e9ca34cf733339a826713dfbd8704cb402b77abd103775fddcc660b654929b",
+   "mtime": "2026-12-13T10:32:13-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/14_host_interface/20_panel_membership.py"
+  },
+  {
+   "name": "host_panel_calls",
+   "path": "results/host_interface/panel_calls_same_rules.tsv",
+   "kind": "tsv",
+   "sha256": "5401abe7c0346bbad047e065b8182236b2995d578901649cf1b5314c96946a69",
+   "mtime": "2026-12-13T10:32:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/08_adhesome/57_panel_same_rules.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:19-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 2,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS20.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

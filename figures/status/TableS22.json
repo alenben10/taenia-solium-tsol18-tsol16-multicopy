@@ -1,0 +1,47 @@
+{
+ "product_id": "TableS22",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "mixed_architecture_check_r2",
+   "path": "results/integrated/gene_models/r2_mixed_architecture_evidence.tsv",
+   "kind": "tsv",
+   "sha256": "e40a65f390a6297d2ff049e72c96338a91d6c1ff5c3d74bcb22309f8a6fb8435",
+   "mtime": "2026-12-13T11:04:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e15_r2_mixed_architecture.py (WP2-C, S1-14)"
+  },
+  {
+   "name": "mixed_architecture_introns_r2",
+   "path": "results/integrated/gene_models/r2_mixed_architecture_introns.tsv",
+   "kind": "tsv",
+   "sha256": "c8b722c2c7144c45f03858d54bf9be541d371871102c3711dc97893bc2db41ea",
+   "mtime": "2026-12-13T11:04:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e15_r2_mixed_architecture.py (WP2-C, S1-14)"
+  }
+ ],
+ "notes": [
+  "TableS22: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_mixed_architecture.py",
+ "time": "2026-12-13T11:20:21-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS22.docx",
+  "tables/TableS22.lint.json",
+  "tables/TableS22.md",
+  "tables/TableS22.tsv"
+ ],
+ "superseded": []
+}

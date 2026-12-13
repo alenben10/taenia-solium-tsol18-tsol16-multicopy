@@ -1,0 +1,9 @@
+**Gene models of the FnIII-like oncosphere-antigen family: spliced-read support, split genes and evidence**
+
+(A) *TSOL18* on contig_01408 of *Taenia solium*: the model selected by spliced reads (curated; filled) and the WBPS19 and GenBank models (open). Arcs, unique spliced fragments per junction and stage group; dashed bracket with 0, a junction without one. n, libraries per stage group (egg at full depth; cysticercus groups on 10 million read pairs per library); the GenBank model has four more exons beyond the window, to 15.2 kb. Counts rise towards the 3′ end, as expected of oligo-dT primed libraries with whole-transcriptome amplification; rows are not normalised and are not compared. Right, introns with RNA-seq support (at least two unique spliced fragments in one library; ESTs not counted) of all introns of the model; the unsupported introns carry 0 (WBPS19 intron 2) and 1 fragment (GenBank introns 2–5). Inset (all libraries pooled): the two acceptors of intron 2, 5 bp apart, the stop codon of the selected model and the two 3′-UTR junctions.
+
+(B) A gene split over two contigs: the mRNA GU338867.1 (*Tsol15*) and the EST GT892870.1 join a 56-bp block at the end of TsM_000085200 to TsM_000120000, and a second transcript joins contig_08084 to the same 3′ part; the join rests on that 56-bp block. Minus-strand contigs are drawn reversed.
+
+(C) One tile per annotated gene model or locus, coloured by evidence class. Of the 42 annotated gene models carrying OAF units, 11 are RNA-supported, 10 RNA-supported in part, 6 contradicted by RNA, 11 rest on homology only and 4 are single exon, not assessable; 5 are probable fragments of the same gene. Other models: {ref:s_other_gene_structures}; all models: {ref:ts_gene_models}; mixed models: {ref:ts_mixed_architecture}.
+
+OAF, FnIII-like oncosphere-antigen family; EST, expressed sequence tag; UTR, untranslated region; WBPS19, WormBase ParaSite release 19.

@@ -1,5 +1,5 @@
 species_tag	family_id	n_permissive	n_adjacent_same_family_pairs	n_possible_split_models	n_after_collapsing_splits	n_lacking_met
-tsol_wbps	taeniid_onco_antigen	55	6	0	55	5
+tsol_wbps	taeniid_onco_antigen	42	7	0	42	1
 tsol_wbps	protocadherin	11	0	0	11	0
 tsol_wbps	cadherin	53	14	7	46	2
 tsol_wbps	integrin	5	0	0	5	0
@@ -18,7 +18,7 @@ tsol_wbps	vwa	5	0	0	5	0
 tsol_wbps	igsf	87	13	6	81	5
 tsol_wbps	fn3	95	13	3	92	8
 tsol_wbps	egf	50	5	3	47	4
-tsol_gb	taeniid_onco_antigen	51	4	0	51	4
+tsol_gb	taeniid_onco_antigen	38	5	0	38	2
 tsol_gb	protocadherin	11	0	0	11	1
 tsol_gb	cadherin	53	17	10	43	3
 tsol_gb	integrin	5	0	0	5	0
@@ -37,7 +37,7 @@ tsol_gb	vwa	4	0	0	4	0
 tsol_gb	igsf	86	19	10	76	11
 tsol_gb	fn3	94	17	8	86	15
 tsol_gb	egf	48	7	5	43	8
-tsag	taeniid_onco_antigen	96	25	0	96	0
+tsag	taeniid_onco_antigen	59	16	0	59	0
 tsag	protocadherin	10	0	0	10	0
 tsag	cadherin	40	1	0	40	0
 tsag	integrin	5	0	0	5	0
@@ -56,7 +56,7 @@ tsag	vwa	8	1	0	8	0
 tsag	igsf	68	0	0	68	0
 tsag	fn3	174	29	2	172	1
 tsag	egf	45	2	0	45	0
-tasi	taeniid_onco_antigen	99	26	0	99	0
+tasi	taeniid_onco_antigen	71	18	0	71	1
 tasi	protocadherin	11	0	0	11	0
 tasi	cadherin	45	2	0	45	0
 tasi	integrin	6	0	0	6	0
@@ -75,7 +75,7 @@ tasi	vwa	8	1	0	8	0
 tasi	igsf	69	0	0	69	0
 tasi	fn3	159	26	0	159	1
 tasi	egf	45	2	0	45	0
-tmul	taeniid_onco_antigen	132	30	0	132	0
+tmul	taeniid_onco_antigen	86	24	0	86	0
 tmul	protocadherin	10	0	0	10	0
 tmul	cadherin	39	1	1	38	2
 tmul	integrin	5	0	0	5	1
@@ -94,7 +94,7 @@ tmul	vwa	8	1	0	8	0
 tmul	igsf	54	1	0	54	2
 tmul	fn3	219	57	0	219	3
 tmul	egf	42	4	3	39	2
-htae	taeniid_onco_antigen	48	0	0	48	4
+htae	taeniid_onco_antigen	36	0	0	36	3
 htae	protocadherin	11	0	0	11	1
 htae	cadherin	58	4	3	55	5
 htae	integrin	9	0	0	9	2
@@ -132,7 +132,7 @@ emul	vwa	7	0	0	7	0
 emul	igsf	66	2	0	66	0
 emul	fn3	42	0	0	42	0
 emul	egf	40	2	0	40	0
-egra	taeniid_onco_antigen	35	10	0	35	0
+egra	taeniid_onco_antigen	23	3	0	23	0
 egra	protocadherin	12	0	0	12	0
 egra	cadherin	41	2	1	40	0
 egra	integrin	4	0	0	4	0
@@ -169,7 +169,6 @@ hmic	vwa	10	0	0	10	0
 hmic	igsf	74	2	0	74	0
 hmic	fn3	55	4	0	55	0
 hmic	egf	52	6	0	52	0
-mcor	taeniid_onco_antigen	5	0	0	5	5
 mcor	protocadherin	9	0	0	9	0
 mcor	cadherin	51	6	3	48	6
 mcor	integrin	3	0	0	3	1

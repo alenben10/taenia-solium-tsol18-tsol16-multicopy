@@ -1,0 +1,16 @@
+scale	selection	n_units	tau_total	tau_median_sd	tau_robust	mean_within_library_null_var	tau_excess	tau_after_removing_library_offsets	offset_log2_SRR524725	offset_log2_SRR522869	offset_log2_SRR522868	offset_log2_SRR646564	offset_log2_SRR650708
+1kb	median ratio over the five libraries 3-7	2664	0.4209	0.301	0.3309	0.05798	0.3452	0.3801	0.1445	-0.2117	-0.162	0.03515	0.194
+1kb	median ratio over the five libraries 2-10	7592	0.386	0.2726	0.3026	0.05798	0.3017	0.3417	0.1746	-0.2059	-0.1548	0.006797	0.1794
+1kb	median ratio over the five libraries 4-6	1186	0.4065	0.309	0.3399	0.05798	0.3275	0.363	0.1655	-0.1801	-0.1985	0.02933	0.1838
+1kb	median ratio over the five libraries 1.5-2.5	5369	0.3485	0.2415	0.2702	0.05798	0.252	0.3036	0.1792	-0.2092	-0.1165	-0.01938	0.1659
+1kb	median ratio over the five libraries 0.8-1.25	94303	0.2381	0.2015	0.2138	0.05798	0	0.2368	-0.005194	-0.04016	0.01533	0.01155	0.01848
+5kb	median ratio over the five libraries 3-7	183	0.3695	0.2575	0.2856	0.01894	0.3429	0.3224	0.1202	-0.2013	-0.1759	0.05323	0.2038
+5kb	median ratio over the five libraries 2-10	696	0.3071	0.2175	0.2526	0.01894	0.2745	0.2551	0.1633	-0.1916	-0.1522	0.006267	0.1742
+5kb	median ratio over the five libraries 4-6	69	0.302	0.2451	0.2893	0.01894	0.2688	0.2423	0.152	-0.1124	-0.248	0.02986	0.1785
+5kb	median ratio over the five libraries 1.5-2.5	707	0.2631	0.1934	0.2307	0.01894	0.2242	0.2072	0.1613	-0.1838	-0.131	-0.0138	0.1674
+5kb	median ratio over the five libraries 0.8-1.25	17350	0.1298	0.1084	0.1171	0.01894	0	0.1288	-0.008929	-0.0228	0.01792	0.007066	0.00674
+gene_CDS	median ratio over the five libraries 3-7	235	0.4693	0.371	0.4063	0.05736	0.4036	0.4039	0.2655	-0.2696	-0.1849	-0.03391	0.223
+gene_CDS	median ratio over the five libraries 2-10	675	0.4421	0.3413	0.3678	0.05736	0.3716	0.3696	0.2744	-0.2947	-0.1574	-0.03903	0.2168
+gene_CDS	median ratio over the five libraries 4-6	102	0.4545	0.3807	0.4134	0.05736	0.3862	0.3833	0.2889	-0.2286	-0.223	-0.05985	0.2224
+gene_CDS	median ratio over the five libraries 1.5-2.5	518	0.3929	0.2962	0.3242	0.05736	0.3115	0.3214	0.2624	-0.2738	-0.1332	-0.0551	0.1996
+gene_CDS	median ratio over the five libraries 0.8-1.25	9490	0.2226	0.1749	0.1842	0.05736	0	0.2212	0.01796	-0.04319	0.00199	0.0071	0.01614

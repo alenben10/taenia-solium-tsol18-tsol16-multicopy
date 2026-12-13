@@ -1,0 +1,784 @@
+{
+ "figure_id": "FigS11",
+ "script": "workflow/18_figures/figS11_read_variants.py",
+ "script_sha256": "0cc25b4d631c1ba29d74b5da6a214fb3601c6c4fff54261603005e1d6a7d104d",
+ "width_mm": 170.0,
+ "height_mm": 205.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'not seen (0 of at least 20 reads)'",
+   "message": "fraction_kn: \"0 of at least 20\" in \"not seen (0 of at least 20 reads)\": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'TSO45-4-type L011'",
+   "message": "internal_id: \"L011\" in \"TSO45-4-type L011\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L014'",
+   "message": "internal_id: \"L014\" in \"L014\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L047'",
+   "message": "internal_id: \"L047\" in \"L047\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'L111'",
+   "message": "internal_id: \"L111\" in \"L111\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'TSO45-type L119'",
+   "message": "internal_id: \"L119\" in \"TSO45-type L119\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'Y133Y'",
+   "message": "overlaps or touches text 'Y133H'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'Y133H'",
+   "message": "overlaps or touches text 'P136P'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'P136P'",
+   "message": "overlaps or touches text 'D150D'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'D150D'",
+   "message": "overlaps or touches text 'E152V'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'E152V'",
+   "message": "overlaps or touches text 'E153D'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'E153D'",
+   "message": "overlaps or touches text 'T154A'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'T154A'",
+   "message": "overlaps or touches text '155fs'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '155fs'",
+   "message": "overlaps or touches text 'R155S'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'R155S'",
+   "message": "overlaps or touches text 'N156S'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'N156S'",
+   "message": "overlaps or touches text 'N156Y'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'N156Y'",
+   "message": "overlaps or touches text 'N156D'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'N156D'",
+   "message": "overlaps or touches text '157fs'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '157fs'",
+   "message": "overlaps or touches text 'A157G'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'A157G'",
+   "message": "overlaps or touches text 'A157T'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'A157T'",
+   "message": "overlaps or touches text 'I159V'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'I159V'",
+   "message": "overlaps or touches text 'L161L'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'L161L'",
+   "message": "overlaps or touches text 'A166V'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'A166V'",
+   "message": "overlaps or touches text 'S167S'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'S167S'",
+   "message": "overlaps or touches text 'S167S\u2032'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'S167S\u2032'",
+   "message": "overlaps or touches text 'N168K'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'N168K'",
+   "message": "overlaps or touches text 'A177A'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'A177A'",
+   "message": "overlaps or touches text 'V179F'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'V179F'",
+   "message": "overlaps or touches text 'T184I'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'T184I'",
+   "message": "overlaps or touches text 'P210L'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'P210L'",
+   "message": "overlaps or touches text 'V68G'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'S127S'",
+   "message": "overlaps or touches text 'T136I'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'T136I'",
+   "message": "overlaps or touches text 'E20K'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'E20K'",
+   "message": "overlaps or touches text 'R24W'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'R24W'",
+   "message": "overlaps or touches text 'E25K'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'E25K'",
+   "message": "overlaps or touches text 'L35F'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'L35F'",
+   "message": "overlaps or touches text 'L37H'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'L37H'",
+   "message": "overlaps or touches text 'G39V'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'G39V'",
+   "message": "overlaps or touches text 'P41A'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'P41A'",
+   "message": "overlaps or touches text 'K45T'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'K45T'",
+   "message": "overlaps or touches text 'K45E'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'K45E'",
+   "message": "overlaps or touches text 'D51Y'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'D51Y'",
+   "message": "overlaps or touches text 'K61N'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'K61N'",
+   "message": "overlaps or touches text 'S71S'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'S71S'",
+   "message": "overlaps or touches text 'T78A'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'T78A'",
+   "message": "overlaps or touches text '81fs'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '81fs'",
+   "message": "overlaps or touches text 'L83H'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'L83H'",
+   "message": "overlaps or touches text '85fs'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '85fs'",
+   "message": "overlaps or touches text 'Y85H'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'Y85H'",
+   "message": "overlaps or touches text 'R87S'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'R87S'",
+   "message": "overlaps or touches text 'A88V'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'A88V'",
+   "message": "overlaps or touches text 'E91K'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'E91K'",
+   "message": "overlaps or touches text 'H120Q'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'H120Q'",
+   "message": "overlaps or touches text 'P122S'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'P122S'",
+   "message": "overlaps or touches text 'R133Q'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'R133Q'",
+   "message": "overlaps or touches text 'H139D'"
+  },
+  {
+   "level": "error",
+   "rule": "10 copy-axis",
+   "artist": "Text 'Window depth relative to single-copy dep'",
+   "message": "copy-number axis title 'Window depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'Heterozygous-looking\\nsites per kb'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'Mexican\\ngenotype A'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'Peruvian\\ngenotype 1'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'both\\ngenotypes'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'Sites where this genotype is\\nhomozygous '",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'Y133H'",
+   "message": "45-degree heads 'Y133Y' and 'Y133H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'P136P'",
+   "message": "45-degree heads 'Y133H' and 'P136P' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'D150D'",
+   "message": "45-degree heads 'P136P' and 'D150D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'E152V'",
+   "message": "45-degree heads 'D150D' and 'E152V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'E153D'",
+   "message": "45-degree heads 'E152V' and 'E153D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'T154A'",
+   "message": "45-degree heads 'E153D' and 'T154A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text '155fs'",
+   "message": "45-degree heads 'T154A' and '155fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'R155S'",
+   "message": "45-degree heads '155fs' and 'R155S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'N156S'",
+   "message": "45-degree heads 'R155S' and 'N156S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'N156Y'",
+   "message": "45-degree heads 'N156S' and 'N156Y' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'N156D'",
+   "message": "45-degree heads 'N156Y' and 'N156D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text '157fs'",
+   "message": "45-degree heads 'N156D' and '157fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'A157G'",
+   "message": "45-degree heads '157fs' and 'A157G' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'A157T'",
+   "message": "45-degree heads 'A157G' and 'A157T' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'I159V'",
+   "message": "45-degree heads 'A157T' and 'I159V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'L161L'",
+   "message": "45-degree heads 'I159V' and 'L161L' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'A166V'",
+   "message": "45-degree heads 'L161L' and 'A166V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'S167S'",
+   "message": "45-degree heads 'A166V' and 'S167S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'S167S\u2032'",
+   "message": "45-degree heads 'S167S' and 'S167S\u2032' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'N168K'",
+   "message": "45-degree heads 'S167S\u2032' and 'N168K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'A177A'",
+   "message": "45-degree heads 'N168K' and 'A177A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'V179F'",
+   "message": "45-degree heads 'A177A' and 'V179F' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'T184I'",
+   "message": "45-degree heads 'V179F' and 'T184I' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'P210L'",
+   "message": "45-degree heads 'T184I' and 'P210L' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'V68G'",
+   "message": "45-degree heads 'P210L' and 'V68G' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'T136I'",
+   "message": "45-degree heads 'S127S' and 'T136I' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'E20K'",
+   "message": "45-degree heads 'T136I' and 'E20K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'R24W'",
+   "message": "45-degree heads 'E20K' and 'R24W' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'E25K'",
+   "message": "45-degree heads 'R24W' and 'E25K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'L35F'",
+   "message": "45-degree heads 'E25K' and 'L35F' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'L37H'",
+   "message": "45-degree heads 'L35F' and 'L37H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'G39V'",
+   "message": "45-degree heads 'L37H' and 'G39V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'P41A'",
+   "message": "45-degree heads 'G39V' and 'P41A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'K45T'",
+   "message": "45-degree heads 'P41A' and 'K45T' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'K45E'",
+   "message": "45-degree heads 'K45T' and 'K45E' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'D51Y'",
+   "message": "45-degree heads 'K45E' and 'D51Y' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'K61N'",
+   "message": "45-degree heads 'D51Y' and 'K61N' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'S71S'",
+   "message": "45-degree heads 'K61N' and 'S71S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'T78A'",
+   "message": "45-degree heads 'S71S' and 'T78A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text '81fs'",
+   "message": "45-degree heads 'T78A' and '81fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'L83H'",
+   "message": "45-degree heads '81fs' and 'L83H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text '85fs'",
+   "message": "45-degree heads 'L83H' and '85fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'Y85H'",
+   "message": "45-degree heads '85fs' and 'Y85H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'R87S'",
+   "message": "45-degree heads 'Y85H' and 'R87S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'A88V'",
+   "message": "45-degree heads 'R87S' and 'A88V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'E91K'",
+   "message": "45-degree heads 'A88V' and 'E91K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'H120Q'",
+   "message": "45-degree heads 'E91K' and 'H120Q' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'P122S'",
+   "message": "45-degree heads 'H120Q' and 'P122S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'R133Q'",
+   "message": "45-degree heads 'P122S' and 'R133Q' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'H139D'",
+   "message": "45-degree heads 'R133Q' and 'H139D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "heat map",
+   "message": "labelled rows 3.32 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.3 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.3 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text 'H120Q'",
+   "message": "glyphs touch or overlap text 'P122S' (at 130, 194 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text 'P122S'",
+   "message": "glyphs touch or overlap text 'R133Q' (at 133, 194 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text 'R133Q'",
+   "message": "glyphs touch or overlap text 'H139D' (at 136, 194 mm)"
+  }
+ ],
+ "n_errors": 118,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 20.0,
+   "source": "minimum reads for a printed fraction (FIGURE_PLAN Fig 4; brief for Fig S11C)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/fig_het_vs_depth_data.tsv",
+   "sha256": "90a91c1a819f67f8a82533b7af9e39a403a23b68159c20fffef3e4639a1ff18a",
+   "mtime": 1797068057.599562
+  },
+  {
+   "path": "results/read_based/sample_identity.tsv",
+   "sha256": "25d1ca746d29bb7e937a351033a2304c3f999c2c4039f6b0ed2cea99e5f34459",
+   "mtime": 1797068225.5977604
+  },
+  {
+   "path": "results/read_based/variants_family_loci.tsv",
+   "sha256": "0a55a68f2105d476ef7405bca6a5490ca55964df4db4a0a61ad113f139b4914d",
+   "mtime": 1797159488.154818
+  },
+  {
+   "path": "results/read_based/published_variant_read_support.tsv",
+   "sha256": "3a020da4eecf24b311010d10b13aa60ad6e2813d9ec2f9f4b08106744b94d898",
+   "mtime": 1797159549.0217905
+  }
+ ],
+ "files": {
+  "data": "FigS11_data.tsv",
+  "pdf": "FigS11.pdf",
+  "svg": "FigS11.svg",
+  "png": "FigS11.png",
+  "tif": "FigS11.tif"
+ },
+ "data_sha256": "dfa06b7d05f492bfa0976a73a1492f35b73dd328392a6bdcd7897d6467a356f2",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS11.grey.png",
+  "protan": "previews/FigS11.protan.png",
+  "deutan": "previews/FigS11.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

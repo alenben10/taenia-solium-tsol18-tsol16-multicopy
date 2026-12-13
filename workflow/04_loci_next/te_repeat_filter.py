@@ -177,8 +177,9 @@ def cmd_prep(a):
                     fl.append((f"{r.locus_id}|{side}|{fr}", prot.replace("*", "X")))
     write_fasta(ex, out / "loci_exonic.fa")
     write_fasta(fl, out / "flanks_6frame.faa")
-    # baseline: random annotated gene models (spliced CDS), own coordinates in the name
-    tx = gene_cds(a.gff)
+    # baseline: random annotated gene models (spliced CDS), own coordinates in the name. --gff none (assemblies
+    # without WBPS-style gene models, round 2): no baseline; `filter` then needs an explicit --max-copies.
+    tx = gene_cds(a.gff) if a.gff != "none" else {}
     random.seed(a.seed)
     pick = random.sample(sorted(tx), min(a.n_baseline, len(tx)))
     bl = []
@@ -212,13 +213,40 @@ def cmd_run(a):
         subprocess.run(["makeblastdb", "-in", a.genome, "-dbtype", "nucl", "-out", str(db)], check=True,
                        stdout=subprocess.DEVNULL)
     fmt = "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen"
-    if a.what in ("all", "hmm"):
+    if a.what in ("all", "hmm") and not (out / "flanks_6frame.faa").stat().st_size:
+        # no flank sequence (zero loci, a RESULT, e.g. a negative control): hmmsearch refuses an empty FASTA
+        (out / "flanks_te.domtbl").write_text("# no flank sequences in flanks_6frame.faa (prep): nothing searched\n")
+    elif a.what in ("all", "hmm"):
         subprocess.run(["hmmsearch", "--cpu", "1", "--cut_ga", "--noali", "--domtblout", str(out / "flanks_te.domtbl"),
                         "-o", os.devnull, str(out / "te_pfam.hmm"), str(out / "flanks_6frame.faa")], check=True)
+    blast = ["blastn", "-task", "megablast", "-word_size", "16", "-num_threads", "1", "-evalue", "1e-10",
+             "-max_target_seqs", "2000", "-max_hsps", "50", "-dust", "no", "-outfmt", fmt, "-db", str(db)]
     for q in (["baseline_genes_cds", "loci_exonic"] if a.what in ("all", "blast") else []):
-        subprocess.run(["blastn", "-task", "megablast", "-word_size", "16", "-num_threads", "1", "-evalue", "1e-10",
-                        "-max_target_seqs", "2000", "-max_hsps", "50", "-dust", "no", "-outfmt", fmt,
-                        "-query", str(out / f"{q}.fa"), "-db", str(db), "-out", str(out / f"{q}.blastn.tsv")], check=True)
+        if not (out / f"{q}.fa").stat().st_size:  # empty baseline (prep --gff none): nothing to search
+            (out / f"{q}.blastn.tsv").write_text("")
+            continue
+        if a.chunk_size <= 0:
+            subprocess.run(blast + ["-query", str(out / f"{q}.fa"), "-out", str(out / f"{q}.blastn.tsv")], check=True)
+            continue
+        # round 2: query chunks of --chunk-size sequences bound blastn memory (10.2 GB peak for the 5,715 WBPS loci in
+        # one call); per-query results do not depend on the other queries (checked on WBPS: identical table)
+        seqs = list(read_fasta(out / f"{q}.fa").items())
+        cdir = out / f"{q}_chunks"
+        cdir.mkdir(exist_ok=True)
+        parts = []
+        for i in range(0, len(seqs), a.chunk_size):
+            cf, co = cdir / f"chunk{i // a.chunk_size:04d}.fa", cdir / f"chunk{i // a.chunk_size:04d}.blastn.tsv"
+            write_fasta(seqs[i:i + a.chunk_size], cf)
+            subprocess.run(blast + ["-query", str(cf), "-out", str(co)], check=True)
+            parts.append(co)
+        with open(out / f"{q}.blastn.tsv.tmp", "w") as fo:
+            for co in parts:
+                with open(co) as fi:
+                    fo.write(fi.read())
+        os.replace(out / f"{q}.blastn.tsv.tmp", out / f"{q}.blastn.tsv")
+        for f in cdir.iterdir():
+            f.unlink()
+        cdir.rmdir()
 
 
 BL_COLS = ["qseqid", "sseqid", "pident", "length", "qstart", "qend", "sstart", "send", "evalue", "bitscore", "qlen"]
@@ -253,13 +281,22 @@ def placement_cov_table(b: pd.DataFrame, own_of: dict, min_ident=80.0, window=20
 
 
 def copy_numbers(blast_tsv, own_of: dict) -> pd.DataFrame:
-    b = pd.read_csv(blast_tsv, sep="\t", names=BL_COLS)
+    b = pd.read_csv(blast_tsv, sep="\t", names=BL_COLS) if Path(blast_tsv).stat().st_size else pd.DataFrame(columns=BL_COLS)
     t = placement_cov_table(b, own_of)
     t["c50"] = t["cov"] >= 0.5; t["c80"] = t["cov"] >= 0.8
     out = t.groupby("qseqid")[["c50", "c80"]].sum().reset_index().rename(
         columns={"c50": "copy_number_50", "c80": "copy_number_80"})
     allq = pd.DataFrame({"qseqid": b.qseqid.unique()})
     return allq.merge(out, how="left").fillna(0).astype({"copy_number_50": int, "copy_number_80": int})
+
+
+def baseline_table(names: list, bcn: pd.DataFrame) -> pd.DataFrame:
+    """copy numbers of every baseline gene (0 if blastn found no other placement). Empty baseline (prep --gff none):
+    an empty table with the same columns (round-2 fix: the merge crashed on the empty, float-typed qseqid column)."""
+    if not names:
+        return pd.DataFrame({"qseqid": pd.Series(dtype=str), "copy_number_50": pd.Series(dtype=int),
+                             "copy_number_80": pd.Series(dtype=int)})
+    return pd.DataFrame({"qseqid": names}).merge(bcn.astype({"qseqid": str}), how="left").fillna(0)
 
 
 def read_domtbl(path) -> pd.DataFrame:
@@ -330,6 +367,12 @@ def domain_intact(r, pf: pd.DataFrame, chains_fs: list, prot: str | None, te_acc
     return True, intact, str(best.pfam_name)
 
 
+EV_COLS = ["locus_id", "te_strong_locus", "te_weak_locus", "te_strong_flank", "te_weak_flank", "te_target_frac",
+           "te_targets_n", "topk_n", "copy_number_50", "copy_number_80", "domain_present", "domain_checked",
+           "orf_intact_over_domain", "repeat_like", "low_complexity", "frame_shift_or_stop", "rnaseq_support", "te_class",
+           "novel_locus_filter", "filter_reasons"]
+
+
 def cmd_filter(a):
     out = Path(a.outdir)
     te = load_te_list()
@@ -366,10 +409,11 @@ def cmd_filter(a):
     cn = copy_numbers(out / "loci_exonic.blastn.tsv", own).set_index("qseqid")
     blq = read_fasta(out / "baseline_genes_cds.fa")
     bown = {k: (k.split("|")[1], int(k.split("|")[2]), int(k.split("|")[3])) for k in blq}
-    bcn = copy_numbers(out / "baseline_genes_cds.blastn.tsv", bown)
-    bcn = pd.DataFrame({"qseqid": list(blq)}).merge(bcn, how="left").fillna(0)
+    bcn = baseline_table(list(blq), copy_numbers(out / "baseline_genes_cds.blastn.tsv", bown))
     bcn.to_csv(out / "baseline_gene_copy_number.tsv", sep="\t", index=False)
-    q = bcn.copy_number_50.quantile([0.5, 0.9, 0.95, 0.99]).to_dict()
+    q = bcn.copy_number_50.quantile([0.5, 0.9, 0.95, 0.99]).to_dict() if len(bcn) else {}
+    if a.max_copies < 0 and not len(bcn):
+        raise SystemExit("no baseline genes (prep --gff none): pass an explicit --max-copies")
     max_copies = a.max_copies if a.max_copies >= 0 else int(np.ceil(bcn.copy_number_50.quantile(0.95)))
     # family-defining domains
     fam_dom = {}
@@ -383,7 +427,7 @@ def cmd_filter(a):
         accs = set(g.pfam_acc)
         s_l, w_l = te_hits(accs, te)
         dp, intact, dname = domain_intact(r, g, fs_chains.get(r.locus_id, []), prot.get(r.locus_id), te_accs,
-                                          fam_dom.get(r.family, set()), ivs_of.get(r.locus_id))
+                                          fam_dom.get(getattr(r, a.family_column), set()), ivs_of.get(r.locus_id))
         tf = tt.get(r.locus_id, (0.0, 0, 0))
         ev = dict(locus_id=r.locus_id, te_strong_locus=";".join(s_l), te_weak_locus=";".join(w_l),
                   te_strong_flank=fl_strong.get(r.locus_id, ""), te_weak_flank=fl_weak.get(r.locus_id, ""),
@@ -395,17 +439,17 @@ def cmd_filter(a):
                   frame_shift_or_stop=bool(r.frame_shift_or_stop), rnaseq_support="")
         ev["te_class"], ev["novel_locus_filter"], ev["filter_reasons"] = classify(ev, max_copies, a.te_target_frac)
         rows.append(ev)
-    E = pd.DataFrame(rows)
-    keep = ["contig", "start", "end", "strand", "length_nt", "family", "domain_family", "annotation_status", "clean",
+    E = pd.DataFrame(rows, columns=EV_COLS)  # explicit columns: zero loci -> header-only, same schema
+    keep = ["contig", "start", "end", "strand", "length_nt", a.family_column, "domain_family", "annotation_status", "clean",
             "high_confidence", "adhesome_set", "self_only", "best_target", "best_target_description", "pfam_architecture",
             "te_domain", "family_domain_status", "tier", "gene_ids"]
     E = L[["locus_id"] + [c for c in keep if c in L.columns]].merge(E, on="locus_id")
     E.to_csv(a.out_loci, sep="\t", index=False)
-    summarise(E, max_copies, q, bcn, a.out_summary)
+    summarise(E, max_copies, q, bcn, a.out_summary, family_column=a.family_column)
     print(f"max_copies={max_copies} baseline quantiles={q}")
 
 
-def summarise(E: pd.DataFrame, max_copies, q, bcn, path):
+def summarise(E: pd.DataFrame, max_copies, q, bcn, path, family_column="family"):
     nov = E.annotation_status.eq("novel")
     sets = {"all": E.index == E.index, "clean": E.clean.astype(bool), "annotated_clean": E.clean.astype(bool) & ~nov,
             "novel_clean": E.clean.astype(bool) & nov, "novel_high_confidence": E.high_confidence.astype(bool) & nov,
@@ -435,7 +479,7 @@ def summarise(E: pd.DataFrame, max_copies, q, bcn, path):
                          n=int((bcn.copy_number_50 > cut).sum()), frac=round(float((bcn.copy_number_50 > cut).mean()), 4)))
     rows.append(dict(subset="rule", n_loci=np.nan, criterion="max_copies", n=max_copies, frac=np.nan))
     # per family (novel clean)
-    for f, g in E[sets["novel_clean"]].groupby("family"):
+    for f, g in E[sets["novel_clean"]].groupby(family_column):
         rows.append(dict(subset=f"novel_clean_family:{f}", n_loci=len(g), criterion="PASS",
                          n=int(g.novel_locus_filter.eq("pass").sum()), frac=round(float(g.novel_locus_filter.eq("pass").mean()), 4)))
     pd.DataFrame(rows).to_csv(path, sep="\t", index=False)
@@ -445,13 +489,15 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
     p = sp.add_parser("prep")
-    p.add_argument("--loci", required=True); p.add_argument("--genome", required=True); p.add_argument("--gff", required=True)
+    p.add_argument("--loci", required=True); p.add_argument("--genome", required=True)
+    p.add_argument("--gff", required=True, help="gene models for the copy-number baseline; 'none' = no baseline")
     p.add_argument("--pfam-hmm", required=True); p.add_argument("--outdir", required=True)
     p.add_argument("--flank", type=int, default=2000); p.add_argument("--n-baseline", type=int, default=600)
     p.add_argument("--seed", type=int, default=1)
     r = sp.add_parser("run")
     r.add_argument("--genome", required=True); r.add_argument("--outdir", required=True)
     r.add_argument("--what", choices=["all", "hmm", "blast"], default="all")
+    r.add_argument("--chunk-size", type=int, default=0, help="blastn query chunk (sequences); 0 = one call (round 1)")
     f = sp.add_parser("filter")
     f.add_argument("--loci", required=True); f.add_argument("--locus-pfam", required=True)
     f.add_argument("--locus-protein"); f.add_argument("--chains", required=True)
@@ -461,6 +507,8 @@ def main(argv=None):
     f.add_argument("--topk", type=int, default=10); f.add_argument("--te-target-frac", type=float, default=0.3)
     f.add_argument("--max-copies", type=int, default=-1, help="-1 = 95th percentile of the baseline genes (ceil)")
     f.add_argument("--out-loci", required=True); f.add_argument("--out-summary", required=True)
+    f.add_argument("--family-column", default="family", help="locus family column whose defining Pfam domain is preferred "
+                   "for the intact-ORF check (round 2 fixed rule: family_locus)")
     a = ap.parse_args(argv)
     {"prep": cmd_prep, "run": cmd_run, "filter": cmd_filter}[a.cmd](a)
 

@@ -1,0 +1,46 @@
+{
+ "script": "workflow/09_orthology/13_enrichment_prespecified.py",
+ "adhesome_table": "data/interpro/adhesome_work/all_species_adhesome_genes.tsv",
+ "adhesome_table_md5": "72e7307858f17b9fe5a922656e2318e3",
+ "family_membership": {
+  "version": "current",
+  "freeze_id": "freeze2",
+  "created": "2026-12-13T05:44:03-05:00",
+  "path": "config/frozen/family_membership.tsv",
+  "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+  "loci_sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+  "sets_sha256": "1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d"
+ },
+ "n_oaf_tsol": 42,
+ "n_onca_tsol": 18,
+ "n_oaf_and_onca_overlap": 3,
+ "reviewer_variant_permissive_adhesome_restricted_to_pfam_ga_genes": {
+  "excl_OAF": {
+   "table": [
+    [
+     10,
+     254
+    ],
+    [
+     120,
+     7290
+    ]
+   ],
+   "odds_ratio_sample": 2.392
+  },
+  "excl_OAF_and_oncA_like": {
+   "table": [
+    [
+     2,
+     249
+    ],
+    [
+     120,
+     7290
+    ]
+   ],
+   "odds_ratio_sample": 0.488
+  }
+ },
+ "status": "one comparison defined in response to review (R3-15; S3-17); descriptive; no p-values"
+}

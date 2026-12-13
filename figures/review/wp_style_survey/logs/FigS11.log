@@ -1,0 +1,16 @@
+
+--- stderr ---
+Traceback (most recent call last):
+  File "REPO/workflow/18_figures/figio.py", line 716, in main_guard
+    rv = main_callable()
+         ^^^^^^^^^^^^^^^
+  File "REPO/workflow/18_figures/figS11_read_variants.py", line 396, in main
+    for m in (check_tableS14(b), check_published(c, pv)):
+              ^^^^^^^^^^^^^^^^^
+  File "REPO/workflow/18_figures/figS11_read_variants.py", line 160, in check_tableS14
+    tf = pd.to_numeric(t.fraction, errors="coerce")
+                       ^^^^^^^^^^
+  File "HOME/anaconda3/envs/adhesome/lib/python3.11/site-packages/pandas/core/generic.py", line 6434, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'fraction'

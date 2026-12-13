@@ -1,0 +1,58 @@
+{
+ "product_id": "TableS14",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "stable_bipartition_counts",
+   "path": "results/antigen_family/r2_phylogeny_stable_bipartition_counts.tsv",
+   "kind": "tsv",
+   "sha256": "3bd4f8cb87261e5547d172f45906135ae9d669f5ce44c622506339df2935bd1d",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  },
+  {
+   "name": "stable_bipartitions",
+   "path": "results/antigen_family/r2_phylogeny_stable_bipartitions.tsv",
+   "kind": "tsv",
+   "sha256": "370c9cb60d40bff784db1caed6c1681ec61925569e4a258f53609537cff53628",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  },
+  {
+   "name": "reference_clade_checks",
+   "path": "results/antigen_family/r2_phylogeny_reference_clade_checks.tsv",
+   "kind": "tsv",
+   "sha256": "bd70f5fbd3c32c46436dad6948a787584fefe6911837fe2ba62bd31d21d6a34e",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  }
+ ],
+ "notes": [
+  "TableS14: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_stable_bipartitions.py",
+ "time": "2026-12-13T11:20:14-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS14.docx",
+  "tables/TableS14.lint.json",
+  "tables/TableS14.md",
+  "tables/TableS14.tsv"
+ ],
+ "superseded": []
+}

@@ -1,0 +1,49 @@
+{
+ "product_id": "FigS17",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "fig_s6_synteny_rows",
+   "path": "figures/derived/figS6_synteny_rows.tsv",
+   "kind": "tsv",
+   "sha256": "969e307749bad4e8b51ee1d2c3c286b084e68d38d82637993bd7584f47b623d2",
+   "mtime": "2026-12-13T06:21:47-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "derive/figS6_synteny_rows.py"
+  },
+  {
+   "name": "synteny_groups_positional",
+   "path": "results/antigen_family/r2_synteny_groups_positional.tsv",
+   "kind": "tsv",
+   "sha256": "21f2b3d85719997b92bc6304fc99ca321c0f5cf8bb15645587903ce28401c5d7",
+   "mtime": "2026-12-12T13:27:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  }
+ ],
+ "notes": [
+  "ts_synteny (tables/TableS16.tsv): 23 drawn rows equal to the table"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_synteny_arrays.py",
+ "time": "2026-12-13T11:19:27-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS17.lint.json",
+  "figures/final/FigS17.pdf",
+  "figures/final/FigS17.png",
+  "figures/final/FigS17.svg",
+  "figures/final/FigS17.tif",
+  "figures/final/FigS17_data.tsv"
+ ],
+ "superseded": []
+}

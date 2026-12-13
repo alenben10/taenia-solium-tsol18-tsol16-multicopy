@@ -429,6 +429,8 @@ def main(argv=None):
 
     # ---- 3. family / tier counts ----
     def fam_table(by):
+        if loci.empty:  # zero loci (a RESULT): header-only table with the columns of a non-empty run
+            return pd.DataFrame(columns=FAM_TABLE_COLS, index=pd.Index([], name=by, dtype=object))
         g = loci.groupby(by)
         t = pd.DataFrame({
             "n_loci": g.size(),
@@ -477,7 +479,8 @@ def main(argv=None):
             r = q(d[col])
             if r:
                 rows.append(dict(subset=sname, variable=col, **r))
-    pd.DataFrame(rows).to_csv(P("distributions"), sep="\t", index=False)
+    pd.DataFrame(rows, columns=["subset", "variable", "n", "min", "q10", "q25", "median", "q75", "q90", "max", "mean"]) \
+        .to_csv(P("distributions"), sep="\t", index=False)
 
     # ---- 5. flags ----
     n = len(loci)
@@ -712,6 +715,10 @@ V2_COLS = ["region", "high_confidence_v0", "high_confidence_v1", "high_confidenc
            "best_chain_evalue_std", "best_chain_best_hsp_bits", "n_nonself_clusters", "n_nonself_taxon_groups",
            "n_nonself_taxon_groups_platy_merged", "n_nonself_nonplaty_targets", "n_nonself_platy_targets",
            "family_cluster", "family_vote_frac_cluster"]
+FAM_TABLE_COLS = ["n_loci", "n_clean", "n_high_confidence", "n_adhesome_set", "n_adhesome_set_novel", "n_clean_annotated",
+                  "n_clean_partially_annotated", "n_clean_novel", "n_hc_novel", "n_clean_family_domain_confirmed",
+                  "n_hc_family_domain_confirmed", "n_clean_no_pfam_signature", "n_self_only", "n_repeat_like",
+                  "n_low_complexity", "median_tcov_clean", "median_nonself_targets_clean"]
 HEADLINE_FAM = {"fn3", "cadherin", "protocadherin", "collagen", "lectin_ctype", "integrin"}
 
 if __name__ == "__main__":

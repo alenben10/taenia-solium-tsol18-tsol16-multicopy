@@ -1,5 +1,6 @@
 # SUPERSEDED - 2024 BLASTX pipeline (conda environment), kept for provenance; values unchanged.
-# The v2 study is in workflow/ (environments: workflow/00_env and the module READMEs); see docs/LEGACY.md.
+# The v2 study is in workflow/; its environments are in envs/ (envs/README.md, envs/environments.tsv) - NOT this file.
+# See ENVIRONMENTS.md and docs/LEGACY.md (this file moves to legacy/2024/ with workflow/repo_tools/relocate_legacy_2024.sh).
 name: taenia-solium-adhesome
 channels:
   - conda-forge

@@ -1,0 +1,269 @@
+{
+ "figure_id": "Fig2",
+ "script": "workflow/18_figures/fig2_family.py",
+ "script_sha256": "955d84f678dde82cc0b0161272392b3c620037eadc51b661533d0c66b4a7bec3",
+ "width_mm": 170.0,
+ "height_mm": 205.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Annotation '29.8 bits: $\\\\mathit{Mesocestoides\\\\ corti'",
+   "message": "overlaps or touches text 'Units in the component\\nholding the proto'"
+  },
+  {
+   "level": "error",
+   "rule": "1 size",
+   "artist": "figure",
+   "message": "main figure Fig2 is 205 mm high: main figures are at most 180 mm (split the figure)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text '45W/Tso31 array\\nshared among $\\\\mathbfit{'",
+   "message": "a bold head names the object; it never states a result (6 words)"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'array of unnamed OAF loci\\nshared by $\\\\ma'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text 'array of unnamed OAF loci\\nshared by $\\\\ma'",
+   "message": "a bold head names the object; it never states a result (10 words)"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'unnamed OAF and 18K type loci\\nshared by '",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "warning",
+   "rule": "10 head-statement",
+   "artist": "Text 'unnamed OAF and 18K type loci\\nshared by '",
+   "message": "a bold head names the object; it never states a result (11 words)"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'non-taeniid units'",
+   "message": "the key shows a 'o' marker (face #ffffff, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'anchor gene'",
+   "message": "the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 87 x 23 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 31 x 27 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 3.0 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "4 marker-shape",
+   "artist": "Line2D [after removal of 659 contigs (2.5 Mb) of $\\mathit{T.\\,multiceps}$ sequence]",
+   "message": "'v' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-ink",
+   "artist": "Annotation 'no candidate in 140 kb'",
+   "message": "text touches or crosses non-text ink: 160 px of other colours than #ffffff under its glyphs (at 85, 194 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-ink",
+   "artist": "Annotation 'no candidate in 352 kb'",
+   "message": "text touches or crosses non-text ink: 205 px of other colours than #ffffff under its glyphs (at 135, 194 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Annotation '29.8 bits: $\\\\mathit{Mesocestoides\\\\ corti'",
+   "message": "glyphs touch or overlap text 'Units in the component\\nholding the proto' (at 8, 11 mm)"
+  }
+ ],
+ "n_errors": 13,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "r2_L_OAF_all_units": 31.8,
+  "r2_L_mcorti_without_bridge": 29.8,
+  "r2_L_noncestode_without_bridge": 29.6,
+  "oaf_members__tsol_wbps": 42,
+  "oaf_oncA_mixed__tsol_wbps": 3
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "118fe4464b27857fe73d1efdd90d26a00336a31c6db3b055759cd08fb372ae1e",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "acef828b0667a575450bc58b1704bf4a59b85d448495df525d7aae25336ca1e3"
+ },
+ "declared_numbers": [
+  {
+   "value": 100.0,
+   "source": "upper end of the completeness scale (per cent of complete BUSCO genes)"
+  },
+  {
+   "value": 50.0,
+   "source": "middle tick of the completeness scale (per cent)"
+  },
+  {
+   "value": 500000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 500000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 500000.0,
+   "source": "scale-bar length (bp)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/antigen_family/figE_panelC_data.tsv",
+   "sha256": "511007a71a275417b9652dda467fa65bd7ef39bf998248548d01840b6238b934",
+   "mtime": 1797057746.7398188
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_linkage.tsv",
+   "sha256": "47ddcbafeab901e81bb1dab5a23f5e46368cf081592147758c90db49b32da0de",
+   "mtime": 1797098431.537587
+  },
+  {
+   "path": "results/antigen_family/fn3_type_bottlenecks.tsv",
+   "sha256": "7be6abfd6f3e33383b036a848978e5f509f651509f8b25a8c63de511427e4e86",
+   "mtime": 1797056727.8042746
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": 1797098419.922193
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": 1797098435.1078317
+  },
+  {
+   "path": "results/antigen_family/r2_recall_curve.tsv",
+   "sha256": "b46d8de79c962e79920b7a52e2337ea4f2e292927c6ab7bf27affa6ad70a0e2a",
+   "mtime": 1797098468.3862076
+  },
+  {
+   "path": "results/antigen_family/r2_recall_statement.tsv",
+   "sha256": "574878169c26bf89e563194756dc8d3c027c338e0578019b402345521573ce52",
+   "mtime": 1797098489.010346
+  },
+  {
+   "path": "results/integrated/antigen_family_counts_by_species.tsv",
+   "sha256": "a42ff25651225f62f75915d8ba38bc9d5dc7024f40ce782f16120e770a434629",
+   "mtime": 1797093170.2147274
+  },
+  {
+   "path": "results/antigen_family/oaf_named_type_counts_by_species.tsv",
+   "sha256": "4e69b81e07e65492bd87e95711d00a56c2e1823960e654035bb9a405b7e5067a",
+   "mtime": 1797070984.26007
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  },
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "config/frozen/VERSION",
+   "sha256": "5f455d5098bd40bbbb9b663d341b9e3b702fadb3314ddf47295a94d70db8806e",
+   "mtime": 1797158643.3234525
+  },
+  {
+   "path": "results/adhesome/proteome_completeness.tsv",
+   "sha256": "035dc8a3093820bfb740d74808cba5fb3a68307a4a419903486a92cdd8a07ae3",
+   "mtime": 1797058352.1999266
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": 1797098435.518778
+  },
+  {
+   "path": "results/structure/verdict.tsv",
+   "sha256": "8847820a7932ae524553c2fa949d0cb5c41c658e0a89b2cb7146a9c28b8fba28",
+   "mtime": 1797159825.7325733
+  },
+  {
+   "path": "results/conservation/r2_key_numbers.tsv",
+   "sha256": "3c05d5a094488f9767121a271a810f2c79fb50bf94573b8f5f02e3446c559955",
+   "mtime": 1797159467.545757
+  },
+  {
+   "path": "results/antigen_family/figH_positional_absence_data.tsv",
+   "sha256": "76983557f9e858885be57536fae7a24b5bdbb35262a707cf7ed185e0176c340b",
+   "mtime": 1797100088.3926766
+  },
+  {
+   "path": "results/antigen_family/r2_synteny_positional_absence.tsv",
+   "sha256": "861db5d2d567fcee089893c60feebbd0af793897e79b4a6a88d1205da83edf4a",
+   "mtime": 1797100088.3906765
+  },
+  {
+   "path": "results/antigen_family/r2_synteny_groups_positional.tsv",
+   "sha256": "21f2b3d85719997b92bc6304fc99ca321c0f5cf8bb15645587903ce28401c5d7",
+   "mtime": 1797100043.013446
+  }
+ ],
+ "files": {
+  "data": "Fig2_data.tsv",
+  "pdf": "Fig2.pdf",
+  "svg": "Fig2.svg",
+  "png": "Fig2.png",
+  "tif": "Fig2.tif"
+ },
+ "data_sha256": "abb498443c3484b05685b6466736910ee5921fde29d6a76239db18c6b7dd2283",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig2.grey.png",
+  "protan": "previews/Fig2.protan.png",
+  "deutan": "previews/Fig2.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

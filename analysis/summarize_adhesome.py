@@ -1,3 +1,4 @@
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 """Build the adhesome summary table reproducing Tables 3-8 of Landa et al. (2025).
 
 Merges raw BLAST Hit IDs, raw total HSPs, filtered non-nested HSP statistics,

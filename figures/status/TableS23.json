@@ -1,0 +1,59 @@
+{
+ "product_id": "TableS23",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "egg_evidence_genes",
+   "path": "results/expression/egg_evidence_genes.tsv",
+   "kind": "tsv",
+   "sha256": "80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583",
+   "mtime": "2026-12-13T10:29:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/17_egg_evidence_classes.py"
+  },
+  {
+   "name": "egg_rna_evidence_definitions",
+   "path": "results/expression/egg_rna_evidence_definitions.tsv",
+   "kind": "tsv",
+   "sha256": "1ac1d16d807df51dfad1c420612f857516144e08c452bd99ecde576a2d4e5065",
+   "mtime": "2026-12-13T10:29:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/17_egg_evidence_classes.py"
+  },
+  {
+   "name": "egg_spliced_ladder",
+   "path": "results/expression/egg_spliced_support_ladder.tsv",
+   "kind": "tsv",
+   "sha256": "541d61fc7e6c367a342942b350da07151d56dbf9fe7b326e9e887e1d0510f52c",
+   "mtime": "2026-12-13T10:29:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/17_egg_evidence_classes.py"
+  }
+ ],
+ "notes": [
+  "TableS23: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_egg_evidence.py",
+ "time": "2026-12-13T11:20:26-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS23.docx",
+  "tables/TableS23.lint.json",
+  "tables/TableS23.md",
+  "tables/TableS23.tsv",
+  "tables/TableS23.xlsx"
+ ],
+ "superseded": []
+}

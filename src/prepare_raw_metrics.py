@@ -1,3 +1,4 @@
+# SUPERSEDED - 2024 BLASTX pipeline (v1.0.0), kept for provenance; not used by the v2 study (workflow/). See docs/LEGACY.md.
 """Extract raw BLAST hit/HSP counts and optional reference database protein counts.
 
 Streams a BLAST XML (``-outfmt 5``) file in a single pass and writes raw

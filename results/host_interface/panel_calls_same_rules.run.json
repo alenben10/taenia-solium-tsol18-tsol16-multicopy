@@ -9,8 +9,13 @@
   "workflow/08_adhesome/species_policy.tsv": "4fd76d3ad716ee74f394ccec7f64f287"
  },
  "panel_membership_run_json": {
-  "md5": "3490b892ef382a63b859430d0142d7ce",
-  "path": "results/antigen_family/proteome_family_members.tsv"
+  "created": "2026-12-13T05:44:03-05:00",
+  "freeze_id": "freeze2",
+  "loci_sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+  "path": "config/frozen/family_membership.tsv",
+  "sets_sha256": "1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d",
+  "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+  "version": "current"
  },
  "rules": "51_comparative_effects.py --extra-only: identical library, species policy and stability rule as the adhesion families (expansion: every Taeniidae value > max other flatworm and log2 >= 1; retained only if it holds under all 4 denominators, M. lignano collapsed and excluded, every leave-one-out variant and both panel definitions); gsal/fhep/outgroups enter only the restriction class and the 19-tip tree (species policy: outgroup_pfam_only)",
  "intermediate_files": [

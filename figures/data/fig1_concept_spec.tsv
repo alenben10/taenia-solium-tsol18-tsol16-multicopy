@@ -1,0 +1,46 @@
+element	track	kind	x0	x1	y	h	label
+h_genome	genome	head	27	27	5.20	0	Genome
+h_assembly	assembly	head	27	27	12.00	0	Assembly
+h_reads	reads	head	27	27	21.60	0	Reads mapped\nto the assembly
+g_seg_1	genome	segment	29	49	5.20	0	
+g_seg_2	genome	segment	53	73	5.20	0	
+g_seg_3	genome	segment	77	97	5.20	0	
+g_copy_1	genome	copy	33	45	5.20	2.6	
+g_copy_2	genome	copy	57	69	5.20	2.6	
+g_copy_3	genome	copy	81	93	5.20	2.6	
+g_variant	genome	variant	64	64	5.20	2.6	
+g_ellipsis	genome	ellipsis	99	105	5.20	0	…
+g_copies	genome	bracket	33	105	1.60	0	n near-identical copies of a unit; order not drawn
+c_collapse_1	genome	converge	39	59	6.90	4.00	
+c_collapse_2	genome	converge	63	63	6.90	4.00	
+c_collapse_3	genome	converge	87	67	6.90	4.00	
+a_flank_left	assembly	flank	29	57	12.00	0	
+a_locus	assembly	locus	57	69	12.00	2.6	
+a_flank_right	assembly	flank	69	97	12.00	0	
+a_one_locus	assembly	annotation	110	110	12.00	0	one locus in the assembly
+r_depth_left	reads	depth	29	57	21.40	1.60	
+r_depth_unit	reads	depth	57	69	21.40	5.80	
+r_depth_right	reads	depth	69	97	21.40	1.60	
+r_n_copies	reads	reference2	69	108	15.60	0	n × single-copy depth
+r_single_copy	reads	reference	29	108	19.80	0	single-copy depth
+r_read_01	reads	read	30	38	22.70	0	
+r_read_02	reads	read	40.5	48.5	22.70	0	
+r_read_03	reads	read	50	56	22.70	0	
+r_read_04	reads	read	60	68	22.70	0	
+r_read_05	reads	read	71	79	22.70	0	
+r_read_06	reads	read	81	89	22.70	0	
+r_read_07	reads	read	90.5	96.5	22.70	0	
+r_read_08	reads	read	35	43	23.80	0	
+r_read_09	reads	read	45	53	23.80	0	
+r_read_10	reads	read	59	67	23.80	0	
+r_read_11	reads	read	76.5	85	23.80	0	
+r_read_12	reads	read	88	96	23.80	0	
+r_read_13	reads	read	57.5	65.5	24.90	0	
+r_read_14	reads	read	58	66.5	26.00	0	
+r_read_15	reads	read	61.5	69	27.10	0	
+r_variant_06	reads	read_variant	64	64	23.80	0	
+r_variant_10	reads	read_variant	64	64	26.00	0	
+r_variant_key	reads	key	109	109	23.80	0	copy difference on a minority of reads
+r_split_end	reads	split_read	65	69	28.40	0	
+r_split_start	reads	split_read	57	61	28.40	0	
+r_joined	reads	junction_arc	69	57	28.20	1.50	read joined head to tail

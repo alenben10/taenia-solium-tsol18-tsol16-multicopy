@@ -1,0 +1,545 @@
+panel	library	library_label	window_ratio_bin	bin_label	bin_index	bin_low	bin_high	het_definition	filled	qual_min	allele_balance_min	allele_balance_max	window_bp	het_sites	het_per_kb	mappability_filter	site_set	column	column_index	state	fraction_other_base	sites	measure	site_set_size	reads_other_base	reads	locus	named_antigen	site_index	contig	pos	ref	alt	aa_change	aa_pos	label	consequence	k	n	fraction	variant_class	element	sites_all	sites_read_supported	loci
+A	SRR524725	Mexican genotype A, GA IIx	0.5-0.8	0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	12540065.0	92.0	0.0073365	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	0.8-1.2	0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	69097800.0	773.0	0.011187	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	1.2-1.5	1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	15032575.0	1984.0	0.13198	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	1.5-2	1.5–2	4.0	1.5	2.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	3542985.0	5307.0	1.4979	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	2-3	2–3	5.0	2.0	3.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4912433.0	15632.0	3.1821	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	3-5	3–5	6.0	3.0	5.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	3285656.0	24437.0	7.4375	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	<0.5	<0.5	0.0	0.0	0.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	211715.0	76.0	0.35897	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	>=5	≥5	7.0	5.0	inf	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5358199.0	91044.0	16.992	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	0.5-0.8	0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_any_AB	True	30.0			12540065.0	226.0	0.018022	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	0.8-1.2	0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_any_AB	True	30.0			69097800.0	1785.0	0.025833	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	1.2-1.5	1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_any_AB	True	30.0			15032575.0	3673.0	0.24434	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	1.5-2	1.5–2	4.0	1.5	2.0	het_GT_QUAL30_any_AB	True	30.0			3542985.0	8421.0	2.3768	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	2-3	2–3	5.0	2.0	3.0	het_GT_QUAL30_any_AB	True	30.0			4912433.0	22006.0	4.4797	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	3-5	3–5	6.0	3.0	5.0	het_GT_QUAL30_any_AB	True	30.0			3285656.0	36215.0	11.022	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	<0.5	<0.5	0.0	0.0	0.5	het_GT_QUAL30_any_AB	True	30.0			211715.0	135.0	0.63765	kmer74_unique																													
+A	SRR524725	Mexican genotype A, GA IIx	>=5	≥5	7.0	5.0	inf	het_GT_QUAL30_any_AB	True	30.0			5358199.0	123635.0	23.074	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	0.5-0.8	0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2845083.0	90.0	0.031634	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	0.8-1.2	0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	90399108.0	1852.0	0.020487	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	1.2-1.5	1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5791204.0	3389.0	0.5852	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	1.5-2	1.5–2	4.0	1.5	2.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2595893.0	8597.0	3.3118	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	2-3	2–3	5.0	2.0	3.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4799971.0	19687.0	4.1015	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	3-5	3–5	6.0	3.0	5.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2647252.0	29619.0	11.189	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	<0.5	<0.5	0.0	0.0	0.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	8425.0	46.0	5.4599	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	>=5	≥5	7.0	5.0	inf	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4959087.0	100004.0	20.166	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	0.5-0.8	0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_any_AB	True	30.0			2845083.0	170.0	0.059752	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	0.8-1.2	0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_any_AB	True	30.0			90399108.0	3472.0	0.038407	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	1.2-1.5	1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_any_AB	True	30.0			5791204.0	5382.0	0.92934	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	1.5-2	1.5–2	4.0	1.5	2.0	het_GT_QUAL30_any_AB	True	30.0			2595893.0	11716.0	4.5133	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	2-3	2–3	5.0	2.0	3.0	het_GT_QUAL30_any_AB	True	30.0			4799971.0	26220.0	5.4625	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	3-5	3–5	6.0	3.0	5.0	het_GT_QUAL30_any_AB	True	30.0			2647252.0	41641.0	15.73	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	<0.5	<0.5	0.0	0.0	0.5	het_GT_QUAL30_any_AB	True	30.0			8425.0	96.0	11.395	kmer74_unique																													
+A	SRR646564	Peruvian genotype 1, HiSeq paired-end	>=5	≥5	7.0	5.0	inf	het_GT_QUAL30_any_AB	True	30.0			4959087.0	130954.0	26.407	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	0.5-0.8	0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	3954096.0	46.0	0.011634	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	0.8-1.2	0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	78332270.0	827.0	0.010558	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	1.2-1.5	1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	10866564.0	2432.0	0.22381	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	1.5-2	1.5–2	4.0	1.5	2.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2084756.0	6057.0	2.9054	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	2-3	2–3	5.0	2.0	3.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5501542.0	17548.0	3.1897	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	3-5	3–5	6.0	3.0	5.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2850396.0	26999.0	9.472	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	<0.5	<0.5	0.0	0.0	0.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4251.0	34.0	7.9981	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	>=5	≥5	7.0	5.0	inf	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5465658.0	98804.0	18.077	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	0.5-0.8	0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_any_AB	True	30.0			3954096.0	92.0	0.023267	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	0.8-1.2	0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_any_AB	True	30.0			78332270.0	1485.0	0.018958	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	1.2-1.5	1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_any_AB	True	30.0			10866564.0	3763.0	0.34629	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	1.5-2	1.5–2	4.0	1.5	2.0	het_GT_QUAL30_any_AB	True	30.0			2084756.0	8368.0	4.0139	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	2-3	2–3	5.0	2.0	3.0	het_GT_QUAL30_any_AB	True	30.0			5501542.0	22656.0	4.1181	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	3-5	3–5	6.0	3.0	5.0	het_GT_QUAL30_any_AB	True	30.0			2850396.0	38658.0	13.562	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	<0.5	<0.5	0.0	0.0	0.5	het_GT_QUAL30_any_AB	True	30.0			4251.0	59.0	13.879	kmer74_unique																													
+A	SRR650708	Peruvian genotype 1, HiSeq mate-pair	>=5	≥5	7.0	5.0	inf	het_GT_QUAL30_any_AB	True	30.0			5465658.0	137463.0	25.15	kmer74_unique																													
+B	SRR522869	Mexican reference genotype, 454 Titanium															MX_homalt__PE_homref_both	Mexican genotype A	0.0	value	0.0131423	1035.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	1048.0																					
+B	SRR524725	Mexican genotype A, GA IIx															MX_homalt__PE_homref_both	Mexican genotype A	0.0	value	0.9998282495190987	1048.0	reads with the non-WBPS19 base / reads (pooled over the sites)	1048.0	29107.0	29112.0																			
+B	SRR522868	Mexican pool, 454 GS20															MX_homalt__PE_homref_both	Mexican genotype A	0.0	value	0.624289	945.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	1048.0																					
+B	SRR646564	Peruvian genotype 1, HiSeq paired-end															MX_homalt__PE_homref_both	Mexican genotype A	0.0	value	8.913450396648542e-05	1048.0	reads with the non-WBPS19 base / reads (pooled over the sites)	1048.0	2.0	22438.0																			
+B	SRR650708	Peruvian genotype 1, HiSeq mate-pair															MX_homalt__PE_homref_both	Mexican genotype A	0.0	value	0.0004636989931107578	1048.0	reads with the non-WBPS19 base / reads (pooled over the sites)	1048.0	7.0	15096.0																			
+B	SRR644531	Peruvian genotype 2, 454															MX_homalt__PE_homref_both	Mexican genotype A	0.0	value	0.164488	492.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	1048.0																					
+B	SRR14668031	Zambian genomic run															MX_homalt__PE_homref_both	Mexican genotype A	0.0	not assessed			library not in the identity analysis	1048.0																					
+B	SRR14668032	Zambian egg library 1															MX_homalt__PE_homref_both	Mexican genotype A	0.0	not assessed			library not in the identity analysis	1048.0																					
+B	SRR14668033	Zambian egg library 2															MX_homalt__PE_homref_both	Mexican genotype A	0.0	not assessed			library not in the identity analysis	1048.0																					
+B	SRR522869	Mexican reference genotype, 454 Titanium															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	value	0.195426	1349.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	1374.0																					
+B	SRR524725	Mexican genotype A, GA IIx															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	value	0.0002447081854888046	1374.0	reads with the non-WBPS19 base / reads (pooled over the sites)	1374.0	10.0	40865.0																			
+B	SRR522868	Mexican pool, 454 GS20															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	value	0.142487	1288.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	1374.0																					
+B	SRR646564	Peruvian genotype 1, HiSeq paired-end															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	value	0.9995248761284192	1374.0	reads with the non-WBPS19 base / reads (pooled over the sites)	1374.0	29452.0	29466.0																			
+B	SRR650708	Peruvian genotype 1, HiSeq mate-pair															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	value	0.9996830260446933	1374.0	reads with the non-WBPS19 base / reads (pooled over the sites)	1374.0	18923.0	18929.0																			
+B	SRR644531	Peruvian genotype 2, 454															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	value	0.5146	687.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	1374.0																					
+B	SRR14668031	Zambian genomic run															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	not assessed			library not in the identity analysis	1374.0																					
+B	SRR14668032	Zambian egg library 1															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	not assessed			library not in the identity analysis	1374.0																					
+B	SRR14668033	Zambian egg library 2															MX_homref__PE_homalt_both	Peruvian genotype 1	1.0	not assessed			library not in the identity analysis	1374.0																					
+B	SRR522869	Mexican reference genotype, 454 Titanium															all3_homalt	both genotypes	2.0	value	0.157439	432.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	446.0																					
+B	SRR524725	Mexican genotype A, GA IIx															all3_homalt	both genotypes	2.0	value	0.9991301597343033	446.0	reads with the non-WBPS19 base / reads (pooled over the sites)	446.0	12635.0	12646.0																			
+B	SRR522868	Mexican pool, 454 GS20															all3_homalt	both genotypes	2.0	value	0.699666	385.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	446.0																					
+B	SRR646564	Peruvian genotype 1, HiSeq paired-end															all3_homalt	both genotypes	2.0	value	0.9997856836690956	446.0	reads with the non-WBPS19 base / reads (pooled over the sites)	446.0	9330.0	9332.0																			
+B	SRR650708	Peruvian genotype 1, HiSeq mate-pair															all3_homalt	both genotypes	2.0	value	0.9973448390308662	446.0	reads with the non-WBPS19 base / reads (pooled over the sites)	446.0	6010.0	6026.0																			
+B	SRR644531	Peruvian genotype 2, 454															all3_homalt	both genotypes	2.0	value	0.775374	192.0	reads with the non-WBPS19 base, pooled over sites with >= 2 reads	446.0																					
+B	SRR14668031	Zambian genomic run															all3_homalt	both genotypes	2.0	not assessed			library not in the identity analysis	446.0																					
+B	SRR14668032	Zambian egg library 1															all3_homalt	both genotypes	2.0	not assessed			library not in the identity analysis	446.0																					
+B	SRR14668033	Zambian egg library 2															all3_homalt	both genotypes	2.0	not assessed			library not in the identity analysis	446.0																					
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous	0.0	10.0		ref				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous	30.0	77.0	0.38961038961038963	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous	2.0	8.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous	8.0	29.0	0.27586206896551724	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous	4.0	27.0	0.14814814814814814	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous	0.0	4.0		low_depth				
+C	SRR14668031	Zambian genomic run																		not assessed							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous	0.0	0.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	0.0	contig_00794	152.0	A	G	Y133Y	133.0	Y133Y	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous	0.0	10.0		ref				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous	18.0	64.0	0.28125	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous	1.0	6.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous	3.0	25.0	0.12	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous	3.0	24.0	0.125	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous	0.0	5.0		ref				
+C	SRR14668031	Zambian genomic run																		not assessed							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous	0.0	0.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	1.0	contig_00794	154.0	A	G	Y133H	133.0	Y133H	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous	33.0	46.0	0.717391304347826	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous	174.0	269.0	0.6468401486988847	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous	11.0	20.0	0.55	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous	55.0	90.0	0.6111111111111112	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous	45.0	82.0	0.5487804878048781	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous	11.0	17.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous	3.0	3.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	2.0	contig_00794	143.0	A	G	P136P	136.0	P136P	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous	30.0	49.0	0.6122448979591837	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous	82.0	145.0	0.5655172413793104	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous	11.0	16.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous	33.0	50.0	0.66	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous	29.0	48.0	0.6041666666666666	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous	4.0	9.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous	4.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	3.0	contig_00794	101.0	A	G	D150D	150.0	D150D	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous	17.0	43.0	0.3953488372093023	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous	6.0	141.0	0.0425531914893617	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous	1.0	19.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous	6.0	54.0	0.1111111111111111	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous	1.0	39.0	0.02564102564102564	low_frequency				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous	1.0	9.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	4.0	contig_00794	96.0	T	A	E152V	152.0	E152V	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous	10.0	44.0	0.22727272727272727	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous	9.0	79.0	0.11392405063291139	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous	7.0	12.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous	10.0	35.0	0.2857142857142857	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous	7.0	25.0	0.28	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous	4.0	8.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous	3.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	5.0	contig_00794	92.0	T	G	E153D	153.0	E153D	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous	33.0	42.0	0.7857142857142857	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous	9.0	78.0	0.11538461538461539	multimap_only				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous	8.0	8.0		fixed_alt				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous	16.0	35.0	0.45714285714285713	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous	8.0	25.0	0.32	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous	5.0	9.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous	4.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	6.0	contig_00794	91.0	T	C	T154A	154.0	T154A	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift	17.0	48.0	0.3541666666666667	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift	7.0	77.0	0.09090909090909091	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift	7.0	12.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift	10.0	35.0	0.2857142857142857	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift	7.0	22.0	0.3181818181818182	library_discordant_in_collapsed				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift	4.0	9.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift	3.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	7.0	contig_00794	86.0	G	GAA	ins2bp@aa155	155.0	155fs	frameshift								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous	25.0	45.0	0.5555555555555556	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous	1.0	76.0	0.013157894736842105	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous	1.0	12.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous	5.0	34.0	0.14705882352941177	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous	1.0	22.0	0.045454545454545456	low_frequency				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous	1.0	9.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	8.0	contig_00794	88.0	G	T	R155S	155.0	R155S	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous	16.0	46.0	0.34782608695652173	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous	1.0	80.0	0.0125	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous	1.0	13.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous	5.0	34.0	0.14705882352941177	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		not seen							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous	0.0	23.0		ref				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous	1.0	9.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	9.0	contig_00794	84.0	T	C	N156S	156.0	N156S	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous	17.0	45.0	0.37777777777777777	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous	7.0	78.0	0.08974358974358974	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous	7.0	13.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous	10.0	34.0	0.29411764705882354	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous	7.0	22.0	0.3181818181818182	library_discordant_in_collapsed				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous	4.0	9.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous	3.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	10.0	contig_00794	85.0	T	A	N156Y	156.0	N156Y	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous	16.0	45.0	0.35555555555555557	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous	1.0	78.0	0.01282051282051282	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous	1.0	13.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous	5.0	34.0	0.14705882352941177	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		not seen							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous	0.0	22.0		ref				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous	1.0	9.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	11.0	contig_00794	85.0	T	C	N156D	156.0	N156D	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift	17.0	48.0	0.3541666666666667	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift	7.0	77.0	0.09090909090909091	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift	7.0	12.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift	10.0	34.0	0.29411764705882354	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift	7.0	22.0	0.3181818181818182	library_discordant_in_collapsed				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift	4.0	9.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift	3.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	12.0	contig_00794	79.0	TCG	T	del2bp@aa157	157.0	157fs	frameshift								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous	15.0	47.0	0.3191489361702128	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous	1.0	81.0	0.012345679012345678	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous	1.0	13.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous	5.0	34.0	0.14705882352941177	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		not seen							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous	0.0	23.0		ref				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous	0.0	9.0		ref				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	13.0	contig_00794	81.0	G	C	A157G	157.0	A157G	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous	17.0	46.0	0.3695652173913043	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous	1.0	78.0	0.01282051282051282	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous	1.0	12.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous	5.0	34.0	0.14705882352941177	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		not seen							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous	0.0	22.0		ref				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous	1.0	8.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	14.0	contig_00794	82.0	C	T	A157T	157.0	A157T	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous	36.0	48.0	0.75	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous	46.0	112.0	0.4107142857142857	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous	8.0	12.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous	18.0	37.0	0.4864864864864865	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous	15.0	31.0	0.4838709677419355	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous	5.0	9.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous	4.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	15.0	contig_00794	76.0	T	C	I159V	159.0	I159V	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous	49.0	62.0	0.7903225806451613	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous	202.0	264.0	0.7651515151515151	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous	28.0	33.0	0.8484848484848485	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous	83.0	101.0	0.8217821782178217	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous	55.0	71.0	0.7746478873239436	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fraction							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous	16.0	20.0	0.8	polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous	6.0	6.0		fixed_alt				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	16.0	contig_00794	70.0	G	A	L161L	161.0	L161L	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous	21.0	67.0	0.31343283582089554	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous	63.0	302.0	0.20860927152317882	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous	2.0	32.0	0.0625	low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous	27.0	117.0	0.23076923076923078	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous	15.0	86.0	0.1744186046511628	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous	9.0	18.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous	3.0	6.0		PSV_candidate				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	17.0	contig_00794	54.0	G	A	A166V	166.0	A166V	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous	25.0	61.0	0.4098360655737705	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous	148.0	308.0	0.4805194805194805	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous	23.0	31.0	0.7419354838709677	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous	52.0	120.0	0.43333333333333335	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous	46.0	86.0	0.5348837209302325	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous	4.0	18.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous	1.0	6.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	18.0	contig_00794	50.0	T	A	S167S	167.0	S167S	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous	26.0	61.0	0.4262295081967213	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous	97.0	308.0	0.31493506493506496	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous	7.0	31.0	0.22580645161290322	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous	46.0	120.0	0.38333333333333336	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous	22.0	86.0	0.2558139534883721	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous	10.0	18.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous	5.0	6.0		PSV_candidate				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	19.0	contig_00794	50.0	T	G	S167S	167.0	S167S′	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous	28.0	56.0	0.5	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous	94.0	301.0	0.3122923588039867	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous	8.0	22.0	0.36363636363636365	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous	46.0	118.0	0.3898305084745763	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous	24.0	89.0	0.2696629213483146	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous	11.0	19.0		polymorphic_single_copy				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous	5.0	6.0		PSV_candidate				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	20.0	contig_00794	47.0	G	C	N168K	168.0	N168K	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous	1.0	15.0		low_frequency				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous	17.0	63.0	0.2698412698412698	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous	1.0	4.0		low_depth				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous	12.0	28.0	0.42857142857142855	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fewer than 20 reads							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous	2.0	18.0		low_frequency				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous	0.0	4.0		low_depth				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous	2.0	2.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	21.0	contig_00794	20.0	C	T	A177A	177.0	A177A	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous	0.0	14.0		ref				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous	5.0	48.0	0.10416666666666667	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous	1.0	4.0		low_depth				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous	5.0	21.0	0.23809523809523808	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fewer than 20 reads							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous	1.0	17.0		low_frequency				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous	0.0	4.0		low_depth				
+C	SRR14668031	Zambian genomic run																		not assessed							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous	0.0	0.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L011	TSO45-type	22.0	contig_00794	16.0	C	A	V179F	179.0	V179F	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous	5.0	20.0	0.25	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous	50.0	117.0	0.42735042735042733	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous	8.0	14.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous	26.0	49.0	0.5306122448979592	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous	11.0	33.0	0.3333333333333333	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668031	Zambian genomic run																		not assessed							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous	0.0	0.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L014	TSO45-type	23.0	contig_00794	36317.0	C	T	T184I	184.0	T184I	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous	4.0	15.0		PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous	30.0	115.0	0.2608695652173913	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous	0.0	1.0		low_depth				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous	17.0	42.0	0.40476190476190477	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous	4.0	29.0	0.13793103448275862	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous	0.0	1.0		low_depth				
+C	SRR14668031	Zambian genomic run																		not assessed							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous	0.0	0.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L014	TSO45-type	24.0	contig_00794	36611.0	C	T	P210L	210.0	P210L	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous	0.0	8.0		ref				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous	3.0	28.0	0.10714285714285714	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous	0.0	5.0		ref				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fewer than 20 reads							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous	0.0	10.0		ref				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fewer than 20 reads							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous	1.0	9.0		low_depth				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous	0.0	1.0		low_depth				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous	0.0	1.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L047	TSO45-type	25.0	contig_01377	3693.0	T	G	V68G	68.0	V68G	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous	4.0	13.0		PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous	63.0	108.0	0.5833333333333334	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous	4.0	8.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fewer than 20 reads							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous	8.0	15.0		PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous	16.0	23.0	0.6956521739130435	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous	0.0	19.0		ref				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous	0.0	2.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L111	Tso31-like	26.0	contig_03884	2805.0	T	C	S127S	127.0	S127S	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fewer than 20 reads							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous	6.0	12.0		PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous	94.0	152.0	0.618421052631579	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous	3.0	6.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous	20.0	31.0	0.6451612903225806	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous	24.0	38.0	0.631578947368421	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous	0.0	17.0		ref				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous	0.0	2.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L111	Tso31-like	27.0	contig_03884	2831.0	C	T	T136I	136.0	T136I	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous	15.0	38.0	0.39473684210526316	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous	95.0	205.0	0.4634146341463415	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous	6.0	27.0	0.2222222222222222	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous	43.0	108.0	0.39814814814814814	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous	36.0	91.0	0.3956043956043956	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous	1.0	3.0		low_depth				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous	3.0	6.0		PSV_candidate				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	28.0	contig_04413	1046.0	C	T	E20K	20.0	E20K	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous	8.0	39.0	0.20512820512820512	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous	46.0	209.0	0.22009569377990432	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous	9.0	21.0	0.42857142857142855	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous	23.0	122.0	0.1885245901639344	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous	17.0	103.0	0.1650485436893204	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous	1.0	4.0		low_depth				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous	2.0	6.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	29.0	contig_04413	1034.0	G	A	R24W	24.0	R24W	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous	8.0	24.0	0.3333333333333333	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous	90.0	151.0	0.5960264900662252	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous	8.0	15.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous	46.0	74.0	0.6216216216216216	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous	46.0	69.0	0.6666666666666666	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous	3.0	6.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous	3.0	5.0		PSV_candidate				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	30.0	contig_04413	850.0	C	T	E25K	25.0	E25K	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous	7.0	32.0	0.21875	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous	42.0	166.0	0.25301204819277107	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous	3.0	30.0	0.1	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous	27.0	98.0	0.2755102040816326	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous	18.0	81.0	0.2222222222222222	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous	1.0	5.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous	1.0	5.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	31.0	contig_04413	820.0	G	A	L35F	35.0	L35F	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous	7.0	22.0	0.3181818181818182	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous	42.0	170.0	0.24705882352941178	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous	4.0	22.0	0.18181818181818182	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous	28.0	102.0	0.27450980392156865	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous	18.0	83.0	0.21686746987951808	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous	2.0	5.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous	1.0	5.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	32.0	contig_04413	813.0	A	T	L37H	37.0	L37H	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous	8.0	23.0	0.34782608695652173	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous	42.0	177.0	0.23728813559322035	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous	4.0	17.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous	29.0	108.0	0.26851851851851855	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous	15.0	79.0	0.189873417721519	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous	2.0	6.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous	1.0	5.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	33.0	contig_04413	807.0	C	A	G39V	39.0	G39V	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous	10.0	29.0	0.3448275862068966	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous	66.0	176.0	0.375	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous	12.0	32.0	0.375	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous	41.0	109.0	0.3761467889908257	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous	34.0	76.0	0.4473684210526316	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous	3.0	6.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous	2.0	5.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	34.0	contig_04413	802.0	G	C	P41A	41.0	P41A	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous	8.0	25.0	0.32	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous	38.0	177.0	0.21468926553672316	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous	4.0	24.0	0.16666666666666666	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous	30.0	110.0	0.2727272727272727	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous	9.0	62.0	0.14516129032258066	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous	1.0	3.0		low_depth				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous	1.0	5.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	35.0	contig_04413	789.0	T	G	K45T	45.0	K45T	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous	17.0	26.0	0.6538461538461539	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous	110.0	176.0	0.625	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous	13.0	24.0	0.5416666666666666	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous	71.0	111.0	0.6396396396396397	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous	39.0	65.0	0.6	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous	3.0	3.0		low_depth				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous	3.0	5.0		PSV_candidate				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	36.0	contig_04413	790.0	T	C	K45E	45.0	K45E	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous	21.0	30.0	0.7	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous	113.0	192.0	0.5885416666666666	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous	22.0	27.0	0.8148148148148148	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous	60.0	120.0	0.5	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous	39.0	71.0	0.5492957746478874	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous	5.0	7.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous	2.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	37.0	contig_04413	772.0	C	A	D51Y	51.0	D51Y	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous	10.0	34.0	0.29411764705882354	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous	43.0	204.0	0.2107843137254902	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous	10.0	19.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous	20.0	114.0	0.17543859649122806	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous	21.0	92.0	0.22826086956521738	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous	2.0	7.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous	0.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	38.0	contig_04413	740.0	T	G	K61N	61.0	K61N	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous	6.0	46.0	0.13043478260869565	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous	26.0	237.0	0.10970464135021098	sample_specific_in_collapsed				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous	1.0	28.0	0.03571428571428571	low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous	10.0	121.0	0.08264462809917356	low_frequency				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous	7.0	110.0	0.06363636363636363	low_frequency				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous	1.0	7.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous	1.0	7.0		low_frequency				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	39.0	contig_04413	710.0	A	G	S71S	71.0	S71S	synonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous	14.0	45.0	0.3111111111111111	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous	38.0	224.0	0.16964285714285715	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fraction							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous	7.0	28.0	0.25	PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous	36.0	103.0	0.34951456310679613	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous	30.0	106.0	0.2830188679245283	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous	6.0	13.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous	3.0	6.0		PSV_candidate				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	40.0	contig_04413	691.0	T	C	T78A	78.0	T78A	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift	18.0	47.0	0.3829787234042553	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		not seen							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift	0.0	118.0		ref				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift	4.0	16.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift	13.0	67.0	0.19402985074626866	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift	7.0	55.0	0.12727272727272726	library_discordant_in_collapsed				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift	6.0	12.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift	0.0	4.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	41.0	contig_04413	682.0	G	GCTCAATTTCGC	ins11bp@aa81	81.0	81fs	frameshift								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous	8.0	45.0	0.17777777777777778	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous	40.0	111.0	0.36036036036036034	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous	4.0	14.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous	10.0	62.0	0.16129032258064516	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous	11.0	54.0	0.2037037037037037	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous	2.0	13.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous	1.0	3.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	42.0	contig_04413	675.0	A	T	L83H	83.0	L83H	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift	19.0	46.0	0.41304347826086957	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		not seen							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift	0.0	95.0		ref				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift	4.0	13.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift	13.0	58.0	0.22413793103448276	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift	7.0	49.0	0.14285714285714285	library_discordant_in_collapsed				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift	6.0	13.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift	0.0	3.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	43.0	contig_04413	667.0	CATAGCCAAGAA	C	del11bp@aa85	85.0	85fs	frameshift								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous	7.0	44.0	0.1590909090909091	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous	44.0	120.0	0.36666666666666664	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous	4.0	13.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous	10.0	59.0	0.1694915254237288	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous	11.0	53.0	0.20754716981132076	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous	2.0	13.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous	1.0	3.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	44.0	contig_04413	670.0	A	G	Y85H	85.0	Y85H	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous	17.0	42.0	0.40476190476190477	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous	3.0	121.0	0.024793388429752067	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous	4.0	13.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous	14.0	64.0	0.21875	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous	9.0	55.0	0.16363636363636364	library_discordant_in_collapsed				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous	6.0	13.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous	0.0	3.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	45.0	contig_04413	664.0	G	T	R87S	87.0	R87S	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous	19.0	44.0	0.4318181818181818	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous	7.0	129.0	0.05426356589147287	low_frequency				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous	4.0	13.0		PSV_candidate				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous	15.0	62.0	0.24193548387096775	library_discordant_in_collapsed				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous	8.0	49.0	0.16326530612244897	library_discordant_in_collapsed				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous	6.0	13.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous	0.0	3.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	46.0	contig_04413	660.0	G	A	A88V	88.0	A88V	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous	21.0	41.0	0.5121951219512195	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous	54.0	184.0	0.29347826086956524	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous	1.0	17.0		low_frequency				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous	28.0	83.0	0.3373493975903614	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous	20.0	63.0	0.31746031746031744	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous	2.0	13.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous	0.0	3.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	47.0	contig_04413	652.0	C	T	E91K	91.0	E91K	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous	8.0	38.0	0.21052631578947367	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous	17.0	107.0	0.1588785046728972	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous	1.0	2.0		low_depth				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous	12.0	68.0	0.17647058823529413	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous	4.0	36.0	0.1111111111111111	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous	2.0	12.0		low_frequency				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous	0.0	1.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	48.0	contig_04413	563.0	A	T	H120Q	120.0	H120Q	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous	20.0	36.0	0.5555555555555556	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous	45.0	112.0	0.4017857142857143	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous	0.0	1.0		low_depth				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous	33.0	67.0	0.4925373134328358	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous	8.0	34.0	0.23529411764705882	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous	6.0	12.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous	0.0	1.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	49.0	contig_04413	559.0	G	A	P122S	122.0	P122S	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous	16.0	31.0	0.5161290322580645	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous	47.0	107.0	0.4392523364485981	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous	0.0	4.0		low_depth				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous	31.0	68.0	0.45588235294117646	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous	10.0	42.0	0.23809523809523808	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous	5.0	7.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous	0.0	1.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	50.0	contig_04413	525.0	C	T	R133Q	133.0	R133Q	nonsynonymous								
+C	SRR522869	Mexican reference genotype, 454 Titanium																		fraction							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous	13.0	27.0	0.48148148148148145	PSV_candidate				
+C	SRR524725	Mexican genotype A, GA IIx																		fraction							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous	50.0	111.0	0.45045045045045046	PSV_candidate				
+C	SRR522868	Mexican pool, 454 GS20																		fewer than 20 reads							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous	0.0	4.0		low_depth				
+C	SRR646564	Peruvian genotype 1, HiSeq paired-end																		fraction							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous	34.0	66.0	0.5151515151515151	PSV_candidate				
+C	SRR650708	Peruvian genotype 1, HiSeq mate-pair																		fraction							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous	11.0	42.0	0.2619047619047619	PSV_candidate				
+C	SRR644531	Peruvian genotype 2, 454																		fewer than 20 reads							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous	4.0	7.0		PSV_candidate				
+C	SRR14668031	Zambian genomic run																		fewer than 20 reads							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous	0.0	1.0		low_depth				
+C	SRR14668032	Zambian egg library 1																		not assessed							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous								
+C	SRR14668033	Zambian egg library 2																		not assessed							L119	TSO45-type	51.0	contig_04413	508.0	G	C	H139D	139.0	H139D	nonsynonymous								
+C																																										coding sites at the named loci other than TSOL18 and TSOL16	58.0	52.0	L011, L014, L047, L111, L119

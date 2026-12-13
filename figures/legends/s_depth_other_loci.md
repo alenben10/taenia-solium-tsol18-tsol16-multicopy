@@ -1,0 +1,3 @@
+**Read depth along the *TSOL16* contig and the contig of *Tso31* and the *TSO45* genes**
+
+(A, B) contig_02541, carrying *TSOL16A* (A), and contig_00794, carrying *Tso31*, the *Tso31*-like locus and two *TSO45*-type loci (B). Read depth per window (200 bp for Illumina, 500 bp for 454 libraries) relative to each library's single-copy depth (dashed line at 1) in the five *Taenia solium* libraries usable for depth, drawn as in {ref:locus.B}; GC row, window GC with the genome mean dotted; genes as exon–intron glyphs of the selected gene models. Grey band in B, the stretch without reads in both Peruvian genotype 1 libraries: the *Tso31*-like locus is deleted in that genotype. Copies per haploid genome: {ref:copy_number.A}.

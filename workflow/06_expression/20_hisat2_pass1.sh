@@ -21,7 +21,7 @@
 # Usage: 20_hisat2_pass1.sh [RUN ...]     (default: all included runs)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/adhesome-quant/bin; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin; export PATH="$ENVBIN:$PATH"
 NPAIRS="${NPAIRS:-10000000}"; PAUSE="${PAUSE:-20}"
 IDX="$ROOT/data/antigen_family/rnaseq/idx/tsol_wbps"
 OUT="$ROOT/data/rnaseq/hisat2/pass1"; mkdir -p "$OUT" "$ROOT/data/rnaseq/hisat2/logs"   # loop logs go to hisat2/logs/

@@ -28,7 +28,7 @@ GS = ROOT / "data/antigen_family/genome_search"; LO = ROOT / "data/antigen_famil
 O = ROOT / "data/antigen_family/curation"; O.mkdir(parents=True, exist_ok=True)
 TS = ["tsol_wbps", "tsol_mex", "tsol_hua", "tsol_pun"]
 TSOL_CDNA = {"O96346": "TSOL18", "Q867R3": "TSOL16A", "Q868Z6": "TSOL16B", "Q9BH49": "TSO45-1A", "Q9BKD5": "TSO45-1B",
-             "Q9BKD7": "TSO45-4B", "Q9BKD3": "TSO45-4B(gene)", "Q9BKD8": "TSO45-5A", "Q9BKD9": "TSO45-3A",
+             "Q9BKD7": "TSO45-4B", "Q9BKD3": "TSO45-4(gene record AF267124)", "Q9BKD8": "TSO45-5A", "Q9BKD9": "TSO45-3A",
              "Q9BKE0": "TSO45-2A", "Q9BKD6": "TSO45-5B", "Q8MUF7": "TSO45W-A12", "Q08EV8": "Tso31a",
              "Q08EV7": "Tso31b", "Q08EV6": "Tso31c", "Q08EV5": "Tso31d"}
 for a in ["Q8MUG3", "Q8MUG4", "Q8MUG5", "Q8MUG6", "Q8MUH0", "Q8MUH1", "Q8MUH2"]:

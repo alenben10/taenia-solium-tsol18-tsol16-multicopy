@@ -1,0 +1,5 @@
+dataset	search	n_target_sequences	n_orfs_searched	n_orfs_with_hit	n_alignments	pass1_max_seqs	pass1_n_orfs_saturated	pass2_n_orfs_researched	pass2_max_seqs	pass2_alignments_gained	max_hits_per_orf_final	max_hits_among_not_researched	deepest_accepted_rank_among_not_researched	saturation_rule	orfs_with_hit_not_researched	orfs_hitless	frac_orfs_with_hit_saturated
+tsol_wbps	tsol_wbps_c50	444769	2488792	24126	4487312	4000	1516	1516	444769	2071974	36916	1492	1999	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	22610	2464666	0.0628
+tsol_mex	tsol_mex_c50	444769	2643628	25701	4554641	4000	1657	1657	444769	2075317	36916	1492	1999	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	24044	2617927	0.0645
+tsol_hua	tsol_hua_c50	444769	2320762	22849	4423733	4000	1464	1464	444769	2053463	36916	1492	1999	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	21385	2297913	0.0641
+tsol_pun	tsol_pun_c50	444769	2362006	23223	4440344	4000	1489	1489	444769	2048498	36916	1492	1999	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	21734	2338783	0.0641

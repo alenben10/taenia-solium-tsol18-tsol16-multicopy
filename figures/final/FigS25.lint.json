@@ -1,0 +1,207 @@
+{
+ "figure_id": "FigS25",
+ "script": "workflow/18_figures/figS_comparator_onca_genes.py",
+ "script_sha256": "b6610935d938f2de3e7b8ce3387c86af43b832147487a8900a5e87c1d9d4729f",
+ "width_mm": 170.0,
+ "height_mm": 140.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   4.0,
+   14.4
+  ],
+  "words": 44,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "oncA-like FnIII group, T. multiceps",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "oncA-like FnIII group, T. multiceps (continued)",
+    "words": 6,
+    "kind": "head"
+   },
+   {
+    "text": "oncA-like FnIII group, E. multilocularis",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "oncA-like FnIII group, E. granulosus",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 0",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "0 TPM",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "excluded run",
+    "words": 2,
+    "kind": "text"
+   }
+  ],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/xspecies_expression/fig_family_stage_data.tsv",
+   "sha256": "f5463e85bc24f3b08259d975c63b60674b8c684bb64da27db3b68f7b1d5c360d",
+   "mtime": 1797176155.8153968
+  },
+  {
+   "path": "results/xspecies_expression/family_calls_by_revised_class.tsv",
+   "sha256": "7817c15b6d2dd909ec89510a1e126dc1b615ff38c9f3c7a7e30b1f79893fdd19",
+   "mtime": 1797176153.9643075
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  },
+  {
+   "path": "results/antigen_family/phylogeny_r1_tips.tsv",
+   "sha256": "845937e488f8ba1e550792de7277dd1ae668b2503b5181d5103c7be389cf2939",
+   "mtime": 1797158425.1472719
+  }
+ ],
+ "files": {
+  "data": "FigS25_data.tsv",
+  "pdf": "FigS25.pdf",
+  "svg": "FigS25.svg",
+  "png": "FigS25.png",
+  "tif": "FigS25.tif"
+ },
+ "data_sha256": "05eed507698339b73217066cc723a10b75951eab5bad609ff20000aa61ce1b07",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS25.grey.png",
+  "protan": "previews/FigS25.protan.png",
+  "deutan": "previews/FigS25.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

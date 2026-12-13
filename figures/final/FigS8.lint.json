@@ -1,0 +1,192 @@
+{
+ "figure_id": "FigS8",
+ "script": "workflow/18_figures/figS_genome_collapse.py",
+ "script_sha256": "98b52168b574b0714c9cabaae5ab3eb2de48bb1026073639cd245bece04a1704",
+ "width_mm": 170.0,
+ "height_mm": 170.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 13.3,
+  "smallest_area_mm": [
+   30.6,
+   12.2
+  ],
+  "words": 30,
+  "max_annotation_words": 8,
+  "counted_texts": [
+   {
+    "text": "range, four interpretable libraries other than GA IIx",
+    "words": 8,
+    "kind": "key"
+   },
+   {
+    "text": "their median",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Mexican genotype A, GA IIx",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "21-mer estimates (range: two peak definitions; ploidy 1 and 2)",
+    "words": 8,
+    "kind": "key"
+   },
+   {
+    "text": "assembled",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "collapse threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "collapsed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1 copy",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Genome size",
+    "words": 2,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   5
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text '21-mer estimates (range: two peak defini'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'description'",
+   "message": "value 'Peru genotype 1 HiSeq 2000 PE 2x104, FULL run streamed raw f': country_genotype: \"Peru genotype\" in \"Peru genotype 1 HiSeq 2000 PE 2x104, FULL run streamed raw from the .sra (untrimmed)\": write \"Mexican \u2026\" / \"Peruvian \u2026\" genotype; assemblies by accession"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'description'",
+   "message": "value 'Peru genotype 1 HiSeq 2000 mate-pair, 30 M-pair fastp-trimme': country_genotype: \"Peru genotype\" in \"Peru genotype 1 HiSeq 2000 mate-pair, 30 M-pair fastp-trimmed subsample (mate-pair junction chimeras; low coverage)\": write \"Mexican \u2026\" / \"Peruvian \u2026\" genotype; assemblies by accession"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.0,
+   "source": "window size (1 kb) of the read team's genome-wide windows"
+  },
+  {
+   "value": 21.0,
+   "source": "k of the read team's whole-read spectra (kmer_spectrum_summary column k)"
+  },
+  {
+   "value": 1.5,
+   "source": "collapse threshold of the study (consistency_rules section 4)"
+  },
+  {
+   "value": 5.0,
+   "source": "lower edge of the overflow bar: the read team's histogram ends at 5"
+  },
+  {
+   "value": 1.0,
+   "source": "reference multiples of the single-copy k-mer multiplicity"
+  },
+  {
+   "value": 2.0,
+   "source": "reference multiples of the single-copy k-mer multiplicity"
+  },
+  {
+   "value": 4.0,
+   "source": "reference multiples of the single-copy k-mer multiplicity"
+  },
+  {
+   "value": 5.0,
+   "source": "reference multiples of the single-copy k-mer multiplicity"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/fig_window_ratio_hist_data.tsv",
+   "sha256": "f7ae5701f5225d5e62929c3db0a4bcec5bad37543e0b8b344316742bbe5ae2a3",
+   "mtime": 1797176718.9346035
+  },
+  {
+   "path": "results/read_based/collapsed_summary.tsv",
+   "sha256": "2d262a563d9c5a28818505d37276d60f23fa12d37ab244516283f4d485bfa1fe",
+   "mtime": 1797176718.924603
+  },
+  {
+   "path": "results/read_based/r2_collapsed_composition.tsv",
+   "sha256": "7052a6143782ad86b38a9dc0df60b49825fa1cdb3883d0624187954a689ea0e4",
+   "mtime": 1797176914.6983862
+  },
+  {
+   "path": "results/read_based/r2_kmer_spectrum_histo.tsv",
+   "sha256": "be993e7ad6f3b6ab85b57c5c3fe719e5a2f4b4e0f3d34ec6ae0218ebf8006547",
+   "mtime": 1797176909.1758163
+  },
+  {
+   "path": "results/read_based/r2_kmer_spectrum_summary.tsv",
+   "sha256": "b822d0e67b813732d443ceed143d9d6f4073d786852eefbfade6c292e7d3c91d",
+   "mtime": 1797176909.1778164
+  },
+  {
+   "path": "results/read_based/r2_genomescope_fits.tsv",
+   "sha256": "151f00d2ecd95ef8c9e9e113852e12a8dccaabef6480cbbbf70edc54f578b5f5",
+   "mtime": 1797176909.1788166
+  },
+  {
+   "path": "results/read_based/r2_key_numbers.tsv",
+   "sha256": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d",
+   "mtime": 1797177109.3055143
+  }
+ ],
+ "files": {
+  "data": "FigS8_data.tsv",
+  "pdf": "FigS8.pdf",
+  "svg": "FigS8.svg",
+  "png": "FigS8.png",
+  "tif": "FigS8.tif"
+ },
+ "data_sha256": "9bd91a083a4f2611d04e06c367877d4f3d20c6599b5cf44c2dad5b87ccf6f40e",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS8.grey.png",
+  "protan": "previews/FigS8.protan.png",
+  "deutan": "previews/FigS8.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

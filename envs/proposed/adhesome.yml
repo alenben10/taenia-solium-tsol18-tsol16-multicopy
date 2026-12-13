@@ -46,3 +46,4 @@ dependencies:
   - minimap2=2.28           # 11_integration join_loci.py:55, 01_validate_crosswalk.py:53, 09_inventory_manifest.py:105;
                             # 04_loci_next/cross_assembly.py; 10 42_synteny.py:56, 37_extra_species_raw.py:129 (adhesome-antigen)
   - samtools=1.21           # 10 13_rnaseq_support.py:20, 26/29/06_call_loci/fig_maps; 14 31_egg_bam_evidence.py:32 (adhesome-antigen)
+  - pyyaml=6.0.2            # tests/v2/test_repo_paths.py::test_pyyaml_and_fallback_agree (skipped without it); added round 2 (S3-23)

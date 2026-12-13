@@ -1,0 +1,47 @@
+{
+ "product_id": "TableS2",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "nomenclature_synonyms",
+   "path": "results/integrated/gene_models/nomenclature_synonyms.tsv",
+   "kind": "tsv",
+   "sha256": "e53fd4850e91126a70aeecd893c8496828e67c74a0f583eb53ab63dd66d4717f",
+   "mtime": "2026-12-13T11:04:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/11_integration/gene_models/e07_nomenclature.py"
+  },
+  {
+   "name": "wording_rules",
+   "path": "results/integrated/gene_models/nomenclature_wording_rules.tsv",
+   "kind": "tsv",
+   "sha256": "1aa69ecdaa7f3f6a43d9681aa105663fa71f0a18507839bab9bab64de69de398",
+   "mtime": "2026-12-13T11:04:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/11_integration/gene_models/e07_nomenclature.py"
+  }
+ ],
+ "notes": [
+  "TableS2: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_nomenclature.py",
+ "time": "2026-12-13T11:20:04-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS2.docx",
+  "tables/TableS2.lint.json",
+  "tables/TableS2.md",
+  "tables/TableS2.tsv"
+ ],
+ "superseded": []
+}

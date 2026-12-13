@@ -21,7 +21,13 @@ import pytest
 sys.dont_write_bytecode = True
 
 REPO = Path(__file__).resolve().parent
+# Legacy tests BEFORE the relocation of S3-12 (tests/test_*.py + tests/conftest.py). After
+# workflow/repo_tools/relocate_legacy_2024.sh --execute they live in legacy/2024/tests, a self-contained pytest
+# project with its own pytest.ini and conftest.py (run: `pytest legacy/2024` or `make test-legacy`); the hooks
+# below then find no legacy file and do nothing. The default v2 collection never imports src/ or analysis/
+# (tests/v2/test_legacy_independence.py).
 LEGACY_TEST_DIR = REPO / "tests"
+RELOCATED_LEGACY_DIR = REPO / "legacy" / "2024"
 
 
 def _is_legacy_test_file(path: Path) -> bool:
@@ -65,6 +71,15 @@ def pytest_ignore_collect(collection_path, config):
         _bind_legacy_conftest_module()
         return None
     return True
+
+
+def pytest_configure(config):
+    if (os.environ.get("ADHESOME_RUN_LEGACY") == "1" and (RELOCATED_LEGACY_DIR / "pytest.ini").is_file()
+            and not any(LEGACY_TEST_DIR.glob("test_*.py"))):
+        config.issue_config_time_warning(pytest.PytestConfigWarning(
+            "ADHESOME_RUN_LEGACY=1: the 2024 tests were relocated to legacy/2024/ (S3-12); run them with "
+            "`pytest legacy/2024` (own pytest.ini) or `make test-legacy`. This run collects the v2 tests only."),
+            stacklevel=2)
 
 
 def pytest_collection_modifyitems(config, items):

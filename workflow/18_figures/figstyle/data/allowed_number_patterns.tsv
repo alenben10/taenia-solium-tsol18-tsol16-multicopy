@@ -1,0 +1,30 @@
+id	pattern	note
+platform_454	\b454(?: GS20| GS FLX| Titanium)?\b	sequencing platform name
+platform_gs20	\bGS20\b|\bGS FLX\b	sequencing platform name
+platform_hiseq	\bHiSeq 2000\b	sequencing platform name
+platform_bgiseq	\bBGISEQ-500\b	sequencing platform name
+platform_gaiix	\bGA IIx\b	sequencing platform name
+log_scale	\blog(?:2|10)\b	log2 / log10 in axis titles
+log_tpm	log(?:2|10) ?\(TPM \+ 1\)	the standard expression scale
+tpm_plus_one	\(TPM \+ 1\)	the standard expression scale
+zero_not_detected	(?:^|(?<=[\s(;]))0 = (?:not detected|measured zero)	key text of zero cells
+per_10000	\bper 10,000 (?:gene models|genes)\b	normalisation of the species matrix
+wbps19	\bWBPS ?19\b	WormBase ParaSite release
+fn3	\bFn ?III\b	FnIII domain name
+k_mer	\bk-mers?\b	k-mer
+stage_6h	\b6 h in culture\b	stage vocabulary (consistency_rules section 5)
+stage_24_48h	\b24–48 h\b	stage vocabulary
+stage_120h	\b120 h\b	stage vocabulary
+stage_4wk	\b4 weeks in vivo\b	stage vocabulary
+egg_library	\begg library [12]\b	library vocabulary
+genotype_number	\bgenotype [12]\b	library vocabulary (Peruvian genotype 1 / 2)
+domain_number	\bdomain [12]\b|\bd[12]\b	unit names (45W d1, Tso31 d2)
+antigen_names	\b(?:TSOL|TSO|Tso|TSA|To|Tm|TPO|EG|EM|HP)-?\d+[A-Za-z0-9]*(?:-\d+[A-Za-z]?)?\b	protein, gene and transcript names (TSOL18, TSO45-1A, Tso31a, EG95, TSA-18)
+type_names	\b(?:18K|16K|45W)\b	type names
+accession_runs	\b(?:SRR|ERR|DRR)\d+\b	read-run accessions
+accession_assembly	\bGC[AF]_\d+\.\d+\b	assembly accessions
+accession_genbank	\b[A-Z]{1,2}\d{5,6}\.\d+\b	GenBank accessions (AF017788.1)
+accession_wbps	\bTsM_\d+\b	WormBase ParaSite gene IDs
+contig	\bcontig_\d+\b	contig names without prefix
+bioproject	\bPRJNA\d+\b	BioProject accession
+aa_change	\b[ACDEFGHIKLMNPQRSTVWY]\d{1,4}[ACDEFGHIKLMNPQRSTVWY]?\b	amino-acid changes and positions (H69Y, Y69, T37M)

@@ -1,0 +1,2 @@
+# Known stale outputs (ratchet of workflow/repo_tools/check_outputs_consistency.py; S3-04/S3-05). EMPTIED by the final integration (R, 2026-12-13) after the in-place regeneration: the data-side strict pass (--exclude-prefix figures/ --exclude-prefix tables/) finds 0 violations; --strict requires this list to stay empty. The figure team's own rows (figures/**, tables/**) are checked by its run without --exclude-prefix (REPORT_R.md lists them).
+check_id	file	detail	reason	owner	to_be_fixed_by

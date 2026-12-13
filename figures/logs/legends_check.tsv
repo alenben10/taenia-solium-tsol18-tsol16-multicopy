@@ -1,0 +1,67 @@
+key	new_id	level	message
+design	Fig1	WARN	260 words (target 60-150)
+design	Fig1	INFO	260 words; title 14; letters ABC; keys -
+locus	Fig2	WARN	296 words (target 60-150)
+locus	Fig2	INFO	296 words; title 15; letters ABCD; keys r2read_tsol18_unit_length_bp
+unit_species	Fig3	WARN	285 words (target 60-150)
+unit_species	Fig3	INFO	285 words; title 14; letters ABCDEF; keys -
+copy_number	Fig4	WARN	300 words (target 60-150)
+copy_number	Fig4	INFO	300 words; title 15; letters ABCDE; keys -
+family	Fig5	WARN	295 words (target 60-150)
+family	Fig5	INFO	295 words; title 13; letters ABC; keys r2_recall_TaeHym_boot95_pct, r2_recall_TaeHym_point_pct
+gene_models	Fig6	WARN	298 words (target 60-150)
+gene_models	Fig6	WARN	numbers not in the plotted data: 15.2
+gene_models	Fig6	INFO	298 words; title 13; letters ABC; keys -
+stage_tsol	Fig7	WARN	265 words (target 60-150)
+stage_tsol	Fig7	WARN	numbers not in the plotted data: 3.6
+stage_tsol	Fig7	INFO	265 words; title 12; letters ABC; keys oaf_members__tsol_wbps
+stage_taeniids	Fig8	WARN	223 words (target 60-150)
+stage_taeniids	Fig8	INFO	223 words; title 12; letters -; keys -
+graphical_abstract	GraphicalAbstract	INFO	58 words; title 7; letters -; keys -
+s_contigs	FigS1	WARN	126 words (target 30-120)
+s_contigs	FigS1	INFO	126 words; title 14; letters AB; keys -
+s_depth_other_loci	FigS2	INFO	116 words; title 15; letters AB; keys -
+s_library_gc	FigS3	WARN	174 words (target 30-120)
+s_library_gc	FigS3	INFO	174 words; title 15; letters ABC; keys -
+s_longread	FigS4	WARN	186 words (target 30-120)
+s_longread	FigS4	INFO	186 words; title 15; letters AB; keys -
+s_copy_number_named_oaf	FigS5	WARN	162 words (target 30-120)
+s_copy_number_named_oaf	FigS5	INFO	162 words; title 12; letters -; keys -
+s_copy_number_onca	FigS6	INFO	115 words; title 9; letters -; keys -
+s_family_dosage	FigS7	WARN	184 words (target 30-120)
+s_family_dosage	FigS7	INFO	184 words; title 13; letters -; keys -
+s_genome_collapse	FigS8	WARN	179 words (target 30-120)
+s_genome_collapse	FigS8	INFO	179 words; title 13; letters ABC; keys r2read_assembly_size_Mb, r2read_depth_implied_genome_five, r2read_headline_genome_size_genomescope2_Mb, r2read_headline_genome_size_kmer_Mb
+s_read_variants	FigS9	WARN	186 words (target 30-120)
+s_read_variants	FigS9	INFO	186 words; title 15; letters AB; keys -
+s_xsp_copy_number	FigS10	WARN	191 words (target 30-120)
+s_xsp_copy_number	FigS10	WARN	numbers not in the plotted data: 97.5
+s_xsp_copy_number	FigS10	INFO	191 words; title 15; letters AB; keys -
+s_boundary	FigS11	WARN	152 words (target 30-120)
+s_boundary	FigS11	INFO	152 words; title 12; letters ABC; keys -
+s_boundary_grid	FigS12	INFO	86 words; title 13; letters -; keys -
+s_embedding	FigS13	INFO	95 words; title 5; letters -; keys -
+s_structure	FigS14	WARN	134 words (target 30-120)
+s_structure	FigS14	INFO	134 words; title 12; letters ABC; keys -
+s_stable_groups	FigS15	WARN	169 words (target 30-120)
+s_stable_groups	FigS15	INFO	169 words; title 9; letters -; keys -
+s_recall	FigS16	WARN	161 words (target 30-120)
+s_recall	FigS16	INFO	161 words; title 12; letters ABC; keys -
+s_synteny_arrays	FigS17	WARN	183 words (target 30-120)
+s_synteny_arrays	FigS17	INFO	183 words; title 12; letters ABCD; keys -
+s_family_screen	FigS18	WARN	169 words (target 30-120)
+s_family_screen	FigS18	INFO	169 words; title 11; letters ABC; keys -
+s_adhesion_census	FigS19	WARN	178 words (target 30-120)
+s_adhesion_census	FigS19	WARN	numbers not in the plotted data: 10,000
+s_adhesion_census	FigS19	INFO	178 words; title 9; letters -; keys -
+s_other_gene_structures	FigS20	WARN	134 words (target 30-120)
+s_other_gene_structures	FigS20	WARN	numbers not in the plotted data: 19
+s_other_gene_structures	FigS20	INFO	134 words; title 14; letters -; keys -
+s_egg_calibration	FigS21	WARN	161 words (target 30-120)
+s_egg_calibration	FigS21	INFO	161 words; title 10; letters ABC; keys -
+s_rnaseq_qc	FigS22	INFO	106 words; title 7; letters ABCD; keys rnaseq_runs
+s_adhesion_expression	FigS23	WARN	145 words (target 30-120)
+s_adhesion_expression	FigS23	INFO	145 words; title 11; letters ABC; keys -
+s_comparator_oaf_genes	FigS24	WARN	138 words (target 30-120)
+s_comparator_oaf_genes	FigS24	INFO	138 words; title 13; letters -; keys -
+s_comparator_onca_genes	FigS25	INFO	97 words; title 12; letters -; keys -

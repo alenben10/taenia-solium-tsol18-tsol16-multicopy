@@ -1,0 +1,10 @@
+--- a/results/loci/loci_validation/negctrl_design.md
++++ b/results/loci/loci_validation/negctrl_design.md
+@@ -1,6 +1,6 @@
+ # Negative control for search + locus calling (R3-09 / M5 item 4) — CPU designs actually run
+ 
+-All runs CPU only (`--gpu 0`, `CUDA_VISIBLE_DEVICES=""`), MMseqs2 ae60ef69 (`/home/berg/bin/mmseqs`),
++All runs CPU only (`--gpu 0`, `CUDA_VISIBLE_DEVICES=""`), MMseqs2 ae60ef69 (`$ADHESOME_TOOL_MMSEQS`, the GPU build of envs/EXTERNAL_TOOLS.md),
+ ≤ 2 threads in total, while the production GPU driver was running. The definitive production-equivalent
+ control (GPU, full library) is scripted but NOT run: `workflow/03_search_next/negative_control_gpu.sh`.
+ 

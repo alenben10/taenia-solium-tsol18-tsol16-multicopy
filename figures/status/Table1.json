@@ -1,0 +1,134 @@
+{
+ "product_id": "Table1",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "public_data_accessions",
+   "path": "manifests/public_data_accessions.tsv",
+   "kind": "tsv",
+   "sha256": "0fb109caaeea644ac61f8e90302e0b46eab1ef853b964cd1888199eaa361535c",
+   "mtime": "2026-12-13T10:56:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/repo_tools/build_public_data_accessions.py (WP2-D, S3-25)"
+  },
+  {
+   "name": "reads_provenance",
+   "path": "results/read_based/reads_provenance.tsv",
+   "kind": "tsv",
+   "sha256": "beb3d1bcb5e053bc948e32fc33b5f3367654572d0707df5ef0bf8a4c9fa63643",
+   "mtime": "2026-12-12T03:50:55-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/01_provenance.py"
+  },
+  {
+   "name": "sample_baselines",
+   "path": "results/read_based/sample_baselines.tsv",
+   "kind": "tsv",
+   "sha256": "87600afb47550a0260ec807f6fd7df4f89ab41a60c199135e4d553147d16fa40",
+   "mtime": "2026-12-13T10:39:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "collapsed_summary",
+   "path": "results/read_based/collapsed_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2d262a563d9c5a28818505d37276d60f23fa12d37ab244516283f4d485bfa1fe",
+   "mtime": "2026-12-13T10:45:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "rnaseq_samples",
+   "path": "manifests/rnaseq_samples.tsv",
+   "kind": "tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": "2026-12-11T23:33:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/build_manifest.py"
+  },
+  {
+   "name": "assembly_completeness_tsol",
+   "path": "results/assembly_qc/completeness.tsv",
+   "kind": "tsv",
+   "sha256": "3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5",
+   "mtime": "2026-12-11T18:50:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/07_run/summarize_completeness.py"
+  },
+  {
+   "name": "tsol18_locus_variants",
+   "path": "results/read_based/r2_fig_tsol18_locus_variants.tsv",
+   "kind": "tsv",
+   "sha256": "a0b08ec47e4c7ad0a7e1c075bec472fd02dfa156d8cb8ef773594b2c174ba70e",
+   "mtime": "2026-12-13T10:48:37-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/44_fig_tsol18_locus_data.py"
+  },
+  {
+   "name": "published_variant_read_support",
+   "path": "results/read_based/published_variant_read_support.tsv",
+   "kind": "tsv",
+   "sha256": "3a020da4eecf24b311010d10b13aa60ad6e2813d9ec2f9f4b08106744b94d898",
+   "mtime": "2026-12-13T10:48:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/33_summaries.py"
+  },
+  {
+   "name": "zambia_library_characterisation",
+   "path": "results/read_based/r2_zambia_library_characterisation.tsv",
+   "kind": "tsv",
+   "sha256": "d8823ab2b97309d479a13eb10baca56b849cbf9d9997e9ba51662d5b8bf91cd9",
+   "mtime": "2026-12-12T15:48:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04)"
+  }
+ ],
+ "notes": [
+  "Table1: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/tables/t_material.py",
+ "time": "2026-12-13T11:20:01-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/Table1.docx",
+  "tables/Table1.lint.json",
+  "tables/Table1.md",
+  "tables/Table1_A.tsv",
+  "tables/Table1_B.tsv",
+  "tables/Table1_C.tsv"
+ ],
+ "superseded": []
+}

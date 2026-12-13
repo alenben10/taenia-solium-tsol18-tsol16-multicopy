@@ -1,7 +1,7 @@
 role	path	md5	rows_used	filter
-family_loci	results/antigen_family/family_loci.tsv	a8c52125971dbb06ae852daa169820b6	71	assembly_tag == tsol_wbps
+family_loci	results/antigen_family/family_loci.tsv	727d6604c099dbf4856345f588d5273f	71	assembly_tag == tsol_wbps
 family_loci_r1_additions	results/antigen_family/family_loci_r1_additions.tsv	5d13a74a41fa915c3a2359eb94b0a329	22	tag == tsol_wbps
-family_union_genes	results/antigen_family/family_union_genes.tsv	2190d06d8a7891254db4d3fda3b2293e	60	tag == tsol_wbps
+family_union_genes	config/frozen/family_membership.tsv	sha256:7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549 (freeze2)	60	tag == tsol_wbps (frozen membership, all classes)
 prerevision_v1 (locus list of the first run; frozen)	results/expression/splice_evidence/loci_v1.tsv	72ce53ac8a087b6e6a569cb14309b27d	90	all loci; 34 WBPS OAF genes, 18 oncA-like genes
-curated models	results/antigen_family/tsol_curated.gff3	f4f4bfb5c1f48a8aa29dd0997b1a000e		CDS of tsol_wbps_* transcripts
+curated models	results/antigen_family/tsol_curated.gff3	db57f2be2c9d486b5c035e23beddf228		CDS of tsol_wbps_* transcripts
 WBPS19 annotation	data/rnaseq/ref/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz	264bc2e0e3a261a177cbce227cdda328	12467	mRNA + nontranslating_CDS transcripts

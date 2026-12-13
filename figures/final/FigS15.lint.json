@@ -1,0 +1,315 @@
+{
+ "figure_id": "FigS15",
+ "script": "workflow/18_figures/figS_stable_groups.py",
+ "script_sha256": "d8c6db85eed5798d444c50b52053660f3bd9ca060fd00309ec62fe6f2b129772",
+ "width_mm": 170.0,
+ "height_mm": 190.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": null,
+  "words": 97,
+  "max_annotation_words": 10,
+  "counted_texts": [
+   {
+    "text": "units of the genus (of T. solium) in the row",
+    "words": 10,
+    "kind": "key"
+   },
+   {
+    "text": "18K type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "TPO18",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "single units: TSOL18, TSA-18, To18",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "all units: in 7/7 runs, criterion met in 6/7 (minimum UFBoot 92)",
+    "words": 9,
+    "kind": "text"
+   },
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL16A, TSOL16B, To16",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "45W type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL45-1A, TSO45-4 product, TSA-9, To45W (d2)",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "TSA-9, To45W (d1)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "single units: TSOL45-1A, TSO45-4 product (d1)",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "Tso31 type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Tso31a (d1)",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Tso31a (d2)",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "single units",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "EG95 type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "single units: EG95, EM95",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "oncB type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "oncB",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "OAF,",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "OAF,",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "OAF,",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "single units",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "oncA-like",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "single units",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "generic",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "FnIII",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Homo sapiens",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Homo sapiens",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "single units,",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Homo sapiens",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "published names",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n",
+    "words": 1,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   1
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'units of the genus (of $\\\\mathbfit{T.\\\\,so'",
+   "message": "10 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'all units: in 7/7 runs, criterion met in'",
+   "message": "9 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "97 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "figures/derived/figS5_collapsed_nodes.tsv",
+   "sha256": "e0c6c0f3edd315a58edabd0f74abac46917a9611048f38194ce4e49ccd4a3e6a",
+   "mtime": 1797177995.34213
+  },
+  {
+   "path": "figures/derived/figS5_collapsed_tree.nwk",
+   "sha256": "fe23b387afcb430b000042d8287cfdae45a31566ee68c0adad9ecb557af3a442",
+   "mtime": 1797177995.3301291
+  },
+  {
+   "path": "results/antigen_family/r2_phylogeny_stable_bipartitions.tsv",
+   "sha256": "370c9cb60d40bff784db1caed6c1681ec61925569e4a258f53609537cff53628",
+   "mtime": 1797100094.5389786
+  },
+  {
+   "path": "results/antigen_family/r2_phylogeny_reference_clade_checks.tsv",
+   "sha256": "bd70f5fbd3c32c46436dad6948a787584fefe6911837fe2ba62bd31d21d6a34e",
+   "mtime": 1797100094.7049866
+  },
+  {
+   "path": "results/antigen_family/r2_key_numbers.tsv",
+   "sha256": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+   "mtime": 1797158425.1474214
+  }
+ ],
+ "files": {
+  "data": "FigS15_data.tsv",
+  "pdf": "FigS15.pdf",
+  "svg": "FigS15.svg",
+  "png": "FigS15.png",
+  "tif": "FigS15.tif"
+ },
+ "data_sha256": "0c3367071f543009e77b6738b88d3996f63a09e2411a93594dc1506e77282fd8",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS15.grey.png",
+  "protan": "previews/FigS15.protan.png",
+  "deutan": "previews/FigS15.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

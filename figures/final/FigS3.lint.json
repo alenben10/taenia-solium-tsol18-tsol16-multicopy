@@ -1,0 +1,188 @@
+{
+ "figure_id": "FigS3",
+ "script": "workflow/18_figures/figS_library_gc.py",
+ "script_sha256": "c6866570812b0fa68d815eb272f417d43d03d05dc5368972b34a4b9baf1bf559",
+ "width_mm": 170.0,
+ "height_mm": 135.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 3,
+  "gutter_mm": 4.2,
+  "smallest_area_mm": [
+   40.5,
+   42.7
+  ],
+  "words": 29,
+  "max_annotation_words": 3,
+  "counted_texts": [
+   {
+    "text": "unit windows",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "flank windows",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "2.5\u201397.5% range",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "inter-quartile range",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "median",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "454 Titanium",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "HiSeq paired-end",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "454 GS20",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "HiSeq mate-pair",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "GA IIx",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1-kb windows",
+    "words": 2,
+    "kind": "head"
+   },
+   {
+    "text": "n",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Gene coding sequences",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "too few",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Family-locus coding sequences",
+    "words": 3,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   2,
+   3
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 2 are 4.2 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "2 keys in one figure (one key where possible): unit windows, flank windows; 2.5\u201397.5% range, inter-quartile range, median"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 2.5,
+   "source": "quantile levels of library_reproducibility (q2_5, q97_5)"
+  },
+  {
+   "value": 97.5,
+   "source": "quantile levels of library_reproducibility (q2_5, q97_5)"
+  },
+  {
+   "value": 1.0,
+   "source": "window size (1 kb) of the read team's genome-wide windows"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/gc_bias_curves.tsv",
+   "sha256": "da1ad5905e486c55d1216bfbfc7647a8c87b25ea20bf99fbf2d226f9f1034ed4",
+   "mtime": 1797176365.0494902
+  },
+  {
+   "path": "results/read_based/r2_gc_diagnostic_windows.tsv",
+   "sha256": "1f80afcfacd75b8c17a9de7a6d3717cb36a69f7529c84f99f2d4d64e1ee8825e",
+   "mtime": 1797104035.8461595
+  },
+  {
+   "path": "results/read_based/library_reproducibility.tsv",
+   "sha256": "a3b04fc5177c0ff108c5d5ede27a572c5ef21c86aef16a9ef7c1789c2304c334",
+   "mtime": 1797176724.418869
+  }
+ ],
+ "files": {
+  "data": "FigS3_data.tsv",
+  "pdf": "FigS3.pdf",
+  "svg": "FigS3.svg",
+  "png": "FigS3.png",
+  "tif": "FigS3.tif"
+ },
+ "data_sha256": "f8fef1259d3db98139784ffc0a87d0f8ac96f414c50231cab3f7e891248897ee",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS3.grey.png",
+  "protan": "previews/FigS3.protan.png",
+  "deutan": "previews/FigS3.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

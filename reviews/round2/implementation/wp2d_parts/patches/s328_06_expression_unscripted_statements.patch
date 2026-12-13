@@ -1,0 +1,33 @@
+--- a/workflow/06_expression/README.md
++++ b/workflow/06_expression/README.md
+@@ -116,8 +116,6 @@
+   inference label; revision 1 adds `pvalue_lfc1`, `padj_lfc1` (Wald test of |LFC| > 1) and `svalue` (ashr). `de_not_performed.tsv` gives the reasons where DE was impossible.
+ - `antigen_sanity_check.tsv` and `antigen_locus_vs_mRNA_rpm.tsv` hold the oncosphere-antigen
+   sanity check.
+-- `contamination_checks/egg_unassigned_reads_blast.txt` holds the BLAST check of
+-  unassigned egg reads.
+ - Revision 1 (egg evidence, DE definitions, host decoys): see the section "Revision round 1" below and
+   `results/expression/SUMMARY.md`.
+ 
+@@ -125,9 +123,9 @@
+ 
+ | Study | salmon mRNA mapping | Where the rest goes (contamination screen) |
+ |---|---|---|
+-| Activation (GSE288552) | 56.5–63.7 % | 13–16 % parasite genome outside gene models (introns/UTR), 4–9 % mtDNA, ≤0.2 % host, about 21–23 % unassigned. Unassigned reads are parasite reads that fail the default score threshold: re-mapping a sample with `--minScoreFraction 0.5/0.3` placed 65/83 % of them on *T. solium*, and <0.5 % on host. |
++| Activation (GSE288552) | 56.5–63.7 % | 13–16 % parasite genome outside gene models (introns/UTR), 4–9 % mtDNA, ≤0.2 % host, about 21–23 % unassigned. |
+ | Cyst types (GSE266860) | 17.4–26.5 % | **40–55 % parasite rRNA** (WBPS19 contigs scaffold_02185 = 18S, 88 % k-mer identity to *T. solium* 18S; contig_01891 = 28S-like). The library's rRNA depletion probes are human/mouse/rat, so parasite rRNA was not removed. Duplication is about 60 %. Racemose r1 (SRR28957005) has **12 % human reads**; all other runs have ≤0.1 % host. |
+-| Eggs (GSE175668) | **1.4–1.6 %** | About 81 % match neither parasite nor host; random reads BLAST to human gut bacteria (stool-derived eggs). About 17 % hit the parasite genome outside gene models. Fewer than 1 % of the parasite fragments on CDS exons are spliced (33–51 % in clean cyst libraries), so the TPM ≥ 1 count (about 3.5k genes per library) measures background, not expression; see "Revision round 1". |
++| Eggs (GSE175668) | **1.4–1.6 %** | About 81 % match neither parasite nor host. About 17 % hit the parasite genome outside gene models. Fewer than 1 % of the parasite fragments on CDS exons are spliced (33–51 % in clean cyst libraries), so the TPM ≥ 1 count (about 3.5k genes per library) measures background, not expression; see "Revision round 1". |
+ | China cysticercus (GSE84086) | 50.7 % | 31 % genome outside models, 8 % mtDNA, host 0.1 %. |
+ 
+ Strandedness inferred by salmon matches the protocols: activation ISR (about 85 % ISR, 0 % ISF),
+@@ -411,8 +409,7 @@
+    studies. Cross-study TPM summaries and tau are descriptive only.
+ 5. **Gene models.** The WBPS19 PRJNA170813 annotation comes from the 2013 Mexican-isolate genome
+    project. Its models are CDS-only, without UTRs, so reads overlapping UTRs or mis-modelled exons
+-   fail salmon's alignment score. This causes about 20 % unassigned reads in the activation
+-   study, and UTR-located spliced reads (e.g. the TSOL16A 3'-UTR intron) are not counted by gene-level salmon.
++   fail salmon's alignment score, and UTR-located spliced reads (e.g. the TSOL16A 3'-UTR intron) are not counted by gene-level salmon.
+    Salmon also collapsed 8 identical-sequence gene pairs.
+ 6. **Reference assembly.** Reads were mapped to the WBPS19 PRJNA170813 assembly. That is not the
+    assembly that some source studies used: GSE288552 used GCA_001870725.1, and GSE84086 used the

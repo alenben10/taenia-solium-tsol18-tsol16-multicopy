@@ -188,7 +188,9 @@ def test_check_rendered_ignores_tables():
 # ------------------------------------------------------------------ rendered document (round 1): wording and key status
 import re  # noqa: E402
 
-OUTD = D.parents[1] / "results" / "integrated"
+import outroot  # noqa: E402
+
+OUTD = outroot.integrated_dir()         # results/integrated, or the --outdir / ADHESOME_INTEGRATED_OUT tree of this run
 FORBIDDEN = [r"surface candidate", r"no host homologue", r"no human homologue", r"Taeniidae-restricted",
              r"taeniid-restricted", r"\babsent\b", r"egg-detected", r"egg-expressed", r"TSO45-4B", r"\bnovel\b",
              r"\bstriking\b", r"\breveals?\b", r"\bTier[ -]?1\b", r"drug target"]
@@ -257,12 +259,17 @@ def test_template_keys_exist_and_withdrawn_only_in_sections_5_6():
             k = m.group(1).strip()
             if k.startswith("TABLE:"):
                 continue
+            if k.startswith("r1old:"):          # round-1 value of a removed / changed key: section 5 only (renderer)
+                assert n == 5, (n, k)
+                continue
             if k not in K.index:
                 missing.append(k)
             elif K.status[k] == "withdrawn" and n not in (5, 6):
                 misplaced.append((n, k))
     assert missing == [] and misplaced == [], (missing, misplaced)
-    assert any(K.status[m.group(1)] == "withdrawn" for m in re.finditer(r"\{\{([^}:]+)\}\}", sec[5]))
+    # round 2: the withdrawn_r0__* / status-withdrawn keys were removed from key_numbers.tsv (key_numbers_removed.tsv);
+    # section 5 now quotes no withdrawn value - only the status check above remains (never outside sections 5 / 6)
+    assert not (K.status == "withdrawn").any() or any(K.status[m.group(1)] == "withdrawn" for m in re.finditer(r"\{\{([^}:]+)\}\}", sec[5]))
 
 
 def test_rendered_has_no_withdrawn_tier_table_or_stat_symbols():

@@ -32,7 +32,20 @@ BAMDIR = REPO / "data/reads/bam"
 
 FAMILY_LOCI = REPO / "results/antigen_family/family_loci.tsv"
 CURATED_GFF = REPO / "results/antigen_family/tsol_curated.gff3"
-ONCA = REPO / "results/antigen_family/proteome_oncA_like.tsv"
+# family membership: ONLY through the frozen-membership loader (workflow/lib/family_membership.py, S3-04)
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(REPO / "workflow" / "lib"))
+import family_membership as fm  # noqa: E402
+
+
+def onca_frame() -> pd.DataFrame:
+    """oncA-like unit-bearing genes (oncA_like_only + OAF_oncA_mixed), legacy proteome_oncA_like.tsv layout"""
+    return fm.onca_like_frame()
+
+
+def round1_loci(tag: str = "tsol_wbps") -> pd.DataFrame:
+    """round-1 locus list of the freeze (in_OAF / in_oncA_like / r1_status; 88 OAF loci for tsol_wbps)"""
+    return fm.loci(tag)
 WBPS_GFF = REPO / "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz"
 BUSCO10 = REPO / "data/assembly_qc/tsol_wbps.metazoa_odb10/metazoa_odb10/full_table.tsv"
 BUSCO12 = REPO / "data/assembly_qc/tsol_wbps.metazoa_odb12/metazoa_odb12/full_table.tsv"

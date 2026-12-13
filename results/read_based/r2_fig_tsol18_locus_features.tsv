@@ -1,0 +1,38 @@
+feature_type	contig	start1	end	strand	label	note
+unit	pathogen_TSM_contig_01408	1	5363	+	read-defined unit (copies joined head to tail)	
+partial_unit_end	pathogen_TSM_contig_01408	4611	5363	+	partial unit end 4611-5363	starts at INV_4610
+partial_unit_end	pathogen_TSM_contig_01408	5062	5363	+	partial unit end 5062-5363	starts at INV_5061
+CDS_exon	pathogen_TSM_contig_01408	1843	1894	+	TSOL18 L050 CDS exon 1	results/antigen_family/tsol_curated.gff3
+CDS_exon	pathogen_TSM_contig_01408	2088	2393	+	TSOL18 L050 CDS exon 2	results/antigen_family/tsol_curated.gff3
+CDS_exon	pathogen_TSM_contig_01408	2952	2986	+	TSOL18 L050 CDS exon 3	results/antigen_family/tsol_curated.gff3
+N_in_assembly	pathogen_TSM_contig_01408	4610	4610	.	N	mosaic consensus: copies diverge here
+N_in_assembly	pathogen_TSM_contig_01408	5062	5062	.	N	mosaic consensus: copies diverge here
+N_in_assembly	pathogen_TSM_contig_01408	5364	5364	.	N	mosaic consensus: copies diverge here
+N_in_assembly	pathogen_TSM_contig_01408	17559	17559	.	N	
+flank_segment	pathogen_TSM_contig_01408	5365	9204	+	flank 5365-9204	
+flank_segment	pathogen_TSM_contig_01408	9205	9235	+	flank piece 9205-9235 (also in spacer)	
+flank_segment	pathogen_TSM_contig_01408	9236	10749	+	flank 9236-10749	
+flank_segment	pathogen_TSM_contig_01408	10750	10859	+	flank piece 10750-10859 (also in spacer)	
+flank_segment	pathogen_TSM_contig_01408	10860	18098	+	flank 10860-18098	
+variant_site	pathogen_TSM_contig_01408	2240	2240	+	H69Y	
+contig_end_link	pathogen_TSM_contig_01408	18098	18098	.	continues into contig_05397:1 (+) and contig_05389:1611 (-)	two distinct flank-end continuations
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	6329	18089	+	T. multiceps LG5:18.17-18.27 Mb 40259-51957 (+)	"minimap2 asm20, identity 0.86, MAPQ 60
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5750	+	T. multiceps LG5:18.17-18.27 Mb 30167-35918 (+)	"minimap2 asm20, identity 0.87, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5507	-	T. multiceps LG5:18.17-18.27 Mb 64615-70083 (-)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5363	+	T. multiceps LG5:18.17-18.27 Mb 14069-19398 (+)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5363	-	T. multiceps LG5:18.17-18.27 Mb 70120-75449 (-)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5363	+	T. multiceps LG5:18.17-18.27 Mb 19435-24764 (+)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5363	+	T. multiceps LG5:18.17-18.27 Mb 24801-30130 (+)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5363	-	T. multiceps LG5:18.17-18.27 Mb 75486-80814 (-)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	37	5363	-	T. multiceps LG5:18.17-18.27 Mb 80851-86177 (-)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"
+tmulticeps_To18_alignment	pathogen_TSM_contig_01408	174	5363	+	T. multiceps LG5:18.17-18.27 Mb 8840-14032 (+)	"minimap2 asm20, identity 0.88, MAPQ 0
+ (referee PAF)"

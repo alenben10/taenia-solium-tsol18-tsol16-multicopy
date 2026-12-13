@@ -1,0 +1,275 @@
+{
+ "figure_id": "FigS12",
+ "script": "workflow/18_figures/figS_boundary_grid.py",
+ "script_sha256": "5275a1b7d97ac623a5a3bab31eecfbf2bafeee9896f941d8d9e3f4b9c1db0aca",
+ "width_mm": 170.0,
+ "height_mm": 165.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": null,
+  "words": 75,
+  "max_annotation_words": 9,
+  "counted_texts": [
+   {
+    "text": "Score floor of the rule, bit score (bits)",
+    "words": 8,
+    "kind": "text"
+   },
+   {
+    "text": "Annotated gene models called OAF",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "margin 10 bits",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "range over margins 0\u201320 bits",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "core range of floors, 28\u201340 bits",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "rule used in this study: floor 32 bits, margin 10 bits",
+    "words": 9,
+    "kind": "key"
+   },
+   {
+    "text": "T. solium (WBPS19)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "T. solium (GenBank)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "T. saginata",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. asiatica",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. crassiceps",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Hydatigera taeniaeformis",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. multilocularis",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis microstoma",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis diminuta (GCA)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis diminuta (WBPS19)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis nana",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Mesocestoides corti",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Schistosoma mansoni",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Schmidtea mediterranea",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Macrostomum lignano",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Homo sapiens",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Sus scrofa",
+    "words": 2,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   4
+  ]
+ },
+ "compact": [
+  {
+   "axes": "axes 0",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 1",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 2",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 3",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 4",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 5",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 6",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 7",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 8",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 9",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 10",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 11",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 12",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 13",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 14",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 15",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 16",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 17",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  },
+  {
+   "axes": "axes 18",
+   "reason": "small multiples: one gene set per panel (19), shared x axis, every count axis from 0"
+  }
+ ],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'rule used in this study:\\nfloor 32 bits, '",
+   "message": "9 words (key entry: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "75 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": 1797098435.1078317
+  }
+ ],
+ "files": {
+  "data": "FigS12_data.tsv",
+  "pdf": "FigS12.pdf",
+  "svg": "FigS12.svg",
+  "png": "FigS12.png",
+  "tif": "FigS12.tif"
+ },
+ "data_sha256": "27ce7198c2db2ceae38e8be346a4090132658418f56d654819765876d4a91bec",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS12.grey.png",
+  "protan": "previews/FigS12.protan.png",
+  "deutan": "previews/FigS12.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

@@ -39,6 +39,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 C = importlib.import_module("39_r1_common")
@@ -127,7 +129,7 @@ def n_loci(df, s="g_from", e="g_to", gap=2000):
     return n
 
 
-MM2 = (os.environ.get("ADHESOME_TOOL_MINIMAP2") or os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/minimap2"))
+MM2 = _ap.env_tool("minimap2", "adhesome-antigen")
 TAENIID_REF = {"tmul": "genomes/tmul.fa", "tsag": "genomes/tsag.fa", "tasi": "genomes/tasi.fa", "tsol_wbps": "genomes_tsol/tsol_wbps.fa",
                "emul": "genomes/emul.fa", "egra": "genomes/egra.fa", "htae": "genomes/htae.fa",
                "tpis": "genomes_r1/tpis/tpis.fa", "thyd": "genomes_r1/thyd/thyd.fa"}

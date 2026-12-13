@@ -1,0 +1,69 @@
+{
+ "product_id": "FigS16",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "detection_limit",
+   "path": "results/antigen_family/detection_limit.tsv",
+   "kind": "tsv",
+   "sha256": "7a5db06ea5914baff1f83ab84ce2c8a16fb0f3cc5dfc17c5f6559c03d1fca6bb",
+   "mtime": "2026-12-12T02:58:02-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/36_detection_limit.py"
+  },
+  {
+   "name": "recall_calibration_r1",
+   "path": "results/antigen_family/figF_recall_calibration_data.tsv",
+   "kind": "tsv",
+   "sha256": "ddf78257e1c486b66bfbda950412b1a2012ce51fc85c89372f68a4323f00bb70",
+   "mtime": "2026-12-12T02:58:02-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/36_detection_limit.py"
+  },
+  {
+   "name": "recall_statement",
+   "path": "results/antigen_family/r2_recall_statement.tsv",
+   "kind": "tsv",
+   "sha256": "574878169c26bf89e563194756dc8d3c027c338e0578019b402345521573ce52",
+   "mtime": "2026-12-12T13:01:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  },
+  {
+   "name": "recall_curve",
+   "path": "results/antigen_family/r2_recall_curve.tsv",
+   "kind": "tsv",
+   "sha256": "b46d8de79c962e79920b7a52e2337ea4f2e292927c6ab7bf27affa6ad70a0e2a",
+   "mtime": "2026-12-12T13:01:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/54_r2_recall_statement.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_recall.py",
+ "time": "2026-12-13T11:18:56-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS16.lint.json",
+  "figures/final/FigS16.pdf",
+  "figures/final/FigS16.png",
+  "figures/final/FigS16.svg",
+  "figures/final/FigS16.tif",
+  "figures/final/FigS16_data.tsv"
+ ],
+ "superseded": []
+}

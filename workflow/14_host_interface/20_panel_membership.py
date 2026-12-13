@@ -2,8 +2,7 @@
 """Host-interface comparator panel: per-gene membership and per-species counts in all 20 gene sets.
 
     python -I workflow/14_host_interface/20_panel_membership.py \
-        [--oaf-members results/antigen_family/proteome_family_members.tsv] \
-        [--onca-like results/antigen_family/proteome_oncA_like.tsv]
+        [--membership current|round0]     # family membership: frozen loader (config/frozen, S3-04)
 
 Membership (uniform for all gene sets, config/host_interface_families.tsv, column membership_expression):
   a gene is a member when its one-protein-per-gene protein carries clan-resolved Pfam-A 39.0 GA domains that
@@ -18,7 +17,7 @@ Counts (same layout as results/adhesome/family_counts_by_species.tsv + row_type,
   definition 'signature' (all members) and 'signature_secreted_or_membrane' (core sets only),
   count_mode 'multilabel' (a gene counts in every family it belongs to; panel families rarely overlap).
   Reference rows (row_type = reference_from_antigen_team): OAF and oncA-like FnIII group, taken from the
-  membership INPUT tables (gene sets they cover; outgroups were not assessed -> NA, not 0).
+  frozen membership (workflow/lib/family_membership.py; gene sets they cover; outgroups were not assessed -> NA, not 0).
 Outputs: results/host_interface/panel_membership_all_species.tsv, panel_counts_by_species.tsv,
          panel_membership.run.json (input paths + md5).
 """
@@ -41,12 +40,12 @@ OUT = REPO / "results" / "host_interface"
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--oaf-members", default=str(REPO / "results/antigen_family/proteome_family_members.tsv"))
-    ap.add_argument("--onca-like", default=str(REPO / "results/antigen_family/proteome_oncA_like.tsv"))
+    ap.add_argument("--membership", default="current", choices=("current", "round0"),
+                    help="family membership version (frozen loader workflow/lib/family_membership.py)")
     a = ap.parse_args()
     t0 = time.time()
     panel = hilib.load_panel()
-    ref = hilib.membership_inputs(Path(a.oaf_members), Path(a.onca_like))
+    ref = hilib.membership_inputs(a.membership)
     comp = {r["species_tag"]: float(r["busco_C"])
             for r in hilib.read_tsv(REPO / "results/adhesome/outgroups/outgroup_completeness.tsv")}
     mem_rows, cnt_rows, inputs = [], [], {}
@@ -125,8 +124,7 @@ def main() -> int:
              "per_10k_genes", "row_type", "busco_C", "per_10k_complete_adj", "note"]
     hilib.write_tsv(OUT / "panel_counts_by_species.tsv", cnt_rows, ccols)
     run = dict(script="workflow/14_host_interface/20_panel_membership.py",
-               oaf_members=dict(path=hilib.rel(a.oaf_members), md5=hilib.md5(Path(a.oaf_members))),
-               onca_like=dict(path=hilib.rel(a.onca_like), md5=hilib.md5(Path(a.onca_like))),
+               family_membership=hilib.membership_provenance(a.membership),
                panel_config_md5=hilib.md5(REPO / "config/host_interface_families.tsv"),
                topology_rules_source_md5=hilib.TOPOLOGY_SOURCE_MD5, inputs=inputs)
     (OUT / "panel_membership.run.json").write_text(json.dumps(run, indent=2, sort_keys=True) + "\n")

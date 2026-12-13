@@ -1,0 +1,36 @@
+{
+ "product_id": "Fig8",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "fig8_type_sums",
+   "path": "figures/derived/fig8_type_sums.tsv",
+   "kind": "tsv",
+   "sha256": "bb2fbc9978c7576480a698348ec0ab9dfcc4b1c5f466fb0ead7e2046a4a12d0c",
+   "mtime": "2026-12-13T11:05:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "derive/fig8_type_sums.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/fig8_stage_taeniids.py",
+ "time": "2026-12-13T11:19:41-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/Fig8.lint.json",
+  "figures/final/Fig8.pdf",
+  "figures/final/Fig8.png",
+  "figures/final/Fig8.svg",
+  "figures/final/Fig8.tif",
+  "figures/final/Fig8_data.tsv"
+ ],
+ "superseded": []
+}

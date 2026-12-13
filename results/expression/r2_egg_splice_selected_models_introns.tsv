@@ -1,0 +1,180 @@
+unit_id	row_type	gene_id	locus_ids	selected_model	category	reason	contig	intron_start	intron_end	intron_length	dinuc_fwd	strand_call	support_max_one_library	pooled_unique_splice_evidence_set	distance_from_cds_end_bp	egg_rep1_unique	egg_rep2_unique	cyst__cyst_activated_6h_nonevaginated	cyst__cyst_evaginated_120h	cyst__cyst_evaginated_24-48h	cyst__cyst_noncultured	cyst__cyst_noncultured_china	cyst__racemose_cyst_bladderwall	cyst__scolex	cyst__vesicular_cyst_bladderwall
+TsM_000058400	gene	TsM_000058400	tsol_wbps:L003	WBPS:TsM_000058400	coding	coding intron of the selected model	pathogen_TSM_contig_00379	13062	13232	171	GT-AG	+	1	1	NA	0	0	1	0	0	0	0	0	0	0
+TsM_000085200	gene	TsM_000085200	tsol_wbps:L028	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	coding	coding intron of the selected model	pathogen_TSM_contig_01079	24581	24803	223	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000085200	gene	TsM_000085200	tsol_wbps:L028	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	utr_3p	UTR intron (R4)	pathogen_TSM_contig_02710	1810	1901	92	CT-AC	-	485	496	8	11	485	0	0	0	0	0	0	0	0
+TsM_000085200	gene	TsM_000085200	tsol_wbps:L028	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	other	crosses_cds_boundary_or_window_edge	pathogen_TSM_contig_02710	1810	2222	413	CT-AC	-	1	1	NA	1	0	0	0	0	0	0	0	0	0
+TsM_000085200	gene	TsM_000085200	tsol_wbps:L028	r2:joined:TsM_000085200+TsM_000120000:GU338867_type	coding	coding intron of the selected model	pathogen_TSM_contig_02710	2005	2222	218	CT-AC	-	356	364	NA	8	356	0	0	0	0	0	0	0	0
+TsM_000120000	gene	TsM_000120000	tsol_wbps:L084	r2:TsM_000120000:3prime_fragment_FnIII_tail	utr_3p	UTR intron (R4)	pathogen_TSM_contig_02710	1810	1901	92	CT-AC	-	485	496	10	11	485	0	0	0	0	0	0	0	0
+TsM_000120000	gene	TsM_000120000	tsol_wbps:L084	r2:TsM_000120000:3prime_fragment_FnIII_tail	other	crosses_cds_boundary_or_window_edge	pathogen_TSM_contig_02710	1810	2222	413	CT-AC	-	1	1	NA	1	0	0	0	0	0	0	0	0	0
+TsM_000120000	gene	TsM_000120000	tsol_wbps:L084	r2:TsM_000120000:3prime_fragment_FnIII_tail	coding	coding intron of the selected model	pathogen_TSM_contig_02710	2005	2222	218	CT-AC	-	356	364	NA	8	356	0	0	0	0	0	0	0	0
+TsM_000121200	gene	TsM_000121200	tsol_wbps:L062	WBPS:TsM_000121200	other	crosses_cds_boundary_or_window_edge	pathogen_TSM_contig_01894	195	366	172	CT-AC	-	38	38	NA	0	38	0	0	0	0	0	0	0	0
+TsM_000130200	gene	TsM_000130200	tsol_wbps:L079	WBPS:TsM_000130200	coding	coding intron of the selected model	pathogen_TSM_contig_02541	3315	4562	1248	GT-AG	+	2	14	NA	0	0	7	2	4	1	0	0	0	0
+TsM_000130200	gene	TsM_000130200	tsol_wbps:L079	WBPS:TsM_000130200	coding	coding intron of the selected model	pathogen_TSM_contig_02541	4869	5723	855	GC-AG	+	3	16	NA	1	0	8	2	3	0	0	0	2	0
+TsM_000130200	gene	TsM_000130200	tsol_wbps:L079	WBPS:TsM_000130200	utr_3p	UTR intron (R4)	pathogen_TSM_contig_02541	5801	5879	79	GT-AG	+	183	194	51	2	183	6	0	2	0	1	0	0	0
+TsM_000195700	gene	TsM_000195700	tsol_wbps:L029	revised:TsM_000195700:read_corrected:WBPS:TsM_000195700	coding	coding intron of the selected model	pathogen_TSM_contig_01105	5092	5446	355	GT-AG	+	6	27	NA	0	0	3	1	10	7	1	0	1	4
+TsM_000195700	gene	TsM_000195700	tsol_wbps:L029	revised:TsM_000195700:read_corrected:WBPS:TsM_000195700	coding	coding intron of the selected model	pathogen_TSM_contig_01105	5770	5957	188	GT-AG	+	32	54	NA	0	0	4	1	1	2	7	0	2	37
+TsM_000195700	gene	TsM_000195700	tsol_wbps:L029	revised:TsM_000195700:read_corrected:WBPS:TsM_000195700	coding	coding intron of the selected model	pathogen_TSM_contig_01105	5999	6073	75	GT-AG	+	36	58	NA	0	0	4	2	1	1	7	0	2	41
+TsM_000203100	gene	TsM_000203100	tsol_wbps:L013;tsol_wbps:O157	WBPS:TsM_000203100	coding	coding intron of the selected model	pathogen_TSM_contig_00794	21835	22569	735	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000203100	gene	TsM_000203100	tsol_wbps:L013;tsol_wbps:O157	WBPS:TsM_000203100	coding	coding intron of the selected model	pathogen_TSM_contig_00794	22894	22995	102	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000203200	gene	TsM_000203200	tsol_wbps:L012	curated:tsol_wbps:L012	coding	coding intron of the selected model	pathogen_TSM_contig_00794	15272	15487	216	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000203200	gene	TsM_000203200	tsol_wbps:L012	curated:tsol_wbps:L012	coding	coding intron of the selected model	pathogen_TSM_contig_00794	15779	16785	1007	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000203200	gene	TsM_000203200	tsol_wbps:L012	curated:tsol_wbps:L012	coding	coding intron of the selected model	pathogen_TSM_contig_00794	17074	17281	208	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000235800	gene	TsM_000235800	tsol_wbps:S002	WBPS:TsM_000235800	coding	coding intron of the selected model	pathogen_TSM_contig_01954	1483	1684	202	GT-AG	+	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000235800	gene	TsM_000235800	tsol_wbps:S002	WBPS:TsM_000235800	coding	coding intron of the selected model	pathogen_TSM_contig_01954	1799	1929	131	GT-AG	+	12	16	NA	4	12	0	0	0	0	0	0	0	0
+TsM_000235800	gene	TsM_000235800	tsol_wbps:S002	WBPS:TsM_000235800	utr_3p	UTR intron (R4)	pathogen_TSM_contig_01954	2009	2098	90	GT-AG	+	41	47	8	6	41	0	0	0	0	0	0	0	0
+TsM_000303600	gene	TsM_000303600	tsol_wbps:S001	WBPS:TsM_000303600	coding	coding intron of the selected model	pathogen_TSM_contig_00831	14569	15402	834	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000303600	gene	TsM_000303600	tsol_wbps:S001	WBPS:TsM_000303600	coding	coding intron of the selected model	pathogen_TSM_contig_00831	15532	15783	252	GT-AG	+	1	6	NA	0	0	1	0	1	0	1	0	2	1
+TsM_000303600	gene	TsM_000303600	tsol_wbps:S001	WBPS:TsM_000303600	utr_3p	UTR intron (R4)	pathogen_TSM_contig_00831	16039	16107	69	GT-AG	+	2	9	70	0	0	3	1	2	1	0	0	2	0
+TsM_000308000	gene	TsM_000308000	tsol_wbps:L071;tsol_wbps:O176	WBPS:TsM_000308000	coding	coding intron of the selected model	pathogen_TSM_contig_02230	3493	4114	622	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000321800	gene	TsM_000321800	tsol_wbps:L026	WBPS:TsM_000321800	coding	coding intron of the selected model	pathogen_TSM_contig_00950	27483	27696	214	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000321800	gene	TsM_000321800	tsol_wbps:L026	WBPS:TsM_000321800	coding	coding intron of the selected model	pathogen_TSM_contig_00950	28006	28772	767	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000334200	gene	TsM_000334200	tsol_wbps:L060	revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060	coding	coding intron of the selected model	pathogen_TSM_contig_01878	5228	7035	1808	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000334200	gene	TsM_000334200	tsol_wbps:L060	revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060	coding	coding intron of the selected model	pathogen_TSM_contig_01878	7351	7569	219	GT-AG	+	275	280	NA	5	275	0	0	0	0	0	0	0	0
+TsM_000383800	gene	TsM_000383800	tsol_wbps:L001	WBPS:TsM_000383800	coding	coding intron of the selected model	pathogen_TSM_contig_00365	48314	48847	534	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000385700	gene	TsM_000385700	tsol_wbps:L113	WBPS:TsM_000385700	coding	coding intron of the selected model	pathogen_TSM_contig_03909	1573	1684	112	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000390400	gene	TsM_000390400	tsol_wbps:L050	curated:tsol_wbps:L050	coding	coding intron of the selected model	pathogen_TSM_contig_01408	1895	2087	193	GT-AG	+	245	271	NA	26	245	0	0	0	0	0	0	0	0
+TsM_000390400	gene	TsM_000390400	tsol_wbps:L050	curated:tsol_wbps:L050	coding	coding intron of the selected model	pathogen_TSM_contig_01408	2394	2951	558	GT-AG	+	2089	3265	NA	1175	2089	0	0	1	0	0	0	0	0
+TsM_000390400	gene	TsM_000390400	tsol_wbps:L050	curated:tsol_wbps:L050	utr_3p	UTR intron (R4)	pathogen_TSM_contig_01408	3007	3084	78	GT-AG	+	2869	4010	20	1139	2869	0	1	1	0	0	0	0	0
+TsM_000390400	gene	TsM_000390400	tsol_wbps:L050	curated:tsol_wbps:L050	other	alternative_utr_junction	pathogen_TSM_contig_01408	3011	3084	74	GT-AG	+	314	440	NA	314	126	0	0	0	0	0	0	0	0
+TsM_000406700	gene	TsM_000406700	tsol_wbps:O162	WBPS:TsM_000406700	utr_3p	UTR intron (R4)	pathogen_TSM_contig_01016	9138	9215	78	CT-AC	-	3047	3267	8	216	3047	2	2	0	0	0	0	0	0
+TsM_000406700	gene	TsM_000406700	tsol_wbps:O162	WBPS:TsM_000406700	coding	coding intron of the selected model	pathogen_TSM_contig_01016	9313	9883	571	CT-AC	-	1354	1403	NA	45	1354	3	0	1	0	0	0	0	0
+TsM_000406700	gene	TsM_000406700	tsol_wbps:O162	WBPS:TsM_000406700	coding	coding intron of the selected model	pathogen_TSM_contig_01016	10190	11094	905	CT-AC	-	7	7	NA	7	0	0	0	0	0	0	0	0	0
+TsM_000408700	gene	TsM_000408700	tsol_wbps:L049	WBPS:TsM_000408700	coding	coding intron of the selected model	pathogen_TSM_contig_01394	11222	11668	447	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000408700	gene	TsM_000408700	tsol_wbps:L049	WBPS:TsM_000408700	coding	coding intron of the selected model	pathogen_TSM_contig_01394	11978	12907	930	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000495600	gene	TsM_000495600	tsol_wbps:L042	WBPS:TsM_000495600	coding	coding intron of the selected model	pathogen_TSM_contig_01319	12951	13522	572	CT-AC	-	1	6	NA	0	0	1	1	4	0	0	0	0	0
+TsM_000495600	gene	TsM_000495600	tsol_wbps:L042	WBPS:TsM_000495600	coding	coding intron of the selected model	pathogen_TSM_contig_01319	13832	13884	53	CT-AC	-	1	3	NA	0	0	0	1	1	1	0	0	0	0
+TsM_000495600	gene	TsM_000495600	tsol_wbps:L042	WBPS:TsM_000495600	coding	coding intron of the selected model	pathogen_TSM_contig_01319	14188	14301	114	CT-AC	-	3	4	NA	0	0	0	3	1	0	0	0	0	0
+TsM_000495600	gene	TsM_000495600	tsol_wbps:L042	WBPS:TsM_000495600	coding	coding intron of the selected model	pathogen_TSM_contig_01319	14620	14837	218	CT-AC	-	2	7	NA	0	0	0	0	6	0	0	0	0	1
+TsM_000497000	gene	TsM_000497000	tsol_wbps:L006	WBPS:TsM_000497000	coding	coding intron of the selected model	pathogen_TSM_contig_00514	53123	53333	211	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000497000	gene	TsM_000497000	tsol_wbps:L006	WBPS:TsM_000497000	coding	coding intron of the selected model	pathogen_TSM_contig_00514	53634	54391	758	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000501100	gene	TsM_000501100	tsol_wbps:L004	r2:TsM_000501100:3prime_fragment	coding	coding intron of the selected model	pathogen_TSM_contig_00392	74818	75033	216	CT-AC	-	8	10	NA	8	2	0	0	0	0	0	0	0	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	WBPS:TsM_000551300	coding	coding intron of the selected model	pathogen_TSM_contig_02321	202	351	150	CT-AC	-	1	3	NA	0	0	0	2	0	1	0	0	0	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	WBPS:TsM_000551300	other	inside_coding_span_not_model_intron	pathogen_TSM_contig_02321	352	2951	2600	CT-AC	-	9	9	NA	9	0	0	0	0	0	0	0	0	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	WBPS:TsM_000551300	other	inside_coding_span_not_model_intron	pathogen_TSM_contig_02321	491	3090	2600	GT-AG	+	74	74	NA	74	0	0	0	0	0	0	0	0	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	WBPS:TsM_000551300	other	inside_coding_span_not_model_intron	pathogen_TSM_contig_02321	548	3147	2600	CT-AC	-	52	53	NA	52	0	0	0	0	0	0	0	1	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	WBPS:TsM_000551300	coding	coding intron of the selected model	pathogen_TSM_contig_02321	577	2491	1915	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	WBPS:TsM_000551300	coding	coding intron of the selected model	pathogen_TSM_contig_02321	2801	2951	151	CT-AC	-	1	2	NA	0	0	0	1	0	0	1	0	0	0
+TsM_000551300	gene	TsM_000551300	tsol_wbps:L074	WBPS:TsM_000551300	coding	coding intron of the selected model	pathogen_TSM_contig_02321	3255	3258	4	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000551900	gene	TsM_000551900	tsol_wbps:O182	WBPS:TsM_000551900	coding	coding intron of the selected model	pathogen_TSM_contig_03512	448	668	221	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000552000	gene	TsM_000552000	tsol_wbps:L072;tsol_wbps:L073	WBPS:TsM_000552000	coding	coding intron of the selected model	pathogen_TSM_contig_02309	1922	2577	656	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000552000	gene	TsM_000552000	tsol_wbps:L072;tsol_wbps:L073	WBPS:TsM_000552000	coding	coding intron of the selected model	pathogen_TSM_contig_02309	2881	3057	177	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000552000	gene	TsM_000552000	tsol_wbps:L072;tsol_wbps:L073	WBPS:TsM_000552000	coding	coding intron of the selected model	pathogen_TSM_contig_02309	3367	3574	208	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000574100	gene	TsM_000574100	tsol_wbps:L041	WBPS:TsM_000574100	coding	coding intron of the selected model	pathogen_TSM_contig_01319	240	678	439	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000574100	gene	TsM_000574100	tsol_wbps:L041	WBPS:TsM_000574100	other	crosses_cds_boundary_or_window_edge	pathogen_TSM_contig_01319	546	2516	1971	GT-AG	+	1	1	NA	0	1	0	0	0	0	0	0	0	0
+TsM_000574100	gene	TsM_000574100	tsol_wbps:L041	WBPS:TsM_000574100	other	crosses_cds_boundary_or_window_edge	pathogen_TSM_contig_01319	546	3168	2623	GT-AG	+	1	1	NA	1	0	0	0	0	0	0	0	0	0
+TsM_000574100	gene	TsM_000574100	tsol_wbps:L041	WBPS:TsM_000574100	coding	coding intron of the selected model	pathogen_TSM_contig_01319	985	1175	191	CT-AC	-	1	1	NA	0	0	0	0	0	0	0	0	1	0
+TsM_000580600	gene	TsM_000580600	tsol_wbps:L087	WBPS:TsM_000580600	coding	coding intron of the selected model	pathogen_TSM_contig_02808	2052	2349	298	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000580600	gene	TsM_000580600	tsol_wbps:L087	WBPS:TsM_000580600	other	crosses_cds_boundary_or_window_edge	pathogen_TSM_contig_02808	2090	2793	704	CT-AC	-	1	1	NA	1	0	0	0	0	0	0	0	0	0
+TsM_000580600	gene	TsM_000580600	tsol_wbps:L087	WBPS:TsM_000580600	coding	coding intron of the selected model	pathogen_TSM_contig_02808	2462	2555	94	GT-AG	+	4	4	NA	4	0	0	0	0	0	0	0	0	0
+TsM_000621200	gene	TsM_000621200	tsol_wbps:O175	WBPS:TsM_000621200	coding	coding intron of the selected model	pathogen_TSM_contig_02100	4187	4886	700	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000621200	gene	TsM_000621200	tsol_wbps:O175	WBPS:TsM_000621200	coding	coding intron of the selected model	pathogen_TSM_contig_02100	5190	5405	216	GT-AG	+	2	3	NA	2	1	0	0	0	0	0	0	0	0
+TsM_000621200	gene	TsM_000621200	tsol_wbps:O175	WBPS:TsM_000621200	utr_3p	UTR intron (R4)	pathogen_TSM_contig_02100	5509	5598	90	GT-AG	+	103	107	8	4	103	0	0	0	0	0	0	0	0
+TsM_000655300	gene	TsM_000655300	tsol_wbps:L027	WBPS:TsM_000655300	coding	coding intron of the selected model	pathogen_TSM_contig_01035	24878	25689	812	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000655300	gene	TsM_000655300	tsol_wbps:L027	WBPS:TsM_000655300	coding	coding intron of the selected model	pathogen_TSM_contig_01035	26008	26221	214	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000704700	gene	TsM_000704700	tsol_wbps:L066	curated:tsol_wbps:L066	coding	coding intron of the selected model	pathogen_TSM_contig_02078	965	2007	1043	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000742100	gene	TsM_000742100	tsol_wbps:L022	WBPS:TsM_000742100	utr_5p	UTR intron (R4)	pathogen_TSM_contig_00923	20656	21413	758	GT-AG	+	3	5	8	0	0	2	3	0	0	0	0	0	0
+TsM_000742100	gene	TsM_000742100	tsol_wbps:L022	WBPS:TsM_000742100	coding	coding intron of the selected model	pathogen_TSM_contig_00923	21720	21909	190	GT-AG	+	2	10	NA	0	0	3	3	4	0	0	0	0	0
+TsM_000742100	gene	TsM_000742100	tsol_wbps:L022	WBPS:TsM_000742100	coding	coding intron of the selected model	pathogen_TSM_contig_00923	22228	22301	74	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000742100	gene	TsM_000742100	tsol_wbps:L022	WBPS:TsM_000742100	utr_3p	UTR intron (R4)	pathogen_TSM_contig_00923	22849	22986	138	GT-AG	+	2	12	422	0	0	6	1	4	0	0	0	1	0
+TsM_000778800	gene	TsM_000778800	tsol_wbps:L021	WBPS:TsM_000778800	utr_3p	UTR intron (R4)	pathogen_TSM_contig_00906	21553	21627	75	CT-AC	-	74	154	232	0	0	38	1	8	29	0	1	3	74
+TsM_000778800	gene	TsM_000778800	tsol_wbps:L021	WBPS:TsM_000778800	utr_3p	UTR intron (R4)	pathogen_TSM_contig_00906	21677	21856	180	CT-AC	-	59	156	3	0	0	46	1	9	37	0	1	3	59
+TsM_000778800	gene	TsM_000778800	tsol_wbps:L021	WBPS:TsM_000778800	coding	coding intron of the selected model	pathogen_TSM_contig_00906	22180	22531	352	CT-AC	-	34	90	NA	0	0	27	0	1	23	2	0	0	37
+TsM_000794200	gene	TsM_000794200	tsol_wbps:L014	WBPS:TsM_000794200	coding	coding intron of the selected model	pathogen_TSM_contig_00794	35039	35251	213	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000794200	gene	TsM_000794200	tsol_wbps:L014	WBPS:TsM_000794200	coding	coding intron of the selected model	pathogen_TSM_contig_00794	35288	35290	3	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000794200	gene	TsM_000794200	tsol_wbps:L014	WBPS:TsM_000794200	coding	coding intron of the selected model	pathogen_TSM_contig_00794	35549	36067	519	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000794200	gene	TsM_000794200	tsol_wbps:L014	WBPS:TsM_000794200	coding	coding intron of the selected model	pathogen_TSM_contig_00794	36184	36187	4	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000794200	gene	TsM_000794200	tsol_wbps:L014	WBPS:TsM_000794200	coding	coding intron of the selected model	pathogen_TSM_contig_00794	36327	36542	216	GT-AG	+	4	4	NA	4	0	0	0	0	0	0	0	0	0
+TsM_000819700	gene	TsM_000819700	tsol_wbps:L111	r2:TsM_000819700:completed_from_tsol_mex_MIEF01008406.1	coding	coding intron of the selected model	pathogen_TSM_contig_03884	2352	2635	284	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000833000	gene	TsM_000833000	tsol_wbps:L122	revised:TsM_000833000:read_corrected:WBPS:TsM_000833000	coding	coding intron of the selected model	pathogen_TSM_contig_04719	1182	1360	179	CT-GC	-	139	669	NA	0	0	385	17	209	0	0	0	47	11
+TsM_000855200	gene	TsM_000855200	tsol_wbps:L053;tsol_wbps:O172	WBPS:TsM_000855200	coding	coding intron of the selected model	pathogen_TSM_contig_01698	4600	4815	216	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000855200	gene	TsM_000855200	tsol_wbps:L053;tsol_wbps:O172	WBPS:TsM_000855200	coding	coding intron of the selected model	pathogen_TSM_contig_01698	5134	5247	114	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000855200	gene	TsM_000855200	tsol_wbps:L053;tsol_wbps:O172	WBPS:TsM_000855200	coding	coding intron of the selected model	pathogen_TSM_contig_01698	5551	5729	179	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000855200	gene	TsM_000855200	tsol_wbps:L053;tsol_wbps:O172	WBPS:TsM_000855200	coding	coding intron of the selected model	pathogen_TSM_contig_01698	6039	6313	275	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000881300	gene	TsM_000881300	tsol_wbps:L091	WBPS:TsM_000881300	coding	coding intron of the selected model	pathogen_TSM_contig_02868	4059	4310	252	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000885400	gene	TsM_000885400	tsol_wbps:L038	curated:tsol_wbps:L038	coding	coding intron of the selected model	pathogen_TSM_contig_01265	2979	3615	637	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000905300	gene	TsM_000905300	tsol_wbps:L015	WBPS:TsM_000905300	coding	coding intron of the selected model	pathogen_TSM_contig_00831	1876	2057	182	GT-AG	+	2	3	NA	0	0	0	1	0	0	0	2	0	0
+TsM_000905300	gene	TsM_000905300	tsol_wbps:L015	WBPS:TsM_000905300	coding	coding intron of the selected model	pathogen_TSM_contig_00831	2367	2550	184	GT-AG	+	1	2	NA	0	0	0	0	1	0	0	0	0	1
+TsM_000905300	gene	TsM_000905300	tsol_wbps:L015	WBPS:TsM_000905300	coding	coding intron of the selected model	pathogen_TSM_contig_00831	2854	3015	162	GT-AG	+	4	6	NA	0	0	0	0	0	1	0	4	0	1
+TsM_000905300	gene	TsM_000905300	tsol_wbps:L015	WBPS:TsM_000905300	utr_3p	UTR intron (R4)	pathogen_TSM_contig_00831	3322	3577	256	GT-AG	+	3	10	1	0	0	0	4	0	2	0	3	0	1
+TsM_000912200	gene	TsM_000912200	tsol_wbps:L033;tsol_wbps:L034	curated:tsol_wbps:L034	utr_3p	UTR intron (R4)	pathogen_TSM_contig_01192	5954	6042	89	CT-AC	-	4	25	98	0	0	7	2	8	0	0	0	6	2
+TsM_000912200	gene	TsM_000912200	tsol_wbps:L033;tsol_wbps:L034	curated:tsol_wbps:L034	coding	coding intron of the selected model	pathogen_TSM_contig_01192	6581	7393	813	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000912200	gene	TsM_000912200	tsol_wbps:L033;tsol_wbps:L034	curated:tsol_wbps:L034	coding	coding intron of the selected model	pathogen_TSM_contig_01192	7721	8136	416	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	WBPS:TsM_000955400	other	utr_window_below_support	pathogen_TSM_contig_01408	10813	11196	384	GT-AG	+	1	1	NA	0	1	0	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	WBPS:TsM_000955400	coding	coding intron of the selected model	pathogen_TSM_contig_01408	11473	12291	819	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	WBPS:TsM_000955400	coding	coding intron of the selected model	pathogen_TSM_contig_01408	12580	12601	22	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	WBPS:TsM_000955400	coding	coding intron of the selected model	pathogen_TSM_contig_01408	12718	12773	56	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	WBPS:TsM_000955400	coding	coding intron of the selected model	pathogen_TSM_contig_01408	13141	13878	738	GT-AG	+	1	1	NA	0	1	0	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	WBPS:TsM_000955400	coding	coding intron of the selected model	pathogen_TSM_contig_01408	14197	15007	811	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_000955400	gene	TsM_000955400	tsol_wbps:O167	WBPS:TsM_000955400	utr_3p	UTR intron (R4)	pathogen_TSM_contig_01408	15183	15259	77	GT-AG	+	180	183	29	3	180	0	0	0	0	0	0	0	0
+TsM_001003000	gene	TsM_001003000	tsol_wbps:L093	curated:tsol_wbps:L093	coding	coding intron of the selected model	pathogen_TSM_contig_02900	1045	1270	226	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001033500	gene	TsM_001033500	tsol_wbps:L076	curated:tsol_wbps:L076	coding	coding intron of the selected model	pathogen_TSM_contig_02359	2344	3349	1006	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001033500	gene	TsM_001033500	tsol_wbps:L076	curated:tsol_wbps:L076	coding	coding intron of the selected model	pathogen_TSM_contig_02359	3728	5293	1566	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001033600	gene	TsM_001033600	tsol_wbps:L077	r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1	coding	coding intron of the selected model	pathogen_TSM_contig_02359	7024	7224	201	GT-AG	+	204	1569	NA	0	0	351	297	499	90	20	28	212	72
+TsM_001064500	gene	TsM_001064500	tsol_wbps:L019	curated:tsol_wbps:L019	coding	coding intron of the selected model	pathogen_TSM_contig_00865	3128	3312	185	CT-AC	-	5	6	NA	0	0	0	0	0	0	0	0	1	5
+TsM_001064500	gene	TsM_001064500	tsol_wbps:L019	curated:tsol_wbps:L019	coding	coding intron of the selected model	pathogen_TSM_contig_00865	3634	4842	1209	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001066600	gene	TsM_001066600	tsol_wbps:O170	WBPS:TsM_001066600	coding	coding intron of the selected model	pathogen_TSM_contig_01604	2561	3260	700	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001066600	gene	TsM_001066600	tsol_wbps:O170	WBPS:TsM_001066600	other	inside_coding_span_not_model_intron	pathogen_TSM_contig_01604	2705	2784	80	CT-AC	-	1	4	NA	0	1	2	1	0	0	0	0	0	0
+TsM_001066600	gene	TsM_001066600	tsol_wbps:O170	WBPS:TsM_001066600	coding	coding intron of the selected model	pathogen_TSM_contig_01604	3573	3798	226	CT-AC	-	1	3	NA	0	0	0	1	1	0	1	0	0	0
+TsM_001066600	gene	TsM_001066600	tsol_wbps:O170	WBPS:TsM_001066600	coding	coding intron of the selected model	pathogen_TSM_contig_01604	4105	4248	144	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001069200	gene	TsM_001069200	tsol_wbps:L088	WBPS:TsM_001069200	coding	coding intron of the selected model	pathogen_TSM_contig_02813	4619	5091	473	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001083500	gene	TsM_001083500	tsol_wbps:L030	curated:tsol_wbps:L030	coding	coding intron of the selected model	pathogen_TSM_contig_01105	20779	21092	314	CT-AC	-	1	1	NA	0	0	1	0	0	0	0	0	0	0
+TsM_001083500	gene	TsM_001083500	tsol_wbps:L030	curated:tsol_wbps:L030	coding	coding intron of the selected model	pathogen_TSM_contig_01105	21393	21748	356	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001089500	gene	TsM_001089500	tsol_wbps:L011	r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	coding	coding intron of the selected model	pathogen_TSM_contig_00794	181	723	543	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001089500	gene	TsM_001089500	tsol_wbps:L011	r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	other	inside_coding_span_not_model_intron	pathogen_TSM_contig_00794	181	1231	1051	CT-AC	-	1	1	NA	1	0	0	0	0	0	0	0	0	0
+TsM_001089500	gene	TsM_001089500	tsol_wbps:L011	r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	coding	coding intron of the selected model	pathogen_TSM_contig_00794	1024	1231	208	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001089600	gene	TsM_001089600	tsol_wbps:L047	WBPS:TsM_001089600	coding	coding intron of the selected model	pathogen_TSM_contig_01377	3353	3560	208	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001089600	gene	TsM_001089600	tsol_wbps:L047	WBPS:TsM_001089600	coding	coding intron of the selected model	pathogen_TSM_contig_01377	3864	4619	756	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001089600	gene	TsM_001089600	tsol_wbps:L047	WBPS:TsM_001089600	coding	coding intron of the selected model	pathogen_TSM_contig_01377	4911	5126	216	GT-AG	+	1	1	NA	0	0	0	1	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	WBPS:TsM_001105300	utr_5p	UTR intron (R4)	pathogen_TSM_contig_03149	34	642	609	GT-AG	+	2	2	95	0	0	0	2	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	WBPS:TsM_001105300	coding	coding intron of the selected model	pathogen_TSM_contig_03149	946	1152	207	GT-AG	+	3	3	NA	0	0	0	3	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	WBPS:TsM_001105300	coding	coding intron of the selected model	pathogen_TSM_contig_03149	1471	1588	118	GT-AG	+	1	1	NA	0	0	0	1	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	WBPS:TsM_001105300	coding	coding intron of the selected model	pathogen_TSM_contig_03149	1892	2066	175	GT-AG	+	6	6	NA	0	0	0	6	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	WBPS:TsM_001105300	coding	coding intron of the selected model	pathogen_TSM_contig_03149	2373	2606	234	GT-AG	+	1	1	NA	0	0	0	1	0	0	0	0	0	0
+TsM_001105300	gene	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	WBPS:TsM_001105300	coding	coding intron of the selected model	pathogen_TSM_contig_03149	2910	3103	194	GT-AG	+	3	4	NA	0	0	0	4	0	0	0	0	0	0
+TsM_001169900	gene	TsM_001169900	tsol_wbps:L078	revised:TsM_001169900:read_corrected:locus_model:tsol_wbps:L078	coding	coding intron of the selected model	pathogen_TSM_contig_02362	4686	5464	779	CT-AC	-	257	848	NA	0	0	36	466	175	9	21	0	141	0
+TsM_001169900	gene	TsM_001169900	tsol_wbps:L078	revised:TsM_001169900:read_corrected:locus_model:tsol_wbps:L078	coding	coding intron of the selected model	pathogen_TSM_contig_02362	5783	5992	210	CT-AC	-	533	1552	NA	0	0	68	900	352	15	26	1	190	0
+TsM_001169900	gene	TsM_001169900	tsol_wbps:L078	revised:TsM_001169900:read_corrected:locus_model:tsol_wbps:L078	coding	coding intron of the selected model	pathogen_TSM_contig_02362	6299	7085	787	CT-AC	-	409	1170	NA	0	0	44	754	241	16	11	0	104	0
+TsM_001171300	gene	TsM_001171300	tsol_wbps:L023	curated:tsol_wbps:L023	coding	coding intron of the selected model	pathogen_TSM_contig_00923	28486	28677	192	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001171300	gene	TsM_001171300	tsol_wbps:L023	curated:tsol_wbps:L023	coding	coding intron of the selected model	pathogen_TSM_contig_00923	28996	29498	503	CT-AC	-	1	2	NA	0	0	1	1	0	0	0	0	0	0
+TsM_001183600	gene	TsM_001183600	tsol_wbps:L063	WBPS:TsM_001183600	coding	coding intron of the selected model	pathogen_TSM_contig_01936	3383	3877	495	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001192600	gene	TsM_001192600	tsol_wbps:L048	WBPS:TsM_001192600	coding	coding intron of the selected model	pathogen_TSM_contig_01386	15803	15927	125	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001192600	gene	TsM_001192600	tsol_wbps:L048	WBPS:TsM_001192600	coding	coding intron of the selected model	pathogen_TSM_contig_01386	16249	16962	714	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001204400	gene	TsM_001204400	tsol_wbps:L008	WBPS:TsM_001204400	coding	coding intron of the selected model	pathogen_TSM_contig_00694	17986	18155	170	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001204400	gene	TsM_001204400	tsol_wbps:L008	WBPS:TsM_001204400	coding	coding intron of the selected model	pathogen_TSM_contig_00694	18459	19172	714	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001221200	gene	TsM_001221200	tsol_wbps:O163	WBPS:TsM_001221200	coding	coding intron of the selected model	pathogen_TSM_contig_01050	948	1647	700	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+TsM_001221200	gene	TsM_001221200	tsol_wbps:O163	WBPS:TsM_001221200	coding	coding intron of the selected model	pathogen_TSM_contig_01050	1958	2200	243	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L007	locus_without_gene_model		tsol_wbps:L007	curated:tsol_wbps:L007	coding	coding intron of the selected model	pathogen_TSM_contig_00664	56	272	217	CT-AC	-	1	2	NA	0	0	1	0	1	0	0	0	0	0
+tsol_wbps:L018	locus_without_gene_model		tsol_wbps:L018	locus_model:tsol_wbps:L018	coding	coding intron of the selected model	pathogen_TSM_contig_00838	30732	30898	167	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L020	locus_without_gene_model		tsol_wbps:L020	locus_model:tsol_wbps:L020	coding	coding intron of the selected model	pathogen_TSM_contig_00868	4960	5126	167	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L052	locus_without_gene_model		tsol_wbps:L052	locus_model:tsol_wbps:L052	coding	coding intron of the selected model	pathogen_TSM_contig_01665	11027	11235	209	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L052	locus_without_gene_model		tsol_wbps:L052	locus_model:tsol_wbps:L052	coding	coding intron of the selected model	pathogen_TSM_contig_01665	11544	11688	145	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L056	locus_without_gene_model		tsol_wbps:L056	curated:tsol_wbps:L056	coding	coding intron of the selected model	pathogen_TSM_contig_01766	3918	4136	219	CT-AC	-	2	8	NA	0	0	2	3	1	1	1	0	0	0
+tsol_wbps:L064	locus_without_gene_model		tsol_wbps:L064	curated:tsol_wbps:L064	coding	coding intron of the selected model	pathogen_TSM_contig_01944	374	1653	1280	CT-AC	-	24	370	NA	0	0	96	75	83	33	15	32	6	30
+tsol_wbps:L065	locus_without_gene_model		tsol_wbps:L065	locus_model:tsol_wbps:L065	coding	coding intron of the selected model	pathogen_TSM_contig_02024	1662	9456	7795	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L069	locus_without_gene_model		tsol_wbps:L069	curated:tsol_wbps:L069	coding	coding intron of the selected model	pathogen_TSM_contig_02189	2528	2694	167	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L069	locus_without_gene_model		tsol_wbps:L069	curated:tsol_wbps:L069	coding	coding intron of the selected model	pathogen_TSM_contig_02189	3017	4109	1093	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L069	locus_without_gene_model		tsol_wbps:L069	curated:tsol_wbps:L069	coding	coding intron of the selected model	pathogen_TSM_contig_02189	4431	5808	1378	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L072	locus_without_gene_model		tsol_wbps:L072	curated:tsol_wbps:L072	coding	coding intron of the selected model	pathogen_TSM_contig_02309	1027	1636	610	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L080	locus_without_gene_model		tsol_wbps:L080	curated:tsol_wbps:L080	coding	coding intron of the selected model	pathogen_TSM_contig_02542	4554	5684	1131	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L092	locus_without_gene_model		tsol_wbps:L092	locus_model:tsol_wbps:L092	coding	coding intron of the selected model	pathogen_TSM_contig_02871	1160	1274	115	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L098	locus_without_gene_model		tsol_wbps:L098	curated:tsol_wbps:L098	coding	coding intron of the selected model	pathogen_TSM_contig_03159	293	704	412	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L099	locus_without_gene_model		tsol_wbps:L099	locus_model:tsol_wbps:L099	coding	coding intron of the selected model	pathogen_TSM_contig_03204	1667	1753	87	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L100	locus_without_gene_model		tsol_wbps:L100	curated:tsol_wbps:L100	coding	coding intron of the selected model	pathogen_TSM_contig_03267	278	1756	1479	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L100	locus_without_gene_model		tsol_wbps:L100	curated:tsol_wbps:L100	coding	coding intron of the selected model	pathogen_TSM_contig_03267	2091	2207	117	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L104	locus_without_gene_model		tsol_wbps:L104	locus_model:tsol_wbps:L104	coding	coding intron of the selected model	pathogen_TSM_contig_03666	427	596	170	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L106	locus_without_gene_model		tsol_wbps:L106	revised:tsol_wbps:L106:read_corrected:curated:tsol_wbps:L106	coding	coding intron of the selected model	pathogen_TSM_contig_03697	1271	1455	185	GT-AG	+	128	1032	NA	0	0	186	272	255	121	128	39	22	9
+tsol_wbps:L106	locus_without_gene_model		tsol_wbps:L106	revised:tsol_wbps:L106:read_corrected:curated:tsol_wbps:L106	utr_3p	UTR intron (R4)	pathogen_TSM_contig_03697	1516	1598	83	GT-AG	+	35	65	25	0	0	9	3	8	2	35	7	0	1
+tsol_wbps:L107	locus_without_gene_model		tsol_wbps:L107	locus_model:tsol_wbps:L107	coding	coding intron of the selected model	pathogen_TSM_contig_03699	147	1595	1449	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L107	locus_without_gene_model		tsol_wbps:L107	locus_model:tsol_wbps:L107	coding	coding intron of the selected model	pathogen_TSM_contig_03699	1917	2044	128	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L112	locus_without_gene_model		tsol_wbps:L112	curated:tsol_wbps:L112	coding	coding intron of the selected model	pathogen_TSM_contig_03886	2187	2370	184	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L118	locus_without_gene_model		tsol_wbps:L118	locus_model:tsol_wbps:L118	coding	coding intron of the selected model	pathogen_TSM_contig_04235	2152	2318	167	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L119	locus_without_gene_model		tsol_wbps:L119	r2:tsol_wbps:L119:5prime_fragment_SP_FnIII	coding	coding intron of the selected model	pathogen_TSM_contig_04413	853	1033	181	CT-AC	-	1	2	NA	0	0	1	0	1	0	0	0	0	0
+tsol_wbps:L127	locus_without_gene_model		tsol_wbps:L127	locus_model:tsol_wbps:L127	coding	coding intron of the selected model	pathogen_TSM_contig_05354	1328	1442	115	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L134	locus_without_gene_model		tsol_wbps:L134	curated:tsol_wbps:L134	coding	coding intron of the selected model	pathogen_TSM_contig_06687	300	787	488	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L147	locus_without_gene_model		tsol_wbps:L147	curated:tsol_wbps:L147	coding	coding intron of the selected model	pathogen_TSM_scaffold_01048	24514	24592	79	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L147	locus_without_gene_model		tsol_wbps:L147	curated:tsol_wbps:L147	coding	coding intron of the selected model	pathogen_TSM_scaffold_01048	24853	25276	424	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L147	locus_without_gene_model		tsol_wbps:L147	curated:tsol_wbps:L147	coding	coding intron of the selected model	pathogen_TSM_scaffold_01048	25351	25587	237	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L148	locus_without_gene_model		tsol_wbps:L148	locus_model:tsol_wbps:L148	coding	coding intron of the selected model	pathogen_TSM_scaffold_01161	19092	20442	1351	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0
+tsol_wbps:L148	locus_without_gene_model		tsol_wbps:L148	locus_model:tsol_wbps:L148	other	inside_coding_span_not_model_intron	pathogen_TSM_scaffold_01161	20508	22930	2423	CT-AC	-	1	1	NA	1	0	0	0	0	0	0	0	0	0
+tsol_wbps:L148	locus_without_gene_model		tsol_wbps:L148	locus_model:tsol_wbps:L148	other	inside_coding_span_not_model_intron	pathogen_TSM_scaffold_01161	20758	23886	3129	CT-AC	-	1	1	NA	1	0	0	0	0	0	0	0	0	0
+tsol_wbps:L148	locus_without_gene_model		tsol_wbps:L148	locus_model:tsol_wbps:L148	coding	coding intron of the selected model	pathogen_TSM_scaffold_01161	20764	23571	2808	NA	NA	0	0	NA	0	0	0	0	0	0	0	0	0	0

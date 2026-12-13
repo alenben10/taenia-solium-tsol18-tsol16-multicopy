@@ -1,0 +1,24 @@
+--- a/workflow/06_expression/17_egg_evidence_classes.py	2026-12-12 15:58:16.772369560 -0500
++++ b/workflow/06_expression/17_egg_evidence_classes.py	2026-12-12 15:58:16.782882989 -0500
+@@ -665,8 +665,8 @@
+     se = RES / "splice_evidence/loci.tsv"
+     if se.exists():
+         b = pd.read_csv(se, sep="\t", dtype=str)
+-        import datetime
+-        mt = datetime.datetime.fromtimestamp(se.stat().st_mtime).strftime("%Y-%m-%d %H:%M")
++        import hashlib   # content id instead of the file time: a re-run with identical inputs gives identical outputs
++        mt = "sha256:" + hashlib.sha256(se.read_bytes()).hexdigest()[:12]
+         rows = []
+         for x in b.itertuples():
+             s_, e_ = int(x.start), int(x.end)
+--- a/workflow/06_expression/30_summary_md.py	2026-12-12 15:58:16.773792497 -0500
++++ b/workflow/06_expression/30_summary_md.py	2026-12-12 15:58:16.783073852 -0500
+@@ -236,7 +236,7 @@
+         v = T(vs.name, keep_default_na=False)
+         a_ = v[v.direction == "splice_evidence_locus_vs_this_table"]; b_ = v[v.direction == "this_table_cluster_vs_splice_evidence_loci"]
+         srcs = sorted(set(";".join(a_.sources).replace(",", ";").split(";")) - {""})
+-        P(f"Cross-check with the union locus list of the splice-evidence analysis (`splice_evidence/loci.tsv`, file time {a_.splice_evidence_loci_mtime.iloc[0]}; "
++        P(f"Cross-check with the union locus list of the splice-evidence analysis (`splice_evidence/loci.tsv`, version {a_.splice_evidence_loci_mtime.iloc[0]}; "
+           f"sources {', '.join(srcs)}): {int((a_.overlaps == True).sum() + (a_.overlaps == 'True').sum())} of {len(a_)} of its intervals overlap a row here; "
+           f"{int((b_.overlaps == True).sum() + (b_.overlaps == 'True').sum())} of {len(b_)} coordinate clusters here overlap one of its intervals "
+           "(`egg_family_loci_vs_splice_evidence.tsv`).\n")

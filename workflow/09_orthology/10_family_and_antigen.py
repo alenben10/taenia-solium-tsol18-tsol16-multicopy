@@ -10,12 +10,14 @@ results/adhesome/tsol_adhesome_genes.tsv instead (orthlib.load_adhesome_table).
 Outputs (results/orthology/):
   adhesion_family_summary.tsv          per family: n genes, phyletic & host-class composition
   adhesion_phyletic_x_host.tsv         cross-tab, adhesion-type genes vs genome background
-  adhesion_enrichment_tests.tsv        SUPERSEDED descriptive Fisher tables, kept only so that existing readers
-                                       (workflow/11_integration/07_consistency_checks.py C21) run; the circular
-                                       test (incl. the lineage-defined antigen family) and the 'vs all other
-                                       genes' (wrong background) rows were DELETED in revision round 1 (R3-15).
-                                       The result is 13_enrichment_prespecified.py ->
-                                       adhesion_enrichment_prespecified.tsv (one pre-specified comparison).
+  superseded/adhesion_enrichment_tests.tsv   WITHDRAWN descriptive Fisher tables (round 2, S3-17: moved to
+                                       results/orthology/superseded/; a symlink at the old path is kept only for
+                                       workflow/11_integration (intlib 'm09_enrich_old', consistency check C21) until
+                                       it reads the new path); the circular test (incl. the lineage-defined antigen
+                                       family) and the 'vs all other genes' (wrong background) rows were DELETED in
+                                       round 1 (R3-15). The comparison that replaces them is 13_enrichment_prespecified.py
+                                       -> adhesion_enrichment_review_comparison.tsv (one comparison defined in response
+                                       to review; descriptive).
   candidates_parasite_specific_adhesion.tsv   (a) target class
   candidates_host_like_adhesion.tsv           (b) mimicry candidates
   candidates_adhesion_expansions.tsv          (c) lineage-specific expansions in adhesion families
@@ -190,8 +192,9 @@ def main():
                           "frac_bg": round(c_ / max(1, c_ + d_), 4), "odds_ratio": round(orr, 3),
                           "fisher_p_two_sided": p,
                           "status": "superseded descriptive table (uncorrected, post-hoc subsets); not a result - "
-                                    "see adhesion_enrichment_prespecified.tsv"})
-    pd.DataFrame(tests).to_csv(RES / "adhesion_enrichment_tests.tsv", sep="\t", index=False)
+                                    "see adhesion_enrichment_review_comparison.tsv"})
+    (RES / "superseded").mkdir(exist_ok=True)       # withdrawn table (S3-17); old path = symlink for module 11 only
+    pd.DataFrame(tests).to_csv(RES / "superseded" / "adhesion_enrichment_tests.tsv", sep="\t", index=False)
     # ---------- candidate lists ----------
     keep = ["gene_id", "adhesion_primary_family", "adhesion_families", "protein_length", "hog_N0",
             "phyletic_class", "phyletic_support", "phyletic_class_blast", "phyletic_class_robust",

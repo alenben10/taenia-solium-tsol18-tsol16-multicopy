@@ -32,9 +32,9 @@ def unit_classes(units_str):
 
 
 def main():
-    S = G.read_tsv(G.OUT / "model_selection.tsv")
-    F = G.read_tsv(G.OUT / "model_features_all.tsv").set_index("model_id")
-    MA = G.read_tsv(G.OUT / "intermediate/models_all.tsv").set_index("model_id")
+    S = G.read_round1("model_selection.tsv")
+    F = G.read_round1("model_features_all.tsv").set_index("model_id")
+    MA = G.read_round1("intermediate/models_all.tsv").set_index("model_id")
     FL = G.read_tsv(G.AF / "family_loci.tsv")
     FL = FL[FL.assembly_tag == "tsol_wbps"].set_index("locus")
     AL = G.read_tsv(G.ROOT / "data/antigen_family/loci/all_loci.tsv")
@@ -43,7 +43,7 @@ def main():
     LM = LM[LM.tag == "tsol_wbps"].set_index("locus")
     SUP = G.read_tsv(G.AF / "locus_membership_r1_supplement.tsv")
     SUP = SUP[SUP.tag == "tsol_wbps"].set_index("locus")
-    FU = G.read_tsv(G.AF / "family_union_genes.tsv")
+    FU = G.family_union()
     FU = FU[FU.tag == "tsol_wbps"].set_index("gene_id")
     genome = G.Genome()
     RULE = dict(pd.read_csv(G.MOD10 / "r1_family_rule.tsv", sep="\t").iloc[:, :2].values)

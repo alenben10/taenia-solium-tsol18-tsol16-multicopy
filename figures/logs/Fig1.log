@@ -1,0 +1,12 @@
+$ /home/berg/anaconda3/envs/adhesome/bin/python -B /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/fig1_design.py
+# cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures
+# exit 0 after 3.3 s
+--- stdout
+
+--- stderr
+Fig1 C: 7 genomic libraries, depths, uses and assemblies equal to tables/Table1_B.tsv
+Fig1 C: 4 assembly brackets equal to tables/Table1_A.tsv
+Fig1 C: 9 RNA-seq stage groups (n per group) equal to tables/Table1_C.tsv
+Fig1 B: published records of organisms outside the species set (not rows): ['Echinococcus canadensis', 'Echinococcus equinus', 'Echinococcus oligarthrus', 'Echinococcus ortleppi']
+FINAL Fig1 -> figures/final
+

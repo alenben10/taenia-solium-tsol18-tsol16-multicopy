@@ -1,6 +1,5 @@
 input	path	md5	schema
-members	results/antigen_family/proteome_family_members.tsv	0f2c0c05bfcc4b2c8f6c80bb6837b1f2	round-1 (family_class)
-oncA_like	results/antigen_family/proteome_oncA_like.tsv	cd6f9561262f81486f290b008ef439d5	round-1 (family_class)
-adhesome	data/interpro/adhesome_work/all_species_adhesome_genes.tsv	4b02acca860f72af8336a80941eda164	
-loci	results/antigen_family/family_loci.tsv	a8c52125971dbb06ae852daa169820b6	
+family_membership	config/frozen/family_membership.tsv	7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549	round-1 (family_class); freeze freeze2 (sha256, frozen-membership loader)
+adhesome	data/interpro/adhesome_work/all_species_adhesome_genes.tsv	72e7307858f17b9fe5a922656e2318e3	
+loci	results/antigen_family/family_loci.tsv	727d6604c099dbf4856345f588d5273f	
 loci_r1_additions	results/antigen_family/family_loci_r1_additions.tsv	5d13a74a41fa915c3a2359eb94b0a329	

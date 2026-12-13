@@ -1,0 +1,37 @@
+dataset	search	metric	value	source_file
+negctrl_rev	negctrl_rev_c50	dataset	negctrl_rev_c50	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	n_target_sequences	444769	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	n_orfs_searched	196165	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	n_orfs_with_hit	211	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	n_alignments	1494	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass1_max_seqs	4000	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass1_n_orfs_prefilter_full	196151	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass1_max_hits_per_orf	55	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	saturation_rule	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass1_n_orfs_saturated	2	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass2_n_orfs_researched	2	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass2_max_seqs	444769	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass2_uncapped	yes	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	pass2_alignments_gained	6	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	max_hits_per_orf_final	55	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	n_orfs_full_prefilter_with_hits_not_researched	209	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	max_hits_among_not_researched	55	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_c50	deepest_accepted_rank_among_not_researched	1913	data/search/negctrl_rev_c50/negctrl_rev_c50.saturation.tsv
+negctrl_rev	negctrl_rev_self	dataset	negctrl_rev_self	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	n_target_sequences	318	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	n_orfs_searched	196165	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	n_orfs_with_hit	91	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	n_alignments	93	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass1_max_seqs	4000	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass1_n_orfs_prefilter_full	0	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass1_max_hits_per_orf	2	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	saturation_rule	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass1_n_orfs_saturated	0	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass2_n_orfs_researched	0	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass2_max_seqs	318	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass2_uncapped	yes	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	pass2_alignments_gained	0	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	max_hits_per_orf_final	2	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	n_orfs_full_prefilter_with_hits_not_researched	0	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	max_hits_among_not_researched	0	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv
+negctrl_rev	negctrl_rev_self	deepest_accepted_rank_among_not_researched	0	data/search/negctrl_rev_self/negctrl_rev_self.saturation.tsv

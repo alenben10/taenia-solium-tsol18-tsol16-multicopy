@@ -48,9 +48,12 @@ Example (test on the current unit set):
 import argparse, collections, itertools, json, os, re, shutil, subprocess, time
 from pathlib import Path
 import pandas as pd
+import sys  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 ROOT = Path(__file__).resolve().parents[2]
-MUSCLE5 = os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/muscle")   # MUSCLE 5.3 (bioconda muscle-5.3-h9948957_3; env adhesome only has 3.8.1551)
+MUSCLE5 = os.path.join(_ap.env_prefix("adhesome-antigen"), "bin/muscle")   # MUSCLE 5.3 (bioconda muscle-5.3-h9948957_3; env adhesome only has 3.8.1551)
 
 
 def sh(c, log=None):

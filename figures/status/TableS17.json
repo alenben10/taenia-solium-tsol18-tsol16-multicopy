@@ -1,0 +1,37 @@
+{
+ "product_id": "TableS17",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "expansion_screen_summary",
+   "path": "results/orthology/taeniid_expansion_screen_focal_summary.tsv",
+   "kind": "tsv",
+   "sha256": "5251964d38936ca8cfe3364109d8a67638695fc18a4c38534e62f96e840ab042",
+   "mtime": "2026-12-13T10:33:50-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/22_family_agnostic_screen.py"
+  }
+ ],
+ "notes": [
+  "TableS17: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_screen.py",
+ "time": "2026-12-13T11:20:15-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS17.docx",
+  "tables/TableS17.lint.json",
+  "tables/TableS17.md",
+  "tables/TableS17.tsv",
+  "tables/TableS17.xlsx"
+ ],
+ "superseded": []
+}

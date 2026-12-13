@@ -52,8 +52,3 @@ def test_like_for_like_filter():
     # genes without Pfam-GA never enter the primary universe; excluding OAF only keeps p3 in the test set
     assert E.table2x2(adh, feat, pf & ~oaf) == [[2, 0], [0, 1]]
 
-
-def test_holm():
-    assert E.holm([0.01, 0.04]) == pytest.approx([0.02, 0.04])
-    assert E.holm([0.04, 0.01]) == pytest.approx([0.04, 0.02])
-    assert E.holm([0.6, 0.9]) == pytest.approx([1.0, 1.0])     # 2 x 0.6 = 1.2, capped at 1

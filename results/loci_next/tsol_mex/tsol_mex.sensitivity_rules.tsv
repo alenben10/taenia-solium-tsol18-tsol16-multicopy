@@ -1,0 +1,6 @@
+dataset	rule	anchor_mode	support_rule	hc_evalue_column	is_fixed_rule	loci	clean	high_confidence	domain_confirmed	domain_confirmed_set	novel	novel_hc	novel_domain_confirmed_set
+tsol_mex	fixed: bits63/43 + v1	bits	v1	best_chain_evalue_std	True	6253	3818	1485	301	241	2731	128	39
+tsol_mex	bits63/43 + v0	bits	v0	best_chain_evalue_std	False	6253	3818	1489	301	241	2731	132	39
+tsol_mex	bits63/43 + v2	bits	v2	best_chain_evalue_std	False	6253	3818	1456	301	211	2731	99	9
+tsol_mex	production: E-value anchors (per-ORF E<=1e-10) + v0	evalue	v0	best_chain_evalue	False	6486	3817	1500	306	245	2956	138	43
+tsol_mex	E-value anchors + v2	evalue	v2	best_chain_evalue	False	6486	3817	1464	306	211	2956	102	9

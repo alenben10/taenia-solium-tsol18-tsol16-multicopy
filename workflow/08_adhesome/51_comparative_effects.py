@@ -35,7 +35,8 @@ import comparative_lib as cl  # noqa: E402
 
 R = cl.R
 O = R / "results/adhesome"
-CANON = R / "results/integrated/work/all_species_adhesome_canonical.tsv"
+# default per-gene table = module 08's own (since S3-04 it carries the frozen OAF membership, i.e. equals module 11's
+# results/integrated/work/all_species_adhesome_canonical.tsv, which is no longer read by default: no module-11 feedback)
 MOD08 = R / "data/interpro/adhesome_work/all_species_adhesome_genes.tsv"
 
 
@@ -142,7 +143,7 @@ def run_rules(cnt, policy, tree, prefix, inputs, extra_note=""):
 
 def main_cmd(a):
     policy = cl.load_policy()
-    gt = Path(a.genes_table) if a.genes_table else (CANON if CANON.exists() else MOD08)
+    gt = Path(a.genes_table) if a.genes_table else MOD08
     g = pd.read_csv(gt, sep="\t", dtype={"gene_id": str}, low_memory=False)
     if "removed_from_permissive" in g.columns:
         g = g[g.removed_from_permissive.fillna(0).astype(int) != 1]
@@ -155,8 +156,8 @@ def main_cmd(a):
     g = g.merge(cand[["species_tag", "gene_id", "reasons"]], on=["species_tag", "gene_id"], how="left")
     if "best_evidence" in g.columns:
         g = g[~((g.reasons == "deepsig_sp") & (g.best_evidence == "ipr_other"))]
-    oaf = cl.load_membership(a.oaf_members)
-    onca = cl.load_membership(a.onca_like)
+    oaf = cl.load_membership(a.membership, "OAF")
+    onca = cl.load_membership(a.membership, "oncA_like")
     famcfg = pd.read_csv(R / "config/adhesion_families.tsv", sep="\t", dtype=str).fillna("")
     g, missing, chg = cl.apply_membership(g, oaf, onca, dict(zip(famcfg.family_id, famcfg.precedence.astype(int))))
     if missing:
@@ -199,8 +200,8 @@ def main_cmd(a):
                                         np.where(m.n_genes_canonical == m.n_genes_v2, "identical", "DIFFERENT")))
         m.to_csv(O / f"{P}family_counts_v2_regression.tsv", sep="\t", index=False)
         print("regression vs canonical:", m.status.value_counts().to_dict(), file=sys.stderr)
-    inputs = dict(genes_table=rel(gt), genes_table_md5=cl.md5(gt), oaf_members=rel(a.oaf_members),
-                  oaf_members_md5=cl.md5(a.oaf_members), onca_like=rel(a.onca_like), onca_like_md5=cl.md5(a.onca_like),
+    inputs = dict(genes_table=rel(gt), genes_table_md5=cl.md5(gt),
+                  family_membership=cl.membership_provenance(a.membership),
                   oaf_members_missing_from_genes_table=[list(x) for x in missing],
                   membership_changes=chg.change.value_counts().to_dict(),
                   membership_rules=("OAF members: OAF label + class taeniid_onco_antigen (strict, primary OAF); members "
@@ -274,8 +275,8 @@ def main():
     sub = ap.add_subparsers(dest="cmd")
     for sp in (ap, sub.add_parser("main")):
         sp.add_argument("--genes-table", default=None)
-        sp.add_argument("--oaf-members", default=str(R / "results/antigen_family/proteome_family_members.tsv"))
-        sp.add_argument("--onca-like", default=str(R / "results/antigen_family/proteome_oncA_like.tsv"))
+        sp.add_argument("--membership", default="current", choices=("current", "round0"),
+                        help="family membership version (frozen loader workflow/lib/family_membership.py; S3-04)")
         sp.add_argument("--tree", default=str(R / "results/orthology/species_tree_inferred.nwk"))
         sp.add_argument("--extra-counts", default=None)
         sp.add_argument("--extra-tree", default=None)

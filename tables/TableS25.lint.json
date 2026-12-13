@@ -1,0 +1,121 @@
+{
+ "table_id": "TableS25",
+ "title": "Stage calls of family genes in comparator species, with the library design",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 21,
+   "n_columns": 10,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "species",
+    "group_kind",
+    "group",
+    "n_members",
+    "n_matrix",
+    "n_expressed",
+    "n_enriched",
+    "n_onc_not_enriched",
+    "n_other",
+    "n_not_expressed"
+   ],
+   "widths_mm": [
+    27.8,
+    33.5,
+    27.5,
+    18.1,
+    27.2,
+    18.9,
+    33.7,
+    33.0,
+    26.1,
+    21.1
+   ]
+  }
+ ],
+ "n_rows": 21,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Calls per gene from the libraries of each species (one library per stage unless n is given): expressed, at least one stage above the expression threshold; oncosphere-enriched, highest in oncospheres and above the enrichment threshold against every other stage; maximal in another stage, highest outside oncospheres. Descriptive counts from single libraries; no inference.",
+   "Library design (stage, number of libraries used, run accessions): Taenia multiceps: hatched oncospheres, n = 1 (SRR5032914); protoscolex, n = 1 (SRR5032916); cyst wall, n = 1 (SRR5032918; low mapping rate); adult, scolex and neck, n = 1 (SRR5032912); adult, immature and mature segments, n = 1 (SRR5032915); adult, gravid segments (contains eggs), n = 1 (SRR5032917); whole adult (contains eggs), n = 1 (SRR5032913). Echinococcus multilocularis: non-activated oncospheres, n = 2 (DRR030365, DRR030368); activated oncospheres, n = 1 (DRR030369); metacestode, cultured, n = 1 (DRR030367); metacestode, 4 weeks in vivo (excluded run), n = 0 (DRR030366; low mapping rate; 1 run excluded). Echinococcus granulosus: activated oncospheres, n = 1 (SRR15522578); adult, n = 1 (SRR15522579; low mapping rate).",
+   "Libraries marked 'contains eggs' hold egg material in adult segments; T. multiceps oncospheres are hatched oncospheres. E. granulosus: the only other library (adult) contains eggs, so its genes are reported as expressed in activated oncospheres; oncosphere enrichment cannot be judged (activated oncospheres and adult only).",
+   "Named type: rule-based named type of the OAF units of the gene (d1, d2: first or second domain type of the 45W and Tso31 two-domain architecture). Gene models in the expression matrix only can be called.",
+   "Gene lists: annotated gene models of each gene set as used by the stage analysis; the counts of OAF gene models equal the membership of this study."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "xsp_family_calls",
+   "path": "results/xspecies_expression/family_calls_by_revised_class.tsv",
+   "kind": "tsv",
+   "sha256": "7817c15b6d2dd909ec89510a1e126dc1b615ff38c9f3c7a7e30b1f79893fdd19",
+   "mtime": "2026-12-13T10:35:53-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/13_xspecies_expression/08_stage_analysis.py"
+  },
+  {
+   "name": "xsp_rnaseq_qc",
+   "path": "results/xspecies_expression/qc_summary.tsv",
+   "kind": "tsv",
+   "sha256": "53dc93c2a66bf08d8bbc1de84018677d345d530175bc6e4eb9d7a1b58e2d53b9",
+   "mtime": "2026-12-13T10:35:36-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/13_xspecies_expression"
+  },
+  {
+   "name": "xspecies_inputs_used",
+   "path": "results/xspecies_expression/inputs_used.tsv",
+   "kind": "tsv",
+   "sha256": "8748355d5cc2f6a5846033378cdce518449e27a5e34d4ef2fd30e6f5f1979658",
+   "mtime": "2026-12-13T10:35:52-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/13_xspecies_expression"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:27-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

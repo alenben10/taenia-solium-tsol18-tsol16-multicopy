@@ -421,13 +421,13 @@ def main():
             for tag, x, nul in (("all", norm_all_gc[i], null0), ("unique", norm_u_gc[i], null20)):
                 if len(nul) >= 20 and np.isfinite(x):
                     lo, med, hi = np.percentile(nul, [2.5, 50, 97.5])
-                    mad = 1.4826 * np.median(np.abs(nul - med))
-                    p_hi = (1 + (nul >= x).sum()) / (1 + len(nul))
-                    p_lo = (1 + (nul <= x).sum()) / (1 + len(nul))
+                    # round 2 (S3-14): no z-score and no empirical p; the position of the observed ratio in its
+                    # matched single-copy null is reported as a quantile (mid-rank: share of null units below the
+                    # ratio + half the share equal to it; 0 = below every null unit, 1 = above every null unit)
+                    q_pos = ((nul < x).sum() + 0.5 * (nul == x).sum()) / len(nul)
                     rec.update({f"null_{tag}_lo": lo, f"null_{tag}_median": med, f"null_{tag}_hi": hi,
                                 f"null_{tag}_cv": np.std(nul) / np.mean(nul) if np.mean(nul) > 0 else np.nan,
-                                f"z_{tag}": (x - med) / mad if mad > 0 else np.nan,
-                                f"p_emp_{tag}": min(1.0, 2 * min(p_hi, p_lo)),
+                                f"null_quantile_{tag}": q_pos,
                                 f"ci_{tag}_low": x / hi if hi > 0 else np.nan,
                                 f"ci_{tag}_high": x / lo if lo > 0 else np.inf})
             rows.append(rec)
@@ -492,9 +492,9 @@ def main():
                     f.append("lt0.5_possible_deletion_divergence_or_het_loss")
                 if r_.null_all_lo <= v <= r_.null_all_hi:
                     f.append("inside_null")
-                elif np.isfinite(r_.p_emp_all) and v > r_.null_all_hi:
+                elif np.isfinite(r_.null_quantile_all) and v > r_.null_all_hi:
                     f.append("above_null")
-                elif np.isfinite(r_.p_emp_all):
+                elif np.isfinite(r_.null_quantile_all):
                     f.append("below_null")
             if r_.length < SHORT:
                 f.append("short_lt300bp")
@@ -609,7 +609,7 @@ def main():
             elif sf in cn_tab.index:
                 ass = f"genome_core_loci_total={cn_tab.loc[sf, 'genome_core_loci_total']}"
             elif gname == "oncA_like":
-                ass = "18 proteome members (proteome_oncA_like.tsv)"
+                ass = "18 proteome members (frozen membership: oncA_like_only + OAF_oncA_mixed)"
             S_r = float(np.nansum(r_i))
             dosage_rows.append(dict(sample_id=run, isolate=meta["isolate"], **{k: LIB.get(run, {}).get(k, "") for k in ("platform", "genotype_group")},
                                     group=gname, n_assembled_loci=n_ass,
@@ -675,9 +675,9 @@ def main():
              "baseline_all", "baseline_unique", "depth_all", "depth_median_all", "depth_unique", "depth_median_unique",
              "frac_mapq0", "norm_all", "gc_factor_all", "gc_scale", "norm_all_gc", "norm_median_all_gc", "norm_unique",
              "norm_unique_gc", "ci_all_low", "ci_all_high", "boot_ci_low", "boot_ci_high", "null_space", "null_n",
-             "null_gc_tol", "null_all_lo", "null_all_median", "null_all_hi", "null_all_cv", "z_all", "p_emp_all",
-             "ci_unique_low", "ci_unique_high", "null_unique_lo", "null_unique_median", "null_unique_hi", "z_unique",
-             "p_emp_unique", "breadth_1x", "breadth_02baseline", "flank_left_norm_all_gc", "flank_right_norm_all_gc",
+             "null_gc_tol", "null_all_lo", "null_all_median", "null_all_hi", "null_all_cv", "null_quantile_all",
+             "ci_unique_low", "ci_unique_high", "null_unique_lo", "null_unique_median", "null_unique_hi",
+             "null_quantile_unique", "breadth_1x", "breadth_02baseline", "flank_left_norm_all_gc", "flank_right_norm_all_gc",
              "flank_left_norm_unique_gc", "flank_right_norm_unique_gc", "flank_left_length", "flank_right_length",
              "cn_call_all", "cn_call_unique", "cn_call_rule", "flags"]
     rest = [c for c in out.columns if c not in first]

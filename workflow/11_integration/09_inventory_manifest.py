@@ -15,20 +15,27 @@ module wrote outside its directories - never globs manifests/ (it is never one o
 timestamps, so one clean run reaches the fixed point and a second run is byte-identical.
 The plan text carries no result numbers (R3-27 (a)/I-6): content and status describe, the numbers are in the
 tables named in `files`; the number of slots to regenerate is computed from the plan where it is quoted.
+Output-root override (S3-01): plan and manifest work on LOGICAL repository-relative paths (outroot.py); with
+ADHESOME_INTEGRATED_OUT=DIR the files are looked up in DIR (and the gene models in their own directory), so the
+manifest of a clean run in DIR is byte-identical to the manifest of a normal run.
 Round 1: candidate-tier slots withdrawn (replaced by results/integrated/gene_models/family_member_table.tsv);
 figA/figS of module 10 moved to results/antigen_family/superseded_round0/ (replaced by the r1 figures).
 """
 import argparse
+import glob
 import hashlib
 import os
 import subprocess
 import sys
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from intlib import MAN, OUT, REPO, write_tsv  # noqa: E402
+from intlib import GENEMODELS, MAN_OUT, OUT, REPO, write_tsv  # noqa: E402
+import outroot  # noqa: E402
+
+MAN = MAN_OUT        # where integration_outputs.tsv / integration_versions.tsv are written
 
 SELF = "results/integrated/SYNTHESIS.md"
 REQUIRED_FOR_MANIFEST = ("SYNTHESIS.md", "old_vs_new.tsv", "figure_table_plan.tsv", "key_numbers.tsv")
@@ -37,15 +44,18 @@ REQUIRED_FOR_MANIFEST = ("SYNTHESIS.md", "old_vs_new.tsv", "figure_table_plan.ts
 PLAN = [
     ("Fig. 1 (main)", "(new)", "study design: data sets, family definitions, strict/permissive rules, canonical OAF definition",
      "to draw; no existing figure"),
-    ("Fig. 2 (main)", "results/adhesome/figures/fig1_family_species_heatmap_strict.*",
-     "family x gene-set rates with completeness strip",
-     "REGENERATE: shows module-08 OAF counts; use results/integrated/family_counts_by_species_canonical.tsv and add the oncA-like row"),
+    ("Fig. 2 (main)", "results/adhesome/figures/fig1_family_species_heatmap_permissive.*",
+     "family x gene-set rates with completeness strip (permissive, topology-independent layer; S3-11)",
+     "REGENERATE: shows module-08 OAF counts; use results/integrated/family_counts_by_species_canonical.tsv and add the oncA-like row; "
+     "the strict heatmap (fig1_family_species_heatmap_strict.*) is supplementary only, caption note 'topology by a hydrophobicity "
+     "fallback calibrated on T. solium'"),
     ("Fig. 3 (main)", "results/antigen_family/phylogeny_r1_tree_figure.* + results/antigen_family/figB_tsol_locus_map.*",
      "OAF phylogeny (r1 tree; few stable clades) and T. solium arrays",
      "usable; panel B must show read-depth copy number (results/read_based/), not assembled loci, as copy number"),
     ("Fig. 4 (main)", "results/antigen_family/figC_gene_structure_rnaseq.*",
      "OAF gene structures with spliced reads; WBPS vs curated models",
-     "REDRAW from results/integrated/gene_models/ (evidence-graded models; restored L084 / L060 hybrids; spliced-read arcs, R2-33)"),
+     "REDRAW from results/integrated/gene_models/ (evidence-graded models; L060 hybrid model; L084 = proven 3' fragment of a gene "
+     "split across contigs, no signal-peptide / GPI call; spliced-read arcs, R2-33)"),
     ("Fig. 5 (main)", "results/expression/fig_egg_evidence.*",
      "calibrated egg-evidence scale: composition, intergenic null, spliced support, detection power", "usable"),
     ("Fig. S1", "results/orthology/figures/fig_species_tree_gains.*", "species tree, gains", "usable"),
@@ -60,13 +70,20 @@ PLAN = [
     ("Fig. S7", "results/antigen_family/figD_variant_map.*", "assembly-based isolate variation at OAF loci",
      "DO NOT USE: assembly-based isolate variation is withdrawn; read-backed variation is Fig. S13"),
     ("Fig. S8", "results/expression/sample_pca_correlation.png", "RNA-seq QC (PCA, correlation)", "usable"),
-    ("Fig. S9", "results/orthology/figures/fig_adhesion_composition.*", "phyletic x host composition",
-     "REGENERATE: interim membership; use adhesion_phyletic_x_host_canonical.tsv"),
+    ("Fig. S9", "results/orthology/figures/fig_adhesion_composition.*", "phyletic composition of the adhesion-domain genes",
+     "REGENERATE: interim membership; phyletic composition only - the host-class axis is dropped (S3-10: E-value host classes "
+     "depend on database size); use adhesion_phyletic_x_host_canonical.tsv summed over host classes"),
     ("Fig. S10", "results/antigen_family/figF_recall_calibration.*", "recall calibration of the OAF search", "usable"),
     ("Fig. S11", "results/antigen_family/figG_array_synteny.*", "array synteny across taeniid assemblies", "usable"),
-    ("Fig. S12", "results/read_based/fig_copy_number_overview.* + results/read_based/fig_read_depth_loci.*",
-     "read-depth copy number of family loci", "usable"),
-    ("Fig. S13", "results/read_based/fig_read_variants.*", "read-based variation at family loci", "usable"),
+    ("Fig. S12", "results/read_based/r2_copy_number_inputs.tsv + results/read_based/r2_copy_number_supported_sets.tsv",
+     "read-depth and k-mer copy number of family loci (joint estimates; no integer)",
+     "TO DRAW from the round-2 tables; the round-1 fig_copy_number_overview.* shows the round-0 locus list and must not be reused"),
+    ("Fig. S13", "results/read_based/fig_read_variants.* + results/read_based/r2_variant_counts_summary.tsv",
+     "read-based variation at family loci",
+     "CHECK: the drawing is round 1 (28_fig_variants.py, not re-run); its round-1 caption was moved to "
+     "results/read_based/superseded_round1/fig_read_variants_caption.round1.md (retired wording) - write the legend from "
+     "the read-backed variation section of results/read_based/SUMMARY.md and the canonical counts of "
+     "r2_variant_counts_summary.tsv"),
     ("Fig. S14", "results/xspecies_expression/fig_family_stage_heatmap.*", "cross-species stage expression of family members",
      "usable (single libraries per stage: descriptive)"),
     ("Fig. S15", "results/orthology/figures/fig_large_family_share.*", "large-family share control (genome-wide)", "usable"),
@@ -78,7 +95,9 @@ PLAN = [
     ("Table 2 (main)", "config/adhesion_families.tsv", "family definitions (incl. the integrin amendment)", "usable"),
     ("Table 3 (main)", "results/integrated/SYNTHESIS.md (claims section)", "claims of the 2024 draft vs evidence", "usable"),
     ("Table 4 (main)", "results/integrated/gene_models/family_member_table.tsv",
-     "descriptive per-member table of the OAF / oncA-like members (replaces the withdrawn candidate tiers)", "usable"),
+     "descriptive per-member table of the OAF / oncA-like members (replaces the withdrawn candidate tiers): shows "
+     "published_immunisation_result, published_localisation_stage (+ references, verification level) and "
+     "secretion_prediction_wording; fragments and unresolved models carry no topology call; no ranking (S2-18)", "usable"),
     ("Table S1", "results/integrated/tsol_adhesome_master.tsv + results/integrated/tsol_adhesome_master.data_dictionary.tsv",
      "master gene table", "locus columns pending"),
     ("Table S2", "results/integrated/key_numbers.tsv", "every quoted number with source", "locus numbers pending"),
@@ -93,6 +112,11 @@ PLAN = [
      "host-interface comparator panel, counts and calls under the adhesion-family rules", "usable"),
     ("Table S9", "results/expression/egg_evidence_genes.tsv + results/host_interface/egg_specific_genes.calibrated.tsv",
      "egg RNA evidence per gene and egg-specific genes (calibrated scale)", "usable"),
+    ("Table S10", "results/conservation/named_antigens_conservation.tsv + results/conservation/conservation_table.tsv",
+     "conservation of the T. solium OAF members in T. saginata, T. asiatica and T. multiceps (consensus of copies; "
+     "several counterparts per gene possible; descriptive; caption text in results/conservation/SUMMARY.md; S2-19)", "usable"),
+    ("Table S11", "results/conservation/dcaninum_contamination/dcan_contamination_summary.tsv",
+     "D. caninum assembly: the T. multiceps contaminant contigs removed before the absence table (S1-23)", "usable"),
 ]
 
 
@@ -112,7 +136,8 @@ def exists(spec):
     ok = []
     for part in spec.split(" + "):
         part = part.split(" (")[0].split(",")[0].strip()
-        ok.append(bool(list(REPO.glob(part))))
+        loc = outroot.path(part)          # the module's own outputs are looked up where this run writes them
+        ok.append(bool(list(REPO.glob(part))) if loc == REPO / part else bool(glob.glob(str(loc))))
     return "yes" if all(ok) else "MISSING"
 
 
@@ -143,9 +168,11 @@ PRODUCED = {
     "parasite_specific_adhesion_canonical.tsv": "05_orthology_recompute.py", "parasite_specific_adhesion_dropped_vs_module09.tsv": "05_orthology_recompute.py",
     "adhesion_phyletic_x_host_canonical.tsv": "05_orthology_recompute.py", "adhesion_enrichment_tests_canonical.tsv": "05_orthology_recompute.py",
     "oaf_orthogroup_composition.tsv": "05_orthology_recompute.py", "loci_join_summary.tsv": "join_loci.py",
-    "figure_table_plan.tsv": "09_inventory_manifest.py --plan", "wbps_adhesome_set_loci.tsv": "join_loci.py",
+    "figure_table_plan.tsv": "09_inventory_manifest.py --plan", "wbps_domain_confirmed_set_loci.tsv": "join_loci.py",
     "wbps_novel_loci.tsv": "join_loci.py", "model_plugin_effect.tsv": "04_build_master.py",
     "key_numbers_removed.tsv": "08_key_numbers.py", "key_numbers_changes.tsv": "08_key_numbers.py",
+    "key_numbers_removed_round0.tsv": "08_key_numbers.py", "key_numbers_changes_round0.tsv": "08_key_numbers.py",
+    "key_numbers_imports.tsv": "08_key_numbers.py", "key_duplicate_quantity_audit.tsv": "08_key_numbers.py",
     "comparative_effects_canonical.tsv": "03b_comparative_effects.py",
     "adhesion_enrichment_prespecified_canonical.tsv": "05_orthology_recompute.py",
     "numbers_lint_report.tsv": "11_lint_summaries.py", "numbers_lint_summary.tsv": "11_lint_summaries.py"}
@@ -182,6 +209,8 @@ def produced_by(rel):
         return "gene_models/run_all.sh"
     if rel.startswith("results/integrated/superseded_round0/"):
         return "(frozen round-0 files; superseded_round0/README.md)"
+    if rel.startswith("results/integrated/superseded_round1/"):
+        return "(retired round-1 locus-join outputs, not regenerated; superseded_round1/README.md)"
     if rel.startswith("reviews/round1/"):
         return "12_render_response.py"
     if rel.startswith("results/integrated/work/m08_51_canonical/"):
@@ -194,29 +223,33 @@ def produced_by(rel):
 
 
 def manifest_files():
-    """every output of the module (paths relative to the repository root), sorted."""
+    """every output of the module as (logical path relative to the repository root, actual path), sorted as before."""
+    found = [(p.relative_to(OUT), p) for p in OUT.rglob("*")]
+    if outroot.active() and GENEMODELS.resolve() != (OUT / "gene_models").resolve():   # gene models read from elsewhere
+        found += [(PurePosixPath("gene_models", *p.relative_to(GENEMODELS).parts), p) for p in GENEMODELS.rglob("*")]
     out = []
-    for p in sorted(OUT.rglob("*")):
+    for r, p in sorted(found, key=lambda x: PurePosixPath(x[0])):
         if not p.is_file():
             continue
-        rel = p.relative_to(OUT).as_posix()
-        if rel.startswith(MANIFEST_EXCLUDE) or p.suffix in (".log", ".tmp") or "__pycache__" in rel:
+        rel = PurePosixPath(r).as_posix()
+        if rel.startswith(MANIFEST_EXCLUDE) or p.suffix in (".log", ".tmp") or "__pycache__" in rel \
+                or rel.startswith(outroot.OUTSIDE + "/"):
             continue
-        out.append(p)
-    return out + [REPO / f for f in RESPONSE_FILES + OUTSIDE_FILES]
+        out.append(("results/integrated/" + rel, p))
+    return out + [(f, outroot.path(f) if outroot.active() else REPO / f) for f in RESPONSE_FILES + OUTSIDE_FILES]
 
 
 def write_manifest():
     for req in REQUIRED_FOR_MANIFEST:
         if not (OUT / req).exists():
-            raise SystemExit(f"manifest step needs results/integrated/{req}; run 09 --plan and 10_render_synthesis.py first")
+            raise SystemExit(f"manifest step needs results/integrated/{req} ({OUT / req}); run 09 --plan and "
+                             "10_render_synthesis.py first")
     rows = []
-    for p in manifest_files():
+    for rel, p in manifest_files():
         if not p.exists():
             continue
         with open(p, "rb") as fh:
             n = sum(c.count(b"\n") for c in iter(lambda: fh.read(1 << 20), b"")) - (1 if p.suffix == ".tsv" else 0)
-        rel = str(p.relative_to(REPO))
         rows.append(dict(path=rel, bytes=p.stat().st_size, rows_or_lines=n, sha256=sha(p),
                          produced_by="workflow/11_integration/" + produced_by(rel)))
     write_tsv(pd.DataFrame(rows), MAN / "integration_outputs.tsv")

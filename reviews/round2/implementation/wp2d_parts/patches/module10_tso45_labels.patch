@@ -1,0 +1,48 @@
+--- a/workflow/10_antigen_family/fig_maps.py	2026-12-12 13:55:00.481789218 -0500
++++ b/workflow/10_antigen_family/fig_maps.py	2026-12-12 13:55:00.481878712 -0500
+@@ -24,7 +24,7 @@
+ ASM = ["tsol_wbps", "tsol_mex", "tsol_hua", "tsol_pun"]
+ ASM_LAB = {"tsol_wbps": "WBPS19 TsM (Mexico)", "tsol_mex": "GCA_001870725.1 TsM (Mexico)",
+            "tsol_hua": "GCA_002082475.1 Huancayo (Peru)", "tsol_pun": "GCA_002221735.1 pooled Peru"}
+-NAMES = {"OG020": "TSOL18", "OG030": "TSOL16", "OG004": "Tso31", "OG003": "TSO45-4B", "OG045": "TSO45-1A-like",
++NAMES = {"OG020": "TSOL18", "OG030": "TSOL16", "OG004": "Tso31", "OG003": "TSO45-4-type", "OG045": "TSO45-1A-like",
+          "OG006": "TSO45-like (TsM_000794200)", "OG018": "TSO45-like (TsM_001089600)", "OG005": "Tso31-like"}
+ COMP_COL = {"complete": "#257de0", "partial_contig_edge": "#f2a600", "disrupted": "#ec4647",
+             "incomplete_alignment": "#9c9c9c", "ORF_fragment": "#cfcfcf"}
+@@ -218,7 +218,7 @@
+     iv = pd.read_csv(RES / "isolate_variation.tsv", sep="\t")
+     cur = pd.read_csv(D / "curation/tsol_models.tsv", sep="\t").set_index("locus")
+     ft = pd.read_csv(D / "curation/tsol_protein_features.tsv", sep="\t").set_index("id")
+-    prots = [("tsol_wbps:L050", "TSOL18"), ("tsol_wbps:L079", "TSOL16A"), ("tsol_wbps:L012", "Tso31a"), ("tsol_mex:L094", "TSO45-4B (mex; WBPS copy at contig edge)")]
++    prots = [("tsol_wbps:L050", "TSOL18"), ("tsol_wbps:L079", "TSOL16A"), ("tsol_wbps:L012", "Tso31a"), ("tsol_mex:L094", "TSO45-4-type two-FnIII product (mex; WBPS copy at contig edge)")]
+     fig, axes = plt.subplots(len(prots), 1, figsize=(9, 1.25 * len(prots)))
+     rows = []
+     for ax, (lid, nm) in zip(axes, prots):
+--- a/workflow/10_antigen_family/08_curate_tsol.py	2026-12-12 13:55:00.483325156 -0500
++++ b/workflow/10_antigen_family/08_curate_tsol.py	2026-12-12 13:55:00.483370717 -0500
+@@ -28,7 +28,7 @@
+ O = ROOT / "data/antigen_family/curation"; O.mkdir(parents=True, exist_ok=True)
+ TS = ["tsol_wbps", "tsol_mex", "tsol_hua", "tsol_pun"]
+ TSOL_CDNA = {"O96346": "TSOL18", "Q867R3": "TSOL16A", "Q868Z6": "TSOL16B", "Q9BH49": "TSO45-1A", "Q9BKD5": "TSO45-1B",
+-             "Q9BKD7": "TSO45-4B", "Q9BKD3": "TSO45-4B(gene)", "Q9BKD8": "TSO45-5A", "Q9BKD9": "TSO45-3A",
++             "Q9BKD7": "TSO45-4B", "Q9BKD3": "TSO45-4(gene record AF267124)", "Q9BKD8": "TSO45-5A", "Q9BKD9": "TSO45-3A",
+              "Q9BKE0": "TSO45-2A", "Q9BKD6": "TSO45-5B", "Q8MUF7": "TSO45W-A12", "Q08EV8": "Tso31a",
+              "Q08EV7": "Tso31b", "Q08EV6": "Tso31c", "Q08EV5": "Tso31d"}
+ for a in ["Q8MUG3", "Q8MUG4", "Q8MUG5", "Q8MUG6", "Q8MUH0", "Q8MUH1", "Q8MUH2"]:
+--- a/workflow/10_antigen_family/47_phylogeny_r1_units_final.py	2026-12-12 13:55:00.484450580 -0500
++++ b/workflow/10_antigen_family/47_phylogeny_r1_units_final.py	2026-12-12 13:55:00.484513024 -0500
+@@ -42,12 +42,12 @@
+        "Q24797": ("egra", "EG95"), "Q8MLX6": ("emul", "EM95"), "O76992": ("tsag", "TSA-18"), "O76993": ("tsag", "TSA-9"),
+        "P22081": ("htae", "oncB"), "O96346": ("tsol", "TSOL18"), "Q867R3": ("tsol", "TSOL16A"),
+        "AY147842.1_cds1": ("tsol", "TSOL16B"), "Q9BH49": ("tsol", "TSO45-1A"), "Q9BKD7": ("tsol", "TSO45-4B"),
+-       "AF267124.1_cds1": ("tsol", "TSO45-4B"), "Q08EV8": ("tsol", "Tso31a")}
++       "AF267124.1_cds1": ("tsol", "TSO45-4 (AF267124 CDS)"), "Q08EV8": ("tsol", "Tso31a")}
+ GENERIC_EXTRA = ["hsap|HGNC:2191|Q05707/536-621", "hsap|HGNC:3778|P02751/1450-1534", "hsap|HGNC:3778|P02751/1995-2079",
+                  "hsap|HGNC:12403|Q8WZ42/14018-14106", "hsap|HGNC:12403|Q8WZ42/20118-20211"]
+ PUBTYPE = {"To18": "18K", "T. pisiformis 18 kDa": "18K", "TSA-18": "18K", "TSOL18": "18K", "To16": "16K",
+            "TSOL16A": "16K", "TSOL16B": "16K", "To45W": "45W/Tso31", "45W-6": "45W/Tso31", "45W-4": "45W/Tso31",
+-           "45W-5/7": "45W/Tso31", "TSA-9": "45W/Tso31", "TSO45-1A": "45W/Tso31", "TSO45-4B": "45W/Tso31",
++           "45W-5/7": "45W/Tso31", "TSA-9": "45W/Tso31", "TSO45-1A": "45W/Tso31", "TSO45-4B": "45W/Tso31", "TSO45-4 (AF267124 CDS)": "45W/Tso31",
+            "Tso31a": "45W/Tso31", "EG95": "EG95", "EM95": "EG95", "oncB": "oncB"}
+ REF_CLADES = [
+     ("18K", "18K;OAF_divergent", "units with named_type_call 18K", "NA"),

@@ -1,0 +1,21 @@
+item	value
+confident held-out OAF units (Delta vs reference halves)	36
+confident held-out generic FnIII units	47
+confident named-type OAF units (both halves) scored with their own type group (both domains of 45W / Tso31) removed from the OAF reference	28
+ROC AUC of Delta, held-out OAF vs held-out generic	1.0
+2.5th percentile of 2,000 bootstrap AUCs (positives and negatives resampled separately with replacement)	1.0
+97.5th percentile of the same bootstrap	1.0
+ROC AUC of LOTO Delta (named-type units) vs the same held-out generic negatives	1.0
+bootstrap as above (reported, not part of the rule)	1.0
+bootstrap as above (reported, not part of the rule)	1.0
+AUC >= 0.90 and AUC_CI95_low >= 0.80 and AUC_LOTO >= 0.80	True
+95th percentile of Delta among held-out generic units	-0.0731
+5th percentile of LOTO Delta among named-type OAF units	0.078
+upper threshold: the larger of the 95th percentile among held-out generic units and the 5th percentile among held-out OAF units	0.078
+lower threshold: the smaller of the two percentiles	-0.0731
+ESMFold unit models of UniProt-named units with an AFDB model	21
+pairs with ESMFold envelope pLDDT >= 70 and AFDB envelope pLDDT >= 70	18
+median TM-score (TM-align, normalised by the ESMFold model) of the used pairs; AFDB model cut to the same residues	0.848
+>= 0.70 adequate; < 0.50 unreliable (structure does not decide); else flagged	adequate
+single linkage on Foldseek TM-mode similarity (mean of qTM and tTM, max over directions): similarity at which the first held-out generic unit joins an OAF reference unit; clusters read just above it	0.7816
+ROC AUC of Delta, confident oncA-like vs held-out generic	0.7561

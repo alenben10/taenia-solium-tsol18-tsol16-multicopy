@@ -1,0 +1,153 @@
+{
+ "figure_id": "FigS1",
+ "script": "workflow/18_figures/figS_contigs.py",
+ "script_sha256": "c0a653abdd6031492375f29992bd462b6b30be0b860305536cbc563b4aef958f",
+ "width_mm": 132.0,
+ "height_mm": 85.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 2,
+  "gutter_mm": 4.7,
+  "smallest_area_mm": [
+   85.3,
+   16.5
+  ],
+  "words": 33,
+  "max_annotation_words": 9,
+  "counted_texts": [
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "45W/Tso31 type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "divergent, nearest type Tso31",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "divergent, nearest type Tso31, not a canonical small antigen",
+    "words": 9,
+    "kind": "key"
+   },
+   {
+    "text": "contig end",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "TSOL16",
+    "words": 1,
+    "kind": "head"
+   },
+   {
+    "text": "(assembled loci, not copy numbers)",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "Tso31 and TSO45",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "TSO45-4-type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Tso31",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TSO45-type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "45W type",
+    "words": 2,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   5
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 2 are 4.7 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'divergent, nearest type Tso31, not a can'",
+   "message": "9 words (key entry: at most 8)"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "results/antigen_family/figB_tracks_data.tsv",
+   "sha256": "1aec238fc8a57fad392eb09e93deb3f8668833adccf074e193de87b5c9d0c90f",
+   "mtime": 1797158425.147229
+  },
+  {
+   "path": "results/antigen_family/type18_type16_copies_by_species.tsv",
+   "sha256": "b886a9cc08f317dd8b5136d497214f0026a265fbb0d1a9dd2cc6895f62d22756",
+   "mtime": 1797070984.2326424
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": 1797177858.7384365
+  }
+ ],
+ "files": {
+  "data": "FigS1_data.tsv",
+  "pdf": "FigS1.pdf",
+  "svg": "FigS1.svg",
+  "png": "FigS1.png",
+  "tif": "FigS1.tif"
+ },
+ "data_sha256": "1ec973001465b62670f04de0eea6b3b8466d3c4920bd69e718c4e1ef1f821fea",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS1.grey.png",
+  "protan": "previews/FigS1.protan.png",
+  "deutan": "previews/FigS1.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

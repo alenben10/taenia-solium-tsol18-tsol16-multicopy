@@ -1,0 +1,45 @@
+--- a/workflow/13_xspecies_expression/08_stage_analysis.py	2026-12-12 13:51:11.431631805 -0500
++++ b/workflow/13_xspecies_expression/08_stage_analysis.py	2026-12-12 13:51:11.447157495 -0500
+@@ -36,7 +36,6 @@
+ from pathlib import Path
+ import numpy as np
+ import pandas as pd
+-from scipy.stats import fisher_exact
+ 
+ ap = argparse.ArgumentParser()
+ ap.add_argument("root", nargs="?", default=str(Path(__file__).resolve().parents[2]))
+@@ -388,16 +387,13 @@
+                 ne = int((s.loc[ids, "max_stage_mean_tpm"] >= EXPR_MIN).sum())
+                 bg_k, bg_n = int(gw.sum()), len(s)
+                 bg_ke = int((gw & (s.max_stage_mean_tpm >= EXPR_MIN)).sum()); bg_ne = int((s.max_stage_mean_tpm >= EXPR_MIN).sum())
+-                p = (fisher_exact([[ke, ne - ke], [bg_ke - ke, (bg_ne - ne) - (bg_ke - ke)]], alternative="greater")[1]
+-                     if not nm.startswith("genome") and ne > 0 else np.nan)
+                 base_rows.append(dict(species_tag=tag, threshold=lab, gene_set=nm, n_genes=n, n_enriched=k,
+                                       frac_enriched=round(k / n, 4) if n else np.nan, n_expressed=ne, n_enriched_expressed=ke,
+                                       frac_enriched_of_expressed=round(ke / ne, 4) if ne else np.nan,
+                                       genome_frac_enriched_of_expressed=round(bg_ke / bg_ne, 4),
+                                       ratio_to_genome=round((ke / ne) / (bg_ke / bg_ne), 3) if ne and bg_ke else np.nan,
+-                                      fisher_p_greater_vs_rest_of_expressed_genome=(float(f"{p:.3g}") if p == p else np.nan),
+                                       n_per_stage=s.n_per_stage.iloc[0],
+-                                      note=("gene-set composition test conditional on DESCRIPTIVE per-gene calls; it does not model "
++                                      note=("counts of DESCRIPTIVE per-gene calls (no test; round 2, S3-18); they do not model "
+                                             "biological replication (n per stage above)")))
+     pd.DataFrame(base_rows).to_csv(OUT / "family_vs_baseline.tsv", sep="\t", index=False)
+     revised_class_genes(fm, summaries)
+@@ -740,7 +736,7 @@
+         ("log2_onc_enrichment", "log2((onc_tpm + 1) / (other_max_tpm + 1)); DESCRIPTIVE"),
+         ("log2_onc_enrichment_excl_egg_libs", "as above with egg-containing comparator libraries removed (tmul gravid proglottids and whole adult; egra adult -> NA)"),
+         ("call: not_expressed", "every stage mean < 1 TPM"),
+-        ("call: oncosphere_enriched", "onc_tpm >= 1 and log2_onc_enrichment >= 1 (>= 2-fold above every other stage, pseudocount 1)"),
++        ("call: oncosphere_enriched", "'oncosphere-enriched': onc_tpm >= 1 and log2_onc_enrichment >= 1, i.e. two-fold over every other stage (pseudocount 1); one library per stage (emul: two non-activated oncosphere libraries); descriptive, not a tested difference. For egra the same rule compares the activated-oncosphere library with the only (egg-containing adult) library and is written 'expressed in activated oncospheres'; the tmul oncosphere library is hatched oncospheres (activation not stated)"),
+         ("call: oncosphere_expressed_not_enriched", "onc_tpm >= 1 and -1 < log2_onc_enrichment < 1"),
+         ("call: other_stage_max:<stage>", "log2_onc_enrichment <= -1, or onc_tpm < 1 while another stage mean >= 1 TPM"),
+         ("call_fc4 / call_fc8", "same rule at 4-fold / 8-fold (sensitivity)"),
+@@ -753,7 +749,6 @@
+         ("orthology_type", "from the counts of T. solium and comparator genes in the HOG: 1:1, 1:many (1 T. solium : n comparator), many:1, many:many"),
+         ("orthofinder_pairwise_ortholog", "yes if the pair is also listed in OrthoFinder Orthologs/tsol_wbps.tsv.gz (gene-tree orthology)"),
+         ("expression percentile (pct__<run>)", "percentile rank (0-100) of the gene's TPM among all genes of the species in that library"),
+-        ("family_vs_baseline Fisher p", "one-sided Fisher exact test of enriched vs not among expressed genes, gene set vs rest of the expressed genome; conditional on the descriptive calls; does not model biological replication"),
+         ("locus exon_fpm", "fragments (pairs counted once; primary alignments) overlapping the locus exons per million genome-mapped fragments; first 10 M pairs; HISAT2 --max-intronlen 20000"),
+         ("locus set (locus_counts.tsv)", "union of results/antigen_family/family_loci.tsv (round-0 rows, with the round-1 class columns) and family_loci_r1_additions.tsv (final-OAF loci not in family_loci.tsv), keyed on coordinates (locus_key = tag:contig:start-end:strand); counted on the genome-wide HISAT2 BAMs"),
+         ("locus_call_excl_egg_libs / call_excl_egg_libs", "the same rule with egg-containing comparator libraries removed (tmul: gravid proglottids, whole adult); egra: NA (its only comparator library, adult, contains eggs)"),

@@ -3,7 +3,7 @@
 # -> tximport/DESeq2 -> summaries. Every step is idempotent and resumable.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 mkdir -p "$ROOT/data/rnaseq/logs"
 "$HERE/00_fetch_metadata.sh"
 "$HERE/01_prepare_refs.sh"
@@ -19,7 +19,7 @@ python3 -I "$HERE/05_summarise.py" "$ROOT"
 # ---- revision round 1, brief A (R2-07/R2-08/R3-17/R2-42, R3-18/19/20, R3-21) -----------------------------------
 # Every CPU step goes through the shared slot wrapper (max 4 threads for the whole team; N = threads of the step).
 # Steps 10-13/17/18 need the HISAT2 BAMs of workflow/10_antigen_family/07_rnaseq_align.sh (read-only inputs).
-PY="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/adhesome-quant/bin/python3; S="python3 $HERE/slots.py"; export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+PY="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin/python3; S="python3 $HERE/slots.py"; export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 B="$ROOT/data/antigen_family/rnaseq"; CAL="$ROOT/data/rnaseq/egg_calibration"
 for x in SRR14668032:egg_rep1 SRR14668033:egg_rep2 SRR32203151:cyst_noncultured_rep1 SRR28956998:scolex_rep3 SRR28957002:vesicular_bladderwall_rep1; do
   [[ -f "$CAL/${x##*:}.fragments.npz" ]] || $S 1 -- $PY -I "$HERE/10_egg_extract_fragments.py" "$B/${x%%:*}.tsol_wbps.bam" "${x##*:}" "$CAL"

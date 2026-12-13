@@ -1,0 +1,70 @@
+id	hex	rgb	role	semantic_assignment	encoding_note	oklch_L	oklch_C	contrast_vs_white	greyscale_luma_0_100	text_on_fill
+cat.1.blue	#1f5fbf	31,95,191	categorical master, slot 1	see family.* / genotype.* rows		0.502	0.164	6.09	35	white
+cat.2.orange	#e4762c	228,118,44	categorical master, slot 2	see family.* / genotype.* rows		0.681	0.160	3.03	53	white
+cat.3.plum	#80257b	128,37,123	categorical master, slot 3	see family.* / genotype.* rows		0.440	0.160	8.51	25	white
+cat.4.teal	#03999f	3,153,159	categorical master, slot 4	see family.* / genotype.* rows		0.621	0.105	3.46	48	white
+cat.5.olive	#516009	81,96,9	categorical master, slot 5	see family.* / genotype.* rows		0.460	0.105	6.94	34	white
+cat.6.lavender	#a67ef0	166,126,240	categorical master, slot 6	see family.* / genotype.* rows		0.680	0.166	3.06	56	white
+cat.7.brick	#b3261e	179,38,30	categorical master, slot 7	see family.* / genotype.* rows		0.501	0.178	6.54	26	white
+tint25.blue	#c7d7ef	199,215,239	opaque 25 % tint of the master hue	area fills behind marks of the same hue (bands, highlighted intervals); never a category of its own		0.875	0.037	1.46	84	ink
+tint25.orange	#f8ddca	248,221,202	opaque 25 % tint of the master hue	area fills behind marks of the same hue (bands, highlighted intervals); never a category of its own		0.915	0.039	1.30	88	ink
+tint25.plum	#dfc8de	223,200,222	opaque 25 % tint of the master hue	area fills behind marks of the same hue (bands, highlighted intervals); never a category of its own		0.858	0.039	1.56	81	ink
+tint25.teal	#c0e6e7	192,230,231	opaque 25 % tint of the master hue	area fills behind marks of the same hue (bands, highlighted intervals); never a category of its own		0.898	0.040	1.34	87	ink
+tint25.olive	#d4d7c2	212,215,194	opaque 25 % tint of the master hue	area fills behind marks of the same hue (bands, highlighted intervals); never a category of its own		0.871	0.028	1.47	83	ink
+tint25.lavender	#e9dffb	233,223,251	opaque 25 % tint of the master hue	area fills behind marks of the same hue (bands, highlighted intervals); never a category of its own		0.920	0.039	1.28	89	ink
+tint25.brick	#ecc9c7	236,201,199	opaque 25 % tint of the master hue	area fills behind marks of the same hue (bands, highlighted intervals); never a category of its own		0.865	0.040	1.53	82	ink
+neutral.ink	#1a1a1a	26,26,26	neutral	text, axes, ticks, tree branches, gene models, focal-species emphasis		0.218	0.000	17.40	10	white
+neutral.n700	#4d4d4d	77,77,77	neutral	secondary text; hatch; anchor genes		0.420	0.000	8.45	30	white
+neutral.n500	#808080	128,128,128	neutral	reference lines; context marks		0.600	0.000	3.95	50	white
+neutral.n300	#b3b3b3	179,179,179	neutral	context fills; range bars		0.767	0.000	2.10	70	ink
+neutral.n200	#d9d9d9	217,217,217	neutral	grid (when allowed); 'no support' cells		0.885	0.000	1.41	85	ink
+neutral.n100	#ededed	237,237,237	neutral	reference bands (e.g. single-copy band)		0.946	0.000	1.17	93	ink
+neutral.white	#ffffff	255,255,255	neutral	surface; gaps between touching fills		1.000	0.000	1.00	100	ink
+fam.oaf	#1f5fbf	31,95,191	FAMILY scale (categorical)	OAF member (no named type; also the pooled family)	filled	0.502	0.164	6.09	35	white
+fam.18k	#e4762c	228,118,44	FAMILY scale (categorical)	18K type (TSOL18, To18, TSA-18)	filled	0.681	0.160	3.03	53	white
+fam.16k	#b3261e	179,38,30	FAMILY scale (categorical)	16K type (TSOL16, To16, TSA16)	filled	0.501	0.178	6.54	26	white
+fam.45w	#03999f	3,153,159	FAMILY scale (categorical)	45W type (TSOL45/TSO45, To45W, TSA-9; Tso31 carries the same colour and a direct label)	filled	0.621	0.105	3.46	48	white
+fam.eg95	#80257b	128,37,123	FAMILY scale (categorical)	EG95 type (EG95, EM95; oncB carries the same colour and a direct label)	filled	0.440	0.160	8.51	25	white
+fam.onca	#a67ef0	166,126,240	FAMILY scale (categorical)	oncA-like FnIII group (neighbour group, not OAF)	filled	0.680	0.166	3.06	56	white
+fam.generic	#b3b3b3	179,179,179	FAMILY scale (categorical)	generic FnIII domain (context)	filled; 0.35-pt n700 edge on white	0.767	0.000	2.10	70	ink
+fam.undecided	#ffffff	255,255,255	FAMILY scale (categorical)	undecided by sequence (M. corti group)	white fill, 0.75-pt ink edge, hatch //// in n700; marker: open diamond	1.000	0.000	1.00	100	ink
+gt.mex_ref	#1a1a1a	26,26,26	GENOTYPE scale (categorical; hue = genotype, marker = library)	Mexico reference genotype (assembly genotype; 454 Titanium SRR522869; GS20 pool SRR522868 = open marker)	marker ^ (Ti), v open (GS20 pool)	0.218	0.000	17.40	10	white
+gt.mex_a	#516009	81,96,9	GENOTYPE scale (categorical; hue = genotype, marker = library)	Mexico genotype A (GA IIx SRR524725)	marker o	0.460	0.105	6.94	34	white
+gt.peru_1	#80257b	128,37,123	GENOTYPE scale (categorical; hue = genotype, marker = library)	Peru genotype 1 (HiSeq paired-end SRR646564; mate-pair SRR650708 = open marker)	marker o (PE), s open (MP)	0.440	0.160	8.51	25	white
+gt.peru_2	#808080	128,128,128	GENOTYPE scale (categorical; hue = genotype, marker = library)	Peru genotype 2 (454 SRR644531; not usable for depth)	marker D open	0.600	0.000	3.95	50	white
+gt.zambia	#808080	128,128,128	GENOTYPE scale (categorical; hue = genotype, marker = library)	Zambian material (genomic run; egg RNA libraries)	marker o open (genomic), s open (egg RNA)	0.600	0.000	3.95	50	white
+evidence.ev4	#002966	0,41,102	EVIDENCE scale (ordinal, one hue)	strongest class (e.g. spliced reads, replicated, strong)	darker = more support; 'no support' = neutral.n200; 'not assessable' = white + hatch	0.299	0.116	13.92	14	white
+evidence.ev3	#1551a8	21,81,168	EVIDENCE scale (ordinal, one hue)	second class (e.g. spliced reads, replicated)	darker = more support; 'no support' = neutral.n200; 'not assessable' = white + hatch	0.451	0.152	7.57	29	white
+evidence.ev2	#4f80cc	79,128,204	EVIDENCE scale (ordinal, one hue)	third class (e.g. spliced reads, one library)	darker = more support; 'no support' = neutral.n200; 'not assessable' = white + hatch	0.601	0.128	3.97	48	white
+evidence.ev1	#90afe1	144,175,225	EVIDENCE scale (ordinal, one hue)	weakest positive class (e.g. unspliced, above background)	darker = more support; 'no support' = neutral.n200; 'not assessable' = white + hatch	0.749	0.080	2.23	67	ink
+grp.taeniidae	#1a1a1a	26,26,26	SPECIES-GROUP scale (ordinal neutral ramp, by relatedness to T. solium)	Taeniidae	always with a text label or bracket; 0.5-pt n700 edge on every swatch	0.218	0.000	17.40	10	white
+grp.cestode_other	#4d4d4d	77,77,77	SPECIES-GROUP scale (ordinal neutral ramp, by relatedness to T. solium)	other cestodes	always with a text label or bracket; 0.5-pt n700 edge on every swatch	0.420	0.000	8.45	30	white
+grp.trematode	#808080	128,128,128	SPECIES-GROUP scale (ordinal neutral ramp, by relatedness to T. solium)	trematodes	always with a text label or bracket; 0.5-pt n700 edge on every swatch	0.600	0.000	3.95	50	white
+grp.freeliving	#b3b3b3	179,179,179	SPECIES-GROUP scale (ordinal neutral ramp, by relatedness to T. solium)	free-living flatworms	always with a text label or bracket; 0.5-pt n700 edge on every swatch	0.767	0.000	2.10	70	ink
+grp.host	#ffffff	255,255,255	SPECIES-GROUP scale (ordinal neutral ramp, by relatedness to T. solium)	mammalian hosts (white fill, 0.5-pt n700 edge)	always with a text label or bracket; 0.5-pt n700 edge on every swatch	1.000	0.000	1.00	100	ink
+stage.egg	#1a1a1a	26,26,26	STAGE scale (ordinal neutral ramp, life-cycle order)	egg	marker o; stages are primarily encoded by position and label	0.218	0.000	17.40	10	white
+stage.oncosphere	#4d4d4d	77,77,77	STAGE scale (ordinal neutral ramp, life-cycle order)	oncosphere (hatched or activated)	marker ^; stages are primarily encoded by position and label	0.420	0.000	8.45	30	white
+stage.metacestode	#808080	128,128,128	STAGE scale (ordinal neutral ramp, life-cycle order)	metacestode (cysticercus, cyst, protoscolex)	marker s; stages are primarily encoded by position and label	0.600	0.000	3.95	50	white
+stage.adult	#b3b3b3	179,179,179	STAGE scale (ordinal neutral ramp, life-cycle order)	adult (immature to gravid)	marker D; stages are primarily encoded by position and label	0.767	0.000	2.10	70	ink
+seq_blue.0	#f1f5fc	241,245,252	sequential map anchor 0/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.969	0.010	1.09	96	ink
+seq_blue.1	#d2dff4	210,223,244	sequential map anchor 1/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.900	0.032	1.35	87	ink
+seq_blue.2	#aec6ea	174,198,234	sequential map anchor 2/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.821	0.057	1.74	77	ink
+seq_blue.3	#8bace0	139,172,224	sequential map anchor 3/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.739	0.084	2.31	66	ink
+seq_blue.4	#6993d5	105,147,213	sequential map anchor 4/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.660	0.109	3.12	56	white
+seq_blue.5	#4679c9	70,121,201	sequential map anchor 5/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.579	0.135	4.34	45	white
+seq_blue.6	#215fbc	33,95,188	sequential map anchor 6/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.500	0.160	6.13	35	white
+seq_blue.7	#0e489c	14,72,156	sequential map anchor 7/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.420	0.149	8.66	26	white
+seq_blue.8	#00337a	0,51,122	sequential map anchor 8/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.341	0.131	11.97	18	white
+seq_blue.9	#012357	1,35,87	sequential map anchor 9/9 (interpolate linearly in OKLab)	magnitude: low -> high (expression, counts, scores)	value 0 uses anchor 0 and prints '0'	0.271	0.102	15.22	12	white
+div_blue_orange.0	#10448f	16,68,143	diverging map anchor 0/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.401	0.135	9.35	24	white
+div_blue_orange.1	#2c63b9	44,99,185	diverging map anchor 1/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.510	0.148	5.85	37	white
+div_blue_orange.2	#5b86ca	91,134,202	diverging map anchor 2/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.619	0.114	3.68	51	white
+div_blue_orange.3	#89a9db	137,169,219	diverging map anchor 3/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.730	0.081	2.40	65	ink
+div_blue_orange.4	#b8ccea	184,204,234	diverging map anchor 4/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.840	0.047	1.63	79	ink
+div_blue_orange.5	#f2f2f2	242,242,242	diverging map anchor 5/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.961	0.000	1.12	95	ink
+div_blue_orange.6	#edbfa6	237,191,166	diverging map anchor 6/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.839	0.063	1.67	78	ink
+div_blue_orange.7	#de9369	222,147,105	diverging map anchor 7/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.730	0.107	2.48	63	ink
+div_blue_orange.8	#cb661f	203,102,31	diverging map anchor 8/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.620	0.150	3.85	46	white
+div_blue_orange.9	#a04a04	160,74,4	diverging map anchor 9/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.510	0.133	6.04	34	white
+div_blue_orange.10	#713406	113,52,6	diverging map anchor 10/10 (interpolate linearly in OKLab)	polarity: blue = below the reference, orange = above; anchor 5 = reference (neutral)	symmetric limits mandatory	0.400	0.101	9.56	24	white
+focus.ink	#1a1a1a	26,26,26	focal-species emphasis	T. solium: ink, bold label, 1.5-pt line; other series neutral.n500/n300	emphasis is weight, not hue	0.218	0.000	17.40	10	white

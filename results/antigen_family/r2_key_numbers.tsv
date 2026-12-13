@@ -148,3 +148,234 @@ r2_struct_context_mixed_OAF_like	16/17	mixed-architecture OAF units that are OAF
 r2_struct_context_TsM_000955400	OAF-like	outcome of the OAF unit of TsM_000955400	results/structure/verdict.tsv
 r2_struct_context_candidate_gene_units_generic_like	3/3	other units of the candidate genes that are generic-like	results/structure/verdict.tsv
 r2_struct_decision_rule_sha256	4e679758517a7640fd81e381cdd528a359faef9150ec07b0d6e9730f07db9d43	sha256 of DECISION_RULE.md (unchanged; = DECISION_RULE.sha256)	workflow/15_structure/DECISION_RULE.sha256
+synteny_groups_placed	149	synteny groups placed on T. multiceps coordinates (SGnnn)	r2_synteny_groups_positional.tsv
+synteny_groups_OAF_in_ge2_genera_positional	2	groups with OAF-class loci at rows with evidence reference / strong / moderate in >= 2 genera (SG023, SG129; Taenia + Echinococcus)	r2_synteny_groups_positional.tsv
+synteny_groups_OAF_in_ge2_genera_all_rows	3	old definition, genera counted over all rows incl. inherited (SG001, SG023, SG129); not positional evidence	r2_synteny_groups_positional.tsv
+synteny_groups_OAF_in_ge2_genera_42column	3	old definition as published: genera_with_OAF column of synteny_groups.tsv (all rows)	r2_synteny_groups_positional.tsv
+synteny_groups_oncA_like_in_ge2_genera_positional	1	groups with oncA-like loci at positional rows of >= 2 genera (SG118: Taenia + E. granulosus, 16 anchors)	r2_synteny_groups_positional.tsv
+synteny_groups_oncA_like_in_ge2_genera_all_rows	1	old definition (all rows): SG118	r2_synteny_groups_positional.tsv
+synteny_groups_oncA_like_in_ge2_genera_42column	1	old definition as published: genera_with_oncA_like column of synteny_groups.tsv	r2_synteny_groups_positional.tsv
+synteny_groups_OAF_and_oncA_like_in_ge2_genera_positional	0	groups meeting both positional conditions	r2_synteny_groups_positional.tsv
+synteny_groups_with_positional_OAF_ge1_genus	64	groups with >= 1 positional row carrying OAF-class loci	r2_synteny_groups_positional.tsv
+synteny_groups_with_positional_oncA_like_ge1_genus	59	groups with >= 1 positional row carrying oncA-like loci	r2_synteny_groups_positional.tsv
+synteny_groups_without_reference_row	29	groups without a T. multiceps array (no row can be strong / moderate)	r2_synteny_groups_positional.tsv
+synteny_groups_hydatigera_positional	0	groups (of 149) with any positional H. taeniaeformis row	r2_synteny_groups_positional.tsv
+synteny_groups_with_hydatigera_row	3	groups with any H. taeniaeformis row: SG001 and SG129 inherited (2 anchors), SG049 projection only	r2_synteny_groups_positional.tsv
+synteny_groups_echinococcus_positional_OAF	2	groups with a positional Echinococcus row carrying OAF-class loci (SG023, SG129)	r2_synteny_groups_positional.tsv
+group_rows_types_vs_class_mismatch	0	group rows whose OAF / oncA-like presence from the types column differs from the class columns of synteny_arrays.tsv	r2_synteny_groups_positional.tsv
+SG001_taenia_species_positional	T. multiceps;T. saginata;T. solium	Taenia species with a positional row in SG001 (45W/Tso31 array); T. asiatica and H. taeniaeformis inherited (2 anchors)	r2_synteny_groups_positional.tsv
+outgroup_all_placed_groups_hmic_n_queries	149	H. microstoma, all 149 placed groups: queries	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_n_interval_found	140	H. microstoma, all 149 placed groups: intervals found (bracketed + one-sided)	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_n_bracketed	63	H. microstoma, all 149 placed groups: bracketed intervals (group rows)	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_n_distinct_bracketed_intervals	27	H. microstoma, all 149 placed groups: distinct bracketed intervals	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_n_one_sided	77	H. microstoma, all 149 placed groups: one-sided intervals	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_n_beyond_contig_end	7	H. microstoma, all 149 placed groups: predicted beyond a contig / scaffold end	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_n_below_k_or_single_anchor	0	H. microstoma, all 149 placed groups: below k or single anchor	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_n_not_found	2	H. microstoma, all 149 placed groups: not found	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_bracketed_with_candidate	0	H. microstoma, all 149 placed groups: bracketed rows with a candidate	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_bracketed_with_family_locus_any_class	0	H. microstoma, all 149 placed groups: bracketed rows with a family locus of any class	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_bracketed_with_6frame_hit_ge10	12	H. microstoma, all 149 placed groups: bracketed rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_found_with_6frame_hit_ge10	16	H. microstoma, all 149 placed groups: found rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_queries	149	M. corti, all 149 placed groups: queries	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_interval_found	15	M. corti, all 149 placed groups: intervals found (bracketed + one-sided)	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_bracketed	10	M. corti, all 149 placed groups: bracketed intervals (group rows)	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_distinct_bracketed_intervals	5	M. corti, all 149 placed groups: distinct bracketed intervals	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_one_sided	5	M. corti, all 149 placed groups: one-sided intervals	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_beyond_contig_end	130	M. corti, all 149 placed groups: predicted beyond a contig / scaffold end	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_below_k_or_single_anchor	2	M. corti, all 149 placed groups: below k or single anchor	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_n_not_found	2	M. corti, all 149 placed groups: not found	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_bracketed_with_candidate	0	M. corti, all 149 placed groups: bracketed rows with a candidate	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_bracketed_with_family_locus_any_class	0	M. corti, all 149 placed groups: bracketed rows with a family locus of any class	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_bracketed_with_6frame_hit_ge10	0	M. corti, all 149 placed groups: bracketed rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_mcor_found_with_6frame_hit_ge10	0	M. corti, all 149 placed groups: found rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_queries	64	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: queries	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_interval_found	61	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: intervals found (bracketed + one-sided)	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_bracketed	34	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: bracketed intervals (group rows)	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_distinct_bracketed_intervals	14	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: distinct bracketed intervals	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_one_sided	27	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: one-sided intervals	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_beyond_contig_end	2	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: predicted beyond a contig / scaffold end	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_below_k_or_single_anchor	0	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: below k or single anchor	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_n_not_found	1	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: not found	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_bracketed_with_candidate	0	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: bracketed rows with a candidate	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_bracketed_with_family_locus_any_class	0	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: bracketed rows with a family locus of any class	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_bracketed_with_6frame_hit_ge10	11	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: bracketed rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_found_with_6frame_hit_ge10	11	H. microstoma, the 64 groups with positional OAF evidence in >= 1 genus: found rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_queries	64	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: queries	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_interval_found	8	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: intervals found (bracketed + one-sided)	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_bracketed	7	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: bracketed intervals (group rows)	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_distinct_bracketed_intervals	2	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: distinct bracketed intervals	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_one_sided	1	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: one-sided intervals	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_beyond_contig_end	55	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: predicted beyond a contig / scaffold end	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_below_k_or_single_anchor	0	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: below k or single anchor	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_n_not_found	1	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: not found	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_bracketed_with_candidate	0	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: bracketed rows with a candidate	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_bracketed_with_family_locus_any_class	0	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: bracketed rows with a family locus of any class	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_bracketed_with_6frame_hit_ge10	0	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: bracketed rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_mcor_found_with_6frame_hit_ge10	0	M. corti, the 64 groups with positional OAF evidence in >= 1 genus: found rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_queries	96	H. microstoma, named-array queries (single arrays, not groups): queries	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_interval_found	27	H. microstoma, named-array queries (single arrays, not groups): intervals found (bracketed + one-sided)	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_bracketed	7	H. microstoma, named-array queries (single arrays, not groups): bracketed intervals (group rows)	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_distinct_bracketed_intervals	4	H. microstoma, named-array queries (single arrays, not groups): distinct bracketed intervals	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_one_sided	20	H. microstoma, named-array queries (single arrays, not groups): one-sided intervals	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_beyond_contig_end	3	H. microstoma, named-array queries (single arrays, not groups): predicted beyond a contig / scaffold end	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_below_k_or_single_anchor	2	H. microstoma, named-array queries (single arrays, not groups): below k or single anchor	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_n_not_found	64	H. microstoma, named-array queries (single arrays, not groups): not found	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_bracketed_with_candidate	0	H. microstoma, named-array queries (single arrays, not groups): bracketed rows with a candidate	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_bracketed_with_family_locus_any_class	0	H. microstoma, named-array queries (single arrays, not groups): bracketed rows with a family locus of any class	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_bracketed_with_6frame_hit_ge10	5	H. microstoma, named-array queries (single arrays, not groups): bracketed rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_hmic_found_with_6frame_hit_ge10	9	H. microstoma, named-array queries (single arrays, not groups): found rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_queries	96	M. corti, named-array queries (single arrays, not groups): queries	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_interval_found	3	M. corti, named-array queries (single arrays, not groups): intervals found (bracketed + one-sided)	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_bracketed	0	M. corti, named-array queries (single arrays, not groups): bracketed intervals (group rows)	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_distinct_bracketed_intervals	0	M. corti, named-array queries (single arrays, not groups): distinct bracketed intervals	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_one_sided	3	M. corti, named-array queries (single arrays, not groups): one-sided intervals	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_beyond_contig_end	28	M. corti, named-array queries (single arrays, not groups): predicted beyond a contig / scaffold end	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_below_k_or_single_anchor	1	M. corti, named-array queries (single arrays, not groups): below k or single anchor	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_n_not_found	64	M. corti, named-array queries (single arrays, not groups): not found	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_bracketed_with_candidate	0	M. corti, named-array queries (single arrays, not groups): bracketed rows with a candidate	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_bracketed_with_family_locus_any_class	0	M. corti, named-array queries (single arrays, not groups): bracketed rows with a family locus of any class	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_bracketed_with_6frame_hit_ge10	0	M. corti, named-array queries (single arrays, not groups): bracketed rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_named_array_queries_mcor_found_with_6frame_hit_ge10	0	M. corti, named-array queries (single arrays, not groups): found rows with a six-frame hit >= 10 bits	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_distinct_bracketed_with_6frame_hit_ge10	3	H. microstoma, groups with positional OAF evidence: distinct bracketed intervals with a six-frame hit >= 10 bits (SG122-SG128, SG129, SG138-SG140)	r2_synteny_outgroup_summary.tsv
+outgroup_groups_positional_OAF_ge1_genus_hmic_max_6frame_bits_bracketed	22.1	H. microstoma, groups with positional OAF evidence: highest six-frame hit in a bracketed interval (bits; lowest of the three intervals: 11.1, SG129)	r2_synteny_outgroup_summary.tsv
+outgroup_all_placed_groups_hmic_max_6frame_bits_bracketed	22.1	H. microstoma, all placed groups: highest six-frame hit in a bracketed interval (bits)	r2_synteny_outgroup_summary.tsv
+mcorti_six_subthreshold_without_anchor	3	of the six sub-threshold M. corti genes, on a scaffold / contig without any anchor gene (MCU_013283, MCU_014664, MCU_013220)	r2_synteny_mcorti_gene_positions.tsv
+mcorti_six_subthreshold_mapped_elsewhere	3	of the six, mapped by anchors to other positions (MCU_000941, MCU_005639, MCU_005641; MCU_000941 weakly next to SG129 by 3 one-sided anchors)	r2_synteny_mcorti_gene_positions.tsv
+mcorti_six_subthreshold_in_any_interval	0	of the six, on the same scaffold as any M. corti synteny interval	r2_synteny_mcorti_gene_positions.tsv
+SG001_hmic_interval_coordinates	HMN_02_pilon:7081768-7685618	SG001: bracketed H. microstoma interval (re-derived; = synteny_outgroup_intervals.tsv)	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_length_bp	603851	SG001: length of the H. microstoma interval (bp)	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_anchors	15	SG001: anchors bracketing the interval (9 left + 6 right)	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_genes	60	SG001: genes overlapping the interval incl. the two bracketing anchors	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_signal_peptide_genes	2	SG001: interval genes with a DeepSig signal peptide	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_fnIII_signal_genes	0	SG001: interval genes with an FnIII-like unit, Pfam fn3 / E-set domain or overlapping hit >= 10 bits	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_family_loci	0	SG001: family loci of any class in the interval	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_genome_orf_hits	0	SG001: genome-wide six-frame ORF hits in the interval	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_best_6frame_bits	none	SG001: best interval six-frame hit (bits) (table value 0.0 = no hit)	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_candidates	0	SG001: genes passing the candidate rule of 44	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_pfamless_le250aa	10	SG001: interval genes without a Pfam domain and <= 250 aa	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_structures_predicted	10	SG001: of these, ESMFold models (module 15, set context_hmic_interval)	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_structures_confident	0	SG001: models with mean pLDDT >= 70	r2_synteny_positional_absence.tsv
+SG001_hmic_interval_n_structures_OAF_like	0	SG001: models with outcome OAF-like	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_coordinates	HMN_04_pilon:24241219-24381344	SG023: bracketed H. microstoma interval (re-derived; = synteny_outgroup_intervals.tsv)	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_length_bp	140126	SG023: length of the H. microstoma interval (bp)	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_anchors	12	SG023: anchors bracketing the interval (9 left + 3 right)	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_genes	13	SG023: genes overlapping the interval incl. the two bracketing anchors	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_signal_peptide_genes	0	SG023: interval genes with a DeepSig signal peptide	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_fnIII_signal_genes	0	SG023: interval genes with an FnIII-like unit, Pfam fn3 / E-set domain or overlapping hit >= 10 bits	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_family_loci	0	SG023: family loci of any class in the interval	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_genome_orf_hits	0	SG023: genome-wide six-frame ORF hits in the interval	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_best_6frame_bits	none	SG023: best interval six-frame hit (bits) (table value 0.0 = no hit)	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_candidates	0	SG023: genes passing the candidate rule of 44	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_pfamless_le250aa	0	SG023: interval genes without a Pfam domain and <= 250 aa	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_structures_predicted	0	SG023: of these, ESMFold models (module 15, set context_hmic_interval)	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_structures_confident	0	SG023: models with mean pLDDT >= 70	r2_synteny_positional_absence.tsv
+SG023_hmic_interval_n_structures_OAF_like	0	SG023: models with outcome OAF-like	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_coordinates	HMN_01_pilon:1729952-2081668	SG129: bracketed H. microstoma interval (re-derived; = synteny_outgroup_intervals.tsv)	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_length_bp	351717	SG129: length of the H. microstoma interval (bp)	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_anchors	10	SG129: anchors bracketing the interval (2 left + 8 right)	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_genes	30	SG129: genes overlapping the interval incl. the two bracketing anchors	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_signal_peptide_genes	0	SG129: interval genes with a DeepSig signal peptide	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_fnIII_signal_genes	0	SG129: interval genes with an FnIII-like unit, Pfam fn3 / E-set domain or overlapping hit >= 10 bits	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_family_loci	0	SG129: family loci of any class in the interval	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_genome_orf_hits	0	SG129: genome-wide six-frame ORF hits in the interval	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_best_6frame_bits	11.1	SG129: best interval six-frame hit (bits) (OAFhtA:11.1bits:iE6.1:2069768-2070004)	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_candidates	0	SG129: genes passing the candidate rule of 44	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_pfamless_le250aa	2	SG129: interval genes without a Pfam domain and <= 250 aa	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_structures_predicted	2	SG129: of these, ESMFold models (module 15, set context_hmic_interval)	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_structures_confident	0	SG129: models with mean pLDDT >= 70	r2_synteny_positional_absence.tsv
+SG129_hmic_interval_n_structures_OAF_like	0	SG129: models with outcome OAF-like	r2_synteny_positional_absence.tsv
+hmic_interval_anchors_range	10-15	anchors bracketing the H. microstoma interval at SG001 / SG023 / SG129 (15 / 12 / 10)	r2_synteny_positional_absence.tsv
+hmic_interval_length_range_kb	140-604	length of those intervals (kb; SG023 140, SG129 352, SG001 604)	r2_synteny_positional_absence.tsv
+hmic_interval_genes_range	13-60	genes in those intervals (SG023 13, SG129 30, SG001 60)	r2_synteny_positional_absence.tsv
+hmic_interval_fnIII_like_genes	0	genes with an FnIII-like signal in the three intervals	r2_synteny_positional_absence.tsv
+hmic_interval_family_loci	0	family loci of any class in the three intervals	r2_synteny_positional_absence.tsv
+hmic_interval_best_6frame_bits	11.1	best interval six-frame hit over the three intervals (SG129, OAFhtA, E 6.1, intergenic; SG001, SG023 none)	r2_synteny_positional_absence.tsv
+hmic_interval_structures_predicted	12	Pfam-less interval genes <= 250 aa with an ESMFold model (SG001 10, SG129 2)	r2_synteny_positional_absence.tsv
+hmic_interval_structures_confident	0	of these, mean pLDDT >= 70	r2_synteny_positional_absence.tsv
+hmic_interval_structures_plddt_range	33.6-68.1	mean pLDDT range of the 12 interval-gene models (all undecided, no confident model)	r2_synteny_interval_genes.tsv
+hmic_intervals_rederived_agree	10/10	requested / additional rows whose re-derived interval equals synteny_outgroup_intervals.tsv	data/antigen_family/r2/synteny/rederived_intervals.tsv
+hmic_interval_genes_rederived_agree	7/7	rows with an interval whose re-derived gene list (raw GFF3) equals synteny_outgroup_intervals.tsv	r2_synteny_positional_absence.tsv
+splits_distinct_rederived	932	distinct non-trivial splits of the 7 treefiles, re-derived with Bio.Phylo (identical set to phylogeny_r1_splits.tsv)	data/antigen_family/r2/phylogeny/tree_splits_rederived.tsv
+splits_stable_rederived	152	stable splits: all 7 runs, SH-aLRT >= 80 and UFBoot >= 95 in every run (pre-set rule, unchanged)	data/antigen_family/r2/phylogeny/tree_splits_rederived.tsv
+stable_splits_ge2_tips	152	stable splits with >= 2 tips on the smaller side	r2_phylogeny_stable_bipartitions.tsv
+stable_splits_ge4_tips	56	stable splits with >= 4 tips	r2_phylogeny_stable_bipartitions.tsv
+stable_splits_maximal	72	stable splits not nested in another stable split (any role)	r2_phylogeny_stable_bipartitions.tsv
+stable_all_OAF	140	stable splits whose tips are all OAF	r2_phylogeny_stable_bipartitions.tsv
+stable_OAF_species_specific	33	stable OAF-only splits: one species	r2_phylogeny_stable_bipartition_counts.tsv
+stable_OAF_within_Taenia_ge2_species	98	stable OAF-only splits: >= 2 Taenia species, no other genus	r2_phylogeny_stable_bipartition_counts.tsv
+stable_OAF_Taenia_Hydatigera	3	stable OAF-only splits: Taenia + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_OAF_Taenia_Echinococcus_only	0	stable OAF-only splits: Taenia + Echinococcus without Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_OAF_Taenia_Echinococcus_Hydatigera	2	stable OAF-only splits: Taenia + Echinococcus + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_OAF_Echinococcus_ge2_species	4	stable OAF-only splits: E. granulosus + E. multilocularis only	r2_phylogeny_stable_bipartition_counts.tsv
+stable_OAF_Echinococcus_Hydatigera	0	stable OAF-only splits: Echinococcus + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_all_oncA-like	10	stable splits whose tips are all oncA-like	r2_phylogeny_stable_bipartitions.tsv
+stable_all_mixed	0	stable splits whose tips are all mixed	r2_phylogeny_stable_bipartitions.tsv
+stable_all_generic	2	stable splits whose tips are all generic	r2_phylogeny_stable_bipartitions.tsv
+stable_ge4_OAF	54	>= 4-tip stable splits whose tips are all OAF	r2_phylogeny_stable_bipartitions.tsv
+stable_ge4_OAF_species_specific	6	>= 4-tip stable OAF-only splits: one species	r2_phylogeny_stable_bipartition_counts.tsv
+stable_ge4_OAF_within_Taenia_ge2_species	42	>= 4-tip stable OAF-only splits: >= 2 Taenia species, no other genus	r2_phylogeny_stable_bipartition_counts.tsv
+stable_ge4_OAF_Taenia_Hydatigera	3	>= 4-tip stable OAF-only splits: Taenia + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_ge4_OAF_Taenia_Echinococcus_only	0	>= 4-tip stable OAF-only splits: Taenia + Echinococcus without Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_ge4_OAF_Taenia_Echinococcus_Hydatigera	2	>= 4-tip stable OAF-only splits: Taenia + Echinococcus + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_ge4_OAF_Echinococcus_ge2_species	1	>= 4-tip stable OAF-only splits: E. granulosus + E. multilocularis only	r2_phylogeny_stable_bipartition_counts.tsv
+stable_ge4_OAF_Echinococcus_Hydatigera	0	>= 4-tip stable OAF-only splits: Echinococcus + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_ge4_oncA-like	2	>= 4-tip stable splits whose tips are all oncA-like	r2_phylogeny_stable_bipartitions.tsv
+stable_ge4_mixed	0	>= 4-tip stable splits whose tips are all mixed	r2_phylogeny_stable_bipartitions.tsv
+stable_ge4_generic	0	>= 4-tip stable splits whose tips are all generic	r2_phylogeny_stable_bipartitions.tsv
+stable_maximal_OAF	60	maximal (not nested) stable splits whose tips are all OAF	r2_phylogeny_stable_bipartitions.tsv
+stable_maximal_OAF_species_specific	17	maximal (not nested) stable OAF-only splits: one species	r2_phylogeny_stable_bipartition_counts.tsv
+stable_maximal_OAF_within_Taenia_ge2_species	36	maximal (not nested) stable OAF-only splits: >= 2 Taenia species, no other genus	r2_phylogeny_stable_bipartition_counts.tsv
+stable_maximal_OAF_Taenia_Hydatigera	3	maximal (not nested) stable OAF-only splits: Taenia + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_maximal_OAF_Taenia_Echinococcus_only	0	maximal (not nested) stable OAF-only splits: Taenia + Echinococcus without Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_maximal_OAF_Taenia_Echinococcus_Hydatigera	2	maximal (not nested) stable OAF-only splits: Taenia + Echinococcus + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_maximal_OAF_Echinococcus_ge2_species	2	maximal (not nested) stable OAF-only splits: E. granulosus + E. multilocularis only	r2_phylogeny_stable_bipartition_counts.tsv
+stable_maximal_OAF_Echinococcus_Hydatigera	0	maximal (not nested) stable OAF-only splits: Echinococcus + Hydatigera	r2_phylogeny_stable_bipartition_counts.tsv
+stable_maximal_oncA-like	10	maximal (not nested) stable splits whose tips are all oncA-like	r2_phylogeny_stable_bipartitions.tsv
+stable_maximal_mixed	0	maximal (not nested) stable splits whose tips are all mixed	r2_phylogeny_stable_bipartitions.tsv
+stable_maximal_generic	2	maximal (not nested) stable splits whose tips are all generic	r2_phylogeny_stable_bipartitions.tsv
+stable_OAF_species_specific_tsol	16	stable OAF-only one-species splits of T. solium	r2_phylogeny_stable_bipartitions.tsv
+stable_OAF_species_specific_htae	12	stable OAF-only one-species splits of H. taeniaeformis	r2_phylogeny_stable_bipartitions.tsv
+stable_OAF_species_specific_egra	4	stable OAF-only one-species splits of E. granulosus	r2_phylogeny_stable_bipartitions.tsv
+stable_OAF_species_specific_emul	1	stable OAF-only one-species splits of E. multilocularis	r2_phylogeny_stable_bipartitions.tsv
+stable_oncA_like_within_Taenia_ge2_species	9	stable oncA-like-only splits with >= 2 Taenia species	r2_phylogeny_stable_bipartitions.tsv
+stable_oncA_like_with_multispecies_tip	8	stable oncA-like-only splits containing a tip that stands for units of several species (context thinning at 60 %)	r2_phylogeny_stable_bipartitions.tsv
+stable_OAF_ge2_Taenia_species	103	stable OAF-only splits containing >= 2 Taenia species (any genus composition)	r2_phylogeny_stable_bipartitions.tsv
+stable_OAF_cross_genus	5	stable OAF-only splits with units of >= 2 genera (S004, S005, S014, S028, S029; S004 = clade E)	r2_phylogeny_stable_bipartitions.tsv
+stable_cross_genus_same_synteny_group	0	stable cross-genus splits with members of two genera in one synteny group (Hydatigera members unplaced)	r2_phylogeny_stable_bipartitions.tsv
+stable_splits_with_EG95_EM95_tip	0	stable splits containing any of the 5 EG95/EM95 tips	r2_phylogeny_stable_bipartitions.tsv
+stable_named_16K_tips	7	S017, 16-kDa type: all 16-kDa tips, five Taenia species: tips (min SH-aLRT 99.7 / UFBoot 99)	r2_phylogeny_stable_bipartitions.tsv
+stable_named_45W_d2_tips	35	S001, 45W second units (To45W, TSA-9, TSO45-1A, TSO45-4 gene AF267124 + Taenia units): tips (min SH-aLRT 98.0 / UFBoot 99)	r2_phylogeny_stable_bipartitions.tsv
+stable_named_Tso31_d1_tips	5	S037, Tso31 first units, four Taenia species: tips (min SH-aLRT 99.9 / UFBoot 100)	r2_phylogeny_stable_bipartitions.tsv
+stable_named_Tso31_d2_tips	4	S049, Tso31 second units, four Taenia species: tips (min SH-aLRT 100.0 / UFBoot 100)	r2_phylogeny_stable_bipartitions.tsv
+stable_named_clade_E_tips	26	S004, clade E: unnamed OAF units of 7 species, no EG95/EM95 unit: tips (min SH-aLRT 99.5 / UFBoot 99)	r2_phylogeny_stable_bipartitions.tsv
+refclade_18K_runs_recovered	7	reference clade 18K: runs (of 7) in which the smallest split containing all anchor tips has no foreign tip	r2_phylogeny_reference_clade_checks.tsv
+refclade_18K_runs_meeting_threshold	6	reference clade 18K: runs with SH-aLRT >= 80 and UFBoot >= 95	r2_phylogeny_reference_clade_checks.tsv
+refclade_18K_min_sh	93.8	reference clade 18K: minimum SH-aLRT over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_18K_min_ufb	92	reference clade 18K: minimum UFBoot over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_16K_runs_recovered	7	reference clade 16K: runs (of 7) in which the smallest split containing all anchor tips has no foreign tip	r2_phylogeny_reference_clade_checks.tsv
+refclade_16K_runs_meeting_threshold	7	reference clade 16K: runs with SH-aLRT >= 80 and UFBoot >= 95	r2_phylogeny_reference_clade_checks.tsv
+refclade_16K_min_sh	99.7	reference clade 16K: minimum SH-aLRT over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_16K_min_ufb	99	reference clade 16K: minimum UFBoot over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_OAF_all_runs_recovered	4	reference clade OAF_all: runs (of 7) in which the smallest split containing all anchor tips has no foreign tip (not evidence of monophyly: the tree does not resolve the position of the family among FnIII domains)	r2_phylogeny_reference_clade_checks.tsv
+refclade_OAF_all_runs_meeting_threshold	4	reference clade OAF_all: runs with SH-aLRT >= 80 and UFBoot >= 95	r2_phylogeny_reference_clade_checks.tsv
+refclade_OAF_all_min_sh	93.9	reference clade OAF_all: minimum SH-aLRT over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_OAF_all_min_ufb	98	reference clade OAF_all: minimum UFBoot over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_type_r0_runs_recovered	7	reference clade EG95_type_r0: runs (of 7) in which the smallest split containing all anchor tips has no foreign tip	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_type_r0_runs_meeting_threshold	7	reference clade EG95_type_r0: runs with SH-aLRT >= 80 and UFBoot >= 95	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_type_r0_min_sh	99.5	reference clade EG95_type_r0: minimum SH-aLRT over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_type_r0_min_ufb	99	reference clade EG95_type_r0: minimum UFBoot over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_vaccine_genes_runs_recovered	6	reference clade EG95_vaccine_genes: runs (of 7) in which the smallest split containing all anchor tips has no foreign tip	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_vaccine_genes_runs_meeting_threshold	6	reference clade EG95_vaccine_genes: runs with SH-aLRT >= 80 and UFBoot >= 95	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_vaccine_genes_min_sh	96.4	reference clade EG95_vaccine_genes: minimum SH-aLRT over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_EG95_vaccine_genes_min_ufb	100	reference clade EG95_vaccine_genes: minimum UFBoot over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_45W_Tso31_runs_recovered	5	reference clade 45W_Tso31: runs (of 7) in which the smallest split containing all anchor tips has no foreign tip	r2_phylogeny_reference_clade_checks.tsv
+refclade_45W_Tso31_runs_meeting_threshold	0	reference clade 45W_Tso31: runs with SH-aLRT >= 80 and UFBoot >= 95	r2_phylogeny_reference_clade_checks.tsv
+refclade_45W_Tso31_min_sh	82.9	reference clade 45W_Tso31: minimum SH-aLRT over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_45W_Tso31_min_ufb	76	reference clade 45W_Tso31: minimum UFBoot over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_oncB_runs_recovered	7	reference clade oncB: runs (of 7) in which the smallest split containing all anchor tips has no foreign tip	r2_phylogeny_reference_clade_checks.tsv
+refclade_oncB_runs_meeting_threshold	0	reference clade oncB: runs with SH-aLRT >= 80 and UFBoot >= 95	r2_phylogeny_reference_clade_checks.tsv
+refclade_oncB_min_sh	63.8	reference clade oncB: minimum SH-aLRT over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_oncB_min_ufb	78	reference clade oncB: minimum UFBoot over the runs in which it is recovered	r2_phylogeny_reference_clade_checks.tsv
+refclade_OAF_all_foreign_tips_famsa_gappyout	2	context tips inside the smallest split containing all OAF tips, run famsa_gappyout.mfp (oncA-like:2)	r2_phylogeny_reference_clade_checks.tsv
+refclade_OAF_all_foreign_tips_famsa_gt50	2	context tips inside the smallest split containing all OAF tips, run famsa_gt50.mfp (oncA-like:2)	r2_phylogeny_reference_clade_checks.tsv
+refclade_OAF_all_foreign_tips_muscle_gt50	27	context tips inside the smallest split containing all OAF tips, run muscle_gt50.mfp (generic:2;oncA-like:25)	r2_phylogeny_reference_clade_checks.tsv

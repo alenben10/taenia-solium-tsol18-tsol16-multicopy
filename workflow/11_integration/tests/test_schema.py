@@ -22,15 +22,11 @@ def test_declared_columns_exist(key):
 
 
 def test_read_input_names_file_and_column(tmp_path, monkeypatch):
-    p = tmp_path / "x.tsv"
-    p = I.WORK / "_schema_test_tmp.tsv"
+    p = tmp_path / "x.tsv"          # never inside results/integrated/work/ (the test writes nothing into the repository)
     p.write_text("a\tb\n1\t2\n")
     monkeypatch.setitem(I.INPUTS, "_t", (p, ["a", "zz"]))
-    try:
-        with pytest.raises(KeyError, match="zz"):
-            I.read_input("_t")
-    finally:
-        p.unlink()
+    with pytest.raises(KeyError, match="zz"):
+        I.read_input("_t")
 
 
 def test_model_plugin_columns():

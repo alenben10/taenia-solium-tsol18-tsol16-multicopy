@@ -1,0 +1,435 @@
+{
+ "figure_id": "FigS12",
+ "script": "workflow/18_figures/figS12_18k_unit_species.py",
+ "script_sha256": "607270254431405964446c3088aa9e452cbac9595992966f4e6b5daadca8a58f",
+ "width_mm": 170.0,
+ "height_mm": 215.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '139'",
+   "message": "overlaps or touches text '0'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '0'",
+   "message": "overlaps or touches text '55'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '55'",
+   "message": "overlaps or touches text '102'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'outer J sequence'",
+   "message": "overlaps or touches text 'inner J, sequence assembled after arm 1'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'inner J, sequence assembled after arm 1'",
+   "message": "overlaps or touches text 'inner J, sequence assembled at arm 2'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'inner J, sequence assembled at arm 2'",
+   "message": "overlaps or touches text 'J, sequence not decided'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '6'",
+   "message": "overlaps or touches text '7'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '7'",
+   "message": "overlaps or touches text '0'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '0'",
+   "message": "overlaps or touches text '4'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '4'",
+   "message": "overlaps or touches text '2'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '2'",
+   "message": "overlaps or touches text '2'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '2'",
+   "message": "overlaps or touches text '12'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '12'",
+   "message": "overlaps or touches text '0'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '0'",
+   "message": "overlaps or touches text '0'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'outer end: J, partial unit, units'",
+   "message": "overlaps or touches text 'inner end: units, J, spacer'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'inner end: units, J, spacer'",
+   "message": "overlaps or touches text 'whole arm 1, end to end'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'whole arm 1, end to end'",
+   "message": "overlaps or touches text 'spacer, unique part'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'spacer, unique part'",
+   "message": "overlaps or touches text 'assembled arm 2 (not read-supported): J,'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'assembled arm 2 (not read-supported): J,'",
+   "message": "overlaps or touches text 'assembled arm 2 (not read-supported): un'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'assembled arm 2 (not read-supported): un'",
+   "message": "overlaps or touches text 'beyond gap 2'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'beyond gap 2'",
+   "message": "overlaps or touches text 'gap 1, either edge'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'gap 1, either edge'",
+   "message": "overlaps or touches text 'gap 2, either edge'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'cut once (16 enzymes)'",
+   "message": "overlaps or touches text '$\\\\mathit{Nhe}$I'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '$\\\\mathit{Bsp}$HI'",
+   "message": "overlaps or touches text '$\\\\mathit{Stu}$I'"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text '$\\\\mathit{Hpa}$I'",
+   "message": "overlaps or touches text '$\\\\mathit{Mfe}$I'"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Text 'homolog of the $\\\\mathit{T.\\\\,solium}$ fla'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nWBPS19 (PRJNA17081'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nWBPS19 (PRJNA17081'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nGCA_001870725.1'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nGCA_001870725.1'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nGCA_002082475.1'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nGCA_002082475.1'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nGCA_002221735.1'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "10 focal-species",
+   "artist": "Text '$\\\\mathit{T.\\\\,solium}$\\nGCA_002221735.1'",
+   "message": "T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,saginata}$\\none scaffold'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,asiatica}$\\n4 scaffolds'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,multiceps}$\\nLG5, the To18 a'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text '$\\\\mathit{T.\\\\,multiceps}$\\nother unit copi'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'most informative\\nmolecules\\nn = 30'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "2 line-spacing",
+   "artist": "Text 'one read per\\narray-end class\\nn = 25'",
+   "message": "multi-line text at line spacing 1.0 (1.05 only)"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'end of contig or scaffold'",
+   "message": "the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'scaffold gap'",
+   "message": "the key shows a '$//$' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 30 x 12 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 2.4 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 2.3 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "labelled rows 2.4 mm apart (minimum 3.6 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text 'assembled arm 2 (not read-supported): J,'",
+   "message": "glyphs touch or overlap text 'assembled arm 2 (not read-supported): un' (at 103, 137 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text 'assembled arm 2 (not read-supported): un'",
+   "message": "glyphs touch or overlap text 'beyond gap 2' (at 122, 139 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text 'beyond gap 2'",
+   "message": "glyphs touch or overlap text 'gap 1, either edge' (at 122, 141 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text '$\\\\mathit{Bsp}$HI'",
+   "message": "glyphs touch or overlap text '$\\\\mathit{Stu}$I' (at 27, 188 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 raster-text",
+   "artist": "Text '$\\\\mathit{Sph}$I'",
+   "message": "glyphs touch or overlap text '$\\\\mathit{Hpa}$I' (at 27, 198 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'segment'",
+   "message": "value 'J (inner; reads carry the J_arm2 allele here)': allele: \"allele\" in \"J (inner; reads carry the J arm2 allele here)\": write \"paralogous sequence variant\""
+  }
+ ],
+ "n_errors": 51,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 10.0,
+   "source": "scale bar of panel A (a drawing constant)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_xsp_18K_unit_hits.tsv",
+   "sha256": "4f46720cbfa20692c68f3c89be7a360f7772058b1839e915a4ca717d31a8ac2d",
+   "mtime": 1797105094.3361716
+  },
+  {
+   "path": "results/read_based/r2_xsp_18K_unit_summary.tsv",
+   "sha256": "d49b9603b3e3546eaca610a3022b2d65cf81671c61f6eabfe219b2daa59d381a",
+   "mtime": 1797105094.3367999
+  },
+  {
+   "path": "results/read_based/r2_xsp_18K_architecture_comparison.tsv",
+   "sha256": "125a7c32d40a98da914d10415dacfc7a147e010027498990080f1599bae734ad",
+   "mtime": 1797126797.9734144
+  },
+  {
+   "path": "results/read_based/r2_fig_xsp_18K_locus_alignment.tsv",
+   "sha256": "3d4cf30d1b9c0f032542d7e6b05b429c316e33720c005e6ade5b14e741bf949e",
+   "mtime": 1797126798.085303
+  },
+  {
+   "path": "results/read_based/r2_tmul_array_reconciliation.tsv",
+   "sha256": "c6a68fcf0a85ee555b9d60f04fa3d4627e3d52ad176749d52e60403e5100f4f6",
+   "mtime": 1797126796.7153382
+  },
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "results/read_based/r2_fig_tmul_array_longreads.tsv",
+   "sha256": "608cb6142a3b4a50c62f005003bb9dceb021cd6dea98ad4ef6b08b7c6a8881b2",
+   "mtime": 1797105141.4069471
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_units_per_read.tsv",
+   "sha256": "1f467ec884b6aec1804453f338e65fb16c6cb9ea3a79fec936f20c14d5d21189",
+   "mtime": 1797105139.4432707
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_array_summary.tsv",
+   "sha256": "9abe6bdaa190d1511df193516c351f97abc725f430bc85cb61e1603f3c17d895",
+   "mtime": 1797105141.3961315
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_gap_edges.tsv",
+   "sha256": "77d347d4682c990633c10d46ba4fe4795d6a3e6f30034ce6de65af2b3a453b36",
+   "mtime": 1797105141.3440766
+  },
+  {
+   "path": "results/read_based/r2_tsol18_unit_insilico_digest.tsv",
+   "sha256": "8cf100bb2659f2139fb1d90f1efe7de9276770f68311152d0425354977dd1c32",
+   "mtime": 1797101014.6230466
+  }
+ ],
+ "files": {
+  "data": "FigS12_data.tsv",
+  "pdf": "FigS12.pdf",
+  "svg": "FigS12.svg",
+  "png": "FigS12.png",
+  "tif": "FigS12.tif"
+ },
+ "data_sha256": "d2d11f899beac597a0aa07ec7b9e2d8788ced9bae7f06e318724a54b80625081",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS12.grey.png",
+  "protan": "previews/FigS12.protan.png",
+  "deutan": "previews/FigS12.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

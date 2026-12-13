@@ -3,9 +3,9 @@ permissive	primary_tier	core_adhesion	335
 permissive	primary_tier	ecm	12
 permissive	primary_tier	junction_cytoplasmic	9
 permissive	primary_family	igsf	83
-permissive	primary_family	fn3	55
+permissive	primary_family	fn3	54
 permissive	primary_family	cadherin	42
-permissive	primary_family	taeniid_onco_antigen	41
+permissive	primary_family	taeniid_onco_antigen	42
 permissive	primary_family	egf	38
 permissive	primary_family	ldla	17
 permissive	primary_family	tsp1	16
@@ -21,10 +21,10 @@ permissive	primary_family	lectin_ctype	4
 permissive	primary_family	adhesion_gpcr	3
 permissive	primary_family	claudin	2
 permissive	primary_family	galectin	2
-permissive	architecture_class	classical_cam	89
-permissive	architecture_class	uncertain	88
+permissive	architecture_class	classical_cam	88
+permissive	architecture_class	uncertain	87
 permissive	architecture_class	secreted_with_adhesion_module	43
-permissive	architecture_class	taeniid_onco_antigen	40
+permissive	architecture_class	taeniid_onco_antigen	42
 permissive	architecture_class	receptor_with_adhesion_ectodomain	35
 permissive	architecture_class	ecm_component	22
 permissive	architecture_class	intracellular_with_promiscuous_domain	14
@@ -32,31 +32,30 @@ permissive	architecture_class	junction_cytoplasmic	9
 permissive	architecture_class	receptor_with_adhesion_ectodomain_enzyme	9
 permissive	architecture_class	lectin	6
 permissive	architecture_class	adhesion_gpcr	1
-permissive	topology_class	no_sp_no_tm	122
+permissive	topology_class	no_sp_no_tm	123
 permissive	topology_class	secreted	92
 permissive	topology_class	type_I_single_pass	58
 permissive	topology_class	other_single_pass	53
-permissive	topology_class	gpi_anchored	13
 permissive	topology_class	unknown_nterm_incomplete	12
+permissive	topology_class	gpi_anchored	12
 permissive	topology_class	multi_pass	6
 permissive	evidence_level	Pfam-GA	249
 permissive	evidence_level	InterPro-other-member-DB	86
-permissive	evidence_level	homology-to-validated-antigen only	18
+permissive	evidence_level	OAF unit rule (module 10 round 1) only	19
 permissive	evidence_level	Pfam-sub-GA only	2
-permissive	evidence_level	homology-to-validated-antigen only (weak)	1
 permissive	surface_candidate	yes	217
 permissive	surface_candidate	no	127
 permissive	surface_candidate	unknown	12
 permissive	total	all	356
-strict	primary_tier	core_adhesion	147
+strict	primary_tier	core_adhesion	148
 strict	primary_tier	ecm	11
 strict	primary_tier	junction_cytoplasmic	9
 strict	primary_family	cadherin	42
-strict	primary_family	taeniid_onco_antigen	40
+strict	primary_family	taeniid_onco_antigen	42
 strict	primary_family	igsf	22
 strict	primary_family	protocadherin	11
 strict	primary_family	collagen	11
-strict	primary_family	fn3	7
+strict	primary_family	fn3	6
 strict	primary_family	vinculin_talin	5
 strict	primary_family	laminin	5
 strict	primary_family	integrin	5
@@ -68,23 +67,23 @@ strict	primary_family	tsp1	2
 strict	primary_family	galectin	2
 strict	primary_family	cub	1
 strict	primary_family	adhesion_gpcr	1
-strict	architecture_class	classical_cam	89
-strict	architecture_class	taeniid_onco_antigen	40
+strict	architecture_class	classical_cam	88
+strict	architecture_class	taeniid_onco_antigen	42
 strict	architecture_class	ecm_component	22
 strict	architecture_class	junction_cytoplasmic	9
 strict	architecture_class	lectin	6
 strict	architecture_class	adhesion_gpcr	1
-strict	topology_class	secreted	47
+strict	topology_class	secreted	48
 strict	topology_class	type_I_single_pass	37
 strict	topology_class	other_single_pass	34
-strict	topology_class	no_sp_no_tm	31
-strict	topology_class	gpi_anchored	13
+strict	topology_class	no_sp_no_tm	33
+strict	topology_class	gpi_anchored	12
 strict	topology_class	multi_pass	3
-strict	topology_class	unknown_nterm_incomplete	2
+strict	topology_class	unknown_nterm_incomplete	1
 strict	evidence_level	Pfam-GA	121
 strict	evidence_level	InterPro-other-member-DB	28
-strict	evidence_level	homology-to-validated-antigen only	18
+strict	evidence_level	OAF unit rule (module 10 round 1) only	19
 strict	surface_candidate	yes	132
-strict	surface_candidate	no	33
-strict	surface_candidate	unknown	2
-strict	total	all	167
+strict	surface_candidate	no	35
+strict	surface_candidate	unknown	1
+strict	total	all	168

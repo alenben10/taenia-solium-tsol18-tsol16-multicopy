@@ -110,3 +110,13 @@ HISAT2 BAMs of the 14 tmul/emul/egra runs with indices (14 G), featureCounts tab
 metadata. Removed to stay within the budget: the salmon indices (2.85 G; rebuilt idempotently by `01_prepare_refs.sh`, needed
 only for a full re-quantification, which re-downloads the runs anyway because only 10 M pairs per run are kept) and the
 superseded OAF-locus BAMs. `.sra` objects and trimmed reads are deleted after use.
+
+## Round 2 (S3-18)
+`family_vs_baseline.tsv` has no p-value column any more and `definitions.tsv` defines "oncosphere-enriched" once (two-fold
+over every other stage; one library per stage; descriptive, not a tested difference; egra = "expressed in activated
+oncospheres"; tmul oncospheres are hatched). `10_summary_tables.py` was changed accordingly (egra loci are "higher in the
+activated oncosphere library", never "enriched"). The source change in `08_stage_analysis.py` is NOT applied (the file was
+being changed by another team at 13:38 on 12 Dec): it is in
+`reviews/round2/implementation/team_models_comparative_parts/patches/s3-18_08_stage_analysis.patch`; until it is applied, a
+re-run of 08 brings the Fisher column back. The two tables were brought to the patched state by
+`.../patches/s3-18_apply_to_tables.py`; pre-change copies are in `results/xspecies_expression/superseded/`.

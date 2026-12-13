@@ -1,0 +1,113 @@
+{
+ "figure_id": "FigS16",
+ "script": "workflow/18_figures/figS16_rnaseq_qc.py",
+ "script_sha256": "cf9c78e2e4d943922eb7dc06c473bdbf81ae1c3c4ddb77ca404cb75a656e75c9",
+ "width_mm": 170.0,
+ "height_mm": 190.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'cysticercus, 6 h in culture, not evagina'",
+   "message": "text leaves the canvas"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'Spearman correlation\\nof log2(TPM + 1)'",
+   "message": "text leaves the canvas"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'all runs, n = 33'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "error",
+   "rule": "10 capitals",
+   "artist": "Text 'runs in the order of the rows'",
+   "message": "axis titles and bold heads are in sentence case with a capital"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'egg'",
+   "message": "the key shows a 'o' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-handles",
+   "artist": "key entry 'metacestode'",
+   "message": "the key shows a 's' marker (face #808080, edge #1a1a1a) that the figure does not draw"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'cysticercus, 6 h in culture, not evagina'",
+   "message": "text within 1.0 mm of the page edge (at 30, 123 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'Spearman correlation\\nof log2(TPM + 1)'",
+   "message": "text within 1.0 mm of the page edge (at 157, 128 mm)"
+  }
+ ],
+ "n_errors": 8,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/expression/sample_pca.tsv",
+   "sha256": "bd7d03c5375ed7b8132f9488a5e56378536ca5fb150f6b855376482369051186",
+   "mtime": 1797057278.0006218
+  },
+  {
+   "path": "results/expression/sample_pca_variance_explained.tsv",
+   "sha256": "5aaa8a9ee22f2493512e94febbc648eb65f199a317213b5487966641a40f21df",
+   "mtime": 1797057278.001208
+  },
+  {
+   "path": "results/expression/sample_correlation_spearman.tsv",
+   "sha256": "3d748ec358db24c425bc64d27fc32382a54d0bfdee74b283e0e01c75bf6a674b",
+   "mtime": 1797057278.0259206
+  },
+  {
+   "path": "manifests/rnaseq_samples.tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": 1797050003.0817716
+  }
+ ],
+ "files": {
+  "data": "FigS16_data.tsv",
+  "pdf": "FigS16.pdf",
+  "svg": "FigS16.svg",
+  "png": "FigS16.png",
+  "tif": "FigS16.tif"
+ },
+ "data_sha256": "ab60ddd34e69518eb867bf96972b99be6986c1b08d4c82e6b1765b70922318cc",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS16.grey.png",
+  "protan": "previews/FigS16.protan.png",
+  "deutan": "previews/FigS16.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

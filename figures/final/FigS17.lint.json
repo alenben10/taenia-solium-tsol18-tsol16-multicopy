@@ -1,0 +1,525 @@
+{
+ "figure_id": "FigS17",
+ "script": "workflow/18_figures/figS_synteny_arrays.py",
+ "script_sha256": "745838443409013d727391b644ca07dfe439eccb87750e943342bfc7cc464c98",
+ "width_mm": 170.0,
+ "height_mm": 175.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 4,
+  "gutter_mm": 4.5,
+  "smallest_area_mm": null,
+  "words": 148,
+  "max_annotation_words": 8,
+  "counted_texts": [
+   {
+    "text": "anchor gene",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "same orthogroup",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "gene in the interval",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "bracketed interval",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "18K type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "45W/Tso31 type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "EG95/oncB type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "OAF, unnamed",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "row drawn reversed",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "T. solium GCA_001870725.1",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "T. saginata",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. multilocularis",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis microstoma",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "no candidate in 604 kb",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "strong (5)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "strong (6)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "reference",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "interval (16)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "interval (16)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "interval (15)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "45W/Tso31 array, T. multiceps LG1",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "Positional evidence (anchor genes, n)",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "T. solium GCA_001870725.1",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "T. saginata",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. multilocularis",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis microstoma",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "no candidate in 140 kb",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "strong (7)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "strong (8)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "reference",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "strong (14)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "strong (12)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "interval (12)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Array of unnamed OAF loci, T. multiceps LG1",
+    "words": 8,
+    "kind": "head"
+   },
+   {
+    "text": "T. saginata",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. asiatica",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. multilocularis",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis microstoma",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "no candidate in 352 kb",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "strong (7)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "strong (8)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "reference",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "interval (18)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "strong (14)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "interval (10)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "18K type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Array of unnamed OAF loci, T. multiceps LG5",
+    "words": 8,
+    "kind": "head"
+   },
+   {
+    "text": "T. multiceps",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. multilocularis",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "E. granulosus",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "reference",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "reference",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "projection only",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "projection only",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "projection only",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "18K + unnamed",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "16K",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "EG95",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unnamed",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Arrays without positional evidence in a second genus",
+    "words": 8,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   10
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 1 and 2 are 4.5 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 2 and 3 are 4.5 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-gutter",
+   "artist": "figure",
+   "message": "panels 3 and 4 are 4.5 mm apart (at least 8 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "148 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "10 entries in one key (at most 5; explain the rest in the legend)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'freeze_id'",
+   "message": "value 'freeze2': process_word: \"freeze2\" in \"freeze2\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 8 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 13 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 10 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (bracketed, 9 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 5 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 9 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 10 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'reason'",
+   "message": "value 'no array of the group: module 10 placed an anchor interval (': process_word: \"module 10\" in \"no array of the group: module 10 placed an anchor interval (one sided, 7 anchors)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 250000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 100000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 250000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 250000.0,
+   "source": "scale-bar length (bp)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "figures/derived/figS6_synteny_rows.tsv",
+   "sha256": "969e307749bad4e8b51ee1d2c3c286b084e68d38d82637993bd7584f47b623d2",
+   "mtime": 1797160907.886826
+  },
+  {
+   "path": "results/antigen_family/r2_synteny_groups_positional.tsv",
+   "sha256": "21f2b3d85719997b92bc6304fc99ca321c0f5cf8bb15645587903ce28401c5d7",
+   "mtime": 1797100043.013446
+  }
+ ],
+ "files": {
+  "data": "FigS17_data.tsv",
+  "pdf": "FigS17.pdf",
+  "svg": "FigS17.svg",
+  "png": "FigS17.png",
+  "tif": "FigS17.tif"
+ },
+ "data_sha256": "ec504e05040533e9dcc9c5830b5526de7b995fd758540493882eac1c3e5bee25",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS17.grey.png",
+  "protan": "previews/FigS17.protan.png",
+  "deutan": "previews/FigS17.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

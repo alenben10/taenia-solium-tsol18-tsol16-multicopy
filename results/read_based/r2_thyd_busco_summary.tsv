@@ -1,0 +1,18 @@
+metric	value	definition
+compleasm_summary_txt	# compleasm version is: 0.2.10 # The lineage dataset is: metazoa_odb12 (Creation date: 2026-05-22, number of genomes: 206, number of BUSCOs: 672) ## lineage: metazoa_odb12 S:68.90%, 463 D:1.49%, 10 F:8.63%, 58 I:0.00%, 0 M:20.98%, 141 N:672	verbatim
+Single_n	463	genes (full_table.tsv)
+Duplicated_n	10	genes (full_table.tsv)
+Fragmented_n	58	genes (full_table.tsv)
+Incomplete_n	0	genes (full_table.tsv)
+Missing_n	141	genes (full_table.tsv)
+lineage_n_genes	672	metazoa_odb12 scores_cutoff lines
+Missing_n_incl_absent	141	
+Single_pct	68.89880952380952	
+Duplicated_pct	1.4880952380952381	
+Fragmented_pct	8.630952380952381	
+Incomplete_pct	0.0	
+Missing_pct	20.982142857142858	
+duplicated_frac_of_complete	0.021141649048625793	criterion H4 part 1 of the verdict rule in 78_thyd_kmer.py
+duplicated_genes_all_copies_on_one_sequence	8	tandem / same-sequence copies
+duplicated_genes_with_a_copy_on_a_sequence_lt_1Mb	2	haplotig-like placement
+single_genes_on_sequences_lt_1Mb	20	

@@ -1,0 +1,463 @@
+figure_id	check_no	check	status	detail
+Fig3	0	lint	PASS	12 finding(s), none an error
+Fig3	1	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
+Fig3	2	fonts	PASS	ERRTBV+LiberationSans-Bold CID TrueType emb=yes; ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; JDXUEV+LiberationSans-Italic CID TrueType emb=yes; GQIPFK+LiberationSans CID TrueType emb=yes
+Fig3	3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig3	4	raster	PASS	0 image(s)
+Fig3	5	alpha	PASS	none below 1
+Fig3	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4370 px (expected width 4016)
+Fig3	7	file-size	PASS	all <= 10 MB
+Fig3	8	names	PASS	ok
+Fig3	9	wording	PASS	230 text lines checked
+Fig3	10	numbers	PASS	no key numbers used
+Fig3	11	data-table	PASS	10 input(s) recorded
+Fig3	12	min-font	PASS	minimum 8 pt
+Fig3	13	collisions	PASS	raster test clean
+FigS4	0	lint	PASS	1 finding(s), none an error
+FigS4	1	page-size	PASS	170.0 x 175.0 mm, 1 page(s); expected 170.0 x 175.0 mm
+FigS4	2	fonts	PASS	CQJXMA+LiberationSans-Bold CID TrueType emb=yes; DQIJFZ+LiberationSans-Italic CID TrueType emb=yes; FHSQQT+LiberationSans CID TrueType emb=yes
+FigS4	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS4	4	raster	PASS	0 image(s)
+FigS4	5	alpha	PASS	none below 1
+FigS4	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4133 px (expected width 4016)
+FigS4	7	file-size	PASS	all <= 10 MB
+FigS4	8	names	PASS	ok
+FigS4	9	wording	PASS	73 text lines checked
+FigS4	10	numbers	PASS	no key numbers used
+FigS4	11	data-table	PASS	3 input(s) recorded
+FigS4	12	min-font	PASS	minimum 8 pt
+FigS4	13	collisions	PASS	raster test clean
+Fig4	0	lint	PASS	40 finding(s), none an error
+Fig4	1	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+Fig4	2	fonts	PASS	DLYQPC+LiberationSans-Bold CID TrueType emb=yes; ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; FBHGDO+LiberationSans-Italic CID TrueType emb=yes; FQPUSU+LiberationSans CID TrueType emb=yes
+Fig4	3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig4	4	raster	PASS	0 image(s)
+Fig4	5	alpha	PASS	none below 1
+Fig4	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
+Fig4	7	file-size	PASS	all <= 10 MB
+Fig4	8	names	PASS	ok
+Fig4	9	wording	PASS	263 text lines checked
+Fig4	10	numbers	PASS	1 key(s) current
+Fig4	11	data-table	PASS	13 input(s) recorded
+Fig4	12	min-font	PASS	minimum 8 pt
+Fig4	13	collisions	PASS	raster test clean
+Fig2	0	lint	PASS	11 finding(s), none an error
+Fig2	1	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
+Fig2	2	fonts	PASS	FNPMTM+LiberationSans-Bold CID TrueType emb=yes; DKGWLE+LiberationSans-BoldItalic CID TrueType emb=yes; DKGWLE+LiberationSans-Italic CID TrueType emb=yes; XTBRDK+LiberationSans CID TrueType emb=yes
+Fig2	3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig2	4	raster	PASS	0 image(s)
+Fig2	5	alpha	PASS	none below 1
+Fig2	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4370 px (expected width 4016)
+Fig2	7	file-size	PASS	all <= 10 MB
+Fig2	8	names	PASS	ok
+Fig2	9	wording	PASS	162 text lines checked
+Fig2	10	numbers	PASS	no key numbers used
+Fig2	11	data-table	PASS	12 input(s) recorded
+Fig2	12	min-font	PASS	minimum 8 pt
+Fig2	13	collisions	PASS	raster test clean
+FigS1	0	lint	PASS	2 finding(s), none an error
+FigS1	1	page-size	PASS	132.0 x 85.0 mm, 1 page(s); expected 132.0 x 85.0 mm
+FigS1	2	fonts	PASS	GRJAHC+LiberationSans-Bold CID TrueType emb=yes; ZEPGWK+LiberationSans-BoldItalic CID TrueType emb=yes; HFEQWH+LiberationSans-Italic CID TrueType emb=yes; BLMADF+LiberationSans CID TrueType emb=yes
+FigS1	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS1	4	raster	PASS	0 image(s)
+FigS1	5	alpha	PASS	none below 1
+FigS1	6	tiff	PASS	RGB tiff_lzw 600 dpi 3118 x 2007 px (expected width 3118)
+FigS1	7	file-size	PASS	all <= 10 MB
+FigS1	8	names	PASS	ok
+FigS1	9	wording	PASS	72 text lines checked
+FigS1	10	numbers	PASS	no key numbers used
+FigS1	11	data-table	PASS	4 input(s) recorded
+FigS1	12	min-font	PASS	minimum 8 pt
+FigS1	13	collisions	PASS	raster test clean
+FigS2	0	lint	PASS	0 finding(s), none an error
+FigS2	1	page-size	PASS	170.0 x 200.0 mm, 1 page(s); expected 170.0 x 200.0 mm
+FigS2	2	fonts	PASS	DWGIHD+LiberationSans-Bold CID TrueType emb=yes; QLVXOA+LiberationSans-Italic CID TrueType emb=yes; EQZLLW+LiberationSans CID TrueType emb=yes
+FigS2	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS2	4	raster	PASS	0 image(s)
+FigS2	5	alpha	PASS	none below 1
+FigS2	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4724 px (expected width 4016)
+FigS2	7	file-size	PASS	all <= 10 MB
+FigS2	8	names	PASS	ok
+FigS2	9	wording	PASS	181 text lines checked
+FigS2	10	numbers	PASS	no key numbers used
+FigS2	11	data-table	PASS	5 input(s) recorded
+FigS2	12	min-font	PASS	minimum 8 pt
+FigS2	13	collisions	PASS	raster test clean
+FigS9	0	lint	PASS	6 finding(s), none an error
+FigS9	1	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
+FigS9	2	fonts	PASS	CCGOIN+LiberationSans-Bold CID TrueType emb=yes; DVEUKO+LiberationSans CID TrueType emb=yes
+FigS9	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS9	4	raster	PASS	0 image(s)
+FigS9	5	alpha	PASS	none below 1
+FigS9	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4370 px (expected width 4016)
+FigS9	7	file-size	PASS	all <= 10 MB
+FigS9	8	names	PASS	ok
+FigS9	9	wording	PASS	617 text lines checked
+FigS9	10	numbers	PASS	no key numbers used
+FigS9	11	data-table	PASS	4 input(s) recorded
+FigS9	12	min-font	PASS	minimum 8 pt
+FigS9	13	collisions	PASS	raster test clean
+FigS10	0	lint	PASS	4 finding(s), none an error
+FigS10	1	page-size	PASS	170.0 x 200.0 mm, 1 page(s); expected 170.0 x 200.0 mm
+FigS10	2	fonts	PASS	CQJXMA+LiberationSans-Bold CID TrueType emb=yes; CDRNJU+LiberationSans-BoldItalic CID TrueType emb=yes; JDXUEV+LiberationSans-Italic CID TrueType emb=yes; FVSOQG+LiberationSans CID TrueType emb=yes
+FigS10	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS10	4	raster	PASS	0 image(s)
+FigS10	5	alpha	PASS	none below 1
+FigS10	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4724 px (expected width 4016)
+FigS10	7	file-size	PASS	all <= 10 MB
+FigS10	8	names	PASS	ok
+FigS10	9	wording	PASS	161 text lines checked
+FigS10	10	numbers	PASS	no key numbers used
+FigS10	11	data-table	PASS	8 input(s) recorded
+FigS10	12	min-font	PASS	minimum 8 pt
+FigS10	13	collisions	PASS	raster test clean
+Fig1	0	lint	PASS	8 finding(s), none an error
+Fig1	1	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+Fig1	2	fonts	PASS	DALUSB+LiberationSans-Bold CID TrueType emb=yes; EICNOQ+LiberationSans-BoldItalic CID TrueType emb=yes; EYWGQZ+LiberationSans-Italic CID TrueType emb=yes; BYLMPY+LiberationSans CID TrueType emb=yes
+Fig1	3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig1	4	raster	PASS	0 image(s)
+Fig1	5	alpha	PASS	none below 1
+Fig1	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
+Fig1	7	file-size	PASS	all <= 10 MB
+Fig1	8	names	PASS	ok
+Fig1	9	wording	PASS	324 text lines checked
+Fig1	10	numbers	PASS	no key numbers used
+Fig1	11	data-table	PASS	17 input(s) recorded
+Fig1	12	min-font	PASS	minimum 8 pt
+Fig1	13	collisions	PASS	raster test clean
+Fig5	0	lint	PASS	11 finding(s), none an error
+Fig5	1	page-size	PASS	170.0 x 205.0 mm, 1 page(s); expected 170.0 x 205.0 mm
+Fig5	2	fonts	PASS	GHNKOX+LiberationSans-Bold CID TrueType emb=yes; EICNOQ+LiberationSans-BoldItalic CID TrueType emb=yes; BOLBBA+LiberationSans-Italic CID TrueType emb=yes; FHMIFK+LiberationSans CID TrueType emb=yes
+Fig5	3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig5	4	raster	PASS	0 image(s)
+Fig5	5	alpha	PASS	none below 1
+Fig5	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4842 px (expected width 4016)
+Fig5	7	file-size	PASS	all <= 10 MB
+Fig5	8	names	PASS	ok
+Fig5	9	wording	PASS	475 text lines checked
+Fig5	10	numbers	PASS	4 key(s) current
+Fig5	11	data-table	PASS	17 input(s) recorded
+Fig5	12	min-font	PASS	minimum 8 pt
+Fig5	13	collisions	PASS	raster test clean
+FigS11	0	lint	PASS	6 finding(s), none an error
+FigS11	1	page-size	PASS	170.0 x 170.0 mm, 1 page(s); expected 170.0 x 170.0 mm
+FigS11	2	fonts	PASS	EKZFVT+LiberationSans-Bold CID TrueType emb=yes; WABPZT+LiberationSans-Italic CID TrueType emb=yes; FRHZAK+LiberationSans CID TrueType emb=yes
+FigS11	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS11	4	raster	PASS	0 image(s)
+FigS11	5	alpha	PASS	none below 1
+FigS11	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4015 px (expected width 4016)
+FigS11	7	file-size	PASS	all <= 10 MB
+FigS11	8	names	PASS	ok
+FigS11	9	wording	PASS	146 text lines checked
+FigS11	10	numbers	PASS	3 key(s) current
+FigS11	11	data-table	PASS	8 input(s) recorded
+FigS11	12	min-font	PASS	minimum 8 pt
+FigS11	13	collisions	PASS	raster test clean
+FigS12	0	lint	PASS	2 finding(s), none an error
+FigS12	1	page-size	PASS	170.0 x 165.0 mm, 1 page(s); expected 170.0 x 165.0 mm
+FigS12	2	fonts	PASS	ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; EVPDGG+LiberationSans-Italic CID TrueType emb=yes; SYEKFR+LiberationSans CID TrueType emb=yes
+FigS12	3	font-sizes	PASS	sizes [8.0]
+FigS12	4	raster	PASS	0 image(s)
+FigS12	5	alpha	PASS	none below 1
+FigS12	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3897 px (expected width 4016)
+FigS12	7	file-size	PASS	all <= 10 MB
+FigS12	8	names	PASS	ok
+FigS12	9	wording	PASS	184 text lines checked
+FigS12	10	numbers	PASS	no key numbers used
+FigS12	11	data-table	PASS	1 input(s) recorded
+FigS12	12	min-font	PASS	minimum 8 pt
+FigS12	13	collisions	PASS	raster test clean
+FigS13	0	lint	PASS	1 finding(s), none an error
+FigS13	1	page-size	PASS	170.0 x 125.0 mm, 1 page(s); expected 170.0 x 125.0 mm
+FigS13	2	fonts	PASS	GSCQPN+LiberationSans-Italic CID TrueType emb=yes; BJEEHZ+LiberationSans CID TrueType emb=yes
+FigS13	3	font-sizes	PASS	sizes [8.0]
+FigS13	4	raster	PASS	0 image(s)
+FigS13	5	alpha	PASS	none below 1
+FigS13	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 2952 px (expected width 4016)
+FigS13	7	file-size	PASS	all <= 10 MB
+FigS13	8	names	PASS	ok
+FigS13	9	wording	PASS	23 text lines checked
+FigS13	10	numbers	PASS	no key numbers used
+FigS13	11	data-table	PASS	5 input(s) recorded
+FigS13	12	min-font	PASS	minimum 8 pt
+FigS13	13	collisions	PASS	raster test clean
+FigS14	0	lint	PASS	2 finding(s), none an error
+FigS14	1	page-size	PASS	170.0 x 140.0 mm, 1 page(s); expected 170.0 x 140.0 mm
+FigS14	2	fonts	PASS	EKZFVT+LiberationSans-Bold CID TrueType emb=yes; GSCQPN+LiberationSans-Italic CID TrueType emb=yes; GVXNQQ+LiberationSans CID TrueType emb=yes
+FigS14	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS14	4	raster	PASS	0 image(s)
+FigS14	5	alpha	PASS	none below 1
+FigS14	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3307 px (expected width 4016)
+FigS14	7	file-size	PASS	all <= 10 MB
+FigS14	8	names	PASS	ok
+FigS14	9	wording	PASS	153 text lines checked
+FigS14	10	numbers	PASS	2 key(s) current
+FigS14	11	data-table	PASS	5 input(s) recorded
+FigS14	12	min-font	PASS	minimum 8 pt
+FigS14	13	collisions	PASS	raster test clean
+FigS16	0	lint	PASS	2 finding(s), none an error
+FigS16	1	page-size	PASS	170.0 x 210.0 mm, 1 page(s); expected 170.0 x 210.0 mm
+FigS16	2	fonts	PASS	ELULRV+LiberationSans-Bold CID TrueType emb=yes; EEOAOT+LiberationSans-Italic CID TrueType emb=yes; CYUZAN+LiberationSans CID TrueType emb=yes
+FigS16	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS16	4	raster	PASS	0 image(s)
+FigS16	5	alpha	PASS	none below 1
+FigS16	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4960 px (expected width 4016)
+FigS16	7	file-size	PASS	all <= 10 MB
+FigS16	8	names	PASS	ok
+FigS16	9	wording	PASS	184 text lines checked
+FigS16	10	numbers	PASS	7 key(s) current
+FigS16	11	data-table	PASS	4 input(s) recorded
+FigS16	12	min-font	PASS	minimum 8 pt
+FigS16	13	collisions	PASS	raster test clean
+Fig6	0	lint	PASS	18 finding(s), none an error
+Fig6	1	page-size	PASS	170.0 x 195.0 mm, 1 page(s); expected 170.0 x 195.0 mm
+Fig6	2	fonts	PASS	GMMFZD+LiberationSans-Bold CID TrueType emb=yes; FKZOMP+LiberationSans-Italic CID TrueType emb=yes; DLBAWW+LiberationSans CID TrueType emb=yes
+Fig6	3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig6	4	raster	PASS	0 image(s)
+Fig6	5	alpha	PASS	none below 1
+Fig6	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4606 px (expected width 4016)
+Fig6	7	file-size	PASS	all <= 10 MB
+Fig6	8	names	PASS	ok
+Fig6	9	wording	PASS	234 text lines checked
+Fig6	10	numbers	PASS	1 key(s) current
+Fig6	11	data-table	PASS	17 input(s) recorded
+Fig6	12	min-font	PASS	minimum 8 pt
+Fig6	13	collisions	PASS	raster test clean
+FigS20	0	lint	PASS	9 finding(s), none an error
+FigS20	1	page-size	PASS	170.0 x 145.0 mm, 1 page(s); expected 170.0 x 145.0 mm
+FigS20	2	fonts	PASS	BNRVBW+LiberationSans-Bold CID TrueType emb=yes; CUFNYP+LiberationSans-Italic CID TrueType emb=yes; CIFAMF+LiberationSans CID TrueType emb=yes
+FigS20	3	font-sizes	PASS	sizes [8.0]
+FigS20	4	raster	PASS	0 image(s)
+FigS20	5	alpha	PASS	none below 1
+FigS20	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3425 px (expected width 4016)
+FigS20	7	file-size	PASS	all <= 10 MB
+FigS20	8	names	PASS	ok
+FigS20	9	wording	PASS	210 text lines checked
+FigS20	10	numbers	PASS	no key numbers used
+FigS20	11	data-table	PASS	10 input(s) recorded
+FigS20	12	min-font	PASS	minimum 8 pt
+FigS20	13	collisions	PASS	raster test clean
+FigS3	0	lint	PASS	2 finding(s), none an error
+FigS3	1	page-size	PASS	170.0 x 135.0 mm, 1 page(s); expected 170.0 x 135.0 mm
+FigS3	2	fonts	PASS	FFSGRE+LiberationSans-Bold CID TrueType emb=yes; DILQTA+LiberationSans-Italic CID TrueType emb=yes; DARNLB+LiberationSans CID TrueType emb=yes
+FigS3	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS3	4	raster	PASS	0 image(s)
+FigS3	5	alpha	PASS	none below 1
+FigS3	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3188 px (expected width 4016)
+FigS3	7	file-size	PASS	all <= 10 MB
+FigS3	8	names	PASS	ok
+FigS3	9	wording	PASS	165 text lines checked
+FigS3	10	numbers	PASS	no key numbers used
+FigS3	11	data-table	PASS	3 input(s) recorded
+FigS3	12	min-font	PASS	minimum 8 pt
+FigS3	13	collisions	PASS	raster test clean
+FigS5	0	lint	PASS	2 finding(s), none an error
+FigS5	1	page-size	PASS	170.0 x 210.0 mm, 1 page(s); expected 170.0 x 210.0 mm
+FigS5	2	fonts	PASS	FFFCUW+LiberationSans-Bold CID TrueType emb=yes; FKXQEK+LiberationSans-Italic CID TrueType emb=yes; FOQMLZ+LiberationSans CID TrueType emb=yes
+FigS5	3	font-sizes	PASS	sizes [8.0]
+FigS5	4	raster	PASS	0 image(s)
+FigS5	5	alpha	PASS	none below 1
+FigS5	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4960 px (expected width 4016)
+FigS5	7	file-size	PASS	all <= 10 MB
+FigS5	8	names	PASS	ok
+FigS5	9	wording	PASS	222 text lines checked
+FigS5	10	numbers	PASS	no key numbers used
+FigS5	11	data-table	PASS	4 input(s) recorded
+FigS5	12	min-font	PASS	minimum 8 pt
+FigS5	13	collisions	PASS	raster test clean
+FigS6	0	lint	PASS	2 finding(s), none an error
+FigS6	1	page-size	PASS	85.0 x 195.0 mm, 1 page(s); expected 85.0 x 195.0 mm
+FigS6	2	fonts	PASS	GXWKDW+LiberationSans-Bold CID TrueType emb=yes; DPLKDP+LiberationSans CID TrueType emb=yes
+FigS6	3	font-sizes	PASS	sizes [8.0]
+FigS6	4	raster	PASS	0 image(s)
+FigS6	5	alpha	PASS	none below 1
+FigS6	6	tiff	PASS	RGB tiff_lzw 600 dpi 2007 x 4606 px (expected width 2008)
+FigS6	7	file-size	PASS	all <= 10 MB
+FigS6	8	names	PASS	ok
+FigS6	9	wording	PASS	109 text lines checked
+FigS6	10	numbers	PASS	no key numbers used
+FigS6	11	data-table	PASS	4 input(s) recorded
+FigS6	12	min-font	PASS	minimum 8 pt
+FigS6	13	collisions	PASS	raster test clean
+FigS7	0	lint	PASS	7 finding(s), none an error
+FigS7	1	page-size	PASS	132.0 x 95.0 mm, 1 page(s); expected 132.0 x 95.0 mm
+FigS7	2	fonts	PASS	HLGHEA+LiberationSans CID TrueType emb=yes
+FigS7	3	font-sizes	PASS	sizes [8.0]
+FigS7	4	raster	PASS	0 image(s)
+FigS7	5	alpha	PASS	none below 1
+FigS7	6	tiff	PASS	RGB tiff_lzw 600 dpi 3118 x 2244 px (expected width 3118)
+FigS7	7	file-size	PASS	all <= 10 MB
+FigS7	8	names	PASS	ok
+FigS7	9	wording	PASS	46 text lines checked
+FigS7	10	numbers	PASS	no key numbers used
+FigS7	11	data-table	PASS	4 input(s) recorded
+FigS7	12	min-font	PASS	minimum 8 pt
+FigS7	13	collisions	PASS	raster test clean
+FigS8	0	lint	PASS	3 finding(s), none an error
+FigS8	1	page-size	PASS	170.0 x 170.0 mm, 1 page(s); expected 170.0 x 170.0 mm
+FigS8	2	fonts	PASS	BTKBSI+LiberationSans-Bold CID TrueType emb=yes; FYOVLK+LiberationSans CID TrueType emb=yes
+FigS8	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS8	4	raster	PASS	0 image(s)
+FigS8	5	alpha	PASS	none below 1
+FigS8	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4015 px (expected width 4016)
+FigS8	7	file-size	PASS	all <= 10 MB
+FigS8	8	names	PASS	ok
+FigS8	9	wording	PASS	184 text lines checked
+FigS8	10	numbers	PASS	no key numbers used
+FigS8	11	data-table	PASS	7 input(s) recorded
+FigS8	12	min-font	PASS	minimum 8 pt
+FigS8	13	collisions	PASS	raster test clean
+FigS15	0	lint	PASS	3 finding(s), none an error
+FigS15	1	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+FigS15	2	fonts	PASS	ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; BHQYBC+LiberationSans-Italic CID TrueType emb=yes; FMBOCH+LiberationSans CID TrueType emb=yes
+FigS15	3	font-sizes	PASS	sizes [8.0]
+FigS15	4	raster	PASS	0 image(s)
+FigS15	5	alpha	PASS	none below 1
+FigS15	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
+FigS15	7	file-size	PASS	all <= 10 MB
+FigS15	8	names	PASS	ok
+FigS15	9	wording	PASS	377 text lines checked
+FigS15	10	numbers	PASS	no key numbers used
+FigS15	11	data-table	PASS	5 input(s) recorded
+FigS15	12	min-font	PASS	minimum 8 pt
+FigS15	13	collisions	PASS	raster test clean
+FigS17	0	lint	PASS	15 finding(s), none an error
+FigS17	1	page-size	PASS	170.0 x 175.0 mm, 1 page(s); expected 170.0 x 175.0 mm
+FigS17	2	fonts	PASS	DKRJZE+LiberationSans-Bold CID TrueType emb=yes; EDLZKV+LiberationSans-BoldItalic CID TrueType emb=yes; CSXHRH+LiberationSans-Italic CID TrueType emb=yes; HICPWV+LiberationSans CID TrueType emb=yes
+FigS17	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS17	4	raster	PASS	0 image(s)
+FigS17	5	alpha	PASS	none below 1
+FigS17	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4133 px (expected width 4016)
+FigS17	7	file-size	PASS	all <= 10 MB
+FigS17	8	names	PASS	ok
+FigS17	9	wording	PASS	166 text lines checked
+FigS17	10	numbers	PASS	no key numbers used
+FigS17	11	data-table	PASS	2 input(s) recorded
+FigS17	12	min-font	PASS	minimum 8 pt
+FigS17	13	collisions	PASS	raster test clean
+FigS18	0	lint	PASS	6 finding(s), none an error
+FigS18	1	page-size	PASS	170.0 x 165.0 mm, 1 page(s); expected 170.0 x 165.0 mm
+FigS18	2	fonts	PASS	GDOSCP+LiberationSans-Bold CID TrueType emb=yes; EDYDLG+LiberationSans CID TrueType emb=yes
+FigS18	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS18	4	raster	PASS	0 image(s)
+FigS18	5	alpha	PASS	none below 1
+FigS18	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3897 px (expected width 4016)
+FigS18	7	file-size	PASS	all <= 10 MB
+FigS18	8	names	PASS	ok
+FigS18	9	wording	PASS	187 text lines checked
+FigS18	10	numbers	PASS	2 key(s) current
+FigS18	11	data-table	PASS	3 input(s) recorded
+FigS18	12	min-font	PASS	minimum 8 pt
+FigS18	13	collisions	PASS	raster test clean
+FigS19	0	lint	PASS	2 finding(s), none an error
+FigS19	1	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
+FigS19	2	fonts	PASS	HFDIOJ+LiberationSans-Bold CID TrueType emb=yes; ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; EVPDGG+LiberationSans-Italic CID TrueType emb=yes; CJBUKO+LiberationSans CID TrueType emb=yes
+FigS19	3	font-sizes	PASS	sizes [8.0]
+FigS19	4	raster	PASS	0 image(s)
+FigS19	5	alpha	PASS	none below 1
+FigS19	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4370 px (expected width 4016)
+FigS19	7	file-size	PASS	all <= 10 MB
+FigS19	8	names	PASS	ok
+FigS19	9	wording	PASS	866 text lines checked
+FigS19	10	numbers	PASS	no key numbers used
+FigS19	11	data-table	PASS	7 input(s) recorded
+FigS19	12	min-font	PASS	minimum 8 pt
+FigS19	13	collisions	PASS	raster test clean
+Fig7	0	lint	PASS	11 finding(s), none an error
+Fig7	1	page-size	PASS	170.0 x 150.0 mm, 1 page(s); expected 170.0 x 150.0 mm
+Fig7	2	fonts	PASS	BVJYTT+LiberationSans-Bold CID TrueType emb=yes; FZVPHO+LiberationSans-Italic CID TrueType emb=yes; EVKBUW+LiberationSans CID TrueType emb=yes
+Fig7	3	font-sizes	PASS	sizes [8.0, 12.0]
+Fig7	4	raster	PASS	0 image(s)
+Fig7	5	alpha	PASS	none below 1
+Fig7	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3543 px (expected width 4016)
+Fig7	7	file-size	PASS	all <= 10 MB
+Fig7	8	names	PASS	ok
+Fig7	9	wording	PASS	472 text lines checked
+Fig7	10	numbers	PASS	no key numbers used
+Fig7	11	data-table	PASS	8 input(s) recorded
+Fig7	12	min-font	PASS	minimum 8 pt
+Fig7	13	collisions	PASS	raster test clean
+Fig8	0	lint	PASS	12 finding(s), none an error
+Fig8	1	page-size	PASS	170.0 x 105.0 mm, 1 page(s); expected 170.0 x 105.0 mm
+Fig8	2	fonts	PASS	BNVSBH+LiberationSans-BoldItalic CID TrueType emb=yes; DEUFWX+LiberationSans CID TrueType emb=yes
+Fig8	3	font-sizes	PASS	sizes [8.0]
+Fig8	4	raster	PASS	0 image(s)
+Fig8	5	alpha	PASS	none below 1
+Fig8	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 2480 px (expected width 4016)
+Fig8	7	file-size	PASS	all <= 10 MB
+Fig8	8	names	PASS	ok
+Fig8	9	wording	PASS	436 text lines checked
+Fig8	10	numbers	PASS	no key numbers used
+Fig8	11	data-table	PASS	1 input(s) recorded
+Fig8	12	min-font	PASS	minimum 8 pt
+Fig8	13	collisions	PASS	raster test clean
+FigS21	0	lint	PASS	3 finding(s), none an error
+FigS21	1	page-size	PASS	170.0 x 115.0 mm, 1 page(s); expected 170.0 x 115.0 mm
+FigS21	2	fonts	PASS	EKZFVT+LiberationSans-Bold CID TrueType emb=yes; BLHLUC+LiberationSans CID TrueType emb=yes
+FigS21	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS21	4	raster	PASS	0 image(s)
+FigS21	5	alpha	PASS	none below 1
+FigS21	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 2716 px (expected width 4016)
+FigS21	7	file-size	PASS	all <= 10 MB
+FigS21	8	names	PASS	ok
+FigS21	9	wording	PASS	110 text lines checked
+FigS21	10	numbers	PASS	no key numbers used
+FigS21	11	data-table	PASS	5 input(s) recorded
+FigS21	12	min-font	PASS	minimum 8 pt
+FigS21	13	collisions	PASS	raster test clean
+FigS22	0	lint	PASS	3 finding(s), none an error
+FigS22	1	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+FigS22	2	fonts	PASS	CFFWJG+LiberationSans-Bold CID TrueType emb=yes; BYUUUI+LiberationSans CID TrueType emb=yes
+FigS22	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS22	4	raster	PASS	0 image(s)
+FigS22	5	alpha	PASS	none below 1
+FigS22	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
+FigS22	7	file-size	PASS	all <= 10 MB
+FigS22	8	names	PASS	ok
+FigS22	9	wording	PASS	148 text lines checked
+FigS22	10	numbers	PASS	no key numbers used
+FigS22	11	data-table	PASS	4 input(s) recorded
+FigS22	12	min-font	PASS	minimum 8 pt
+FigS22	13	collisions	PASS	raster test clean
+FigS23	0	lint	PASS	0 finding(s), none an error
+FigS23	1	page-size	PASS	170.0 x 190.0 mm, 1 page(s); expected 170.0 x 190.0 mm
+FigS23	2	fonts	PASS	BMSUWD+LiberationSans-Bold CID TrueType emb=yes; HGMSSN+LiberationSans CID TrueType emb=yes
+FigS23	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS23	4	raster	PASS	0 image(s)
+FigS23	5	alpha	PASS	none below 1
+FigS23	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4488 px (expected width 4016)
+FigS23	7	file-size	PASS	all <= 10 MB
+FigS23	8	names	PASS	ok
+FigS23	9	wording	PASS	842 text lines checked
+FigS23	10	numbers	PASS	1 key(s) current
+FigS23	11	data-table	PASS	6 input(s) recorded
+FigS23	12	min-font	PASS	minimum 8 pt
+FigS23	13	collisions	PASS	raster test clean
+FigS24	0	lint	PASS	2 finding(s), none an error
+FigS24	1	page-size	PASS	170.0 x 175.0 mm, 1 page(s); expected 170.0 x 175.0 mm
+FigS24	2	fonts	PASS	HCJAUT+LiberationSans-Bold CID TrueType emb=yes; DDXJMX+LiberationSans-BoldItalic CID TrueType emb=yes; ZYECNI+LiberationSans CID TrueType emb=yes
+FigS24	3	font-sizes	PASS	sizes [8.0]
+FigS24	4	raster	PASS	0 image(s)
+FigS24	5	alpha	PASS	none below 1
+FigS24	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4133 px (expected width 4016)
+FigS24	7	file-size	PASS	all <= 10 MB
+FigS24	8	names	PASS	ok
+FigS24	9	wording	PASS	128 text lines checked
+FigS24	10	numbers	PASS	no key numbers used
+FigS24	11	data-table	PASS	4 input(s) recorded
+FigS24	12	min-font	PASS	minimum 8 pt
+FigS24	13	collisions	PASS	raster test clean
+FigS25	0	lint	PASS	0 finding(s), none an error
+FigS25	1	page-size	PASS	170.0 x 140.0 mm, 1 page(s); expected 170.0 x 140.0 mm
+FigS25	2	fonts	PASS	BMUIQN+LiberationSans-Bold CID TrueType emb=yes; DDXJMX+LiberationSans-BoldItalic CID TrueType emb=yes; DFJGTX+LiberationSans CID TrueType emb=yes
+FigS25	3	font-sizes	PASS	sizes [8.0]
+FigS25	4	raster	PASS	0 image(s)
+FigS25	5	alpha	PASS	none below 1
+FigS25	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3307 px (expected width 4016)
+FigS25	7	file-size	PASS	all <= 10 MB
+FigS25	8	names	PASS	ok
+FigS25	9	wording	PASS	101 text lines checked
+FigS25	10	numbers	PASS	no key numbers used
+FigS25	11	data-table	PASS	4 input(s) recorded
+FigS25	12	min-font	PASS	minimum 8 pt
+FigS25	13	collisions	PASS	raster test clean

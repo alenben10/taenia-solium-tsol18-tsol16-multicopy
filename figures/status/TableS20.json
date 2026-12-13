@@ -1,0 +1,48 @@
+{
+ "product_id": "TableS20",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "host_panel_counts",
+   "path": "results/host_interface/panel_counts_by_species.tsv",
+   "kind": "tsv",
+   "sha256": "c6e9ca34cf733339a826713dfbd8704cb402b77abd103775fddcc660b654929b",
+   "mtime": "2026-12-13T10:32:13-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/14_host_interface/20_panel_membership.py"
+  },
+  {
+   "name": "host_panel_calls",
+   "path": "results/host_interface/panel_calls_same_rules.tsv",
+   "kind": "tsv",
+   "sha256": "5401abe7c0346bbad047e065b8182236b2995d578901649cf1b5314c96946a69",
+   "mtime": "2026-12-13T10:32:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/08_adhesome/57_panel_same_rules.py"
+  }
+ ],
+ "notes": [
+  "TableS20: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_host_panel.py",
+ "time": "2026-12-13T11:20:19-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS20.docx",
+  "tables/TableS20.lint.json",
+  "tables/TableS20.md",
+  "tables/TableS20.tsv",
+  "tables/TableS20.xlsx"
+ ],
+ "superseded": []
+}

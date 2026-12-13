@@ -1,0 +1,317 @@
+name	value	definition	source_file	script	old_value	old_source
+genes_tsol_wbps	12356	WBPS19 PRJNA170813 protein-coding genes (one protein per gene)	manifests/data_proteome_summary.tsv	workflow/11_integration/08_key_numbers.py		
+genes_tsol_gb	11854	GenBank annotation of GCA_001870725.1, genes	manifests/data_proteome_summary.tsv	workflow/11_integration/08_key_numbers.py		
+n_gene_sets	15	one-protein-per-gene sets compared (13 flatworm + human + pig; T. solium twice)	manifests/data_proteome_summary.tsv	workflow/11_integration/08_key_numbers.py		
+n_species_orthology	14	species in OrthoFinder (T. solium WBPS only)	results/orthology/orthofinder_qc_overall.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs	33	public T. solium RNA-seq runs quantified (all in INSDC)	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__cyst_activated_6h_nonevaginated	6	runs in stage group cyst_activated_6h_nonevaginated	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__cyst_evaginated_120h	6	runs in stage group cyst_evaginated_120h	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__cyst_evaginated_24-48h	6	runs in stage group cyst_evaginated_24-48h	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__cyst_noncultured	3	runs in stage group cyst_noncultured	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__racemose_cyst_bladderwall	3	runs in stage group racemose_cyst_bladderwall	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__scolex	3	runs in stage group scolex	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__vesicular_cyst_bladderwall	3	runs in stage group vesicular_cyst_bladderwall	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__egg	2	runs in stage group egg	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+rnaseq_runs__cyst_noncultured_china	1	runs in stage group cyst_noncultured_china	manifests/rnaseq_samples.tsv	workflow/11_integration/08_key_numbers.py		
+egg_salmon_mapping_pct_range	1.4-1.6	salmon mapping rate of the 2 egg libraries (%)	results/expression/qc_summary.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_size_mb__tsol_wbps	122.4	assembly size (Mb), WBPS19 PRJNA170813 (TsM, Tsai et al. 2013)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n50_kb__tsol_wbps	68	N50 (kb), WBPS19 PRJNA170813 (TsM, Tsai et al. 2013)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n_seqs__tsol_wbps	11237	sequences, WBPS19 PRJNA170813 (TsM, Tsai et al. 2013)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_complete_pct_odb12__tsol_wbps	69.79	compleasm genome mode, metazoa_odb12, complete %	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_size_mb__tsol_mex	129.6	assembly size (Mb), GCA_001870725.1 Mexico (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n50_kb__tsol_mex	166	N50 (kb), GCA_001870725.1 Mexico (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n_seqs__tsol_mex	12834	sequences, GCA_001870725.1 Mexico (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_complete_pct_odb12__tsol_mex	70.83	compleasm genome mode, metazoa_odb12, complete %	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_size_mb__tsol_hua	114.4	assembly size (Mb), GCA_002082475.1 Huancayo (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n50_kb__tsol_hua	39.8	N50 (kb), GCA_002082475.1 Huancayo (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n_seqs__tsol_hua	17126	sequences, GCA_002082475.1 Huancayo (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_complete_pct_odb12__tsol_hua	68.3	compleasm genome mode, metazoa_odb12, complete %	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_size_mb__tsol_pun	116.4	assembly size (Mb), GCA_002221735.1 Puno/Huancayo (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n50_kb__tsol_pun	44	N50 (kb), GCA_002221735.1 Puno/Huancayo (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_n_seqs__tsol_pun	17275	sequences, GCA_002221735.1 Puno/Huancayo (FCS-cleaned)	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+assembly_complete_pct_odb12__tsol_pun	68.3	compleasm genome mode, metazoa_odb12, complete %	results/assembly_qc/completeness.tsv	workflow/11_integration/08_key_numbers.py		
+proteome_complete_pct__tsol_wbps	69.05	compleasm protein mode, metazoa_odb12, complete % (WBPS gene set)	results/adhesome/proteome_completeness.tsv	workflow/11_integration/08_key_numbers.py		
+proteome_complete_pct_range__Taeniidae	56-76	complete % range, 7 Taeniidae gene sets	results/adhesome/proteome_completeness.tsv	workflow/11_integration/08_key_numbers.py		
+proteome_duplicated_pct__mlig	78.72	M. lignano duplicated % (redundant gene set)	results/adhesome/proteome_completeness.tsv	workflow/11_integration/08_key_numbers.py		
+library_accessions	2024983	UniProtKB 2026_04 reference library, accessions (T. solium removed)	manifests/library_summary.md	workflow/11_integration/08_key_numbers.py		
+library_nr100	1966162	unique sequences	manifests/library_summary.md	workflow/11_integration/08_key_numbers.py		
+library_c90	1013880	90 % identity representatives	manifests/library_summary.md	workflow/11_integration/08_key_numbers.py		
+library_c70	627922	70 % identity representatives	manifests/library_summary.md	workflow/11_integration/08_key_numbers.py		
+library_c50	444769	50 % identity representatives (production search library)	manifests/library_summary.md	workflow/11_integration/08_key_numbers.py		
+library_self_set	318	T. solium UniProt entries searched separately	manifests/library_summary.md	workflow/11_integration/08_key_numbers.py		
+draft2024_library_size	1066030	2024 draft library (keyword-defined; release/queries not recorded)	2024 draft manuscript, Table 2	workflow/11_integration/08_key_numbers.py		
+draft2024_filtered_hsps	228995	2024 draft: filtered HSPs over 3 assemblies	2024 draft manuscript, Results	workflow/11_integration/08_key_numbers.py		
+integrin_pfam_uniprot_entries	20460	UniProtKB 2026_04 entries with PF20805 or PF20806 (REST X-Total-Results)	config/adhesion_families.README.md	workflow/11_integration/08_key_numbers.py		
+integrin_pfam_library_entries	19848	of these in the main library (library_metadata.tsv.gz)	config/adhesion_families.README.md	workflow/11_integration/08_key_numbers.py		
+integrin_pfam_missing_from_library	608	PF20805/6 entries missing from library + self set	config/adhesion_families.README.md	workflow/11_integration/08_key_numbers.py		
+crosswalk__locus_tag_links_to_existing_wbps_gene	11805	GenBank<->WBPS crosswalk: locus_tag_links_to_existing_wbps_gene (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__locus_tag_links_confirmed	11777	GenBank<->WBPS crosswalk: locus_tag_links_confirmed (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__locus_tag_links_wrong_or_incomplete	15	GenBank<->WBPS crosswalk: locus_tag_links_wrong_or_incomplete (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__locus_tag_links_wrong	10	GenBank<->WBPS crosswalk: locus_tag_links_wrong (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__locus_tag_links_partial_gb_spans_multiple_wbps_genes	5	GenBank<->WBPS crosswalk: locus_tag_links_partial_gb_spans_multiple_wbps_genes (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__locus_tag_links_uncertain_paralog	12	GenBank<->WBPS crosswalk: locus_tag_links_uncertain_paralog (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__wbps_genes_counterpart_changed_vs_original	63	GenBank<->WBPS crosswalk: wbps_genes_counterpart_changed_vs_original (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__relation_identical	9566	GenBank<->WBPS crosswalk: relation:identical (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__relation_new_link	37	GenBank<->WBPS crosswalk: relation:new_link (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk__relation_no_wbps_counterpart	10	GenBank<->WBPS crosswalk: relation:no_wbps_counterpart (n)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+crosswalk_error_rate_pct	0.13	% of locus-tag links that are wrong or incomplete (sequence + genomic position)	results/integrated/crosswalk_validation_summary.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__tsol_wbps	34	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	55	results/adhesome (module-08 label)
+oncA_like__tsol_wbps	18	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__tsol_gb	31	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	51	results/adhesome (module-08 label)
+oncA_like__tsol_gb	17	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__tsag	45	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	96	results/adhesome (module-08 label)
+oncA_like__tsag	49	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__tasi	51	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	99	results/adhesome (module-08 label)
+oncA_like__tasi	40	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__tmul	67	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	132	results/adhesome (module-08 label)
+oncA_like__tmul	64	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__htae	28	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	48	results/adhesome (module-08 label)
+oncA_like__htae	19	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__emul	15	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	16	results/adhesome (module-08 label)
+oncA_like__emul	2	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__egra	23	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	35	results/adhesome (module-08 label)
+oncA_like__egra	13	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__hmic	0	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	0	results/adhesome (module-08 label)
+oncA_like__hmic	0	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__mcor	0	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	5	results/adhesome (module-08 label)
+oncA_like__mcor	3	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__sman	0	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	0	results/adhesome (module-08 label)
+oncA_like__sman	0	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__smed	0	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	0	results/adhesome (module-08 label)
+oncA_like__smed	0	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__mlig	0	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	0	results/adhesome (module-08 label)
+oncA_like__mlig	0	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__hsap	0	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	0	results/adhesome (module-08 label)
+oncA_like__hsap	0	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members__sscr	0	canonical OAF proteins (module 10)	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py	0	results/adhesome (module-08 label)
+oncA_like__sscr	0	'Oncosphere antigen A'-like FnIII proteins (not OAF)	results/antigen_family/proteome_oncA_like.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members_high_conf__tsol_wbps	28	canonical OAF members with >= 20 bits margin over generic FnIII	results/antigen_family/proteome_family_members.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_members_module09__tsol_wbps	54	module-09 profile-rule members (superseded)	results/orthology/antigen_family_check.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_class_module08__tsol_wbps	40	module-08 strict architecture class (superseded)	results/adhesome/tsol_adhesome_genes.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_reconciliation_union	60	T. solium genes called OAF by any module or overlapping a module-10 core locus	results/integrated/antigen_family_reconciliation.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_reconciliation__OAF_member	34	of the union: canonical status OAF_member	results/integrated/antigen_family_reconciliation.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_reconciliation__oncA_like_FnIII	18	of the union: canonical status oncA_like_FnIII	results/integrated/antigen_family_reconciliation.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_reconciliation__generic_FnIII	6	of the union: canonical status generic_FnIII	results/integrated/antigen_family_reconciliation.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_reconciliation__other	2	of the union: canonical status other	results/integrated/antigen_family_reconciliation.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_reconciliation_all_three_agree	32	genes called by all three module definitions	results/integrated/antigen_family_reconciliation.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci__tsol_wbps	52	module-10 core OAF loci in the assembly (all completeness classes)	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci_complete__tsol_wbps	15	of which complete ORFs	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci__tsol_mex	57	module-10 core OAF loci in the assembly (all completeness classes)	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci_complete__tsol_mex	19	of which complete ORFs	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci__tsol_hua	43	module-10 core OAF loci in the assembly (all completeness classes)	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci_complete__tsol_hua	14	of which complete ORFs	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci__tsol_pun	45	module-10 core OAF loci in the assembly (all completeness classes)	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_genome_loci_complete__tsol_pun	16	of which complete ORFs	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_assessable_loci	15	WBPS core loci with a curated or complete homology model	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_assessable_model__wrong_exon_boundaries	9	of these, existing WBPS19 model class wrong_exon_boundaries	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_assessable_model__correct	3	of these, existing WBPS19 model class correct	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_assessable_model__correct_introns_diff_ends	2	of these, existing WBPS19 model class correct_introns_diff_ends	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_assessable_model__merged_with_neighbour	1	of these, existing WBPS19 model class merged_with_neighbour	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci_without_model	22	WBPS core loci without any gene model	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+tsol18_egg_exon_rpm	240 / 254	TSOL18 exon reads per million genome-mapped fragments, egg rep1 / rep2	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+tsol18_curated_length	130	curated TSOL18 protein length (aa); WBPS19 model 151 aa	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci_egg_rpm_gt1_any	18	WBPS core OAF loci with > 1 exon-RPM in >= 1 egg library	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci_egg_rpm_gt1_both	9	... in both egg libraries	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci_cyst_only	7	WBPS core OAF loci > 1 exon-RPM in a cyst library but <= 1 in both egg libraries	results/antigen_family/family_loci.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci__OAF16	1 (1 complete)	WBPS core loci of prototype group OAF16	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci__OAF18	1 (1 complete)	WBPS core loci of prototype group OAF18	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci__OAF31	3 (1 complete)	WBPS core loci of prototype group OAF31	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci__OAF45W	4 (1 complete)	WBPS core loci of prototype group OAF45W	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci__OAF95	0 (0 complete)	WBPS core loci of prototype group OAF95	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_wbps_loci__divergent	43 (11 complete)	WBPS core loci of prototype group divergent	results/antigen_family/family_copy_number.tsv	workflow/11_integration/08_key_numbers.py		
+isolate_snv_between_isolates	2 SNVs in 14,318 bp of CDS (26/28 comparisons identical)	complete or cDNA-supported OAF models, Mexico vs Peru assemblies	results/antigen_family/isolate_variation.tsv	workflow/11_integration/08_key_numbers.py		
+isolate_snv_same_isolate_control	2 SNVs in 8,082 bp	complete OAF models, WBPS vs GCA Mexico (same isolate)	results/antigen_family/isolate_variation.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_permissive	356	permissive adhesome (>= 1 adhesion family, any evidence)	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py	356	results/adhesome/SUMMARY.md
+adhesome_strict	163	strict adhesome (high-confidence family AND adhesion architecture class)	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py	167	results/adhesome/SUMMARY.md
+adhesome_strict_uniform	155	strict, uniform cross-species topology (DeepSig + KD)	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py	160	results/adhesome/SUMMARY.md
+adhesome_surface	217	surface candidates, permissive (adhesion domain predicted extracellular)	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py	217	results/adhesome/SUMMARY.md
+adhesome_surface_strict	131	surface candidates, strict	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py	132	results/adhesome/SUMMARY.md
+adhesome_onco_class	34	genes in the OAF architecture class	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py	40	results/adhesome/SUMMARY.md
+adhesome_strict_per10k	131.9	strict adhesome per 10,000 genes	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_permissive_per10k	288.1	permissive adhesome per 10,000 genes	results/integrated/adhesome_counts_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_surface_conservative	182	surface candidates, conservative SP rule (both tools or one + UniProt SignalP), validated crosswalk	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py	182	results/adhesome/SUMMARY.md
+adhesome_surface_conservative_strict	108	as above, strict	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py	109	results/adhesome/SUMMARY.md
+adhesome_surface_effective	217	surface candidates with curated module-10 models for mis-annotated OAF genes	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_surface_effective_strict	131	as above, strict	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_surface_unknown	14	surface status unknown (N-terminally incomplete or disputed model, no TM)	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_class__classical_cam	91	strict adhesome genes of architecture class classical_cam	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_class__taeniid_onco_antigen	34	strict adhesome genes of architecture class taeniid_onco_antigen	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_class__ecm_component	22	strict adhesome genes of architecture class ecm_component	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_class__junction_cytoplasmic	9	strict adhesome genes of architecture class junction_cytoplasmic	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_class__lectin	6	strict adhesome genes of architecture class lectin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_class__adhesion_gpcr	1	strict adhesome genes of architecture class adhesion_gpcr	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__uncertain	91	permissive adhesome genes of class uncertain	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__classical_cam	91	permissive adhesome genes of class classical_cam	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__secreted_with_adhesion_module	44	permissive adhesome genes of class secreted_with_adhesion_module	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__receptor_with_adhesion_ectodomain	35	permissive adhesome genes of class receptor_with_adhesion_ectodomain	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__taeniid_onco_antigen	34	permissive adhesome genes of class taeniid_onco_antigen	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__ecm_component	22	permissive adhesome genes of class ecm_component	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__intracellular_with_promiscuous_domain	14	permissive adhesome genes of class intracellular_with_promiscuous_domain	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__junction_cytoplasmic	9	permissive adhesome genes of class junction_cytoplasmic	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__receptor_with_adhesion_ectodomain_enzyme	9	permissive adhesome genes of class receptor_with_adhesion_ectodomain_enzyme	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__lectin	6	permissive adhesome genes of class lectin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+permissive_class__adhesion_gpcr	1	permissive adhesome genes of class adhesion_gpcr	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__cadherin	42	strict genes with primary family cadherin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__taeniid_onco_antigen	34	strict genes with primary family taeniid_onco_antigen	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__igsf	22	strict genes with primary family igsf	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__protocadherin	11	strict genes with primary family protocadherin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__collagen	11	strict genes with primary family collagen	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__fn3	9	strict genes with primary family fn3	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__vinculin_talin	5	strict genes with primary family vinculin_talin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__laminin	5	strict genes with primary family laminin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__integrin	5	strict genes with primary family integrin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__catenin	4	strict genes with primary family catenin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__lectin_ctype	4	strict genes with primary family lectin_ctype	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__ldla	3	strict genes with primary family ldla	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__claudin	2	strict genes with primary family claudin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__tsp1	2	strict genes with primary family tsp1	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__galectin	2	strict genes with primary family galectin	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__cub	1	strict genes with primary family cub	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+strict_primary__adhesion_gpcr	1	strict genes with primary family adhesion_gpcr	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+evidence__Pfam_GA	249	permissive genes whose best evidence is: Pfam-GA	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+evidence__InterPro_other_member_DB	86	permissive genes whose best evidence is: InterPro-other-member-DB	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+evidence__OAF_profile_reciprocal_test_module_10_only	19	permissive genes whose best evidence is: OAF profile + reciprocal test (module 10) only	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+evidence__Pfam_sub_GA_only	2	permissive genes whose best evidence is: Pfam-sub-GA only	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+surface_egg_detected	96 / 217	surface candidates with TPM >= 1 in >= 1 egg library	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+surface_activation_responsive	29 / 217	surface candidates DE (padj < 0.05, |log2FC| >= 1) in >= 1 activation contrast	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+genome_egg_detected_pct	42.8	all genes: % with TPM >= 1 in >= 1 egg library (background)	results/expression/salmon_gene_tpm.tsv	workflow/11_integration/08_key_numbers.py		
+integrins_tsol	5	integrin genes (4 alpha by PF20805/6 + 1 beta)	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+lectins_high_conf_tsol	6	high-confidence lectin genes (galectin + C-type)	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+agpcr_complete_tsol	1	complete adhesion GPCRs (GAIN/GPS + 7TM)	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_log2_taeniid_vs_otherflat__strict	0.04	log2(mean Taeniidae rate / mean other-flatworm rate), whole adhesome	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_log2_taeniid_vs_hosts__strict	-1.35	log2(Taeniidae / hosts), whole adhesome	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_z_tsol__strict	-0.74	z of T. solium vs 11 other flatworm sets	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_rate_range_taeniidae__strict	121.9-164.0	genes per 10k, Taeniidae range	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_rate_range_otherflat__strict	97.9-172.9	genes per 10k, other flatworms range	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_log2_taeniid_vs_otherflat__permissive	0.13	log2(mean Taeniidae rate / mean other-flatworm rate), whole adhesome	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_log2_taeniid_vs_hosts__permissive	-1.27	log2(Taeniidae / hosts), whole adhesome	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_z_tsol__permissive	0.25	z of T. solium vs 11 other flatworm sets	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_rate_range_taeniidae__permissive	222.3-354.3	genes per 10k, Taeniidae range	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_rate_range_otherflat__permissive	220.3-290.3	genes per 10k, other flatworms range	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_rate_range_taeniidae	14.1-53.6	OAF genes per 10k, 7 Taeniidae sets (canonical)	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_rate_range_otherflat	0.0-0.0	OAF genes per 10k, 5 other flatworm sets	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_cliffs_delta	1.0	Cliff's delta Taeniidae vs other flatworms (OAF rate)	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_mwu_bh_q	0.051	exploratory Mann-Whitney U, BH q (7 vs 5 gene sets)	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_z_tsol	0.55	T. solium OAF rate z vs flatworms	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_call	expanded_in_taeniids	module-08 call rule on canonical counts	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oncA_like_rate_range_taeniidae	1.9-51.2	oncA-like FnIII per 10k, Taeniidae	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oncA_like_rate_range_otherflat	0.0-2.0	oncA-like FnIII per 10k, other flatworms	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+fn3_outside_oaf_tsol	78	FnIII-carrying genes outside the OAF (permissive)	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py	57	results/adhesome/comparative_stats.tsv
+fn3_outside_oaf_log2	0.84	log2 Taeniidae / other flatworms, FnIII outside OAF	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+fn3_outside_oaf_call	unremarkable	call	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+depleted_families_strict	adhesion_gpcr, claudin, lectin_ctype, tsp1, cub, ldla	families depleted vs free-living and hosts (strict)	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+depleted_families_permissive	claudin, lectin_ctype, cub, vwa	families depleted vs free-living and hosts (permissive)	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+expanded_families	taeniid_onco_antigen	families called expanded in Taeniidae (any definition)	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+ctype_lectin_rate_range_taeniidae	1.7-6.0	C-type lectin genes per 10k, Taeniidae	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+ctype_lectin_mean_rate_hosts	40.8	C-type lectin genes per 10k, hosts mean	results/integrated/comparative_stats_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+orthofinder_pct_in_orthogroups	93.7	% of 228,130 genes in orthogroups	results/orthology/orthofinder_qc_overall.tsv	workflow/11_integration/08_key_numbers.py		
+genome_no_host_homologue	4998 (40.4 %)	T. solium genes without human/pig hit (E <= 1e-5)	results/orthology/tsol_gene_orthology.tsv	workflow/11_integration/08_key_numbers.py		
+genome_lineage_specific_robust	2067	genes robustly cestode-specific or narrower	results/orthology/tsol_gene_orthology.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_host__remote_domain_level	196	permissive adhesome genes, host class remote_domain_level	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_host__no_detectable_host_homologue	111	permissive adhesome genes, host class no_detectable_host_homologue	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_host__moderate	49	permissive adhesome genes, host class moderate	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_strict_host__remote_domain_level	98	strict adhesome genes, host class remote_domain_level	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_strict_host__no_detectable_host_homologue	47	strict adhesome genes, host class no_detectable_host_homologue	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_strict_host__moderate	18	strict adhesome genes, host class moderate	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_high_identity_full_length	0	adhesome genes >= 60 % identical over >= 70 % to a host protein	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_peptide_sharing_beyond_null	39	adhesome genes exceeding the shuffled-null shared-peptide maxima	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_phyletic__widespread	271	permissive adhesome genes, robust phyletic class widespread	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_phyletic__taeniid_specific	29	permissive adhesome genes, robust phyletic class taeniid_specific	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_phyletic__flatworm_specific	24	permissive adhesome genes, robust phyletic class flatworm_specific	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_phyletic__cestode_specific	17	permissive adhesome genes, robust phyletic class cestode_specific	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_phyletic__shared_with_hosts_patchy	10	permissive adhesome genes, robust phyletic class shared_with_hosts_patchy	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_phyletic__Neodermata_specific	4	permissive adhesome genes, robust phyletic class Neodermata_specific	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_phyletic__Taenia_specific	1	permissive adhesome genes, robust phyletic class Taenia_specific	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+parasite_specific_tier1	47	adhesome genes robustly cestode-or-narrower AND no host homologue (module-09 Tier 1 rule)	results/integrated/parasite_specific_adhesion_canonical.tsv	workflow/11_integration/08_key_numbers.py	43	results/orthology/SUMMARY.md
+parasite_specific_tier1__OAF_member	32	of these, OAF_member	results/integrated/parasite_specific_adhesion_canonical.tsv	workflow/11_integration/08_key_numbers.py	40	results/orthology/SUMMARY.md (module-09 antigen family)
+parasite_specific_tier1__oncA_like_FnIII	8	of these, oncA_like_FnIII	results/integrated/parasite_specific_adhesion_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+parasite_specific_tier1__other	7	of these, other	results/integrated/parasite_specific_adhesion_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+enrich_lineage__excl_oaf	15/322 vs 1.6 %; OR 2.968; p = 0.00047	Fisher: robust lineage-specific among adhesome permissive excl. OAF vs other Pfam-annotated genes	results/integrated/adhesion_enrichment_tests_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+enrich_lineage__excl_oaf_oncA	7/305 vs 1.6 %; OR 1.427; p = 0.35	Fisher: robust lineage-specific among adhesome permissive excl. OAF and oncA-like FnIII vs other Pfam-annotated genes	results/integrated/adhesion_enrichment_tests_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+enrich_lineage__strict_excl_oaf	1/129 vs 1.6 %; OR 0.475; p = 0.73	Fisher: robust lineage-specific among adhesome strict excl. OAF vs other Pfam-annotated genes	results/integrated/adhesion_enrichment_tests_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+enrich_lineage__incl_oaf	47/356 vs 1.6 %; OR 9.24; p = 4e-25	Fisher: robust lineage-specific among adhesome permissive incl. OAF vs other Pfam-annotated (circular for the OAF)	results/integrated/adhesion_enrichment_tests_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+master_rows	392	rows of the master table	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+master_rows__adhesome_gene	356	master rows of type adhesome_gene	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+master_rows__oaf_locus_without_gene_model	22	master rows of type oaf_locus_without_gene_model	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+master_rows__oaf_exon_fragment_without_gene_model	13	master rows of type oaf_exon_fragment_without_gene_model	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+master_rows__oaf_locus_model_not_in_adhesome	1	master rows of type oaf_locus_model_not_in_adhesome	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+curated_models_used	12	adhesome genes whose curated module-10 model replaces the WBPS19 model	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+genes_expression_unreliable_model	23	adhesome genes whose salmon TPM is unreliable because of the gene model	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_egg_evidence	16 / 34	OAF members with egg transcript evidence (salmon TPM >= 1 or module-10 exon RPM >= 1, >= 1 library)	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_surface_effective	25 / 34	OAF members predicted secreted/GPI/surface (curated models where available)	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_no_host	32 / 34	OAF members without detectable host homologue	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+tsol18_egg_tpm	2766	TSOL18 mean salmon TPM, 2 egg libraries (WBPS model)	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+tsol18_max_cyst_tpm	0.13	TSOL18 highest mean TPM over cyst stage groups	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+parasite_specific_tier1_other_genes	TsM_000497000 (fn3), TsM_000593100 (fn3), TsM_000869800 (fn3), TsM_000925100 (collagen), TsM_001007500 (fn3), TsM_001038000 (fn3), TsM_001169900 (fn3)	non-OAF, non-oncA-like genes of the parasite-specific Tier 1	results/integrated/parasite_specific_adhesion_canonical.tsv	workflow/11_integration/08_key_numbers.py		
+oaf_moderate_with_host_hit	TsM_000655300, TsM_001163500	OAF members with a detectable host homologue	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+activation_responsive_adhesome	38	permissive adhesome genes DE in >= 1 activation contrast	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_cds_maps__tsol_mex	356	adhesome genes whose WBPS CDS aligns (>= 50 % of length) to tsol_mex	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_cds_maps__tsol_hua	346	adhesome genes whose WBPS CDS aligns (>= 50 % of length) to tsol_hua	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+adhesome_cds_maps__tsol_pun	347	adhesome genes whose WBPS CDS aligns (>= 50 % of length) to tsol_pun	results/integrated/tsol_adhesome_master.tsv	workflow/11_integration/08_key_numbers.py		
+candidates_Tier1	14	Tier1 genes	results/integrated/candidate_tier_counts.tsv	workflow/11_integration/08_key_numbers.py		
+candidates_Tier1_OAF	14	Tier1 genes that are OAF members	results/integrated/candidate_tier_counts.tsv	workflow/11_integration/08_key_numbers.py		
+candidates_Tier2	21	Tier2 genes	results/integrated/candidate_tier_counts.tsv	workflow/11_integration/08_key_numbers.py		
+candidates_Tier2_OAF	13	Tier2 genes that are OAF members	results/integrated/candidate_tier_counts.tsv	workflow/11_integration/08_key_numbers.py		
+candidates_Tier3	32	Tier3 genes	results/integrated/candidate_tier_counts.tsv	workflow/11_integration/08_key_numbers.py		
+candidates_Tier3_OAF	5	Tier3 genes that are OAF members	results/integrated/candidate_tier_counts.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__baseline	14 (14 OAF + 0 other)	as defined	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__drop_C1_strict	17 (14 OAF + 3 other)	criterion C1_strict not required	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__drop_C2_surface	18 (17 OAF + 1 other)	criterion C2_surface not required	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__drop_C3_no_host	14 (14 OAF + 0 other)	criterion C3_no_host not required	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__drop_C4_lineage	18 (14 OAF + 4 other)	criterion C4_lineage not required	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__drop_C5_stage	24 (24 OAF + 0 other)	criterion C5_stage not required	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C5_salmon_only	13 (13 OAF + 0 other)	egg evidence from salmon TPM only (ignore module-10 exon RPM of mis-modelled genes)	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C5_egg_both_libraries	8 (8 OAF + 0 other)	egg TPM >= 1 in BOTH egg libraries (or activation-induced)	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C5_egg_only	13 (13 OAF + 0 other)	egg evidence only (activation induction not accepted)	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C5_activation_only	1 (1 OAF + 0 other)	activation induction only (egg libraries ignored)	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C2_unknown_as_yes	15 (15 OAF + 0 other)	surface 'unknown' (N-terminally incomplete or disputed models) counted as surface	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C2_conservative_sp	11 (11 OAF + 0 other)	conservative SP rule (both local tools, or one + UniProt SignalP)	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C2_wbps_models_only	13 (13 OAF + 0 other)	WBPS19 models only (curated module-10 models ignored)	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C1_strict_uniform	14 (14 OAF + 0 other)	strict call with the uniform cross-species topology	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C1_permissive	17 (14 OAF + 3 other)	permissive adhesome instead of strict	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C3_allow_remote	14 (14 OAF + 0 other)	remote / domain-level host similarity allowed	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C4_orthogroup_only	14 (14 OAF + 0 other)	lineage-specific by orthogroup only	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C4_diamond_only	14 (14 OAF + 0 other)	lineage-specific by DIAMOND presence/absence only	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C4_neodermata	14 (14 OAF + 0 other)	lineage up to Neodermata accepted	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__C4_taeniid_or_narrower	12 (12 OAF + 0 other)	only Taeniidae-or-narrower lineages	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__module08_definitions	13 (13 OAF + 0 other)	module-08 strict/surface calls (old OAF definition, WBPS models)	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+tier1_sensitivity__exclude_moderate_OAF	14 (14 OAF + 0 other)	OAF members of moderate confidence (5-20 bits over background) excluded	results/integrated/candidate_tier_sensitivity.tsv	workflow/11_integration/08_key_numbers.py		
+consistency_items	34	cross-module consistency items audited	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__resolved_here	20	items with status resolved_here	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__explained	4	items with status explained	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__consistent	2	items with status consistent	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__superseded	2	items with status superseded	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__recorded_not_fixable	2	items with status recorded_not_fixable	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__recorded_docstring_error	1	items with status recorded_docstring_error	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__recorded_module_text_error	1	items with status recorded_module_text_error	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__recorded_method_limitation	1	items with status recorded_method_limitation	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency__recorded_over_interpretation	1	items with status recorded_over_interpretation	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+consistency_status_breakdown	20 resolved here, 4 explained, 2 consistent, 2 superseded, 2 recorded not fixable, 1 recorded docstring error, 1 recorded module text error, 1 recorded method limitation, 1 recorded over interpretation	audit items by status	results/integrated/consistency_issues.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci__tsol_wbps	pending	genome-wide loci (tsol_wbps)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_high_confidence__tsol_wbps	pending	high-confidence loci (tsol_wbps)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc__tsol_wbps	pending	high-confidence loci of adhesion families (tsol_wbps)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc_novel__tsol_wbps	pending	of which without gene model (novel) (tsol_wbps)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_onco_family_hc__tsol_wbps	pending	high-confidence OAF-family loci (tsol_wbps)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_with_locus__tsol_wbps	pending	adhesome genes recovered by a locus (tsol_wbps)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_locus_family_agrees__tsol_wbps	pending	adhesome genes whose locus family is one of the gene's families (tsol_wbps)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci__tsol_mex	pending	genome-wide loci (tsol_mex)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_high_confidence__tsol_mex	pending	high-confidence loci (tsol_mex)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc__tsol_mex	pending	high-confidence loci of adhesion families (tsol_mex)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc_novel__tsol_mex	pending	of which without gene model (novel) (tsol_mex)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_onco_family_hc__tsol_mex	pending	high-confidence OAF-family loci (tsol_mex)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_with_locus__tsol_mex	pending	adhesome genes recovered by a locus (tsol_mex)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_locus_family_agrees__tsol_mex	pending	adhesome genes whose locus family is one of the gene's families (tsol_mex)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci__tsol_hua	pending	genome-wide loci (tsol_hua)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_high_confidence__tsol_hua	pending	high-confidence loci (tsol_hua)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc__tsol_hua	pending	high-confidence loci of adhesion families (tsol_hua)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc_novel__tsol_hua	pending	of which without gene model (novel) (tsol_hua)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_onco_family_hc__tsol_hua	pending	high-confidence OAF-family loci (tsol_hua)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_with_locus__tsol_hua	pending	adhesome genes recovered by a locus (tsol_hua)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_locus_family_agrees__tsol_hua	pending	adhesome genes whose locus family is one of the gene's families (tsol_hua)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci__tsol_pun	pending	genome-wide loci (tsol_pun)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_high_confidence__tsol_pun	pending	high-confidence loci (tsol_pun)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc__tsol_pun	pending	high-confidence loci of adhesion families (tsol_pun)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_adhesion_family_hc_novel__tsol_pun	pending	of which without gene model (novel) (tsol_pun)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__n_loci_onco_family_hc__tsol_pun	pending	high-confidence OAF-family loci (tsol_pun)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_with_locus__tsol_pun	pending	adhesome genes recovered by a locus (tsol_pun)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		
+loci__master_adhesome_genes_locus_family_agrees__tsol_pun	pending	adhesome genes whose locus family is one of the gene's families (tsol_pun)	results/integrated/loci_join_summary.tsv	workflow/11_integration/08_key_numbers.py		

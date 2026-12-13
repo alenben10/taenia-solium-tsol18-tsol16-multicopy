@@ -10,7 +10,7 @@
 # Usage: 11_gdna_control_align.sh   (run through slots.py 2)
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 IN="$ROOT/data/reads/raw"; TRIM="$ROOT/data/reads/trimmed"; O="$ROOT/data/rnaseq/egg_calibration/gdna"; mkdir -p "$O"
 IDX="$ROOT/data/antigen_family/rnaseq/idx/tsol_wbps"; r=SRR14668031; T="${THREADS:-2}"
 B="$O/$r.tsol_wbps.bam"

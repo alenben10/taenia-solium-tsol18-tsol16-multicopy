@@ -1,0 +1,23 @@
+--- a/workflow/07_run/README.md
++++ b/workflow/07_run/README.md
+@@ -18,7 +18,7 @@
+ 
+ | library | seqs / residues | pass-1 prefilter (GPU) | pass-1 align (CPU) | pass-1 total | saturated ORFs | pass 2 | total | alignments | ORFs with hit |
+ |---|---|---|---|---|---|---|---|---|---|
+-| c70 | 627,922 / 396 M | 569 s | 977 s (400 M aln, 0.41 M/s) | 1,577 s | 121 | 223 s (+385,242 aln; max 38,183 hits/ORF) | 1,820 s | 570,720 | 1,203 |
++| c70 (development measurement without a kept run record (S3-28); not quoted in the manuscript) | 627,922 / 396 M | 569 s | 977 s (400 M aln, 0.41 M/s) | 1,577 s | 121 | 223 s (+385,242 aln; max 38,183 hits/ORF) | 1,820 s | 570,720 | 1,203 |
+ | c50 | 444,769 / 269 M | 539 s | ~1,030 s (load avg rose to ~70) | 1,629 s | 119 | 205 s (+204,574 aln; max 25,899 hits/ORF) | 1,847 s | 365,383 | 1,206 |
+ | self set | 318 / 0.24 M | — | — | 118 s | 0 (uncapped) | — | 118 s | 1,867 | 648 |
+ 
+@@ -26,10 +26,7 @@
+ pass 2 1.5 h + self 0.8 h) > 8 h → by the pre-set rule (c70 only if ≤ 8 h) the production library is
+ **c50**. Note: c50 is *not* materially faster (≈ 12.5–13 h): with the GPU ungapped prefilter every ORF
+ fills its K = 4000 list regardless of library size, so pass-1 cost ≈ n_ORFs × K alignments and is
+-almost independent of the library; c50 gives 36 % fewer HSPs, 30 % cheaper pass 2 and less disk. On
+-the slice, c50 and c70 give the same loci (180/183 clean loci reciprocally overlapping; family
+-agreement 172/182, disagreements only on loci whose best hit is a non-adhesion protein, e.g. Ras,
+-PKA, SMAD). The only real lever on run time would be a smaller pass-1 cap K (validated as anchor-loss
++almost independent of the library; c50 gives 36 % fewer HSPs, 30 % cheaper pass 2 and less disk. The only real lever on run time would be a smaller pass-1 cap K (validated as anchor-loss
+ free down to K = 300 with the two-pass rule) or more threads — neither was changed.
+ 
+ Pass 2 behaved as on the proxy: 119–121 saturated ORFs per 5.1 Mb (proxy Swiss-Prot: 40; the README

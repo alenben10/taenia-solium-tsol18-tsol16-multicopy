@@ -1,0 +1,137 @@
+{
+ "figure_id": "FigS8",
+ "script": "workflow/18_figures/figS8_depth_other_loci.py",
+ "script_sha256": "6f468f026cebbec48b9b9bd8af66f0afee67a069007f1d3ca19d4810b905f99e",
+ "width_mm": 170.0,
+ "height_mm": 200.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "8 key-missing",
+   "artist": "figure",
+   "message": "'divergent, nearest type Tso31' is drawn (lighter tint) but has no key entry or direct label (LocusFigure.gene_handles)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "depth row 9.0 mm high (minimum 12 mm)"
+  }
+ ],
+ "n_errors": 11,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/read_based/fig_read_depth_loci_data.tsv",
+   "sha256": "dd59b7f1533cfd754e0e62f1301d419957db3db1aa6bccddd0064639a6f31a37",
+   "mtime": 1797070478.6006668
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "b122d10eda3982a21e3ea1a12514b87bb43b199fa27a7e1ef222316a9196b3cf",
+   "mtime": 1797159530.615892
+  },
+  {
+   "path": "results/assembly_qc/completeness.tsv",
+   "sha256": "3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5",
+   "mtime": 1797033012.686401
+  },
+  {
+   "path": "results/read_based/structural_family_loci.tsv",
+   "sha256": "0a294371b4bd10ee5c12b3d2439af00e702334de1fff1f711839f9473ad242d3",
+   "mtime": 1797067516.108929
+  },
+  {
+   "path": "results/read_based/zero_coverage_blocks.tsv",
+   "sha256": "d8a926e0b8d7a0218f4e89e40ecbfceb5a634adc5e541a4d5e9a2036c503b033",
+   "mtime": 1797159084.2430506
+  }
+ ],
+ "files": {
+  "data": "FigS8_data.tsv",
+  "pdf": "FigS8.pdf",
+  "svg": "FigS8.svg",
+  "png": "FigS8.png",
+  "tif": "FigS8.tif"
+ },
+ "data_sha256": "8bb694dfe327cbc5171429c23f7a0c6cf802fb0a1d8cb5b2d20f076db23899ab",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS8.grey.png",
+  "protan": "previews/FigS8.protan.png",
+  "deutan": "previews/FigS8.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

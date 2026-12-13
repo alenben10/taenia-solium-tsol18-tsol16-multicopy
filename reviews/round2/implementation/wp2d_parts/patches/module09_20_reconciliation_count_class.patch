@@ -1,0 +1,14 @@
+--- a/workflow/09_orthology/20_gene_annotation_table.py	2026-12-12 15:15:40.715979638 -0500
++++ b/workflow/09_orthology/20_gene_annotation_table.py	2026-12-12 15:15:40.726237165 -0500
+@@ -219,7 +219,10 @@
+     rp = Path(a.reconciliation)
+     if rp.exists():
+         rc = pd.read_csv(rp, sep="\t", dtype=str)
+-        cm = dict(zip(rc.gene_id, rc.canonical_member.map({"True": 1, "False": 0})))
++        if "canonical_member" in rc.columns:      # round-0 layout of module 11's reconciliation table
++            cm = dict(zip(rc.gene_id, rc.canonical_member.map({"True": 1, "False": 0})))
++        else:                                      # round-1 layout: OAF unit-bearing = OAF_only + OAF_oncA_mixed
++            cm = dict(zip(rc.gene_id, rc.count_class.isin(["OAF_only", "OAF_oncA_mixed"]).astype(int)))
+         d["oaf_canonical_member"] = d.gene_id.map(cm).fillna(0).astype(int)
+     else:
+         d["oaf_canonical_member"] = np.nan

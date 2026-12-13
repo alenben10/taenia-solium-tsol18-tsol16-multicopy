@@ -1,0 +1,25 @@
+--- a/workflow/08_adhesome/README.md
++++ b/workflow/08_adhesome/README.md
+@@ -76,10 +76,8 @@
+ ## Method details and decisions
+ 
+ ### InterProScan: why candidates, not whole proteomes
+-A 500-protein timing test of `tsol_wbps` on this shared machine (load average 40–70 on 24 cores,
+-6 InterProScan workers at `nice 10`) took 550 s with all seven analyses (incl. Pfam), 456 s for
+-SMART + PROSITE profiles + CDD and 215 s for Gene3D + SUPERFAMILY, i.e. ≈1.1–1.3 s per protein:
+-≈ 75 h for the ≈250,000 proteins of the 15 sets, ≈ 63 h for the 13 flatworm sets. The EBI
++Whole proteomes were too slow for InterProScan on this shared machine (a timing test was run during development but
++no run record was kept, so its numbers are not quoted; S3-28; production chunk runtimes: `data/interpro/runtimes.tsv`). The EBI
+ pre-calculated match lookup service did not answer for 5.78-109.0 ("Could not determine server
+ version"), so it could not be used to shortcut; all runs are fully local (`-dp`).
+ InterProScan was therefore run on a **candidate set** chosen uniformly for every species
+@@ -93,8 +91,7 @@
+ For *T. solium* WBPS only, (d) all DeepSig-SP proteins were added (secretome), to catch divergent
+ secreted domains; genes that reached InterProScan **only** by (d) and rest on InterPro evidence
+ alone are flagged `uniform_pipeline = 0` and excluded from cross-species counts.
+-Sensitivity of the prefilter: originally estimated from one 500-protein full run of *T. solium* (9/10
+-non-Pfam config matches in the candidate set; 95 % CI 55–100 %); re-estimated in revision round 1 —
++Sensitivity of the prefilter (a first development estimate has no kept run record and is not quoted; S3-28):
+ see "InterProScan prefilter ascertainment (R3-23)" below.
+ Analyses: SMART, ProSiteProfiles, CDD, Gene3D, SUPERFAMILY, PANTHER; `-iprlookup -dra`.
+ SUPERFAMILY never maps to a config InterPro entry (checked over all 15 outputs). Gene3D mostly maps to

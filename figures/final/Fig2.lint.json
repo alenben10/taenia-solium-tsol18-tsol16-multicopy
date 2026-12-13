@@ -1,0 +1,330 @@
+{
+ "figure_id": "Fig2",
+ "script": "workflow/18_figures/fig2_tsol18_locus.py",
+ "script_sha256": "0fac5d431a16045e2b46b73a9480f2cb22f0c80f0e02b6f62274aec817c09cc6",
+ "width_mm": 170.0,
+ "height_mm": 185.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "main",
+  "panels": 4,
+  "gutter_mm": 8.9,
+  "smallest_area_mm": [
+   122.0,
+   2.6
+  ],
+  "words": 71,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "complete unit (arrow: orientation)",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "partial unit",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "flank",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "TSOL18 coding exons (18K type)",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "contig end",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "head-to-tail",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "unit-to-flank",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "inverted flank-unit",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "to another contig",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "to unassembled sequence",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "more complete units (number not drawn)",
+    "words": 6,
+    "kind": "key"
+   },
+   {
+    "text": "spacer",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "continuing contig",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "sequence not known",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "Contigs with TSOL18",
+    "words": 3,
+    "kind": "head"
+   },
+   {
+    "text": "(assembled loci, not copy numbers)",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "5.36-kb unit",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "flank, 1.8\u20132.7\u00d7 depth",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "H69Y",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_000955400 divergent, nearest type 18K",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL18",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unassembled 0.57 (0.25\u20131.21)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "unassembled 0.26 (0.07\u20130.70)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "contig_05397",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "contig_05389, reversed",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Junction copies per haploid genome (95% interval)",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "compatible",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "excluded by read linkage",
+    "words": 4,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   5,
+   5,
+   4
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 75 x 15 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 12 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 12 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 12 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 12 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 12 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 8 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 3 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 122 x 7 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "71 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "3 keys in one figure (one key where possible): complete unit (arrow, partial unit, flank; head-to-tail, unit-to-flank, inverted flank-unit; more complete units , spacer, continuing contig"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_depth.tsv",
+   "sha256": "d56f7f03d2204725c3110f2f9688a1ebdba546ed41f04aaafb80543f3552822b",
+   "mtime": 1797176916.6071763
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_features.tsv",
+   "sha256": "6e94b76b7f1b2113e814c5082cd93949a7bb15a88bfb8df6d6614dd955f4298d",
+   "mtime": 1797176917.8902085
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_locus_junction_arcs.tsv",
+   "sha256": "9054dd5e94e1890afb795f984d5131ba320329ec4ac058677ecd54da05e10add",
+   "mtime": 1797176916.6331778
+  },
+  {
+   "path": "results/read_based/r2_tsol18_junction_census.tsv",
+   "sha256": "6cb53212e81f15f2db553b986a8eb9b60c7b96b91a8f2e0d5a0bd5b7c3720114",
+   "mtime": 1797104247.1983306
+  },
+  {
+   "path": "results/read_based/r2_fig_tsol18_models_schematic.tsv",
+   "sha256": "7ef93e9212862d28de481147872214bec52e0eae409591d9eff048579f2b0657",
+   "mtime": 1797176917.9352407
+  },
+  {
+   "path": "results/integrated/gene_models/family_member_table.tsv",
+   "sha256": "9239d31fe05b29c556cde7546f2a84f03c060ad457c061340f6d9ec7ab8168b8",
+   "mtime": 1797177858.7384365
+  },
+  {
+   "path": "results/integrated/gene_models/model_selection.tsv",
+   "sha256": "ac717c2b93a86c918a2323a41828e1cdb4b083c0faa8ce7d78f0001c5b98b746",
+   "mtime": 1797177860.397518
+  },
+  {
+   "path": "results/assembly_qc/completeness.tsv",
+   "sha256": "3b72ade2eb7fefd85d524af8c57adc8fa996fe891ebc24e22c3bc50fa9b23fd5",
+   "mtime": 1797033012.686401
+  },
+  {
+   "path": "config/frozen/family_loci_membership.tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": 1797158643.3231475
+  },
+  {
+   "path": "results/read_based/r2_xsp_18K_unit_hits.tsv",
+   "sha256": "4f46720cbfa20692c68f3c89be7a360f7772058b1839e915a4ca717d31a8ac2d",
+   "mtime": 1797105094.3361716
+  },
+  {
+   "path": "results/antigen_family/type18_type16_copies_by_species.tsv",
+   "sha256": "b886a9cc08f317dd8b5136d497214f0026a265fbb0d1a9dd2cc6895f62d22756",
+   "mtime": 1797070984.2326424
+  },
+  {
+   "path": "results/read_based/copy_number_cross_library.tsv",
+   "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
+   "mtime": 1797176728.4780655
+  }
+ ],
+ "files": {
+  "data": "Fig2_data.tsv",
+  "pdf": "Fig2.pdf",
+  "svg": "Fig2.svg",
+  "png": "Fig2.png",
+  "tif": "Fig2.tif"
+ },
+ "data_sha256": "50be94d6d769f93944f60f4688afae13092208ca3c8026943b377ce68be87293",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig2.grey.png",
+  "protan": "previews/Fig2.protan.png",
+  "deutan": "previews/Fig2.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

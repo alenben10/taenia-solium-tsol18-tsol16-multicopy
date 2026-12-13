@@ -1,0 +1,54 @@
+--- a/workflow/11_integration/tests/test_numbers_lint.py
++++ b/workflow/11_integration/tests/test_numbers_lint.py
+@@ -259,6 +259,9 @@
+             k = m.group(1).strip()
+             if k.startswith("TABLE:"):
+                 continue
++            if k.startswith("r1old:"):          # round-1 value of a removed / changed key: section 5 only (renderer)
++                assert n == 5, (n, k)
++                continue
+             if k not in K.index:
+                 missing.append(k)
+             elif K.status[k] == "withdrawn" and n not in (5, 6):
+--- a/workflow/11_integration/tests/test_synthesis_tables.py
++++ b/workflow/11_integration/tests/test_synthesis_tables.py
+@@ -40,11 +40,13 @@
+     return [c.strip() for c in md.splitlines()[0].strip("|").split("|")]
+ 
+ 
+-ROUND1_TABLES = ["oaf_species", "oaf_loci", "named_members", "old_new", "consistency_open", "round2_items",
+-                 "owner_decisions", "loci", "figures"]
++# final synthesis (round-2 close-out): the generated tables of the template; the round-1 tables round2_items,
++# owner_decisions and figures (round-1 triage / figure plan) are no longer used
++RESULT_TABLES = ["oaf_species", "oaf_loci", "named_members", "egg_selected_models", "old_new", "consistency_open", "loci"]
++SYNTHESIS_TABLES = ["status"] + RESULT_TABLES + ["figure_build_status"]
+ 
+ 
+-@pytest.mark.parametrize("tid", ROUND1_TABLES)
++@pytest.mark.parametrize("tid", RESULT_TABLES)
+ def test_tables_compact_and_sourced(r10, K, tid):
+     fn, src = r10.TABLES[tid]
+     md = fn(K, {})
+@@ -65,7 +67,21 @@
+     tpl = (D / "synthesis_template.md").read_text()
+     used = set(re.findall(r"\{\{TABLE:([^}]+)\}\}", tpl))
+     assert used <= set(r10.TABLES) and not used & {"tier1", "tier2_non_oaf", "sensitivity"}
+-    assert used == set(ROUND1_TABLES)
++    assert used == set(SYNTHESIS_TABLES)
++
++
++def test_status_and_figure_status_tables(r10, K):
++    st = r10.t_status(K, {})
++    assert "membership freeze" in st and "key table" in st and st.count("phase B") >= 3
++    fs = r10.t_figure_build_status(K, {})
++    assert fs.startswith("| product |") or "not found" in fs          # read at render time; never typed
++
++
++def test_named_members_use_selected_model_egg_class_and_no_ga_iix_range(r10, K):
++    md = r10.t_named_members(K, {})
++    assert "egg RNA evidence (selected model" in header(md)[6]
++    t18 = [l for l in rows(md) if l.startswith("| TSOL18 |")][0]
++    assert "range" not in t18 and "median" not in t18 and "not an allele" not in t18 and "every isolate" not in t18
+ 
+ 
+ def test_oaf_species_counting_rule(r10, K):

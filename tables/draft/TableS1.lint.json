@@ -1,0 +1,117 @@
+{
+ "table_id": "TableS1",
+ "title": "All data used: accessions, releases, checksums",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 525,
+   "n_columns": 10,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "data_type",
+    "species",
+    "accession",
+    "database",
+    "release",
+    "md5",
+    "used_for",
+    "stage",
+    "included",
+    "citation"
+   ],
+   "widths_mm": [
+    16.6,
+    14.3,
+    50.9,
+    16.6,
+    50.2,
+    24.5,
+    15.0,
+    50.2,
+    15.0,
+    13.7
+   ]
+  }
+ ],
+ "n_rows": 525,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "t_material"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Generated from the manifests of the workflow (one row per record); {ref:t_material} and the data-availability statement are read from the same table.",
+   "md5: checksum of the downloaded file as recorded at retrieval; none exists for database queries and records retrieved by accession.",
+   "Stage: workflow stage (directory workflow/<stage>) whose scripts read the record. EST, expressed sequence tag; BUSCO, benchmarking universal single-copy orthologues; FCS, NCBI foreign contamination screen."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "public_data_accessions",
+   "path": "manifests/public_data_accessions.tsv",
+   "kind": "tsv",
+   "sha256": "0fb109caaeea644ac61f8e90302e0b46eab1ef853b964cd1888199eaa361535c",
+   "mtime": "2026-12-13T10:56:38-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/repo_tools/build_public_data_accessions.py (WP2-D, S3-25)"
+  },
+  {
+   "name": "uniprot_seed_set",
+   "path": "manifests/antigen_uniprot_seed_set.tsv",
+   "kind": "tsv",
+   "sha256": "f6a70229d24ad6156cd3fbc999256fa64fd65ceaf583a8a6065f0eb241ca7ad6",
+   "mtime": "2026-12-11T16:22:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/ (UniProt seed fetch; manifest only)"
+  },
+  {
+   "name": "published_antigen_sequences",
+   "path": "manifests/antigen_published_sequences.tsv",
+   "kind": "tsv",
+   "sha256": "3c1e99f804c0e8bac1bfcbd5cd293ba92ebb88941b6b9d245243dd7e90c1391a",
+   "mtime": "2026-12-11T17:07:22-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/ (published-sequence fetch; manifest only)"
+  }
+ ],
+ "time": "2026-12-13T11:20:03-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS1.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

@@ -248,3 +248,75 @@ models), i.e. a repeat-derived segment in a self protein; this motivated the `re
 annotate_loci: 252 annotated / 17 partially annotated / 76 novel; TSOL16B (Q868Z6) and the FnIII
 oncosphere-antigen contigs are recovered as self-only `taeniid_onco_antigen` / `fn3` loci.
 Scale: 1.94 M HSPs (slice hits ×20) → 440,840 chains → 5,040 loci in 182 s, 1.1 GB RAM.
+
+## Round 2 (12 Dec): fixed rule, family from the domain on the locus, re-derivation per assembly
+
+The locus layer is a supplementary resource (recall of known domain-bearing genes, bounded false-locus rate, a list of
+domain-confirmed loci without gene models). **Loci are not genes; no number below is a gene count.**
+
+**Fixed rule** `bits63_43_supportv1_domainfamily_r2` (`FIXED_RULE.md`, `fixed_rule.json`; frozen 14:14 on 12 Dec after
+WBPS, before Mexico; one post-freeze bug fix, recorded there): anchors >= 63 bits / members >= 43 bits / identity
+>= 30 % / length >= 50 aa, support rule v1, `high_confidence` = `validate_loci.hc_versions()` v1 unchanged.
+
+**Family assignment** (`locus_family.py`, R1-32 / S3-07): the old score-vote label is replaced by `family_locus`, the
+highest-precedence family CONFIRMED on the locus's own translated sequence: Pfam GA domains of route-B families
+(the gene-level truth-set families; legacy rows only informational) or, for the family without a Pfam signature, the
+frozen module-10 unit rule run on the locus proteins with `--tag <dataset>` (>= 1 OAF unit -> `taeniid_onco_antigen`;
+oncA-like units and no OAF unit -> `oncA_like_fn3`, precedence just before `fn3`). Otherwise `family_unconfirmed`.
+InterPro-/name-only families (selectin, catenin, alpha_catulin, cam_named, lectin_other) cannot be confirmed on a
+locus. Column contract: `locus_family.py` docstring. Old columns survive only as `library_vote_*`; the final tables
+contain no `family`, `family_vote_frac`, `best_target_family`, `family_cluster`, `adhesome_set*`, `family_confirmed`,
+`family_domain_status` (tested). `domain_confirmed_set` = `high_confidence` AND `domain_confirmed`.
+
+**Commands** (env `adhesome`; one thread, nice 10, CPU only; never writes under `data/search` or `data/loci`):
+```bash
+workflow/04_loci_next/rederive_fixed_rule.sh tsol_wbps     # then tsol_mex; tsol_hua / tsol_pun once data/search/<ds>.done exists
+DRY_RUN=1 workflow/04_loci_next/rederive_fixed_rule.sh tsol_hua   # print the commands
+python -B workflow/04_loci_next/rule_manifest.py check     # rule-defining files vs fixed_rule.json
+python -B workflow/04_loci_next/key_numbers.py upsert --name <n> --value <v> --definition <d> --source <file>
+```
+Registry: `assemblies_r2.tsv`. Steps: `rerun_dataset.sh` (`SWEEP=0`, side tables to `data/loci_next/<ds>/rerun_tables`;
+bits loci = fixed rule, E-value loci = sensitivity) -> `22_classify_units.py` on the locus proteins (both modes) ->
+`locus_family.py assign` -> `te_repeat_filter.py` prep/run (`--chunk-size 250`)/filter (`--family-column
+family_locus --max-copies 3`) -> `export_fixed_rule.py` -> (WBPS only) `validation/benchmark_family.py` ->
+`rule_manifest.py dataset` (RULE.json). Idempotent (step markers in `data/loci_next/<ds>/.ok/`; `FORCE=1` redoes).
+Tools: MMseqs2 CPU build 20.ae60e (module-10 sweep), HMMER 3.4 / pyhmmer, BLAST+ 2.17.0, Pfam-A 39.0, Python 3.11.
+Runtimes (sum of steps; `assembly_summary.tsv`): WBPS 1,445 s, peak RSS 3.8 GB; Mexico 1,664 s, 4.6 GB (the first WBPS
+TE run without query chunks peaked at 10.2 GB; chunking gives an identical blastn table at 1.3 GB).
+
+**Outputs.** `data/loci_next/<ds>/`: `rerun/` (loci, chains, locus proteins, locus Pfam, validation of both modes),
+`units_{bits,evalue}/` (module-10 tables), `family_{bits,evalue}/` (family columns, pre-TE final table,
+`locus_family.json` incl. the hc-excuse sensitivity), `te_filter/`, `logs/`, `RULE.json`.
+`results/loci_next/<ds>/`: `<ds>.loci_final.tsv`, `.domain_confirmed_loci.tsv`, `.novel_loci.tsv`,
+`.class_counts.tsv`, `.family_counts.tsv`, `.sensitivity_rules.tsv`, `.saturation.tsv`, `.positive_controls.tsv`;
+`results/loci_next/assembly_summary.tsv` (one row per assembly, replaced on re-run), `r2_key_numbers.tsv` (keyed by
+`name`; other writers' rows are kept), `benchmark/` (WBPS).
+
+**WBPS benchmarks** (`results/loci_next/benchmark/`):
+* Family-label precision, clean annotated loci in Pfam-defined families: old vote 196/3,108 = 6.3 % (production-rule
+  loci; 196/3,117 on the fixed-rule loci) -> `family_locus` 155/161 = 96.3 %. The denominator collapses because most
+  vote labels are not supported by any domain on the locus (those loci are now `family_unconfirmed`); and for the new
+  label the measure is Pfam-on-locus vs Pfam-on-gene-model concordance, not independent truth.
+* Recall of the 249 Pfam-GA genes (clean loci): any locus 240 (96.4 %); a locus confirming one of the gene's families
+  215 (86.3 %); `family_locus` = the gene's primary family 173 (69.5 %) vs old vote strict 213 (85.5 %) / lenient 233
+  (93.6 %). The primary-family loss is mostly fn3 genes whose loci carry OAF (14) or oncA-like (12) units
+  (`bench_family_confusion_domain_tsol_wbps.tsv`) — a consequence of the unit route's precedence, in agreement with
+  module 10's gene classes for 50 of the 51 OAF/oncA-like genes with a locus (`bench_module10_genes_tsol_wbps.tsv`;
+one module-10 oncA-like gene has an OAF-unit locus).
+* Curated OAF loci (71 rows of module 10): 50 found (unchanged); `family_locus` = `taeniid_onco_antigen` (OAF unit)
+  for 50/50 (old vote: fn3 38, taeniid_onco_antigen 12). Not independent of module 10: the curated set was defined by
+  the same unit rule on the full models; the result shows that the partial locus proteins still carry a callable unit.
+* hc-excuse sensitivity (report only): 0 WBPS loci (0 Mexico) would change `high_confidence` if the LC excuse used
+  `domain_confirmed`.
+
+**Per assembly** (`assembly_summary.tsv`): WBPS 5,715 loci / 3,771 clean / 1,450 hc / 293 domain-confirmed /
+244 domain_confirmed_set; Mexico 6,253 / 3,818 / 1,485 / 301 / 241. Loci without a gene model (WBPS19 / GenBank
+models): WBPS 1,957 (hc 47; domain_confirmed_set 22; after the TE filter 74 / 22 / 11); Mexico 2,731 (hc 128;
+39; after the TE filter 237 / 63 / 22). The Mexico excess probably reflects its sparser GenBank annotation (11,854
+gene features; not checked locus by locus). Unit-route loci (OAF / oncA-like) without any non-TE Pfam domain on the locus always fail the TE filter's
+intact-Pfam criterion (`no_pfam_domain`; known limitation inherited from R1-30); those that also carry e.g. PF00041 can pass.
+
+**oncA-like naming vs the gene-level tables** (not changed here; for the integration team): module 11 gives
+oncA-like-only genes no family label (they enter the adhesome only through their own Pfam domain, typically `fn3`) and
+counts the `oncA_like_FnIII_group` (oncA-like unit-bearing genes, incl. the 3 mixed genes) separately; here
+`oncA_like_fn3` is a locus family that outranks `fn3`, and mixed loci are `taeniid_onco_antigen` only.

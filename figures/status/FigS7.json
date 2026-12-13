@@ -1,0 +1,79 @@
+{
+ "product_id": "FigS7",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "fig4b_dosage_ecdf",
+   "path": "figures/derived/fig4b_dosage_ecdf.tsv",
+   "kind": "tsv",
+   "sha256": "cc7d209f92399fb6365f273fb0ccd8105b1ad20c39401fa4d892fdcf2dfe7417",
+   "mtime": "2026-12-13T11:06:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "derive/fig4b_dosage_ecdf.py"
+  },
+  {
+   "name": "family_dosage_classes",
+   "path": "results/read_based/r2_family_dosage_classes.tsv",
+   "kind": "tsv",
+   "sha256": "089d5ddc2e9140ad268157809731cfd4bcdd007c2b274c27583571366680fd16",
+   "mtime": "2026-12-13T10:48:04-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/55_dosage_final_loci.py (WP2-B, B1; S1-18)"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  }
+ ],
+ "notes": [
+  "3 per-library share rows equal to tables/Table2_B.tsv"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_family_dosage.py",
+ "time": "2026-12-13T11:19:18-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS7.lint.json",
+  "figures/final/FigS7.pdf",
+  "figures/final/FigS7.png",
+  "figures/final/FigS7.svg",
+  "figures/final/FigS7.tif",
+  "figures/final/FigS7_data.tsv"
+ ],
+ "superseded": []
+}

@@ -1,0 +1,160 @@
+{
+ "table_id": "TableS5",
+ "title": "Copy number of every family locus in every library, by depth and by k-mers",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 150,
+   "n_columns": 16,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "locus",
+    "cls",
+    "antigen",
+    "length",
+    "d_SRR522869",
+    "d_SRR524725",
+    "d_SRR522868",
+    "d_SRR646564",
+    "d_SRR650708",
+    "k_SRR524725",
+    "k_SRR646564",
+    "k_SRR650708",
+    "disc",
+    "map",
+    "rep",
+    "mmg"
+   ],
+   "widths_mm": [
+    12.6,
+    11.1,
+    13.3,
+    12.3,
+    18.3,
+    17.5,
+    16.4,
+    19.4,
+    17.8,
+    17.5,
+    19.4,
+    17.8,
+    18.8,
+    19.1,
+    13.3,
+    22.2
+   ]
+  }
+ ],
+ "n_rows": 150,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Depth: read depth of the locus coding sequence (union of the CDS of its members) relative to single-copy depth of the same library, GC-corrected, with the 95 % interval of the single-library technical model; five interpretable libraries. Final locus list: 88 OAF-only and 38 oncA-like loci; the list has no locus of the mixed class; loci inside the three genes with OAF and oncA-like units are marked.",
+   "k-mers: read copies of the locus's 25-mers per single-copy baseline (assembly-unique 25-mers, or read copies per assembled copy where none are unique), with the interval estimate / per-gene null (2.5-97.5 % of single-copy BUSCO genes); three Illumina libraries; the GA IIx library fails the GC check and its values are reported as that library only.",
+   "Discordant: the five libraries disagree beyond the technical interval. Multi-mapping group: loci whose reads map to several loci; only the group sum is identifiable. GA IIx values are given for that library only (GC-linked excess at the TSOL18 locus)."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "family_loci_depth_summary",
+   "path": "results/read_based/r2_family_loci_depth_summary.tsv",
+   "kind": "tsv",
+   "sha256": "f62857ace7e911c54c2798d0e5baecca56213b6fa747ec19318bbe34614e69a6",
+   "mtime": "2026-12-13T10:48:02-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/55_dosage_final_loci.py (WP2-B, B1; S1-18)"
+  },
+  {
+   "name": "family_loci_depth_per_library",
+   "path": "results/read_based/r2_family_loci_depth.tsv",
+   "kind": "tsv",
+   "sha256": "ad7c5e736bfa11eabf4a557bda7a889a3f580b8e73535fad750d683b481c701f",
+   "mtime": "2026-12-13T10:48:02-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/12_reads/55_dosage_final_loci.py (WP2-B, B1; S1-18)"
+  },
+  {
+   "name": "kmer_copy_number_loci_tsol",
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "kind": "tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": "2026-12-13T10:48:00-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/57_tsol_kmer_loci.py (WP2-B, B1; S1-03 a)"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "copy_number_named_loci",
+   "path": "results/read_based/copy_number_cross_library.tsv",
+   "kind": "tsv",
+   "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
+   "mtime": "2026-12-13T10:45:28-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/16_cross_library.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:06-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS5.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

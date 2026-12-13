@@ -68,8 +68,10 @@ def main():
     Uw = U[U.tag == W].set_index("gene_id")
     prof = read_input("profile_r1", dtype={"gene_id": str})
     profw = prof[prof.tag == W].set_index("gene_id")
-    r0m = read_input("r0_members"); r0m = r0m[r0m.tag == W].set_index("gene_id")
-    r0o = read_input("r0_onca"); r0o = set(r0o[r0o.tag == W].gene_id)
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
+    import family_membership as _fm      # round-0 baseline = named version of the frozen-membership loader (S3-04)
+    r0m = _fm.oaf_members_frame(W, version="round0", dtype={"gene_id": str})[["tag", "gene_id", "confidence"]].set_index("gene_id")
+    r0o = _fm.gene_sets(W, version="round0")["oncA_like"]
     r0p = read_input("r0_profile"); r0p = r0p[r0p.tag == W].copy()
     r0p["gene_id"] = r0p.protein.str.split("|").str[1]
     r0p = r0p.set_index("gene_id")

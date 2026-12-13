@@ -1,0 +1,14 @@
+--- a/workflow/11_integration/join_loci.py	2026-12-13 08:14:33.427580654 -0500
++++ b/workflow/11_integration/join_loci.py	2026-12-13 08:14:33.435957815 -0500
+@@ -604,7 +604,10 @@
+                 S.loc[j, f"reported_{st}_loci"] = int(r.loci)
+                 S.loc[j, f"reported_{st}_high_confidence"] = int(r.high_confidence)
+                 S.loc[j, f"reported_{st}_domain_confirmed_set"] = int(r.domain_confirmed_set)
+-                S.loc[j, f"reported_{st}_domain_confirmed_set_novel"] = r.novel_domain_confirmed_set
++                c_ = f"reported_{st}_domain_confirmed_set_novel"     # unannotated assemblies: text marker (object column)
++                if c_ in S.columns and S[c_].dtype != object:
++                    S[c_] = S[c_].astype(object)
++                S.loc[j, c_] = r.novel_domain_confirmed_set
+             S.loc[j, "reported_source"] = f"results/loci_next/{ds}/{ds}.sensitivity_rules.tsv (not recomputed here)"
+     S = pending_cells(S)
+     S = S.where(S.notna(), "not_measured")      # e.g. positive controls: measured on WBPS only

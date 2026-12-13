@@ -1,0 +1,32 @@
+panel	kind	assembly_tag	assembly	contig	contig_length_bp	x_start_kb	x_end_kb	drawn_reversed	named_locus_gene	locus	start	end	strand	forward	named_type_call	nearest_named_type	family	family_key	canonical_small_antigen	completeness	contig_edge	orthogroup	name
+A	contig	tsol_wbps	WBPS19 (PRJNA170813)	contig_02541	6665.0	-3.244	3.42	False	TSOL16														
+A	locus	tsol_wbps	WBPS19 (PRJNA170813)	contig_02541		0.0	2.304			tsol_wbps:L079	3245.0	5549.0	+	True	16K	16K	16K type	16k	True	complete	False	OG030	TSOL16A
+A	contig	tsol_mex	GCA_001870725.1	MIEF01009986.1	19585.0	-5.42	14.164	False	TSOL16														
+A	locus	tsol_mex	GCA_001870725.1	MIEF01009986.1		0.0	2.304			tsol_mex:L154	5421.0	7725.0	+	True	16K	16K	16K type	16k	True	complete	False	OG030	
+A	contig	tsol_hua	GCA_002082475.1	AOMU01001931.1	5830.0	-2.486	3.343	False	TSOL16														
+A	locus	tsol_hua	GCA_002082475.1	AOMU01001931.1		0.0	2.304			tsol_hua:L024	2487.0	4791.0	+	True	16K	16K	16K type	16k	True	complete	False	OG030	
+A	contig	tsol_pun	GCA_002221735.1	JSUL01003179.1	5887.0	-2.486	3.4	True	TSOL16														
+A	locus	tsol_pun	GCA_002221735.1	JSUL01003179.1		0.0	2.304			tsol_pun:L051	1097.0	3401.0	-	True	16K	16K	16K type	16k	True	complete	False	OG030	
+B	contig	tsol_wbps	WBPS19 (PRJNA170813)	contig_00794	38278.0	-20.912	17.365	True	Tso31														
+B	locus	tsol_wbps	WBPS19 (PRJNA170813)	contig_00794		16.065	17.364			tsol_wbps:L011	2.0	1301.0	-	True	45W_d2	45W_d2	45W type	45w	True	partial_contig_edge	True	OG003	TSO45-4-type
+B	locus	tsol_wbps	WBPS19 (PRJNA170813)	contig_00794		0.0	2.192			tsol_wbps:L012	15174.0	17366.0	-	True	Tso31_d2	Tso31_d2	Tso31 type	tso31	True	complete	False	OG004	Tso31
+B	locus	tsol_wbps	WBPS19 (PRJNA170813)	contig_00794		-5.523	-5.185			tsol_wbps:L013	22551.0	22889.0	+	False	divergent_unnamed	Tso31_d2	divergent, nearest type Tso31	divergent_tso31	True	incomplete_alignment	False	OG005	Tso31-like
+B	locus	tsol_wbps	WBPS19 (PRJNA170813)	contig_00794		-19.274	-17.882			tsol_wbps:L014	35248.0	36640.0	+	False	45W_d1	45W_d1	45W type	45w	True	disrupted	False	OG006	TSO45-type
+B	locus	tsol_wbps	WBPS19 (PRJNA170813)	contig_00794		11.049	12.637			tsol_wbps:O158	4729.0	6317.0	-	True	divergent_unnamed	Tso31_d1	divergent, nearest type Tso31	divergent_tso31	False	ORF_fragment	False		
+B	contig	tsol_mex	GCA_001870725.1	MIEF01007009.1	62230.0	-23.899	38.33	False	Tso31														
+B	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1		-19.274	-17.882			tsol_mex:L091	4626.0	6018.0	-	False	45W_d1	45W_d1	45W type	45w	True	disrupted	False	OG006	
+B	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1		-5.523	-5.185			tsol_mex:L092	18377.0	18715.0	-	False	divergent_unnamed	Tso31_d2	divergent, nearest type Tso31	divergent_tso31	True	incomplete_alignment	False	OG005	
+B	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1		0.0	2.192			tsol_mex:L093	23900.0	26092.0	+	True	Tso31_d2	Tso31_d2	Tso31 type	tso31	True	complete	False	OG004	
+B	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1		16.065	17.79			tsol_mex:L094	39965.0	41690.0	+	True	45W_d2	45W_d2	45W type	45w	True	complete	False	OG003	
+B	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1		23.016	24.957			tsol_mex:L095	46916.0	48857.0	+	True	45W_d2	45W_d2	45W type	45w	True	complete	False	OG018	
+B	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1		11.049	12.637			tsol_mex:O196	34949.0	36537.0	+	True	divergent_unnamed	Tso31_d1	divergent, nearest type Tso31	divergent_tso31	False	ORF_fragment	False		
+B	contig	tsol_hua	GCA_002082475.1	AOMU01002834.1	31742.0	-14.32	17.421	True	Tso31														
+B	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1		16.065	17.421			tsol_hua:L035	1.0	1357.0	-	True	45W_d2	45W_d2	45W type	45w	True	partial_contig_edge	True	OG003	
+B	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1		0.0	2.192			tsol_hua:L036	15230.0	17422.0	-	True	Tso31_d2	Tso31_d2	Tso31 type	tso31	True	complete	False	OG004	
+B	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1		-14.32	-13.297			tsol_hua:L037	30719.0	31742.0	+	False	45W_d1	45W_d1	45W type	45w	True	partial_contig_edge	True	OG006	
+B	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1		11.049	12.637			tsol_hua:O136	4785.0	6373.0	-	True	divergent_unnamed	Tso31_d1	divergent, nearest type Tso31	divergent_tso31	False	ORF_fragment	False		
+B	contig	tsol_pun	GCA_002221735.1	JSUL01000985.1	33325.0	-14.493	18.831	True	Tso31														
+B	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1		16.065	17.79			tsol_pun:L008	1042.0	2767.0	-	True	45W_d2	45W_d2	45W type	45w	True	complete	False	OG003	
+B	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1		0.0	2.192			tsol_pun:L009	16640.0	18832.0	-	True	Tso31_d2	Tso31_d2	Tso31 type	tso31	True	complete	False	OG004	
+B	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1		-14.377	-13.297			tsol_pun:L010	32129.0	33209.0	+	False	45W_d1	45W_d1	45W type	45w	True	disrupted	False	OG006	
+B	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1		11.049	12.637			tsol_pun:O121	6195.0	7783.0	-	True	divergent_unnamed	Tso31_d1	divergent, nearest type Tso31	divergent_tso31	False	ORF_fragment	False		

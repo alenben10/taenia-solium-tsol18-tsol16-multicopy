@@ -1,0 +1,167 @@
+{
+ "table_id": "TableS26",
+ "title": "Every number quoted in the text, with definition and source",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 5046,
+   "n_columns": 8,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "key",
+    "value",
+    "value_source",
+    "definition",
+    "module",
+    "source",
+    "script",
+    "status"
+   ],
+   "widths_mm": [
+    22.5,
+    29.7,
+    85.7,
+    32.1
+   ]
+  }
+ ],
+ "n_rows": 5046,
+ "orientation": "portrait",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {
+  "part  column 'value_source'": 82,
+  "part  column 'definition'": 1875,
+  "part  column 'source'": 284,
+  "part  column 'script'": 7
+ },
+ "notes": {
+  "lettered": {},
+  "general": [
+   "One row per key of the key-number tables, in the order of each table; the text cites a number by its key; only keys with a usable value are listed.",
+   "Not listed: 186 keys without a usable value (keys parsed from report prose, withdrawn keys and keys whose result is not final).",
+   "Definitions are quoted verbatim from the key-number tables of the modules (source wording, in the spreadsheet only); they may use workflow vocabulary and identifiers of the analysis."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "key_numbers",
+   "path": "results/integrated/key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+   "mtime": "2026-12-13T11:05:09-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/08_key_numbers.py"
+  },
+  {
+   "name": "key_numbers_r2_antigen",
+   "path": "results/antigen_family/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+   "mtime": "2026-12-13T05:40:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "assembled by the WP2-A lead (no generating script; see workflow/10_antigen_family/docs/r2_boundary_specificity_recall.md section 'Key numbers')"
+  },
+  {
+   "name": "key_numbers_r2_synteny",
+   "path": "results/antigen_family/r2_synteny_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "54b5ef8d726db87d3c4bb38bbed229dd723117c7e73068d8f6ef77183393b4a3",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "key_numbers_r2_phylogeny",
+   "path": "results/antigen_family/r2_phylogeny_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "edbba9402fd9c3fa0a1696df54f255f6f15d2d66f88509b2b8e0385512d3731a",
+   "mtime": "2026-12-12T13:28:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/56_r2_stable_bipartitions.py"
+  },
+  {
+   "name": "key_numbers_r2_conservation",
+   "path": "results/conservation/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "3c05d5a094488f9767121a271a810f2c79fb50bf94573b8f5f02e3446c559955",
+   "mtime": "2026-12-13T11:04:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/17_conservation/10_dcaninum_contamination.py"
+  },
+  {
+   "name": "key_numbers_r2_loci",
+   "path": "results/loci_next/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "604dda169261026876db182259c718f8c636dca3d530569b259bde224af559fa",
+   "mtime": "2026-12-13T11:19:12-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/04_loci_next/key_numbers.py"
+  },
+  {
+   "name": "key_numbers_tmul_pacbio",
+   "path": "results/read_based/r2_tmul_pacbio_array_summary.tsv",
+   "kind": "tsv",
+   "sha256": "9abe6bdaa190d1511df193516c351f97abc725f430bc85cb61e1603f3c17d895",
+   "mtime": "2026-12-12T14:52:21-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py"
+  },
+  {
+   "name": "key_numbers_r2_gene_models",
+   "path": "results/integrated/gene_models/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "0fbe7c16e649b06b95e34655d976a1f9fb4a5feb018e8861f006168042b9fced",
+   "mtime": "2026-12-13T11:04:16-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/gene_models/e13_r2_grade.py (WP2-C)"
+  }
+ ],
+ "time": "2026-12-13T11:20:32-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "portrait",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS26.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

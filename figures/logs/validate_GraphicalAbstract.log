@@ -1,0 +1,22 @@
+$ /home/berg/anaconda3/envs/adhesome/bin/python -B -m figstyle.validate /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/figures/graphical_abstract --manifest /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/extras.tsv --profile plos
+# cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures
+# exit 1 after 0.7 s
+--- stdout
+GraphicalAbstract	lint	PASS	5 finding(s), none an error
+GraphicalAbstract	page-size	PASS	170.0 x 60.0 mm, 1 page(s); expected 170.0 x 60.0 mm
+GraphicalAbstract	fonts	PASS	GRPFYF+LiberationSans-Bold CID TrueType emb=yes; FALWVH+LiberationSans-BoldItalic CID TrueType emb=yes; DKGWLE+LiberationSans-Italic CID TrueType emb=yes; ELBQNR+LiberationSans CID TrueType emb=yes
+GraphicalAbstract	font-sizes	PASS	sizes [8.0]
+GraphicalAbstract	raster	PASS	0 image(s)
+GraphicalAbstract	alpha	PASS	none below 1
+GraphicalAbstract	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 1417 px (expected width 4016)
+GraphicalAbstract	file-size	PASS	all <= 10 MB
+GraphicalAbstract	names	FAIL	bad name GraphicalAbstract.pdf; bad name GraphicalAbstract.tif; bad name GraphicalAbstract.svg; bad name GraphicalAbstract.png; stray file GraphicalAbstract_1328x531.png (file names must match Fig(S)<n>.<ext>; previews go to previews/); stray file GraphicalAbstract_920x300.png (file names must match Fig(S)<n>.<ext>; previews go to previews/)
+GraphicalAbstract	wording	PASS	54 text lines checked
+GraphicalAbstract	numbers	PASS	1 key(s) current
+GraphicalAbstract	data-table	PASS	6 input(s) recorded
+GraphicalAbstract	min-font	PASS	minimum 8 pt
+GraphicalAbstract	collisions	PASS	raster test clean
+validate: 1 figure(s), 1 failing check(s), 0 not rendered
+
+--- stderr
+

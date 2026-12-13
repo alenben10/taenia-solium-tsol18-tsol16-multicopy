@@ -127,7 +127,10 @@ matched for GC (+-0.03, widened to 0.06/0.10 if needed): contiguous stretches of
 (exons concatenated) for CDS-type targets, genomic intervals containing a random point of a BUSCO gene
 for all other targets; each GC-corrected with the same model. `null_*_lo/hi` = its 2.5/97.5 %
 quantiles (a locus inside this interval is indistinguishable from single copy), `z_*` = (ratio - null
-median) / (1.4826 x MAD), `p_emp_*` = two-sided empirical p. BUSCO targets are not matched to their own
+median) / (1.4826 x MAD) (round 2: column removed, S3-14), `null_quantile_all` / `null_quantile_unique` (round 2;
+replace `p_emp_*`) = mid-rank quantile of the target's ratio in its 300-unit matched null, (#null < ratio + 0.5 x
+#null == ratio) / n: 0 = below every null unit, 1 = above every one; a position in the null, not a test (an
+interim `null_tail_fraction_*`, a doubled two-sided tail fraction, was withdrawn). BUSCO targets are not matched to their own
 gene. (b) Per-target 95 % CI, primary (`ci_all_low/high`): calibration by the matched null,
 [ratio / null_hi, ratio / null_lo]. This is used because locus-to-locus systematic variation (GC
 residuals, mappability, local library bias) dominates at these depths and is exactly what the null
@@ -159,7 +162,8 @@ GC-corrected all-alignment ratio. Adjacent windows with ratio >= 1.5 (and separa
 sample; the union of regions is re-evaluated in every sample. Excess = sum((ratio-1) x length) over
 windows >= threshold; read-implied nuclear size = sum(ratio x length) over all windows (assembled
 sequence only; reads that do not map are not included). Gene context: CDS-union ratio of all WBPS
-genes, Fisher/Mann-Whitney tests of family loci vs all genes, percentiles, and ratio by T. solium
+genes, risk difference and ratio of proportions >= 1.5x of family loci vs all genes (round 2; the Fisher /
+Mann-Whitney p values of round 1 were removed, S3-14), percentiles, and ratio by T. solium
 orthogroup size (`results/orthology/tsol_gene_orthology.tsv`, `n_tsol_wbps`).
 
 **Zero-coverage blocks.** `zero_coverage_blocks.tsv`: per run, stretches >= 500 bp with no alignment

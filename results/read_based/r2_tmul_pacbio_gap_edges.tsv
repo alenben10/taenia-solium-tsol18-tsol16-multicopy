@@ -1,0 +1,16 @@
+edge	position	read	read_len	aln_end_at	dist_to_edge	mapq	clipped_bp	clipped_part_maps_to	clipped_part_location	unit_hits_in_clipped_part	J_in_clipped_part	reads_spanning_edge_by_one_alignment
+gap1_left_edge	18229559	SUMMARY						1 reads end within 10 kb with >= 1 kb clip		0		0
+gap1_left_edge	18229559	SRR6902696.200310	6430	18221267	8292	0	6250	elsewhere	LG1:67239621(+,mq60)	0	none	
+gap1_right_edge	18229660	SUMMARY						3 reads end within 10 kb with >= 1 kb clip		1		0
+gap1_right_edge	18229660	SRR6902695.462549	40920	18232246	2586	8	22912	spacer unique part	LG5:18219604(+,mq60)	0	J_ambiguous	
+gap1_right_edge	18229660	SRR6902697.305637	42083	18235498	5838	0	33863	elsewhere	tig00009122_pilon:27621(+,mq48)	0	none	
+gap1_right_edge	18229660	SRR6902695.462549	40920	18236060	6400	1	27959	spacer unique part	LG5:18219604(+,mq60)	1	J_arm2,J_ambiguous	
+gap2_left_edge	18260103	SUMMARY						2 reads end within 10 kb with >= 1 kb clip		1		0
+gap2_left_edge	18260103	SRR6902696.504575	38100	18259575	528	1	2641	unaligned	NA	1	none	
+gap2_left_edge	18260103	SRR6902697.239259	9565	18256891	3212	1	1664	unaligned	NA	0	none	
+gap2_right_edge	18260204	SUMMARY						5 reads end within 10 kb with >= 1 kb clip		0		0
+gap2_right_edge	18260204	SRR6902695.393179	35591	18260204	0	60	1521	elsewhere	LG5:17840706(-,mq60)	0	none	
+gap2_right_edge	18260204	SRR6902695.362741	47464	18260204	0	60	4384	elsewhere	LG5:18897938(-,mq60)	0	none	
+gap2_right_edge	18260204	SRR6902696.461908	31289	18260207	3	5	2430	elsewhere	LG5:18898814(-,mq6)	0	none	
+gap2_right_edge	18260204	SRR6902696.476651	14736	18260286	82	13	1372	elsewhere	LG4:20315013(-,mq1)	0	none	
+gap2_right_edge	18260204	SRR6902696.20706	18781	18265461	5257	1	13743	unaligned	NA	0	none	

@@ -40,13 +40,13 @@ def first(x, default=np.nan):
 
 
 def main():
-    S = G.read_tsv(G.OUT / "model_selection.tsv")
-    I = G.read_tsv(G.OUT / "model_integrity.tsv").set_index("unit_id")
-    F = G.read_tsv(G.OUT / "model_features_all.tsv").set_index("model_id")
+    S = G.read_round1("model_selection.tsv")
+    I = G.read_round1("model_integrity.tsv").set_index("unit_id")
+    F = G.read_round1("model_features_all.tsv").set_index("model_id")
     ME = G.read_tsv(G.OUT / "model_evidence.tsv")
     IE = G.read_tsv(G.OUT / "model_intron_evidence.tsv")
-    MA = G.read_tsv(G.OUT / "intermediate/models_all.tsv").set_index("model_id")
-    FU = G.read_tsv(G.AF / "family_union_genes.tsv")
+    MA = G.read_round1("intermediate/models_all.tsv").set_index("model_id")
+    FU = G.family_union()
     FU = FU[FU.tag == "tsol_wbps"].set_index("gene_id")
     LM = G.read_tsv(G.AF / "locus_membership_r1.tsv")
     LM = LM[LM.tag == "tsol_wbps"].set_index("locus")
@@ -58,13 +58,21 @@ def main():
     XS = G.read_tsv(G.XS / "tsol_stage_evidence_digest.tsv").set_index("gene_id")
     OR = G.read_tsv(G.ORTH / "tsol_gene_orthology.tsv").set_index("gene_id")
     CN = G.read_tsv(G.RB / "copy_number_cross_library.tsv")
-    AFD = G.read_tsv(G.RB / "af_depth_compatibility.tsv")
+    # final integration (R, 2026-12-13; ruling 10): no integer copy number. The former column
+    # integer_copy_number_depth_and_allele_fraction (from the round-1 integer rows of af_depth_compatibility.tsv, no longer
+    # written) is replaced by the read team's joint estimate, read from its key table
+    RK = G.read_tsv(G.RB / "r2_key_numbers.tsv", dtype=str, keep_default_na=False).set_index("name").value
+    JOINT_CN = {"TsM_000390400": ("TSOL18: " + RK["r2read_headline_tsol18_copy_number"]),
+                "TsM_000130200": ("TSOL16: " + RK["r2read_jl__TSOL16_contig__depth_allele_fraction_five_libraries__continuous_N"]
+                                  + " copies per haploid genome (joint estimate from read depth and the TSOL16B read fraction, "
+                                  "five libraries; continuous N [95 % profile-likelihood interval])")}
     IG = G.read_tsv(G.RB / "isolate_genotypes.tsv")
     SF = G.read_tsv(G.RB / "structural_family_loci.tsv")
     PV = G.read_tsv(G.RB / "published_variant_read_support.tsv")
     NTC = G.read_tsv(G.AF / "oaf_named_type_counts_by_species.tsv").set_index("assembly_tag")
     POW = G.read_tsv(G.EXPR / "egg_detection_power.tsv")
     JC = G.read_tsv(G.OUT / "intermediate/junction_context.tsv")
+    ESM = egg_selected_models()
     stage_cols = [c for c in GS.columns if c.startswith("mean_TPM__") and c != "mean_TPM__egg"]
 
     def power_text(exlen):
@@ -167,10 +175,14 @@ def main():
             for xr in x.itertuples():
                 lv.append(f"{l}|{xr.model_type}:{xr.egg_rna_evidence}")
         d["egg_rna_evidence_other_models"] = ";".join(lv) or "NA"
-        # egg evidence of the selected model (spliced fragments on its introns, full-depth egg BAMs)
+        # egg evidence of the selected model (spliced fragments on its introns, full-depth egg BAMs). Final integration
+        # (review S-006): read from module 06 step 31, which counts on the ROUND-2 selected model (r2_model; the
+        # round-1 `sel` of this loop differs for the 7 units changed in round 2); same definition as before = sum over
+        # the coding introns of the selected model of the per-intron unique fragments
         ie = IE[(IE.unit_id == u) & (IE.model_id == sel)]
-        d.update(egg_spliced_selected_model_rep1=int(ie.egg_full_rep1_unique.sum()) if len(ie) else 0,
-                 egg_spliced_selected_model_rep2=int(ie.egg_full_rep2_unique.sum()) if len(ie) else 0)
+        em = ESM.loc[u]
+        d.update(egg_spliced_selected_model_rep1=int(em.coding_introns_per_intron_sum_rep1),
+                 egg_spliced_selected_model_rep2=int(em.coding_introns_per_intron_sum_rep2))
         jc = JC[(JC.unit_id == u) & (JC.model_id == sel) & (JC.position_vs_cds != "in")]
         d["junctions_outside_selected_cds_gene_strand"] = ";".join(f"{a}:{b}:{c}" for a, b, c in
                                                                  zip(jc.position_vs_cds, jc.junction, jc.pooled_unique)) or "none"
@@ -228,11 +240,7 @@ def main():
         else:
             d.update(copy_number_target="not_measured", depth_ratio_median_5lib=np.nan, depth_ratio_range_5lib="NA",
                      copy_number_call="not_measured (not in the read team's frozen target list)", copy_number_uncertainty="NA")
-        ia = AFD[AFD.sample_id.astype(str).str.startswith("N compatible in each")]
-        ant = {"TsM_000390400": "TSOL18", "TsM_000130200": "TSOL16"}.get(u)
-        d["integer_copy_number_depth_and_allele_fraction"] = (
-            "; ".join(f"{t}: {n}" for t, n in zip(ia[ia.antigen == ant].depth_target, ia[ia.antigen == ant].compatible_N))
-            if ant else "NA")
+        d["copy_number_joint_estimate_r2"] = JOINT_CN.get(u, "NA")
         # 10 isolate variation
         ig = IG[[any(l == x for x in loci.split(";")) or l == g for l in IG.locus]] if loci or g else IG.iloc[0:0]
         ill = ig[ig.run.isin(["SRR524725", "SRR646564", "SRR650708"])]
@@ -250,8 +258,12 @@ def main():
                      coding_changes_PSV="NA", variation_verdict_mexico="not_measured (not in the read team's locus list)")
         sf = SF[SF.locus.isin(loci.split(";"))]
         d["structural_difference"] = first(sf.classification, "none reported")
-        pv = {"TsM_000390400": "H69Y (AF017788) = read-supported collapsed copy (~1 in 4-5 copies) in every isolate, not an allele",
-              "TsM_000130200": "TSOL16B T37M/Y38H (AY147842) = read-supported collapsed copy in every isolate"}.get(u, "NA")
+        pv = {"TsM_000390400": ("H69Y (AF017788): paralogous sequence variant within the genotypes where it is seen; Y69 not seen in a "
+                                "second Peruvian genotype or in Zambian material (counts per library: "
+                                "results/read_based/r2_variant_counts_summary.tsv)"),
+              "TsM_000130200": ("TSOL16B-type T37M/Y38H (AY147842): paralogous sequence variant within the genotypes "
+                                "where it is seen; the third, synonymous difference of the published sequence is in "
+                                "no read (results/read_based/r2_variant_counts_summary.tsv)")}.get(u, "NA")
         d["published_variant_forms"] = pv
         # 11 conservation
         if isgene and g in OR.index:
@@ -275,6 +287,8 @@ def main():
         d["_unit"] = u
         rows.append(d)
     T = pd.DataFrame(rows)
+    T = round2_columns(T)
+    T = egg_selected_model_columns(T, ESM)
     T["_c"] = T.family_class.map(CLASS_ORDER)
     T["_t"] = T.named_type.map(TYPE_ORDER).fillna(9)
     T["_k"] = np.where(T.row_type == "gene", T.gene_id, T.module10_loci)
@@ -297,11 +311,208 @@ def main():
     print(T.groupby(["family_class", "row_type"]).size().to_string())
 
 
+# ---------------------------------------------------------------------------------------------- egg evidence on the selected model
+# Final integration (review S-006): egg splice evidence of every unit counted on its SELECTED (round-2) gene model by
+# workflow/06_expression/31_egg_splice_selected_models.py (rule workflow/06_expression/docs/r2_egg_splice_rule.md).
+# The class columns are APPENDED; egg_rna_evidence_gene / egg_spliced_unique_rep1/2 keep their meaning (WBPS19 introns).
+ESM_FILE = G.EXPR / "r2_egg_splice_selected_models_classes.tsv"
+EGG_SEL_COLS = {   # member-table column -> column of ESM_FILE
+    "egg_rna_evidence_selected_model": "egg_rna_evidence_selected_model",
+    "egg_rna_evidence_selected_model_coding_introns_only": "class_coding_introns_only",
+    "egg_spliced_selected_coding_unique_rep1": "egg_spliced_coding_unique_rep1",
+    "egg_spliced_selected_coding_unique_rep2": "egg_spliced_coding_unique_rep2",
+    "egg_spliced_selected_utr_unique_rep1": "egg_spliced_utr_unique_rep1",
+    "egg_spliced_selected_utr_unique_rep2": "egg_spliced_utr_unique_rep2",
+    "egg_spliced_selected_coding_plus_utr_unique_rep1": "egg_spliced_coding_plus_utr_unique_rep1",
+    "egg_spliced_selected_coding_plus_utr_unique_rep2": "egg_spliced_coding_plus_utr_unique_rep2",
+    "egg_utr_introns_selected_model": "utr_introns",
+    "egg_other_junctions_selected_model": "other_junctions_with_egg_reads",
+    "egg_evidence_shared_with_units": "shared_evidence_units",
+    "egg_class_change_vs_wbps19": "change_reason",
+}
+
+
+def egg_selected_models():
+    if not ESM_FILE.exists():
+        raise SystemExit(f"missing {ESM_FILE}: run workflow/06_expression/31_egg_splice_selected_models.py first (module 06 step 31)")
+    return G.read_tsv(ESM_FILE, dtype=str, keep_default_na=False).set_index("unit_id")
+
+
+def egg_selected_model_columns(T, ESM):
+    """append the selected-model egg columns. A unit whose model_selected differs from the model step 31 counted on
+    (gene models changed since step 31 ran, e.g. in pass 1 of a regeneration) gets 'stale:...' in every egg column
+    of this group and in egg_spliced_selected_model_rep1/2, with a warning; the next run of step 31 clears it."""
+    import sys
+    T = T.copy()
+    bad = [u for u, m in zip(T._unit, T.model_selected) if ESM.selected_model.get(u) != m]
+    for c, src in EGG_SEL_COLS.items():
+        T[c] = T._unit.map(ESM[src]).astype(object)
+    if bad:
+        print(f"WARNING: {ESM_FILE.name} was counted on other models than model_selected for {bad}; their egg columns are "
+              "marked stale: re-run workflow/06_expression/31_egg_splice_selected_models.py, then this chain", file=sys.stderr)
+        m = T._unit.isin(bad)
+        for c in list(EGG_SEL_COLS) + ["egg_spliced_selected_model_rep1", "egg_spliced_selected_model_rep2"]:
+            T[c] = T[c].astype(object)
+            T.loc[m, c] = "stale:rerun_module06_step31"
+    return T
+
+
+# ---------------------------------------------------------------------------------------------- round 2 (S2-03 / S2-04 / S2-18)
+R2_COLS = ["unit_id", "r2_model", "r2_evidence_class", "r2_within_contig_class", "fragment_flag", "fragment_partners",
+           "partner_status", "gene_group_id", "protein_prediction_status", "model_withdrawn_round2"]
+PUB_COLS = ["published_name", "published_immunisation_result", "published_immunisation_reference",
+            "published_localisation_stage", "published_localisation_reference", "published_results_verification_level"]
+PUB_FILE = G.ROOT / "config/published_experimental_results.tsv"
+PRED_COLS = ["sp_call", "sp_deepsig", "sp_tmbed", "gpi_call_predgpi", "predgpi_omega_probability", "n_tm"]
+NOT_CALLED = "not_called_fragment"
+# secretion_prediction keeps the round-1 vocabulary (workflow/11_integration/10_render_synthesis.py maps its values by
+# substring: 'secreted', 'GPI', 'membrane', 'no signal', 'unknown'); the reworded vocabulary is secretion_prediction_wording
+FRAGMENT_PRED = "not_called_fragment: signal peptide and C-terminal anchor not called (fragment; not a protein prediction)"
+FRAGMENT_WORDING = "fragment: no signal-peptide / GPI call (not a protein prediction)"
+UNRESOLVED_PRED = "not presented as a protein prediction (round-2 gene model unresolved)"
+REWORD = {
+    "predicted GPI-anchored (signal peptide + PredGPI omega site)":
+        "predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal (PredGPI); anchoring not shown",
+    "predicted secreted (signal peptide, no TM segment)": "predicted signal peptide, no predicted TM segment (predicted secreted)",
+}
+
+
+def wording_of(x):
+    x = str(x)
+    if x.startswith("predicted membrane"):
+        return x.replace("predicted membrane (", "predicted membrane protein (predicted TM segment; ")
+    return REWORD.get(x, x)
+
+
+R2_MODEL_COLS = ["model_evidence_class", "model_support_strength", "model_evidence_sources", "needs_manual_review",
+                 "manual_review_reasons", "n_introns", "n_introns_supported", "n_introns_supported_marginal",
+                 "n_introns_contradicted", "model_unresolved", "integrity_pass", "integrity_fail_reasons"]
+# round-1 integrity reasons that are facts of the module-10 LOCUS (not of the selected model): kept for a round-2 model
+LOCUS_LEVEL_REASONS = ("frameshift_in_module10_curated_locus_alignment", "stop_codon_in_module10_curated_locus_alignment",
+                       "no_FnIII_unit_family_associated_class", "probable_pseudogene_module10")
+UNIT_BEARING = ("OAF_member", "OAF_oncA_mixed", "oncA_like")
+
+
+def r2_model_columns(u, r2m, c, U, FE, round1_fail_reasons):
+    """model-describing member-table / plug-in columns of a unit whose selected model changed in round 2 (rule written
+    into definitions.tsv E5_round2_model_columns): evidence class = 'round2:' + r2_evidence_class (six-class vocabulary,
+    marked so it is never pooled with the round-1 intron classes); support = graded per unit in round 2 (no intron
+    strength); sources = round-2 evidence items; always needs manual review (automatic round-2 construction);
+    model_unresolved unless a complete protein; intron counts not graded (NA). Integrity = the e05 criterion re-applied
+    to the round-2 model: complete ORF (start Met, stop) of the round-2 model, module-10 LOCUS flags kept from round 1,
+    defining unit present in the round-2 protein, contig-edge partial if the model is open at a contig edge, plus
+    'round2_protein_prediction_status:<status>' when the model is not a complete protein."""
+    pps = U.protein_prediction_status[u]
+    reasons = []
+    if str(c.starts_with_met) != "True":
+        reasons.append("no_start_Met")
+    if str(c.stop_codon_found) != "True":
+        reasons.append("no_stop_codon")
+    kept = [x for x in str(round1_fail_reasons).split(";") if x in LOCUS_LEVEL_REASONS]
+    reasons += [x for x in kept if x != "no_FnIII_unit_family_associated_class"]
+    fam = FE.family_class[r2m] if r2m in FE.index else "NA"
+    if "no_FnIII_unit_family_associated_class" in kept or fam == "family_associated_noFnIII":
+        reasons.append("no_FnIII_unit_family_associated_class")
+    elif fam not in UNIT_BEARING:
+        reasons.append(f"defining_unit_missing_in_selected_protein(round2:{fam})")
+    if str(c.complete_orf) != "True" and str(U.contig_edge_truncated[u]) == "True":
+        reasons.append("contig_edge_partial")
+    if pps != "complete_protein":
+        reasons.append(f"round2_protein_prediction_status:{pps}")
+    reasons = list(dict.fromkeys(reasons))
+    ev = str(U.fragment_evidence[u])
+    return {"model_evidence_class": "round2:" + str(U.r2_evidence_class[u]),
+            "model_support_strength": "round2_unit_grade",
+            "model_evidence_sources": "round2_evidence:" + (ev if ev not in ("", "nan", "none", "NA") else "none"),
+            "needs_manual_review": "yes",
+            "manual_review_reasons": f"round2_model({c.status}):{pps}",
+            "n_introns": "NA", "n_introns_supported": "NA", "n_introns_supported_marginal": "NA",
+            "n_introns_contradicted": "NA",
+            "model_unresolved": "False" if pps == "complete_protein" else "True",
+            "integrity_pass": "False" if reasons else "True",
+            "integrity_fail_reasons": ";".join(reasons) if reasons else "NA"}
+
+
+def round2_columns(T):
+    """round-2 columns (r2_model_evidence_classes.tsv) and, for units whose model changed in round 2 or that are now
+    fragments, the model / prediction columns from the r2 tables; unchanged units keep their round-1 values."""
+    U = G.read_tsv(G.OUT / "r2_model_evidence_classes.tsv").set_index("unit_id")
+    CAT = G.read_tsv(G.OUT / "intermediate/r2_model_catalogue.tsv").set_index("model_id")
+    FE = G.read_tsv(G.OUT / "r2_changed_model_features.tsv").set_index("model_id")
+    T = T.copy()
+    T["unit_id"] = T["_unit"]
+    T["r2_model"] = T._unit.map(U.r2_model)
+    for c in ("r2_evidence_class", "r2_within_contig_class", "fragment_flag", "fragment_partners", "partner_status",
+              "gene_group_id", "protein_prediction_status"):
+        T[c] = T._unit.map(U[c])
+    T["model_withdrawn_round2"] = T._unit.map(U.model_withdrawn)
+    T["secretion_prediction_wording"] = T.secretion_prediction.map(wording_of)
+    for col in PRED_COLS + ["model_selected", "model_selected_source", "protein_length", "family_class_of_selected_protein",
+                            "unit_order_of_selected_protein", "secretion_prediction", "prediction_WBPS_model",
+                            "prediction_curated_model", "prediction_differs_WBPS_vs_curated", "prediction_basis"] + R2_MODEL_COLS:
+        T[col] = T[col].astype(object)
+    for i, r in T.iterrows():
+        u = r._unit
+        pps, r2m = U.protein_prediction_status[u], U.r2_model[u]
+        changed = r2m != r.model_selected
+        frag = pps == "fragment_no_protein_prediction"
+        if not (changed or frag or U.r2_evidence_class[u] == "fragment_of_gene_split_across_contigs"):
+            continue
+        if changed and r2m in CAT.index:
+            c = CAT.loc[r2m]
+            T.at[i, "model_selected"] = r2m
+            T.at[i, "model_selected_source"] = "round2_" + str(c.status).split("_")[0] + ("_from_other_assembly" if str(c.status).startswith("completed") else "")
+            T.at[i, "protein_length"] = int(c.protein_length)
+            if r2m in FE.index:
+                T.at[i, "family_class_of_selected_protein"] = FE.family_class[r2m]
+                T.at[i, "unit_order_of_selected_protein"] = FE.unit_order[r2m] if isinstance(FE.unit_order[r2m], str) else "NA"
+            # final integration (freeze 2): the model-describing columns of a unit whose model changed in round 2
+            # describe the ROUND-2 model, not the superseded / withdrawn round-1 model (round-1 values stay in
+            # r2_model_evidence_classes.tsv round1_* and in intermediate/round1__model_selection.tsv)
+            for col, v in r2_model_columns(u, r2m, c, U, FE, r.integrity_fail_reasons).items():
+                T.at[i, col] = v
+        if frag:
+            T.at[i, "secretion_prediction"] = FRAGMENT_PRED
+            T.at[i, "secretion_prediction_wording"] = FRAGMENT_WORDING
+            for col in PRED_COLS:
+                T.at[i, col] = NOT_CALLED
+            T.at[i, "prediction_WBPS_model"] = T.at[i, "prediction_curated_model"] = \
+                "not_called_fragment (round 2: the unit is a fragment of a gene split across contigs / truncated at a contig end)"
+            T.at[i, "prediction_differs_WBPS_vs_curated"] = "NA"
+            T.at[i, "prediction_basis"] = "not called (fragment)"
+        elif pps == "unresolved" and changed:
+            T.at[i, "secretion_prediction"] = UNRESOLVED_PRED
+            T.at[i, "secretion_prediction_wording"] = UNRESOLVED_PRED + " (tool output for this model variant only in r2_changed_model_features.tsv)"
+            T.at[i, "prediction_basis"] = "not presented (round-2 gene model unresolved)"
+            T.at[i, "prediction_WBPS_model"] = T.at[i, "prediction_curated_model"] = \
+                "not presented (round 2: the unit's gene model is unresolved; R2_GENE_MODELS_REPORT.md)"
+            T.at[i, "prediction_differs_WBPS_vs_curated"] = "NA"
+            for col in PRED_COLS:
+                T.at[i, col] = "not_presented_unresolved"
+        elif pps == "complete_protein" and changed and r2m in FE.index:
+            f = FE.loc[r2m]
+            T.at[i, "secretion_prediction"] = f.prediction_wording
+            T.at[i, "secretion_prediction_wording"] = wording_of(f.prediction_wording) + " (round-2 model completed from another assembly)"
+            for col, fc in (("sp_call", "sp_call"), ("sp_deepsig", "sp_deepsig"), ("sp_tmbed", "sp_tmbed"),
+                            ("gpi_call_predgpi", "gpi_call"), ("predgpi_omega_probability", "predgpi_score"), ("n_tm", "n_tm")):
+                T.at[i, col] = f[fc]
+    # published experimental results (curated by another agent; absent file or missing gene -> NA)
+    if PUB_FILE.exists():
+        P = G.read_tsv(PUB_FILE, dtype=str).drop_duplicates("gene_id").set_index("gene_id")
+        P = P.rename(columns={"verification_level": "published_results_verification_level"})
+        for c in PUB_COLS:
+            T[c] = T._unit.map(P[c]) if c in P.columns else np.nan
+    else:
+        for c in PUB_COLS:
+            T[c] = np.nan
+    return T
+
+
 def summaries(T):
     out = []
     for dim in ("integrity_pass", "model_evidence_class", "model_support_strength", "model_evidence_sources",
                 "model_evidence_class_x_support_strength", "model_selected_source", "needs_manual_review",
-                "egg_rna_evidence_gene", "secretion_prediction", "copy_number_call_short"):
+                "egg_rna_evidence_gene", "secretion_prediction", "copy_number_call_short", "egg_rna_evidence_selected_model"):
         X = T.copy()
         if dim == "copy_number_call_short":
             X[dim] = X.copy_number_call.str.split(":").str[0].str.split(" \\(").str[0]
@@ -342,6 +553,7 @@ def old_tier_fate(T):
                         egg_rna_evidence=x.egg_rna_evidence_gene if x is not None else
                         G.read_tsv(G.EXPR / "egg_evidence_genes.tsv").set_index("gene_id").egg_rna_evidence.get(g, "NA"),
                         secretion_prediction=x.secretion_prediction if x is not None else "NA",
+                        egg_rna_evidence_selected_model=x.egg_rna_evidence_selected_model if x is not None else "not_a_member_table_unit",
                         note="descriptive; tiers are withdrawn as a finding (R1-33/R2-25/R3-16); this is not a new ranking"))
     O = pd.DataFrame(out)
     G.write_tsv(O, "old_tier1_fate.tsv", sort=["old_tier", "gene_id"])

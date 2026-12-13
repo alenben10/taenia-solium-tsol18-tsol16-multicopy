@@ -34,6 +34,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 C = importlib.import_module("39_r1_common")
@@ -48,7 +50,7 @@ NEWPROT = {"hdim": GS / "hdim.proteins.fa", "hdim_wbps": GS / "hdim_wbps.protein
            "tcra": GS / "tcra.proteins.fa"}
 GENOMES = {"dcan": "genomes_r1/dcan/dcan.fa", "mexp": "genomes_r1/mexp/mexp.fa", "hdim": "genomes_r1/hdim/hdim.fa",
            "hnan": "genomes_r1/hnan/hnan.fa"}
-HH = Path(os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/bin/hhalign"))
+HH = Path(os.path.join(_ap.env_prefix("adhesome-antigen"), "bin/hhalign"))
 
 
 def units(prot, tag):

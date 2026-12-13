@@ -1,0 +1,10 @@
+# Build configuration of workflow/18_figures (read by figio.build_config(); '#' lines are comments).
+# key               value
+# final_freeze_id   Id of the family-membership freeze the paper is final on (config/frozen/VERSION, field freeze_id).
+#                   A product that loads any freeze-dependent input (inputs.tsv depends_on_freeze=1) is written to
+#                   figures/draft (tables/draft) for as long as the current freeze id differs from this value.
+#                   Change it only by decision of the final-integration lead (WP2-D).
+# profile           Journal profile passed to `python -m figstyle.validate --profile` (plos, elsevier, bmc).
+key	value
+final_freeze_id	freeze2
+profile	plos

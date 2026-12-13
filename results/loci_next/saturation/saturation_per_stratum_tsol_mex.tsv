@@ -1,0 +1,11 @@
+dataset	stratum	hit_class	census	n_runs	n_sampled	N_population	pass1_rows_not_reproduced	n_orfs_lost_any	lost_hsps	lost_hsps_bits_ge63	lost_hsps_fixed_anchor	n_orfs_lost_anchor	best_lost_bits
+tsol_mex	saturated	saturated_control	False	1	5	1657	0	4	10476	27	27	1	74.0
+tsol_mex	nb_acc	with_hits	True	1	49	49	0	0	0	0	0	0	
+tsol_mex	nb_rank	with_hits	True	1	525	525	0	101	221	21	20	15	98.0
+tsol_mex	acc100_999_deep	with_hits	False	1	50	239	0	4	10	2	2	1	75.0
+tsol_mex	acc10_99_deep	with_hits	False	1	50	369	0	6	7	1	1	1	73.0
+tsol_mex	acc1_9_deep	with_hits	False	1	50	136	0	4	5	0	0	0	52.0
+tsol_mex	acc100_999_shallow	with_hits	False	1	50	386	0	0	0	0	0	0	
+tsol_mex	acc10_99_shallow	with_hits	False	1	50	4305	0	2	7	2	2	2	79.0
+tsol_mex	acc1_9_shallow	with_hits	False	1	50	18035	0	0	0	0	0	0	
+tsol_mex	hitless	hitless	False	1	500	2617927	0	0	0	0	0	0	

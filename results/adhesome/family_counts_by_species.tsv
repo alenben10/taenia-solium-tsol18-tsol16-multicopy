@@ -1,6 +1,6 @@
 family_id	tier	species_tag	group	definition	count_mode	n_genes	proteome_genes	per_10k_genes	per_10k_complete_adj
-taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	55	12356	44.513	64.465
-taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	41	12356	33.182	48.055
+taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	42	12356	33.992	49.227
+taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	42	12356	33.992	49.227
 protocadherin	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	11	12356	8.903	12.893
 protocadherin	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	11	12356	8.903	12.893
 cadherin	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	53	12356	42.894	62.12
@@ -48,16 +48,16 @@ vwa	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	5	12356	4.047	5.86
 igsf	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	87	12356	70.411	101.971
 igsf	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	79	12356	63.937	92.595
 fn3	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	95	12356	76.886	111.348
-fn3	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	55	12356	44.513	64.465
+fn3	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	54	12356	43.703	63.292
 egf	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	50	12356	40.466	58.604
 egf	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	38	12356	30.754	44.539
 cam_named	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	0	12356	0.0	0.0
 cam_named	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	0	12356	0.0	0.0
 lectin_other	core_adhesion	tsol_wbps	Taeniidae	permissive	multilabel	0	12356	0.0	0.0
 lectin_other	core_adhesion	tsol_wbps	Taeniidae	permissive	primary	0	12356	0.0	0.0
-fn3_excl_onco_antigen	derived	tsol_wbps	Taeniidae	permissive	multilabel	57	12356	46.131	66.809
+fn3_excl_onco_antigen	derived	tsol_wbps	Taeniidae	permissive	multilabel	70	12356	56.653	82.046
 ALL_ADHESOME	all	tsol_wbps	Taeniidae	permissive	genes	350	12356	283.263	410.229
-taeniid_onco_antigen	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	51	11854	43.023	66.007
+taeniid_onco_antigen	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	38	11854	32.057	49.182
 taeniid_onco_antigen	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	38	11854	32.057	49.182
 protocadherin	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	11	11854	9.28	14.237
 protocadherin	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	11	11854	9.28	14.237
@@ -106,17 +106,17 @@ vwa	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	4	11854	
 igsf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	86	11854	72.549	111.306
 igsf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	79	11854	66.644	102.246
 fn3	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	94	11854	79.298	121.66
-fn3	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	57	11854	48.085	73.773
+fn3	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	56	11854	47.241	72.478
 egf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	48	11854	40.493	62.124
 egf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	38	11854	32.057	49.182
 cam_named	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	0	11854	0.0	0.0
 cam_named	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	0	11854	0.0	0.0
 lectin_other	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	0	11854	0.0	0.0
 lectin_other	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	permissive	primary	0	11854	0.0	0.0
-fn3_excl_onco_antigen	derived	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	60	11854	50.616	77.655
-ALL_ADHESOME	all	tsol_gb	Taeniidae (GenBank annot.)	permissive	genes	344	11854	290.197	445.225
-taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	permissive	multilabel	96	13160	72.948	109.188
-taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	permissive	primary	56	13160	42.553	63.693
+fn3_excl_onco_antigen	derived	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	72	11854	60.739	93.187
+ALL_ADHESOME	all	tsol_gb	Taeniidae (GenBank annot.)	permissive	genes	343	11854	289.354	443.93
+taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	permissive	multilabel	59	13160	44.833	67.105
+taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	permissive	primary	59	13160	44.833	67.105
 protocadherin	core_adhesion	tsag	Taeniidae	permissive	multilabel	10	13160	7.599	11.374
 protocadherin	core_adhesion	tsag	Taeniidae	permissive	primary	10	13160	7.599	11.374
 cadherin	core_adhesion	tsag	Taeniidae	permissive	multilabel	40	13160	30.395	45.495
@@ -164,17 +164,17 @@ vwa	core_adhesion	tsag	Taeniidae	permissive	primary	8	13160	6.079	9.099
 igsf	core_adhesion	tsag	Taeniidae	permissive	multilabel	68	13160	51.672	77.341
 igsf	core_adhesion	tsag	Taeniidae	permissive	primary	62	13160	47.112	70.517
 fn3	core_adhesion	tsag	Taeniidae	permissive	multilabel	174	13160	132.219	197.903
-fn3	core_adhesion	tsag	Taeniidae	permissive	primary	115	13160	87.386	130.798
+fn3	core_adhesion	tsag	Taeniidae	permissive	primary	114	13160	86.626	129.66
 egf	core_adhesion	tsag	Taeniidae	permissive	multilabel	45	13160	34.195	51.182
 egf	core_adhesion	tsag	Taeniidae	permissive	primary	30	13160	22.796	34.121
 cam_named	core_adhesion	tsag	Taeniidae	permissive	multilabel	0	13160	0.0	0.0
 cam_named	core_adhesion	tsag	Taeniidae	permissive	primary	0	13160	0.0	0.0
 lectin_other	core_adhesion	tsag	Taeniidae	permissive	multilabel	0	13160	0.0	0.0
 lectin_other	core_adhesion	tsag	Taeniidae	permissive	primary	0	13160	0.0	0.0
-fn3_excl_onco_antigen	derived	tsag	Taeniidae	permissive	multilabel	92	13160	69.909	104.638
-ALL_ADHESOME	all	tsag	Taeniidae	permissive	genes	389	13160	295.593	442.438
-taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	permissive	multilabel	99	13322	74.313	111.716
-taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	permissive	primary	67	13322	50.293	75.605
+fn3_excl_onco_antigen	derived	tsag	Taeniidae	permissive	multilabel	131	13160	99.544	148.996
+ALL_ADHESOME	all	tsag	Taeniidae	permissive	genes	391	13160	297.112	444.713
+taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	permissive	multilabel	71	13322	53.295	80.119
+taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	permissive	primary	71	13322	53.295	80.119
 protocadherin	core_adhesion	tasi	Taeniidae	permissive	multilabel	11	13322	8.257	12.413
 protocadherin	core_adhesion	tasi	Taeniidae	permissive	primary	11	13322	8.257	12.413
 cadherin	core_adhesion	tasi	Taeniidae	permissive	multilabel	45	13322	33.779	50.78
@@ -222,17 +222,17 @@ vwa	core_adhesion	tasi	Taeniidae	permissive	primary	8	13322	6.005	9.028
 igsf	core_adhesion	tasi	Taeniidae	permissive	multilabel	69	13322	51.794	77.862
 igsf	core_adhesion	tasi	Taeniidae	permissive	primary	63	13322	47.29	71.092
 fn3	core_adhesion	tasi	Taeniidae	permissive	multilabel	159	13322	119.351	179.422
-fn3	core_adhesion	tasi	Taeniidae	permissive	primary	83	13322	62.303	93.66
+fn3	core_adhesion	tasi	Taeniidae	permissive	primary	85	13322	63.804	95.917
 egf	core_adhesion	tasi	Taeniidae	permissive	multilabel	45	13322	33.779	50.78
 egf	core_adhesion	tasi	Taeniidae	permissive	primary	31	13322	23.27	34.982
 cam_named	core_adhesion	tasi	Taeniidae	permissive	multilabel	0	13322	0.0	0.0
 cam_named	core_adhesion	tasi	Taeniidae	permissive	primary	0	13322	0.0	0.0
 lectin_other	core_adhesion	tasi	Taeniidae	permissive	multilabel	0	13322	0.0	0.0
 lectin_other	core_adhesion	tasi	Taeniidae	permissive	primary	0	13322	0.0	0.0
-fn3_excl_onco_antigen	derived	tasi	Taeniidae	permissive	multilabel	69	13322	51.794	77.862
-ALL_ADHESOME	all	tasi	Taeniidae	permissive	genes	381	13322	285.993	429.935
-taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	permissive	multilabel	132	12502	105.583	186.708
-taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	permissive	primary	74	12502	59.191	104.669
+fn3_excl_onco_antigen	derived	tasi	Taeniidae	permissive	multilabel	103	13322	77.316	116.229
+ALL_ADHESOME	all	tasi	Taeniidae	permissive	genes	387	13322	290.497	436.706
+taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	permissive	multilabel	86	12502	68.789	121.643
+taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	permissive	primary	86	12502	68.789	121.643
 protocadherin	core_adhesion	tmul	Taeniidae	permissive	multilabel	10	12502	7.999	14.145
 protocadherin	core_adhesion	tmul	Taeniidae	permissive	primary	10	12502	7.999	14.145
 cadherin	core_adhesion	tmul	Taeniidae	permissive	multilabel	39	12502	31.195	55.164
@@ -280,17 +280,17 @@ vwa	core_adhesion	tmul	Taeniidae	permissive	primary	8	12502	6.399	11.316
 igsf	core_adhesion	tmul	Taeniidae	permissive	multilabel	54	12502	43.193	76.38
 igsf	core_adhesion	tmul	Taeniidae	permissive	primary	48	12502	38.394	67.894
 fn3	core_adhesion	tmul	Taeniidae	permissive	multilabel	219	12502	175.172	309.765
-fn3	core_adhesion	tmul	Taeniidae	permissive	primary	156	12502	124.78	220.654
+fn3	core_adhesion	tmul	Taeniidae	permissive	primary	151	12502	120.781	213.582
 egf	core_adhesion	tmul	Taeniidae	permissive	multilabel	42	12502	33.595	59.407
 egf	core_adhesion	tmul	Taeniidae	permissive	primary	29	12502	23.196	41.019
 cam_named	core_adhesion	tmul	Taeniidae	permissive	multilabel	0	12502	0.0	0.0
 cam_named	core_adhesion	tmul	Taeniidae	permissive	primary	0	12502	0.0	0.0
 lectin_other	core_adhesion	tmul	Taeniidae	permissive	multilabel	0	12502	0.0	0.0
 lectin_other	core_adhesion	tmul	Taeniidae	permissive	primary	0	12502	0.0	0.0
-fn3_excl_onco_antigen	derived	tmul	Taeniidae	permissive	multilabel	113	12502	90.386	159.833
-ALL_ADHESOME	all	tmul	Taeniidae	permissive	genes	440	12502	351.944	622.358
-taeniid_onco_antigen	core_adhesion	htae	Taeniidae	permissive	multilabel	48	11649	41.205	73.45
-taeniid_onco_antigen	core_adhesion	htae	Taeniidae	permissive	primary	32	11649	27.47	48.966
+fn3_excl_onco_antigen	derived	tmul	Taeniidae	permissive	multilabel	166	12502	132.779	234.799
+ALL_ADHESOME	all	tmul	Taeniidae	permissive	genes	447	12502	357.543	632.26
+taeniid_onco_antigen	core_adhesion	htae	Taeniidae	permissive	multilabel	36	11649	30.904	55.087
+taeniid_onco_antigen	core_adhesion	htae	Taeniidae	permissive	primary	36	11649	30.904	55.087
 protocadherin	core_adhesion	htae	Taeniidae	permissive	multilabel	11	11649	9.443	16.832
 protocadherin	core_adhesion	htae	Taeniidae	permissive	primary	11	11649	9.443	16.832
 cadherin	core_adhesion	htae	Taeniidae	permissive	multilabel	58	11649	49.79	88.752
@@ -345,8 +345,8 @@ cam_named	core_adhesion	htae	Taeniidae	permissive	multilabel	0	11649	0.0	0.0
 cam_named	core_adhesion	htae	Taeniidae	permissive	primary	0	11649	0.0	0.0
 lectin_other	core_adhesion	htae	Taeniidae	permissive	multilabel	0	11649	0.0	0.0
 lectin_other	core_adhesion	htae	Taeniidae	permissive	primary	0	11649	0.0	0.0
-fn3_excl_onco_antigen	derived	htae	Taeniidae	permissive	multilabel	50	11649	42.922	76.51
-ALL_ADHESOME	all	htae	Taeniidae	permissive	genes	338	11649	290.154	517.208
+fn3_excl_onco_antigen	derived	htae	Taeniidae	permissive	multilabel	66	11649	56.657	100.993
+ALL_ADHESOME	all	htae	Taeniidae	permissive	genes	342	11649	293.587	523.329
 taeniid_onco_antigen	core_adhesion	emul	Taeniidae	permissive	multilabel	16	10663	15.005	19.89
 taeniid_onco_antigen	core_adhesion	emul	Taeniidae	permissive	primary	16	10663	15.005	19.89
 protocadherin	core_adhesion	emul	Taeniidae	permissive	multilabel	10	10663	9.378	12.431
@@ -405,8 +405,8 @@ lectin_other	core_adhesion	emul	Taeniidae	permissive	multilabel	0	10663	0.0	0.0
 lectin_other	core_adhesion	emul	Taeniidae	permissive	primary	0	10663	0.0	0.0
 fn3_excl_onco_antigen	derived	emul	Taeniidae	permissive	multilabel	35	10663	32.824	43.51
 ALL_ADHESOME	all	emul	Taeniidae	permissive	genes	237	10663	222.264	294.623
-taeniid_onco_antigen	core_adhesion	egra	Taeniidae	permissive	multilabel	35	9985	35.053	45.916
-taeniid_onco_antigen	core_adhesion	egra	Taeniidae	permissive	primary	28	9985	28.042	36.733
+taeniid_onco_antigen	core_adhesion	egra	Taeniidae	permissive	multilabel	23	9985	23.035	30.174
+taeniid_onco_antigen	core_adhesion	egra	Taeniidae	permissive	primary	23	9985	23.035	30.174
 protocadherin	core_adhesion	egra	Taeniidae	permissive	multilabel	12	9985	12.018	15.743
 protocadherin	core_adhesion	egra	Taeniidae	permissive	primary	12	9985	12.018	15.743
 cadherin	core_adhesion	egra	Taeniidae	permissive	multilabel	41	9985	41.062	53.788
@@ -454,15 +454,15 @@ vwa	core_adhesion	egra	Taeniidae	permissive	primary	7	9985	7.011	9.183
 igsf	core_adhesion	egra	Taeniidae	permissive	multilabel	61	9985	61.092	80.026
 igsf	core_adhesion	egra	Taeniidae	permissive	primary	55	9985	55.083	72.154
 fn3	core_adhesion	egra	Taeniidae	permissive	multilabel	66	9985	66.099	86.585
-fn3	core_adhesion	egra	Taeniidae	permissive	primary	28	9985	28.042	36.733
+fn3	core_adhesion	egra	Taeniidae	permissive	primary	34	9985	34.051	44.605
 egf	core_adhesion	egra	Taeniidae	permissive	multilabel	43	9985	43.065	56.412
 egf	core_adhesion	egra	Taeniidae	permissive	primary	31	9985	31.047	40.669
 cam_named	core_adhesion	egra	Taeniidae	permissive	multilabel	0	9985	0.0	0.0
 cam_named	core_adhesion	egra	Taeniidae	permissive	primary	0	9985	0.0	0.0
 lectin_other	core_adhesion	egra	Taeniidae	permissive	multilabel	0	9985	0.0	0.0
 lectin_other	core_adhesion	egra	Taeniidae	permissive	primary	0	9985	0.0	0.0
-fn3_excl_onco_antigen	derived	egra	Taeniidae	permissive	multilabel	37	9985	37.056	48.54
-ALL_ADHESOME	all	egra	Taeniidae	permissive	genes	258	9985	258.388	338.469
+fn3_excl_onco_antigen	derived	egra	Taeniidae	permissive	multilabel	50	9985	50.075	65.595
+ALL_ADHESOME	all	egra	Taeniidae	permissive	genes	259	9985	259.389	339.781
 taeniid_onco_antigen	core_adhesion	hmic	other cestode	permissive	multilabel	0	10139	0.0	0.0
 taeniid_onco_antigen	core_adhesion	hmic	other cestode	permissive	primary	0	10139	0.0	0.0
 protocadherin	core_adhesion	hmic	other cestode	permissive	multilabel	10	10139	9.863	13.695
@@ -521,8 +521,8 @@ lectin_other	core_adhesion	hmic	other cestode	permissive	multilabel	0	10139	0.0	
 lectin_other	core_adhesion	hmic	other cestode	permissive	primary	0	10139	0.0	0.0
 fn3_excl_onco_antigen	derived	hmic	other cestode	permissive	multilabel	55	10139	54.246	75.321
 ALL_ADHESOME	all	hmic	other cestode	permissive	genes	262	10139	258.408	358.801
-taeniid_onco_antigen	core_adhesion	mcor	other cestode	permissive	multilabel	5	14704	3.4	5.066
-taeniid_onco_antigen	core_adhesion	mcor	other cestode	permissive	primary	2	14704	1.36	2.026
+taeniid_onco_antigen	core_adhesion	mcor	other cestode	permissive	multilabel	0	14704	0.0	0.0
+taeniid_onco_antigen	core_adhesion	mcor	other cestode	permissive	primary	0	14704	0.0	0.0
 protocadherin	core_adhesion	mcor	other cestode	permissive	multilabel	9	14704	6.121	9.119
 protocadherin	core_adhesion	mcor	other cestode	permissive	primary	9	14704	6.121	9.119
 cadherin	core_adhesion	mcor	other cestode	permissive	multilabel	51	14704	34.684	51.675
@@ -570,14 +570,14 @@ vwa	core_adhesion	mcor	other cestode	permissive	primary	8	14704	5.441	8.106
 igsf	core_adhesion	mcor	other cestode	permissive	multilabel	88	14704	59.848	89.165
 igsf	core_adhesion	mcor	other cestode	permissive	primary	82	14704	55.767	83.086
 fn3	core_adhesion	mcor	other cestode	permissive	multilabel	89	14704	60.528	90.178
-fn3	core_adhesion	mcor	other cestode	permissive	primary	68	14704	46.246	68.9
+fn3	core_adhesion	mcor	other cestode	permissive	primary	70	14704	47.606	70.927
 egf	core_adhesion	mcor	other cestode	permissive	multilabel	47	14704	31.964	47.622
 egf	core_adhesion	mcor	other cestode	permissive	primary	34	14704	23.123	34.45
 cam_named	core_adhesion	mcor	other cestode	permissive	multilabel	0	14704	0.0	0.0
 cam_named	core_adhesion	mcor	other cestode	permissive	primary	0	14704	0.0	0.0
 lectin_other	core_adhesion	mcor	other cestode	permissive	multilabel	0	14704	0.0	0.0
 lectin_other	core_adhesion	mcor	other cestode	permissive	primary	0	14704	0.0	0.0
-fn3_excl_onco_antigen	derived	mcor	other cestode	permissive	multilabel	84	14704	57.127	85.112
+fn3_excl_onco_antigen	derived	mcor	other cestode	permissive	multilabel	89	14704	60.528	90.178
 ALL_ADHESOME	all	mcor	other cestode	permissive	genes	324	14704	220.348	328.29
 taeniid_onco_antigen	core_adhesion	sman	trematode	permissive	multilabel	0	9896	0.0	0.0
 taeniid_onco_antigen	core_adhesion	sman	trematode	permissive	primary	0	9896	0.0	0.0
@@ -869,8 +869,8 @@ lectin_other	core_adhesion	sscr	host	permissive	multilabel	0	22800	0.0	0.0
 lectin_other	core_adhesion	sscr	host	permissive	primary	0	22800	0.0	0.0
 fn3_excl_onco_antigen	derived	sscr	host	permissive	multilabel	177	22800	77.632	79.524
 ALL_ADHESOME	all	sscr	host	permissive	genes	1406	22800	616.667	631.701
-taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	40	12356	32.373	46.883
-taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	strict	primary	40	12356	32.373	46.883
+taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	42	12356	33.992	49.227
+taeniid_onco_antigen	core_adhesion	tsol_wbps	Taeniidae	strict	primary	42	12356	33.992	49.227
 protocadherin	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	11	12356	8.903	12.893
 protocadherin	core_adhesion	tsol_wbps	Taeniidae	strict	primary	11	12356	8.903	12.893
 cadherin	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	53	12356	42.894	62.12
@@ -918,17 +918,17 @@ vwa	core_adhesion	tsol_wbps	Taeniidae	strict	primary	0	12356	0.0	0.0
 igsf	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	22	12356	17.805	25.786
 igsf	core_adhesion	tsol_wbps	Taeniidae	strict	primary	19	12356	15.377	22.27
 fn3	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	33	12356	26.708	38.679
-fn3	core_adhesion	tsol_wbps	Taeniidae	strict	primary	7	12356	5.665	8.205
+fn3	core_adhesion	tsol_wbps	Taeniidae	strict	primary	6	12356	4.856	7.032
 egf	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	5	12356	4.047	5.86
 egf	core_adhesion	tsol_wbps	Taeniidae	strict	primary	0	12356	0.0	0.0
 cam_named	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	0	12356	0.0	0.0
 cam_named	core_adhesion	tsol_wbps	Taeniidae	strict	primary	0	12356	0.0	0.0
 lectin_other	core_adhesion	tsol_wbps	Taeniidae	strict	multilabel	0	12356	0.0	0.0
 lectin_other	core_adhesion	tsol_wbps	Taeniidae	strict	primary	0	12356	0.0	0.0
-fn3_excl_onco_antigen	derived	tsol_wbps	Taeniidae	strict	multilabel	11	12356	8.903	12.893
-ALL_ADHESOME	all	tsol_wbps	Taeniidae	strict	genes	160	12356	129.492	187.533
-taeniid_onco_antigen	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	37	11854	31.213	47.888
-taeniid_onco_antigen	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	37	11854	31.213	47.888
+fn3_excl_onco_antigen	derived	tsol_wbps	Taeniidae	strict	multilabel	10	12356	8.093	11.721
+ALL_ADHESOME	all	tsol_wbps	Taeniidae	strict	genes	161	12356	130.301	188.705
+taeniid_onco_antigen	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	38	11854	32.057	49.182
+taeniid_onco_antigen	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	38	11854	32.057	49.182
 protocadherin	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	11	11854	9.28	14.237
 protocadherin	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	11	11854	9.28	14.237
 cadherin	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	53	11854	44.711	68.596
@@ -976,17 +976,17 @@ vwa	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	0	11854	0.0	
 igsf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	21	11854	17.716	27.179
 igsf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	19	11854	16.028	24.591
 fn3	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	31	11854	26.152	40.122
-fn3	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	7	11854	5.905	9.06
+fn3	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	6	11854	5.062	7.766
 egf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	4	11854	3.374	5.177
 egf	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	0	11854	0.0	0.0
 cam_named	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	0	11854	0.0	0.0
 cam_named	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	0	11854	0.0	0.0
 lectin_other	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	0	11854	0.0	0.0
 lectin_other	core_adhesion	tsol_gb	Taeniidae (GenBank annot.)	strict	primary	0	11854	0.0	0.0
-fn3_excl_onco_antigen	derived	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	11	11854	9.28	14.237
+fn3_excl_onco_antigen	derived	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	10	11854	8.436	12.943
 ALL_ADHESOME	all	tsol_gb	Taeniidae (GenBank annot.)	strict	genes	156	11854	131.601	201.904
-taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	strict	multilabel	53	13160	40.274	60.281
-taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	strict	primary	53	13160	40.274	60.281
+taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	strict	multilabel	59	13160	44.833	67.105
+taeniid_onco_antigen	core_adhesion	tsag	Taeniidae	strict	primary	59	13160	44.833	67.105
 protocadherin	core_adhesion	tsag	Taeniidae	strict	multilabel	10	13160	7.599	11.374
 protocadherin	core_adhesion	tsag	Taeniidae	strict	primary	10	13160	7.599	11.374
 cadherin	core_adhesion	tsag	Taeniidae	strict	multilabel	40	13160	30.395	45.495
@@ -1033,7 +1033,7 @@ vwa	core_adhesion	tsag	Taeniidae	strict	multilabel	0	13160	0.0	0.0
 vwa	core_adhesion	tsag	Taeniidae	strict	primary	0	13160	0.0	0.0
 igsf	core_adhesion	tsag	Taeniidae	strict	multilabel	36	13160	27.356	40.945
 igsf	core_adhesion	tsag	Taeniidae	strict	primary	33	13160	25.076	37.533
-fn3	core_adhesion	tsag	Taeniidae	strict	multilabel	78	13160	59.271	88.715
+fn3	core_adhesion	tsag	Taeniidae	strict	multilabel	79	13160	60.03	89.852
 fn3	core_adhesion	tsag	Taeniidae	strict	primary	28	13160	21.277	31.846
 egf	core_adhesion	tsag	Taeniidae	strict	multilabel	10	13160	7.599	11.374
 egf	core_adhesion	tsag	Taeniidae	strict	primary	0	13160	0.0	0.0
@@ -1042,9 +1042,9 @@ cam_named	core_adhesion	tsag	Taeniidae	strict	primary	0	13160	0.0	0.0
 lectin_other	core_adhesion	tsag	Taeniidae	strict	multilabel	0	13160	0.0	0.0
 lectin_other	core_adhesion	tsag	Taeniidae	strict	primary	0	13160	0.0	0.0
 fn3_excl_onco_antigen	derived	tsag	Taeniidae	strict	multilabel	37	13160	28.116	42.083
-ALL_ADHESOME	all	tsag	Taeniidae	strict	genes	197	13160	149.696	224.062
-taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	strict	multilabel	65	13322	48.791	73.349
-taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	strict	primary	65	13322	48.791	73.349
+ALL_ADHESOME	all	tsag	Taeniidae	strict	genes	203	13160	154.255	230.887
+taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	strict	multilabel	71	13322	53.295	80.119
+taeniid_onco_antigen	core_adhesion	tasi	Taeniidae	strict	primary	71	13322	53.295	80.119
 protocadherin	core_adhesion	tasi	Taeniidae	strict	multilabel	11	13322	8.257	12.413
 protocadherin	core_adhesion	tasi	Taeniidae	strict	primary	11	13322	8.257	12.413
 cadherin	core_adhesion	tasi	Taeniidae	strict	multilabel	45	13322	33.779	50.78
@@ -1091,18 +1091,18 @@ vwa	core_adhesion	tasi	Taeniidae	strict	multilabel	0	13322	0.0	0.0
 vwa	core_adhesion	tasi	Taeniidae	strict	primary	0	13322	0.0	0.0
 igsf	core_adhesion	tasi	Taeniidae	strict	multilabel	40	13322	30.026	45.138
 igsf	core_adhesion	tasi	Taeniidae	strict	primary	37	13322	27.774	41.752
-fn3	core_adhesion	tasi	Taeniidae	strict	multilabel	87	13322	65.306	98.174
-fn3	core_adhesion	tasi	Taeniidae	strict	primary	21	13322	15.763	23.697
+fn3	core_adhesion	tasi	Taeniidae	strict	multilabel	84	13322	63.054	94.789
+fn3	core_adhesion	tasi	Taeniidae	strict	primary	20	13322	15.013	22.569
 egf	core_adhesion	tasi	Taeniidae	strict	multilabel	10	13322	7.506	11.284
 egf	core_adhesion	tasi	Taeniidae	strict	primary	0	13322	0.0	0.0
 cam_named	core_adhesion	tasi	Taeniidae	strict	multilabel	0	13322	0.0	0.0
 cam_named	core_adhesion	tasi	Taeniidae	strict	primary	0	13322	0.0	0.0
 lectin_other	core_adhesion	tasi	Taeniidae	strict	multilabel	0	13322	0.0	0.0
 lectin_other	core_adhesion	tasi	Taeniidae	strict	primary	0	13322	0.0	0.0
-fn3_excl_onco_antigen	derived	tasi	Taeniidae	strict	multilabel	32	13322	24.02	36.11
-ALL_ADHESOME	all	tasi	Taeniidae	strict	genes	209	13322	156.883	235.844
-taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	strict	multilabel	72	12502	57.591	101.84
-taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	strict	primary	72	12502	57.591	101.84
+fn3_excl_onco_antigen	derived	tasi	Taeniidae	strict	multilabel	31	13322	23.27	34.982
+ALL_ADHESOME	all	tasi	Taeniidae	strict	genes	214	13322	160.637	241.486
+taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	strict	multilabel	86	12502	68.789	121.643
+taeniid_onco_antigen	core_adhesion	tmul	Taeniidae	strict	primary	86	12502	68.789	121.643
 protocadherin	core_adhesion	tmul	Taeniidae	strict	multilabel	10	12502	7.999	14.145
 protocadherin	core_adhesion	tmul	Taeniidae	strict	primary	10	12502	7.999	14.145
 cadherin	core_adhesion	tmul	Taeniidae	strict	multilabel	39	12502	31.195	55.164
@@ -1149,18 +1149,18 @@ vwa	core_adhesion	tmul	Taeniidae	strict	multilabel	0	12502	0.0	0.0
 vwa	core_adhesion	tmul	Taeniidae	strict	primary	0	12502	0.0	0.0
 igsf	core_adhesion	tmul	Taeniidae	strict	multilabel	28	12502	22.396	39.605
 igsf	core_adhesion	tmul	Taeniidae	strict	primary	24	12502	19.197	33.947
-fn3	core_adhesion	tmul	Taeniidae	strict	multilabel	85	12502	67.989	120.228
-fn3	core_adhesion	tmul	Taeniidae	strict	primary	32	12502	25.596	45.262
+fn3	core_adhesion	tmul	Taeniidae	strict	multilabel	91	12502	72.788	128.715
+fn3	core_adhesion	tmul	Taeniidae	strict	primary	33	12502	26.396	46.677
 egf	core_adhesion	tmul	Taeniidae	strict	multilabel	9	12502	7.199	12.73
 egf	core_adhesion	tmul	Taeniidae	strict	primary	0	12502	0.0	0.0
 cam_named	core_adhesion	tmul	Taeniidae	strict	multilabel	0	12502	0.0	0.0
 cam_named	core_adhesion	tmul	Taeniidae	strict	primary	0	12502	0.0	0.0
 lectin_other	core_adhesion	tmul	Taeniidae	strict	multilabel	0	12502	0.0	0.0
 lectin_other	core_adhesion	tmul	Taeniidae	strict	primary	0	12502	0.0	0.0
-fn3_excl_onco_antigen	derived	tmul	Taeniidae	strict	multilabel	38	12502	30.395	53.749
-ALL_ADHESOME	all	tmul	Taeniidae	strict	genes	207	12502	165.574	292.791
-taeniid_onco_antigen	core_adhesion	htae	Taeniidae	strict	multilabel	32	11649	27.47	48.966
-taeniid_onco_antigen	core_adhesion	htae	Taeniidae	strict	primary	32	11649	27.47	48.966
+fn3_excl_onco_antigen	derived	tmul	Taeniidae	strict	multilabel	39	12502	31.195	55.164
+ALL_ADHESOME	all	tmul	Taeniidae	strict	genes	222	12502	177.572	314.008
+taeniid_onco_antigen	core_adhesion	htae	Taeniidae	strict	multilabel	36	11649	30.904	55.087
+taeniid_onco_antigen	core_adhesion	htae	Taeniidae	strict	primary	36	11649	30.904	55.087
 protocadherin	core_adhesion	htae	Taeniidae	strict	multilabel	11	11649	9.443	16.832
 protocadherin	core_adhesion	htae	Taeniidae	strict	primary	11	11649	9.443	16.832
 cadherin	core_adhesion	htae	Taeniidae	strict	multilabel	57	11649	48.931	87.221
@@ -1216,7 +1216,7 @@ cam_named	core_adhesion	htae	Taeniidae	strict	primary	0	11649	0.0	0.0
 lectin_other	core_adhesion	htae	Taeniidae	strict	multilabel	0	11649	0.0	0.0
 lectin_other	core_adhesion	htae	Taeniidae	strict	primary	0	11649	0.0	0.0
 fn3_excl_onco_antigen	derived	htae	Taeniidae	strict	multilabel	11	11649	9.443	16.832
-ALL_ADHESOME	all	htae	Taeniidae	strict	genes	159	11649	136.492	243.302
+ALL_ADHESOME	all	htae	Taeniidae	strict	genes	163	11649	139.926	249.423
 taeniid_onco_antigen	core_adhesion	emul	Taeniidae	strict	multilabel	16	10663	15.005	19.89
 taeniid_onco_antigen	core_adhesion	emul	Taeniidae	strict	primary	16	10663	15.005	19.89
 protocadherin	core_adhesion	emul	Taeniidae	strict	multilabel	10	10663	9.378	12.431
@@ -1275,8 +1275,8 @@ lectin_other	core_adhesion	emul	Taeniidae	strict	multilabel	0	10663	0.0	0.0
 lectin_other	core_adhesion	emul	Taeniidae	strict	primary	0	10663	0.0	0.0
 fn3_excl_onco_antigen	derived	emul	Taeniidae	strict	multilabel	12	10663	11.254	14.918
 ALL_ADHESOME	all	emul	Taeniidae	strict	genes	131	10663	122.855	162.851
-taeniid_onco_antigen	core_adhesion	egra	Taeniidae	strict	multilabel	28	9985	28.042	36.733
-taeniid_onco_antigen	core_adhesion	egra	Taeniidae	strict	primary	28	9985	28.042	36.733
+taeniid_onco_antigen	core_adhesion	egra	Taeniidae	strict	multilabel	23	9985	23.035	30.174
+taeniid_onco_antigen	core_adhesion	egra	Taeniidae	strict	primary	23	9985	23.035	30.174
 protocadherin	core_adhesion	egra	Taeniidae	strict	multilabel	12	9985	12.018	15.743
 protocadherin	core_adhesion	egra	Taeniidae	strict	primary	12	9985	12.018	15.743
 cadherin	core_adhesion	egra	Taeniidae	strict	multilabel	41	9985	41.062	53.788
@@ -1323,7 +1323,7 @@ vwa	core_adhesion	egra	Taeniidae	strict	multilabel	0	9985	0.0	0.0
 vwa	core_adhesion	egra	Taeniidae	strict	primary	0	9985	0.0	0.0
 igsf	core_adhesion	egra	Taeniidae	strict	multilabel	35	9985	35.053	45.916
 igsf	core_adhesion	egra	Taeniidae	strict	primary	30	9985	30.045	39.357
-fn3	core_adhesion	egra	Taeniidae	strict	multilabel	37	9985	37.056	48.54
+fn3	core_adhesion	egra	Taeniidae	strict	multilabel	31	9985	31.047	40.669
 fn3	core_adhesion	egra	Taeniidae	strict	primary	7	9985	7.011	9.183
 egf	core_adhesion	egra	Taeniidae	strict	multilabel	9	9985	9.014	11.807
 egf	core_adhesion	egra	Taeniidae	strict	primary	0	9985	0.0	0.0
@@ -1332,7 +1332,7 @@ cam_named	core_adhesion	egra	Taeniidae	strict	primary	0	9985	0.0	0.0
 lectin_other	core_adhesion	egra	Taeniidae	strict	multilabel	0	9985	0.0	0.0
 lectin_other	core_adhesion	egra	Taeniidae	strict	primary	0	9985	0.0	0.0
 fn3_excl_onco_antigen	derived	egra	Taeniidae	strict	multilabel	15	9985	15.023	19.678
-ALL_ADHESOME	all	egra	Taeniidae	strict	genes	151	9985	151.227	198.096
+ALL_ADHESOME	all	egra	Taeniidae	strict	genes	146	9985	146.219	191.537
 taeniid_onco_antigen	core_adhesion	hmic	other cestode	strict	multilabel	0	10139	0.0	0.0
 taeniid_onco_antigen	core_adhesion	hmic	other cestode	strict	primary	0	10139	0.0	0.0
 protocadherin	core_adhesion	hmic	other cestode	strict	multilabel	10	10139	9.863	13.695
@@ -1391,8 +1391,8 @@ lectin_other	core_adhesion	hmic	other cestode	strict	multilabel	0	10139	0.0	0.0
 lectin_other	core_adhesion	hmic	other cestode	strict	primary	0	10139	0.0	0.0
 fn3_excl_onco_antigen	derived	hmic	other cestode	strict	multilabel	24	10139	23.671	32.867
 ALL_ADHESOME	all	hmic	other cestode	strict	genes	133	10139	131.177	182.139
-taeniid_onco_antigen	core_adhesion	mcor	other cestode	strict	multilabel	2	14704	1.36	2.026
-taeniid_onco_antigen	core_adhesion	mcor	other cestode	strict	primary	2	14704	1.36	2.026
+taeniid_onco_antigen	core_adhesion	mcor	other cestode	strict	multilabel	0	14704	0.0	0.0
+taeniid_onco_antigen	core_adhesion	mcor	other cestode	strict	primary	0	14704	0.0	0.0
 protocadherin	core_adhesion	mcor	other cestode	strict	multilabel	9	14704	6.121	9.119
 protocadherin	core_adhesion	mcor	other cestode	strict	primary	9	14704	6.121	9.119
 cadherin	core_adhesion	mcor	other cestode	strict	multilabel	51	14704	34.684	51.675
@@ -1439,16 +1439,16 @@ vwa	core_adhesion	mcor	other cestode	strict	multilabel	0	14704	0.0	0.0
 vwa	core_adhesion	mcor	other cestode	strict	primary	0	14704	0.0	0.0
 igsf	core_adhesion	mcor	other cestode	strict	multilabel	30	14704	20.403	30.397
 igsf	core_adhesion	mcor	other cestode	strict	primary	27	14704	18.362	27.357
-fn3	core_adhesion	mcor	other cestode	strict	multilabel	27	14704	18.362	27.357
-fn3	core_adhesion	mcor	other cestode	strict	primary	17	14704	11.561	17.225
+fn3	core_adhesion	mcor	other cestode	strict	multilabel	26	14704	17.682	26.344
+fn3	core_adhesion	mcor	other cestode	strict	primary	18	14704	12.242	18.238
 egf	core_adhesion	mcor	other cestode	strict	multilabel	7	14704	4.761	7.093
 egf	core_adhesion	mcor	other cestode	strict	primary	0	14704	0.0	0.0
 cam_named	core_adhesion	mcor	other cestode	strict	multilabel	0	14704	0.0	0.0
 cam_named	core_adhesion	mcor	other cestode	strict	primary	0	14704	0.0	0.0
 lectin_other	core_adhesion	mcor	other cestode	strict	multilabel	0	14704	0.0	0.0
 lectin_other	core_adhesion	mcor	other cestode	strict	primary	0	14704	0.0	0.0
-fn3_excl_onco_antigen	derived	mcor	other cestode	strict	multilabel	25	14704	17.002	25.331
-ALL_ADHESOME	all	mcor	other cestode	strict	genes	145	14704	98.613	146.92
+fn3_excl_onco_antigen	derived	mcor	other cestode	strict	multilabel	26	14704	17.682	26.344
+ALL_ADHESOME	all	mcor	other cestode	strict	genes	144	14704	97.933	145.907
 taeniid_onco_antigen	core_adhesion	sman	trematode	strict	multilabel	0	9896	0.0	0.0
 taeniid_onco_antigen	core_adhesion	sman	trematode	strict	primary	0	9896	0.0	0.0
 protocadherin	core_adhesion	sman	trematode	strict	multilabel	4	9896	4.042	4.841
@@ -1739,3 +1739,33 @@ lectin_other	core_adhesion	sscr	host	strict	multilabel	0	22800	0.0	0.0
 lectin_other	core_adhesion	sscr	host	strict	primary	0	22800	0.0	0.0
 fn3_excl_onco_antigen	derived	sscr	host	strict	multilabel	83	22800	36.404	37.291
 ALL_ADHESOME	all	sscr	host	strict	genes	748	22800	328.07	336.069
+oncA_like_FnIII_group	derived	tsol_wbps	Taeniidae	permissive	multilabel	18	12356	14.568	21.097
+oncA_like_FnIII_group	derived	tsol_wbps	Taeniidae	strict	multilabel	18	12356	14.568	21.097
+oncA_like_FnIII_group	derived	tsol_gb	Taeniidae (GenBank annot.)	permissive	multilabel	17	11854	14.341	22.002
+oncA_like_FnIII_group	derived	tsol_gb	Taeniidae (GenBank annot.)	strict	multilabel	17	11854	14.341	22.002
+oncA_like_FnIII_group	derived	tsag	Taeniidae	permissive	multilabel	70	13160	53.191	79.616
+oncA_like_FnIII_group	derived	tsag	Taeniidae	strict	multilabel	70	13160	53.191	79.616
+oncA_like_FnIII_group	derived	tasi	Taeniidae	permissive	multilabel	47	13322	35.28	53.037
+oncA_like_FnIII_group	derived	tasi	Taeniidae	strict	multilabel	47	13322	35.28	53.037
+oncA_like_FnIII_group	derived	tmul	Taeniidae	permissive	multilabel	89	12502	71.189	125.886
+oncA_like_FnIII_group	derived	tmul	Taeniidae	strict	multilabel	89	12502	71.189	125.886
+oncA_like_FnIII_group	derived	htae	Taeniidae	permissive	multilabel	19	11649	16.31	29.074
+oncA_like_FnIII_group	derived	htae	Taeniidae	strict	multilabel	19	11649	16.31	29.074
+oncA_like_FnIII_group	derived	emul	Taeniidae	permissive	multilabel	2	10663	1.876	2.486
+oncA_like_FnIII_group	derived	emul	Taeniidae	strict	multilabel	2	10663	1.876	2.486
+oncA_like_FnIII_group	derived	egra	Taeniidae	permissive	multilabel	13	9985	13.02	17.055
+oncA_like_FnIII_group	derived	egra	Taeniidae	strict	multilabel	13	9985	13.02	17.055
+oncA_like_FnIII_group	derived	hmic	other cestode	permissive	multilabel	0	10139	0.0	0.0
+oncA_like_FnIII_group	derived	hmic	other cestode	strict	multilabel	0	10139	0.0	0.0
+oncA_like_FnIII_group	derived	mcor	other cestode	permissive	multilabel	5	14704	3.4	5.066
+oncA_like_FnIII_group	derived	mcor	other cestode	strict	multilabel	5	14704	3.4	5.066
+oncA_like_FnIII_group	derived	sman	trematode	permissive	multilabel	0	9896	0.0	0.0
+oncA_like_FnIII_group	derived	sman	trematode	strict	multilabel	0	9896	0.0	0.0
+oncA_like_FnIII_group	derived	smed	free-living	permissive	multilabel	0	17294	0.0	0.0
+oncA_like_FnIII_group	derived	smed	free-living	strict	multilabel	0	17294	0.0	0.0
+oncA_like_FnIII_group	derived	mlig	free-living	permissive	multilabel	0	49013	0.0	0.0
+oncA_like_FnIII_group	derived	mlig	free-living	strict	multilabel	0	49013	0.0	0.0
+oncA_like_FnIII_group	derived	hsap	host	permissive	multilabel	0	20647	0.0	0.0
+oncA_like_FnIII_group	derived	hsap	host	strict	multilabel	0	20647	0.0	0.0
+oncA_like_FnIII_group	derived	sscr	host	permissive	multilabel	0	22800	0.0	0.0
+oncA_like_FnIII_group	derived	sscr	host	strict	multilabel	0	22800	0.0	0.0

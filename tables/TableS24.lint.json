@@ -1,0 +1,153 @@
+{
+ "table_id": "TableS24",
+ "title": "Per-gene TPM of the adhesion-domain genes of Taenia solium per stage group, with the egg RNA evidence class",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 168,
+   "n_columns": 12,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "family",
+    "gene",
+    "name",
+    "egg",
+    "cyst_noncultured",
+    "cyst_activated_6h_nonevaginated",
+    "cyst_evaginated_24-48h",
+    "cyst_evaginated_120h",
+    "vesicular_cyst_bladderwall",
+    "scolex",
+    "racemose_cyst_bladderwall",
+    "cyst_noncultured_china"
+   ],
+   "widths_mm": [
+    17.5,
+    10.7,
+    22.1,
+    28.6,
+    28.6,
+    28.6,
+    28.6,
+    26.1,
+    20.3,
+    27.0,
+    28.6
+   ]
+  }
+ ],
+ "n_rows": 168,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [
+  "stage_tsol"
+ ],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {
+   "a": "TPM withheld for 18 gene models whose WBPS19 transcript is contradicted by RNA or differs from the selected model; their spliced-read support per stage is in {ref:stage_tsol}."
+  },
+  "general": [
+   "TPM: transcripts per million, mean over the libraries of a stage group; rows are not compared between studies."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "adhesome_master",
+   "path": "results/integrated/tsol_adhesome_master.tsv",
+   "kind": "tsv",
+   "sha256": "76c896a54b7b0ef7a200df56ab6e9e0b8d974e5d9fa83f267ed971cf3c5d6143",
+   "mtime": "2026-12-13T11:05:07-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/04_build_master.py"
+  },
+  {
+   "name": "adhesome_counts_canonical",
+   "path": "results/integrated/adhesome_counts_canonical.tsv",
+   "kind": "tsv",
+   "sha256": "4492dd58201daf62c602e8f40ff4cdde314b48e57d81dc3be18e9352bf547ddf",
+   "mtime": "2026-12-13T11:04:56-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/11_integration/03_recompute_adhesome.py"
+  },
+  {
+   "name": "adhesion_families_config",
+   "path": "config/adhesion_families.tsv",
+   "kind": "tsv",
+   "sha256": "91bb6a9410bd4bbe5c2796c41fd00e639c9e7555a02cc93414a2cef9fdc58cb6",
+   "mtime": "2026-12-11T21:41:14-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "config (hand-curated; read by workflow/09_orthology/orthlib.py and module 08)"
+  },
+  {
+   "name": "gene_stage_summary",
+   "path": "results/expression/gene_stage_summary.tsv",
+   "kind": "tsv",
+   "sha256": "58a3929cac1b6996a4ec88fadfcc5d245c023d253b3a0928433522eb1f5cfba0",
+   "mtime": "2026-12-13T10:30:45-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/05_summarise.py"
+  },
+  {
+   "name": "egg_evidence_genes",
+   "path": "results/expression/egg_evidence_genes.tsv",
+   "kind": "tsv",
+   "sha256": "80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583",
+   "mtime": "2026-12-13T10:29:40-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/17_egg_evidence_classes.py"
+  },
+  {
+   "name": "rnaseq_samples",
+   "path": "manifests/rnaseq_samples.tsv",
+   "kind": "tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": "2026-12-11T23:33:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/06_expression/build_manifest.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:27-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS24.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

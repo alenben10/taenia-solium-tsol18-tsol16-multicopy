@@ -1,0 +1,5 @@
+snapshot_file	source	source_md5	source_mtime	content
+candidate_tiers.tsv	results/integrated/candidate_tiers.tsv	9cee7c3724d64f2054e29ea772967330	2026-12-11T22:00:29	full copy
+candidate_tier_counts.tsv	results/integrated/candidate_tier_counts.tsv	3f31e74ca63f93df9a5bbfee62898839	2026-12-11T22:00:29	full copy
+SYNTHESIS.md	results/integrated/SYNTHESIS.md	2d6763972e736513a611cfdc72adabb2	2026-12-11T22:00:31	full copy
+master_round0_model_columns.tsv	results/integrated/tsol_adhesome_master.tsv	5ffce18e725c29bd0c9b94c4847350f5	2026-12-11T22:00:29	columns: gene_id,locus_id_module10,named_antigen,model_used,model_quality_flags,protein_length,curated_protein_length,curated_sp,sp_deepsig,sp_tmbed,n_sp_tools,sp_call,gpi_call,topology_class,surface_candidate,sp_effective,surface_candidate_effective,oaf_loci_module10,oaf_existing_model_class,oaf_model_tier,oaf_locus_completeness,oaf_pseudogene_flag,host_similarity_class

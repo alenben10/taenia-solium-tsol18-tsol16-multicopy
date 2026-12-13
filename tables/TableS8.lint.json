@@ -1,0 +1,133 @@
+{
+ "table_id": "TableS8",
+ "title": "Family membership: gene models and loci of all gene sets and assemblies",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 2576,
+   "n_columns": 13,
+   "printed": "dictionary",
+   "excerpt": null,
+   "columns": [
+    "species",
+    "set",
+    "kind",
+    "id",
+    "cls",
+    "ntype",
+    "units",
+    "n_oaf",
+    "n_onca",
+    "m_oaf",
+    "m_onca",
+    "flag",
+    "where"
+   ],
+   "widths_mm": [
+    13.4,
+    23.6,
+    12.3,
+    20.6,
+    10.2,
+    33.2,
+    12.7,
+    14.7,
+    20.9,
+    25.3,
+    30.0,
+    18.4,
+    31.7
+   ]
+  }
+ ],
+ "n_rows": 2576,
+ "orientation": "landscape",
+ "long_form": true,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Membership table of this study (created 2026-12-13): 634 annotated gene models and 1,942 genome loci in the OAF, the oncA-like FnIII group or family-associated without FnIII unit; loci with generic FnIII units only, ambiguous FnIII units or no unit are not listed. sha256 of the gene-model table 7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549; of the locus table 5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c.",
+   "Class: one class per gene model or locus. OAF-only: at least one OAF unit, no oncA-like unit; mixed: units of both kinds; oncA-like only: oncA-like units, no OAF unit; family-associated, no FnIII unit: listed, never counted. 'OAF gene models' = OAF-only + mixed; 'oncA-like unit-bearing' = oncA-like only + mixed; the two numbers overlap by the mixed models and are never added.",
+   "Named type: the rule-based named type of the best OAF unit; 'divergent, nearest type X' for OAF units without a named type (nearest type by bit score), 'OAF, unnamed' where no nearest type is given. Margin: bit score of the best unit of the class minus that of the best unit of any other class (membership floor 32 bits, margin 10 bits). OAF, FnIII-like oncosphere-antigen family; FnIII, fibronectin type III.",
+   "Fragment flag: T. solium WBPS19 gene models only. Margins are computed for gene models only."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "family_membership",
+   "path": "config/frozen/family_membership.tsv",
+   "kind": "tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "family_loci_membership",
+   "path": "config/frozen/family_loci_membership.tsv",
+   "kind": "tsv",
+   "sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "freeze_version",
+   "path": "config/frozen/VERSION",
+   "kind": "json",
+   "sha256": "5f455d5098bd40bbbb9b663d341b9e3b702fadb3314ddf47295a94d70db8806e",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/lib/freeze_membership.py"
+  },
+  {
+   "name": "freeze_version",
+   "path": "config/frozen/VERSION",
+   "kind": "json",
+   "sha256": "5f455d5098bd40bbbb9b663d341b9e3b702fadb3314ddf47295a94d70db8806e",
+   "mtime": "2026-12-13T05:44:03-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/lib/freeze_membership.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:10-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ },
+ "xlsx": {
+  "file": "TableS8.xlsx",
+  "open_test": {
+   "ok": true,
+   "problems": []
+  }
+ }
+}

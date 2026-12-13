@@ -6,8 +6,8 @@ Inputs (all relative to the repository root):
   reviews/round1/triage/triage_final.tsv                  the 132 triaged points (id, final_decision, work_package, merged_with)
   reviews/round1/reviewer{1,2,3}/points.tsv               severity of each point
   results/integrated/key_numbers.tsv                      values of {{key}} placeholders (read only)
-  results/integrated/key_numbers_changes.tsv              {{old:key}} = round-0 value of a changed key
-  results/integrated/key_numbers_removed.tsv              {{removed:key}} = round-0 value of a removed key
+  results/integrated/key_numbers_changes_round0.tsv              {{old:key}} = round-0 value of a changed key
+  results/integrated/key_numbers_removed_round0.tsv              {{removed:key}} = round-0 value of a removed key
   workflow/11_integration/response_summary_template.md    template of the two-page response summary
   workflow/11_integration/response_allowlist.tsv          numbers-lint allow-list of that template (numbers_lint.py format)
 
@@ -28,7 +28,10 @@ Checks (any violation -> exit 1; template numbers-lint findings -> exit 3; allow
   * exactly the ids of the triage table, each once, in triage order;
   * reviewer / severity / final_decision / work_package / canonical_or_merged equal to the source tables;
   * status in the closed vocabulary and consistent with the decision; partly / deferred rows say what remains;
-  * every evidence path exists (glob patterns must match); no empty what_was_done or evidence;
+  * every evidence path exists (glob patterns must match); no empty what_was_done or evidence; an evidence path that is
+    written by a LATER step of run_all.sh (LATER_STEP_OUTPUTS: the integration manifests of 09 --manifest) is not
+    checked here - that step writes it in the same run (S3-01: a run from an empty output tree must not depend on a
+    previous run);
   * point_short <= 25 words; changed_conclusion starts with yes / no;
   * a merged point does not claim more than its canonical point (done > partly > deferred_round2);
   * the summary template passes the module-11 numbers lint and the rendered text passes its rendered-text check.
@@ -36,6 +39,8 @@ Reported, not enforced: the number of cells with literal (non-placeholder) numbe
 masking structural tokens such as 'round 1', referee ids and work-package names).
 
 CLI: python workflow/11_integration/12_render_response.py [--check-only] [--show-literals] [--root R]
+Output-root override (outroot.py): with the default root, the module's own outputs (results/integrated/..., the three
+response files, the manifests) are read from / written to ADHESOME_INTEGRATED_OUT when it is set.
 """
 from __future__ import annotations
 
@@ -51,6 +56,7 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import numbers_lint as nl  # noqa: E402
+import outroot  # noqa: E402
 
 ROOT = HERE.parents[1]
 SRC = "workflow/11_integration/response_to_reviewers.src.tsv"
@@ -58,13 +64,24 @@ TRIAGE = "reviews/round1/triage/triage_final.tsv"
 POINTS = ["reviews/round1/reviewer1/points.tsv", "reviews/round1/reviewer2/points.tsv",
           "reviews/round1/reviewer3/points.tsv"]
 KEYS = "results/integrated/key_numbers.tsv"
-KEYS_CHANGED = "results/integrated/key_numbers_changes.tsv"
-KEYS_REMOVED = "results/integrated/key_numbers_removed.tsv"
+KEYS_CHANGED = "results/integrated/key_numbers_changes_round0.tsv"
+KEYS_REMOVED = "results/integrated/key_numbers_removed_round0.tsv"
 TEMPLATE = "workflow/11_integration/response_summary_template.md"
 ALLOWLIST = "workflow/11_integration/response_allowlist.tsv"
 OUT = "reviews/round1/response_to_reviewers.tsv"
 COUNTS = "reviews/round1/response_status_counts.tsv"
 SUMMARY = "reviews/round1/response_summary.md"
+# evidence paths produced by a step that runs AFTER this one in run_all.sh (not checked here; S3-01)
+LATER_STEP_OUTPUTS = {"manifests/integration_outputs.tsv": "09_inventory_manifest.py --manifest",
+                      "manifests/integration_versions.tsv": "09_inventory_manifest.py --manifest"}
+
+
+def loc(root: Path, rel: str) -> Path:
+    """actual location of a repository-relative path: the module's outputs follow the output-root override when the
+    root is the repository itself (tests that pass their own root are unaffected)."""
+    if outroot.active() and Path(root).resolve() == ROOT.resolve():
+        return outroot.path(rel)
+    return Path(root) / rel
 
 COLUMNS = ["id", "reviewer", "severity", "point_short", "final_decision", "work_package", "canonical_or_merged",
            "status", "what_was_done", "result_in_brief", "evidence", "remaining", "changed_conclusion"]
@@ -126,10 +143,10 @@ def load_points(root: Path) -> dict:
 
 def load_keys(root: Path) -> dict:
     keys = {}
-    for r in read_tsv(root / KEYS):
+    for r in read_tsv(loc(root, KEYS)):
         keys[r["name"]] = r["value"]
     for ns, rel in (("old", KEYS_CHANGED), ("removed", KEYS_REMOVED)):
-        p = root / rel
+        p = loc(root, rel)
         if p.exists():
             for r in read_tsv(p):
                 keys[f"{ns}:{r['name']}"] = r["old_value"]
@@ -193,10 +210,12 @@ def check(rows: list[dict], triage: list[dict], points: dict, keys: dict, root: 
             if e.startswith("/") or ".." in Path(e).parts:
                 errs.append(f"{i}: evidence path must be repo-relative: {e}")
                 continue
+            if e in LATER_STEP_OUTPUTS:
+                continue
             if any(c in e for c in "*?["):
-                if not glob.glob(str(root / e)):
+                if not glob.glob(str(loc(root, e))):
                     errs.append(f"{i}: evidence glob matches nothing: {e}")
-            elif not (root / e).exists():
+            elif not loc(root, e).exists():
                 errs.append(f"{i}: evidence path does not exist: {e}")
         for col in COLUMNS:
             for m in PLACEHOLDER.finditer(r[col]):
@@ -262,7 +281,7 @@ def lint_keys(root: Path) -> dict:
     (quoted only here, never in key_numbers.tsv, so step 08 does not depend on step 11); 'pending' if absent."""
     names = ("files", "tokens", "claims_checked", "linked_ok", "linked_mismatch", "linked_mismatch_known", "anchor_missing",
              "flagged_unlinked")
-    p = root / LINT_SUMMARY
+    p = loc(root, LINT_SUMMARY)
     if not p.exists():
         return {f"summary_lint__{n}": "pending" for n in names}
     t = read_tsv(p)
@@ -408,10 +427,10 @@ def run(root: Path = ROOT, src: Path | None = None, out: Path | None = None, cou
         resolved.append(r2)
     cts = counts(resolved)
     if not check_only:
-        write_tsv(Path(out) if out else root / OUT, resolved, COLUMNS)
-        write_tsv(Path(counts_out) if counts_out else root / COUNTS, cts, ["dimension", "group", "status", "n"])
+        write_tsv(Path(out) if out else loc(root, OUT), resolved, COLUMNS)
+        write_tsv(Path(counts_out) if counts_out else loc(root, COUNTS), cts, ["dimension", "group", "status", "n"])
         if summary_text is not None:
-            p = Path(summary_out) if summary_out else root / SUMMARY
+            p = Path(summary_out) if summary_out else loc(root, SUMMARY)
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(summary_text, encoding="utf-8")
     say(f"rows: {len(rows)}; checks passed")

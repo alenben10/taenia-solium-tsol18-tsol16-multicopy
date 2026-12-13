@@ -27,7 +27,9 @@ import collections, csv, gzip, hashlib, itertools, re, subprocess, sys, time, ur
 from pathlib import Path
 
 root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2]
-ENVBIN = Path(os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-quant/bin"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env name from config/paths.yml, S3-23)
+ENVBIN = Path(_ap.env_bin("adhesome-quant"))
 D = root / "data/xspecies_expression"; W = D / "egra_check"; W.mkdir(exist_ok=True)
 OUT = root / "results/xspecies_expression"
 RUNS = [("SRR15522579", "adult"), ("SRR15522578", "oncosphere_activated (control)")]

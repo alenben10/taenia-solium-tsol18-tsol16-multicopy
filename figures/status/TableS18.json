@@ -1,0 +1,47 @@
+{
+ "product_id": "TableS18",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "large_family_share",
+   "path": "results/orthology/r2_large_family_share_oaf_table.tsv",
+   "kind": "tsv",
+   "sha256": "e4fcdb30a302cf4100ce4da7e6537b87af257c8db861ecf54027166bb4a3e563",
+   "mtime": "2026-12-13T10:32:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/25_r2_large_family_share_statement.py"
+  },
+  {
+   "name": "large_family_share_check",
+   "path": "results/orthology/r2_large_family_share_statement_check.tsv",
+   "kind": "tsv",
+   "sha256": "807534342cfc7fdfb8311a9dada83a61e381b950918a5220e1502a6f5b89e37f",
+   "mtime": "2026-12-13T10:32:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/25_r2_large_family_share_statement.py"
+  }
+ ],
+ "notes": [
+  "TableS18: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_large_family_share.py",
+ "time": "2026-12-13T11:20:16-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS18.docx",
+  "tables/TableS18.lint.json",
+  "tables/TableS18.md",
+  "tables/TableS18.tsv"
+ ],
+ "superseded": []
+}

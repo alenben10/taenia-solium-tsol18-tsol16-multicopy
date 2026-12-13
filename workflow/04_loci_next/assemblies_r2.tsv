@@ -1,0 +1,5 @@
+dataset	short	accession	assembly_label	genome	gff	gene_pfam	controls	pilot_contigs
+tsol_wbps	wbps	WBPS19 BioProject PRJNA170813	T. solium WBPS19 PRJNA170813 (Mexico isolate)	data/genomes/raw/wbps/taenia_solium.PRJNA170813.WBPS19.genomic.fa.gz	data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz	results/domains/tsol_wbps.pfam.tsv	default	data/search_validation/pilot/pilot_contigs.txt
+tsol_mex	mex	GCA_001870725.1	T. solium Mexico GenBank (FCS-cleaned)	data/genomes/tsol_mex.GCA_001870725.1.fcs_clean.fna.gz	data/annotation/raw/ncbi/GCA_001870725.1/GCA_001870725.1_MEX_genome_complete.1-6-13_genomic.gff.gz	none	none	none
+tsol_hua	hua	GCA_002082475.1	T. solium Huancayo, Peru (FCS-cleaned)	data/genomes/tsol_hua.GCA_002082475.1.fcs_clean.fna.gz	none	none	none	none
+tsol_pun	pun	GCA_002221735.1	T. solium Puno, Peru (FCS-cleaned)	data/genomes/tsol_pun.GCA_002221735.1.fcs_clean.fna.gz	none	none	none	none

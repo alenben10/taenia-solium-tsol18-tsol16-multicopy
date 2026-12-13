@@ -42,7 +42,12 @@ def test_plugin_keys_and_columns():
     assert set(g.gene_id) == set(U.gene_id)            # every WBPS family gene (incl. family_associated_noFnIII)
     assert l_.locus_id_module10.str.startswith("tsol_wbps:").all()
     assert set(g.model_selected_source) | set(l_.model_selected_source) <= {
-        "WBPS", "curated", "locus_model", "read_corrected_automatic", "hybrid_automatic"}
+        "WBPS", "curated", "locus_model", "read_corrected_automatic", "hybrid_automatic",
+        # round 2 (gene-model plug-in e17): joined / fragment / completed models
+        "round2_joined", "round2_fragment", "round2_completed_from_other_assembly"}
+    nocall = pd.concat([g, l_])
+    nocall = nocall[nocall.sp_call_selected.isin(["not_called_fragment", "not_presented_unresolved"])]
+    assert (nocall.n_tm_selected.astype(str) == nocall.sp_call_selected).all()   # marker kept, no number invented
 
 
 @needs_master
@@ -52,14 +57,27 @@ def test_named_cases_in_master():
     t18 = G.loc["TsM_000390400"]
     assert t18.model_used == "curated:tsol_wbps:L050" and t18.model_selected_source == "curated"
     assert t18.model_evidence_class == "RNA_supported" and int(float(t18.protein_length_effective)) == 130
-    for g in ("TsM_000120000", "TsM_000334200"):
-        r = G.loc[g]
-        assert r.model_selected_source == "hybrid_automatic" and r.needs_manual_review == "yes", g
-        assert r.topology_class_effective == "gpi_anchored" and "GPI-anchored" in r.secretion_prediction_effective, g
-        assert r.wbps19_columns_caveat != "", g
+    S = pd.read_csv(I.INPUTS["wpe_selection"][0], sep="\t", dtype=str, keep_default_na=False).set_index("unit_id")
+    # L060: the hybrid model (curated 5' part + RNA-supported final WBPS19 exon), predicted GPI-anchored
+    r = G.loc["TsM_000334200"]
+    assert r.model_selected_source == "hybrid_automatic" and r.needs_manual_review == "yes"
+    assert r.topology_class_effective == "gpi_anchored" and "GPI-anchored" in r.secretion_prediction_effective
+    assert r.wbps19_columns_caveat != ""
+    # round 2: L084 / TsM_000120000 is a proven 3' fragment of a gene split across contigs - NO signal-peptide,
+    # GPI or topology value anywhere in the master (triage section 8), and never "restored"
+    r = G.loc["TsM_000120000"]
+    assert r.model_used == S.model_selected["TsM_000120000"] and r.model_selected_source == "round2_fragment"
+    assert r.topology_class_effective == "not_called_fragment" and r.sp_effective == "not_called_fragment"
+    assert r.secretion_prediction_effective.startswith("not_called_fragment")
+    assert not re.search(r"predicted (secreted|GPI)", r.secretion_prediction_effective)
+    assert r.surface_candidate_effective in ("not_called_fragment", "not_applicable")
+    # round 2: TsM_000085200 carries the joined model (5' end unresolved, not a protein prediction)
     r = G.loc["TsM_000085200"]
-    assert r.model_used == "WBPS:TsM_000085200" and r.model_support_strength == "marginal_only"
-    assert r.selected_protein_differs_from_wbps19 == "no" and r.wbps19_columns_caveat == ""
+    assert r.model_used == S.model_selected["TsM_000085200"] and r.model_used.startswith("r2:joined:")
+    assert r.model_support_strength == S.model_support_strength["TsM_000085200"]
+    assert r.selected_protein_differs_from_wbps19 == "yes" and r.wbps19_columns_caveat != ""
+    assert r.secretion_prediction_effective.startswith("not presented")
+    assert not M.apply(lambda x: x.astype(str).str.contains(r"\brestored\b", regex=True)).any().any()
 
 
 @needs_master

@@ -1,0 +1,165 @@
+figure	panel	element	contig	intron_start	intron_end	models_with_intron	stage_group	stage_label	unique_spliced_fragments	model	model_id	start_bp	end_bp	protein_length_aa	style	introns_supported	introns_of_model	fragments_on_unsupported_introns	unsupported_introns	intron_index	pooled_unique_spliced_fragments	supported_by_spliced_reads	window_start	window_end	acceptor	n_libraries	depth	full_depth	depth_million_pairs	unit_id	type_class	rnaseq_fragments_spanning_join	rnaseq_fragments_covering	block_length_bp	row_group	gene_id	locus_ids	named_type	r2_within_contig_class	r2_evidence_class	display_class	fragment_flag	fragment_outline	joined_by_transcript	contig_edge	gene_group_id	name	n_row	n_class_tiles	n_class_oaf_models	n_OAF_annotated_gene_models	n_fragment_outline_tiles	n_fragment_outline_oaf_models	n_joined_by_transcript_tiles	n_contig_edge_tiles
+Fig6	A	junction, stage row	contig_01408	1895.0	2087.0	curated;WBPS19;GenBank	egg	egg, stool-derived	271.0																																														
+Fig6	A	junction, stage row	contig_01408	1895.0	2087.0	curated;WBPS19;GenBank	cyst_evaginated_24-48h	cysticercus, evaginated, 24–48 h	0.0																																														
+Fig6	A	junction, stage row	contig_01408	1895.0	2087.0	curated;WBPS19;GenBank	cyst_evaginated_120h	cysticercus, evaginated, 120 h	0.0																																														
+Fig6	A	junction, stage row	contig_01408	2394.0	2951.0	curated	egg	egg, stool-derived	3264.0																																														
+Fig6	A	junction, stage row	contig_01408	2394.0	2951.0	curated	cyst_evaginated_24-48h	cysticercus, evaginated, 24–48 h	1.0																																														
+Fig6	A	junction, stage row	contig_01408	2394.0	2951.0	curated	cyst_evaginated_120h	cysticercus, evaginated, 120 h	0.0																																														
+Fig6	A	junction, stage row	contig_01408	3007.0	3084.0	WBPS19	egg	egg, stool-derived	4008.0																																														
+Fig6	A	junction, stage row	contig_01408	3007.0	3084.0	WBPS19	cyst_evaginated_24-48h	cysticercus, evaginated, 24–48 h	1.0																																														
+Fig6	A	junction, stage row	contig_01408	3007.0	3084.0	WBPS19	cyst_evaginated_120h	cysticercus, evaginated, 120 h	1.0																																														
+Fig6	A	junction, stage row	contig_01408	3011.0	3084.0	no model	egg	egg, stool-derived	440.0																																														
+Fig6	A	junction, stage row	contig_01408	3011.0	3084.0	no model	cyst_evaginated_24-48h	cysticercus, evaginated, 24–48 h	0.0																																														
+Fig6	A	junction, stage row	contig_01408	3011.0	3084.0	no model	cyst_evaginated_120h	cysticercus, evaginated, 120 h	0.0																																														
+Fig6	A	exon	contig_01408							curated	curated:tsol_wbps:L050	1843.0	1894.0	130.0	supported																																								
+Fig6	A	exon	contig_01408							curated	curated:tsol_wbps:L050	2088.0	2393.0	130.0	supported																																								
+Fig6	A	exon	contig_01408							curated	curated:tsol_wbps:L050	2952.0	2986.0	130.0	supported																																								
+Fig6	A	exon	contig_01408							WBPS19	WBPS:TsM_000390400	1843.0	1894.0	151.0	rival																																								
+Fig6	A	exon	contig_01408							WBPS19	WBPS:TsM_000390400	2088.0	2393.0	151.0	rival																																								
+Fig6	A	exon	contig_01408							WBPS19	WBPS:TsM_000390400	2957.0	3006.0	151.0	rival																																								
+Fig6	A	exon	contig_01408							WBPS19	WBPS:TsM_000390400	3085.0	3132.0	151.0	rival																																								
+Fig6	A	exon	contig_01408							GenBank	TSMEX_007196	1843.0	1894.0	434.0	rival																																								
+Fig6	A	exon	contig_01408							GenBank	TSMEX_007196	2088.0	2413.0	434.0	rival																																								
+Fig6	A	exon	contig_01408							GenBank	TSMEX_007196	12618.0	12717.0	434.0	rival																																								
+Fig6	A	exon	contig_01408							GenBank	TSMEX_007196	12774.0	13140.0	434.0	rival																																								
+Fig6	A	exon	contig_01408							GenBank	TSMEX_007196	13879.0	14196.0	434.0	rival																																								
+Fig6	A	exon	contig_01408							GenBank	TSMEX_007196	15008.0	15153.0	434.0	rival																																								
+Fig6	A	model score								curated	curated:tsol_wbps:L050			130.0		2.0	2.0	0.0																																					
+Fig6	A	model score								WBPS19	WBPS:TsM_000390400			151.0		2.0	3.0	0.0	2																																				
+Fig6	A	model score								GenBank	TSMEX_007196			434.0		1.0	5.0	1.0	2,3,4,5																																				
+Fig6	A	model intron		1895.0	2087.0					curated	curated:tsol_wbps:L050									1.0	271.0	True																																	
+Fig6	A	model intron		2394.0	2951.0					curated	curated:tsol_wbps:L050									2.0	3265.0	True																																	
+Fig6	A	model intron		1895.0	2087.0					WBPS19	WBPS:TsM_000390400									1.0	271.0	True																																	
+Fig6	A	model intron		2394.0	2956.0					WBPS19	WBPS:TsM_000390400									2.0	0.0	False																																	
+Fig6	A	model intron		3007.0	3084.0					WBPS19	WBPS:TsM_000390400									3.0	4010.0	True																																	
+Fig6	A	model intron		1895.0	2087.0					GenBank	TSMEX_007196									1.0	271.0	True																																	
+Fig6	A	model intron		2414.0	12617.0					GenBank	TSMEX_007196									2.0	0.0	False																																	
+Fig6	A	model intron		12718.0	12773.0					GenBank	TSMEX_007196									3.0	0.0	False																																	
+Fig6	A	model intron		13141.0	13878.0					GenBank	TSMEX_007196									4.0	1.0	False																																	
+Fig6	A	model intron		14197.0	15007.0					GenBank	TSMEX_007196									5.0	0.0	False																																	
+Fig6	A inset	junction		2394.0	2951.0					curated											3265.0		2940.0	3090.0	2951.0																														
+Fig6	A inset	junction		2394.0	2956.0					WBPS19											0.0		2940.0	3090.0	2956.0																														
+Fig6	A inset	junction		3007.0	3084.0					WBPS19											4010.0		2940.0	3090.0	3084.0																														
+Fig6	A inset	junction		3011.0	3084.0					no model											440.0		2940.0	3090.0	3084.0																														
+Fig6	A inset	true stop (end of the selected CDS)										2984.0	2986.0																																										
+Fig6	A inset	3'-UTR introns										3007.0	3084.0																																										
+Fig6	A	libraries per stage group					cyst_evaginated_120h																			6.0	first_10M_pairs	False	10.0																										
+Fig6	A	libraries per stage group					cyst_evaginated_24-48h																			6.0	first_10M_pairs	False	10.0																										
+Fig6	A	libraries per stage group					egg																			2.0	full_depth_existing_bam	True																											
+Fig6	B	exon	contig_01079							r2:joined:TsM_000085200+TsM_000120000:GU338867_type		24328.0	24580.0		supported															TsM_000085200	divergent, nearest type Tso31																								
+Fig6	B	exon	contig_01079							r2:joined:TsM_000085200+TsM_000120000:GU338867_type		24804.0	25121.0		supported															TsM_000085200	divergent, nearest type Tso31																								
+Fig6	B	exon	contig_02710							r2:TsM_000120000:3prime_fragment_FnIII_tail		1695.0	2004.0		supported															TsM_000120000	divergent, nearest type 45W																								
+Fig6	B	exon	contig_02710							r2:TsM_000120000:3prime_fragment_FnIII_tail		2223.0	2537.0		supported															TsM_000120000	divergent, nearest type 45W																								
+Fig6	B	exon	contig_08084							r2:partial:contig_08084+TsM_000120000:GT892185_type		388.0	707.0		supported																divergent, nearest type 45W																								
+Fig6	B	exon	contig_01878							revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060		5158.0	5227.0		supported															TsM_000334200	divergent, nearest type 45W																								
+Fig6	B	exon	contig_01878							revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060		7036.0	7350.0		supported															TsM_000334200	divergent, nearest type 45W																								
+Fig6	B	exon	contig_01878							revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060		7570.0	7664.0		supported															TsM_000334200	divergent, nearest type 45W																								
+Fig6	B	mRNA alignment block	contig_01079							GU338867.1		25066.0	25121.0																			0.0	0.0																						
+Fig6	B	mRNA alignment block	contig_02710							GU338867.1		2223.0	2537.0																			0.0	0.0																						
+Fig6	B	mRNA alignment block	contig_02710							GU338867.1		1695.0	2004.0																			0.0	0.0																						
+Fig6	B	EST alignment block	contig_01079							GT892870.1		25066.0	25121.0																			0.0	0.0																						
+Fig6	B	EST alignment block	contig_02710							GT892870.1		2223.0	2537.0																			0.0	0.0																						
+Fig6	B	EST alignment block	contig_02710							GT892870.1		1884.0	2004.0																			0.0	0.0																						
+Fig6	B	EST alignment block	contig_08084							GT892185.1		386.0	692.0																			0.0	59.0																						
+Fig6	B	EST alignment block	contig_02710							GT892185.1		2276.0	2537.0																			0.0	59.0																						
+Fig6	B	EST alignment block	contig_01878							GT892284.1		5159.0	5227.0																																										
+Fig6	B	EST alignment block	contig_01878							GT892284.1		7036.0	7350.0																																										
+Fig6	B	EST alignment block	contig_01878							GT892284.1		7570.0	7696.0																																										
+Fig6	B	aligned block joining the two fragments	contig_01079									25066.0	25121.0																					56.0																					
+Fig6	B	junction	contig_01079	24581.0	24803.0																0.0																																		
+Fig6	B	junction	contig_02710	1810.0	1901.0																496.0																																		
+Fig6	B	junction	contig_02710	2005.0	2222.0																364.0																																		
+Fig6	B	junction	contig_01878	5228.0	7035.0																0.0																																		
+Fig6	B	junction	contig_01878	7351.0	7569.0																280.0																																		
+Fig6	C	tile																												TsM_000390400					OAF_only	TsM_000390400	tsol_wbps:L050	18K	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG015	TSOL18	39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000130200					OAF_only	TsM_000130200	tsol_wbps:L079	16K	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG004	TSOL16A	39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001089500					OAF_only	TsM_001089500	tsol_wbps:L011	45W_d2	RNA_supported_partial	fragment_of_gene_split_across_contigs	RNA-supported in part	proven_by_transcript	True	True	True	GG049	TSO45-4	39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000203200					OAF_only	TsM_000203200	tsol_wbps:L012	Tso31_d2	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG007	Tso31	39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000085200					OAF_only	TsM_000085200	tsol_wbps:L028	divergent_unnamed	RNA_supported_complete	fragment_of_gene_split_across_contigs	RNA-supported	proven_by_transcript	True	True	False	GG002	Tsol15	39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000120000					OAF_only	TsM_000120000	tsol_wbps:L084	divergent_unnamed	RNA_supported_partial	fragment_of_gene_split_across_contigs	RNA-supported in part	proven_by_transcript	True	True	False	GG002	Tsol15	39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000794200					OAF_only	TsM_000794200	tsol_wbps:L014	45W_d1	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG031		39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001089600					OAF_only	TsM_001089600	tsol_wbps:L047	45W_d2	homology_only	homology_only	homology only	none	False	False	False	GG050		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000195700					OAF_only	TsM_000195700	tsol_wbps:L029	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG005		39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000334200					OAF_only	TsM_000334200	tsol_wbps:L060	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG012		39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000406700					OAF_only	TsM_000406700	tsol_wbps:O162	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG016		39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000621200					OAF_only	TsM_000621200	tsol_wbps:O175	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG026		39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000778800					OAF_only	TsM_000778800	tsol_wbps:L021	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG030		39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000833000					OAF_only	TsM_000833000	tsol_wbps:L122	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG034		39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001169900					OAF_only	TsM_001169900	tsol_wbps:L078	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG053		39.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000819700					OAF_only	TsM_000819700	tsol_wbps:L111	divergent_unnamed	RNA_supported_partial	fragment_of_gene_split_across_contigs	RNA-supported in part	proven_by_transcript	True	True	True	GG033		39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000955400					OAF_only	TsM_000955400	tsol_wbps:O167	divergent_unnamed	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG040		39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001033600					OAF_only	TsM_001033600	tsol_wbps:L077	divergent_unnamed	RNA_supported_partial	fragment_of_gene_split_across_contigs	RNA-supported in part	probable	True	False	True	GG044		39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001064500					OAF_only	TsM_001064500	tsol_wbps:L019	divergent_unnamed	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG045		39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001221200					OAF_only	TsM_001221200	tsol_wbps:O163	divergent_unnamed	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG059		39.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000303600					OAF_only	TsM_000303600	tsol_wbps:S001	divergent_unnamed	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG009		39.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000742100					OAF_only	TsM_000742100	tsol_wbps:L022	divergent_unnamed	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG029		39.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000912200					OAF_only	TsM_000912200	tsol_wbps:L033;tsol_wbps:L034	divergent_unnamed	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG039		39.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001003000					OAF_only	TsM_001003000	tsol_wbps:L093	divergent_unnamed	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG042		39.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001033500					OAF_only	TsM_001033500	tsol_wbps:L076	divergent_unnamed	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG043		39.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001066600					OAF_only	TsM_001066600	tsol_wbps:O170	divergent_unnamed	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG046		39.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000203100					OAF_only	TsM_000203100	tsol_wbps:L013;tsol_wbps:O157	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG006		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000383800					OAF_only	TsM_000383800	tsol_wbps:L001	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG013		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000655300					OAF_only	TsM_000655300	tsol_wbps:L027	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG027		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000704700					OAF_only	TsM_000704700	tsol_wbps:L066	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG028		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000885400					OAF_only	TsM_000885400	tsol_wbps:L038	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG037		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001069200					OAF_only	TsM_001069200	tsol_wbps:L088	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG047		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001083500					OAF_only	TsM_001083500	tsol_wbps:L030	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG048		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001171300					OAF_only	TsM_001171300	tsol_wbps:L023	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG054		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001192600					OAF_only	TsM_001192600	tsol_wbps:L048	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG056		39.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000121200					OAF_only	TsM_000121200	tsol_wbps:L062	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	possible_contig_edge_only	False	False	True	GG003		39.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000808400					OAF_only	TsM_000808400	tsol_wbps:L086	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG032		39.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001163500					OAF_only	TsM_001163500	tsol_wbps:O181	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG052		39.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001215100					OAF_only	TsM_001215100	tsol_wbps:L141	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	possible_contig_edge_only	False	False	True	GG058		39.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L119					loci		tsol_wbps:L119	45W_d1	RNA_supported_partial	fragment_of_gene_split_across_contigs	RNA-supported in part	proven_by_transcript	True	True	False	GG020	TSO45-1	35.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L106					loci		tsol_wbps:L106	divergent_unnamed	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG080		35.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L056					loci		tsol_wbps:L056	divergent_unnamed	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG066		35.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L064					loci		tsol_wbps:L064	divergent_unnamed	RNA_supported_partial	fragment_of_gene_split_across_contigs	RNA-supported in part	probable	True	False	True	GG067		35.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L065					loci		tsol_wbps:L065	divergent_unnamed	contradicted	fragment_of_gene_split_across_contigs	contradicted by RNA	probable	True	False	True	GG068		35.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L147					loci		tsol_wbps:L147	divergent_unnamed	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG092		35.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L007					loci		tsol_wbps:L007	divergent_unnamed	homology_only	fragment_of_gene_split_across_contigs	homology only	probable	True	False	True	GG060		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L018					loci		tsol_wbps:L018	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG061		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L020					loci		tsol_wbps:L020	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG062		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L052					loci		tsol_wbps:L052	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG065		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L069					loci		tsol_wbps:L069	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG069		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L072					loci		tsol_wbps:L072	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG070		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L080					loci		tsol_wbps:L080	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG071		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L092					loci		tsol_wbps:L092	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG074		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L098					loci		tsol_wbps:L098	divergent_unnamed	homology_only	fragment_of_gene_split_across_contigs	homology only	probable	True	False	True	GG075		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L099					loci		tsol_wbps:L099	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG076		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L100					loci		tsol_wbps:L100	divergent_unnamed	homology_only	homology_only	homology only	possible_contig_edge_only	False	False	True	GG077		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L104					loci		tsol_wbps:L104	divergent_unnamed	homology_only	homology_only	homology only	possible_contig_edge_only	False	False	True	GG078		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L107					loci		tsol_wbps:L107	divergent_unnamed	homology_only	fragment_of_gene_split_across_contigs	homology only	probable	True	False	True	GG081		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L112					loci		tsol_wbps:L112	divergent_unnamed	homology_only	homology_only	homology only	possible_contig_edge_only	False	False	True	GG083		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L118					loci		tsol_wbps:L118	divergent_unnamed	homology_only	fragment_of_gene_split_across_contigs	homology only	probable	True	False	True	GG085		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L127					loci		tsol_wbps:L127	divergent_unnamed	homology_only	homology_only	homology only	possible_contig_edge_only	False	False	True	GG088		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L134					loci		tsol_wbps:L134	divergent_unnamed	homology_only	fragment_of_gene_split_across_contigs	homology only	probable	True	False	True	GG091		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L148					loci		tsol_wbps:L148	divergent_unnamed	homology_only	homology_only	homology only	possible_contig_edge_only	False	False	True	GG093		35.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L039					loci		tsol_wbps:L039	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG063		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L046					loci		tsol_wbps:L046	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG064		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L083					loci		tsol_wbps:L083	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG072		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L085					loci		tsol_wbps:L085	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG073		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L105					loci		tsol_wbps:L105	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG079		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L108					loci		tsol_wbps:L108	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG082		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L114					loci		tsol_wbps:L114	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG084		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L124					loci		tsol_wbps:L124	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	possible_contig_edge_only	False	False	True	GG086		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L126					loci		tsol_wbps:L126	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	possible_contig_edge_only	False	False	True	GG087		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L130					loci		tsol_wbps:L130	divergent_unnamed	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	possible_contig_edge_only	False	False	True	GG089		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												tsol_wbps:L131					loci		tsol_wbps:L131	divergent_unnamed	single_exon_not_assessable	fragment_of_gene_split_across_contigs	single exon, not assessable	probable	True	False	True	GG090		35.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000495600					mixed	TsM_000495600	tsol_wbps:L042	divergent_unnamed	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG018		3.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001105300					mixed	TsM_001105300	tsol_wbps:L096;tsol_wbps:L097	divergent_unnamed	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG051		3.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000855200					mixed	TsM_000855200	tsol_wbps:L053;tsol_wbps:O172	divergent_unnamed	homology_only	homology_only	homology only	none	False	False	False	GG035		3.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000321800					oncA_only	TsM_000321800	tsol_wbps:L026	not_applicable_no_OAF_unit	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG011		15.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000580600					oncA_only	TsM_000580600	tsol_wbps:L087	not_applicable_no_OAF_unit	RNA_supported_complete	RNA_supported_complete	RNA-supported	none	False	False	False	GG025		15.0	14.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000905300					oncA_only	TsM_000905300	tsol_wbps:L015	not_applicable_no_OAF_unit	RNA_supported_partial	RNA_supported_partial	RNA-supported in part	none	False	False	False	GG038		15.0	14.0	10.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000385700					oncA_only	TsM_000385700	tsol_wbps:L113	not_applicable_no_OAF_unit	contradicted	contradicted	contradicted by RNA	none	False	False	False	GG014		15.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000551300					oncA_only	TsM_000551300	tsol_wbps:L074	not_applicable_no_OAF_unit	contradicted	fragment_of_gene_split_across_contigs	contradicted by RNA	probable	True	False	True	GG021		15.0	10.0	6.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000058400					oncA_only	TsM_000058400	tsol_wbps:L003	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	none	False	False	False	GG001		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000408700					oncA_only	TsM_000408700	tsol_wbps:L049	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	none	False	False	False	GG017		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000497000					oncA_only	TsM_000497000	tsol_wbps:L006	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	none	False	False	False	GG019		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000551900					oncA_only	TsM_000551900	tsol_wbps:O182	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	possible_contig_edge_only	False	False	True	GG022		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000552000					oncA_only	TsM_000552000	tsol_wbps:L072;tsol_wbps:L073	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	none	False	False	False	GG023		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000574100					oncA_only	TsM_000574100	tsol_wbps:L041	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	possible_contig_edge_only	False	False	True	GG024		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000881300					oncA_only	TsM_000881300	tsol_wbps:L091	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	none	False	False	False	GG036		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001183600					oncA_only	TsM_001183600	tsol_wbps:L063	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	none	False	False	False	GG055		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_001204400					oncA_only	TsM_001204400	tsol_wbps:L008	not_applicable_no_OAF_unit	homology_only	homology_only	homology only	none	False	False	False	GG057		15.0	38.0	11.0	42.0	15.0	5.0	5.0	24.0
+Fig6	C	tile																												TsM_000958000					oncA_only	TsM_000958000	tsol_wbps:L152	not_applicable_no_OAF_unit	single_exon_not_assessable	single_exon_not_assessable	single exon, not assessable	none	False	False	False	GG041		15.0	16.0	4.0	42.0	15.0	5.0	5.0	24.0

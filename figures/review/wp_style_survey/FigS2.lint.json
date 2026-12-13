@@ -1,0 +1,234 @@
+{
+ "figure_id": "FigS2",
+ "script": "workflow/18_figures/figS2_boundary_band.py",
+ "script_sha256": "7c4b1487607e6e3eed03fcecd68e1e250a8aeb6c06b4a4632bf5ec420304eda0",
+ "width_mm": 170.0,
+ "height_mm": 190.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'margin 10 bits (frozen margin)'",
+   "message": "process_word: \"frozen margin\" in \"margin 10 bits (frozen margin)\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'margin 10 bits (frozen margin)'",
+   "message": "names: \"frozen margin\" in \"margin 10 bits (frozen margin)\": write \"rule used in this study / rule floor\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'frozen rule: floor 32, margin 10 bits'",
+   "message": "internal_id: \"frozen rule\" in \"frozen rule: floor 32, margin 10 bits\": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+  },
+  {
+   "level": "error",
+   "rule": "10 wording",
+   "artist": "Text 'frozen rule: floor 32, margin 10 bits'",
+   "message": "process_word: \"frozen rule\" in \"frozen rule: floor 32, margin 10 bits\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'frozen rule: floor 32, margin 10 bits'",
+   "message": "names: \"frozen rule\" in \"frozen rule: floor 32, margin 10 bits\": write \"rule used in this study / rule floor\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-position",
+   "artist": "key at 'outside center left'",
+   "message": "a key stands below or right of the panel it explains (STYLE_AMENDMENTS 10)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 53 x 33 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "4 marker-shape",
+   "artist": "Line2D [$\\mathit{Hymenolepis\\ microstoma}$ unit]",
+   "message": "'^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text '$\\\\mathit{Hymenolepis\\\\ diminuta}$ (WBPS19'",
+   "message": "text within 1.0 mm of the page edge (at 148, 59 mm)"
+  },
+  {
+   "level": "warning",
+   "rule": "10 data-wording",
+   "artist": "column 'feature'",
+   "message": "value 'frozen rule': process_word: \"frozen rule\" in \"frozen rule\": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+  }
+ ],
+ "n_errors": 28,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": 1797098435.1078317
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_member_robustness.tsv",
+   "sha256": "20d6040a3fb7b1cbf4f902e074115ac8e3e1b2c808e13735ea7e963476fd32b6",
+   "mtime": 1797098435.4507747
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": 1797098419.922193
+  }
+ ],
+ "files": {
+  "data": "FigS2_data.tsv",
+  "pdf": "FigS2.pdf",
+  "svg": "FigS2.svg",
+  "png": "FigS2.png",
+  "tif": "FigS2.tif"
+ },
+ "data_sha256": "1026437de90e3b16ce0d8c7c0f7ff5207517b235d7f822418517560c3b3d681e",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS2.grey.png",
+  "protan": "previews/FigS2.protan.png",
+  "deutan": "previews/FigS2.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

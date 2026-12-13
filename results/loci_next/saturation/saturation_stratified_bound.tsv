@@ -1,0 +1,33 @@
+dataset	row_type	stratum	hit_class	census	n_sampled	N_population	n_orfs_lost_any	lost_hsps	lost_hsps_bits_ge63	lost_hsps_fixed_anchor	n_orfs_lost_anchor	best_lost_bits	ub95_frac	ub95_orfs	est_orfs	N_sampled_strata	ub95_frac_of_sampled_strata	pass1_rows_not_reproduced	n_runs
+tsol_wbps	stratum	saturated	saturated_control	False	10	1311	8	14126	1319	1260	1	81.0	0.394163	516.75	131.1			0	1
+tsol_wbps	stratum	nb_acc	with_hits	True	45	45	0	0	0	0	0		0.0	0.0	0.0			0	2
+tsol_wbps	stratum	nb_rank	with_hits	True	464	464	62	109	1	0	0	70.0	0.0	0.0	0.0			0	3
+tsol_wbps	stratum	acc100_999_deep	with_hits	False	105	219	4	4	0	0	0	51.0	0.028128	6.16	0.0			0	3
+tsol_wbps	stratum	acc10_99_deep	with_hits	False	95	290	10	11	0	0	0	47.0	0.031042	9.0	0.0			0	3
+tsol_wbps	stratum	acc1_9_deep	with_hits	False	95	129	5	7	0	0	0	59.0	0.031042	4.0	0.0			0	3
+tsol_wbps	stratum	acc100_999_shallow	with_hits	False	65	323	0	0	0	0	0		0.045042	14.55	0.0			0	2
+tsol_wbps	stratum	acc10_99_shallow	with_hits	False	105	3898	2	5	0	0	0	55.0	0.028128	109.64	0.0			0	2
+tsol_wbps	stratum	acc1_9_shallow	with_hits	False	125	17242	0	0	0	0	0		0.023681	408.31	0.0			0	2
+tsol_wbps	stratum	hitless	hitless	False	1000	2464666	0	0	0	0	0		0.002991	7372.43	0.0			0	2
+tsol_mex	stratum	saturated	saturated_control	False	5	1657	4	10476	27	27	1	74.0	0.657408	1089.33	331.4			0	1
+tsol_mex	stratum	nb_acc	with_hits	True	49	49	0	0	0	0	0		0.0	0.0	0.0			0	1
+tsol_mex	stratum	nb_rank	with_hits	True	525	525	101	221	21	20	15	98.0	0.028571	15.0	15.0			0	1
+tsol_mex	stratum	acc100_999_deep	with_hits	False	50	239	4	10	2	2	1	75.0	0.091398	21.84	4.78			0	1
+tsol_mex	stratum	acc10_99_deep	with_hits	False	50	369	6	7	1	1	1	73.0	0.091398	33.73	7.38			0	1
+tsol_mex	stratum	acc1_9_deep	with_hits	False	50	136	4	5	0	0	0	52.0	0.058155	7.91	0.0			0	1
+tsol_mex	stratum	acc100_999_shallow	with_hits	False	50	386	0	0	0	0	0		0.058155	22.45	0.0			0	1
+tsol_mex	stratum	acc10_99_shallow	with_hits	False	50	4305	2	7	2	2	2	79.0	0.120614	519.24	172.2			0	1
+tsol_mex	stratum	acc1_9_shallow	with_hits	False	50	18035	0	0	0	0	0		0.058155	1048.83	0.0			0	1
+tsol_mex	stratum	hitless	hitless	False	500	2617927	0	0	0	0	0		0.005974	15638.32	0.0			0	1
+tsol_wbps	total_stratified	TOTAL_with_hits	with_hits	False	1099	22610	83	136	1	0	0	70.0	0.024399	551.66	0.0	22101.0	0.024961	0	3
+tsol_wbps	pooled_naive	POOLED_NAIVE_with_hits	with_hits	False	1099	22610	83	136	1	0	0	70.0	0.002722	61.55		22101.0	0.024961	0	3
+tsol_wbps	total_stratified	TOTAL_hitless	hitless	False	1000	2464666	0	0	0	0	0		0.002991	7372.43	0.0	2464666.0	0.002991	0	2
+tsol_wbps	pooled_naive	POOLED_NAIVE_hitless	hitless	False	1000	2464666	0	0	0	0	0		0.002991	7372.43		2464666.0	0.002991	0	2
+tsol_wbps	total_stratified	TOTAL_all_not_saturated	all_not_saturated	False	2099	2487276	83	136	1	0	0	70.0	0.003186	7924.09	0.0	2486767.0	0.003187	0	3
+tsol_wbps	pooled_naive	POOLED_NAIVE_all_not_saturated	all_not_saturated	False	2099	2487276	83	136	1	0	0	70.0	0.001426	3547.36		2486767.0	0.003187	0	3
+tsol_mex	total_stratified	TOTAL_with_hits	with_hits	False	874	24044	117	250	26	25	19	98.0	0.069414	1669.0	199.36	23470.0	0.070473	0	1
+tsol_mex	pooled_naive	POOLED_NAIVE_with_hits	with_hits	False	874	24044	117	250	26	25	19	98.0	0.031736	763.06		23470.0	0.070473	0	1
+tsol_mex	total_stratified	TOTAL_hitless	hitless	False	500	2617927	0	0	0	0	0		0.005974	15638.32	0.0	2617927.0	0.005974	0	1
+tsol_mex	pooled_naive	POOLED_NAIVE_hitless	hitless	False	500	2617927	0	0	0	0	0		0.005974	15638.32		2617927.0	0.005974	0	1
+tsol_mex	total_stratified	TOTAL_all_not_saturated	all_not_saturated	False	1374	2641971	117	250	26	25	19	98.0	0.006551	17307.32	199.36	2641397.0	0.006547	0	1
+tsol_mex	pooled_naive	POOLED_NAIVE_all_not_saturated	all_not_saturated	False	1374	2641971	117	250	26	25	19	98.0	0.020225	53433.69		2641397.0	0.006547	0	1

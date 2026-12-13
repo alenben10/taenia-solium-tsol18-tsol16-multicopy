@@ -1,0 +1,27 @@
+--- a/workflow/13_xspecies_expression/10_summary_tables.py	2026-12-12 15:33:07.218645625 -0500
++++ b/workflow/13_xspecies_expression/10_summary_tables.py	2026-12-12 15:33:07.226829495 -0500
+@@ -132,10 +132,11 @@
+                 f"{e.frac_enriched_of_expressed * 100:.1f} % of {int(e.n_expressed)} expressed genes ({r.ratio_to_genome}x)")
+     def famub(t, s="OAF_all", thr="2-fold", what="expressed OAF unit-bearing genes enriched"):
+         # counting rule of the integration (round 1): unit-bearing = the group's own genes + the OAF_oncA_mixed genes,
+-        # each gene once (OAF_all and oncA_like_all of family_vs_baseline.tsv exclude the mixed genes)
++        # each gene once. Since the frozen-membership switch (S3-04) OAF_all / oncA_like_all of family_vs_baseline.tsv
++        # ALREADY include the mixed genes (exclusive rows *_only_all exist): add the mixed row only to an older table.
+         r = g.loc[(t, thr, s)]; e = g.loc[(t, thr, "genome_expressed_genes")]
+         k, n = int(r.n_enriched_expressed), int(r.n_expressed)
+-        if (t, thr, "OAF_oncA_mixed_all") in g.index:
++        if (t, thr, s.replace("_all", "_only_all")) not in g.index and (t, thr, "OAF_oncA_mixed_all") in g.index:
+             mx = g.loc[(t, thr, "OAF_oncA_mixed_all")]; k += int(mx.n_enriched_expressed); n += int(mx.n_expressed)
+         base = e.n_enriched_expressed / e.n_expressed
+         return (f"{k}/{n} {what} ({100 * k / n:.0f} %) vs {e.frac_enriched_of_expressed * 100:.1f} % of {int(e.n_expressed)} "
+@@ -250,8 +251,8 @@
+    EmuJ_000328500 and EmuJ_000710400 at the top of all oncosphere libraries, EmuJ_000368620 induced on activation,
+    EmuJ_000368610 silent.
+ 4. **Family vs genome (T4, T5; counts and ratios, 2-fold rule; OAF unit-bearing = OAF_member + OAF_oncA_mixed, each
+-   gene once, as in `results/integrated/key_numbers.tsv`; the T4 rows `OAF_all` / `oncA_like_all` exclude the mixed
+-   genes).** tmul, all 7 libraries: {famub("tmul")} (OAF_member only: {fam("tmul")}). The tmul
++   gene once, as in `results/integrated/key_numbers.tsv`; the T4 rows `OAF_all` / `oncA_like_all` include the mixed
++   genes, `OAF_only_all` / `oncA_like_only_all` exclude them).** tmul, all 7 libraries: {famub("tmul")} (OAF_member only: {fam("tmul", "OAF_only_all" if ("tmul", "2-fold", "OAF_only_all") in g.index else "OAF_all")}). The tmul
+    gravid-proglottid and whole-adult libraries contain eggs, and an oncosphere-specific gene is expected there too;
+    without these two libraries (`call_excl_egg_libs`): {famub("tmul", thr="2-fold_excl_egg_libs")}. emul: {famub("emul")}.
+    egra: {famub("egra", what="expressed OAF unit-bearing genes higher in activated oncospheres")} {EG}.

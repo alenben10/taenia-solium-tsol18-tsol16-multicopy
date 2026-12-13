@@ -134,6 +134,10 @@ max difference 3 reads, never higher (`validation_counts_vs_samtools_mpileup.tsv
   [0.5, 1.5). Zambia: `unknown`.
 * `copies_per_diploid_est` = round(2 x ratio) (ratio 1.0 = 2 copies per diploid genome), ratio = CDS
   ratio inside a locus, window ratio outside; `nearest_k_over_n` = the k/n nearest to the observed AF
+  [final integration 2026-12-13: both are computed for the site class only and are NOT written into the current
+  `variants_family_loci.tsv` (nor `k_over_n_Mexico` / `copies_per_diploid_Mexico` into `named_antigen_site_matrix.tsv`):
+  integers from one library's depth are not copy-number estimates; the round-1 files with them are in
+  `results/read_based/superseded_round1/`]
   (k = 1..n-1), given for collapsed sites only.
 
 ## 4. Classification rules (32)
@@ -159,8 +163,9 @@ Second pass (Illumina runs; Mexico = SRR524725, Peru = SRR646564 + SRR650708):
 * `reference_N_artifact`: REF or ALT contains N (single N bases in the WBPS consensus; 24 site-alleles).
 * Site-level columns: `site_fixed_mex_vs_peru` - "Peru_alt_fixed_vs_Mexico_ref(both Peru runs)" when both
   Peru runs are fixed_alt (first pass) and Mexico is ref/low_frequency; one-Peru-run and Mexico-fixed
-  variants are named explicitly; `site_af_shift_mex_vs_peru` - Fisher exact p < 1e-3 (Mexico vs EACH
-  Peru run, 2x2 alt/ref counts) and |dAF| >= 0.25 in the same direction; `psv_shared_all_illumina` - site
+  variants are named explicitly; `site_af_shift_mex_vs_peru` - |dAF| >= 0.25 against EACH Peru run in the
+  same direction with >= 20 fragments (alt + ref, MAPQ >= 0) in each of the three libraries (round 2, S3-14; round 1
+  required a Fisher exact p < 1e-3 instead of the fragment minimum; columns `fisher_p_*` removed); `psv_shared_all_illumina` - site
   intermediate in all three Illumina runs and collapsed in at least one (shared Mexican + Peruvian
   material: collapsed paralogue, not an allele); `site_peru_runs_agree`.
 * `fixed_alt` in SRR524725 = reference consensus error or variable site in the reference isolate.
@@ -252,7 +257,7 @@ byte-identical to the committed files.
 * `isolate_genotypes.tsv` `cds_depth_ratio` is the depth-table value (4 decimals) instead of a 3-decimal re-rounding
   (all runs; |change| <= 0.0005); verdict texts round once (e.g. L119 SRR650708 4.87, L014 SRR650708 1.64; 9 Illumina
   verdict strings changed in the 2nd decimal only). Removing the rounding ties changes the Spearman statistics of
-  `psv_vs_depth.tsv` slightly (SRR524725 rho 0.751 -> 0.752, p 9.37e-18 -> 9.2e-18; SRR650708 p 1.11e-17 -> 1.21e-17);
+  `psv_vs_depth.tsv` slightly (SRR524725 rho 0.751 -> 0.752; round 2: the p column was removed, S3-14);
   bins, counts, medians and means are unchanged.
 * `fig_variant_map_data.tsv`: `aa_pos` of the 4 frameshift rows is now the residue (157, 155, 85, 81) instead of the
   indel length (2, 2, 11, 11).

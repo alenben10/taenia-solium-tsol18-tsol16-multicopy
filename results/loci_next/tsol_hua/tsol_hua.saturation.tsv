@@ -1,0 +1,37 @@
+dataset	search	metric	value	source_file
+tsol_hua	tsol_hua_c50	dataset	tsol_hua_c50	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	n_target_sequences	444769	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	n_orfs_searched	2320762	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	n_orfs_with_hit	22849	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	n_alignments	4423733	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass1_max_seqs	4000	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass1_n_orfs_prefilter_full	2320759	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass1_max_hits_per_orf	4000	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	saturation_rule	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass1_n_orfs_saturated	1464	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass2_n_orfs_researched	1464	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass2_max_seqs	444769	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass2_uncapped	yes	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	pass2_alignments_gained	2053463	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	max_hits_per_orf_final	36916	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	n_orfs_full_prefilter_with_hits_not_researched	21385	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	max_hits_among_not_researched	1492	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_c50	deepest_accepted_rank_among_not_researched	1999	data/search/tsol_hua_c50/tsol_hua_c50.saturation.tsv
+tsol_hua	tsol_hua_self	dataset	tsol_hua_self	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	n_target_sequences	318	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	n_orfs_searched	2320762	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	n_orfs_with_hit	13068	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	n_alignments	26303	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass1_max_seqs	4000	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass1_n_orfs_prefilter_full	0	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass1_max_hits_per_orf	50	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	saturation_rule	n_pref>=K and (n_acc>=0.5*K or max_rank_acc>0.5*K)	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass1_n_orfs_saturated	0	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass2_n_orfs_researched	0	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass2_max_seqs	318	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass2_uncapped	yes	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	pass2_alignments_gained	0	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	max_hits_per_orf_final	50	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	n_orfs_full_prefilter_with_hits_not_researched	0	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	max_hits_among_not_researched	0	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv
+tsol_hua	tsol_hua_self	deepest_accepted_rank_among_not_researched	0	data/search/tsol_hua_self/tsol_hua_self.saturation.tsv

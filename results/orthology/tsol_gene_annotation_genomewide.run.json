@@ -3,18 +3,17 @@
  "inputs": {
   "adhesome_master": {
    "exists": true,
-   "md5": "5ffce18e725c29bd0c9b94c4847350f5",
+   "md5": "8a5ee681bb83b8d7205e395c8ede8070",
    "path": "results/integrated/tsol_adhesome_master.tsv"
   },
-  "oaf_members": {
-   "exists": true,
-   "md5": "623911b97e9646362afb29b4752c0f08",
-   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_family_members.tsv"
-  },
-  "onca_like": {
-   "exists": true,
-   "md5": "4b795ba9a2ea1cd4996f66435fb44064",
-   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_oncA_like.tsv"
+  "family_membership": {
+   "created": "2026-12-13T05:44:03-05:00",
+   "freeze_id": "freeze2",
+   "loci_sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "path": "config/frozen/family_membership.tsv",
+   "sets_sha256": "1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "version": "current"
   },
   "panel_membership": {
    "exists": true,
@@ -28,7 +27,7 @@
   },
   "reconciliation": {
    "exists": true,
-   "md5": "46397364a78475e071e2b96be73b6b58",
+   "md5": "1266740fd294bac6987b3774f3927e47",
    "path": "results/integrated/antigen_family_reconciliation.tsv"
   },
   "salmon_counts": {
@@ -48,7 +47,7 @@
   },
   "tsol_gene_orthology": {
    "exists": true,
-   "md5": "25fdbab5f68b7587b560034d18a281f6",
+   "md5": "d17fead8b354f258f8b42ed6cb16f62f",
    "path": "results/orthology/tsol_gene_orthology.tsv"
   }
  },

@@ -1,0 +1,81 @@
+{
+ "product_id": "TableS16",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "synteny_groups_positional",
+   "path": "results/antigen_family/r2_synteny_groups_positional.tsv",
+   "kind": "tsv",
+   "sha256": "21f2b3d85719997b92bc6304fc99ca321c0f5cf8bb15645587903ce28401c5d7",
+   "mtime": "2026-12-12T13:27:23-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "positional_absence_summary",
+   "path": "results/antigen_family/r2_synteny_positional_absence.tsv",
+   "kind": "tsv",
+   "sha256": "861db5d2d567fcee089893c60feebbd0af793897e79b4a6a88d1205da83edf4a",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "positional_interval_genes",
+   "path": "results/antigen_family/r2_synteny_interval_genes.tsv",
+   "kind": "tsv",
+   "sha256": "0a76a065b968316fba105b5526caebccd94a20016d24f952215516e46c70478d",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "mcorti_gene_positions",
+   "path": "results/antigen_family/r2_synteny_mcorti_gene_positions.tsv",
+   "kind": "tsv",
+   "sha256": "f97d4e2a2e01dd59584fb223fedc9c1aa8ba5bf65d8c0b0223cff0180e0d8750",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  },
+  {
+   "name": "key_numbers_r2_synteny",
+   "path": "results/antigen_family/r2_synteny_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "54b5ef8d726db87d3c4bb38bbed229dd723117c7e73068d8f6ef77183393b4a3",
+   "mtime": "2026-12-12T13:28:08-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/55_r2_synteny_positional.py"
+  }
+ ],
+ "notes": [
+  "TableS16: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_synteny.py",
+ "time": "2026-12-13T11:20:15-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS16.docx",
+  "tables/TableS16.lint.json",
+  "tables/TableS16.md",
+  "tables/TableS16.tsv",
+  "tables/TableS16.xlsx"
+ ],
+ "superseded": []
+}

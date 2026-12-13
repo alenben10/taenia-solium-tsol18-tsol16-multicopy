@@ -6,12 +6,22 @@ Evidence sources (each per gene x family):
   ipr_other    InterProScan 5.78-109.0 match from a NON-Pfam member database (SMART, PROSITE profiles,
                CDD, Gene3D, SUPERFAMILY, PANTHER) whose integrated InterPro entry is one of the family's
                InterPro accessions (data/interpro/<tag>.ips.tsv.gz)
-  antigen_hom  phmmer homology to the curated FnIII-like oncosphere-antigen controls
-               (results/adhesome/onco_antigen_homology.tsv; strong = full E<=1e-5, best-domain E<=1e-3,
-               >=40 % of control covered; weak = same E-values, <40 % coverage)  [family taeniid_onco_antigen]
+  oaf_canonical  family taeniid_onco_antigen (OAF) = the OAF UNIT-BEARING genes (count classes OAF_only +
+               OAF_oncA_mixed) of the FROZEN membership (config/frozen/family_membership.tsv, read only through
+               workflow/lib/family_membership.py; review point S3-04). Same rule as module 11
+               (workflow/11_integration/03_recompute_adhesome.py). oncA-like-only genes get NO family label: like
+               every other FnIII protein they enter the adhesome only through their own domain evidence.
   pfam_subga   Pfam hit of a family Pfam with i-Evalue<=0.01 that fails GA and does not overlap a GA domain
                of the same clan (results/domains/<tag>.pfam.subGA_adhesion.tsv)
-Evidence levels are ranked pfam_ga > ipr_other > antigen_hom_strong > antigen_hom_weak > pfam_subga.
+Evidence levels are ranked pfam_ga > ipr_other > oaf_canonical > pfam_subga.
+The phmmer homology to the curated FnIII-like oncosphere-antigen controls (20_onco_antigen_homology.py,
+results/adhesome/onco_antigen_homology.tsv; strong = full E<=1e-5, best-domain E<=1e-3, >=40 % of the control
+covered; weak = same E-values, <40 % coverage) NO LONGER assigns the family (until round 2 it did: 55 T. solium
+genes against the 42 of the frozen rule). It is kept only as description: column onco_homology_label
+(antigen_hom_strong / antigen_hom_weak / empty) for every gene, and, for OAF members, the aligned region as the
+antigen-region coordinates of the architecture (domains.tsv source antigen_hom_*). Column family_count_class = the
+frozen count class of the gene (OAF_only / OAF_oncA_mixed / oncA_like_only / family_associated_noFnIII; empty =
+not in the freeze); assign_summary.json records the freeze (id, sha256).
 Families of tier legacy_not_adhesion are recorded but never make a gene part of the adhesome.
 Name-only families (cam_named, lectin_other: no Pfam/InterPro) cannot be assigned to genome-derived
 gene models and are absent by construction.
@@ -28,7 +38,10 @@ import pandas as pd
 R = Path(__file__).resolve().parents[2]
 TAGS = "tsol_wbps tsol_gb tsag tasi tmul htae emul egra hmic mcor sman smed mlig hsap sscr".split()
 W = R / "data/interpro/adhesome_work"; W.mkdir(parents=True, exist_ok=True)
-EVRANK = {"pfam_ga": 0, "ipr_other": 1, "antigen_hom_strong": 2, "antigen_hom_weak": 3, "pfam_subga": 4}
+EVRANK = {"pfam_ga": 0, "ipr_other": 1, "oaf_canonical": 2, "pfam_subga": 4}
+ONCO = "taeniid_onco_antigen"
+sys.path.insert(0, str(R / "workflow" / "lib"))
+import family_membership as fm  # noqa: E402  (frozen OAF / oncA-like membership; S3-04)
 
 fam = pd.read_csv(R / "config/adhesion_families.tsv", sep="\t", dtype=str).fillna("")
 fam["precedence"] = fam["precedence"].astype(int)
@@ -114,14 +127,21 @@ for tag in TAGS:
                         # only label as InterPro evidence when Pfam did not already give it
                         ev[gid].setdefault(f, "ipr_other")
         have_ips = "uniprot_fallback"
+    # OAF family label = frozen membership (OAF unit-bearing genes); the homology call is descriptive only
+    mem = fm.load(tag)
+    oaf = fm.gene_sets(tag)["OAF"]
+    count_class = dict(zip(mem.gene_id, mem.count_class))
+    for g in sorted(oaf):
+        ev[g][ONCO] = "oaf_canonical"
+    homlab = {}
     a = antig[antig.species_tag == tag]
     for r in a.itertuples():
         if r.full_evalue <= 1e-5 and r.dom_evalue <= 1e-3:
             lvl = "antigen_hom_strong" if r.control_cov >= 0.40 else "antigen_hom_weak"
-            cur = ev[r.gene_id].get("taeniid_onco_antigen")
-            if cur is None or EVRANK[lvl] < EVRANK[cur]:
-                ev[r.gene_id]["taeniid_onco_antigen"] = lvl
-            doms.append((r.gene_id, int(r.ali_from), int(r.ali_to), "OncoAg", lvl, r.best_control))
+            if homlab.get(r.gene_id) != "antigen_hom_strong":
+                homlab[r.gene_id] = lvl
+            if r.gene_id in oaf:     # antigen-region coordinates for the architecture string (members only)
+                doms.append((r.gene_id, int(r.ali_from), int(r.ali_to), "OncoAg", lvl, r.best_control))
     # lengths for genes without Pfam rows
     if any(g not in plen for g in ev):
         from itertools import groupby
@@ -136,7 +156,7 @@ for tag in TAGS:
         if not adh:
             continue
         best = min(adh.values(), key=EVRANK.get)
-        hi = [f for f, e in adh.items() if EVRANK[e] <= EVRANK["antigen_hom_strong"]]
+        hi = [f for f, e in adh.items() if EVRANK[e] <= EVRANK["oaf_canonical"]]
         pool = hi if hi else list(adh)
         prim = min(pool, key=PREC.get)
         rows.append(dict(species_tag=tag, gene_id=g, protein_length=plen.get(g, ""),
@@ -145,7 +165,8 @@ for tag in TAGS:
                          n_families=len(adh), primary_family=prim, primary_tier=TIER[prim],
                          primary_evidence=adh[prim], best_evidence=best,
                          high_conf_families=";".join(sorted(hi, key=PREC.get)),
-                         legacy_families=";".join(legacy), ips_available=(have_ips if isinstance(have_ips, str) else int(have_ips))))
+                         legacy_families=";".join(legacy), ips_available=(have_ips if isinstance(have_ips, str) else int(have_ips)),
+                         family_count_class=count_class.get(g, ""), onco_homology_label=homlab.get(g, "")))
     out = pd.DataFrame(rows).sort_values("gene_id")
     out.to_csv(W / f"{tag}.gene_families.tsv", sep="\t", index=False)
     keep = set(out.gene_id)
@@ -154,4 +175,5 @@ for tag in TAGS:
     summary[tag] = dict(n_genes_any=len(out), ips=have_ips,
                         by_best_evidence=out.best_evidence.value_counts().to_dict())
     print(tag, summary[tag], file=sys.stderr)
+summary["family_membership"] = fm.provenance()
 json.dump(summary, open(W / "assign_summary.json", "w"), indent=1)

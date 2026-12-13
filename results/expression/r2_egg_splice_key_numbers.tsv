@@ -1,0 +1,69 @@
+key	value	definition	source
+egg_tsol18_coding_introns_unique_rep1	1200	TsM_000390400: distinct unique spliced fragments on the coding introns of curated:tsol_wbps:L050	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_utr_introns_unique_rep1	1139	TsM_000390400: distinct unique fragments on its UTR introns (3p:3007-3084:1139/2869)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_coding_plus_utr_unique_rep1	1798	TsM_000390400: distinct unique fragments on coding + UTR introns (class basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_coding_introns_per_intron_sum_rep1	1201	TsM_000390400: sum over coding introns of per-intron unique fragments	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_wbps19_introns_unique_rep1	1165	TsM_000390400: unique spliced fragments on the WBPS19 introns (old headline basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_coding_introns_unique_rep2	2334	TsM_000390400: distinct unique spliced fragments on the coding introns of curated:tsol_wbps:L050	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_utr_introns_unique_rep2	2869	TsM_000390400: distinct unique fragments on its UTR introns (3p:3007-3084:1139/2869)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_coding_plus_utr_unique_rep2	3856	TsM_000390400: distinct unique fragments on coding + UTR introns (class basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_coding_introns_per_intron_sum_rep2	2334	TsM_000390400: sum over coding introns of per-intron unique fragments	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_wbps19_introns_unique_rep2	3114	TsM_000390400: unique spliced fragments on the WBPS19 introns (old headline basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_class_selected_model	spliced_replicated_strong	class on coding + UTR introns of the selected model	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_class_coding_introns_only	spliced_replicated_strong	class on coding introns only	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_class_wbps19_introns	spliced_replicated_strong	old class (WBPS19 introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_junction_1895_2087_unique_rep1_rep2	26/245	TsM_000390400: coding (coding intron of the selected model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_junction_2394_2951_unique_rep1_rep2	1175/2089	TsM_000390400: coding (coding intron of the selected model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_junction_3007_3084_unique_rep1_rep2	1139/2869	TsM_000390400: utr_3p (UTR intron (R4))	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol18_junction_3011_3084_unique_rep1_rep2	314/126	TsM_000390400: other (alternative_utr_junction)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_coding_introns_unique_rep1	1	TsM_000130200: distinct unique spliced fragments on the coding introns of WBPS:TsM_000130200	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_utr_introns_unique_rep1	2	TsM_000130200: distinct unique fragments on its UTR introns (3p:5801-5879:2/183)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_coding_plus_utr_unique_rep1	3	TsM_000130200: distinct unique fragments on coding + UTR introns (class basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_coding_introns_per_intron_sum_rep1	1	TsM_000130200: sum over coding introns of per-intron unique fragments	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_wbps19_introns_unique_rep1	1	TsM_000130200: unique spliced fragments on the WBPS19 introns (old headline basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_coding_introns_unique_rep2	0	TsM_000130200: distinct unique spliced fragments on the coding introns of WBPS:TsM_000130200	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_utr_introns_unique_rep2	183	TsM_000130200: distinct unique fragments on its UTR introns (3p:5801-5879:2/183)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_coding_plus_utr_unique_rep2	183	TsM_000130200: distinct unique fragments on coding + UTR introns (class basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_coding_introns_per_intron_sum_rep2	0	TsM_000130200: sum over coding introns of per-intron unique fragments	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_wbps19_introns_unique_rep2	0	TsM_000130200: unique spliced fragments on the WBPS19 introns (old headline basis)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_class_selected_model	spliced_replicated	class on coding + UTR introns of the selected model	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_class_coding_introns_only	spliced_one_library	class on coding introns only	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_class_wbps19_introns	spliced_one_library	old class (WBPS19 introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_junction_4869_5723_unique_rep1_rep2	1/0	TsM_000130200: coding (coding intron of the selected model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_tsol16a_junction_5801_5879_unique_rep1_rep2	2/183	TsM_000130200: utr_3p (UTR intron (R4))	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_old_no_spliced_read_multiexon	28	units of oaf42 at no_spliced_read_multiexon (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_old_not_assessable_single_exon	6	units of oaf42 at not_assessable_single_exon (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_old_spliced_one_library	3	units of oaf42 at spliced_one_library (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_old_spliced_replicated	1	units of oaf42 at spliced_replicated (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_old_spliced_replicated_strong	4	units of oaf42 at spliced_replicated_strong (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_no_spliced_read_multiexon	29	units of oaf42 at no_spliced_read_multiexon (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_not_assessable_single_exon	4	units of oaf42 at not_assessable_single_exon (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_spliced_one_library	1	units of oaf42 at spliced_one_library (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_spliced_replicated	2	units of oaf42 at spliced_replicated (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_spliced_replicated_strong	6	units of oaf42 at spliced_replicated_strong (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_coding_only_no_spliced_read_multiexon	29	units of oaf42 at no_spliced_read_multiexon (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_coding_only_not_assessable_single_exon	4	units of oaf42 at not_assessable_single_exon (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_coding_only_spliced_one_library	3	units of oaf42 at spliced_one_library (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_coding_only_spliced_replicated	1	units of oaf42 at spliced_replicated (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_oaf42_new_coding_only_spliced_replicated_strong	5	units of oaf42 at spliced_replicated_strong (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_old_no_spliced_read_multiexon	43	units of units95 at no_spliced_read_multiexon (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_old_not_assessable_single_exon	7	units of units95 at not_assessable_single_exon (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_old_not_measured_no_WBPS_gene	35	units of units95 at not_measured_no_WBPS_gene (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_old_spliced_one_library	4	units of units95 at spliced_one_library (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_old_spliced_replicated	2	units of units95 at spliced_replicated (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_old_spliced_replicated_strong	4	units of units95 at spliced_replicated_strong (egg_rna_evidence_wbps19_introns)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_no_spliced_read_multiexon	67	units of units95 at no_spliced_read_multiexon (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_not_assessable_single_exon	16	units of units95 at not_assessable_single_exon (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_spliced_one_library	2	units of units95 at spliced_one_library (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_spliced_replicated	3	units of units95 at spliced_replicated (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_spliced_replicated_strong	7	units of units95 at spliced_replicated_strong (egg_rna_evidence_selected_model)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_coding_only_no_spliced_read_multiexon	67	units of units95 at no_spliced_read_multiexon (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_coding_only_not_assessable_single_exon	16	units of units95 at not_assessable_single_exon (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_coding_only_spliced_one_library	4	units of units95 at spliced_one_library (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_coding_only_spliced_replicated	3	units of units95 at spliced_replicated (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_class_units95_new_coding_only_spliced_replicated_strong	5	units of units95 at spliced_replicated_strong (class_coding_introns_only)	results/expression/r2_egg_splice_selected_models*.tsv
+egg_utr_background_intergenic_bp_ge2kb_from_genes	47198450	R8 background check	results/expression/r2_egg_splice_selected_models*.tsv
+egg_utr_background_qualifying_egg_junctions_intergenic	589	R8 background check	results/expression/r2_egg_splice_selected_models*.tsv
+egg_utr_background_density_per_Mb	12.4792	R8 background check	results/expression/r2_egg_splice_selected_models*.tsv
+egg_utr_background_utr_window_bp_total	229821	R8 background check	results/expression/r2_egg_splice_selected_models*.tsv
+egg_utr_background_expected_spurious_utr_introns	2.868	R8 background check	results/expression/r2_egg_splice_selected_models*.tsv

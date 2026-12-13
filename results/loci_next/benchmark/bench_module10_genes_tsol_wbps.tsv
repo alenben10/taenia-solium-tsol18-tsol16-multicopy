@@ -1,0 +1,13 @@
+locus_set	module10_class	OAF(taeniid_onco_antigen)	no_locus	oncA_like_fn3	membership_freeze_id
+all	OAF_member	33	6	0	freeze1
+all	OAF_oncA_mixed	3	0	0	freeze1
+all	family_associated_noFnIII	1	2	0	freeze1
+all	oncA_like	1	0	14	freeze1
+clean	OAF_member	31	8	0	freeze1
+clean	OAF_oncA_mixed	3	0	0	freeze1
+clean	family_associated_noFnIII	0	3	0	freeze1
+clean	oncA_like	1	0	14	freeze1
+hc_v1	OAF_member	23	16	0	freeze1
+hc_v1	OAF_oncA_mixed	3	0	0	freeze1
+hc_v1	family_associated_noFnIII	0	3	0	freeze1
+hc_v1	oncA_like	1	1	13	freeze1

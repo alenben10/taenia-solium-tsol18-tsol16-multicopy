@@ -1,0 +1,143 @@
+{
+ "figure_id": "FigS3",
+ "script": "workflow/18_figures/figS3_recall.py",
+ "script_sha256": "947a4e8f2a4d1fa8aa41d10132aad5b4a1558065d791dee7f358975c7e12ca71",
+ "width_mm": 170.0,
+ "height_mm": 180.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '45W d2 and Tso31 type'",
+   "message": "names: \"45W d2 and Tso31 type\" in \"45W d2 and Tso31 type\": write \"45W/Tso31 type\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'EG95 and oncB types'",
+   "message": "names: \"EG95 and oncB types\" in \"EG95 and oncB types\": write \"EG95/oncB type\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '45W d2 and Tso31 types'",
+   "message": "names: \"45W d2 and Tso31 types\" in \"45W d2 and Tso31 types\": write \"45W/Tso31 type\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'EG95 and oncB types'",
+   "message": "names: \"EG95 and oncB types\" in \"EG95 and oncB types\": write \"EG95/oncB type\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'inter-quartile range of rates'",
+   "message": "text leaves the canvas"
+  },
+  {
+   "level": "error",
+   "rule": "9 overlap",
+   "artist": "Text 'Taeniidae\u2013Mesocestoididae split'",
+   "message": "text leaves the canvas"
+  },
+  {
+   "level": "error",
+   "rule": "8 key-position",
+   "artist": "key at 'outside upper center'",
+   "message": "a key stands below or right of the panel it explains (STYLE_AMENDMENTS 10)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "Axes ",
+   "message": "x-y data area 35 x 22 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)"
+  },
+  {
+   "level": "error",
+   "rule": "10 gene-protein",
+   "artist": "tick labels",
+   "message": "italic gene names and roman protein names in one row of labels (one class per row of labels)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'inter-quartile range of rates'",
+   "message": "text within 1.0 mm of the page edge (at 60, 178 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'Taeniidae\u2013Mesocestoididae split'",
+   "message": "text within 1.0 mm of the page edge (at 110, 178 mm)"
+  }
+ ],
+ "n_errors": 11,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "r2_recall_logo_taenia": "545/666",
+  "r2_recall_logo_echinococcus": "102/105",
+  "r2_recall_logo_hydatigera": "87/90",
+  "r2_recall_TaeHym_expected_subs_per_site": 3.361,
+  "r2_recall_TaeHym_point_pct": 5,
+  "r2_recall_TaeHym_boot95_pct": "1-16",
+  "r2_recall_rate_n_pairs": 20
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "118fe4464b27857fe73d1efdd90d26a00336a31c6db3b055759cd08fb372ae1e",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "acef828b0667a575450bc58b1704bf4a59b85d448495df525d7aae25336ca1e3"
+ },
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/antigen_family/detection_limit.tsv",
+   "sha256": "7a5db06ea5914baff1f83ab84ce2c8a16fb0f3cc5dfc17c5f6559c03d1fca6bb",
+   "mtime": 1797062282.4258285
+  },
+  {
+   "path": "results/antigen_family/figF_recall_calibration_data.tsv",
+   "sha256": "ddf78257e1c486b66bfbda950412b1a2012ce51fc85c89372f68a4323f00bb70",
+   "mtime": 1797062282.9301436
+  },
+  {
+   "path": "results/antigen_family/r2_recall_statement.tsv",
+   "sha256": "574878169c26bf89e563194756dc8d3c027c338e0578019b402345521573ce52",
+   "mtime": 1797098489.010346
+  },
+  {
+   "path": "results/antigen_family/r2_recall_curve.tsv",
+   "sha256": "b46d8de79c962e79920b7a52e2337ea4f2e292927c6ab7bf27affa6ad70a0e2a",
+   "mtime": 1797098468.3862076
+  }
+ ],
+ "files": {
+  "data": "FigS3_data.tsv",
+  "pdf": "FigS3.pdf",
+  "svg": "FigS3.svg",
+  "png": "FigS3.png",
+  "tif": "FigS3.tif"
+ },
+ "data_sha256": "680b3a2f8b390accd4cba85fedf4f18902f5acca6eeb391022c1323a4d9450bc",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS3.grey.png",
+  "protan": "previews/FigS3.protan.png",
+  "deutan": "previews/FigS3.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

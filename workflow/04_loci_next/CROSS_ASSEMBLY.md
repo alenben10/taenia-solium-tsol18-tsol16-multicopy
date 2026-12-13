@@ -130,3 +130,64 @@ See `results/loci_validation/crossasm_README.md` § "Round 2 commands" (one `pla
 * `repeat_like` / `low_complexity` loci are never called absent (by design).
 * Flanks are fixed 2 kb windows; a flank that is itself a repeat is `flank_repetitive` (not masked/extended).
 * minimap2 asm10 does not report very short or highly repetitive footprints; the protein level covers most.
+
+## Round 2 (12 Dec): whole-assembly alignment required for `absent`; reciprocal mode on real loci
+
+Driver: `run_cross_assembly_r2.sh <ds1> <ds2> [<ds3> <ds4>]` (THREADS, DRY_RUN, FORCE; refuses datasets without
+`results/loci_next/<ds>/<ds>.loci_final.tsv` or with a `locus_rule_id` other than `fixed_rule.json`). Results and
+numbers: `results/loci_next/crossasm/README.md`. Tests: `tests/v2/test_next_crossasm_r2.py`.
+
+**New evidence (R1-29 wording: "absent with contiguous whole-genome alignment spanning the site").** Whole assembly A
+(query) against whole assembly B (target): `minimap2 -x asm5 -c --secondary=yes -N 5` (decision) and `-x asm10`
+(sensitivity), PAF with CIGAR (`cg`). Per A locus, window W = footprint F (start..end) ± 1 kb (`--wga-flank`), flank
+windows WL / WR. Only primary chains (`tp:A:P`/`I`) span; a window is covered by a chain when >= 80 % of its bases are
+aligned (M) in it (`--wga-min-flank-frac`). States, evaluated in this order (`wga_site_state`, column `wga_state`;
+`wga_asm10_state` for asm10):
+
+| wga_state | definition |
+|---|---|
+| (spanned, one chain) | ONE chain covers WL and WR -> B site = bases between the projections (via CIGAR) of the last WL base and the first WR base |
+| (spanned, two chains) | WL and WR covered by two chains on ONE B contig, same strand, in order, B gap <= \|F\| + 20 kb (else `wga_flanks_discordant`) |
+| `wga_n_gap_in_site` | spanned, but the B interval of W contains an N |
+| `wga_spanned_contiguous` | one chain, >= 50 % of F aligned (`--wga-locus-frac`) |
+| `wga_spanned_two_chains` | two chains, >= 50 % of F aligned |
+| `wga_spanned_deletion` | spanned (one or two chains), < 50 % of F aligned, B site < (1 − 0.5) × \|F\|, no N |
+| `wga_flanks_collinear_site_unaligned` | spanned, F not aligned, B site not shorter (replacement, not deletion) |
+| `wga_flanks_discordant` | WL and WR covered by chains on different contigs / strands / out of order / too far apart |
+| `wga_multi` | not spanned; F aligned (>= 80 %) by >= 2 alignments incl. secondaries |
+| `wga_a_flank_short` | not spanned; < 1 kb of A sequence on one side (`wga_locus_aligned_frac` still reported) |
+| `wga_locus_aligned_partial` | not spanned; >= 20 % of F aligned (a chain ends inside W, e.g. at a B contig end) |
+| `wga_flank_only_one_side` | not spanned; F not aligned; only WL or WR covered |
+| `wga_unaligned` | nothing aligned in W |
+
+**Decision change.** `absent` now requires BOTH the round-1 flank evidence (no placement at either level, both 2 kb
+flanks unique/contiguous/collinear on one B contig, no N, B interval < 50 % of the footprint) AND
+`wga_state == wga_spanned_deletion` with the WGA site on the same B contig within 2 kb of the flank site
+(`--wga-site-tol`). Flank-rule `absent` without WGA support -> `not_assessable / wga_not_spanning`; both say deletion
+but at different places -> `not_assessable / wga_site_discordant` (`reason_pre_wga` is kept internally;
+`state_flank_rule` / `reason_flank_rule` = the round-1 call). `present*` calls are unchanged and carry `wga_state`,
+so that the two lines of evidence can be tabulated (`<A>__vs__<B>.wga_concordance.tsv`: concordant = present* with
+`wga_spanned_contiguous/two_chains` or absent with `wga_spanned_deletion`; discordant = present* with
+`wga_spanned_deletion` or absent with a spanned-present WGA state; everything else uninformative). The four states
+are kept; nothing is reduced to a boolean.
+
+**Reciprocal mode** (`--loci-b`) is run for both ordered pairs on the fixed-rule loci (`results/loci_next/<ds>/`).
+
+**Round-2 columns.** Correspondence tables pass through `family_locus, domain_confirmed, domain_confirmed_set,
+locus_rule_id` (+ round-1 flags; the round-1 `adhesome_set/family/domain_family` only if the loci table has them) and
+add `state_flank_rule, reason_flank_rule, wga_state, wga_contig, wga_strand, wga_site_start, wga_site_end,
+wga_site_len_b, wga_site_n_bp, wga_locus_aligned_frac, wga_n_copies, wga_n_chains, wga_asm10_state,
+state_if_wga_asm10, reason_if_wga_asm10, crossasm_mode`. Summaries: subsets `all, clean, high_confidence,
+domain_confirmed_set`; per-family subsets only with `--family-summaries` (never for `results/`). Matrix
+(`matrix --loci-a --mode reciprocal_wga_r2`): `locus_id, contig, start, end, strand, high_confidence,
+domain_confirmed_set, family_locus, locus_rule_id, crossasm_mode`, per B `state__, reason__, subtype__, reciprocal__,
+locus_id__, wga__`, then `n_present` (present + present_degraded, as in round 1), `n_present_degraded` (the
+degraded part of n_present), `n_absent`, `n_not_assessable`. `calibrate`: same-isolate table (Clopper–Pearson
+one-sided 95 % bound of absent / assessable; reciprocity breakdown). `keynumbers`: rows for
+`results/loci_next/r2_key_numbers.tsv`.
+
+Commands:
+```bash
+THREADS=1 workflow/04_loci_next/run_cross_assembly_r2.sh tsol_wbps tsol_mex          # today
+THREADS=4 workflow/04_loci_next/run_cross_assembly_r2.sh tsol_wbps tsol_mex tsol_hua tsol_pun   # after the search
+```

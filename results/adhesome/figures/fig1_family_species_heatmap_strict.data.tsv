@@ -1,5 +1,5 @@
 family_id	species_tag	n_genes	per_10k_genes
-taeniid_onco_antigen	tsol_wbps	40	32.373
+taeniid_onco_antigen	tsol_wbps	42	33.992
 protocadherin	tsol_wbps	11	8.903
 cadherin	tsol_wbps	53	42.894
 integrin	tsol_wbps	5	4.047
@@ -22,7 +22,7 @@ vwa	tsol_wbps	0	0.0
 igsf	tsol_wbps	22	17.805
 fn3	tsol_wbps	33	26.708
 egf	tsol_wbps	5	4.047
-taeniid_onco_antigen	tsag	53	40.274
+taeniid_onco_antigen	tsag	59	44.833
 protocadherin	tsag	10	7.599
 cadherin	tsag	40	30.395
 integrin	tsag	5	3.799
@@ -43,9 +43,9 @@ cub	tsag	1	0.76
 ldla	tsag	2	1.52
 vwa	tsag	0	0.0
 igsf	tsag	36	27.356
-fn3	tsag	78	59.271
+fn3	tsag	79	60.03
 egf	tsag	10	7.599
-taeniid_onco_antigen	tasi	65	48.791
+taeniid_onco_antigen	tasi	71	53.295
 protocadherin	tasi	11	8.257
 cadherin	tasi	45	33.779
 integrin	tasi	6	4.504
@@ -66,9 +66,9 @@ cub	tasi	1	0.751
 ldla	tasi	2	1.501
 vwa	tasi	0	0.0
 igsf	tasi	40	30.026
-fn3	tasi	87	65.306
+fn3	tasi	84	63.054
 egf	tasi	10	7.506
-taeniid_onco_antigen	tmul	72	57.591
+taeniid_onco_antigen	tmul	86	68.789
 protocadherin	tmul	10	7.999
 cadherin	tmul	39	31.195
 integrin	tmul	5	3.999
@@ -89,9 +89,9 @@ cub	tmul	1	0.8
 ldla	tmul	1	0.8
 vwa	tmul	0	0.0
 igsf	tmul	28	22.396
-fn3	tmul	85	67.989
+fn3	tmul	91	72.788
 egf	tmul	9	7.199
-taeniid_onco_antigen	htae	32	27.47
+taeniid_onco_antigen	htae	36	30.904
 protocadherin	htae	11	9.443
 cadherin	htae	57	48.931
 integrin	htae	9	7.726
@@ -137,7 +137,7 @@ vwa	emul	0	0.0
 igsf	emul	35	32.824
 fn3	emul	18	16.881
 egf	emul	9	8.44
-taeniid_onco_antigen	egra	28	28.042
+taeniid_onco_antigen	egra	23	23.035
 protocadherin	egra	12	12.018
 cadherin	egra	41	41.062
 integrin	egra	4	4.006
@@ -158,7 +158,7 @@ cub	egra	1	1.002
 ldla	egra	3	3.005
 vwa	egra	0	0.0
 igsf	egra	35	35.053
-fn3	egra	37	37.056
+fn3	egra	31	31.047
 egf	egra	9	9.014
 taeniid_onco_antigen	hmic	0	0.0
 protocadherin	hmic	10	9.863
@@ -183,7 +183,7 @@ vwa	hmic	0	0.0
 igsf	hmic	42	41.424
 fn3	hmic	24	23.671
 egf	hmic	9	8.877
-taeniid_onco_antigen	mcor	2	1.36
+taeniid_onco_antigen	mcor	0	0.0
 protocadherin	mcor	9	6.121
 cadherin	mcor	51	34.684
 integrin	mcor	3	2.04
@@ -204,7 +204,7 @@ cub	mcor	1	0.68
 ldla	mcor	1	0.68
 vwa	mcor	0	0.0
 igsf	mcor	30	20.403
-fn3	mcor	27	18.362
+fn3	mcor	26	17.682
 egf	mcor	7	4.761
 taeniid_onco_antigen	sman	0	0.0
 protocadherin	sman	4	4.042

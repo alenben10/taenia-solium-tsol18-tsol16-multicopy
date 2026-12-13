@@ -14,9 +14,9 @@ results/expression/splice_evidence/SUMMARY.md	C007	35 BAMs: (\d+) libraries x fi
 results/host_interface/SUMMARY.md	C008	is not in the ([\d,]+)-gene proteome	genes_tsol_wbps	as-is	
 results/adhesome/SUMMARY.md	C009	at any evidence level \| \*\*(\d+)\*\*	adhesome_permissive	as-is	permissive adhesome
 results/adhesome/SUMMARY.md	C010	junction-cytoplasmic\} \| \*\*(\d+)\*\*	adhesome_strict	as-is	strict, gene-level topology (r1 recount)
-results/adhesome/SUMMARY.md	C011	\((\d+) with the uniform cross-species topology\)	adhesome_strict_uniform	as-is	
-results/adhesome/SUMMARY.md	C012	cross-species topology\) \| (\d+) \(	adhesome_strict_per10k	as-is	
-results/adhesome/SUMMARY.md	C013	\| 136 \((\d+\.\d)\) \|	adhesome_xspecies_rate_tsol__strict_uniform_xspecies	as-is	
+# RETIRED 2026-12-13 (A2): results/adhesome/SUMMARY.md | C011 | \((\d+) with the uniform cross-species topology\) | adhesome_strict_uniform | as-is |  -- S3-11: the strict cross-species count (161) may not sit beside 168; the round-1 headline cell survived only in an HTML lint-compat comment, deleted in round 2 (request 67)
+results/adhesome/SUMMARY.md	C012	\| \*\*168\*\* \| (\d+) \|	adhesome_strict_per10k	as-is	strict, T. solium gene-level topology, per 10k genes (re-anchored in round 2 on the visible headline row; request 37)
+# RETIRED 2026-12-13 (A2): results/adhesome/SUMMARY.md | C013 | \| 136 \((\d+\.\d)\) \| | adhesome_xspecies_rate_tsol__strict_uniform_xspecies | as-is |  -- S3-11: strict cross-species rate, supplement only; anchor was the deleted lint-compat comment (request 37/67)
 results/adhesome/SUMMARY.md	C014	\*\*Evidence\*\* \(permissive\): Pfam-GA (\d+);	evidence__Pfam_GA	as-is	
 results/adhesome/SUMMARY.md	C015	InterPro non-Pfam member DB only (\d+);	evidence__InterPro_other_member_DB	as-is	
 results/adhesome/SUMMARY.md	C016	OAF unit rule of module 10\s+\(round 1\) only (\d+);	evidence__OAF_unit_rule_module_10_round_1_only	as-is	
@@ -56,16 +56,16 @@ results/orthology/SUMMARY.md	C049	\d+ widespread, (\d+) taeniid-specific, \d+ fl
 results/orthology/SUMMARY.md	C050	\*\*Host similarity:\*\* (\d+) remote	adhesome_host__remote_domain_level	as-is	
 results/orthology/SUMMARY.md	C051	(\d+) without a host hit at E ≤ 1e-5, \d+ moderate	adhesome_host__no_detectable_host_homologue	as-is	
 results/orthology/SUMMARY.md	C052	without a host hit at E ≤ 1e-5, (\d+) moderate	adhesome_host__moderate	as-is	
-results/orthology/SUMMARY.md	C053	\*\*OR (\d\.\d+) \(95 % CI \d	lineage_enrichment_prespecified_or	nth-1,round-2	the one pre-specified comparison (descriptive)
-results/orthology/SUMMARY.md	C054	\*\*OR \d\.\d+ \(95 % CI (\d\.\d+)–	lineage_enrichment_prespecified_or	nth-3,round-2	
-results/orthology/SUMMARY.md	C055	\*\*OR \d\.\d+ \(95 % CI \d\.\d+–(\d\.\d+)\)	lineage_enrichment_prespecified_or	nth-4,round-2	
-results/orthology/SUMMARY.md	C056	Pfam-GA evidence (\d+)/\d+ \(0\.9 %\)	lineage_enrichment_prespecified_counts	nth-1	
-results/orthology/SUMMARY.md	C057	Pfam-GA evidence \d+/(\d+) \(0\.9 %\)	lineage_enrichment_prespecified_counts	nth-2	
-results/orthology/SUMMARY.md	C058	keeping the oncA-like FnIII genes,\s+(\d+)/\d+ \(	lineage_enrichment_secondary_keep_oncA_counts	nth-1	
-results/orthology/SUMMARY.md	C059	\*\*class 1, (\d+) genes:\*\*	parasite_specific_tier1	as-is	module-09 rule on the canonical adhesome (descriptive class, not a candidate tier)
-results/orthology/SUMMARY.md	C060	(\d+) are OAF unit-bearing genes \(none of them	parasite_specific_tier1__OAF_member	as-is	
-results/orthology/SUMMARY.md	C061	; (\d+) are oncA-like only\.	parasite_specific_tier1__oncA_like_FnIII	as-is	
-results/orthology/SUMMARY.md	C062	(\d+) are not family members:	parasite_specific_tier1__other	as-is	
+results/orthology/SUMMARY.md	C053	\*\*OR (\d\.\d+) \(95 % CI \d	lineage_comparison_review_or	nth-1,round-2	one comparison defined in response to review (descriptive)
+results/orthology/SUMMARY.md	C054	\*\*OR \d\.\d+ \(95 % CI (\d\.\d+)–	lineage_comparison_review_or	nth-3,round-2	
+results/orthology/SUMMARY.md	C055	\*\*OR \d\.\d+ \(95 % CI \d\.\d+–(\d\.\d+)\)	lineage_comparison_review_or	nth-4,round-2	
+results/orthology/SUMMARY.md	C056	Pfam-GA evidence (\d+)/\d+ \(0\.9 %\)	lineage_comparison_review_counts	nth-1	
+results/orthology/SUMMARY.md	C057	Pfam-GA evidence \d+/(\d+) \(0\.9 %\)	lineage_comparison_review_counts	nth-2	
+results/orthology/SUMMARY.md	C058	keeping the oncA-like FnIII genes,\s+(\d+)/\d+ \(	lineage_comparison_review_keep_oncA_counts	nth-1	labelled descriptive row, not read inferentially
+# RETIRED 2026-12-13 (A2): results/orthology/SUMMARY.md | C059 | \*\*class 1, (\d+) genes:\*\* | parasite_specific_tier1 | as-is |  -- S3-10: parasite_specific_tier1* keys removed (E-value host class depends on database size; a Tier list is not reported); the module-09 SUMMARY sentence is a supplementary sensitivity
+# RETIRED 2026-12-13 (A2): results/orthology/SUMMARY.md | C060 | (\d+) are OAF unit-bearing genes \(none of them | parasite_specific_tier1__OAF_member | as-is |  -- S3-10 (see C059)
+# RETIRED 2026-12-13 (A2): results/orthology/SUMMARY.md | C061 | ; (\d+) are oncA-like only\. | parasite_specific_tier1__oncA_like_FnIII | as-is |  -- S3-10 (see C059)
+# RETIRED 2026-12-13 (A2): results/orthology/SUMMARY.md | C062 | (\d+) are not family members: | parasite_specific_tier1__other | as-is |  -- S3-10 (see C059)
 results/orthology/SUMMARY.md	C063	The (\d+) \*T\. solium\* family genes	family_union__tsol_wbps	as-is	
 results/orthology/SUMMARY.md	C064	round 1: (\d+) OAF unit-bearing \+	oaf_members__tsol_wbps	as-is	
 results/orthology/SUMMARY.md	C065	OAF unit-bearing \+\s+(\d+) oncA-like unit-bearing genes	oncA_like_unit_bearing__tsol_wbps	as-is	
@@ -95,12 +95,12 @@ results/antigen_family/SUMMARY.md	C088	\| T\. solium \d+ \(\d+\) \+ \d+ / (\d+) 
 results/antigen_family/SUMMARY.md	C089	T\. pisiformis (\d+), T\. hydatigena	oaf_members__extra__tpis_genome	as-is	
 results/antigen_family/SUMMARY.md	C090	recall at (\d\.\d+) / \d\.\d+ substitutions per site from a known member	unit_rule_recall90_subs_per_site	as-is	
 results/antigen_family/SUMMARY.md	C091	recall at \d\.\d+ / (\d\.\d+) substitutions per site from a known member	unit_rule_recall50_subs_per_site	as-is	
-results/antigen_family/SUMMARY.md	C092	0 / ([\d,]+) generic FnIII units, 0 / 868	unit_rule_false_positives_generic_FnIII	nth-2	
+# RETIRED 2026-12-13 (A1): results/antigen_family/SUMMARY.md | C092 | 0 / ([\d,]+) generic FnIII units, 0 / 868 | unit_rule_false_positives_generic_FnIII | nth-2 |  -- the '0 / 2,194 generic units' figure is true by construction (those units set the floor, S1-09) and no longer a result of the rewritten SUMMARY.md; replaced by C223 (held-out specificity, key unit_rule_heldout_specificity__noncestode)
 results/antigen_family/SUMMARY.md	C093	\| (\d\.\d+) substitutions per site \(IQR	unit_rule_expected_subs_per_site__hymenolepididae	round-2	
-results/antigen_family/SUMMARY.md	C094	predicted recall (\d+\.\d) % \(IQR	unit_rule_predicted_recall__hymenolepididae	percent	
+results/antigen_family/SUMMARY.md	C094	Predicted recall (\d+) % at the median rate \(95 % bootstrap interval	unit_rule_predicted_recall_pct__hymenolepididae	nth-1	re-anchored 2026-12-13 to the round-2 recall sentence (point value with its bootstrap interval)
 results/antigen_family/SUMMARY.md	C095	\| (\d+) loci encoding the same protein	tmul_to18_genome_loci	as-is	
-results/antigen_family/SUMMARY.md	C096	all non-cestode units\) only at (\d+\.\d) bits	unit_discreteness_bits__OAF	as-is	
-results/antigen_family/SUMMARY.md	C097	coordinates, (\d+) contain OAF loci of >= 2 genera	synteny_groups_OAF_in_ge2_genera_positional	as-is	
+results/antigen_family/SUMMARY.md	C096	oncA reaches the OAF\n\s*only at (\d+\.\d) bits	unit_discreteness_bits__OAF	as-is	re-anchored 2026-12-13 (sentence reflowed in the round-2 SUMMARY.md)
+results/antigen_family/SUMMARY.md	C097	groups placed on T\. multiceps coordinates, (\d+) carry OAF loci at a positionally supported site	synteny_groups_OAF_in_ge2_genera_positional	as-is	re-anchored 2026-12-13: positional rows only (S1-28; was 'contain OAF loci of >= 2 genera')
 results/antigen_family/SUMMARY.md	C098	Existing models at the (\d+) loci with a complete curated model	wpe_15loci__loci_compared	as-is	
 results/antigen_family/SUMMARY.md	C099	\| WBPS19: (\d+) identical to the curated	wpe_15loci__identical_models	as-is	
 results/antigen_family/SUMMARY.md	C100	identical to the curated \(homology\) model, (\d+) differ;	wpe_15loci__differ_from_curated	as-is	replaces '9 of 15 wrong exon boundaries'
@@ -109,21 +109,21 @@ results/antigen_family/SUMMARY.md	C102	supports the WBPS model against the curat
 results/antigen_family/SUMMARY.md	C103	contradicts both at (\d+) \(L034, L076\)	wpe_15loci__both_contradicted	as-is	
 results/antigen_family/SUMMARY.md	C104	and part of the WBPS model at (\d+); \d+ differ without	wpe_15loci__WBPS_supported_in_part_and_contradicted_in_part	as-is	
 results/antigen_family/SUMMARY.md	C105	; (\d+) differ without RNA evidence either way \(`results	wpe_15loci__differ_from_homology_model_only	as-is	
-results/antigen_family/SUMMARY.md	C106	TSOL18: ([\d,]+) / [\d,]+ unique spliced fragments on its WBPS19	tsol18_egg_spliced_fragments	nth-1	
-results/antigen_family/SUMMARY.md	C107	TSOL18: [\d,]+ / ([\d,]+) unique spliced fragments on its WBPS19	tsol18_egg_spliced_fragments	nth-2	
-results/antigen_family/SUMMARY.md	C108	the (\d+) WBPS OAF unit-bearing genes: \d+ spliced	oaf_members__tsol_wbps	as-is	
-results/antigen_family/SUMMARY.md	C109	WBPS OAF unit-bearing genes: (\d+) spliced_replicated_strong	oaf_egg_rna_evidence__spliced_replicated_strong	nth-1	
-results/antigen_family/SUMMARY.md	C110	spliced_replicated_strong, (\d+) spliced_replicated, \d+ spliced in one library, \d+ without	oaf_egg_rna_evidence__spliced_replicated	nth-1	
-results/antigen_family/SUMMARY.md	C111	spliced_replicated, (\d+) spliced in one library, \d+ without a spliced read, \d+ single-exon \(	oaf_egg_rna_evidence__spliced_one_library	nth-1	
-results/antigen_family/SUMMARY.md	C112	spliced in one library, (\d+) without a spliced read, \d+ single-exon \(	oaf_egg_rna_evidence__no_spliced_read_multiexon	nth-1	
-results/antigen_family/SUMMARY.md	C113	without a spliced read, (\d+) single-exon \(	oaf_egg_rna_evidence__not_assessable_single_exon	nth-1	
-results/antigen_family/SUMMARY.md	C114	read depth gives TSOL18 tandem unit (\d\.\d \(\d\.\d-\d\.\d\))	readcn_tsol18_unit	as-is	
-results/antigen_family/SUMMARY.md	C115	and TSOL16 contig (\d\.\d \(\d\.\d-\d\.\d\)) copies per haploid	readcn_tsol16_contig	as-is	
-results/antigen_family/SUMMARY.md	C116	; Tso31 (\d\.\d \(\d\.\d-\d\.\d\))\.	readcn_tso31	as-is	
-results/antigen_family/SUMMARY.md	C117	\| (\d+) candidate fixed Mexico-vs-Peru SNVs in the 91	read_fixed_mex_vs_peru_sites	as-is	
-results/antigen_family/SUMMARY.md	C118	SNVs in the 91 family and oncA-like regions, (\d+) in a CDS	read_fixed_mex_vs_peru_sites_in_cds	as-is	
+results/antigen_family/SUMMARY.md	C106	TSOL18: ([\d,]+) / [\d,]+ unique spliced fragments on the coding and 3'-UTR introns	egg_tsol18_coding_plus_utr_unique_rep1	as-is	TSOL18 egg fragments, coding + UTR introns of the selected model, library 1 (final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C107	TSOL18: [\d,]+ / ([\d,]+) unique spliced fragments on the coding and 3'-UTR introns	egg_tsol18_coding_plus_utr_unique_rep2	as-is	library 2 (final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C108	the (\d+) OAF annotated gene models \(\d+ distinct genes\): \d+ spliced	oaf_members__tsol_wbps	as-is	
+results/antigen_family/SUMMARY.md	C109	OAF annotated gene models \(\d+ distinct genes\): (\d+) spliced_replicated_strong	egg_class_oaf42_new_spliced_replicated_strong	as-is	annotated gene models (final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C110	spliced_replicated_strong \(\d+ genes\), (\d+) spliced_replicated, \d+ spliced in one library, \d+ without	egg_class_oaf42_new_spliced_replicated	as-is	(final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C111	spliced_replicated, (\d+) spliced in one library, \d+ without a spliced read, \d+ single-exon \(`results/expression/r2_egg	egg_class_oaf42_new_spliced_one_library	as-is	(final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C112	spliced in one library, (\d+) without a spliced read, \d+ single-exon \(`results/expression/r2_egg	egg_class_oaf42_new_no_spliced_read_multiexon	as-is	(final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C113	without a spliced read, (\d+) single-exon \(`results/expression/r2_egg	egg_class_oaf42_new_not_assessable_single_exon	as-is	(final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C114	reads give TSOL18 unit (\d\.\d) \(	r2read_jl__TSOL18_unit_body__depth_allele_fraction_five_libraries__continuous_N	nth-1	round 2: joint estimate of module 12 (ruling 10), imported key
+results/antigen_family/SUMMARY.md	C115	and TSOL16 contig (\d\.\d) \(\d	r2read_jl__TSOL16_contig__depth_allele_fraction_five_libraries__continuous_N	nth-1	round 2: joint estimate of module 12, imported key
+results/antigen_family/SUMMARY.md	C116	Tso31 (\d\.\d) \(\d\.\d-\d\.\d\)\.	r2read_jl__Tso31_L012_control__depth_five_libraries__continuous_N	nth-1	round 2: joint estimate of module 12, imported key
+results/antigen_family/SUMMARY.md	C117	\| (\d+) homozygous differences \(SNVs\) between the Mexican and the Peruvian genotype in the 91 regions	read_fixed_mex_vs_peru_sites	as-is	homozygous differences between the two genotypes (ruled wording; key name kept)
+results/antigen_family/SUMMARY.md	C118	Peruvian genotype in the 91 regions of the round-0 family and oncA-like list, (\d+) in a CDS	read_fixed_mex_vs_peru_sites_in_cds	as-is	
 results/antigen_family/SUMMARY.md	C119	\(([\d,]+)-bp zero-coverage block\) in Peru	read_l013_zero_coverage_block_bp	as-is	
-results/antigen_family/SUMMARY.md	C120	can be placed on WBPS, (\d+) are confirmed fixed	read_assembly_snv_peru_confirmed_fixed	as-is	
+results/antigen_family/SUMMARY.md	C120	can be placed on WBPS, (\d+) are confirmed as\s+homozygous differences	read_assembly_snv_peru_confirmed_fixed	as-is	ruled wording (key name kept)
 results/antigen_family/SUMMARY.md	C121	exon-3 acceptor by (\d+) nt	wpe_tsol18_acceptor_shift_nt	as-is	C37: 5 nt, not 3
 results/antigen_family/SUMMARY.md	C122	The WBPS intron has\s+(\d+) unique spliced fragments in 35 libraries	wpe_tsol18_wbps_intron_unique_fragments	as-is	
 results/antigen_family/SUMMARY.md	C123	the curated intron has ([\d,]+) \(full-depth	wpe_tsol18_curated_intron_unique_fragments	as-is	
@@ -143,14 +143,14 @@ results/expression/SUMMARY.md	C136	\| all_WBPS19_genes \|(?: [^|]+ \|){11} (\d+)
 results/expression/SUMMARY.md	C137	\| all_WBPS19_genes \|(?: [^|]+ \|){12} ([\d,]+) \|	genome_egg_rna_evidence__no_spliced_read_multiexon	as-is	
 results/expression/SUMMARY.md	C138	\| all_WBPS19_genes \|(?: [^|]+ \|){13} ([\d,]+) \|	genome_egg_rna_evidence__not_assessable_single_exon	as-is	
 results/expression/SUMMARY.md	C139	\| OAF_WBPS_genes_current_proteome_file \| (\d+) \|	oaf_members__tsol_wbps	as-is	
-results/expression/SUMMARY.md	C140	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){9} (\d+) \|	oaf_egg_rna_evidence__spliced_replicated_strong	nth-1	
-results/expression/SUMMARY.md	C141	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){10} (\d+) \|	oaf_egg_rna_evidence__spliced_replicated	nth-1	
-results/expression/SUMMARY.md	C142	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){11} (\d+) \|	oaf_egg_rna_evidence__spliced_one_library	nth-1	
-results/expression/SUMMARY.md	C143	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){12} (\d+) \|	oaf_egg_rna_evidence__no_spliced_read_multiexon	nth-1	
-results/expression/SUMMARY.md	C144	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){13} (\d+) \|	oaf_egg_rna_evidence__not_assessable_single_exon	nth-1	
+results/expression/SUMMARY.md	C140	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){9} (\d+) \|	egg_class_oaf42_old_spliced_replicated_strong	as-is	WBPS19-intron table of section 5 (superseded basis; key status superseded_basis)
+results/expression/SUMMARY.md	C141	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){10} (\d+) \|	egg_class_oaf42_old_spliced_replicated	as-is	WBPS19-intron table (superseded basis)
+results/expression/SUMMARY.md	C142	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){11} (\d+) \|	egg_class_oaf42_old_spliced_one_library	as-is	WBPS19-intron table (superseded basis)
+results/expression/SUMMARY.md	C143	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){12} (\d+) \|	egg_class_oaf42_old_no_spliced_read_multiexon	as-is	WBPS19-intron table (superseded basis)
+results/expression/SUMMARY.md	C144	\| OAF_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){13} (\d+) \|	egg_class_oaf42_old_not_assessable_single_exon	as-is	WBPS19-intron table (superseded basis)
 results/expression/SUMMARY.md	C145	\| oncA_like_WBPS_genes_current_proteome_file \| (\d+) \|	oncA_like_unit_bearing__tsol_wbps	as-is	
-results/expression/SUMMARY.md	C146	\| oncA_like_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){11} (\d+) \|	oncA_like_egg_rna_evidence__spliced_one_library	nth-1	
-results/expression/SUMMARY.md	C147	\| oncA_like_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){12} (\d+) \|	oncA_like_egg_rna_evidence__no_spliced_read_multiexon	nth-1	
+# RETIRED 2026-12-13 (R): results/expression/SUMMARY.md | C146 | \| oncA_like_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){11} (\d+) \| | oncA_like_egg_rna_evidence__spliced_one_library | nth-1 |  -- oncA_like_egg_rna_evidence__* now counts on the selected gene model (S-006); this anchor is a row of the WBPS19-intron table (superseded basis), no module key per oncA-like class exists - retired (R, final integration)
+# RETIRED 2026-12-13 (R): results/expression/SUMMARY.md | C147 | \| oncA_like_WBPS_genes_current_proteome_file \|(?: [^|]+ \|){12} (\d+) \| | oncA_like_egg_rna_evidence__no_spliced_read_multiexon | nth-1 |  -- as C146
 results/expression/SUMMARY.md	C148	\| surface_candidates_217 \| (\d+) \|	adhesome_surface	as-is	
 results/expression/SUMMARY.md	C149	Now: (\d+) of the 217 genes whose adhesion-type domain	surface_egg_rna_evidence	nth-1	
 results/expression/SUMMARY.md	C150	\| genome \| [\d,]+ \| [\d,]+ \| [\d,]+ \| [\d,]+ \| (\d+) \|	activation_responsive_genome	nth-1	
@@ -158,17 +158,17 @@ results/expression/SUMMARY.md	C151	\| genome \| ([\d,]+) \| [\d,]+ \| [\d,]+ \| 
 results/expression/SUMMARY.md	C152	^\| adhesome_356(?: \| [^|]+){4} \| (\d+)(?: \| [^|]+){5} \|$	activation_responsive_adhesome	as-is	
 results/expression/SUMMARY.md	C153	^\| surface_candidates_217 \| 217(?: \| [^|]+){3} \| (\d+)(?: \| [^|]+){5} \|$	surface_activation_responsive	nth-1	
 results/expression/SUMMARY.md	C154	\| genome \|(?: [^|]+ \|){8} (\d+) \|	taurocholate_responsive_genome	as-is	
-results/expression/SUMMARY.md	C155	\| genome \| [\d,]+ \| [\d,]+ \| ([\d,]+) \| [\d,]+ \| \d+ \|	withdrawn_r0__activation_5contrast	nth-1	old 5-contrast count shown as old (labelled column)
-results/expression/SUMMARY.md	C156	\| TsM_000390400 \| (\d+) / \d+ \|	tsol18_egg_spliced_fragments	nth-1	
-results/expression/SUMMARY.md	C157	\| TsM_000390400 \| \d+ / (\d+) \|	tsol18_egg_spliced_fragments	nth-2	
+# RETIRED 2026-12-13 (A2): results/expression/SUMMARY.md | C155 | \| genome \| [\d,]+ \| [\d,]+ \| ([\d,]+) \| [\d,]+ \| \d+ \| | withdrawn_r0__activation_5contrast | nth-1 |  -- withdrawn_r0__* keys removed in round 2 (round-0 values stay in key_numbers_removed_round0.tsv); the module-06 old-vs-new row is history
+results/expression/SUMMARY.md	C156	\| TsM_000390400 \| (\d+) / \d+ \|	egg_tsol18_wbps19_introns_unique_rep1	as-is	genome-wide WBPS19-intron table (superseded basis for TSOL18)
+results/expression/SUMMARY.md	C157	\| TsM_000390400 \| \d+ / (\d+) \|	egg_tsol18_wbps19_introns_unique_rep2	as-is	genome-wide WBPS19-intron table (superseded basis for TSOL18)
 results/expression/splice_evidence/SUMMARY.md	C158	\+ (\d+) existing full-depth egg BAMs	rnaseq_runs__egg	as-is	
 results/expression/splice_evidence/SUMMARY.md	C159	2\(vs 2394-2951:(\d+)\)	wpe_tsol18_curated_intron_unique_fragments	as-is	
-results/expression/splice_evidence/SUMMARY.md	C160	\| 2005 \| 2222 \|(?: [^|]+ \|){6} (\d+) \|	wpe_restored_l084_restored_intron_fragments	nth-3	
+# RETIRED 2026-12-13 (A2): results/expression/splice_evidence/SUMMARY.md | C160 | \| 2005 \| 2222 \|(?: [^|]+ \|){6} (\d+) \| | wpe_restored_l084_restored_intron_fragments | nth-3 |  -- wpe_restored_l084_* removed (W15 no "restored"; TsM_000120000 is a round-2 3' fragment); the module-06 intron table number is checked by the module
 results/expression/splice_evidence/SUMMARY.md	C161	pass2_available = True for (\d+) of \d+ BAMs	rnaseq_hisat2_bams	as-is	
 results/expression/splice_evidence/SUMMARY.md	C162	\| all \| (\d+) \| \d+ \| \d+ \| \d+ \| \d+ \|	est_n	as-is	ESTs fetched
 results/expression/splice_evidence/SUMMARY.md	C163	is_est\[filter\]; count=(\d+);	est_n	as-is	
 results/expression/splice_evidence/SUMMARY.md	C164	\| (SAMN\d+) Taenia solium cysticerca cDNA library \| Cysticerca	est_caveat_library	as-is	library whose stage label conflicts with the RNA-seq
-results/expression/splice_evidence/SUMMARY.md	C165	\| tsol_wbps:L060 TsM_000334200 \| WBPS:TsM_000334200 \| 2\.0 \| 7351 \| 7569 \|(?: [^|]+ \|){6} (\d+) \|	wpe_restored_l060_restored_intron_fragments	nth-3	
+results/expression/splice_evidence/SUMMARY.md	C165	\| tsol_wbps:L060 TsM_000334200 \| WBPS:TsM_000334200 \| 2\.0 \| 7351 \| 7569 \|(?: [^|]+ \|){6} (\d+) \|	wpe_l060_hybrid_final_intron_fragments	nth-3	
 results/xspecies_expression/SUMMARY.md	C166	tmul, all 7 libraries: (\d+)/\d+ expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__tmul	nth-1	counting rule: OAF_member + OAF_oncA_mixed
 results/xspecies_expression/SUMMARY.md	C167	tmul, all 7 libraries: \d+/(\d+) expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__tmul	nth-2	
 results/xspecies_expression/SUMMARY.md	C168	tmul, all 7 libraries: \d+/\d+ expressed OAF unit-bearing genes enriched \((\d+) %\)	xspecies_oaf_oncosphere_enriched__tmul	nth-3	
@@ -176,9 +176,9 @@ results/xspecies_expression/SUMMARY.md	C169	tmul, all 7 libraries: [^\n]*?\(\d+ 
 results/xspecies_expression/SUMMARY.md	C170	emul: (\d+)/\d+ expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__emul	nth-1	
 results/xspecies_expression/SUMMARY.md	C171	emul: \d+/(\d+) expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__emul	nth-2	
 results/xspecies_expression/SUMMARY.md	C172	emul: \d+/\d+ expressed OAF unit-bearing genes enriched \(\d+ %\) vs (\d+\.\d) %	xspecies_oaf_oncosphere_enriched__emul	nth-4	
-results/xspecies_expression/SUMMARY.md	C173	egra: (\d+)/\d+ expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__egra	nth-1	
-results/xspecies_expression/SUMMARY.md	C174	egra: \d+/(\d+) expressed OAF unit-bearing	xspecies_oaf_oncosphere_enriched__egra	nth-2	
-results/xspecies_expression/SUMMARY.md	C175	egra: \d+/\d+ expressed OAF unit-bearing genes higher in activated oncospheres \(\d+ %\) vs (\d+\.\d) %	xspecies_oaf_oncosphere_enriched__egra	nth-4	
+results/xspecies_expression/SUMMARY.md	C173	egra: (\d+)/\d+ expressed OAF unit-bearing	xspecies_oaf_expressed_activated_oncosphere__egra	nth-1	
+results/xspecies_expression/SUMMARY.md	C174	egra: \d+/(\d+) expressed OAF unit-bearing	xspecies_oaf_expressed_activated_oncosphere__egra	nth-2	
+results/xspecies_expression/SUMMARY.md	C175	egra: \d+/\d+ expressed OAF unit-bearing genes higher in activated oncospheres \(\d+ %\) vs (\d+\.\d) %	xspecies_oaf_expressed_activated_oncosphere__egra	nth-4	
 results/xspecies_expression/SUMMARY.md	C176	All (\d+) runs \(the 18 of the brief	xspecies_runs	as-is	
 results/host_interface/SUMMARY.md	C177	\| gp50 \| (\d+) \| 83 \|	panel_gp50__tsol_wbps	as-is	
 results/host_interface/SUMMARY.md	C178	\*\*GP50 \(PF18997/DUF5727\)\.\*\* T\. solium \d+; Taeniidae (\d+-\d+);	panel_gp50_range__Taeniidae	as-is	
@@ -189,40 +189,88 @@ results/host_interface/SUMMARY.md	C182	\*\*Tetraspanins \(PF00335\)\.\*\* T\. so
 results/host_interface/SUMMARY.md	C183	\| oncosphere_antigen_family_OAF \| (\d+) \| 59 \|	oaf_members__tsol_wbps	as-is	
 results/host_interface/SUMMARY.md	C184	\| oncA_like_FnIII_group \| (\d+) \| 70 \|	oncA_like_unit_bearing__tsol_wbps	as-is	
 results/host_interface/SUMMARY.md	C185	\(reference row, antigen team's table\)\.\*\* Taeniidae (\d+-\d+),	oaf_members_range__Taeniidae	as-is	
-results/host_interface/SUMMARY.md	C186	egg-specific genes 64 -> \*\*(\d+)\*\*	egg_specific_calibrated_genes	as-is	
-results/host_interface/SUMMARY.md	C187	egg-specific genes (\d+) -> \*\*\d+\*\*	withdrawn_r0__egg_specific_incl_unspliced_classes	as-is	old value shown as old
+results/host_interface/SUMMARY.md	C186	egg-specific 16 -> (\d+) \(TsM_000085200	egg_specific_calibrated_genes	as-is	re-anchored (R, final integration): old -> new of S-006 (16 -> 18)
+# RETIRED 2026-12-13 (A2): results/host_interface/SUMMARY.md | C187 | egg-specific genes (\d+) -> \*\*\d+\*\* | withdrawn_r0__egg_specific_incl_unspliced_classes | as-is |  -- withdrawn_r0__* keys removed in round 2 (old value shown as old in the module-14 summary)
 results/host_interface/SUMMARY.md	C188	secreted or GPI 10 -> \*\*(\d+)\*\*	egg_specific_calibrated_secreted_gpi	as-is	
 results/host_interface/SUMMARY.md	C189	OAF among them\s+5 -> \*\*(\d+)\*\*	egg_specific_calibrated_secreted_gpi_oaf	as-is	
 results/host_interface/SUMMARY.md	C190	\* (\d+) genes are egg-specific on the calibrated scale	egg_specific_calibrated_genes	as-is	
-results/host_interface/SUMMARY.md	C191	on the calibrated scale \(spliced egg reads, < 2 TPM in all 31 cyst libraries\); (\d+) of them	egg_specific_calibrated_secreted_gpi	as-is	
+results/host_interface/SUMMARY.md	C191	on the calibrated scale \(spliced egg reads, < 2 TPM in all 31 cyst libraries;[^)]*\); (\d+) of them	egg_specific_calibrated_secreted_gpi	as-is	re-anchored (R): the sentence names the selected-model counting
 results/host_interface/SUMMARY.md	C192	and (\d+) of these 8 are OAF members	egg_specific_calibrated_secreted_gpi_oaf	as-is	
 results/host_interface/SUMMARY.md	C193	Only \*\*(\d+)\*\* of them are < 2 TPM	egg_specific_calibrated_genes	as-is	
-results/host_interface/SUMMARY.md	C194	\| egg_specific_strict \| (\d+) \|	egg_specific_interim_strict_lenient	nth-1	interim rule (withdrawn) table
-results/host_interface/SUMMARY.md	C195	\| egg_specific_lenient \| (\d+) \|	egg_specific_interim_strict_lenient	nth-2	interim rule (withdrawn) table
-results/read_based/depth_headlines.md	C196	\*\*TSOL18 tandem unit\*\* \([^)]*\)(?: \| [^|]+){6} \| \*\*([^*]+)\*\*	readcn_tsol18_unit	as-is	
-results/read_based/depth_headlines.md	C197	\| TSOL18 L050 CDS(?: \| [^|]+){6} \| ([^|]+?) \|	readcn_tsol18_cds	as-is	
-results/read_based/depth_headlines.md	C198	\*\*TSOL16 contig\*\* \([^)]*\)(?: \| [^|]+){6} \| \*\*([^*]+)\*\*	readcn_tsol16_contig	as-is	
-results/read_based/depth_headlines.md	C199	\*\*Tso31 L012\*\*(?: \| [^|]+){6} \| \*\*([^*]+)\*\*	readcn_tso31	as-is	
-results/read_based/depth_headlines.md	C200	\| \(ii\) 15 complete models \| 15 \| 7 / 6 \| (\d\.\d+) \(	readcn_family_dosage__complete_models	nth-1	
-results/read_based/depth_headlines.md	C201	\| \(ii\) 15 complete models \| 15 \| 7 / 6 \| \d\.\d+ \((\d\.\d+)-	readcn_family_dosage__complete_models	nth-2	known_mismatch_not_editable: headline note 1.86 vs key 1.88 (family_dosage.tsv); module-12 owner to refresh the note
-results/read_based/depth_headlines.md	C202	\| \(ii\) 15 complete models \| 15 \| 7 / 6 \| \d\.\d+ \(\d\.\d+-(\d\.\d+)\)	readcn_family_dosage__complete_models	nth-3	known_mismatch_not_editable: headline note 2.98 vs key 2.97
-results/read_based/depth_headlines.md	C203	\| \(iii\) 52 modelled loci \| 52 \| 31 / 26 \| (\d\.\d+) \(	readcn_family_dosage__modelled_loci	nth-1	known_mismatch_not_editable: headline note 2.85 vs key 2.84
-results/read_based/depth_headlines.md	C204	\| \(iii\) 52 modelled loci \| 52 \| 31 / 26 \| [^|]+ \| (\d+) \(	readcn_family_dosage__modelled_loci	nth-4	
-results/read_based/depth_headlines.md	C205	\| all 71 OAF loci \(for continuity\) \| 71 \| 42 / 35 \| (\d\.\d+) \(	readcn_family_dosage__all_loci	nth-1	round-0 71-locus list (C36)
-results/read_based/depth_headlines.md	C206	\| all 71 OAF loci \(for continuity\) \| 71 \| 42 / 35 \| [^|]+ \| (\d+) \(	readcn_family_dosage__all_loci	nth-4	round-0 71-locus list (C36)
-results/read_based/depth_headlines.md	C207	\| \(v\) 18 oncA-like genes \| 18 \| 7 / 6 \| (\d\.\d+) \(	readcn_family_dosage__oncA_like	nth-1	known_mismatch_not_editable: headline note 2.66 vs key 2.65
-results/read_based/depth_headlines.md	C208	Read-implied nuclear size: (\d+-\d+) Mb	readcn_read_implied_genome_mb	as-is	
-results/read_based/variants_family_headlines.md	C209	\*\*(\d+) candidate fixed Mexico-vs-Peru SNVs, none in a CDS\*\*	read_fixed_mex_vs_peru_sites	as-is	
-results/read_based/variants_family_headlines.md	C210	\*\*\d+ fixed differences, (\d+) in CDS	read_fixed_mex_vs_peru_sites_in_cds	as-is	
-results/read_based/variants_family_headlines.md	C211	\*\*one ([\d,]+)-bp deletion \(Tso31-like L013\)	read_l013_deletion_bp_report	as-is	report-text key
-results/read_based/variants_family_headlines.md	C212	\*\*one ([\d,]+)-bp deletion \(Tso31-like L013\)	read_l013_zero_coverage_block_bp	as-is	known_mismatch_not_editable: report text 4,585 bp vs zero-coverage block 4,582 bp (phase-1 disagreement); owner to state which
-results/read_based/variants_family_headlines.md	C213	\(50 hua/pun rows\), \*\*(\d+) are confirmed fixed differences\*\*	read_assembly_snv_peru_confirmed_fixed	as-is	
-results/read_based/variants_genomewide_headlines.md	C214	\| SRR524725 vs SRR646564 \| (0\.\d+) \(	read_sample_identity_opposite_homozygotes_per_kb	nth-3,round-4	
-results/read_based/variants_genomewide_headlines.md	C215	\| SRR524725 vs SRR650708 \| (0\.\d+) \(	read_sample_identity_opposite_homozygotes_per_kb	nth-6,round-4	
-results/read_based/variants_genomewide_headlines.md	C216	\*\*(\d+) opposite homozygotes in [\d.]+ Mb\.\*\*	read_identity_peru_pair_opposite_homozygotes	as-is	
-results/loci/wbps_validation.md	C217	\| \*\*loci\*\* \| \*\*([\d,]+)\*\* \|	loci__n_loci__tsol_wbps	as-is	
-results/loci/wbps_validation.md	C218	\| \"clean\" \([^|]*\| ([\d,]+) \|	loci__n_loci_clean__tsol_wbps	as-is	
-results/loci/wbps_validation.md	C219	\| high_confidence \(definition §6\) \| ([\d,]+) \(novel \d+\)	loci__n_loci_high_confidence__tsol_wbps	as-is	
-results/loci/wbps_validation.md	C220	\| high_confidence \(definition §6\) \| [\d,]+ \(novel (\d+)\)	loci__n_loci_novel_high_confidence__tsol_wbps	as-is	
-results/loci/wbps_validation.md	C221	\| \*\*(\d+)\*\* \(novel \d+\) \|	loci__n_loci_adhesome_set__tsol_wbps	as-is	
-results/loci/wbps_validation.md	C222	\| \*\*\d+\*\* \(novel (\d+)\) \|	loci__n_loci_adhesome_set_novel__tsol_wbps	as-is	
+# RETIRED 2026-12-13 (A2): results/host_interface/SUMMARY.md | C194 | \| egg_specific_strict \| (\d+) \| | egg_specific_interim_strict_lenient | nth-1 |  -- egg_specific_interim_strict_lenient removed (interim TPM rule, withdrawn)
+# RETIRED 2026-12-13 (A2): results/host_interface/SUMMARY.md | C195 | \| egg_specific_lenient \| (\d+) \| | egg_specific_interim_strict_lenient | nth-2 |  -- see C194
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C196 | \*\*TSOL18 tandem unit\*\* \([^)]*\)(?: \| [^|]+){6} \| \*\*([^*]+)\*\* | readcn_tsol18_unit | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C197 | \| TSOL18 L050 CDS(?: \| [^|]+){6} \| ([^|]+?) \| | readcn_tsol18_cds | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C198 | \*\*TSOL16 contig\*\* \([^)]*\)(?: \| [^|]+){6} \| \*\*([^*]+)\*\* | readcn_tsol16_contig | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C199 | \*\*Tso31 L012\*\*(?: \| [^|]+){6} \| \*\*([^*]+)\*\* | readcn_tso31 | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C200 | \| \(ii\) 15 complete models \| 15 \| 7 / 6 \| (\d\.\d+) \( | readcn_family_dosage__complete_models | nth-1 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C201 | \| \(ii\) 15 complete models \| 15 \| 7 / 6 \| \d\.\d+ \((\d\.\d+)- | readcn_family_dosage__complete_models | nth-2 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C202 | \| \(ii\) 15 complete models \| 15 \| 7 / 6 \| \d\.\d+ \(\d\.\d+-(\d\.\d+)\) | readcn_family_dosage__complete_models | nth-3 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C203 | \| \(iii\) 52 modelled loci \| 52 \| 31 / 26 \| (\d\.\d+) \( | readcn_family_dosage__modelled_loci | nth-1 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C204 | \| \(iii\) 52 modelled loci \| 52 \| 31 / 26 \| [^|]+ \| (\d+) \( | readcn_family_dosage__modelled_loci | nth-4 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C205 | \| all 71 OAF loci \(for continuity\) \| 71 \| 42 / 35 \| (\d\.\d+) \( | readcn_family_dosage__all_loci | nth-1 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C206 | \| all 71 OAF loci \(for continuity\) \| 71 \| 42 / 35 \| [^|]+ \| (\d+) \( | readcn_family_dosage__all_loci | nth-4 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C207 | \| \(v\) 18 oncA-like genes \| 18 \| 7 / 6 \| (\d\.\d+) \( | readcn_family_dosage__oncA_like | nth-1 |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/depth_headlines.md | C208 | Read-implied nuclear size: (\d+-\d+) Mb | readcn_read_implied_genome_mb | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/variants_family_headlines.md | C209 | \*\*(\d+) candidate fixed Mexico-vs-Peru SNVs, none in a CDS\*\* | read_fixed_mex_vs_peru_sites | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/variants_family_headlines.md | C210 | \*\*\d+ fixed differences, (\d+) in CDS | read_fixed_mex_vs_peru_sites_in_cds | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/variants_family_headlines.md | C211 | \*\*one ([\d,]+)-bp deletion \(Tso31-like L013\) | read_l013_deletion_bp_report | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/variants_family_headlines.md | C212 | \*\*one ([\d,]+)-bp deletion \(Tso31-like L013\) | read_l013_zero_coverage_block_bp | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/variants_family_headlines.md | C213 | \(50 hua/pun rows\), \*\*(\d+) are confirmed fixed differences\*\* | read_assembly_snv_peru_confirmed_fixed | as-is |  -- results/read_based/depth_headlines.md and variants_family_headlines.md are round-1 notes moved to results/read_based/superseded_round1/ by module 12 (round 2); their keys (readcn_*, read_l013_deletion_bp_report) are removed or superseded by results/read_based/r2_key_numbers.tsv (imported); read claims are anchored on results/read_based/SUMMARY.md (C228-C236)
+# RETIRED 2026-12-13 (A2): results/read_based/variants_genomewide_headlines.md | C214 | \| SRR524725 vs SRR646564 \| (0\.\d+) \( | read_sample_identity_opposite_homozygotes_per_kb | nth-3,round-4 |  -- round 2: read claims anchor only on results/read_based/SUMMARY.md and r2_*_headlines.md (round-1 note; may move to superseded_round1/); the per-kb value is not quoted in the read SUMMARY
+# RETIRED 2026-12-13 (A2): results/read_based/variants_genomewide_headlines.md | C215 | \| SRR524725 vs SRR650708 \| (0\.\d+) \( | read_sample_identity_opposite_homozygotes_per_kb | nth-6,round-4 |  -- round 2: read claims anchor only on results/read_based/SUMMARY.md and r2_*_headlines.md (round-1 note; may move to superseded_round1/); the per-kb value is not quoted in the read SUMMARY
+results/read_based/SUMMARY.md	C216	The two Peruvian libraries: (\d+) opposite homozygotes in [\d.]+ Mb\.	read_identity_peru_pair_opposite_homozygotes	as-is	round 2: re-anchored on the read SUMMARY (was variants_genomewide_headlines.md)
+# RETIRED 2026-12-13 (A1): results/loci/wbps_validation.md | C217 | \| \*\*loci\*\* \| \*\*([\d,]+)\*\* \| | loci__n_loci__tsol_wbps | as-is |  -- results/loci/wbps_validation.md reports the production E-value rule; the loci__ keys carry the fixed round-2 rule; re-anchored on results/loci_next/SUMMARY.md under the same claim id
+results/loci_next/SUMMARY.md	C217	^\| tsol_wbps \|(?: [^|]+ \|){5} ([\d,]+) \|	loci__n_loci__tsol_wbps	as-is	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. fixed round-2 rule, per-assembly table of the interim locus summary (row tsol_wbps)
+# RETIRED 2026-12-13 (A1): results/loci/wbps_validation.md | C218 | \| \"clean\" \([^|]*\| ([\d,]+) \| | loci__n_loci_clean__tsol_wbps | as-is |  -- results/loci/wbps_validation.md reports the production E-value rule; the loci__ keys carry the fixed round-2 rule; re-anchored on results/loci_next/SUMMARY.md under the same claim id
+results/loci_next/SUMMARY.md	C218	^\| tsol_wbps \|(?: [^|]+ \|){6} ([\d,]+) \|	loci__n_loci_clean__tsol_wbps	as-is	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. fixed round-2 rule, per-assembly table of the interim locus summary (row tsol_wbps)
+# RETIRED 2026-12-13 (A1): results/loci/wbps_validation.md | C219 | \| high_confidence \(definition §6\) \| ([\d,]+) \(novel \d+\) | loci__n_loci_high_confidence__tsol_wbps | as-is |  -- results/loci/wbps_validation.md reports the production E-value rule; the loci__ keys carry the fixed round-2 rule; re-anchored on results/loci_next/SUMMARY.md under the same claim id
+results/loci_next/SUMMARY.md	C219	^\| tsol_wbps \|(?: [^|]+ \|){7} ([\d,]+) \|	loci__n_loci_high_confidence__tsol_wbps	as-is	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. fixed round-2 rule, per-assembly table of the interim locus summary (row tsol_wbps)
+# RETIRED 2026-12-13 (A1): results/loci/wbps_validation.md | C220 | \| high_confidence \(definition §6\) \| [\d,]+ \(novel (\d+)\) | loci__n_loci_novel_high_confidence__tsol_wbps | as-is |  -- loci WITHOUT a gene model: the key is gated on the GPU negative control (pending_phase_B, triage section 5); re-register after phase B
+# RETIRED 2026-12-13 (A1): results/loci/wbps_validation.md | C221 | \| \*\*(\d+)\*\* \(novel \d+\) \| | loci__n_loci_adhesome_set__tsol_wbps | as-is |  -- results/loci/wbps_validation.md reports the production E-value rule; the loci__ keys carry the fixed round-2 rule; re-anchored on results/loci_next/SUMMARY.md under the same claim id
+results/loci_next/SUMMARY.md	C221	^\| tsol_wbps \|(?: [^|]+ \|){8} ([\d,]+) \|	loci__n_loci_domain_confirmed_set__tsol_wbps	as-is	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. fixed round-2 rule, per-assembly table of the interim locus summary (row tsol_wbps)
+# RETIRED 2026-12-13 (A1): results/loci/wbps_validation.md | C222 | \| \*\*\d+\*\* \(novel (\d+)\) \| | loci__n_loci_adhesome_set_novel__tsol_wbps | as-is |  -- loci WITHOUT a gene model: the key is gated on the GPU negative control (pending_phase_B, triage section 5); re-register after phase B
+results/antigen_family/SUMMARY.md	C223	OAF calls among units that are not members by construction: 0 / ([\d,]+) units of non-cestode species	unit_rule_heldout_specificity__noncestode	nth-2	round-2 held-out specificity (S1-09), replaces C092
+results/loci_next/SUMMARY.md	C224	^\| tsol_mex \|(?: [^|]+ \|){5} ([\d,]+) \|	loci__n_loci__tsol_mex	as-is	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. fixed round-2 rule, row tsol_mex
+results/loci_next/SUMMARY.md	C225	^\| tsol_mex \|(?: [^|]+ \|){7} ([\d,]+) \|	loci__n_loci_high_confidence__tsol_mex	as-is	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. fixed round-2 rule, row tsol_mex
+results/loci_next/SUMMARY.md	C226	^\| tsol_mex \|(?: [^|]+ \|){8} ([\d,]+) \|	loci__n_loci_domain_confirmed_set__tsol_mex	as-is	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. fixed round-2 rule, row tsol_mex
+results/loci_next/SUMMARY.md	C227	-> domain on the locus ([\d.]+) % \(	locval_family_locus_precision	nth-1	pending_phase_B: results/loci_next/SUMMARY.md is rewritten by the final step of phase B (four assemblies); until phase B is complete a missing anchor or a mismatch is reported as pending_phase_B (non-failing); afterwards the claim is checked normally. family_locus precision (WBPS benchmark)
+# round 2 (final integration, A2, 2026-12-13): claims on the module summaries that had none (read_based, structure, conservation) and on the gene-model report
+results/read_based/SUMMARY.md	C228	TSOL18 lies in a ([\d,]+)-bp unit	r2read_tsol18_unit_length_bp	as-is	round 2: read SUMMARY (imported read key)
+results/read_based/SUMMARY.md	C229	\| depth \+ Y69 fraction, five libraries \(primary\) \| \{4, 5\} \| (\d\.\d) \[	r2read_jl__TSOL18_unit_body__depth_allele_fraction_five_libraries__continuous_N	nth-1	ruling-10 headline estimate
+results/read_based/SUMMARY.md	C230	\| depth \+ Y69 fraction, five libraries \(primary\) \| \{4, 5\} \| \d\.\d \[(\d\.\d)-	r2read_jl__TSOL18_unit_body__depth_allele_fraction_five_libraries__continuous_N	nth-2	
+results/read_based/SUMMARY.md	C231	\| depth \+ Y69 fraction, five libraries \(primary\) \| \{4, 5\} \| \d\.\d \[\d\.\d-(\d\.\d)\]	r2read_jl__TSOL18_unit_body__depth_allele_fraction_five_libraries__continuous_N	nth-3	
+results/read_based/SUMMARY.md	C232	\| (0/13) \(0/16 without the base-quality filter\)	r2read_var_H69Y__SRR644531__alt_over_total	as-is	canonical fragment count (REPORT_C), Peru genotype 2
+results/read_based/SUMMARY.md	C233	^\| all OAF \(88\) \| (\d\.\d-\d\.\d) \|	r2read_dosage__all_OAF_88__all_loci__five	as-is	sequence dosage, round-1 loci
+results/read_based/SUMMARY.md	C234	^\| oncA-like \(38\) \| (\d\.\d-\d\.\d) \|	r2read_dosage__oncA_like_38__all_loci__five	as-is	
+results/read_based/SUMMARY.md	C235	the reads imply (\d+)-\d+ Mb	r2read_depth_implied_genome_five	nth-1	depth-implied genome size (ruling 13)
+results/read_based/SUMMARY.md	C236	the reads imply \d+-(\d+) Mb	r2read_depth_implied_genome_five	nth-2	
+results/read_based/r2_copy_number_headlines.md	C237	^\| unit body, depth \+ allele, five libraries \(primary\) \| \{4, 5\} \| \{4, 5\} \| (\d\.\d) \[	r2read_jl__TSOL18_unit_body__depth_allele_fraction_five_libraries__continuous_N	nth-1	r2 note (EXTRA_DOCS)
+results/read_based/r2_dosage_kmer_headlines.md	C238	full Peru run (\d+-\d+) \(	r2read_headline_genome_size_kmer_Mb	as-is	21-mer genome size (ruling 13)
+results/structure/SUMMARY.md	C240	median TM (\d\.\d+) over \d+ pairs	struct_predictor_median_TM	as-is	round 2: structure SUMMARY (imported structure key)
+results/structure/SUMMARY.md	C241	median TM \d\.\d+ over (\d+) pairs	struct_predictor_n_pairs_used	as-is	
+results/structure/SUMMARY.md	C242	t_hi = (\d\.\d+) \(	struct_calibration_t_hi	as-is	
+results/structure/SUMMARY.md	C243	t_lo = (-\d\.\d+) \(	struct_calibration_t_lo	as-is	
+results/structure/SUMMARY.md	C244	\| Models \| (\d+) unit / protein models	struct_models_total	as-is	
+results/structure/SUMMARY.md	C245	(\d+) of \d+ confident units are generic-like	struct_oncA_generic_like	nth-1	
+results/structure/SUMMARY.md	C246	oncA-like vs held-out generic, (\d\.\d+) \(	struct_oncA_AUC_vs_heldout_generic	as-is	
+results/conservation/SUMMARY.md	C250	T\. saginata (\d+)/77 \(genes	taenia_cons_clear_counterpart_tsag	nth-1	round 2: conservation SUMMARY (imported module-17 key)
+results/conservation/SUMMARY.md	C251	T\. asiatica (\d+)/77 \(genes	taenia_cons_clear_counterpart_tasi	nth-1	
+results/conservation/SUMMARY.md	C252	T\. multiceps (\d+)/77 \(genes	taenia_cons_clear_counterpart_tmul	nth-1	
+results/conservation/SUMMARY.md	C253	in both T\. saginata and T\. asiatica (\d+);	taenia_cons_clear_counterpart_tsag_and_tasi	as-is	
+results/conservation/SUMMARY.md	C254	in all three (\d+)\.	taenia_cons_clear_counterpart_all_three	as-is	
+results/integrated/gene_models/R2_GENE_MODELS_REPORT.md	C260	Wording: "(\d+) annotated gene models carrying OAF units	n_OAF_annotated_gene_models	as-is	round 2: the gene-model report (EXTRA_DOCS; strict: required)
+results/integrated/gene_models/R2_GENE_MODELS_REPORT.md	C261	Wording: "\d+ annotated gene models carrying OAF units \(of them (\d+) transcript-proven	oaf_models_fragment_flag__proven_by_transcript	as-is	
+results/integrated/gene_models/R2_GENE_MODELS_REPORT.md	C262	transcript-proven and (\d+) probable	oaf_models_fragment_flag__probable	as-is	
+results/integrated/gene_models/R2_GENE_MODELS_REPORT.md	C263	they represent (\d+-\d+) distinct genes	oaf_distinct_genes_range	as-is	
+results/antigen_family/SUMMARY.md	C255	after removal of (\d+) contigs \(2\.50 Mb	dcan_contaminant_contigs_n	as-is	round 2: S1-23 D. caninum sentence (request 56; module-17 key)
+results/antigen_family/SUMMARY.md	C256	median identity (\d\.\d+), median aligned fraction	dcan_contaminant_asm20_identity_tmul_median_iqr	nth-1	
+results/antigen_family/SUMMARY.md	C257	barely align to T\. multiceps \((\d+) of \d+ windows\)	dcan_remaining_windows_n_with_alignment	as-is	
+results/antigen_family/SUMMARY.md	C258	their GC \((\d+\.\d) %\) matches	dcan_contaminant_gc_pooled	percent	
+results/antigen_family/SUMMARY.md	C259	matches T\. multiceps \((\d+\.\d) %\)	tmul_genome_gc_pooled	percent	
+results/antigen_family/SUMMARY.md	C264	not the rest of the assembly \((\d+\.\d) %\)	dcan_remaining_gc_pooled	percent	
+results/antigen_family/SUMMARY.md	C265	spliced_replicated_strong \((\d+) genes\), \d+ spliced_replicated	oaf_egg_rna_evidence__spliced_replicated_strong	nth-1	distinct genes (joined model = one gene) (final integration R, S-006: counted on the selected gene model)
+results/antigen_family/SUMMARY.md	C266	(\d[\d,]*) / [\d,]+ on the WBPS19 introns, superseded\)	egg_tsol18_wbps19_introns_unique_rep1	as-is	old value (superseded basis)
+results/host_interface/SUMMARY.md	C267	\| replicated classes \(a, b1\) \| r1 \| (\d+) of \d+ \(	egg_specific_calibrated_replicated_secreted_gpi_oaf	as-is	S-006: replicated secreted / GPI, OAF
+results/host_interface/SUMMARY.md	C268	\| replicated classes \(a, b1\) \| r1 \| \d+ of (\d+) \(	egg_specific_calibrated_replicated_secreted_gpi	as-is	S-006: replicated secreted / GPI
+results/host_interface/SUMMARY.md	C269	replicated \(a, b1\) secreted / GPI 6 -> (\d+) \(TsM_000955400\)	egg_specific_calibrated_replicated_secreted_gpi	as-is	S-006 old -> new

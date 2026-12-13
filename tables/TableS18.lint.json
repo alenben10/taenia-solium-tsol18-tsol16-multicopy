@@ -1,0 +1,94 @@
+{
+ "table_id": "TableS18",
+ "title": "Share of family gene models per species against size-matched orthogroups",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 42,
+   "n_columns": 9,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "family",
+    "reference",
+    "species",
+    "gene_set",
+    "observed",
+    "expected",
+    "ratio",
+    "percentile",
+    "n_matched"
+   ],
+   "widths_mm": [
+    37.5,
+    50.1,
+    26.0,
+    18.1,
+    23.7,
+    30.1,
+    23.0,
+    30.1,
+    28.6
+   ]
+  }
+ ],
+ "n_rows": 42,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Observed: annotated gene models of the family group in the gene set (not copies). Expected: the family's total over the seven taeniid gene sets (FnIII-like oncosphere-antigen family (OAF) 333; oncA-like FnIII group 258) multiplied by the pooled share of that gene set in size-matched orthogroups of the reference set (the family itself excluded from the reference). Percentile: position of the family's share among the size-matched orthogroups.",
+   "Gene-model counts depend on assembly and annotation; the ratios are not a comparison of family size between species."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "large_family_share",
+   "path": "results/orthology/r2_large_family_share_oaf_table.tsv",
+   "kind": "tsv",
+   "sha256": "e4fcdb30a302cf4100ce4da7e6537b87af257c8db861ecf54027166bb4a3e563",
+   "mtime": "2026-12-13T10:32:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/25_r2_large_family_share_statement.py"
+  },
+  {
+   "name": "large_family_share_check",
+   "path": "results/orthology/r2_large_family_share_statement_check.tsv",
+   "kind": "tsv",
+   "sha256": "807534342cfc7fdfb8311a9dada83a61e381b950918a5220e1502a6f5b89e37f",
+   "mtime": "2026-12-13T10:32:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/25_r2_large_family_share_statement.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:16-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

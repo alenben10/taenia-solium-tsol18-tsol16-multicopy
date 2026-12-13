@@ -7,7 +7,7 @@ curated model of a homology-only locus can be shown side by side.
 Tools (same settings as module 08, CPU only, cached by sequence-set md5 in work/tools/):
   * DeepSig 1.2.5, eukaryotic model (env adhesome-deepsig): deepsig -f in.faa -o out.gff3 -k euk -t 1
   * TMbed 1.0.2 on CPU (env adhesome-tmbed; ProtT5 from data/topology/hf_cache, offline; CUDA_VISIBLE_DEVICES=""):
-    tmbed predict -f in.faa -p out.pred --out-format 0 --no-use-gpu -t 2
+    tmbed predict -f in.faa -p out.pred --out-format 0 --no-use-gpu -t 1
   * PredGPI (data/topology/predgpi, env adhesome-deepsig): predgpi.py -f in.faa -o out.gff3 -m gff3
   * module-08 topology rule: functions topo(), tm_segments(), kd_segments() are loaded from
     workflow/08_adhesome/40_topology_classify.py (AST import of the function definitions, not re-implemented);
@@ -127,7 +127,7 @@ def run_tmbed(fa, h):
     if not out.exists():
         hf = G.ROOT / (G.cfg("prott5_cache") or "data/topology/hf_cache")
         G.run_in_env(G.env_name("env_adhesome_tmbed", "adhesome-tmbed"),
-                     f"nice -n 10 tmbed predict -f '{fa}' -p '{out}.part' --out-format 0 --no-use-gpu -t 2 "
+                     f"nice -n 10 tmbed predict -f '{fa}' -p '{out}.part' --out-format 0 --no-use-gpu -t 1 "
                      f"&& mv '{out}.part' '{out}'",
                      extra_env={"HF_HOME": str(hf), "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1"},
                      log=TOOLS / f"tmbed.{h}.log")
@@ -211,8 +211,8 @@ def wording(r):
 
 def main():
     (G.OUT / "checks").mkdir(parents=True, exist_ok=True)
-    MA = G.read_tsv(G.OUT / "intermediate/models_all.tsv").set_index("model_id")
-    S = G.read_tsv(G.OUT / "model_selection.tsv")
+    MA = G.read_round1("intermediate/models_all.tsv").set_index("model_id")
+    S = G.read_round1("model_selection.tsv")
     UN = G.read_tsv(G.OUT / "intermediate/units_with_revised.tsv")
     want = set()
     for u in UN.itertuples():
@@ -263,7 +263,7 @@ def main():
     # ---- old (round-0 model) vs new (selected model), all units
     snap = G.read_tsv(G.SNAP / "master_round0_model_columns.tsv", dtype=str)
     snap = snap[snap.gene_id.astype(str).str.startswith("TsM_")].drop_duplicates("gene_id").set_index("gene_id")
-    FU = G.read_tsv(G.AF / "family_union_genes.tsv")
+    FU = G.family_union()
     FU = FU[FU.tag == "tsol_wbps"].set_index("gene_id")
     out = []
     for r in S.sort_values(["row_type", "unit_id"]).itertuples():

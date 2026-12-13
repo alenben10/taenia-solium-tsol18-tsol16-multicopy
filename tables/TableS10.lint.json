@@ -1,0 +1,132 @@
+{
+ "table_id": "TableS10",
+ "title": "Boundary of the family: sensitivity band and held-out specificity",
+ "parts": [
+  {
+   "key": "",
+   "title": "",
+   "n_rows": 81,
+   "n_columns": 11,
+   "printed": "all",
+   "excerpt": null,
+   "columns": [
+    "part",
+    "item",
+    "units",
+    "calls",
+    "upper",
+    "floor",
+    "j_nc",
+    "j_ntc",
+    "models",
+    "robust",
+    "note"
+   ],
+   "widths_mm": [
+    50.9,
+    15.1,
+    22.4,
+    19.5,
+    19.1,
+    24.5,
+    23.7,
+    18.9,
+    29.4,
+    43.6
+   ]
+  }
+ ],
+ "n_rows": 81,
+ "orientation": "landscape",
+ "long_form": false,
+ "numbers": {},
+ "numbers_backend": "figstyle.numbers",
+ "wording_backend": "figstyle.wording.check_text",
+ "names_backend": "figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names)",
+ "refs": [],
+ "ref_map_present": true,
+ "wording_findings": [],
+ "strict": true,
+ "verbatim_columns_findings": {},
+ "notes": {
+  "lettered": {},
+  "general": [
+   "Part A: every unit of the held-out set is scored with the rule used in this study after the set is removed from the graph and the reference; upper bound: one-sided 95 % binomial (Clopper-Pearson) bound on the call rate. Calls outside the Taeniidae are not provably false; they are shown as calls.",
+   "Parts B and C: single-linkage join level (bits) at which the first unit of a non-cestode species, or of a cestode outside the Taeniidae, joins the cluster of the published reference units; ranges are over the single-unit removals.",
+   "Part D: OAF gene models over floors 25–50 bits and margins 0–20 bits; core band: floors 28–40 bits and margins 5–15 bits. The rule is not re-tuned; the boundary is reported as this band. Robust: called at every core-band point; boundary: lost at some core-band point.",
+   "MCL, Markov clustering; OAF, FnIII-like oncosphere-antigen family; UPGMA, average linkage."
+  ]
+ },
+ "inputs": [
+  {
+   "name": "heldout_specificity",
+   "path": "results/antigen_family/r2_heldout_specificity.tsv",
+   "kind": "tsv",
+   "sha256": "24926a2a8b54980d830795aef6e8d10520680530803ce6e4cf80f5a713f6b4bf",
+   "mtime": "2026-12-12T13:01:06-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/52_r2_heldout_specificity.py"
+  },
+  {
+   "name": "boundary_leave_one_out",
+   "path": "results/antigen_family/r2_boundary_leave_one_unit_out.tsv",
+   "kind": "tsv",
+   "sha256": "9d1f39744b24ed0f00ea43081c11408e208fd09a52ba929c0a08819655c58bfe",
+   "mtime": "2026-12-12T13:00:19-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "boundary_linkage",
+   "path": "results/antigen_family/r2_boundary_linkage.tsv",
+   "kind": "tsv",
+   "sha256": "47ddcbafeab901e81bb1dab5a23f5e46368cf081592147758c90db49b32da0de",
+   "mtime": "2026-12-12T13:00:31-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/50_r2_boundary_graph.py"
+  },
+  {
+   "name": "boundary_grid",
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "kind": "tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  },
+  {
+   "name": "boundary_member_robustness",
+   "path": "results/antigen_family/r2_boundary_member_robustness.tsv",
+   "kind": "tsv",
+   "sha256": "20d6040a3fb7b1cbf4f902e074115ac8e3e1b2c808e13735ea7e963476fd32b6",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  }
+ ],
+ "time": "2026-12-13T11:20:11-05:00",
+ "docx": {
+  "template": "tables/template/reference.docx",
+  "orientation": "landscape",
+  "open_test": {
+   "ok": true,
+   "problems": [],
+   "checks": {
+    "default_font": "Arial",
+    "default_size_halfpt": "16",
+    "tables": 1,
+    "pandoc_read": "ok"
+   }
+  }
+ }
+}

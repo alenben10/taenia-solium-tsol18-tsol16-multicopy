@@ -1,0 +1,37 @@
+# Documented exceptions for machine-specific absolute paths (workflow/repo_tools/abs_path_audit.py; S3-23, round 2).
+# pattern = fnmatch on the repo-relative path (* also matches /); first matching row wins; max = maximum number of
+# lines with a machine path per file (* = any). action: keep = justified record; patch = waits for the owner to apply
+# reviews/round2/implementation/wp2d_parts/patches/<file> (delete the row afterwards); list = owner decides.
+# Not in scope (never scanned): workflow/03_search, workflow/04_loci, workflow/07_run (after the driver:
+# `rewrite_abs_paths.py --apply --allow-driver-dirs --only 'workflow/03_search/*' --only 'workflow/07_run/*'`), data/search, data/loci.
+pattern	class	max	reason	action
+reviews/*	review record	*	review reports, briefs, reviewer text and patches quote machine paths as findings or evidence (records of the review process, not repository documentation)	keep
+data/search_validation/*	run record	*	params/versions records of the validation runs (03_search_next, 04_loci_next): tool paths as executed	keep
+figures/logs/*.log	log	*	build logs of workflow/18_figures (command line and cwd as executed)	keep
+manifests/library_mmseqs.log	log	*	MMseqs2 log of module 02, appended by workflow/02_library/05_cluster.py	keep
+manifests/search_code_manifest.tsv	manifest column	2	path column of the two tool-binary rows records where the binaries the driver ran are (read back by write_search_code_manifest.py --check)	keep
+manifests/integration_independent_audit.md	audit record	1	round-1 audit quoting a finding verbatim	keep
+manifests/integration_independent_audit.tsv	audit record	1	round-1 audit quoting a finding verbatim	keep
+manifests/integration_stale_summary_inventory.tsv	audit record	1	round-1 inventory quoting the line it reports	keep
+manifests/integration_summary_fixes.tsv	audit record	1	round-1 fix list quoting the line it reports; input of module 11 (checksummed in tests/smoke/MANIFEST.sha256)	keep
+results/expression/*sessionInfo.txt	tool output record	1	R sessionInfo() output (BLAS path of env adhesome-quant)	keep
+results/xspecies_expression/R_sessionInfo_*.txt	tool output record	1	R sessionInfo() output (BLAS path of env adhesome-quant)	keep
+envs/*.lock.yml	conda export lock	1	`prefix:` line of `conda env export`; byte-compared with the module copy by workflow/repo_tools/sync_envs.py --check	keep
+workflow/06_expression/environment.lock.yml	conda export lock	1	`prefix:` line of `conda env export` (module copy of envs/adhesome-quant.lock.yml)	keep
+workflow/12_reads/environment.lock.yml	conda export lock	1	`prefix:` line of `conda env export` (module copy of envs/adhesome-reads.lock.yml)	keep
+workflow/00_env/VERSIONS.txt	version record	1	header of the tool-version record of env adhesome	keep
+workflow/repo_tools/rewrite_abs_paths.py	pattern definition	12	the machine prefixes the rewriter replaces (constants CONDA, MMSEQS_GPU, REPO_ABS and their documentation)	keep
+tests/v2/test_repo_rewriter.py	pattern definition	*	fixtures of the rewriter test (texts containing the machine prefixes)	keep
+workflow/12_reads/6[1-6]_*.py	documentation (docstring Command: line)	1	WP2-B files edited now	patch s323_abs_paths_module12.patch
+workflow/12_reads/README_r2_*.md	documentation	1	WP2-B files edited now	patch s323_abs_paths_module12.patch
+workflow/10_antigen_family/docs/r2_synteny_phylogeny.md	documentation	1	WP2-A file edited now	patch s323_abs_paths_module10_docs.patch
+workflow/15_structure/common.py	code	2	WP2-A file edited now; executable default prefix of env adhesome-structure	patch s323_abs_paths_module15.patch
+workflow/18_figures/build_all.sh	code	2	figures team, edited now	patch s323_abs_paths_module18.patch
+workflow/18_figures/Makefile	code	1	figures team, edited now	patch s323_abs_paths_module18.patch
+workflow/18_figures/inventory/check_inputs_tsv.py	code	1	figures team, edited now	patch s323_abs_paths_module18.patch
+workflow/18_figures/CONTRIBUTING.md	documentation	2	figures team, edited now	patch s323_abs_paths_module18.patch
+workflow/18_figures/FIGURE_CODER_GUIDE.md	documentation	1	figures team, edited now	patch s323_abs_paths_module18.patch
+workflow/18_figures/figstyle/API.md	documentation	1	figures team, edited now	patch s323_abs_paths_module18.patch
+results/loci/loci_validation/negctrl_design.md	documentation	1	results/ are not rewritten in this phase (owner of results/loci)	patch s323_abs_paths_results_loci_validation_doc.patch
+results/loci_next/search_params_check.tsv	run record	*	parameter-identity record of the four production searches (phase B, 03_search_next post_driver_checks): database / tool paths as executed (as data/search_validation/*); added by the final integration (R, 2026-12-13) - owner WP2-E may relativise instead	keep
+results/loci_next/negctrl/negctrl_params_identity.tsv	run record	*	parameter-identity record of the GPU negative control vs the production search (phase B): paths as executed (as data/search_validation/*); added by the final integration (R, 2026-12-13) - owner WP2-E may relativise instead	keep

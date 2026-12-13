@@ -35,7 +35,7 @@ def round0_model(unit, snap):
 def main():
     genome = G.Genome()
     UN = G.read_tsv(G.OUT / "intermediate/units_with_revised.tsv")
-    MA = G.read_tsv(G.OUT / "intermediate/models_all.tsv").set_index("model_id")
+    MA = G.read_round1("intermediate/models_all.tsv").set_index("model_id")
     ME = G.read_tsv(G.OUT / "model_evidence.tsv")
     IE = G.read_tsv(G.OUT / "model_intron_evidence.tsv")
     snapdf = G.read_tsv(G.SNAP / "master_round0_model_columns.tsv", dtype=str)

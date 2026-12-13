@@ -1,0 +1,42 @@
+block	kind	tag	assembly	contig	contig_len_bp	contig_len_kb	reversed	x_start_kb	x_end_kb	named_locus	named_type_call	locus	start	end	strand	forward	family	type	canonical_small_antigen	completeness	contig_edge	orthogroup	name	member_genes	freeze_id	panel
+0	contig	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_01408	18098.0	18.1	False	-1.842	16.255	tsol_wbps:L050	18K															A
+0	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_01408				0.0	1.143		18K	tsol_wbps:L050	1843.0	2986.0	+	True	18k	18K type	True	complete	False	OG020	TSOL18	TsM_000390400	freeze2	A
+0	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_01408				10.445	10.756		divergent_unnamed	tsol_wbps:O167	12288.0	12599.0	+	True	oaf	OAF, unnamed	True	ORF_fragment	False			TsM_000955400	freeze2	A
+0	contig	tsol_mex	GCA_001870725.1	MIEF01007865.1	26440.0	26.4	False	-2.428	24.011	tsol_mex:L115	18K															A
+0	locus	tsol_mex	GCA_001870725.1	MIEF01007865.1				0.0	1.143		18K	tsol_mex:L115	2429.0	3572.0	+	True	18k	18K type	True	complete	False	OG020	TSOL18	TSMEX_007196	freeze2	A
+0	locus	tsol_mex	GCA_001870725.1	MIEF01007865.1				10.442	10.753		divergent_unnamed	tsol_mex:O205	12871.0	13182.0	+	True	oaf	OAF, unnamed	True	ORF_fragment	False			TSMEX_007196	freeze2	A
+0	contig	tsol_hua	GCA_002082475.1	AOMU01001494.1	4721.0	4.7	False	-1.898	2.822	tsol_hua:L021	18K															A
+0	locus	tsol_hua	GCA_002082475.1	AOMU01001494.1				0.0	1.143		18K	tsol_hua:L021	1899.0	3042.0	+	True	18k	18K type	True	complete	False	OG020	TSOL18		freeze2	A
+0	contig	tsol_pun	GCA_002221735.1	JSUL01003484.1	4721.0	4.7	True	-1.898	2.822	tsol_pun:L059	18K															A
+0	locus	tsol_pun	GCA_002221735.1	JSUL01003484.1				0.0	1.143		18K	tsol_pun:L059	1680.0	2823.0	-	True	18k	18K type	True	complete	False	OG020	TSOL18		freeze2	A
+1	contig	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_02541	6665.0	6.7	False	-3.244	3.42	tsol_wbps:L079	16K															A
+1	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_02541				0.0	2.304		16K	tsol_wbps:L079	3245.0	5549.0	+	True	16k	16K type	True	complete	False	OG030	TSOL16	TsM_000130200	freeze2	A
+1	contig	tsol_mex	GCA_001870725.1	MIEF01009986.1	19585.0	19.6	False	-5.42	14.164	tsol_mex:L154	16K															A
+1	locus	tsol_mex	GCA_001870725.1	MIEF01009986.1				0.0	2.304		16K	tsol_mex:L154	5421.0	7725.0	+	True	16k	16K type	True	complete	False	OG030	TSOL16	TSMEX_010887	freeze2	A
+1	contig	tsol_hua	GCA_002082475.1	AOMU01001931.1	5830.0	5.8	False	-2.486	3.343	tsol_hua:L024	16K															A
+1	locus	tsol_hua	GCA_002082475.1	AOMU01001931.1				0.0	2.304		16K	tsol_hua:L024	2487.0	4791.0	+	True	16k	16K type	True	complete	False	OG030	TSOL16		freeze2	A
+1	contig	tsol_pun	GCA_002221735.1	JSUL01003179.1	5887.0	5.9	True	-2.486	3.4	tsol_pun:L051	16K															A
+1	locus	tsol_pun	GCA_002221735.1	JSUL01003179.1				0.0	2.304		16K	tsol_pun:L051	1097.0	3401.0	-	True	16k	16K type	True	complete	False	OG030	TSOL16		freeze2	A
+2	contig	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_00794	38278.0	38.3	True	-20.912	17.365	tsol_wbps:L012	Tso31_d2															A
+2	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_00794				16.065	17.364		45W_d2	tsol_wbps:L011	2.0	1301.0	-	True	45w	45W type	True	partial_contig_edge	True	OG003	TSO45-4	TsM_001089500	freeze2	A
+2	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_00794				0.0	2.192		Tso31_d2	tsol_wbps:L012	15174.0	17366.0	-	True	tso31	Tso31 type	True	complete	False	OG004	Tso31	TsM_000203200	freeze2	A
+2	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_00794				-5.523	-5.185		divergent_unnamed	tsol_wbps:L013	22551.0	22889.0	+	False	oaf	OAF, unnamed	True	incomplete_alignment	False	OG005		TsM_000203100	freeze2	A
+2	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_00794				-19.274	-17.882		45W_d1	tsol_wbps:L014	35248.0	36640.0	+	False	45w	45W type	True	disrupted	False	OG006		TsM_000794200	freeze2	A
+2	locus	tsol_wbps	WBPS19 (PRJNA170813)	pathogen_TSM_contig_00794				11.049	12.637		divergent_unnamed	tsol_wbps:O158	4729.0	6317.0	-	True	oaf	OAF, unnamed	False	ORF_fragment	False				freeze2	A
+2	contig	tsol_mex	GCA_001870725.1	MIEF01007009.1	62230.0	62.2	False	-23.899	38.33	tsol_mex:L093	Tso31_d2															A
+2	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1				-19.274	-17.882		45W_d1	tsol_mex:L091	4626.0	6018.0	-	False	45w	45W type	True	disrupted	False	OG006			freeze2	A
+2	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1				-5.523	-5.185		divergent_unnamed	tsol_mex:L092	18377.0	18715.0	-	False	oaf	OAF, unnamed	True	incomplete_alignment	False	OG005		TSMEX_005312	freeze2	A
+2	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1				0.0	2.192		Tso31_d2	tsol_mex:L093	23900.0	26092.0	+	True	tso31	Tso31 type	True	complete	False	OG004	Tso31	TSMEX_005313	freeze2	A
+2	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1				16.065	17.79		45W_d2	tsol_mex:L094	39965.0	41690.0	+	True	45w	45W type	True	complete	False	OG003	TSO45-4	TSMEX_005314	freeze2	A
+2	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1				23.016	24.957		45W_d2	tsol_mex:L095	46916.0	48857.0	+	True	45w	45W type	True	complete	False	OG018		TSMEX_005315	freeze2	A
+2	locus	tsol_mex	GCA_001870725.1	MIEF01007009.1				11.049	12.637		divergent_unnamed	tsol_mex:O196	34949.0	36537.0	+	True	oaf	OAF, unnamed	False	ORF_fragment	False				freeze2	A
+2	contig	tsol_hua	GCA_002082475.1	AOMU01002834.1	31742.0	31.7	True	-14.32	17.421	tsol_hua:L036	Tso31_d2															A
+2	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1				16.065	17.421		45W_d2	tsol_hua:L035	1.0	1357.0	-	True	45w	45W type	True	partial_contig_edge	True	OG003	TSO45-4		freeze2	A
+2	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1				0.0	2.192		Tso31_d2	tsol_hua:L036	15230.0	17422.0	-	True	tso31	Tso31 type	True	complete	False	OG004	Tso31		freeze2	A
+2	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1				-14.32	-13.297		45W_d1	tsol_hua:L037	30719.0	31742.0	+	False	45w	45W type	True	partial_contig_edge	True	OG006			freeze2	A
+2	locus	tsol_hua	GCA_002082475.1	AOMU01002834.1				11.049	12.637		divergent_unnamed	tsol_hua:O136	4785.0	6373.0	-	True	oaf	OAF, unnamed	False	ORF_fragment	False				freeze2	A
+2	contig	tsol_pun	GCA_002221735.1	JSUL01000985.1	33325.0	33.3	True	-14.493	18.831	tsol_pun:L009	Tso31_d2															A
+2	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1				16.065	17.79		45W_d2	tsol_pun:L008	1042.0	2767.0	-	True	45w	45W type	True	complete	False	OG003	TSO45-4		freeze2	A
+2	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1				0.0	2.192		Tso31_d2	tsol_pun:L009	16640.0	18832.0	-	True	tso31	Tso31 type	True	complete	False	OG004	Tso31		freeze2	A
+2	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1				-14.377	-13.297		45W_d1	tsol_pun:L010	32129.0	33209.0	+	False	45w	45W type	True	disrupted	False	OG006			freeze2	A
+2	locus	tsol_pun	GCA_002221735.1	JSUL01000985.1				11.049	12.637		divergent_unnamed	tsol_pun:O121	6195.0	7783.0	-	True	oaf	OAF, unnamed	False	ORF_fragment	False				freeze2	A

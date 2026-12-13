@@ -1,0 +1,66 @@
+{
+ "product_id": "FigS4",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "tmul_array_longreads",
+   "path": "results/read_based/r2_fig_tmul_array_longreads.tsv",
+   "kind": "tsv",
+   "sha256": "608cb6142a3b4a50c62f005003bb9dceb021cd6dea98ad4ef6b08b7c6a8881b2",
+   "mtime": "2026-12-12T14:52:21-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py"
+  },
+  {
+   "name": "tsol18_insilico_digest",
+   "path": "results/read_based/r2_tsol18_unit_insilico_digest.tsv",
+   "kind": "tsv",
+   "sha256": "8cf100bb2659f2139fb1d90f1efe7de9276770f68311152d0425354977dd1c32",
+   "mtime": "2026-12-12T13:43:34-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/63_tsol18_insilico_digest.py"
+  },
+  {
+   "name": "key_numbers_tmul_pacbio",
+   "path": "results/read_based/r2_tmul_pacbio_array_summary.tsv",
+   "kind": "tsv",
+   "sha256": "9abe6bdaa190d1511df193516c351f97abc725f430bc85cb61e1603f3c17d895",
+   "mtime": "2026-12-12T14:52:21-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/66_tmul_pacbio_units.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_longread.py",
+ "time": "2026-12-13T11:18:13-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS4.lint.json",
+  "figures/final/FigS4.pdf",
+  "figures/final/FigS4.png",
+  "figures/final/FigS4.svg",
+  "figures/final/FigS4.tif",
+  "figures/final/FigS4_data.tsv"
+ ],
+ "superseded": []
+}

@@ -1,0 +1,14 @@
+locus	name	gm	ntype	model	evid	aa	flag	topo
+L050	TSOL18	TsM_000390400	18K type	curated	RNA-supported	130	not applicable	predicted secreted
+L079	TSOL16A	TsM_000130200	16K type	WBPS19	RNA-supported	133	not applicable	predicted secreted
+L014	TSO45 type	TsM_000794200	45W type	WBPS19	RNA-supported in part	239	not applicable	predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal
+L047	TSO45 type	TsM_001089600	45W type	WBPS19	homology only	253	not applicable	predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal
+L119	TSO45-1A type, 5' part	no WBPS19 gene model	45W type	5' fragment	fragment of a gene split across contigs	124	fragment of the same gene (shown by a transcript)	not called: incomplete model
+L011	TSO45-4 type	TsM_001089500	45W type	completed from GCA_001870725.1	fragment of a gene split across contigs	252	fragment of the same gene (shown by a transcript)	predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal
+L004	TSO45-1 type, 3' part	TsM_000501100	no FnIII unit	3' fragment	fragment of a gene split across contigs	73	fragment of the same gene (shown by a transcript)	not called: incomplete model
+L060	unnamed	TsM_000334200	divergent, nearest type 45W	hybrid of curated and WBPS19	RNA-supported	159	not applicable	predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal
+L012	Tso31	TsM_000203200	Tso31 type	curated	RNA-supported	253	not applicable	predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal
+L013, O157	Tso31-like	TsM_000203100	divergent, nearest type Tso31	WBPS19	homology only	155	not applicable	predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal
+L111	Tso31-like	TsM_000819700	divergent, nearest type Tso31	completed from GCA_001870725.1	fragment of a gene split across contigs	156	fragment of the same gene (shown by a transcript)	predicted signal peptide; C-terminal hydrophobic segment, predicted GPI-anchor signal
+L084	Tsol15, 3' part	TsM_000120000	divergent, nearest type 45W	3' fragment	fragment of a gene split across contigs	135	fragment of the same gene (shown by a transcript)	not called: incomplete model
+L028	Tsol15, 5' part	TsM_000085200	divergent, nearest type Tso31	joined across contigs	fragment of a gene split across contigs	326	fragment of the same gene (shown by a transcript)	not called: incomplete model

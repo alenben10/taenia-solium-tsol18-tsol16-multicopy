@@ -1,11 +1,17 @@
 {
  "script": "workflow/09_orthology/13_enrichment_prespecified.py",
- "adhesome_table": "results/integrated/work/all_species_adhesome_canonical.tsv",
- "adhesome_table_md5": "0513c950bb77dcd7399173705eed2a32",
- "oaf_members": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_family_members.tsv",
- "oaf_members_md5": "069a833e4a65fa58b8bb783ee5ed0916",
- "onca_like": "data/antigen_family/round0_snapshot/results_antigen_family/proteome_oncA_like.tsv",
- "onca_like_md5": "a968cac64e602c9578e7b355af98be6e",
+ "adhesome_table": "data/interpro/adhesome_work/all_species_adhesome_genes.tsv",
+ "adhesome_table_md5": "72e7307858f17b9fe5a922656e2318e3",
+ "family_membership": {
+  "version": "round0",
+  "freeze_id": "round0",
+  "baseline_of": "freeze2",
+  "path": "data/antigen_family/round0_snapshot/results_antigen_family",
+  "sha256": {
+   "proteome_family_members.tsv": "bbae3b5894e07250eb6023b96e20c873ecf466fc23b7de4ddb5d0d2affe2557d",
+   "proteome_oncA_like.tsv": "e5a2945924823d4ba83fd94c8f1cc7d94eb3750e359d8e918e9933713e9998e1"
+  }
+ },
  "n_oaf_tsol": 34,
  "n_onca_tsol": 18,
  "n_oaf_and_onca_overlap": 0,
@@ -36,5 +42,6 @@
    ],
    "odds_ratio_sample": 0.957
   }
- }
+ },
+ "status": "one comparison defined in response to review (R3-15; S3-17); descriptive; no p-values"
 }

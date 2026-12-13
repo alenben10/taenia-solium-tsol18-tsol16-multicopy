@@ -22,7 +22,7 @@
 #        25_hisat2_pass2.sh [LABEL ...]     (default stage: extract if needed, then align; all 33 + 2 full egg)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/adhesome-quant/bin; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ADHESOME_CONDA_BASE:-$(conda info --base)}"/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin; export PATH="$ENVBIN:$PATH"
 IDX="$ROOT/data/antigen_family/rnaseq/idx/tsol_wbps"
 P1="$ROOT/data/rnaseq/hisat2/pass1"; J="$ROOT/data/rnaseq/hisat2/junctions"
 P2="$ROOT/data/rnaseq/hisat2/pass2"; mkdir -p "$P2/logs"

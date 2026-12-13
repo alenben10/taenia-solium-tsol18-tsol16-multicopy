@@ -1,0 +1,85 @@
+library	assembly_copy_class	read_multiplicity_class	lower_read_count	upper_read_count	n_distinct_kmers	n_class	fraction_of_class	Mb_distinct	error_trough	peak_lambda
+SRR524725	1 (nuclear; control k-mers excluded)	absent (r < error trough 5)	0	5	626214	112153820	0.0055835	0.62621	5	20
+SRR524725	1 (nuclear; control k-mers excluded)	below 0.5x (r in [5, 0.5 lambda))	5	10.0	3153417	112153820	0.028117	3.1534	5	20
+SRR524725	1 (nuclear; control k-mers excluded)	~1x (0.5-1.5 lambda)	10	30.0	76499860	112153820	0.6821	76.5	5	20
+SRR524725	1 (nuclear; control k-mers excluded)	~2x (1.5-2.5 lambda)	30	50.0	21088560	112153820	0.18803	21.089	5	20
+SRR524725	1 (nuclear; control k-mers excluded)	~3x (2.5-3.5 lambda)	50	70.0	3567641	112153820	0.03181	3.5676	5	20
+SRR524725	1 (nuclear; control k-mers excluded)	>= 4x (>= 3.5 lambda)	70	inf	7218128	112153820	0.064359	7.2181	5	20
+SRR524725	1 (nuclear; control k-mers excluded)	all >= 1.5x (>= 1.5 lambda)	30	inf	31874329	112153820	0.2842	31.874	5	20
+SRR524725	2	absent (r < error trough 5)	0	5	7431	3147189	0.0023612	0.007431	5	20
+SRR524725	2	below 0.5x (r in [5, 0.5 lambda))	5	10.0	49379	3147189	0.01569	0.049379	5	20
+SRR524725	2	~1x (0.5-1.5 lambda)	10	30.0	687401	3147189	0.21842	0.6874	5	20
+SRR524725	2	~2x (1.5-2.5 lambda)	30	50.0	334003	3147189	0.10613	0.334	5	20
+SRR524725	2	~3x (2.5-3.5 lambda)	50	70.0	316897	3147189	0.10069	0.3169	5	20
+SRR524725	2	>= 4x (>= 3.5 lambda)	70	inf	1752078	3147189	0.55671	1.7521	5	20
+SRR524725	2	all >= 1.5x (>= 1.5 lambda)	30	inf	2402978	3147189	0.76353	2.403	5	20
+SRR524725	>= 3	absent (r < error trough 5)	0	5	192	844556	0.00022734	0.000192	5	20
+SRR524725	>= 3	below 0.5x (r in [5, 0.5 lambda))	5	10.0	116	844556	0.00013735	0.000116	5	20
+SRR524725	>= 3	~1x (0.5-1.5 lambda)	10	30.0	634	844556	0.00075069	0.000634	5	20
+SRR524725	>= 3	~2x (1.5-2.5 lambda)	30	50.0	6898	844556	0.0081676	0.006898	5	20
+SRR524725	>= 3	~3x (2.5-3.5 lambda)	50	70.0	22776	844556	0.026968	0.022776	5	20
+SRR524725	>= 3	>= 4x (>= 3.5 lambda)	70	inf	813940	844556	0.96375	0.81394	5	20
+SRR524725	>= 3	all >= 1.5x (>= 1.5 lambda)	30	inf	843614	844556	0.99888	0.84361	5	20
+SRR524725	control k-mers (mito / rDNA / PhiX)	absent (r < error trough 5)	0	5	1021	29368	0.034766	0.001021	5	20
+SRR524725	control k-mers (mito / rDNA / PhiX)	below 0.5x (r in [5, 0.5 lambda))	5	10.0	107	29368	0.0036434	0.000107	5	20
+SRR524725	control k-mers (mito / rDNA / PhiX)	~1x (0.5-1.5 lambda)	10	30.0	1547	29368	0.052676	0.001547	5	20
+SRR524725	control k-mers (mito / rDNA / PhiX)	~2x (1.5-2.5 lambda)	30	50.0	376	29368	0.012803	0.000376	5	20
+SRR524725	control k-mers (mito / rDNA / PhiX)	~3x (2.5-3.5 lambda)	50	70.0	119	29368	0.004052	0.000119	5	20
+SRR524725	control k-mers (mito / rDNA / PhiX)	>= 4x (>= 3.5 lambda)	70	inf	26198	29368	0.89206	0.026198	5	20
+SRR524725	control k-mers (mito / rDNA / PhiX)	all >= 1.5x (>= 1.5 lambda)	30	inf	26693	29368	0.90891	0.026693	5	20
+SRR646564	1 (nuclear; control k-mers excluded)	absent (r < error trough 33)	0	33	572362	112153820	0.0051034	0.57236	33	81
+SRR646564	1 (nuclear; control k-mers excluded)	below 0.5x (r in [33, 0.5 lambda))	33	40.5	263746	112153820	0.0023516	0.26375	33	81
+SRR646564	1 (nuclear; control k-mers excluded)	~1x (0.5-1.5 lambda)	40.5	121.5	99316151	112153820	0.88554	99.316	33	81
+SRR646564	1 (nuclear; control k-mers excluded)	~2x (1.5-2.5 lambda)	121.5	202.5	5826141	112153820	0.051948	5.8261	33	81
+SRR646564	1 (nuclear; control k-mers excluded)	~3x (2.5-3.5 lambda)	202.5	283.5	1594428	112153820	0.014216	1.5944	33	81
+SRR646564	1 (nuclear; control k-mers excluded)	>= 4x (>= 3.5 lambda)	283.5	inf	4580992	112153820	0.040846	4.581	33	81
+SRR646564	1 (nuclear; control k-mers excluded)	all >= 1.5x (>= 1.5 lambda)	121.5	inf	12001561	112153820	0.10701	12.002	33	81
+SRR646564	2	absent (r < error trough 33)	0	33	8100	3147189	0.0025737	0.0081	33	81
+SRR646564	2	below 0.5x (r in [33, 0.5 lambda))	33	40.5	2046	3147189	0.0006501	0.002046	33	81
+SRR646564	2	~1x (0.5-1.5 lambda)	40.5	121.5	873335	3147189	0.2775	0.87333	33	81
+SRR646564	2	~2x (1.5-2.5 lambda)	121.5	202.5	533275	3147189	0.16944	0.53328	33	81
+SRR646564	2	~3x (2.5-3.5 lambda)	202.5	283.5	313947	3147189	0.099755	0.31395	33	81
+SRR646564	2	>= 4x (>= 3.5 lambda)	283.5	inf	1416486	3147189	0.45008	1.4165	33	81
+SRR646564	2	all >= 1.5x (>= 1.5 lambda)	121.5	inf	2263708	3147189	0.71928	2.2637	33	81
+SRR646564	>= 3	absent (r < error trough 33)	0	33	309	844556	0.00036587	0.000309	33	81
+SRR646564	>= 3	below 0.5x (r in [33, 0.5 lambda))	33	40.5	5	844556	5.9203e-06	5e-06	33	81
+SRR646564	>= 3	~1x (0.5-1.5 lambda)	40.5	121.5	1569	844556	0.0018578	0.001569	33	81
+SRR646564	>= 3	~2x (1.5-2.5 lambda)	121.5	202.5	15329	844556	0.01815	0.015329	33	81
+SRR646564	>= 3	~3x (2.5-3.5 lambda)	202.5	283.5	55351	844556	0.065539	0.055351	33	81
+SRR646564	>= 3	>= 4x (>= 3.5 lambda)	283.5	inf	771993	844556	0.91408	0.77199	33	81
+SRR646564	>= 3	all >= 1.5x (>= 1.5 lambda)	121.5	inf	842673	844556	0.99777	0.84267	33	81
+SRR646564	control k-mers (mito / rDNA / PhiX)	absent (r < error trough 33)	0	33	1009	29368	0.034357	0.001009	33	81
+SRR646564	control k-mers (mito / rDNA / PhiX)	below 0.5x (r in [33, 0.5 lambda))	33	40.5	29	29368	0.00098747	2.9e-05	33	81
+SRR646564	control k-mers (mito / rDNA / PhiX)	~1x (0.5-1.5 lambda)	40.5	121.5	1707	29368	0.058124	0.001707	33	81
+SRR646564	control k-mers (mito / rDNA / PhiX)	~2x (1.5-2.5 lambda)	121.5	202.5	120	29368	0.0040861	0.00012	33	81
+SRR646564	control k-mers (mito / rDNA / PhiX)	~3x (2.5-3.5 lambda)	202.5	283.5	138	29368	0.004699	0.000138	33	81
+SRR646564	control k-mers (mito / rDNA / PhiX)	>= 4x (>= 3.5 lambda)	283.5	inf	26365	29368	0.89775	0.026365	33	81
+SRR646564	control k-mers (mito / rDNA / PhiX)	all >= 1.5x (>= 1.5 lambda)	121.5	inf	26623	29368	0.90653	0.026623	33	81
+SRR650708	1 (nuclear; control k-mers excluded)	absent (r < error trough 4)	0	4	1585890	112153820	0.01414	1.5859	4	11
+SRR650708	1 (nuclear; control k-mers excluded)	below 0.5x (r in [4, 0.5 lambda))	4	5.5	4320955	112153820	0.038527	4.321	4	11
+SRR650708	1 (nuclear; control k-mers excluded)	~1x (0.5-1.5 lambda)	5.5	16.5	79074580	112153820	0.70505	79.075	4	11
+SRR650708	1 (nuclear; control k-mers excluded)	~2x (1.5-2.5 lambda)	16.5	27.5	17741189	112153820	0.15819	17.741	4	11
+SRR650708	1 (nuclear; control k-mers excluded)	~3x (2.5-3.5 lambda)	27.5	38.5	3332329	112153820	0.029712	3.3323	4	11
+SRR650708	1 (nuclear; control k-mers excluded)	>= 4x (>= 3.5 lambda)	38.5	inf	6098877	112153820	0.05438	6.0989	4	11
+SRR650708	1 (nuclear; control k-mers excluded)	all >= 1.5x (>= 1.5 lambda)	16.5	inf	27172395	112153820	0.24228	27.172	4	11
+SRR650708	2	absent (r < error trough 4)	0	4	23490	3147189	0.0074638	0.02349	4	11
+SRR650708	2	below 0.5x (r in [4, 0.5 lambda))	4	5.5	53246	3147189	0.016919	0.053246	4	11
+SRR650708	2	~1x (0.5-1.5 lambda)	5.5	16.5	712979	3147189	0.22654	0.71298	4	11
+SRR650708	2	~2x (1.5-2.5 lambda)	16.5	27.5	381463	3147189	0.12121	0.38146	4	11
+SRR650708	2	~3x (2.5-3.5 lambda)	27.5	38.5	341007	3147189	0.10835	0.34101	4	11
+SRR650708	2	>= 4x (>= 3.5 lambda)	38.5	inf	1635004	3147189	0.51951	1.635	4	11
+SRR650708	2	all >= 1.5x (>= 1.5 lambda)	16.5	inf	2357474	3147189	0.74907	2.3575	4	11
+SRR650708	>= 3	absent (r < error trough 4)	0	4	315	844556	0.00037298	0.000315	4	11
+SRR650708	>= 3	below 0.5x (r in [4, 0.5 lambda))	4	5.5	35	844556	4.1442e-05	3.5e-05	4	11
+SRR650708	>= 3	~1x (0.5-1.5 lambda)	5.5	16.5	1498	844556	0.0017737	0.001498	4	11
+SRR650708	>= 3	~2x (1.5-2.5 lambda)	16.5	27.5	11860	844556	0.014043	0.01186	4	11
+SRR650708	>= 3	~3x (2.5-3.5 lambda)	27.5	38.5	30440	844556	0.036043	0.03044	4	11
+SRR650708	>= 3	>= 4x (>= 3.5 lambda)	38.5	inf	800408	844556	0.94773	0.80041	4	11
+SRR650708	>= 3	all >= 1.5x (>= 1.5 lambda)	16.5	inf	842708	844556	0.99781	0.84271	4	11
+SRR650708	control k-mers (mito / rDNA / PhiX)	absent (r < error trough 4)	0	4	1007	29368	0.034289	0.001007	4	11
+SRR650708	control k-mers (mito / rDNA / PhiX)	below 0.5x (r in [4, 0.5 lambda))	4	5.5	24	29368	0.00081722	2.4e-05	4	11
+SRR650708	control k-mers (mito / rDNA / PhiX)	~1x (0.5-1.5 lambda)	5.5	16.5	1069	29368	0.0364	0.001069	4	11
+SRR650708	control k-mers (mito / rDNA / PhiX)	~2x (1.5-2.5 lambda)	16.5	27.5	654	29368	0.022269	0.000654	4	11
+SRR650708	control k-mers (mito / rDNA / PhiX)	~3x (2.5-3.5 lambda)	27.5	38.5	69	29368	0.0023495	6.9e-05	4	11
+SRR650708	control k-mers (mito / rDNA / PhiX)	>= 4x (>= 3.5 lambda)	38.5	inf	26545	29368	0.90387	0.026545	4	11
+SRR650708	control k-mers (mito / rDNA / PhiX)	all >= 1.5x (>= 1.5 lambda)	16.5	inf	27268	29368	0.92849	0.027268	4	11

@@ -1,0 +1,349 @@
+{
+ "figure_id": "FigS19",
+ "script": "workflow/18_figures/figS_adhesion_census.py",
+ "script_sha256": "0b6b79883175850e4a31121b70851080e0c53132d5f59328fd29f0df29bf5fda",
+ "width_mm": 170.0,
+ "height_mm": 185.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": null,
+  "words": 125,
+  "max_annotation_words": 8,
+  "counted_texts": [
+   {
+    "text": "not detected",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "not assessed",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "Taenia",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "other Taeniidae",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "other cestodes",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "trematodes and monogeneans",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "free-living flatworms",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "hosts",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "protocadherins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "cadherins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "integrins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "selectins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "adhesion GPCRs",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "ICAM N-terminal domain proteins",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "claudins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "laminins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "fibronectin type I proteins",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "link-module proteins",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "galectins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "C-type lectin-like proteins",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "prokaryotic invasin/intimin family",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "bacterial fimbrial, TAA,",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "MSCRAMM, FadA domains",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "collagens",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "alpha-catulin",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "catenins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "vinculin and talin",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "TSP1-repeat proteins",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "CUB-domain proteins",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "LDL-receptor class A proteins",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "VWA-domain proteins",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "Ig-superfamily proteins",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "FnIII-domain proteins",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "EGF-like domain proteins",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "CAM proteins (by name)",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "other lectins (by name)",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "FnIII-domain proteins without OAF units",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "OAF",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "oncA-like FnIII group",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "tetraspanins",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "GP50",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "8-kDa antigens of taeniids",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "Kunitz-type protease inhibitors",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "papain-like cysteine proteases (C1)",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "trypsin-like serine proteases (S1)",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "complete BUSCO genes (%)",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Adhesion-domain families (per 10,000 gene models)",
+    "words": 5,
+    "kind": "head"
+   },
+   {
+    "text": "OAF and oncA-like FnIII group (annotated gene models)",
+    "words": 8,
+    "kind": "head"
+   },
+   {
+    "text": "Host-interface comparator families (per 10,000 gene models)",
+    "words": 6,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   8
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "125 counted words (supplementary figures: at most 60); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "8 entries in one key (at most 5; explain the rest in the legend)"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/integrated/family_counts_by_species_canonical.tsv",
+   "sha256": "7a27be881b04986a93c27d7b6c960d8f86768f79996e9df171561fb049fe2620",
+   "mtime": 1797177896.5572906
+  },
+  {
+   "path": "config/adhesion_families.tsv",
+   "sha256": "91bb6a9410bd4bbe5c2796c41fd00e639c9e7555a02cc93414a2cef9fdc58cb6",
+   "mtime": 1797043274.7665737
+  },
+  {
+   "path": "results/host_interface/panel_counts_by_species.tsv",
+   "sha256": "c6e9ca34cf733339a826713dfbd8704cb402b77abd103775fddcc660b654929b",
+   "mtime": 1797175933.4737043
+  },
+  {
+   "path": "results/adhesome/proteome_completeness.tsv",
+   "sha256": "035dc8a3093820bfb740d74808cba5fb3a68307a4a419903486a92cdd8a07ae3",
+   "mtime": 1797175871.6962397
+  },
+  {
+   "path": "results/integrated/adhesome_counts_canonical.tsv",
+   "sha256": "4492dd58201daf62c602e8f40ff4cdde314b48e57d81dc3be18e9352bf547ddf",
+   "mtime": 1797177896.4931061
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  },
+  {
+   "path": "results/adhesome/ips_ascertainment.tsv",
+   "sha256": "94d12830de832c68e76fda246ce0550cbaa60ba69676eeb1db60e78731808e03",
+   "mtime": 1797175900.3781166
+  }
+ ],
+ "files": {
+  "data": "FigS19_data.tsv",
+  "pdf": "FigS19.pdf",
+  "svg": "FigS19.svg",
+  "png": "FigS19.png",
+  "tif": "FigS19.tif"
+ },
+ "data_sha256": "7839c05e05b2efa613b37c4fb99864bfc262d3de53285a07299e0283c5c78b97",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS19.grey.png",
+  "protan": "previews/FigS19.protan.png",
+  "deutan": "previews/FigS19.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

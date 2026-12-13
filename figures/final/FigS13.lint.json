@@ -1,0 +1,154 @@
+{
+ "figure_id": "FigS13",
+ "script": "workflow/18_figures/figS_embedding.py",
+ "script_sha256": "d2adc9349782891a1a2d5b681fa3b7d65f26e3dab3ed8118f2d34f4f2b550ca2",
+ "width_mm": 170.0,
+ "height_mm": 125.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "supplementary",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   110.2,
+   107.7
+  ],
+  "words": 23,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "OAF unit",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "prototype unit of a named type",
+    "words": 6,
+    "kind": "key"
+   },
+   {
+    "text": "oncA-like FnIII group",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "generic FnIII",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "unassigned",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "Mesocestoides corti units, undecided",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "n = 6",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "OAF",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "oncA-like",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "t-SNE 1",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "t-SNE 2",
+    "words": 1,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   6
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "6 entries in one key (at most 5; explain the rest in the legend)"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.0,
+   "source": "index of the first t-SNE dimension in the corner key"
+  },
+  {
+   "value": 2.0,
+   "source": "index of the second t-SNE dimension in the corner key"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/antigen_family/figE_fn3_unit_clustering_data.tsv",
+   "sha256": "e70d8059c9b573db59f04262e5fc2e3a0299c118af97c09b1606f64cfceda971",
+   "mtime": 1797056727.8186526
+  },
+  {
+   "path": "results/antigen_family/profile_specificity.tsv",
+   "sha256": "3005776a068d437eb252ee92dd3edc493af8bb6038dea2c3dc0835a4d08ed639",
+   "mtime": 1797057714.742985
+  },
+  {
+   "path": "data/antigen_family/r1/reference/catalogue_unit_classes.tsv",
+   "sha256": "4714dd344cdb53874af68f73c44a16082ae12599ec164ffb400f2398bdab550b",
+   "mtime": 1797056732.2923284
+  },
+  {
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": 1797098435.518778
+  },
+  {
+   "path": "workflow/10_antigen_family/23_unit_clustering.py",
+   "sha256": "712ff12adb3c0cb13ddb88ba6383d79191a66fb1c8b99962866e42b86abec7c2",
+   "mtime": 1797055755.1565385
+  }
+ ],
+ "files": {
+  "data": "FigS13_data.tsv",
+  "pdf": "FigS13.pdf",
+  "svg": "FigS13.svg",
+  "png": "FigS13.png",
+  "tif": "FigS13.tif"
+ },
+ "data_sha256": "d8c8ca6767cf6f90bc4c5ddc1d23323c1654a86f98334e795314a35fef5adbfb",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS13.grey.png",
+  "protan": "previews/FigS13.protan.png",
+  "deutan": "previews/FigS13.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

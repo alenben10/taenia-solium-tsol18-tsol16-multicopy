@@ -1,0 +1,15 @@
+count	n	how_counted
+module10_OAF_final_family_loci_contig_edge	22	final-family OAF_member loci (intermediate/final_family_loci_status.tsv) whose module-10 locus touches a contig edge (locus_membership_r1.tsv contig_edge = True: locus within module-10's edge distance of a contig end)
+  of which status ORF_only_fragment_no_gene_model	1	NA
+  of which status linked_to_family_gene_row	6	NA
+  of which status no_curated_or_locus_model_and_no_family_gene	0	NA
+  of which status own_row	15	NA
+OAF_units_open_model_end_within_300bp	17	units (95) of OAF classes whose selected model lacks a start / stop with that end <= 300 bp from a contig end
+OAF_units_contig_edge_truncated_incl_round1_flag	21	as above, or round-1 model_integrity.tsv contig_edge_partial = True
+all_units_flag_proven_by_transcript	6	r2_model_evidence_classes.tsv, all 95 units (all classes)
+OAF_units_flag_proven_by_transcript	5	r2_model_evidence_classes.tsv, OAF classes
+all_units_flag_probable	10	r2_model_evidence_classes.tsv, all 95 units (all classes)
+OAF_units_flag_probable	9	r2_model_evidence_classes.tsv, OAF classes
+all_units_flag_possible_contig_edge_only	12	r2_model_evidence_classes.tsv, all 95 units (all classes)
+OAF_units_flag_possible_contig_edge_only	10	r2_model_evidence_classes.tsv, OAF classes
+triage_text_17	17	triage S2-03 / S2-04 (reviewer 2, section 3.4): '17 OAF loci touch a contig edge'. Reproduced by OAF_units_open_model_end_within_300bp (17): units of OAF classes whose selected model is open (no start / stop) within 300 bp of a contig end. The module-10 locus flag counts more (first row: it includes complete models close to an end and the ORF-only locus); the fragment flags count every class and also models without an open end (proven links of complete models, e.g. TsM_000085200; round-1 contig_edge_partial flags)

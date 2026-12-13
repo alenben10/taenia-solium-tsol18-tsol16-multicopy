@@ -1,4 +1,13 @@
 {
+  "family_membership": {
+    "created": "2026-12-13T05:44:03-05:00",
+    "freeze_id": "freeze2",
+    "loci_sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+    "path": "config/frozen/family_membership.tsv",
+    "sets_sha256": "1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d",
+    "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+    "version": "current"
+  },
   "inputs": {
     "ctel": {
       "domain_table": "results/domains/ctel.pfam.clansubset.tsv",
@@ -121,15 +130,7 @@
       "topology": true
     }
   },
-  "oaf_members": {
-    "md5": "3490b892ef382a63b859430d0142d7ce",
-    "path": "results/antigen_family/proteome_family_members.tsv"
-  },
-  "onca_like": {
-    "md5": "d162698a2e815419357e9de572d3b03f",
-    "path": "results/antigen_family/proteome_oncA_like.tsv"
-  },
   "panel_config_md5": "e4787c91ed29e34b98beddea77f675aa",
   "script": "workflow/14_host_interface/20_panel_membership.py",
-  "topology_rules_source_md5": "b9132839e8426e7839317bc06cbdd6ec"
+  "topology_rules_source_md5": "fd3aea51d2e7b7c28abee103b6ca7e9c"
 }

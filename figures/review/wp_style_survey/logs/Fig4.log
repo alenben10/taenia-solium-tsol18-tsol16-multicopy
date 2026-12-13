@@ -1,0 +1,13 @@
+
+--- stderr ---
+Traceback (most recent call last):
+  File "REPO/workflow/18_figures/figio.py", line 716, in main_guard
+    rv = main_callable()
+         ^^^^^^^^^^^^^^^
+  File "REPO/workflow/18_figures/fig4_copy_number.py", line 563, in main
+    a = data_a()
+        ^^^^^^^^
+  File "REPO/workflow/18_figures/fig4_copy_number.py", line 93, in data_a
+    import table2   # same row selectors as Table 2 (tables/table2.py)
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'table2'

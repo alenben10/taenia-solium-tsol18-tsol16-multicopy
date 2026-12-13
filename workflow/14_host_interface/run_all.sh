@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Host-interface comparator panel (agent A scripts 0*/1*/2*), end to end. 1 thread, nice 10.
-#   bash workflow/14_host_interface/run_all.sh [--oaf-members F] [--onca-like F]
+#   bash workflow/14_host_interface/run_all.sh [--membership current|round0]
 # Prerequisite: bash workflow/08_adhesome/outgroups/run_all.sh (outgroup proteomes + clan-subset Pfam tables).
 set -euo pipefail
 R=$(cd "$(dirname "$0")/../.." && pwd); cd "$R"

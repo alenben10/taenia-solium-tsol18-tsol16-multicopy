@@ -1,0 +1,60 @@
+figure_id	check_no	check	status	detail
+Fig3	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS4	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+Fig4	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+Fig2	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS1	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS2	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS9	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS10	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+Fig1	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+Fig5	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS11	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS12	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS13	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS14	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS16	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+Fig6	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS20	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS3	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS5	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS6	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS7	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS8	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS15	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS17	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS18	0	lint	PASS	0 finding(s), none an error
+FigS18	1	page-size	PASS	170.0 x 165.0 mm, 1 page(s); expected 170.0 x 165.0 mm
+FigS18	2	fonts	PASS	CDRJBL+LiberationSans-Bold CID TrueType emb=yes; EDYDLG+LiberationSans CID TrueType emb=yes
+FigS18	3	font-sizes	PASS	sizes [8.0, 12.0]
+FigS18	4	raster	PASS	0 image(s)
+FigS18	5	alpha	PASS	none below 1
+FigS18	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 3897 px (expected width 4016)
+FigS18	7	file-size	PASS	all <= 10 MB
+FigS18	8	names	PASS	ok
+FigS18	9	wording	PASS	187 text lines checked
+FigS18	10	numbers	PASS	2 key(s) current
+FigS18	11	data-table	PASS	3 input(s) recorded
+FigS18	12	min-font	PASS	minimum 8 pt
+FigS18	13	collisions	PASS	raster test clean
+FigS19	0	lint	PASS	0 finding(s), none an error
+FigS19	1	page-size	PASS	170.0 x 185.0 mm, 1 page(s); expected 170.0 x 185.0 mm
+FigS19	2	fonts	PASS	HFDIOJ+LiberationSans-Bold CID TrueType emb=yes; ELKYQA+LiberationSans-BoldItalic CID TrueType emb=yes; EVPDGG+LiberationSans-Italic CID TrueType emb=yes; CLKRMO+LiberationSans CID TrueType emb=yes
+FigS19	3	font-sizes	PASS	sizes [8.0]
+FigS19	4	raster	PASS	0 image(s)
+FigS19	5	alpha	PASS	none below 1
+FigS19	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 4370 px (expected width 4016)
+FigS19	7	file-size	PASS	all <= 10 MB
+FigS19	8	names	PASS	ok
+FigS19	9	wording	PASS	864 text lines checked
+FigS19	10	numbers	PASS	no key numbers used
+FigS19	11	data-table	FAIL	input results/integrated/family_counts_by_species_canonical.tsv newer than the data table; input results/integrated/adhesome_counts_canonical.tsv newer than the data table; STALE INPUT results/integrated/adhesome_counts_canonical.tsv (checksum changed)
+FigS19	12	min-font	PASS	minimum 8 pt
+FigS19	13	collisions	PASS	raster test clean
+Fig7	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+Fig8	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS21	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS22	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS23	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS24	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft
+FigS25	-1	rendered	SKIP	not rendered: listed in the manifest, no export files in figures/draft

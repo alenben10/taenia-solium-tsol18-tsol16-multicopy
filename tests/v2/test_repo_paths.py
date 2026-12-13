@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import os
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -139,3 +140,56 @@ def test_paths_sh_sets_repo_independent_of_cwd(tmp_path):
     lines = out.stdout.split()
     assert lines[0] == str(REPO) and lines[1] == str(REPO / "results") and lines[-1] == "rc=2", out
     assert "ADHESOME_DEFINITELY_UNSET_KEY" in out.stderr
+
+
+# ---- round 2 (S3-23): conda prefix / env names through the helper; no new machine path in the repository ----------
+def test_conda_base_env_prefix_and_env_tool_resolution(tmp_path, monkeypatch):
+    root = make_tree(tmp_path, BASE + "conda_base: null\nenv_adhesome_quant: my-quant\n")
+    monkeypatch.setattr(ap, "_DEFAULT", ap.Paths(root, environ={"PATH": ""}))
+    monkeypatch.delenv("ADHESOME_CONDA_BASE", raising=False)
+    monkeypatch.delenv("ADHESOME_TOOL_SAMTOOLS", raising=False)
+    monkeypatch.setenv("CONDA_EXE", "/opt/cx/bin/conda")
+    assert ap.conda_base() == "/opt/cx"                                     # prefix of $CONDA_EXE
+    assert ap.env_prefix("adhesome-quant") == "/opt/cx/envs/my-quant"       # env name from env_adhesome_quant
+    assert ap.env_bin("adhesome-reads") == "/opt/cx/envs/adhesome-reads/bin"
+    assert ap.env_tool("samtools", "adhesome-antigen") == "/opt/cx/envs/adhesome-antigen/bin/samtools"
+    monkeypatch.setattr(ap, "_DEFAULT", ap.Paths(root, environ={"PATH": "", "ADHESOME_CONDA_BASE": "/opt/cb"}))
+    assert ap.conda_base() == "/opt/cb"                                     # key conda_base wins over CONDA_EXE
+    monkeypatch.setattr(ap, "_DEFAULT", ap.Paths(root, environ={"PATH": "", "ADHESOME_TOOL_SAMTOOLS": "/x/samtools"}))
+    assert ap.env_tool("samtools", "adhesome-antigen") == "/x/samtools"      # explicit tool wins
+    # nothing resolvable: env_tool never raises (import-time safe), conda_base raises only when required
+    monkeypatch.delenv("CONDA_EXE", raising=False)
+    monkeypatch.setattr(ap.shutil, "which", lambda *a, **k: None)
+    monkeypatch.setattr(ap, "_DEFAULT", ap.Paths(root, environ={"PATH": ""}))
+    assert ap.env_tool("samtools", "adhesome-antigen") == "samtools"
+    assert ap.conda_base(required=False) is None
+    with pytest.raises(ap.PathKeyError, match="ADHESOME_CONDA_BASE"):
+        ap.env_bin("adhesome-quant")
+
+
+def test_module_imports_need_no_conda_exe():
+    """modules imported by the default tests must not read $CONDA_EXE at import (S3-23: KeyError aborted collection)."""
+    env = {k: v for k, v in os.environ.items() if k not in ("CONDA_EXE", "CONDA_PREFIX", "ADHESOME_CONDA_BASE")}
+    code = ("import importlib.util, sys; p = sys.argv[1]; s = importlib.util.spec_from_file_location('m', p); "
+            "m = importlib.util.module_from_spec(s); s.loader.exec_module(m); print(m.SAMTOOLS)")
+    p = subprocess.run([sys.executable, "-B", "-c", code, str(REPO / "workflow/14_host_interface/31_egg_bam_evidence.py")],
+                       capture_output=True, text=True, env=env)
+    assert p.returncode == 0, p.stderr[-2000:]
+    assert p.stdout.strip().endswith("samtools")
+
+
+def test_no_new_machine_paths():
+    """no machine-specific absolute path in tracked files / commit candidates outside the documented exceptions
+    (manifests/repo_abs_paths_exceptions.tsv; workflow/repo_tools/abs_path_audit.py --check)."""
+    if shutil.which("git") is None or not (REPO / ".git").exists():
+        pytest.skip("no git work tree")
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("abs_path_audit", REPO / "workflow/repo_tools/abs_path_audit.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    hits, problems = mod.audit(REPO)
+    assert not problems, "\n".join(problems)
+    # the documented exceptions never cover code/config/documentation of this repository except pending patches
+    for r in mod.read_exceptions():
+        if r["class"] in ("code", "config") or r["class"].startswith("documentation"):
+            assert r["action"].startswith("patch"), r

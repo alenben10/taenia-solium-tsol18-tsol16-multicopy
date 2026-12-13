@@ -1,0 +1,273 @@
+{
+ "figure_id": "FigS20",
+ "script": "workflow/18_figures/figS20_adhesion_expression.py",
+ "script_sha256": "9e7406baa78b3e85d34141d60d6c2fa59fd871a901aa6888a232e542099f64c0",
+ "width_mm": 170.0,
+ "height_mm": 120.0,
+ "colour_scale": null,
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'TSP1 repeat (2)'",
+   "message": "names: \"TSP1 repeat\" in \"TSP1 repeat (2)\": write \"TSP1-repeat proteins\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'CUB domain (1)'",
+   "message": "names: \"CUB domain\" in \"CUB domain (1)\": write \"CUB-domain proteins\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'LDL receptor class A (3)'",
+   "message": "names: \"LDL receptor class A\" in \"LDL receptor class A (3)\": write \"LDL-receptor class A proteins\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'Ig superfamily (22)'",
+   "message": "names: \"Ig superfamily\" in \"Ig superfamily (22)\": write \"Ig-superfamily proteins\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'FnIII domain (6)'",
+   "message": "names: \"FnIII domain\" in \"FnIII domain (6)\": write \"FnIII-domain proteins\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colourbar 'B: mean TPM'",
+   "message": "colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colourbar 'C: mean TPM'",
+   "message": "colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colourbar 'D: mean TPM'",
+   "message": "colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'adhesion GPCRs (1)'",
+   "message": "45-degree heads 'integrins (5)' and 'adhesion GPCRs (1)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'claudins (2)'",
+   "message": "45-degree heads 'adhesion GPCRs (1)' and 'claudins (2)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'laminins (5)'",
+   "message": "45-degree heads 'claudins (2)' and 'laminins (5)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'galectins (2)'",
+   "message": "45-degree heads 'laminins (5)' and 'galectins (2)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'C-type lectins (4)'",
+   "message": "45-degree heads 'galectins (2)' and 'C-type lectins (4)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'collagens (11)'",
+   "message": "45-degree heads 'C-type lectins (4)' and 'collagens (11)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'catenins (4)'",
+   "message": "45-degree heads 'collagens (11)' and 'catenins (4)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'vinculin and talin (5)'",
+   "message": "45-degree heads 'catenins (4)' and 'vinculin and talin (' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'TSP1 repeat (2)'",
+   "message": "45-degree heads 'vinculin and talin (' and 'TSP1 repeat (2)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'CUB domain (1)'",
+   "message": "45-degree heads 'TSP1 repeat (2)' and 'CUB domain (1)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'LDL receptor class A (3)'",
+   "message": "45-degree heads 'CUB domain (1)' and 'LDL receptor class A' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'Ig superfamily (22)'",
+   "message": "45-degree heads 'LDL receptor class A' and 'Ig superfamily (22)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'FnIII domain (6)'",
+   "message": "45-degree heads 'Ig superfamily (22)' and 'FnIII domain (6)' at a pitch of 4.4 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colour bar 'B: mean TPM'",
+   "message": "colour-bar title as an axis label: it stands horizontally above the bar"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colour bar 'C: mean TPM'",
+   "message": "colour-bar title as an axis label: it stands horizontally above the bar"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colour bar 'D: mean TPM'",
+   "message": "colour-bar title as an axis label: it stands horizontally above the bar"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  },
+  {
+   "level": "warning",
+   "rule": "11 letters",
+   "artist": "Axes ",
+   "message": "a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))"
+  }
+ ],
+ "n_errors": 24,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "adhesome_strict": 168,
+  "strict_primary__cadherin": 42,
+  "strict_primary__taeniid_onco_antigen": 42,
+  "strict_primary__igsf": 22,
+  "strict_primary__protocadherin": 11,
+  "strict_primary__collagen": 11,
+  "strict_primary__fn3": 6,
+  "strict_primary__vinculin_talin": 5,
+  "strict_primary__laminin": 5,
+  "strict_primary__integrin": 5,
+  "strict_primary__catenin": 4,
+  "strict_primary__lectin_ctype": 4,
+  "strict_primary__ldla": 3,
+  "strict_primary__claudin": 2,
+  "strict_primary__tsp1": 2,
+  "strict_primary__galectin": 2,
+  "strict_primary__cub": 1,
+  "strict_primary__adhesion_gpcr": 1,
+  "genes_expression_unreliable_model": 20
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "118fe4464b27857fe73d1efdd90d26a00336a31c6db3b055759cd08fb372ae1e",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "acef828b0667a575450bc58b1704bf4a59b85d448495df525d7aae25336ca1e3"
+ },
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/integrated/tsol_adhesome_master.tsv",
+   "sha256": "b53f968d3e8f351dc5e78f606cfa25acf9ec86fd53ded67abea5298020589b59",
+   "mtime": 1797093187.3125253
+  },
+  {
+   "path": "results/integrated/adhesome_counts_canonical.tsv",
+   "sha256": "e10d3f7e767d013f8dcf1d3bd0fd748db902f31f088c225a5678711e9389853e",
+   "mtime": 1797093174.9510386
+  },
+  {
+   "path": "config/adhesion_families.tsv",
+   "sha256": "91bb6a9410bd4bbe5c2796c41fd00e639c9e7555a02cc93414a2cef9fdc58cb6",
+   "mtime": 1797043274.7665737
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  },
+  {
+   "path": "results/expression/gene_stage_summary.tsv",
+   "sha256": "e3977766b2697d52e605bf65f22c9169520ccb0a1540b2e55530613cdab1d304",
+   "mtime": 1797077730.01726
+  },
+  {
+   "path": "results/expression/egg_evidence_genes.tsv",
+   "sha256": "80ed378a9d2f0e7a9b50fe538a5de9a25d5334a9bb5ea7ba5a3ca932e5c4d583",
+   "mtime": 1797077723.0859268
+  },
+  {
+   "path": "manifests/rnaseq_samples.tsv",
+   "sha256": "39987039725bb58c8bee29eb109aedc0fd8cd7bada3d4c2b5c10b6190b787492",
+   "mtime": 1797050003.0817716
+  }
+ ],
+ "files": {
+  "data": "FigS20_data.tsv",
+  "pdf": "FigS20.pdf",
+  "svg": "FigS20.svg",
+  "png": "FigS20.png",
+  "tif": "FigS20.tif"
+ },
+ "data_sha256": "82abc0c313469334f143987162cf08c5dd7bdbaf34930eb8f1bc373c8af56488",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS20.grey.png",
+  "protan": "previews/FigS20.protan.png",
+  "deutan": "previews/FigS20.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

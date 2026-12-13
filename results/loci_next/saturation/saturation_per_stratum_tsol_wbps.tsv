@@ -1,0 +1,11 @@
+dataset	stratum	hit_class	census	n_runs	n_sampled	N_population	pass1_rows_not_reproduced	n_orfs_lost_any	lost_hsps	lost_hsps_bits_ge63	lost_hsps_fixed_anchor	n_orfs_lost_anchor	best_lost_bits
+tsol_wbps	saturated	saturated_control	False	1	10	1311	0	8	14126	1319	1260	1	81.0
+tsol_wbps	nb_acc	with_hits	True	2	45	45	0	0	0	0	0	0	
+tsol_wbps	nb_rank	with_hits	True	3	464	464	0	62	109	1	0	0	70.0
+tsol_wbps	acc100_999_deep	with_hits	False	3	105	219	0	4	4	0	0	0	51.0
+tsol_wbps	acc10_99_deep	with_hits	False	3	95	290	0	10	11	0	0	0	47.0
+tsol_wbps	acc1_9_deep	with_hits	False	3	95	129	0	5	7	0	0	0	59.0
+tsol_wbps	acc100_999_shallow	with_hits	False	2	65	323	0	0	0	0	0	0	
+tsol_wbps	acc10_99_shallow	with_hits	False	2	105	3898	0	2	5	0	0	0	55.0
+tsol_wbps	acc1_9_shallow	with_hits	False	2	125	17242	0	0	0	0	0	0	
+tsol_wbps	hitless	hitless	False	2	1000	2464666	0	0	0	0	0	0	

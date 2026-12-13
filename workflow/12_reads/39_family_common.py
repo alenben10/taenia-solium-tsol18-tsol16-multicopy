@@ -27,10 +27,25 @@ BAMDIR = ROOT / "data/reads/bam"
 FAMBAMDIR = ROOT / "data/reads/bam_family"
 VARDIR = ROOT / "data/reads/variants/family"
 RES = ROOT / "results/read_based"
+# Label of the per-site counts of the round-1 variant tables written by 32 / 33 (and rebuilt by 56): final integration,
+# 2026-12-13 (one canonical count per quantity: workflow/12_reads/93_variant_count_reconciliation.py).
+R1_COUNT_DEFINITION = (
+    "fragments by the round-1 rule of 32_classify_sites.py / 33_summaries.py on the family BAMs (data/reads/bam_family/): "
+    "columns *_q0 = MAPQ >= 0, *_q20 = MAPQ >= 20 (q = MAPQ, NOT base quality); base quality >= 20 on the best-quality "
+    "record of the fragment (mates that disagree at equal quality dropped); duplicate-flagged records dropped record by "
+    "record; supplementary alignments INCLUDED. NOT the canonical count of the published diagnostic sites "
+    "(r2_variant_counts_summary.tsv; definition r2_variant_count_definition.tsv; differences "
+    "r2_variant_count_reconciliation.tsv)")
+# class_note of shared PSV candidates: round-1 text ended in a retired phrase (orchestrator ruling 5 / 12)
+PSV_SHARED_NOTE_R1 = "PSV candidate shared by all three Illumina runs (Mexico + Peru): collapsed paralogue, not an allele"
+PSV_SHARED_NOTE = ("PSV candidate shared by all three Illumina runs (Mexico + Peru): collapsed paralogue (a difference "
+                   "between copies of the collapsed locus in these genotypes)")
 FAMILY_LOCI = ROOT / "results/antigen_family/family_loci.tsv"
 CURATED_GFF = ROOT / "results/antigen_family/tsol_curated.gff3"
 CURATED_FAA = ROOT / "results/antigen_family/tsol_curated.faa"
-ONCA_TSV = ROOT / "results/antigen_family/proteome_oncA_like.tsv"
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(ROOT / "workflow" / "lib"))
+import family_membership as fm  # noqa: E402  (frozen family membership, S3-04)
 WBPS_GFF = ROOT / "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz"
 WBPS_PROT = ROOT / "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.protein.fa.gz"
 TARGETS = RES / "targets.tsv"
@@ -152,7 +167,7 @@ def wbps_gene_models(gene_ids) -> dict:
 def onca_genes() -> pd.DataFrame:
     """Union of the current oncA-like list (proteome_oncA_like.tsv, tag tsol_wbps) and the list used
     for the depth targets (targets.tsv class oncA_like); flags say which list a gene is on."""
-    cur = pd.read_csv(ONCA_TSV, sep="\t")
+    cur = fm.onca_like_frame()
     cur = cur[cur.tag == "tsol_wbps"]
     cur_ids = list(cur.gene_id)
     t = pd.read_csv(TARGETS, sep="\t", usecols=["target_id", "class", "parent", "feature_type"])

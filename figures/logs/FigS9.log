@@ -1,0 +1,16 @@
+$ /home/berg/anaconda3/envs/adhesome/bin/python -B /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/figS_read_variants.py
+# cwd /media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures
+# exit 0 after 4.1 s
+--- stdout
+
+--- stderr
+9 pooled fractions of panel A equal to tables/draft/TableS7.tsv part C
+495 cell counts equal to tables/TableS6_D.tsv (same counting rule)
+/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/figstyle/marks.py:1084: UserWarning: There are no gridspecs with layoutgrids. Possibly did not call parent GridSpec with the "figure" keyword
+  fig.draw_without_rendering()
+/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/figstyle/geometry.py:128: UserWarning: There are no gridspecs with layoutgrids. Possibly did not call parent GridSpec with the "figure" keyword
+  fig.draw_without_rendering()
+/media/berg/ba5636bc-c880-4dcb-99bf-7ff8711e8633/taenia-solium-adhesome-v2/workflow/18_figures/figstyle/geometry.py:148: UserWarning: There are no gridspecs with layoutgrids. Possibly did not call parent GridSpec with the "figure" keyword
+  fig.draw_without_rendering()
+FINAL FigS9 -> figures/final
+

@@ -1,0 +1,55 @@
+panel	locus	library	depth_ratio	k	n	species	stage	log2_tpm_plus_1
+copy_number	TSOL18	SRR522869	4.601					
+copy_number	TSOL18	SRR524725	4.825					
+copy_number	TSOL18	SRR522868	4.403					
+copy_number	TSOL18	SRR646564	3.989					
+copy_number	TSOL18	SRR650708	4.277					
+copy_number	TSOL16	SRR522869	3.498					
+copy_number	TSOL16	SRR524725	4.14					
+copy_number	TSOL16	SRR522868	5.081					
+copy_number	TSOL16	SRR646564	3.789					
+copy_number	TSOL16	SRR650708	3.713					
+copy_number	Tso31	SRR522869	1.136					
+copy_number	Tso31	SRR524725	1.112					
+copy_number	Tso31	SRR522868	1.068					
+copy_number	Tso31	SRR646564	0.905					
+copy_number	Tso31	SRR650708	1.045					
+copy_number	TSO45-1	SRR522869	2.571					
+copy_number	TSO45-1	SRR524725	1.855					
+copy_number	TSO45-1	SRR522868	2.138					
+copy_number	TSO45-1	SRR646564	1.697					
+copy_number	TSO45-1	SRR650708	1.871					
+copy_number	TSO45-4	SRR522869	1.415					
+copy_number	TSO45-4	SRR524725	1.83					
+copy_number	TSO45-4	SRR522868	1.551					
+copy_number	TSO45-4	SRR646564	1.984					
+copy_number	TSO45-4	SRR650708	1.948					
+read_fraction		SRR524725		34.0	131.0			
+read_fraction		SRR522869		21.0	86.0			
+read_fraction		SRR646564		38.0	152.0			
+read_fraction		SRR650708		19.0	90.0			
+read_fraction		SRR644531		0.0	13.0			
+heatmap						tsol	egg	3.1
+heatmap						tsol	oncosphere	
+heatmap						tsol	metacestode	1.2
+heatmap						tsol	adult	
+heatmap						tsag	egg	
+heatmap						tsag	oncosphere	4.2
+heatmap						tsag	metacestode	0.8
+heatmap						tsag	adult	0.3
+heatmap						tmul	egg	
+heatmap						tmul	oncosphere	4.8
+heatmap						tmul	metacestode	1.5
+heatmap						tmul	adult	0.6
+heatmap						egra	egg	
+heatmap						egra	oncosphere	3.9
+heatmap						egra	metacestode	0.0
+heatmap						egra	adult	0.4
+heatmap						hmic	egg	0.0
+heatmap						hmic	oncosphere	0.0
+heatmap						hmic	metacestode	0.0
+heatmap						hmic	adult	0.0
+heatmap						sman	egg	0.0
+heatmap						sman	oncosphere	
+heatmap						sman	metacestode	
+heatmap						sman	adult	0.0

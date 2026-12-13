@@ -1,0 +1,187 @@
+panel	target	target_key	library	library_label	method	value	source	state	control_gene	n_genes	statistic	range_lo	range_hi	range_set	joint_variant	joint_label	quoted_in_text	interval_lo	interval_hi	supported_set	set_lo	set_hi	interval_kind	site	site_label	site_id	k	n	fraction_pct	interval_lo_pct	interval_hi_pct	drawn	counting_rule	note	window_class	bin_index	class_low	class_high	call_rule	filled	qual_min	read_fraction_min	read_fraction_max	window_bp	het_sites	het_per_kb	mappability_filter	heterozygosity_min_pct	heterozygosity_max_pct	species	run	run_index	quantity	null_lo	null_hi	n_short_read_runs	n_definitions	n_pacbio_runs	read_support	n_libraries
+A	TSOL18 unit	unit	SRR522869	Mexican reference genotype, 454 Titanium	depth	3.897	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit	unit	SRR524725	Mexican genotype A, GA IIx	depth	6.418	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit	unit	SRR522868	Mexican pool, 454 GS20	depth	3.82	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit	unit	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	4.297	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit	unit	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	5.341	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit	unit	SRR524725	Mexican genotype A, GA IIx	kmer	7.091	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit	unit	SRR646564	Peruvian genotype 1, HiSeq paired-end	kmer	4.438	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit	unit	SRR650708	Peruvian genotype 1, HiSeq mate-pair	kmer	5.818	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR522869	Mexican reference genotype, 454 Titanium	depth	1.847	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR524725	Mexican genotype A, GA IIx	depth	3.011	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR522868	Mexican pool, 454 GS20	depth	2.007	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	2.194	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	2.659	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR524725	Mexican genotype A, GA IIx	kmer	3.136	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR646564	Peruvian genotype 1, HiSeq paired-end	kmer	2.312	copy_number_inputs_r2	value																																																				
+A	TSOL18 unit flank	flank	SRR650708	Peruvian genotype 1, HiSeq mate-pair	kmer	2.727	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR522869	Mexican reference genotype, 454 Titanium	depth	3.674	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR524725	Mexican genotype A, GA IIx	depth	5.054	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR522868	Mexican pool, 454 GS20	depth	3.525	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	4.097	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	4.724	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR524725	Mexican genotype A, GA IIx	kmer	5.409	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR646564	Peruvian genotype 1, HiSeq paired-end	kmer	4.188	copy_number_inputs_r2	value																																																				
+A	TSOL16 contig	tsol16	SRR650708	Peruvian genotype 1, HiSeq mate-pair	kmer	4.909	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR522869	Mexican reference genotype, 454 Titanium	depth	1.088	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR524725	Mexican genotype A, GA IIx	depth	1.052	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR522868	Mexican pool, 454 GS20	depth	1.137	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	1.038	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	1.215	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR524725	Mexican genotype A, GA IIx	kmer	0.8636	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR646564	Peruvian genotype 1, HiSeq paired-end	kmer	1.0	copy_number_inputs_r2	value																																																				
+A	Tso31	tso31	SRR650708	Peruvian genotype 1, HiSeq mate-pair	kmer	1.091	copy_number_inputs_r2	value																																																				
+A	Tso31-like locus	tso31like	SRR522869	Mexican reference genotype, 454 Titanium	depth	1.2987	copy_number_named_loci	value																																																				
+A	Tso31-like locus	tso31like	SRR524725	Mexican genotype A, GA IIx	depth	1.7169	copy_number_named_loci	value																																																				
+A	Tso31-like locus	tso31like	SRR522868	Mexican pool, 454 GS20	depth	0.9812	copy_number_named_loci	value																																																				
+A	Tso31-like locus	tso31like	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	0.1726	copy_number_named_loci	value																																																				
+A	Tso31-like locus	tso31like	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	0.1955	copy_number_named_loci	value																																																				
+A	Tso31-like locus	tso31like	SRR524725	Mexican genotype A, GA IIx	kmer		kmer_copy_number_loci_tsol	not assessed (run not usable for locus k-mers)																																																				
+A	Tso31-like locus	tso31like	SRR646564	Peruvian genotype 1, HiSeq paired-end	kmer	0.0	kmer_copy_number_loci_tsol	value																																																				
+A	Tso31-like locus	tso31like	SRR650708	Peruvian genotype 1, HiSeq mate-pair	kmer	0.0	kmer_copy_number_loci_tsol	value																																																				
+A	single-copy control gene	control_gene	SRR522869	Mexican reference genotype, 454 Titanium	depth	0.9555	copy_number_named_loci	value	130256at33208																																																			
+A	single-copy control gene	control_gene	SRR522869	Mexican reference genotype, 454 Titanium	depth	1.004	copy_number_named_loci	value	468710at33208																																																			
+A	single-copy control gene	control_gene	SRR522869	Mexican reference genotype, 454 Titanium	depth	1.1104	copy_number_named_loci	value	545889at33208																																																			
+A	single-copy control gene	control_gene	SRR522869	Mexican reference genotype, 454 Titanium	depth	0.8292	copy_number_named_loci	value	582265at33208																																																			
+A	single-copy control gene	control_gene	SRR522869	Mexican reference genotype, 454 Titanium	depth	0.9279	copy_number_named_loci	value	582823at33208																																																			
+A	single-copy controls	controls	SRR522869	Mexican reference genotype, 454 Titanium	depth	0.9555	copy_number_named_loci	value		5.0	median of the control genes																																																	
+A	single-copy control gene	control_gene	SRR524725	Mexican genotype A, GA IIx	depth	1.1662	copy_number_named_loci	value	130256at33208																																																			
+A	single-copy control gene	control_gene	SRR524725	Mexican genotype A, GA IIx	depth	0.9709	copy_number_named_loci	value	468710at33208																																																			
+A	single-copy control gene	control_gene	SRR524725	Mexican genotype A, GA IIx	depth	1.1429	copy_number_named_loci	value	545889at33208																																																			
+A	single-copy control gene	control_gene	SRR524725	Mexican genotype A, GA IIx	depth	1.4176	copy_number_named_loci	value	582265at33208																																																			
+A	single-copy control gene	control_gene	SRR524725	Mexican genotype A, GA IIx	depth	1.0464	copy_number_named_loci	value	582823at33208																																																			
+A	single-copy controls	controls	SRR524725	Mexican genotype A, GA IIx	depth	1.1429	copy_number_named_loci	value		5.0	median of the control genes																																																	
+A	single-copy control gene	control_gene	SRR522868	Mexican pool, 454 GS20	depth	0.9456	copy_number_named_loci	value	130256at33208																																																			
+A	single-copy control gene	control_gene	SRR522868	Mexican pool, 454 GS20	depth	0.8326	copy_number_named_loci	value	468710at33208																																																			
+A	single-copy control gene	control_gene	SRR522868	Mexican pool, 454 GS20	depth	1.2584	copy_number_named_loci	value	545889at33208																																																			
+A	single-copy control gene	control_gene	SRR522868	Mexican pool, 454 GS20	depth	0.911	copy_number_named_loci	value	582265at33208																																																			
+A	single-copy control gene	control_gene	SRR522868	Mexican pool, 454 GS20	depth	0.8948	copy_number_named_loci	value	582823at33208																																																			
+A	single-copy controls	controls	SRR522868	Mexican pool, 454 GS20	depth	0.911	copy_number_named_loci	value		5.0	median of the control genes																																																	
+A	single-copy control gene	control_gene	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	1.078	copy_number_named_loci	value	130256at33208																																																			
+A	single-copy control gene	control_gene	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	1.08	copy_number_named_loci	value	468710at33208																																																			
+A	single-copy control gene	control_gene	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	1.2102	copy_number_named_loci	value	545889at33208																																																			
+A	single-copy control gene	control_gene	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	1.0466	copy_number_named_loci	value	582265at33208																																																			
+A	single-copy control gene	control_gene	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	1.044	copy_number_named_loci	value	582823at33208																																																			
+A	single-copy controls	controls	SRR646564	Peruvian genotype 1, HiSeq paired-end	depth	1.078	copy_number_named_loci	value		5.0	median of the control genes																																																	
+A	single-copy control gene	control_gene	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	1.0415	copy_number_named_loci	value	130256at33208																																																			
+A	single-copy control gene	control_gene	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	1.0533	copy_number_named_loci	value	468710at33208																																																			
+A	single-copy control gene	control_gene	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	1.1142	copy_number_named_loci	value	545889at33208																																																			
+A	single-copy control gene	control_gene	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	0.8951	copy_number_named_loci	value	582265at33208																																																			
+A	single-copy control gene	control_gene	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	1.0424	copy_number_named_loci	value	582823at33208																																																			
+A	single-copy controls	controls	SRR650708	Peruvian genotype 1, HiSeq mate-pair	depth	1.0424	copy_number_named_loci	value		5.0	median of the control genes																																																	
+A	TSOL18 unit	unit	SRR522869;SRR522868;SRR646564;SRR650708		range_depth							3.82	5.341	four interpretable libraries other than GA IIx																																														
+A	TSOL18 unit	unit	SRR646564;SRR650708		range_kmer							4.438	5.818	two Peruvian genotype 1 libraries																																														
+A	TSOL18 unit flank	flank	SRR522869;SRR522868;SRR646564;SRR650708		range_depth							1.847	2.659	four interpretable libraries other than GA IIx																																														
+A	TSOL18 unit flank	flank	SRR646564;SRR650708		range_kmer							2.312	2.727	two Peruvian genotype 1 libraries																																														
+A	TSOL16 contig	tsol16	SRR522869;SRR522868;SRR646564;SRR650708		range_depth							3.525	4.724	four interpretable libraries other than GA IIx																																														
+A	TSOL16 contig	tsol16	SRR646564;SRR650708		range_kmer							4.188	4.909	two Peruvian genotype 1 libraries																																														
+A	Tso31	tso31	SRR522869;SRR522868;SRR646564;SRR650708		range_depth							1.038	1.215	four interpretable libraries other than GA IIx																																														
+A	Tso31	tso31	SRR646564;SRR650708		range_kmer							1.0	1.091	two Peruvian genotype 1 libraries																																														
+A	Tso31-like locus	tso31like	SRR522869;SRR522868;SRR646564;SRR650708		range_depth							0.1726	1.2987	four interpretable libraries other than GA IIx																																														
+A	Tso31-like locus	tso31like	SRR646564;SRR650708		range_kmer							0.0	0.0	two Peruvian genotype 1 libraries																																														
+A	single-copy control genes	control_band	SRR522869;SRR522868;SRR646564;SRR650708		band							0.8292	1.2584	all control genes, four interpretable libraries other than GA IIx																																														
+A	TSOL18 unit	unit	SRR524725,SRR646564,SRR650708		joint_kmer	5.59									k-mers | three Illumina libraries	k-mers	False	4.04	7.76	{5-7}	5.0	7.0	95% interval of the joint likelihood (library term)																																					
+A	TSOL18 unit	unit	SRR522868,SRR522869,SRR524725,SRR646564,SRR650708		joint_depth	4.59									depth | five libraries	depth	False	3.59	5.87	{4, 5}	4.0	5.0	95% interval of the joint likelihood (library term)																																					
+A	TSOL18 unit	unit	SRR522868,SRR522869,SRR524725,SRR646564,SRR650708		joint_ruled	4.28									depth + Y69 read fraction | five libraries	depth + Y69	True	3.56	5.2	{4, 5}	4.0	5.0	95% interval of the joint likelihood (library term)																																					
+A (statement)	TSOL18 unit		SRR524725,SRR646564,SRR650708		supported set										k-mers | three Illumina libraries					{5-7}	5.0	7.0																																						
+A (statement)	TSOL18 unit		SRR646564,SRR650708		supported set										k-mers | two Illumina libraries (without GA IIx)					{4-7}	4.0	7.0																																						
+B			SRR522869	Mexican reference genotype, 454 Titanium				seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	8.0	30.0	26.666666666666668	12.280000000000001	45.89	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR524725	Mexican genotype A, GA IIx				seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	53.0	238.0	22.26890756302521	17.150000000000002	28.09	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR522868	Mexican pool, 454 GS20				seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	5.0	18.0	27.77777777777778	9.695	53.480000000000004	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR646564	Peruvian genotype 1, HiSeq paired-end				seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	22.0	78.0	28.205128205128204	18.59	39.53	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR650708	Peruvian genotype 1, HiSeq mate-pair				seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	19.0	77.0	24.675324675324674	15.559999999999999	35.82	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR644531	Peruvian genotype 2, 454				not seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	0.0	13.0	0.0	0.0	24.709999999999997	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR14668031	Zambian genomic run				not seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	0.0	12.0	0.0	0.0	26.46	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR14668032	Zambian egg library 1				not seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	0.0	122.0	0.0	0.0	2.978	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B			SRR14668033	Zambian egg library 2				not seen															exact 95% binomial interval	Y69	TSOL18 H69Y (Y69 = T)	contig_01408:2240:T	0.0	12.0	0.0	0.0	26.46	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR522869	Mexican reference genotype, 454 Titanium				seen															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	13.0	39.0	33.333333333333336	19.09	50.22	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR524725	Mexican genotype A, GA IIx				seen															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	45.0	159.0	28.30188679245283	21.45	35.980000000000004	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR522868	Mexican pool, 454 GS20				seen															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	7.0	26.0	26.923076923076923	11.57	47.79	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR646564	Peruvian genotype 1, HiSeq paired-end				seen															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	21.0	104.0	20.192307692307693	12.959999999999999	29.189999999999998	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR650708	Peruvian genotype 1, HiSeq mate-pair				seen															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	19.0	65.0	29.23076923076923	18.6	41.83	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR644531	Peruvian genotype 2, 454				seen															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	3.0	8.0	37.5	8.523	75.51	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668031	Zambian genomic run				not seen															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	0.0	3.0	0.0	0.0	70.76	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668032	Zambian egg library 1				not assessed															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	0.0	0.0				not assessed	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668033	Zambian egg library 2				not assessed															exact 95% binomial interval	T37M	TSOL16B T37M	contig_02541:4602:T	0.0	0.0				not assessed	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR522869	Mexican reference genotype, 454 Titanium				seen															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	12.0	38.0	31.57894736842105	17.5	48.65	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR524725	Mexican genotype A, GA IIx				seen															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	44.0	164.0	26.829268292682926	20.22	34.300000000000004	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR522868	Mexican pool, 454 GS20				seen															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	7.0	26.0	26.923076923076923	11.57	47.79	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR646564	Peruvian genotype 1, HiSeq paired-end				seen															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	21.0	106.0	19.81132075471698	12.7	28.68	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR650708	Peruvian genotype 1, HiSeq mate-pair				seen															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	19.0	64.0	29.6875	18.91	42.42	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR644531	Peruvian genotype 2, 454				seen															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	3.0	8.0	37.5	8.523	75.51	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668031	Zambian genomic run				not seen															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	0.0	3.0	0.0	0.0	70.76	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668032	Zambian egg library 1				not assessed															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	0.0	0.0				not assessed	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668033	Zambian egg library 2				not assessed															exact 95% binomial interval	Y38H	TSOL16B Y38H	contig_02541:4604:C	0.0	0.0				not assessed	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR522869	Mexican reference genotype, 454 Titanium				not seen															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	37.0	0.0	0.0	9.489	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR524725	Mexican genotype A, GA IIx				not seen															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	165.0	0.0	0.0	2.2110000000000003	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR522868	Mexican pool, 454 GS20				not seen															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	23.0	0.0	0.0	14.82	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR646564	Peruvian genotype 1, HiSeq paired-end				not seen															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	106.0	0.0	0.0	3.42	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR650708	Peruvian genotype 1, HiSeq mate-pair				not seen															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	74.0	0.0	0.0	4.8629999999999995	fraction	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR644531	Peruvian genotype 2, 454				not seen															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	9.0	0.0	0.0	33.629999999999995	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668031	Zambian genomic run				not seen															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	3.0	0.0	0.0	70.76	text only	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668032	Zambian egg library 1				not assessed															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	0.0				not assessed	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+C			SRR14668033	Zambian egg library 2				not assessed															exact 95% binomial interval	synonymous	TSOL16B 3rd difference (synonymous)	contig_02541:4615:T	0.0	0.0				not assessed	base quality >= 20, MAPQ >= 0, duplicates excluded																											
+B (note)			SRR14668031	Zambian genomic run		28.93																												TSOL18 unit body depth relative to single-copy (BUSCO) depth; excess unexplained																										
+D			SRR524725	Mexican genotype A, GA IIx																															0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	12540065.0	92.0	0.0073365	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	69097800.0	773.0	0.011187	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	15032575.0	1984.0	0.13198	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															1.5–2	4.0	1.5	2.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	3542985.0	5307.0	1.4979	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															2–3	5.0	2.0	3.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4912433.0	15632.0	3.1821	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															3–5	6.0	3.0	5.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	3285656.0	24437.0	7.4375	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															<0.5	0.0	0.0	0.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	211715.0	76.0	0.35897	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															≥5	7.0	5.0	inf	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5358199.0	91044.0	16.992	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_any_AB	True	30.0			12540065.0	226.0	0.018022	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_any_AB	True	30.0			69097800.0	1785.0	0.025833	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_any_AB	True	30.0			15032575.0	3673.0	0.24434	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															1.5–2	4.0	1.5	2.0	het_GT_QUAL30_any_AB	True	30.0			3542985.0	8421.0	2.3768	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															2–3	5.0	2.0	3.0	het_GT_QUAL30_any_AB	True	30.0			4912433.0	22006.0	4.4797	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															3–5	6.0	3.0	5.0	het_GT_QUAL30_any_AB	True	30.0			3285656.0	36215.0	11.022	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															<0.5	0.0	0.0	0.5	het_GT_QUAL30_any_AB	True	30.0			211715.0	135.0	0.63765	kmer74_unique													
+D			SRR524725	Mexican genotype A, GA IIx																															≥5	7.0	5.0	inf	het_GT_QUAL30_any_AB	True	30.0			5358199.0	123635.0	23.074	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2845083.0	90.0	0.031634	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	90399108.0	1852.0	0.020487	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5791204.0	3389.0	0.5852	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															1.5–2	4.0	1.5	2.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2595893.0	8597.0	3.3118	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															2–3	5.0	2.0	3.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4799971.0	19687.0	4.1015	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															3–5	6.0	3.0	5.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2647252.0	29619.0	11.189	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															<0.5	0.0	0.0	0.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	8425.0	46.0	5.4599	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															≥5	7.0	5.0	inf	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4959087.0	100004.0	20.166	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_any_AB	True	30.0			2845083.0	170.0	0.059752	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_any_AB	True	30.0			90399108.0	3472.0	0.038407	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_any_AB	True	30.0			5791204.0	5382.0	0.92934	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															1.5–2	4.0	1.5	2.0	het_GT_QUAL30_any_AB	True	30.0			2595893.0	11716.0	4.5133	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															2–3	5.0	2.0	3.0	het_GT_QUAL30_any_AB	True	30.0			4799971.0	26220.0	5.4625	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															3–5	6.0	3.0	5.0	het_GT_QUAL30_any_AB	True	30.0			2647252.0	41641.0	15.73	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															<0.5	0.0	0.0	0.5	het_GT_QUAL30_any_AB	True	30.0			8425.0	96.0	11.395	kmer74_unique													
+D			SRR646564	Peruvian genotype 1, HiSeq paired-end																															≥5	7.0	5.0	inf	het_GT_QUAL30_any_AB	True	30.0			4959087.0	130954.0	26.407	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	3954096.0	46.0	0.011634	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	78332270.0	827.0	0.010558	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	10866564.0	2432.0	0.22381	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															1.5–2	4.0	1.5	2.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2084756.0	6057.0	2.9054	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															2–3	5.0	2.0	3.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5501542.0	17548.0	3.1897	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															3–5	6.0	3.0	5.0	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	2850396.0	26999.0	9.472	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															<0.5	0.0	0.0	0.5	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	4251.0	34.0	7.9981	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															≥5	7.0	5.0	inf	het_GT_QUAL30_AB0.2-0.8_both_strands	False	30.0	0.2	0.8	5465658.0	98804.0	18.077	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															0.5–0.8	1.0	0.5	0.8	het_GT_QUAL30_any_AB	True	30.0			3954096.0	92.0	0.023267	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															0.8–1.2	2.0	0.8	1.2	het_GT_QUAL30_any_AB	True	30.0			78332270.0	1485.0	0.018958	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															1.2–1.5	3.0	1.2	1.5	het_GT_QUAL30_any_AB	True	30.0			10866564.0	3763.0	0.34629	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															1.5–2	4.0	1.5	2.0	het_GT_QUAL30_any_AB	True	30.0			2084756.0	8368.0	4.0139	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															2–3	5.0	2.0	3.0	het_GT_QUAL30_any_AB	True	30.0			5501542.0	22656.0	4.1181	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															3–5	6.0	3.0	5.0	het_GT_QUAL30_any_AB	True	30.0			2850396.0	38658.0	13.562	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															<0.5	0.0	0.0	0.5	het_GT_QUAL30_any_AB	True	30.0			4251.0	59.0	13.879	kmer74_unique													
+D			SRR650708	Peruvian genotype 1, HiSeq mate-pair																															≥5	7.0	5.0	inf	het_GT_QUAL30_any_AB	True	30.0			5465658.0	137463.0	25.15	kmer74_unique													
+D (legend)			SRR646564	Peruvian genotype 1, HiSeq paired-end																														genome-wide heterozygosity, GenomeScope2 (21-mers, complete run), %														0.0318439	0.079019											
+E					k-mers	6.0																																												tsag	SRR2890401	0.0	copies of the 18K unit per haploid genome (all unit-like copies)	0.8462	1.385	2.0				
+E					mapping	5.468																																												tsag	SRR2890401	0.0	copies of the 18K unit per haploid genome (all unit-like copies)			2.0				
+E					k-mers	5.385																																												tsag	SRR2890402	1.0	copies of the 18K unit per haploid genome (all unit-like copies)	0.7692	1.385	2.0				
+E					mapping	5.123																																												tsag	SRR2890402	1.0	copies of the 18K unit per haploid genome (all unit-like copies)			2.0				
+E					k-mers	14.08																																												tasi	SRR2890209	0.0	copies of the 18K unit per haploid genome (all unit-like copies)	0.6923	1.308	2.0				
+E					mapping	15.78																																												tasi	SRR2890209	0.0	copies of the 18K unit per haploid genome (all unit-like copies)			2.0				
+E					k-mers	14.62																																												tasi	SRR2890205	1.0	copies of the 18K unit per haploid genome (all unit-like copies)	0.7692	1.308	2.0				
+E					mapping	15.47																																												tasi	SRR2890205	1.0	copies of the 18K unit per haploid genome (all unit-like copies)			2.0				
+E					k-mers	8.846																																												tmul	SRR3103080	0.0	copies of the 18K unit per haploid genome (all unit-like copies)	0.6699	1.356	1.0				
+E					mapping	10.14																																												tmul	SRR3103080	0.0	copies of the 18K unit per haploid genome (all unit-like copies)			1.0				
+E					long-read depth		r2read_headline_tmul_longread_depth_array_units					5.33	5.97																																					tmul			array units per haploid genome				5.0	3.0		
+E					short-read 25-mers		r2read_headline_tmul_shortread_kmer_array_units					5.85	7.82																																					tmul			array units per haploid genome				4.0			
+E					assembled	9.69	r2read_headline_tmul_assembled_array_units																																											tmul			array units in the assembly (two arms)						not supported by reads (second arm)	
+E					joint estimate (depth + Y69 fraction, five libraries)	4.28												3.56	5.2																															tsol			complete TSOL18 units per haploid genome	0.8292	1.2584					5.0

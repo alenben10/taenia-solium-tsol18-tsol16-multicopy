@@ -6,7 +6,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"; W="$ROOT/workflow/13_xspecies_expression"
 D="$ROOT/data/xspecies_expression"; mkdir -p "$D/logs"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 SLOTS="python3 $ROOT/workflow/06_expression/slots.py"
 

@@ -27,6 +27,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 C = importlib.import_module("39_r1_common")
@@ -143,7 +145,7 @@ def arrays(df, cls_mask):
 
 def sigpep(seqs):
     """EMBOSS sigcleave (von Heijne) top site per sequence: (cleavage after, score) if score >= 3.5 and site 14-40"""
-    env_ = os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen")
+    env_ = _ap.env_prefix("adhesome-antigen")
     ev = dict(os.environ, EMBOSS_ACDROOT=f"{env_}/share/EMBOSS/acd/", EMBOSS_DATA=f"{env_}/share/EMBOSS/data/")
     out = {}
     with tempfile.TemporaryDirectory() as td:

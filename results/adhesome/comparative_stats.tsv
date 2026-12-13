@@ -1,5 +1,5 @@
 definition	family_id	tier	n_tsol_wbps	n_tsol_gb	n_tsag	n_tasi	n_tmul	n_htae	n_emul	n_egra	n_hmic	n_mcor	n_sman	n_smed	n_mlig	n_hsap	n_sscr	rate_tsol	mean_rate_taeniidae	min_rate_taeniidae	max_rate_otherflat	mean_rate_otherflat	mean_rate_freeliving	mean_rate_hosts	log2_taeniid_vs_otherflat	log2_taeniid_vs_otherflat_excl_mlig	taeniid_rate_range	otherflat_rate_range	log2_taeniid_vs_freeliving	log2_taeniid_vs_hosts	call	mean_rate_other_parasitic_flatworms	depletion_shared_by_other_parasitic_flatworms	tsol_adjacent_pairs	tsol_possible_split_models
-permissive	taeniid_onco_antigen	core_adhesion	55	51	96	99	132	48	16	35	0	5	0	0	0	0	0	44.513	55.517	15.005	3.4	0.68	0.0	0.0	5.57	5.37	15.0-105.6	0.0-3.4	6.81	6.81	expanded_in_taeniids	1.133		6	0
+permissive	taeniid_onco_antigen	core_adhesion	42	38	59	71	86	36	16	23	0	0	0	0	0	0	0	33.992	38.55	15.005	0.0	0.0	0.0	0.0	6.29	6.29	15.0-68.8	0.0-0.0	6.29	6.29	expanded_in_taeniids	0.0		7	0
 permissive	protocadherin	core_adhesion	11	11	10	11	10	11	10	12	10	9	4	20	17	65	28	8.903	9.085	7.599	11.565	7.012	7.516	21.882	0.35	0.19	7.6-12.0	3.5-11.6	0.26	-1.22	unremarkable	6.675		0	0
 permissive	cadherin	core_adhesion	53	53	40	45	39	58	39	41	42	51	43	90	210	115	84	42.894	37.956	30.395	52.041	42.889	47.444	46.27	-0.17	-0.17	30.4-49.8	34.7-52.0	-0.32	-0.28	unremarkable	39.853		14	7
 permissive	integrin	core_adhesion	5	5	5	6	5	9	5	4	4	3	4	5	10	27	30	4.047	4.681	3.799	4.042	2.992	2.466	13.118	0.57	0.47	3.8-7.7	2.0-4.0	0.81	-1.39	unremarkable	3.342		0	0
@@ -27,9 +27,10 @@ permissive	fn3	core_adhesion	95	94	174	159	219	92	42	66	55	89	37	64	142	176	177	
 permissive	egf	core_adhesion	50	48	45	45	42	54	40	43	52	47	43	77	291	212	224	40.466	38.424	33.595	59.372	46.12	51.948	100.462	-0.26	-0.15	33.6-46.4	32.0-59.4	-0.43	-1.38	unremarkable	42.234		5	3
 permissive	cam_named	core_adhesion	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0-0.0	0.0-0.0	0.0	0.0	absent_everywhere	0.0		0	0
 permissive	lectin_other	core_adhesion	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0-0.0	0.0-0.0	0.0	0.0	absent_everywhere	0.0		0	0
-permissive	fn3_excl_onco_antigen	derived	57	60	92	69	113	50	35	37	55	84	37	64	142	176	177	46.131	53.003	32.824	57.127	42.948	32.99	81.437	0.3	0.19	32.8-90.4	29.0-57.1	0.68	-0.61	unremarkable	49.587		0	0
-permissive	ALL_ADHESOME	all	350	344	389	381	440	338	237	258	262	324	243	502	1401	1555	1406	283.263	283.943	222.264	290.274	260.085	288.058	684.902	0.13	0.16	222.3-351.9	220.3-290.3	-0.02	-1.27	unremarkable	241.437		0	0
-strict	taeniid_onco_antigen	core_adhesion	40	37	53	65	72	32	16	28	0	2	0	0	0	0	0	32.373	35.649	15.005	1.36	0.272	0.0	0.0	5.55	5.43	15.0-57.6	0.0-1.4	6.18	6.18	expanded_in_taeniids	0.453		6	0
+permissive	fn3_excl_onco_antigen	derived	70	72	131	103	166	66	35	50	55	89	37	64	142	176	177	56.653	72.264	32.824	60.528	43.628	32.99	81.437	0.72	0.61	32.8-132.8	29.0-60.5	1.12	-0.17	unremarkable	50.721		0	0
+permissive	oncA_like_FnIII_group	derived	18	17	70	47	89	19	2	13	0	5	0	0	0	0	0	14.568	29.348	1.876	3.4	0.68	0.0	0.0	4.66	4.47	1.9-71.2	0.0-3.4	5.9	5.9	unremarkable	1.133		0	0
+permissive	ALL_ADHESOME	all	350	343	391	387	447	342	237	259	262	324	243	502	1401	1555	1406	283.263	286.236	222.264	290.274	260.085	288.058	684.902	0.14	0.17	222.3-357.5	220.3-290.3	-0.01	-1.26	unremarkable	241.437		0	0
+strict	taeniid_onco_antigen	core_adhesion	42	38	59	71	86	36	16	23	0	0	0	0	0	0	0	33.992	38.55	15.005	0.0	0.0	0.0	0.0	6.29	6.29	15.0-68.8	0.0-0.0	6.29	6.29	expanded_in_taeniids	0.0		7	0
 strict	protocadherin	core_adhesion	11	11	10	11	10	11	10	12	10	9	4	20	17	65	28	8.903	9.085	7.599	11.565	7.012	7.516	21.882	0.35	0.19	7.6-12.0	3.5-11.6	0.26	-1.22	unremarkable	6.675		0	0
 strict	cadherin	core_adhesion	53	53	40	45	39	57	39	41	42	51	43	89	208	114	83	42.894	37.833	30.395	51.463	42.692	46.951	45.809	-0.17	-0.17	30.4-48.9	34.7-51.5	-0.31	-0.27	unremarkable	39.853		14	7
 strict	integrin	core_adhesion	5	5	5	6	5	9	5	4	4	3	4	5	10	27	30	4.047	4.681	3.799	4.042	2.992	2.466	13.118	0.57	0.47	3.8-7.7	2.0-4.0	0.81	-1.39	unremarkable	3.342		0	0
@@ -53,9 +54,10 @@ strict	cub	core_adhesion	0	0	1	1	1	0	1	1	0	1	2	2	20	15	15	0.0	0.607	0.0	4.081	1.
 strict	ldla	core_adhesion	1	0	2	2	1	1	3	3	3	1	4	10	32	9	8	0.809	1.615	0.8	6.529	3.998	6.156	3.934	-1.09	-0.87	0.8-3.0	0.7-6.5	-1.65	-1.07	depleted_vs_freeliving_and_hosts	2.56	yes (parasitic-flatworm-wide)	3	1
 strict	vwa	core_adhesion	0	0	0	0	0	0	0	0	0	0	0	1	0	29	25	0.0	0.0	0.0	0.578	0.116	0.289	12.506	-0.3	-0.37	0.0-0.0	0.0-0.6	-0.66	-4.7	unremarkable	0.0		0	0
 strict	igsf	core_adhesion	22	21	36	40	28	20	35	35	42	30	48	95	146	314	273	17.805	26.09	17.169	54.932	39.01	42.36	135.908	-0.57	-0.65	17.2-35.1	20.4-54.9	-0.69	-2.36	unremarkable	36.777		13	6
-strict	fn3	core_adhesion	33	31	78	87	85	37	18	37	24	27	19	26	74	85	83	26.708	43.568	16.881	23.671	18.273	15.066	38.786	1.23	1.17	16.9-68.0	15.0-23.7	1.5	0.17	unremarkable	20.411		13	3
+strict	fn3	core_adhesion	33	31	79	84	91	37	18	31	24	26	19	26	74	85	83	26.708	43.181	16.881	23.671	18.137	15.066	38.786	1.23	1.17	16.9-72.8	15.0-23.7	1.49	0.15	unremarkable	20.184		13	3
 strict	egf	core_adhesion	5	4	10	10	9	7	9	9	9	7	11	22	71	84	90	4.047	7.116	4.047	14.486	10.392	13.604	40.079	-0.52	-0.37	4.0-9.0	4.8-14.5	-0.89	-2.41	unremarkable	8.251		5	3
 strict	cam_named	core_adhesion	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0-0.0	0.0-0.0	0.0	0.0	absent_everywhere	0.0		0	0
 strict	lectin_other	core_adhesion	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0-0.0	0.0-0.0	0.0	0.0	absent_everywhere	0.0		0	0
-strict	fn3_excl_onco_antigen	derived	11	11	37	32	38	11	12	15	24	25	19	26	74	85	83	8.903	18.165	8.903	23.671	18.001	15.066	38.786	0.01	-0.04	8.9-30.4	15.0-23.7	0.26	-1.07	unremarkable	19.958		0	0
-strict	ALL_ADHESOME	all	160	156	197	209	207	159	131	151	133	145	142	299	682	799	748	129.492	144.603	122.855	172.892	137.064	156.02	357.525	0.08	0.08	122.9-165.6	98.6-172.9	-0.11	-1.3	unremarkable	124.427		0	0
+strict	fn3_excl_onco_antigen	derived	10	10	37	31	39	11	12	15	24	26	19	26	74	85	83	8.093	18.056	8.093	23.671	18.137	15.066	38.786	-0.01	-0.06	8.1-31.2	15.0-23.7	0.25	-1.08	unremarkable	20.184		0	0
+strict	oncA_like_FnIII_group	derived	18	17	70	47	89	19	2	13	0	5	0	0	0	0	0	14.568	29.348	1.876	3.4	0.68	0.0	0.0	4.66	4.47	1.9-71.2	0.0-3.4	5.9	5.9	unremarkable	1.133		0	0
+strict	ALL_ADHESOME	all	161	156	203	214	222	163	131	146	133	144	142	299	682	799	748	130.301	147.395	122.855	172.892	136.928	156.02	357.525	0.11	0.11	122.9-177.6	97.9-172.9	-0.08	-1.28	unremarkable	124.201		0	0

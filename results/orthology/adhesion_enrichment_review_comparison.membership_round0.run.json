@@ -1,0 +1,47 @@
+{
+ "script": "workflow/09_orthology/13_enrichment_prespecified.py",
+ "adhesome_table": "data/interpro/adhesome_work/all_species_adhesome_genes.tsv",
+ "adhesome_table_md5": "72e7307858f17b9fe5a922656e2318e3",
+ "family_membership": {
+  "version": "round0",
+  "freeze_id": "round0",
+  "baseline_of": "freeze2",
+  "path": "data/antigen_family/round0_snapshot/results_antigen_family",
+  "sha256": {
+   "proteome_family_members.tsv": "bbae3b5894e07250eb6023b96e20c873ecf466fc23b7de4ddb5d0d2affe2557d",
+   "proteome_oncA_like.tsv": "e5a2945924823d4ba83fd94c8f1cc7d94eb3750e359d8e918e9933713e9998e1"
+  }
+ },
+ "n_oaf_tsol": 34,
+ "n_onca_tsol": 18,
+ "n_oaf_and_onca_overlap": 0,
+ "reviewer_variant_permissive_adhesome_restricted_to_pfam_ga_genes": {
+  "excl_OAF": {
+   "table": [
+    [
+     11,
+     261
+    ],
+    [
+     120,
+     7290
+    ]
+   ],
+   "odds_ratio_sample": 2.56
+  },
+  "excl_OAF_and_oncA_like": {
+   "table": [
+    [
+     4,
+     254
+    ],
+    [
+     120,
+     7290
+    ]
+   ],
+   "odds_ratio_sample": 0.957
+  }
+ },
+ "status": "one comparison defined in response to review (R3-15; S3-17); descriptive; no p-values"
+}

@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gmlib as G  # noqa: E402
 
 DEF = [
-    ("unit", "row", "A gene (WBPS19 gene of family_union_genes.tsv, tag tsol_wbps) or a final-family module-10 locus of the WBPS assembly that has a curated or locus model and is not linked to a family gene (row_type locus_without_gene_model). A linked locus gets its own row only if its class differs from the gene's, < 50 % of its model CDS is covered by the gene's CDS and the gene is not family_associated_noFnIII (case: L072 inside oncA-like TsM_000552000)."),
+    ("unit", "row", "A gene (WBPS19 gene of the frozen membership config/frozen/family_membership.tsv, tag tsol_wbps) or a final-family module-10 locus of the WBPS assembly that has a curated or locus model and is not linked to a family gene (row_type locus_without_gene_model). A linked locus gets its own row only if its class differs from the gene's, < 50 % of its model CDS is covered by the gene's CDS and the gene is not family_associated_noFnIII (case: L072 inside oncA-like TsM_000552000)."),
     ("intron_source", "RNA-seq", "Unique (NH:i:1) spliced fragments with exactly the intron coordinates, pass-1 HISAT2 junction table of the expression team (junctions_genomewide.tsv.gz; 33 libraries x 10 M pairs + 2 full-depth egg BAMs). Pool = all libraries except the 10 M egg BAMs (subsets of the full-depth egg BAMs)."),
     ("intron_source", "EST", "ESTs splicing the intron exactly (est_junctions.tsv.gz, anchor_ok); counted with and without the caveat library SAMN00168559 (structure evidence only, not stage evidence)."),
     ("intron_source", "published cDNA", "T. solium GenBank mRNA records spliced exactly at the intron in module 10's minimap2 alignments (data/antigen_family/published_map/rec_vs_tsol_wbps.paf; primary alignment, identity >= 0.95). Reported separately; model_evidence_class_rnaseq_est_only gives the class without this source."),
@@ -114,9 +114,9 @@ def find_line(path, s):
 def main():
     G.write_tsv(pd.DataFrame(DEF, columns=["item", "value", "definition"]), "definitions.tsv")
     SP = independent_spot_check()
-    S = G.read_tsv(G.OUT / "model_selection.tsv")
+    S = G.read_round1("model_selection.tsv")
     ME = G.read_tsv(G.OUT / "model_evidence.tsv")
-    IN = G.read_tsv(G.OUT / "model_integrity.tsv")
+    IN = G.read_round1("model_integrity.tsv")
     T = G.read_tsv(G.OUT / "family_member_table.tsv")
     RF = G.read_tsv(G.OUT / "revised_model_features.tsv")
     WS = G.read_tsv(G.OUT / "wbps_vs_curated_summary.tsv")
@@ -133,6 +133,17 @@ def main():
     L = []
     w = L.append
     w("# WP-E report: gene models and per-member description (revision round 1)\n")
+    # round-2 banner (S2-03 / S2-04): this round-1 report is superseded where round 2 changed a model
+    sup = T[T.model_withdrawn_round2.astype(str).str.startswith("yes") | (T.model_selected.astype(str) != T.unit_id.map(S.set_index("unit_id").model_selected))
+            | T.protein_prediction_status.astype(str).eq("fragment_no_protein_prediction")]
+    w("> **Superseded in round 2 where stated.** The round-2 grading with cross-contig evidence and assembly colinearity "
+      "(`R2_GENE_MODELS_REPORT.md`, `r2_model_evidence_classes.tsv`) withdraws the L084 hybrid "
+      "(revised:TsM_000120000:curated5p_WBPS3p:tsol_wbps:L084) and its signal-peptide / GPI call: TsM_000120000 is the 3' "
+      "fragment of a two-FnIII gene split across contigs and has no signal-peptide / GPI call. Model, protein and prediction "
+      f"columns of {len(sup)} member-table units come from the round-2 tables (`family_member_table.tsv` columns r2_model, "
+      "r2_evidence_class, fragment_flag, partner_status, protein_prediction_status, model_withdrawn_round2): "
+      + ", ".join(f"{u} ({f}; {pp})" for u, f, pp in zip(sup.unit_id, sup.fragment_flag, sup.protein_prediction_status))
+      + ". Statements below about these units describe round 1 and are marked 'superseded in round 2'.\n")
     w("All numbers below are computed by `workflow/11_integration/gene_models/e09_report.py` from the tables in "
       "`results/integrated/gene_models/` (file named at each item). Rules: `definitions.tsv`. Re-run: `README.md` "
       "of the workflow directory. Nothing was committed.\n")
@@ -195,13 +206,16 @@ def main():
       "RNA validates the correction at 2 (TSOL18 by spliced reads, ESTs and cDNA; Tso31 by the published cDNAs only), "
       "supports the WBPS model against the curated one at 3, contradicts both at 2 and part of the WBPS model at 1; "
       "4 differ from the homology model without RNA evidence either way.\" (numbers: first row of the summary table).")
-    # restored genes
+    # automatic hybrid models (round 1)
     w("\n### TsM_000120000 (L084) and TsM_000334200 (L060) (R2-11)\n")
+    w("_Superseded in round 2 for TsM_000120000: the L084 hybrid below is withdrawn (r2_withdrawn_models.tsv); TsM_000120000 is "
+      "represented by its 3' fragment (no signal-peptide / GPI call). L060 keeps its hybrid, a single-domain transcript "
+      "documented by one caveat-library EST (R2_GENE_MODELS_REPORT.md section 4)._")
     feat = ["protein_length", "sp_call", "gpi_call", "predgpi_score", "n_tm", "topology_class", "family_class", "unit_order", "named_type_call"]
     for g in ("TsM_000120000", "TsM_000334200"):
         r = RF[RF.unit_id == g].iloc[0]
         s = S[S.unit_id == g].iloc[0]
-        w(f"* **{g}**: round 0 `{r.round0_model}` -> selected `{s.model_selected}` ({s.model_evidence_class}; "
+        w(f"* **{g}**{' (superseded in round 2)' if g == 'TsM_000120000' else ''}: round 0 `{r.round0_model}` -> selected in round 1 `{s.model_selected}` ({s.model_evidence_class}; "
           f"{s.selection_reason}); introns: {s.introns_of_selected_model}.")
         w("  " + "; ".join(f"{k}: {G._fmt(r[k + '_round0_model'])} -> {G._fmt(r[k + '_selected'])}" for k in feat) + ".")
         w(f"  Round-0 stored values (master table): SP effective {r.round0_stored_sp_effective}, WBPS topology "
@@ -238,8 +252,11 @@ def main():
     t1 = OT[OT.old_tier == "Tier1"]
     w(f"* {len(t1)} Tier-1 genes: integrity_pass {int((t1.integrity_pass == True).sum())} / fail {int((t1.integrity_pass == False).sum())}; "  # noqa: E712
       "model evidence " + ", ".join(f"{k} {v}" for k, v in t1.model_evidence_class.value_counts().sort_index().items())
-      + "; calibrated egg evidence " + ", ".join(f"{k} {v}" for k, v in t1.egg_rna_evidence.value_counts().sort_index().items()) + ".")
-    w(md_table(t1, ["gene_id", "corrected_name", "model_evidence_class", "integrity_pass", "integrity_fail_reasons", "egg_rna_evidence", "secretion_prediction"]))
+      + "; calibrated egg evidence (WBPS19 introns) " + ", ".join(f"{k} {v}" for k, v in t1.egg_rna_evidence.value_counts().sort_index().items())
+      + "; on the selected gene model (coding + UTR introns, final integration) "
+      + ", ".join(f"{k} {v}" for k, v in t1.egg_rna_evidence_selected_model.value_counts().sort_index().items()) + ".")
+    w(md_table(t1, ["gene_id", "corrected_name", "model_evidence_class", "integrity_pass", "integrity_fail_reasons", "egg_rna_evidence",
+                    "egg_rna_evidence_selected_model", "secretion_prediction"]))
     t2 = OT[OT.old_tier == "Tier2"]
     w(f"\n* {len(t2)} Tier-2 non-OAF genes: in the member table {int((t2.in_member_table == True).sum())}; "  # noqa: E712
       "egg evidence " + ", ".join(f"{k} {v}" for k, v in t2.egg_rna_evidence.value_counts().sort_index().items()) + ".")
@@ -292,16 +309,26 @@ def main():
     # spot rows
     w("\n## 3. Member-table rows requested for spot checks (`family_member_table.tsv`, selected columns)\n")
     keys = ["TsM_000390400", "TsM_000130200", "TsM_000203200", "TsM_000120000", "TsM_000334200", "TsM_001033600", "TsM_000495600", "TsM_000955400"]
-    sub = T[T.gene_id.isin(keys)]
-    w(md_table(sub, ["gene_id", "family_class", "named_type", "corrected_name", "model_selected", "model_selected_source",
+    sub = T[T.gene_id.isin(keys)].copy()
+    sub["round2_status"] = [("superseded in round 2: " if (str(wd).startswith("yes") or u in set(sup.unit_id)) else "") +
+                            f"{f}; {pp}" for u, wd, f, pp in zip(sub.unit_id, sub.model_withdrawn_round2, sub.fragment_flag,
+                                                                    sub.protein_prediction_status)]
+    w("Model / prediction columns of superseded units are the round-2 values; `round2_status` gives fragment_flag and "
+      "protein_prediction_status.\n")
+    w(md_table(sub, ["gene_id", "round2_status", "family_class", "named_type", "corrected_name", "model_selected", "model_selected_source",
                      "model_evidence_class", "model_support_strength", "model_evidence_sources", "needs_manual_review",
-                     "protein_length", "integrity_pass", "secretion_prediction", "egg_rna_evidence_gene",
+                     "protein_length", "integrity_pass", "secretion_prediction", "egg_rna_evidence_gene", "egg_rna_evidence_selected_model",
                      "spliced_unique_non_egg_libraries_selected_model", "depth_ratio_median_5lib", "tmul_oncosphere_call"]))
+    w("\nEgg evidence: `egg_rna_evidence_gene` is counted on the WBPS19 introns (genome-wide scale); `egg_rna_evidence_selected_model` "
+      "on the coding + UTR introns of the selected model (final integration, review S-006; rule "
+      "`workflow/06_expression/docs/r2_egg_splice_rule.md`; per-library counts and the coding-only class in the member table and in "
+      "`results/expression/r2_egg_splice_selected_models_classes.tsv`). Family statements and Table 3 use the latter. "
+      "`spliced_unique_non_egg_libraries_selected_model` is still counted on the round-1 selected model (module-11 e02 table).")
     # triage
     w("\n## 4. Status per triage id\n")
     tri = [
         ("R2-12", "done", "Every intron and model graded (RNA-seq, EST, published cDNA); '9/15 wrong' replaced by counts of differences validated by RNA.", "model_intron_evidence.tsv, model_evidence.tsv, wbps_vs_curated_*.tsv"),
-        ("R2-11", "done", "Rule implemented; hybrid built and tested; L084 and L060 restored to the read-supported 3' exon; SP/GPI/topology and unit class re-derived.", "model_selection.tsv, hybrid_model_tests.tsv, revised_model_features.tsv"),
+        ("R2-11", "done", "Rule implemented; hybrids built and tested for L084 and L060 (read-supported 3' exon); SP/GPI/topology and unit class re-derived. Superseded in round 2 for L084: hybrid withdrawn (R2_GENE_MODELS_REPORT.md).", "model_selection.tsv, hybrid_model_tests.tsv, revised_model_features.tsv"),
         ("R1-34 / R2-10", "done", "Integrity criterion applied to every member; named cases checked.", "model_integrity.tsv, named_integrity_checks.tsv"),
         ("R2-06", "partly", "Both FnIII-less genes are one class (module 10); here their models, integrity and evidence are reported side by side; TsM_000308000 stays a 58-aa WBPS model without RNA evidence (re-modelling from the genome is not possible without spliced reads).", "family_member_table.tsv, model_integrity.tsv"),
         ("R1-33 / R2-25 / R3-16", "done", "Tiers withdrawn; descriptive per-member table without score/tier/rank; old Tier 1 fate documented; no exon-RPM for the adhesome (not adopted by triage).", "family_member_table.tsv (+ data dictionary), family_member_summary.tsv, old_tier1_fate.tsv"),
@@ -316,7 +343,7 @@ def main():
         (find_line("workflow/11_integration/gene_models/inputs_round0/SYNTHESIS.md", "wrong exon boundaries: 9"),
          "'wrong exon boundaries: 9' of 15: means 'differ from the homology model'; RNA validates the correction at 2 and supports WBPS against curated at 3 (section 1)."),
         (find_line("workflow/11_integration/gene_models/inputs_round0/SYNTHESIS.md", "The master table uses curated models"),
-         "Curated models used for genes include L084 and L060, contradicted by RNA; restored (hybrid) here."),
+         "Curated models used for genes include L084 and L060, contradicted by RNA; replaced by automatic hybrids in round 1 (the L084 hybrid is withdrawn in round 2)."),
         (find_line("results/antigen_family/SUMMARY.md", "shifts the exon-3 acceptor by 3 nt"),
          "The WBPS acceptor of TSOL18 intron 2 is shifted by 5 nt (intron end 2956 vs 2951), not 3 nt."),
         (find_line("results/antigen_family/SUMMARY.md", "TSO45-4B: TSMEX_005314 is wrong"),
@@ -328,7 +355,7 @@ def main():
         (find_line("reviews/round1/implementation/team_expression.md", "Models with all introns supported"),
          "Differs from this table (more models fully supported) because the published T. solium cDNAs are added as a source and the unit set is the revised membership; model_evidence_class_rnaseq_est_only gives the RNA-seq + EST view."),
         ("workflow/11_integration/gene_models/inputs_round0/candidate_tiers.tsv (Tier1 rows TsM_000120000, TsM_000334200)",
-         "Topology from unsupported curated models (OncoAg / OncoAg-TM); the RNA-supported hybrids are predicted GPI-anchored."),
+         "Topology from unsupported curated models (OncoAg / OncoAg-TM); round 1 predicted the hybrids GPI-anchored; superseded in round 2 for TsM_000120000 (fragment, no signal-peptide / GPI call)."),
     ]
     w(md_table(pd.DataFrame(conf, columns=["file:line", "what this work shows"])))
     w(f"\nAll {len(NO)} occurrences of the TSO45-4B label in module-10 and round-0 integration files are listed with a "

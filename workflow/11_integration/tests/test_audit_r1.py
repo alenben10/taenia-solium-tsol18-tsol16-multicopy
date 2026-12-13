@@ -8,7 +8,11 @@ import pytest
 
 D = Path(__file__).resolve().parents[1]
 REPO = D.parents[1]
-OUT = REPO / "results" / "integrated"
+import sys  # noqa: E402
+sys.path.insert(0, str(D))
+import intlib  # noqa: E402
+OUT = intlib.OUT                     # results/integrated, or the --outdir / ADHESOME_INTEGRATED_OUT tree of this run
+GENEMODELS = intlib.GENEMODELS       # results/integrated/gene_models (read in place, or ADHESOME_GENE_MODELS_DIR)
 TPL = (D / "synthesis_template.md").read_text(encoding="utf-8")
 RESP = [(D / "response_to_reviewers.src.tsv").read_text(encoding="utf-8"),
         (D / "response_summary_template.md").read_text(encoding="utf-8")]
@@ -41,13 +45,20 @@ def test_no_many_to_many_claim_for_t_multiceps():
 
 def test_secreted_or_gpi_matches_member_table():
     K = _keys()
-    T = pd.read_csv(OUT / "gene_models" / "family_member_table.tsv", sep="\t", dtype=str, keep_default_na=False)
+    T = pd.read_csv(GENEMODELS / "family_member_table.tsv", sep="\t", dtype=str, keep_default_na=False)
     g = T[(T.row_type == "gene") & T.family_class.isin(["OAF_member", "OAF_oncA_mixed"])]
     n = int(g.secretion_prediction.str.match(r"predicted (secreted|GPI-anchored)").sum())
     assert K.value["wpe_oaf_secreted_or_gpi"] == f"{n} / {len(g)}"
     sec = int(K.value["wpe_oaf_prediction__predicted_secreted_signal_peptide_no_TM_segment"])
     gpi = int(K.value["wpe_oaf_prediction__predicted_GPI_anchored_signal_peptide_PredGPI_omega_site"])
     assert sec + gpi == n
+    # the member table's own counts (read, never typed): every prediction wording of the OAF genes has its key
+    for v, k in g.secretion_prediction.value_counts().items():
+        name = "wpe_oaf_prediction__" + "_".join(filter(None, re.split(r"[^A-Za-z0-9]+", v)))
+        assert int(K.value[name]) == int(k), (name, k)
+    # round 2: no signal-peptide / GPI prediction for the proven 3' fragment TsM_000120000 (triage section 8)
+    t120 = T[T.gene_id == "TsM_000120000"].secretion_prediction.iloc[0]
+    assert not t120.startswith("predicted"), t120
 
 
 def test_cyst_only_rows_split_adds_up():

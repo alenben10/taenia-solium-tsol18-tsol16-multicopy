@@ -6,15 +6,20 @@ Module 09 computed its adhesion results on an INTERIM membership. Here the same 
 FINAL round-1 membership (intlib.load_family_union; counting rule in intlib.COUNTING_RULE).
 
 The 21 enrichment tests of round 0 (incl. a circular one and a wrong-background one) are WITHDRAWN (team scope/stats,
-R3-15). They are replaced by the ONE pre-specified like-for-like comparison of
+R3-15). They are replaced by the ONE like-for-like comparison defined in response to review (S3-17), by
 workflow/09_orthology/13_enrichment_prespecified.py, CALLED here on the canonical table and the final membership
-(--out-tag .integrated_canonical; outputs moved out of results/orthology/). Module 11 keeps only the primary odds
+(--out-tag .integrated_canonical, --adhesome-table left at its default = the canonical table; outputs moved out of
+results/orthology/). Output-root override (S3-01): the module-09 script writes into <its repository root>/results/
+orthology/ and reads the canonical table from <its root>/results/integrated/work/; in override mode it is therefore run
+from a byte copy in a temporary shadow root under the override directory (intlib.shadow_root), whose input paths are
+symlinks to the real inputs (the canonical table: this run's), so that nothing is written into results/orthology/ of
+the repository and the run json records the same repository-relative paths as a normal run. Module 11 keeps only the primary odds
 ratio with its exact 95 % CI (a descriptive effect size); the other rows are carried as counts and fractions only.
 
 Outputs (results/integrated/)
   parasite_specific_adhesion_canonical.tsv     module-09 'parasite-specific' tiers on the canonical set
   adhesion_phyletic_x_host_canonical.tsv       phyletic class x host-similarity class per gene set
-  adhesion_enrichment_prespecified_canonical.tsv  the pre-specified comparison (counts; OR + CI for the primary row)
+  adhesion_enrichment_prespecified_canonical.tsv  that comparison (counts; OR + CI for the primary row; descriptive)
   oaf_orthogroup_composition.tsv               how module-09 orthogroups split by round-1 count class
 """
 import sys
@@ -29,12 +34,15 @@ import subprocess
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from intlib import (AF, DOM, HOSTCLS, LINEAGE, NAMED_ANTIGENS, ORTH, OUT, REPO, WORK, load_family_union,  # noqa: E402
-                    relpath, tsv, write_tsv)
+                    relpath, shadow_root, tsv, write_tsv)
+import outroot  # noqa: E402
 
 sys.path.insert(0, str(REPO / "workflow/09_orthology"))
 from orthlib import CLASS_ORDER, SPECIFIC_FAMILIES  # noqa: E402
 
 ONCO = "taeniid_onco_antigen"
+M09_13 = "workflow/09_orthology/13_enrichment_prespecified.py"
+CANON_REL = "results/integrated/work/all_species_adhesome_canonical.tsv"
 
 
 def main():
@@ -95,18 +103,23 @@ def main():
         ct.append(x)
     write_tsv(pd.concat(ct), OUT / "adhesion_phyletic_x_host_canonical.tsv")
 
-    # ---------------- the ONE pre-specified comparison (module-09 script 13, called; 21 round-0 tests withdrawn)
+    # ---------------- the ONE comparison defined in response to review (module-09 script 13, called; 21 round-0 tests
+    # withdrawn; S3-17: never 'pre-specified'; the script / output file names keep their round-1 names)
     tag = ".integrated_canonical"
-    cmd = ["nice", "-n", "10", sys.executable, "-B", str(REPO / "workflow/09_orthology/13_enrichment_prespecified.py"),
-           "--oaf-members", relpath(AF / "proteome_family_members.tsv"),
-           "--onca-like", relpath(AF / "proteome_oncA_like.tsv"), "--out-tag", tag]
+    root = (shadow_root("m09_13", ["workflow/09_orthology"], [CANON_REL], out_dirs=["results/orthology"],
+                        outputs=[f"adhesion_enrichment_prespecified{tag}.{e}" for e in ("tsv", "run.json")])
+            if outroot.active() else REPO)
+    cmd = ["nice", "-n", "10", sys.executable, "-B", str(root / M09_13),
+           "--membership", "current", "--out-tag", tag]
     print("+", " ".join(cmd), file=sys.stderr)
-    subprocess.run(cmd, check=True, cwd=REPO, env=dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1"),
+    subprocess.run(cmd, check=True, cwd=root, env=dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1"),
                    stderr=subprocess.DEVNULL)
     (WORK / "m09_13_canonical").mkdir(exist_ok=True)
     for ext in ("tsv", "run.json"):
-        shutil.move(str(ORTH / f"adhesion_enrichment_prespecified{tag}.{ext}"),
+        shutil.move(str(root / "results/orthology" / f"adhesion_enrichment_prespecified{tag}.{ext}"),
                     str(WORK / "m09_13_canonical" / f"adhesion_enrichment_prespecified.{ext}"))
+    if root != REPO:
+        shutil.rmtree(root)
     run = json.load(open(WORK / "m09_13_canonical" / "adhesion_enrichment_prespecified.run.json"))
     if run["adhesome_table"] != "results/integrated/work/all_species_adhesome_canonical.tsv":
         raise SystemExit(f"13_enrichment_prespecified.py used {run['adhesome_table']}, not the canonical table")
@@ -118,9 +131,9 @@ def main():
     T["odds_ratio_conditional_mle"] = np.where(prim, E.odds_ratio_conditional_mle, np.nan)
     T["or_ci95_lo"] = np.where(prim, E.or_ci95_lo, np.nan)
     T["or_ci95_hi"] = np.where(prim, E.or_ci95_hi, np.nan)
-    T["note"] = np.where(prim, "the only inferential quantity kept: pre-specified odds ratio with exact conditional 95 % CI "
-                         "(descriptive effect size; its p is in results/orthology/adhesion_enrichment_prespecified.tsv)",
-                         "counts only (secondary / descriptive row of the pre-specified analysis; no test reported here)")
+    T["note"] = np.where(prim, "one comparison defined in response to review; descriptive odds ratio with exact conditional "
+                         "95 % CI; no test (no p value is reported; S3-17)",
+                         "counts only (labelled descriptive row of that comparison; not read inferentially; no test)")
     T["n_oaf_tsol_input"] = run["n_oaf_tsol"]; T["n_onca_tsol_input"] = run["n_onca_tsol"]
     write_tsv(T, OUT / "adhesion_enrichment_prespecified_canonical.tsv")
 

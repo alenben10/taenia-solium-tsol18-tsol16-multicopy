@@ -10,7 +10,7 @@
 # Idempotent (.done markers). Usage: 03_trim_quant.sh RUN [RUN ...]
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 D="$ROOT/data/xspecies_expression"; FQ="$D/fastq"; TR="$D/trimmed"; Q="$D/salmon"; FPR="$D/fastp"; LOG="$D/logs"
 mkdir -p "$TR" "$Q" "$FPR" "$LOG"
 T=2; KEEP_PAIRS="${KEEP_PAIRS:-10000000}"

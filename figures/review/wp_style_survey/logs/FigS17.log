@@ -1,0 +1,4 @@
+
+--- stderr ---
+WARNING stale input xsp_family_stage: results/xspecies_expression/fig_family_stage_data.tsv modified 2026-12-12T08:17:43-05:00, older than not_before 2026-12-12T13:33:40-05:00; results/xspecies_expression/fig_family_stage_data.tsv modified 2026-12-12T08:17:43-05:00, older than freeze freeze2 (created 2026-12-13T05:44:03-05:00) (FIG_DRAFT=1: loaded; the product goes to draft)
+WARNING stale input xsp_family_calls: results/xspecies_expression/family_calls_by_revised_class.tsv modified 2026-12-12T08:17:41-05:00, older than not_before 2026-12-12T13:33:40-05:00; results/xspecies_expression/family_calls_by_revised_class.tsv modified 2026-12-12T08:17:41-05:00, older than freeze freeze2 (created 2026-12-13T05:44:03-05:00) (FIG_DRAFT=1: loaded; the product goes to draft)

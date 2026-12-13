@@ -1,0 +1,225 @@
+{
+ "figure_id": "FigS904",
+ "script": "workflow/18_figures/tests/demo_misc.py",
+ "script_sha256": "4bc53989bc7e26283740ba2304cde7caaa5e68bc4559fcc63d4b837d6c0be30a",
+ "width_mm": 170.0,
+ "height_mm": 200.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "demo (module gallery; budget recorded, not enforced)",
+  "panels": 4,
+  "gutter_mm": 4.2,
+  "smallest_area_mm": [
+   40.7,
+   38.7
+  ],
+  "words": 54,
+  "max_annotation_words": 4,
+  "counted_texts": [
+   {
+    "text": "18K type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "EG95/oncB type",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "OAF, unnamed",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "mixed",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "oncA-like FnIII group",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "generic FnIII",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "undecided",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "divergent, nearest type 18K",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "row drawn reversed",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "T. solium contig_01408",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "T. multiceps chromosome 3",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "E. granulosus chromosome 5",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "Hymenolepis microstoma scaffold 2",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "no candidate in 604 kb",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "curated",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL16",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "WBPS19",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "TsM_000390400",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "egg library 1",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "egg library 2",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "upper threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "lower threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n = 26",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 22",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 24",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 6",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 5",
+    "words": 1,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   10
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 100000.0,
+   "source": "scale-bar length (bp)"
+  },
+  {
+   "value": 26.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 22.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 24.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 6.0,
+   "source": "number of points drawn by strip()"
+  },
+  {
+   "value": 5.0,
+   "source": "number of points drawn by strip()"
+  }
+ ],
+ "inputs": [],
+ "files": {
+  "data": "FigS904_data.tsv",
+  "pdf": "FigS904.pdf",
+  "svg": "FigS904.svg",
+  "png": "FigS904.png",
+  "tif": "FigS904.tif"
+ },
+ "data_sha256": "2db0e38782148fc6125c7fa97fc90597667a8cc55bae689ab7fe62ad7db5256a",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS904.grey.png",
+  "protan": "previews/FigS904.protan.png",
+  "deutan": "previews/FigS904.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

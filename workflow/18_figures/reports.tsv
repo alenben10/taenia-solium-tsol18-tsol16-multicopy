@@ -1,0 +1,6 @@
+# Team-report gates (figio.require_report(team); CONTRIBUTING.md 6.6). Results of a team are provisional until its
+# report exists: strict build -> PENDING "report:<team>"; FIG_DRAFT=1 -> DRAFT with the reason recorded.
+# Every figure/table script that reads a registry row under results/read_based/ calls require_report("reads_locus")
+# at the start of main() (list: python inventory/script_inputs.py --read-based; enforced by tests/test_infrastructure.py).
+team	path	note
+reads_locus	reviews/round2/implementation/team_reads_locus.md	WP2-B reads/locus team report (round 2); read-based results provisional until it exists

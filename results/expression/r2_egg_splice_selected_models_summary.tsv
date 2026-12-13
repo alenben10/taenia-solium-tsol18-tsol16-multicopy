@@ -1,0 +1,99 @@
+unit_set	n_units	scale	level	n_units_at_level	n_distinct_genes_at_level	units
+all_95_units	95	old_wbps19_introns	spliced_replicated_strong	4.0	4.0	TsM_000120000,TsM_000334200,TsM_000390400,TsM_000406700
+all_95_units	95	old_wbps19_introns	spliced_replicated	2.0	2.0	TsM_000235800,TsM_000621200
+all_95_units	95	old_wbps19_introns	spliced_one_library	4.0	4.0	TsM_000130200,TsM_000580600,TsM_000794200,TsM_000955400
+all_95_units	95	old_wbps19_introns	no_spliced_read_multiexon	43.0	43.0	TsM_000058400,TsM_000085200,TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000308000,TsM_000321800,TsM_000383800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000501100,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000855200,TsM_000881300,TsM_000885400,TsM_000905300,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001171300,TsM_001183600,TsM_001192600,TsM_001204400,TsM_001221200
+all_95_units	95	old_wbps19_introns	not_assessable_single_exon	7.0	7.0	TsM_000121200,TsM_000808400,TsM_000833000,TsM_000958000,TsM_001163500,TsM_001169900,TsM_001215100
+all_95_units	95	old_wbps19_introns	not_assessable	0.0	0.0	
+all_95_units	95	old_wbps19_introns	not_measured_no_WBPS_gene	35.0	35.0	tsol_wbps:L007,tsol_wbps:L018,tsol_wbps:L020,tsol_wbps:L039,tsol_wbps:L046,tsol_wbps:L052,tsol_wbps:L056,tsol_wbps:L064,tsol_wbps:L065,tsol_wbps:L069,tsol_wbps:L072,tsol_wbps:L080,tsol_wbps:L083,tsol_wbps:L085,tsol_wbps:L092,tsol_wbps:L098,tsol_wbps:L099,tsol_wbps:L100,tsol_wbps:L104,tsol_wbps:L105,tsol_wbps:L106,tsol_wbps:L107,tsol_wbps:L108,tsol_wbps:L112,tsol_wbps:L114,tsol_wbps:L118,tsol_wbps:L119,tsol_wbps:L124,tsol_wbps:L126,tsol_wbps:L127,tsol_wbps:L130,tsol_wbps:L131,tsol_wbps:L134,tsol_wbps:L147,tsol_wbps:L148
+all_95_units	95	new_selected_model_coding_plus_utr	spliced_replicated_strong	7.0	6.0	TsM_000085200,TsM_000120000,TsM_000235800,TsM_000334200,TsM_000390400,TsM_000406700,TsM_000621200
+all_95_units	95	new_selected_model_coding_plus_utr	spliced_replicated	3.0	3.0	TsM_000130200,TsM_000501100,TsM_000955400
+all_95_units	95	new_selected_model_coding_plus_utr	spliced_one_library	2.0	2.0	TsM_000580600,TsM_000794200
+all_95_units	95	new_selected_model_coding_plus_utr	no_spliced_read_multiexon	67.0	67.0	TsM_000058400,TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000308000,TsM_000321800,TsM_000383800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000833000,TsM_000855200,TsM_000881300,TsM_000885400,TsM_000905300,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001169900,TsM_001171300,TsM_001183600,TsM_001192600,TsM_001204400,TsM_001221200,tsol_wbps:L007,tsol_wbps:L018,tsol_wbps:L020,tsol_wbps:L052,tsol_wbps:L056,tsol_wbps:L064,tsol_wbps:L065,tsol_wbps:L069,tsol_wbps:L072,tsol_wbps:L080,tsol_wbps:L092,tsol_wbps:L098,tsol_wbps:L099,tsol_wbps:L100,tsol_wbps:L104,tsol_wbps:L106,tsol_wbps:L107,tsol_wbps:L112,tsol_wbps:L118,tsol_wbps:L119,tsol_wbps:L127,tsol_wbps:L134,tsol_wbps:L147,tsol_wbps:L148
+all_95_units	95	new_selected_model_coding_plus_utr	not_assessable_single_exon	16.0	16.0	TsM_000121200,TsM_000808400,TsM_000958000,TsM_001163500,TsM_001215100,tsol_wbps:L039,tsol_wbps:L046,tsol_wbps:L083,tsol_wbps:L085,tsol_wbps:L105,tsol_wbps:L108,tsol_wbps:L114,tsol_wbps:L124,tsol_wbps:L126,tsol_wbps:L130,tsol_wbps:L131
+all_95_units	95	new_selected_model_coding_plus_utr	not_assessable	0.0	0.0	
+all_95_units	95	new_selected_model_coding_only	spliced_replicated_strong	5.0	4.0	TsM_000085200,TsM_000120000,TsM_000334200,TsM_000390400,TsM_000406700
+all_95_units	95	new_selected_model_coding_only	spliced_replicated	3.0	3.0	TsM_000235800,TsM_000501100,TsM_000621200
+all_95_units	95	new_selected_model_coding_only	spliced_one_library	4.0	4.0	TsM_000130200,TsM_000580600,TsM_000794200,TsM_000955400
+all_95_units	95	new_selected_model_coding_only	no_spliced_read_multiexon	67.0	67.0	TsM_000058400,TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000308000,TsM_000321800,TsM_000383800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000833000,TsM_000855200,TsM_000881300,TsM_000885400,TsM_000905300,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001169900,TsM_001171300,TsM_001183600,TsM_001192600,TsM_001204400,TsM_001221200,tsol_wbps:L007,tsol_wbps:L018,tsol_wbps:L020,tsol_wbps:L052,tsol_wbps:L056,tsol_wbps:L064,tsol_wbps:L065,tsol_wbps:L069,tsol_wbps:L072,tsol_wbps:L080,tsol_wbps:L092,tsol_wbps:L098,tsol_wbps:L099,tsol_wbps:L100,tsol_wbps:L104,tsol_wbps:L106,tsol_wbps:L107,tsol_wbps:L112,tsol_wbps:L118,tsol_wbps:L119,tsol_wbps:L127,tsol_wbps:L134,tsol_wbps:L147,tsol_wbps:L148
+all_95_units	95	new_selected_model_coding_only	not_assessable_single_exon	16.0	16.0	TsM_000121200,TsM_000808400,TsM_000958000,TsM_001163500,TsM_001215100,tsol_wbps:L039,tsol_wbps:L046,tsol_wbps:L083,tsol_wbps:L085,tsol_wbps:L105,tsol_wbps:L108,tsol_wbps:L114,tsol_wbps:L124,tsol_wbps:L126,tsol_wbps:L130,tsol_wbps:L131
+all_95_units	95	new_selected_model_coding_only	not_assessable	0.0	0.0	
+WBPS_genes_60	60	old_wbps19_introns	spliced_replicated_strong	4.0	4.0	TsM_000120000,TsM_000334200,TsM_000390400,TsM_000406700
+WBPS_genes_60	60	old_wbps19_introns	spliced_replicated	2.0	2.0	TsM_000235800,TsM_000621200
+WBPS_genes_60	60	old_wbps19_introns	spliced_one_library	4.0	4.0	TsM_000130200,TsM_000580600,TsM_000794200,TsM_000955400
+WBPS_genes_60	60	old_wbps19_introns	no_spliced_read_multiexon	43.0	43.0	TsM_000058400,TsM_000085200,TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000308000,TsM_000321800,TsM_000383800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000501100,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000855200,TsM_000881300,TsM_000885400,TsM_000905300,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001171300,TsM_001183600,TsM_001192600,TsM_001204400,TsM_001221200
+WBPS_genes_60	60	old_wbps19_introns	not_assessable_single_exon	7.0	7.0	TsM_000121200,TsM_000808400,TsM_000833000,TsM_000958000,TsM_001163500,TsM_001169900,TsM_001215100
+WBPS_genes_60	60	old_wbps19_introns	not_assessable	0.0	0.0	
+WBPS_genes_60	60	new_selected_model_coding_plus_utr	spliced_replicated_strong	7.0	6.0	TsM_000085200,TsM_000120000,TsM_000235800,TsM_000334200,TsM_000390400,TsM_000406700,TsM_000621200
+WBPS_genes_60	60	new_selected_model_coding_plus_utr	spliced_replicated	3.0	3.0	TsM_000130200,TsM_000501100,TsM_000955400
+WBPS_genes_60	60	new_selected_model_coding_plus_utr	spliced_one_library	2.0	2.0	TsM_000580600,TsM_000794200
+WBPS_genes_60	60	new_selected_model_coding_plus_utr	no_spliced_read_multiexon	43.0	43.0	TsM_000058400,TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000308000,TsM_000321800,TsM_000383800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000833000,TsM_000855200,TsM_000881300,TsM_000885400,TsM_000905300,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001169900,TsM_001171300,TsM_001183600,TsM_001192600,TsM_001204400,TsM_001221200
+WBPS_genes_60	60	new_selected_model_coding_plus_utr	not_assessable_single_exon	5.0	5.0	TsM_000121200,TsM_000808400,TsM_000958000,TsM_001163500,TsM_001215100
+WBPS_genes_60	60	new_selected_model_coding_plus_utr	not_assessable	0.0	0.0	
+WBPS_genes_60	60	new_selected_model_coding_only	spliced_replicated_strong	5.0	4.0	TsM_000085200,TsM_000120000,TsM_000334200,TsM_000390400,TsM_000406700
+WBPS_genes_60	60	new_selected_model_coding_only	spliced_replicated	3.0	3.0	TsM_000235800,TsM_000501100,TsM_000621200
+WBPS_genes_60	60	new_selected_model_coding_only	spliced_one_library	4.0	4.0	TsM_000130200,TsM_000580600,TsM_000794200,TsM_000955400
+WBPS_genes_60	60	new_selected_model_coding_only	no_spliced_read_multiexon	43.0	43.0	TsM_000058400,TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000308000,TsM_000321800,TsM_000383800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000833000,TsM_000855200,TsM_000881300,TsM_000885400,TsM_000905300,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001169900,TsM_001171300,TsM_001183600,TsM_001192600,TsM_001204400,TsM_001221200
+WBPS_genes_60	60	new_selected_model_coding_only	not_assessable_single_exon	5.0	5.0	TsM_000121200,TsM_000808400,TsM_000958000,TsM_001163500,TsM_001215100
+WBPS_genes_60	60	new_selected_model_coding_only	not_assessable	0.0	0.0	
+OAF_42_annotated_gene_models	42	old_wbps19_introns	spliced_replicated_strong	4.0	4.0	TsM_000120000,TsM_000334200,TsM_000390400,TsM_000406700
+OAF_42_annotated_gene_models	42	old_wbps19_introns	spliced_replicated	1.0	1.0	TsM_000621200
+OAF_42_annotated_gene_models	42	old_wbps19_introns	spliced_one_library	3.0	3.0	TsM_000130200,TsM_000794200,TsM_000955400
+OAF_42_annotated_gene_models	42	old_wbps19_introns	no_spliced_read_multiexon	28.0	28.0	TsM_000085200,TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000383800,TsM_000495600,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000855200,TsM_000885400,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001171300,TsM_001192600,TsM_001221200
+OAF_42_annotated_gene_models	42	old_wbps19_introns	not_assessable_single_exon	6.0	6.0	TsM_000121200,TsM_000808400,TsM_000833000,TsM_001163500,TsM_001169900,TsM_001215100
+OAF_42_annotated_gene_models	42	old_wbps19_introns	not_assessable	0.0	0.0	
+OAF_42_annotated_gene_models	42	new_selected_model_coding_plus_utr	spliced_replicated_strong	6.0	5.0	TsM_000085200,TsM_000120000,TsM_000334200,TsM_000390400,TsM_000406700,TsM_000621200
+OAF_42_annotated_gene_models	42	new_selected_model_coding_plus_utr	spliced_replicated	2.0	2.0	TsM_000130200,TsM_000955400
+OAF_42_annotated_gene_models	42	new_selected_model_coding_plus_utr	spliced_one_library	1.0	1.0	TsM_000794200
+OAF_42_annotated_gene_models	42	new_selected_model_coding_plus_utr	no_spliced_read_multiexon	29.0	29.0	TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000383800,TsM_000495600,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000833000,TsM_000855200,TsM_000885400,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001169900,TsM_001171300,TsM_001192600,TsM_001221200
+OAF_42_annotated_gene_models	42	new_selected_model_coding_plus_utr	not_assessable_single_exon	4.0	4.0	TsM_000121200,TsM_000808400,TsM_001163500,TsM_001215100
+OAF_42_annotated_gene_models	42	new_selected_model_coding_plus_utr	not_assessable	0.0	0.0	
+OAF_42_annotated_gene_models	42	new_selected_model_coding_only	spliced_replicated_strong	5.0	4.0	TsM_000085200,TsM_000120000,TsM_000334200,TsM_000390400,TsM_000406700
+OAF_42_annotated_gene_models	42	new_selected_model_coding_only	spliced_replicated	1.0	1.0	TsM_000621200
+OAF_42_annotated_gene_models	42	new_selected_model_coding_only	spliced_one_library	3.0	3.0	TsM_000130200,TsM_000794200,TsM_000955400
+OAF_42_annotated_gene_models	42	new_selected_model_coding_only	no_spliced_read_multiexon	29.0	29.0	TsM_000195700,TsM_000203100,TsM_000203200,TsM_000303600,TsM_000383800,TsM_000495600,TsM_000655300,TsM_000704700,TsM_000742100,TsM_000778800,TsM_000819700,TsM_000833000,TsM_000855200,TsM_000885400,TsM_000912200,TsM_001003000,TsM_001033500,TsM_001033600,TsM_001064500,TsM_001066600,TsM_001069200,TsM_001083500,TsM_001089500,TsM_001089600,TsM_001105300,TsM_001169900,TsM_001171300,TsM_001192600,TsM_001221200
+OAF_42_annotated_gene_models	42	new_selected_model_coding_only	not_assessable_single_exon	4.0	4.0	TsM_000121200,TsM_000808400,TsM_001163500,TsM_001215100
+OAF_42_annotated_gene_models	42	new_selected_model_coding_only	not_assessable	0.0	0.0	
+oncA_like_18	18	old_wbps19_introns	spliced_replicated_strong	0.0	0.0	
+oncA_like_18	18	old_wbps19_introns	spliced_replicated	0.0	0.0	
+oncA_like_18	18	old_wbps19_introns	spliced_one_library	1.0	1.0	TsM_000580600
+oncA_like_18	18	old_wbps19_introns	no_spliced_read_multiexon	16.0	16.0	TsM_000058400,TsM_000321800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000855200,TsM_000881300,TsM_000905300,TsM_001105300,TsM_001183600,TsM_001204400
+oncA_like_18	18	old_wbps19_introns	not_assessable_single_exon	1.0	1.0	TsM_000958000
+oncA_like_18	18	old_wbps19_introns	not_assessable	0.0	0.0	
+oncA_like_18	18	new_selected_model_coding_plus_utr	spliced_replicated_strong	0.0	0.0	
+oncA_like_18	18	new_selected_model_coding_plus_utr	spliced_replicated	0.0	0.0	
+oncA_like_18	18	new_selected_model_coding_plus_utr	spliced_one_library	1.0	1.0	TsM_000580600
+oncA_like_18	18	new_selected_model_coding_plus_utr	no_spliced_read_multiexon	16.0	16.0	TsM_000058400,TsM_000321800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000855200,TsM_000881300,TsM_000905300,TsM_001105300,TsM_001183600,TsM_001204400
+oncA_like_18	18	new_selected_model_coding_plus_utr	not_assessable_single_exon	1.0	1.0	TsM_000958000
+oncA_like_18	18	new_selected_model_coding_plus_utr	not_assessable	0.0	0.0	
+oncA_like_18	18	new_selected_model_coding_only	spliced_replicated_strong	0.0	0.0	
+oncA_like_18	18	new_selected_model_coding_only	spliced_replicated	0.0	0.0	
+oncA_like_18	18	new_selected_model_coding_only	spliced_one_library	1.0	1.0	TsM_000580600
+oncA_like_18	18	new_selected_model_coding_only	no_spliced_read_multiexon	16.0	16.0	TsM_000058400,TsM_000321800,TsM_000385700,TsM_000408700,TsM_000495600,TsM_000497000,TsM_000551300,TsM_000551900,TsM_000552000,TsM_000574100,TsM_000855200,TsM_000881300,TsM_000905300,TsM_001105300,TsM_001183600,TsM_001204400
+oncA_like_18	18	new_selected_model_coding_only	not_assessable_single_exon	1.0	1.0	TsM_000958000
+oncA_like_18	18	new_selected_model_coding_only	not_assessable	0.0	0.0	
+gene_less_loci_35	35	old_wbps19_introns	spliced_replicated_strong	0.0	0.0	
+gene_less_loci_35	35	old_wbps19_introns	spliced_replicated	0.0	0.0	
+gene_less_loci_35	35	old_wbps19_introns	spliced_one_library	0.0	0.0	
+gene_less_loci_35	35	old_wbps19_introns	no_spliced_read_multiexon	0.0	0.0	
+gene_less_loci_35	35	old_wbps19_introns	not_assessable_single_exon	0.0	0.0	
+gene_less_loci_35	35	old_wbps19_introns	not_assessable	0.0	0.0	
+gene_less_loci_35	35	old_wbps19_introns	not_measured_no_WBPS_gene	35.0	35.0	tsol_wbps:L007,tsol_wbps:L018,tsol_wbps:L020,tsol_wbps:L039,tsol_wbps:L046,tsol_wbps:L052,tsol_wbps:L056,tsol_wbps:L064,tsol_wbps:L065,tsol_wbps:L069,tsol_wbps:L072,tsol_wbps:L080,tsol_wbps:L083,tsol_wbps:L085,tsol_wbps:L092,tsol_wbps:L098,tsol_wbps:L099,tsol_wbps:L100,tsol_wbps:L104,tsol_wbps:L105,tsol_wbps:L106,tsol_wbps:L107,tsol_wbps:L108,tsol_wbps:L112,tsol_wbps:L114,tsol_wbps:L118,tsol_wbps:L119,tsol_wbps:L124,tsol_wbps:L126,tsol_wbps:L127,tsol_wbps:L130,tsol_wbps:L131,tsol_wbps:L134,tsol_wbps:L147,tsol_wbps:L148
+gene_less_loci_35	35	new_selected_model_coding_plus_utr	spliced_replicated_strong	0.0	0.0	
+gene_less_loci_35	35	new_selected_model_coding_plus_utr	spliced_replicated	0.0	0.0	
+gene_less_loci_35	35	new_selected_model_coding_plus_utr	spliced_one_library	0.0	0.0	
+gene_less_loci_35	35	new_selected_model_coding_plus_utr	no_spliced_read_multiexon	24.0	24.0	tsol_wbps:L007,tsol_wbps:L018,tsol_wbps:L020,tsol_wbps:L052,tsol_wbps:L056,tsol_wbps:L064,tsol_wbps:L065,tsol_wbps:L069,tsol_wbps:L072,tsol_wbps:L080,tsol_wbps:L092,tsol_wbps:L098,tsol_wbps:L099,tsol_wbps:L100,tsol_wbps:L104,tsol_wbps:L106,tsol_wbps:L107,tsol_wbps:L112,tsol_wbps:L118,tsol_wbps:L119,tsol_wbps:L127,tsol_wbps:L134,tsol_wbps:L147,tsol_wbps:L148
+gene_less_loci_35	35	new_selected_model_coding_plus_utr	not_assessable_single_exon	11.0	11.0	tsol_wbps:L039,tsol_wbps:L046,tsol_wbps:L083,tsol_wbps:L085,tsol_wbps:L105,tsol_wbps:L108,tsol_wbps:L114,tsol_wbps:L124,tsol_wbps:L126,tsol_wbps:L130,tsol_wbps:L131
+gene_less_loci_35	35	new_selected_model_coding_plus_utr	not_assessable	0.0	0.0	
+gene_less_loci_35	35	new_selected_model_coding_only	spliced_replicated_strong	0.0	0.0	
+gene_less_loci_35	35	new_selected_model_coding_only	spliced_replicated	0.0	0.0	
+gene_less_loci_35	35	new_selected_model_coding_only	spliced_one_library	0.0	0.0	
+gene_less_loci_35	35	new_selected_model_coding_only	no_spliced_read_multiexon	24.0	24.0	tsol_wbps:L007,tsol_wbps:L018,tsol_wbps:L020,tsol_wbps:L052,tsol_wbps:L056,tsol_wbps:L064,tsol_wbps:L065,tsol_wbps:L069,tsol_wbps:L072,tsol_wbps:L080,tsol_wbps:L092,tsol_wbps:L098,tsol_wbps:L099,tsol_wbps:L100,tsol_wbps:L104,tsol_wbps:L106,tsol_wbps:L107,tsol_wbps:L112,tsol_wbps:L118,tsol_wbps:L119,tsol_wbps:L127,tsol_wbps:L134,tsol_wbps:L147,tsol_wbps:L148
+gene_less_loci_35	35	new_selected_model_coding_only	not_assessable_single_exon	11.0	11.0	tsol_wbps:L039,tsol_wbps:L046,tsol_wbps:L083,tsol_wbps:L085,tsol_wbps:L105,tsol_wbps:L108,tsol_wbps:L114,tsol_wbps:L124,tsol_wbps:L126,tsol_wbps:L130,tsol_wbps:L131
+gene_less_loci_35	35	new_selected_model_coding_only	not_assessable	0.0	0.0	
+background_check_R8	95	background	intergenic_bp_ge2kb_from_genes	47198450.0		
+background_check_R8	95	background	qualifying_egg_junctions_intergenic	589.0		
+background_check_R8	95	background	density_per_Mb	12.4792		
+background_check_R8	95	background	utr_window_bp_total	229821.0		
+background_check_R8	95	background	expected_spurious_utr_introns	2.868		
+parameters	95	parameters	S=1;K=5;window=2000;min_support=2			rule_sha256=1206e9cf4188adf93fc30cde4ce6c3a8b470522a56a97db7d1f7dcf264f0de89 (as fixed before counting: f2c081a0904d6b6d94dd6574fbd5916a36da6fc013e3b1c43a6e6fcf5f4b8321, 2026-12-13T06:23:19-05:00)

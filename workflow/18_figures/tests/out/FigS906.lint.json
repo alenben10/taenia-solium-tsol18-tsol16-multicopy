@@ -1,0 +1,58 @@
+{
+ "figure_id": "FigS906",
+ "script": "workflow/18_figures/tests/demo_misc.py",
+ "script_sha256": "4bc53989bc7e26283740ba2304cde7caaa5e68bc4559fcc63d4b837d6c0be30a",
+ "width_mm": 170.0,
+ "height_mm": 195.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "demo (module gallery; budget recorded, not enforced)",
+  "panels": 1,
+  "gutter_mm": null,
+  "smallest_area_mm": [
+   72.7,
+   116.4
+  ],
+  "words": 0,
+  "max_annotation_words": 0,
+  "counted_texts": [],
+  "keys": []
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [],
+ "files": {
+  "data": "FigS906_data.tsv",
+  "pdf": "FigS906.pdf",
+  "svg": "FigS906.svg",
+  "png": "FigS906.png",
+  "tif": "FigS906.tif"
+ },
+ "data_sha256": "85ce97e06de7d1133926a87bf243d50403448057f3e8725ddf89d1b6cde70402",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS906.grey.png",
+  "protan": "previews/FigS906.protan.png",
+  "deutan": "previews/FigS906.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

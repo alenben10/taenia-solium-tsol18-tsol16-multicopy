@@ -16,7 +16,10 @@ Change applied (everything else is module 08 unchanged):
 Rules (architecture class, topology, strict/permissive, surface, uniform comparative topology) are the module-08
 functions, imported verbatim from workflow/08_adhesome/40_topology_classify.py (intlib.load_module08_rules).
 As a regression check, every gene whose family evidence did not change is re-classified and compared with the
-stored module-08 call (results/integrated/work/recompute_regression.tsv; must be 100 % identical).
+stored module-08 call (results/integrated/work/recompute_regression.tsv; must be 100 % identical). Since S3-04 (round
+2) module 08 itself assigns the OAF family from the frozen membership (evidence oaf_canonical; its per-gene table has
+the column family_count_class): then the OAF members are regression-checked too and the recount must be an IDENTITY
+(no gene added or removed, no label changed, every checked gene identical); otherwise this step stops (exit 1).
 
 Definitions (R3-31): two topologies exist and every count says which one it uses.
   in_strict          T. solium gene-level topology of module 08 (TMbed + DeepSig + PredGPI; WBPS19 models)
@@ -249,7 +252,7 @@ def main():
                          surface_candidate_conservative_old=st["surface_candidate_conservative"],
                          architecture_class_uniform_old=st["architecture_class_uniform"],
                          primary_family_old=st["primary_family"])
-                if fe_old.get(ONCO) in (None,) and fe.get(ONCO) is None:   # unchanged gene: regression check
+                if fe_old.get(ONCO) == fe.get(ONCO):   # unchanged label (incl. members of a post-S3-04 table): check
                     same = {k: str(r[k]) == str(st[k]) for k in ("architecture_class", "in_strict", "surface_candidate",
                                                                   "topology_class", "architecture_class_uniform",
                                                                   "in_strict_uniform", "primary_family")}
@@ -268,6 +271,15 @@ def main():
     print(f"regression: {int(chk.sum())}/{len(chk)} unchanged genes reproduce module 08 exactly", file=sys.stderr)
     if not chk.all():
         print(Rg[~chk].head(20).to_string(), file=sys.stderr)
+    if "family_count_class" in old.columns:   # module 08 already on the frozen membership (S3-04): identity check
+        kept = A[A.removed_from_permissive == 0]
+        n_chg = dict(removed=int(A.removed_from_permissive.sum()), added=int(kept.added_canonical_member.sum()),
+                     label_changed=int(kept.onco_label_changed.sum()), not_identical=int((~chk).sum()),
+                     not_checked=len(kept) - len(Rg))
+        print(f"identity check (module 08 on the frozen membership): {n_chg}", file=sys.stderr)
+        if any(n_chg.values()):
+            raise SystemExit("module 08's per-gene table does not equal the canonical recount: re-run "
+                             "workflow/08_adhesome/regenerate_from_cache.sh with the current freeze")
 
     # ---- per-gene-set sizes old -> new
     psum = tsv(REPO / "manifests/data_proteome_summary.tsv").set_index("species_tag")

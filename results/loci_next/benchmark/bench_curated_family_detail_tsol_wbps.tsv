@@ -1,0 +1,214 @@
+curated_locus	locus_set	region	completeness	model_tier	named_type	module10_class	curated_protein_aa	found	mapping	loci	locus_protein_aa	family_locus	family_locus_basis	fn3_unit_class	fn3_unit_class_incl_same_species	n_oaf_units	best_family_unit	new_group	old_label	old_group	why_unconfirmed	locus_hc_v1	locus_clean
+tsol_wbps:L004	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	114	True	1:1	L001444	60	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:59.0/43.2	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	False
+tsol_wbps:L004	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	114	False	none									not_found		not_found			
+tsol_wbps:L004	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	114	False	none									not_found		not_found			
+tsol_wbps:L007	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	114	True	1:1	L001272	121	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:110.5/95.9	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L007	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	114	True	1:1	L001272	121	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:110.5/95.9	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L007	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	114	True	1:1	L001272	121	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:110.5/95.9	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L011	all	rest	partial_contig_edge	partial_or_unresolved	45W_d2	OAF_member	183	True	1:1	L002770	210	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:153.8/135.6	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L011	clean	rest	partial_contig_edge	partial_or_unresolved	45W_d2	OAF_member	183	True	1:1	L002770	210	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:153.8/135.6	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L011	hc_v1	rest	partial_contig_edge	partial_or_unresolved	45W_d2	OAF_member	183	True	1:1	L002770	210	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:153.8/135.6	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L012	all	rest	complete	curated_cDNA_supported	Tso31_d2	OAF_member	253	True	split	L002771,L002772	177,110	taeniid_onco_antigen,taeniid_onco_antigen	oaf_unit_rule,oaf_unit_rule	OAF_member,OAF_member	OAF_member,OAF_member	1,1	OAF:180.1/163.9,OAF:168.8/153.4	OAF(taeniid_onco_antigen)	taeniid_onco_antigen,taeniid_onco_antigen	taeniid_onco_antigen		True,True	True,True
+tsol_wbps:L012	clean	rest	complete	curated_cDNA_supported	Tso31_d2	OAF_member	253	True	split	L002771,L002772	177,110	taeniid_onco_antigen,taeniid_onco_antigen	oaf_unit_rule,oaf_unit_rule	OAF_member,OAF_member	OAF_member,OAF_member	1,1	OAF:180.1/163.9,OAF:168.8/153.4	OAF(taeniid_onco_antigen)	taeniid_onco_antigen,taeniid_onco_antigen	taeniid_onco_antigen		True,True	True,True
+tsol_wbps:L012	hc_v1	rest	complete	curated_cDNA_supported	Tso31_d2	OAF_member	253	True	split	L002771,L002772	177,110	taeniid_onco_antigen,taeniid_onco_antigen	oaf_unit_rule,oaf_unit_rule	OAF_member,OAF_member	OAF_member,OAF_member	1,1	OAF:180.1/163.9,OAF:168.8/153.4	OAF(taeniid_onco_antigen)	taeniid_onco_antigen,taeniid_onco_antigen	taeniid_onco_antigen		True,True	True,True
+tsol_wbps:L013	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	130	True	1:1	L002773	154	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:157.0/134.5	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L013	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	130	True	1:1	L002773	154	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:157.0/134.5	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L013	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	130	True	1:1	L002773	154	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:157.0/134.5	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L014	all	rest	disrupted	partial_or_unresolved	45W_d1	OAF_member	216	True	1:1	L002774	193	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:100.6/80.9	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:L014	clean	rest	disrupted	partial_or_unresolved	45W_d1	OAF_member	216	True	1:1	L002774	193	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:100.6/80.9	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:L014	hc_v1	rest	disrupted	partial_or_unresolved	45W_d1	OAF_member	216	False	none									not_found		not_found			
+tsol_wbps:L019	all	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	187	True	1:1	L004364	163	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:104.4/87.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L019	clean	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	187	True	1:1	L004364	163	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:104.4/87.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L019	hc_v1	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	187	False	none									not_found		not_found			
+tsol_wbps:L021	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	127	True	1:1	L002800	107	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:118.1/105.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L021	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	127	True	1:1	L002800	107	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:118.1/105.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L021	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	127	False	none									not_found		not_found			
+tsol_wbps:L022	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	164	True	1:1	L004714	309	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:89.5/69.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L022	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	164	True	1:1	L004714	309	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:89.5/69.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L022	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	164	True	1:1	L004714	309	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:89.5/69.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L023	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	149	True	1:1	L004715	138	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:192.2/169.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L023	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	149	True	1:1	L004715	138	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:192.2/169.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L023	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	149	True	1:1	L004715	138	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:192.2/169.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L029	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	181	True	1:1	L003160	106	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:132.4/120.0	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L029	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	181	True	1:1	L003160	106	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:132.4/120.0	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L029	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	181	False	none									not_found		not_found			
+tsol_wbps:L030	all	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	151	False	none									not_found		not_found			
+tsol_wbps:L030	clean	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	151	False	none									not_found		not_found			
+tsol_wbps:L030	hc_v1	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	151	False	none									not_found		not_found			
+tsol_wbps:L033	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	418	True	split+merged	L001031,L001032	256,106	taeniid_onco_antigen,taeniid_onco_antigen	oaf_unit_rule,oaf_unit_rule	OAF_member,OAF_member	OAF_member,OAF_member	2,1	OAF:123.9/109.3,OAF:116.0/98.5	OAF(taeniid_onco_antigen)	fn3,fn3	fn3		True,True	True,True
+tsol_wbps:L033	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	418	True	split+merged	L001031,L001032	256,106	taeniid_onco_antigen,taeniid_onco_antigen	oaf_unit_rule,oaf_unit_rule	OAF_member,OAF_member	OAF_member,OAF_member	2,1	OAF:123.9/109.3,OAF:116.0/98.5	OAF(taeniid_onco_antigen)	fn3,fn3	fn3		True,True	True,True
+tsol_wbps:L033	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	418	True	split+merged	L001031,L001032	256,106	taeniid_onco_antigen,taeniid_onco_antigen	oaf_unit_rule,oaf_unit_rule	OAF_member,OAF_member	OAF_member,OAF_member	2,1	OAF:123.9/109.3,OAF:116.0/98.5	OAF(taeniid_onco_antigen)	fn3,fn3	fn3		True,True	True,True
+tsol_wbps:L034	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	277	True	merged	L001031	256	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:123.9/109.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L034	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	277	True	merged	L001031	256	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:123.9/109.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L034	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	277	True	merged	L001031	256	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:123.9/109.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L038	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	177	True	1:1	L005178	159	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:145.5/128.1	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L038	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	177	True	1:1	L005178	159	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:145.5/128.1	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L038	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	177	True	1:1	L005178	159	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:145.5/128.1	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L039	all	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	151	True	1:1	L005179	156	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:60.0/46.7	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L039	clean	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	151	True	1:1	L005179	156	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:60.0/46.7	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L039	hc_v1	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	151	False	none									not_found		not_found			
+tsol_wbps:L046	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	185	True	1:1	L005475	123	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:114.5/96.1	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:L046	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	185	False	none									not_found		not_found			
+tsol_wbps:L046	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	185	False	none									not_found		not_found			
+tsol_wbps:L047	all	rest	complete	complete_ORF_homology_model	45W_d2	OAF_member	253	True	1:1	L003451	298	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:162.6/134.8	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L047	clean	rest	complete	complete_ORF_homology_model	45W_d2	OAF_member	253	True	1:1	L003451	298	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:162.6/134.8	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L047	hc_v1	rest	complete	complete_ORF_homology_model	45W_d2	OAF_member	253	True	1:1	L003451	298	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:162.6/134.8	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L048	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	274	True	1:1	L002843	229	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:182.3/182.3	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L048	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	274	True	1:1	L002843	229	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:182.3/182.3	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L048	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	274	False	none									not_found		not_found			
+tsol_wbps:L050	all	pilot	complete	curated_cDNA_supported	18K	OAF_member	130	True	1:1	L003461	122	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:132.8/117.4	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L050	clean	pilot	complete	curated_cDNA_supported	18K	OAF_member	130	True	1:1	L003461	122	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:132.8/117.4	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L050	hc_v1	pilot	complete	curated_cDNA_supported	18K	OAF_member	130	True	1:1	L003461	122	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:132.8/117.4	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L056	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	136	False	none									not_found		not_found			
+tsol_wbps:L056	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	136	False	none									not_found		not_found			
+tsol_wbps:L056	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	136	False	none									not_found		not_found			
+tsol_wbps:L060	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	180	False	none									not_found		not_found			
+tsol_wbps:L060	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	180	False	none									not_found		not_found			
+tsol_wbps:L060	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	180	False	none									not_found		not_found			
+tsol_wbps:L062	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	229	True	1:1	L002862	217	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:166.3/150.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L062	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	229	True	1:1	L002862	217	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	2	OAF:166.3/150.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L062	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	229	False	none									not_found		not_found			
+tsol_wbps:L064	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	144	True	1:1	L002359	176	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:177.3/162.2	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L064	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	144	True	1:1	L002359	176	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:177.3/162.2	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L064	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	144	True	1:1	L002359	176	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:177.3/162.2	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L066	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	120	False	none									not_found		not_found			
+tsol_wbps:L066	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	120	False	none									not_found		not_found			
+tsol_wbps:L066	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	120	False	none									not_found		not_found			
+tsol_wbps:L069	all	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	299	True	1:1	L004510	108	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:182.5/158.4	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L069	clean	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	299	True	1:1	L004510	108	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:182.5/158.4	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L069	hc_v1	rest	disrupted	partial_or_unresolved	divergent_unnamed	OAF_member	299	False	none									not_found		not_found			
+tsol_wbps:L072	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	165	True	1:1	L005256	541	taeniid_onco_antigen	oaf_unit_rule	OAF_oncA_mixed	OAF_oncA_mixed	1	OAF:191.3/171.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L072	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	165	True	1:1	L005256	541	taeniid_onco_antigen	oaf_unit_rule	OAF_oncA_mixed	OAF_oncA_mixed	1	OAF:191.3/171.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L072	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	165	True	1:1	L005256	541	taeniid_onco_antigen	oaf_unit_rule	OAF_oncA_mixed	OAF_oncA_mixed	1	OAF:191.3/171.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L076	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	208	True	1:1	L000907	149	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:198.0/175.7	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L076	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	208	True	1:1	L000907	149	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:198.0/175.7	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L076	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	208	True	1:1	L000907	149	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:198.0/175.7	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L077	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	132	True	1:1	L000908	143	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:142.3/126.9	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L077	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	132	True	1:1	L000908	143	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:142.3/126.9	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L077	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	132	True	1:1	L000908	143	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:142.3/126.9	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L079	all	rest	complete	curated_cDNA_supported	16K	OAF_member	133	True	1:1	L002625	134	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:193.5/179.9	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L079	clean	rest	complete	curated_cDNA_supported	16K	OAF_member	133	True	1:1	L002625	134	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:193.5/179.9	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L079	hc_v1	rest	complete	curated_cDNA_supported	16K	OAF_member	133	True	1:1	L002625	134	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:193.5/179.9	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		True	True
+tsol_wbps:L080	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	157	True	1:1	L004527	126	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:189.1/163.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L080	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	157	True	1:1	L004527	126	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:189.1/163.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L080	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	157	True	1:1	L004527	126	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:189.1/163.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L083	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	184	True	1:1	L005643	122	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:113.7/98.1	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:L083	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	184	False	none									not_found		not_found			
+tsol_wbps:L083	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	184	False	none									not_found		not_found			
+tsol_wbps:L084	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	160	False	none									not_found		not_found			
+tsol_wbps:L084	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	160	False	none									not_found		not_found			
+tsol_wbps:L084	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	160	False	none									not_found		not_found			
+tsol_wbps:L085	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	121	True	1:1	L002640	103	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:140.9/126.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L085	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	121	True	1:1	L002640	103	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:140.9/126.5	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L085	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	121	False	none									not_found		not_found			
+tsol_wbps:L086	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	161	True	1:1	L002645	161	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:172.8/155.4	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L086	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	161	True	1:1	L002645	161	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:172.8/155.4	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L086	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	161	False	none									not_found		not_found			
+tsol_wbps:L093	all	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	170	True	1:1	L002654	150	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:191.0/169.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L093	clean	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	170	True	1:1	L002654	150	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:191.0/169.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L093	hc_v1	rest	complete	complete_ORF_homology_model	divergent_unnamed	OAF_member	170	True	1:1	L002654	150	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:191.0/169.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L098	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	157	False	none									not_found		not_found			
+tsol_wbps:L098	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	157	False	none									not_found		not_found			
+tsol_wbps:L098	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	157	False	none									not_found		not_found			
+tsol_wbps:L100	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	237	False	none									not_found		not_found			
+tsol_wbps:L100	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	237	False	none									not_found		not_found			
+tsol_wbps:L100	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	237	False	none									not_found		not_found			
+tsol_wbps:L105	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	201	True	1:1	L001356	107	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:87.5/64.9	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L105	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	201	True	1:1	L001356	107	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:87.5/64.9	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L105	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	201	False	none									not_found		not_found			
+tsol_wbps:L106	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	116	True	1:1	L005420	120	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:120.1/101.2	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:L106	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	116	False	none									not_found		not_found			
+tsol_wbps:L106	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	116	False	none									not_found		not_found			
+tsol_wbps:L108	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	129	True	1:1	L005598	122	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:107.0/93.2	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:L108	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	129	False	none									not_found		not_found			
+tsol_wbps:L108	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	129	False	none									not_found		not_found			
+tsol_wbps:L111	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	170	True	1:1	L000938	104	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:185.0/163.6	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:L111	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	170	True	1:1	L000938	104	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:185.0/163.6	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:L111	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	170	False	none									not_found		not_found			
+tsol_wbps:L112	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	122	False	none									not_found		not_found			
+tsol_wbps:L112	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	122	False	none									not_found		not_found			
+tsol_wbps:L112	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	122	False	none									not_found		not_found			
+tsol_wbps:L114	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	132	True	1:1	L003307	92	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:164.4/143.3	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L114	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	132	True	1:1	L003307	92	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:164.4/143.3	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L114	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	132	False	none									not_found		not_found			
+tsol_wbps:L119	all	rest	incomplete_alignment	partial_or_unresolved	45W_d1	OAF_member	139	True	1:1	L002101	143	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:143.3/127.3	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:L119	clean	rest	incomplete_alignment	partial_or_unresolved	45W_d1	OAF_member	139	True	1:1	L002101	143	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:143.3/127.3	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:L119	hc_v1	rest	incomplete_alignment	partial_or_unresolved	45W_d1	OAF_member	139	False	none									not_found		not_found			
+tsol_wbps:L122	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	153	True	1:1	L004579	147	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:190.8/175.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L122	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	153	True	1:1	L004579	147	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:190.8/175.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L122	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	153	True	1:1	L004579	147	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:190.8/175.3	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L124	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	135	True	1:1	L002671	126	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:150.8/133.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L124	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	135	True	1:1	L002671	126	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:150.8/133.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L124	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	135	True	1:1	L002671	126	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:150.8/133.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L126	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	138	True	1:1	L004744	145	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:142.3/126.1	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L126	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	138	True	1:1	L004744	145	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:142.3/126.1	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L126	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	138	True	1:1	L004744	145	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:142.3/126.1	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:L130	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	93	False	none									not_found		not_found			
+tsol_wbps:L130	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	93	False	none									not_found		not_found			
+tsol_wbps:L130	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	93	False	none									not_found		not_found			
+tsol_wbps:L134	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	145	False	none									not_found		not_found			
+tsol_wbps:L134	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	145	False	none									not_found		not_found			
+tsol_wbps:L134	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	145	False	none									not_found		not_found			
+tsol_wbps:L141	all	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	135	True	1:1	L005431	142	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:174.0/147.4	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:L141	clean	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	135	False	none									not_found		not_found			
+tsol_wbps:L141	hc_v1	rest	partial_contig_edge	partial_or_unresolved	divergent_unnamed	OAF_member	135	False	none									not_found		not_found			
+tsol_wbps:L147	all	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	271	True	1:1	L002814	127	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:162.9/148.9	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L147	clean	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	271	True	1:1	L002814	127	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:162.9/148.9	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:L147	hc_v1	rest	incomplete_alignment	partial_or_unresolved	divergent_unnamed	OAF_member	271	False	none									not_found		not_found			
+tsol_wbps:O156	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	110	True	1:1	L004177	101	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:72.2/48.8	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:O156	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	110	False	none									not_found		not_found			
+tsol_wbps:O156	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	110	False	none									not_found		not_found			
+tsol_wbps:O158	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	343	False	none									not_found		not_found			
+tsol_wbps:O158	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	343	False	none									not_found		not_found			
+tsol_wbps:O158	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	343	False	none									not_found		not_found			
+tsol_wbps:O159	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	119	True	1:1	L002783	104	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:67.7/50.8	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:O159	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	119	True	1:1	L002783	104	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:67.7/50.8	OAF(taeniid_onco_antigen)	fn3	fn3		False	True
+tsol_wbps:O159	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	119	False	none									not_found		not_found			
+tsol_wbps:O162	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	141	True	1:1	L005402	117	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:62.2/42.3	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:O162	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	141	False	none									not_found		not_found			
+tsol_wbps:O162	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	141	False	none									not_found		not_found			
+tsol_wbps:O164	all	pilot	ORF_fragment	fragment	divergent_unnamed	OAF_member	135	True	1:1	L002817	112	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:61.0/45.1	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:O164	clean	pilot	ORF_fragment	fragment	divergent_unnamed	OAF_member	135	True	1:1	L002817	112	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:61.0/45.1	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:O164	hc_v1	pilot	ORF_fragment	fragment	divergent_unnamed	OAF_member	135	False	none									not_found		not_found			
+tsol_wbps:O170	all	pilot	ORF_fragment	fragment	divergent_unnamed	OAF_member	134	True	1:1	L000864	339	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:166.1/150.5	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:O170	clean	pilot	ORF_fragment	fragment	divergent_unnamed	OAF_member	134	True	1:1	L000864	339	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:166.1/150.5	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:O170	hc_v1	pilot	ORF_fragment	fragment	divergent_unnamed	OAF_member	134	True	1:1	L000864	339	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:166.1/150.5	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:O172	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	136	True	1:1	L005227	951	taeniid_onco_antigen	oaf_unit_rule	OAF_oncA_mixed	OAF_oncA_mixed	1	oncA_like:187.6/148.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:O172	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	136	True	1:1	L005227	951	taeniid_onco_antigen	oaf_unit_rule	OAF_oncA_mixed	OAF_oncA_mixed	1	oncA_like:187.6/148.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:O172	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	136	True	1:1	L005227	951	taeniid_onco_antigen	oaf_unit_rule	OAF_oncA_mixed	OAF_oncA_mixed	1	oncA_like:187.6/148.6	OAF(taeniid_onco_antigen)	fn3	fn3		True	True
+tsol_wbps:O173	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	157	True	1:1	L005228	107	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:72.5/56.7	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:O173	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	157	True	1:1	L005228	107	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:72.5/56.7	OAF(taeniid_onco_antigen)	taeniid_onco_antigen	taeniid_onco_antigen		False	True
+tsol_wbps:O173	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	157	False	none									not_found		not_found			
+tsol_wbps:O175	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	138	False	none									not_found		not_found			
+tsol_wbps:O175	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	138	False	none									not_found		not_found			
+tsol_wbps:O175	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	138	False	none									not_found		not_found			
+tsol_wbps:O176	all	rest	ORF_fragment	fragment		family_associated_noFnIII	48	False	none									not_found		not_found			
+tsol_wbps:O176	clean	rest	ORF_fragment	fragment		family_associated_noFnIII	48	False	none									not_found		not_found			
+tsol_wbps:O176	hc_v1	rest	ORF_fragment	fragment		family_associated_noFnIII	48	False	none									not_found		not_found			
+tsol_wbps:O178	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	91	False	none									not_found		not_found			
+tsol_wbps:O178	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	91	False	none									not_found		not_found			
+tsol_wbps:O178	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	91	False	none									not_found		not_found			
+tsol_wbps:O180	all	rest	ORF_fragment	fragment		family_associated_noFnIII	40	False	none									not_found		not_found			
+tsol_wbps:O180	clean	rest	ORF_fragment	fragment		family_associated_noFnIII	40	False	none									not_found		not_found			
+tsol_wbps:O180	hc_v1	rest	ORF_fragment	fragment		family_associated_noFnIII	40	False	none									not_found		not_found			
+tsol_wbps:O181	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	106	False	none									not_found		not_found			
+tsol_wbps:O181	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	106	False	none									not_found		not_found			
+tsol_wbps:O181	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	106	False	none									not_found		not_found			
+tsol_wbps:O184	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	144	True	1:1	L005521	122	taeniid_onco_antigen	oaf_unit_rule	OAF_member	OAF_member	1	OAF:114.5/97.0	OAF(taeniid_onco_antigen)	fn3	fn3		False	False
+tsol_wbps:O184	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	144	False	none									not_found		not_found			
+tsol_wbps:O184	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	144	False	none									not_found		not_found			
+tsol_wbps:O185	all	rest	ORF_fragment	fragment	45W_d1	OAF_member	61	False	none									not_found		not_found			
+tsol_wbps:O185	clean	rest	ORF_fragment	fragment	45W_d1	OAF_member	61	False	none									not_found		not_found			
+tsol_wbps:O185	hc_v1	rest	ORF_fragment	fragment	45W_d1	OAF_member	61	False	none									not_found		not_found			
+tsol_wbps:O186	all	rest	ORF_fragment	fragment		family_associated_noFnIII	51	False	none									not_found		not_found			
+tsol_wbps:O186	clean	rest	ORF_fragment	fragment		family_associated_noFnIII	51	False	none									not_found		not_found			
+tsol_wbps:O186	hc_v1	rest	ORF_fragment	fragment		family_associated_noFnIII	51	False	none									not_found		not_found			
+tsol_wbps:O187	all	rest	ORF_fragment	fragment		family_associated_noFnIII	67	False	none									not_found		not_found			
+tsol_wbps:O187	clean	rest	ORF_fragment	fragment		family_associated_noFnIII	67	False	none									not_found		not_found			
+tsol_wbps:O187	hc_v1	rest	ORF_fragment	fragment		family_associated_noFnIII	67	False	none									not_found		not_found			
+tsol_wbps:O188	all	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	84	False	none									not_found		not_found			
+tsol_wbps:O188	clean	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	84	False	none									not_found		not_found			
+tsol_wbps:O188	hc_v1	rest	ORF_fragment	fragment	divergent_unnamed	OAF_member	84	False	none									not_found		not_found			
+tsol_wbps:O190	all	rest	ORF_fragment	fragment		family_associated_noFnIII	40	False	none									not_found		not_found			
+tsol_wbps:O190	clean	rest	ORF_fragment	fragment		family_associated_noFnIII	40	False	none									not_found		not_found			
+tsol_wbps:O190	hc_v1	rest	ORF_fragment	fragment		family_associated_noFnIII	40	False	none									not_found		not_found			

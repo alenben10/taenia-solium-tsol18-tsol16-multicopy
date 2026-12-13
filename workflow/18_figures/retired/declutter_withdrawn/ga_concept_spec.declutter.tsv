@@ -1,0 +1,38 @@
+element	track	kind	x0	x1	y	h	label
+h_genome	genome	head	17.5	17.5	14.0	0	Genome
+h_assembly	assembly	head	17.5	17.5	24.0	0	Assembly
+h_reads	reads	head	17.5	17.5	37.5	0	Reads
+g_seg_1	genome	segment	19	29.5	14.0	0	
+g_seg_2	genome	segment	31	41.5	14.0	0	
+g_seg_3	genome	segment	43	53.5	14.0	0	
+g_copy_1	genome	copy	20.5	28	14.0	2.6	
+g_copy_2	genome	copy	32.5	40	14.0	2.6	
+g_copy_3	genome	copy	44.5	52	14.0	2.6	
+g_variant	genome	variant	37	37	14.0	2.6	
+c_collapse_1	genome	converge	24.25	34	15.7	6.9	
+c_collapse_2	genome	converge	36.25	36.25	15.7	6.9	
+c_collapse_3	genome	converge	48.25	38.5	15.7	6.9	
+a_flank_left	assembly	flank	19	32.5	24.0	0	
+a_locus	assembly	locus	32.5	40	24.0	2.6	
+a_flank_right	assembly	flank	40	53.5	24.0	0	
+r_depth_left	reads	depth	19	32.5	38.5	1.6	
+r_depth_unit	reads	depth	32.5	40	38.5	8.0	
+r_depth_right	reads	depth	40	53.5	38.5	1.6	
+r_n_copies	reads	reference2	40	54.5	30.5	0	n ×
+r_single_copy	reads	reference	19	54.5	36.9	0	1 ×
+r_read_01	reads	read	19.5	25	40.0	0	
+r_read_02	reads	read	26.5	32	40.0	0	
+r_read_03	reads	read	33	39	40.0	0	
+r_read_04	reads	read	41	47	40.0	0	
+r_read_05	reads	read	48	53.5	40.0	0	
+r_read_06	reads	read	22	28	41.1	0	
+r_read_07	reads	read	33.5	39.5	41.1	0	
+r_read_08	reads	read	43.5	50	41.1	0	
+r_read_09	reads	read	33	38.5	42.2	0	
+r_read_10	reads	read	34	39.8	43.3	0	
+r_read_11	reads	read	35	40	44.4	0	
+r_variant_a	reads	read_variant	37	37	41.1	0	
+r_variant_b	reads	read_variant	37	37	43.3	0	
+r_split_end	reads	split_read	37	40	46.6	0	
+r_split_start	reads	split_read	32.5	35.5	46.6	0	
+r_joined	reads	junction_arc	40	32.5	46.6	1.5	joined head\nto tail

@@ -1,0 +1,590 @@
+{
+ "figure_id": "Fig4",
+ "script": "workflow/18_figures/fig4_copy_number.py",
+ "script_sha256": "e413f361158bff105b684aba617fa9970e3833f87f0adc61b5af946ac81697ae",
+ "width_mm": 170.0,
+ "height_mm": 190.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "main",
+  "panels": 5,
+  "gutter_mm": 11.5,
+  "smallest_area_mm": [
+   20.0,
+   41.6
+  ],
+  "words": 118,
+  "max_annotation_words": 11,
+  "counted_texts": [
+   {
+    "text": "454 Titanium",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "GA IIx",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "454 GS20",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "HiSeq paired-end",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "HiSeq mate-pair",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "filled: read depth",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "open: k-mers",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "depth range, four libraries other than GA IIx",
+    "words": 8,
+    "kind": "key"
+   },
+   {
+    "text": "k-mer range, Peruvian genotype 1",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "quoted joint estimate, 95% interval",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "other joint estimates",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "no marker: < 20 reads",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "0/3 at each site, not seen",
+    "words": 5,
+    "kind": "text"
+   },
+   {
+    "text": "RNA-seq, mostly genomic DNA; no reads at these sites: not assessed",
+    "words": 11,
+    "kind": "text"
+   },
+   {
+    "text": "filled: all heterozygous calls, QUAL \u2265 30",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "open: read fraction 0.2\u20130.8, both strands",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "k-mers, one per run",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "read depth, one per run",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "range of single-copy controls",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "long-read depth",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "short-read 25-mers",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "as assembled",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "range of single-copy controls",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "k-mers: 5.6 (4.0\u20137.8)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "depth: 4.6 (3.6\u20135.9)",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "depth + Y69: 4.3 (3.6\u20135.2)",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "GA IIx",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "deleted in Peruvian genotype 1 (Fig S2B)",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "1 in 5",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1 in 4",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "0/13 not seen",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "0/12 not seen",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "0/122 (at most 3.0%)",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "0/12 not seen",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "T37M",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "Y38H",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "synonymous site, not seen (at most)",
+    "words": 6,
+    "kind": "text"
+   },
+   {
+    "text": "collapse threshold",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "18K unit",
+    "words": 2,
+    "kind": "head"
+   }
+  ],
+  "keys": [
+   12,
+   2,
+   6
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": true,
+ "findings": [
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 93 x 42 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 21 x 42 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 20 x 42 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 20 x 42 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 48 x 35 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-area",
+   "artist": "Axes ",
+   "message": "data area 56 x 32 mm (main figures: at least 60 x 45 mm, or fs.compact(ax, 'schematic' | 'strip' | 'track' | 'inset' | 'key'))"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/3 at each site, not seen'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-annotation",
+   "artist": "Text 'RNA-seq, mostly genomic DNA;\\nno reads at'",
+   "message": "11 words (annotation: at most 8)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-sentence",
+   "artist": "Text 'RNA-seq, mostly genomic DNA;\\nno reads at'",
+   "message": "sentence in figure: results, definitions, caveats and method notes go to the legend"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '8/30'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '53/238'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '5/18'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '22/78'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '19/77'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/13 not seen'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/12 not seen'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/122 (at most 3.0%)'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/12 not seen'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '13/39'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '45/159'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '7/26'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '21/104'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '19/65'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '3/8'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '12/38'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '44/164'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '7/26'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '21/106'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '19/64'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '3/8'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/37 (9.5%)'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/165 (2.2%)'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/23 (15%)'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/106 (3.4%)'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/74 (4.9%)'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-numbers",
+   "artist": "Text '0/9'",
+   "message": "printed counts (k/n, 'at most x%') leave the main figure: the point and its interval stay, the counts are in the table the legend cites"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-words",
+   "artist": "figure",
+   "message": "118 counted words (main figures: at most 40); the counted texts are listed in the lint json under budget.counted_texts"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "12 entries in one key (at most 5; explain the rest in the legend)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "key",
+   "message": "6 entries in one key (at most 5; explain the rest in the legend)"
+  },
+  {
+   "level": "warning",
+   "rule": "15 budget-key",
+   "artist": "figure",
+   "message": "3 keys in one figure (one key where possible): 454 Titanium, GA IIx, 454 GS20; filled: all heterozy, open: read fraction ; k-mers, one per run, read depth, one per , range of single-copy"
+  }
+ ],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {
+  "r2read_jl__TSOL18_unit_body__depth_allele_fraction_five_libraries__continuous_N": "4.3 [3.6-5.2]"
+ },
+ "numbers_tables": {
+  "results/integrated/key_numbers.tsv": "e947dfdae04ea99470350f4b35d696c2e44e8fcc70dd825c0006e3dfd4c2b06a",
+  "results/antigen_family/r2_key_numbers.tsv": "7eea548550ff255eff9a6cb515a4c71fba189daaaf023a814a93a6773c2f61e4",
+  "results/read_based/r2_key_numbers.tsv": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d"
+ },
+ "declared_numbers": [
+  {
+   "value": 95.0,
+   "source": "level of the joint-likelihood interval (continuous_N_lo95 / hi95)"
+  },
+  {
+   "value": 20.0,
+   "source": "minimum reads for a drawn fraction (plan rule, A-037)"
+  },
+  {
+   "value": 1.0,
+   "source": "reference guides of one copy in four and one in five (design constants)"
+  },
+  {
+   "value": 4.0,
+   "source": "reference guides of one copy in four and one in five (design constants)"
+  },
+  {
+   "value": 5.0,
+   "source": "reference guides of one copy in four and one in five (design constants)"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/read_based/r2_copy_number_inputs.tsv",
+   "sha256": "e22e6c0c2ce7072529b820fa8320fe2389e9c54e3f16272631891be1d8647fe3",
+   "mtime": 1797108508.7774234
+  },
+  {
+   "path": "results/read_based/copy_number_cross_library.tsv",
+   "sha256": "7e0d323f788307ac44c21d1c6477d737d1cb48dcab2c7be54c1722db58c7b5f8",
+   "mtime": 1797176728.4780655
+  },
+  {
+   "path": "results/read_based/r2_kmer_copy_number_loci.tsv",
+   "sha256": "673446a3b9e4c5dd1bd9e48ef2639acac29267cbe7a65ddd95e820df0bdfb177",
+   "mtime": 1797176880.0644062
+  },
+  {
+   "path": "results/read_based/r2_copy_number_supported_sets.tsv",
+   "sha256": "edacc49bd3b949efed4171a301296fa0df6e5d115131e26f962445b5dcc05553",
+   "mtime": 1797177066.0734189
+  },
+  {
+   "path": "results/read_based/r2_fig_variant_fractions.tsv",
+   "sha256": "a0c1d378edb05f6fc12d5d14a4c369064d89e69c3c525f31ff5eef8d469f48ac",
+   "mtime": 1797108497.315871
+  },
+  {
+   "path": "results/read_based/r2_zambia_library_characterisation.tsv",
+   "sha256": "d8823ab2b97309d479a13eb10baca56b849cbf9d9997e9ba51662d5b8bf91cd9",
+   "mtime": 1797108496.9498534
+  },
+  {
+   "path": "results/read_based/fig_het_vs_depth_data.tsv",
+   "sha256": "90a91c1a819f67f8a82533b7af9e39a403a23b68159c20fffef3e4639a1ff18a",
+   "mtime": 1797068057.599562
+  },
+  {
+   "path": "results/read_based/r2_genomescope_fits.tsv",
+   "sha256": "151f00d2ecd95ef8c9e9e113852e12a8dccaabef6480cbbbf70edc54f578b5f5",
+   "mtime": 1797176909.1788166
+  },
+  {
+   "path": "results/read_based/r2_xsp_named_type_copy_number.tsv",
+   "sha256": "0e39d6f607a2f767eb9eb72e7849550e5fd4503bb90053564002dc916114f421",
+   "mtime": 1797112119.1970425
+  },
+  {
+   "path": "results/read_based/r2_xsp_named_type_depth.tsv",
+   "sha256": "a905aa11a66d1603fca663c34717bede9e9c3cd4ece463a66c0cf62167dbcc75",
+   "mtime": 1797113053.2545376
+  },
+  {
+   "path": "results/read_based/r2_xsp_kmer_qc.tsv",
+   "sha256": "56a9d2ccbbb6f133f6ff1f4c3848ea5f33bcbded61f4d2079dc4d875df85d6bb",
+   "mtime": 1797112119.1524107
+  },
+  {
+   "path": "results/read_based/r2_tmul_pacbio_read_stats.tsv",
+   "sha256": "99135694ca600c75dd76d487b5bd0aabc5806afd9a2aa0cd3840fcea26b4ac35",
+   "mtime": 1797105134.485702
+  },
+  {
+   "path": "results/read_based/r2_key_numbers.tsv",
+   "sha256": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d",
+   "mtime": 1797177109.3055143
+  }
+ ],
+ "files": {
+  "data": "Fig4_data.tsv",
+  "pdf": "Fig4.pdf",
+  "svg": "Fig4.svg",
+  "png": "Fig4.png",
+  "tif": "Fig4.tif"
+ },
+ "data_sha256": "d6a254c16400f99c4525b8be590642e74795ff468148427abb2e7c3347b7c175",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/Fig4.grey.png",
+  "protan": "previews/Fig4.protan.png",
+  "deutan": "previews/Fig4.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

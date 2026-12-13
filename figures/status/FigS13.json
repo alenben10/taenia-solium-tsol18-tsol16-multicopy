@@ -1,0 +1,80 @@
+{
+ "product_id": "FigS13",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "unit_embedding",
+   "path": "results/antigen_family/figE_fn3_unit_clustering_data.tsv",
+   "kind": "tsv",
+   "sha256": "e70d8059c9b573db59f04262e5fc2e3a0299c118af97c09b1606f64cfceda971",
+   "mtime": "2026-12-12T01:25:27-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/23_unit_clustering.py"
+  },
+  {
+   "name": "unit_rule_classes",
+   "path": "results/antigen_family/profile_specificity.tsv",
+   "kind": "tsv",
+   "sha256": "3005776a068d437eb252ee92dd3edc493af8bb6038dea2c3dc0835a4d08ed639",
+   "mtime": "2026-12-12T01:41:54-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/25_apply_rule.py"
+  },
+  {
+   "name": "reference_unit_classes",
+   "path": "data/antigen_family/r1/reference/catalogue_unit_classes.tsv",
+   "kind": "tsv",
+   "sha256": "4714dd344cdb53874af68f73c44a16082ae12599ec164ffb400f2398bdab550b",
+   "mtime": "2026-12-12T01:25:32-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/24_build_reference_classes.py"
+  },
+  {
+   "name": "mcorti_candidates",
+   "path": "results/antigen_family/r2_boundary_mcorti_candidates.tsv",
+   "kind": "tsv",
+   "sha256": "0f0124db3cc80a0b0bcf3666a87f58731682f50f2f53d1fcac6632db5f16eb74",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  },
+  {
+   "name": "unit_embedding_method",
+   "path": "workflow/10_antigen_family/23_unit_clustering.py",
+   "kind": "text",
+   "sha256": "712ff12adb3c0cb13ddb88ba6383d79191a66fb1c8b99962866e42b86abec7c2",
+   "mtime": "2026-12-12T01:09:15-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/23_unit_clustering.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_embedding.py",
+ "time": "2026-12-13T11:18:50-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS13.lint.json",
+  "figures/final/FigS13.pdf",
+  "figures/final/FigS13.png",
+  "figures/final/FigS13.svg",
+  "figures/final/FigS13.tif",
+  "figures/final/FigS13_data.tsv"
+ ],
+ "superseded": []
+}

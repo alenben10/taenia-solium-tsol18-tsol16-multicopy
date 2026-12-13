@@ -1,0 +1,36 @@
+{
+ "product_id": "FigS12",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "boundary_grid",
+   "path": "results/antigen_family/r2_boundary_floor_margin_grid.tsv",
+   "kind": "tsv",
+   "sha256": "ff1b4fbda69e9fbbd049a01a520246bf169ef31295189199cf6cd0ca8a1ea37b",
+   "mtime": "2026-12-12T13:00:35-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/10_antigen_family/51_r2_boundary_grid.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_boundary_grid.py",
+ "time": "2026-12-13T11:18:47-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS12.lint.json",
+  "figures/final/FigS12.pdf",
+  "figures/final/FigS12.png",
+  "figures/final/FigS12.svg",
+  "figures/final/FigS12.tif",
+  "figures/final/FigS12_data.tsv"
+ ],
+ "superseded": []
+}

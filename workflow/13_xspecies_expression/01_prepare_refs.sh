@@ -10,7 +10,7 @@
 # Idempotent. CPU steps through slots.py (2 threads). Usage: 01_prepare_refs.sh [TAG ...]
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 D="$ROOT/data/xspecies_expression"; UA="Mozilla/5.0"; T=2
 SLOTS="python3 $ROOT/workflow/06_expression/slots.py"
 CK="$ROOT/data/annotation/checksums/ftp.ebi.ac.uk_pub_databases_wormbase_parasite_releases_WBPS19_CHECKSUMS"

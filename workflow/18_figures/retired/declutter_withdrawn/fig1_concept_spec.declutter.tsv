@@ -1,0 +1,44 @@
+element	track	kind	x0	x1	y	h	label
+h_genome	genome	head	22.0	22.0	5.84	0	Genome
+h_assembly	assembly	head	22.0	22.0	17.4	0	Assembly
+h_reads	reads	head	22.0	22.0	33.72	0	Reads
+g_seg_1	genome	segment	24.0	53.0	5.84	0.0	
+g_seg_2	genome	segment	58.8	87.8	5.84	0.0	
+g_seg_3	genome	segment	93.6	122.6	5.84	0.0	
+g_copy_1	genome	copy	29.8	47.2	5.84	3.38	
+g_copy_2	genome	copy	64.6	82.0	5.84	3.38	
+g_copy_3	genome	copy	99.4	116.8	5.84	3.38	
+g_variant	genome	variant	74.75	74.75	5.84	3.38	
+c_collapse_1	genome	converge	38.5	67.5	8.73	6.5	
+c_collapse_2	genome	converge	73.3	73.3	8.73	6.5	
+c_collapse_3	genome	converge	108.1	79.1	8.73	6.5	
+a_flank_left	assembly	flank	24.0	64.6	17.4	0.0	
+a_locus	assembly	locus	64.6	82.0	17.4	3.38	
+a_flank_right	assembly	flank	82.0	122.6	17.4	0.0	
+r_depth_left	reads	depth	24.0	64.6	33.38	2.72	
+r_depth_unit	reads	depth	64.6	82.0	33.38	9.86	
+r_depth_right	reads	depth	82.0	122.6	33.38	2.72	
+r_n_copies	reads	reference2	82.0	138.55	23.52	0.0	n × depth
+r_single_copy	reads	reference	24.0	138.55	30.66	0.0	
+r_read_01	reads	read	25.45	37.05	35.59	0.0	
+r_read_02	reads	read	40.67	52.27	35.59	0.0	
+r_read_03	reads	read	54.45	63.15	35.59	0.0	
+r_read_04	reads	read	68.95	80.55	35.59	0.0	
+r_read_05	reads	read	84.9	96.5	35.59	0.0	
+r_read_06	reads	read	99.4	111.0	35.59	0.0	
+r_read_07	reads	read	113.17	121.88	35.59	0.0	
+r_read_08	reads	read	32.7	44.3	37.46	0.0	
+r_read_09	reads	read	47.2	58.8	37.46	0.0	
+r_read_10	reads	read	67.5	79.1	37.46	0.0	
+r_read_11	reads	read	92.88	105.2	37.46	0.0	
+r_read_12	reads	read	109.55	121.15	37.46	0.0	
+r_read_13	reads	read	65.32	76.92	39.33	0.0	
+r_read_14	reads	read	66.05	78.38	41.2	0.0	
+r_read_15	reads	read	71.12	82.0	43.07	0.0	
+r_variant_06	reads	read_variant	74.75	74.75	37.46	0.0	
+r_variant_10	reads	read_variant	74.75	74.75	41.2	0.0	
+r_variant_key	reads	key	139.55	140.0	37.46	0.0	copy difference
+r_split_end	reads	split_read	76.2	82.0	45.28	0.0	
+r_split_start	reads	split_read	64.6	70.4	45.28	0.0	
+r_joined	reads	junction_arc	82.0	64.6	44.94	2.55	joined head to tail
+g_ellipsis	genome	ellipsis	125.5	134.2	5.84	0	

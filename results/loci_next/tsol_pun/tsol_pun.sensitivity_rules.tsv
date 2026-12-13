@@ -1,0 +1,6 @@
+dataset	rule	anchor_mode	support_rule	hc_evalue_column	is_fixed_rule	loci	clean	high_confidence	domain_confirmed	domain_confirmed_set	novel	novel_hc	novel_domain_confirmed_set
+tsol_pun	fixed: bits63/43 + v1	bits	v1	best_chain_evalue_std	True	5340	3742	1098	287	235	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation
+tsol_pun	bits63/43 + v0	bits	v0	best_chain_evalue_std	False	5340	3742	1116	287	241	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation
+tsol_pun	bits63/43 + v2	bits	v2	best_chain_evalue_std	False	5340	3742	1185	287	143	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation
+tsol_pun	production: E-value anchors (per-ORF E<=1e-10) + v0	evalue	v0	best_chain_evalue	False	5572	3757	1126	289	242	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation
+tsol_pun	E-value anchors + v2	evalue	v2	best_chain_evalue	False	5572	3757	1195	289	143	not_applicable_no_annotation	not_applicable_no_annotation	not_applicable_no_annotation

@@ -1,0 +1,167 @@
+{
+ "figure_id": "FigS17",
+ "script": "workflow/18_figures/figS17_comparator_stage_all_classes.py",
+ "script_sha256": "991405a71a828cf863879f2701f4b26ffed108189a70a4982dcd47e2843288a7",
+ "width_mm": 170.0,
+ "height_mm": 150.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": false,
+ "report_only": true,
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'EG95_1'",
+   "message": "names: \"EG95_1\" in \"EG95_1\": write \"the published name with a hyphen (EG95-1)\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'EG95_6'",
+   "message": "names: \"EG95_6\" in \"EG95_6\": write \"the published name with a hyphen (EG95-1)\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'EG95_5'",
+   "message": "names: \"EG95_5\" in \"EG95_5\": write \"the published name with a hyphen (EG95-1)\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text 'EG95_4'",
+   "message": "names: \"EG95_4\" in \"EG95_4\": write \"the published name with a hyphen (EG95-1)\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "10 names",
+   "artist": "Text '45W or Tso31 type'",
+   "message": "names: \"45W or Tso31 type\" in \"45W or Tso31 type\": write \"45W/Tso31 type\" (figstyle.names)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text '16K'",
+   "message": "45-degree heads '18K' and '16K' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "9 rotated-heads",
+   "artist": "Text 'Tso31'",
+   "message": "45-degree heads '45W' and 'Tso31' at a pitch of 4.4 mm (minimum 5.1 mm: bracket heads or a turned matrix)"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "quantity 'Mean TPM'",
+   "message": "3 different colour scales for one quantity in one figure (colourbar 'Mean TPM'): one fs.scale(...) per quantity"
+  },
+  {
+   "level": "error",
+   "rule": "8 colour-scale",
+   "artist": "colour bar 'mean tpm'",
+   "message": "3 colour bars for one quantity (one bar per quantity per figure)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "heat map",
+   "message": "cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "heat map",
+   "message": "cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "heat map",
+   "message": "cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)"
+  },
+  {
+   "level": "error",
+   "rule": "13 min-size",
+   "artist": "heat map",
+   "message": "cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'T. multiceps'",
+   "message": "text within 1.0 mm of the page edge (at 9, 11 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'T. multiceps'",
+   "message": "text within 1.0 mm of the page edge (at 9, 50 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'E. multilocularis'",
+   "message": "text within 1.0 mm of the page edge (at 12, 90 mm)"
+  },
+  {
+   "level": "error",
+   "rule": "9 margin",
+   "artist": "Text 'E. granulosus'",
+   "message": "text within 1.0 mm of the page edge (at 10, 118 mm)"
+  }
+ ],
+ "n_errors": 17,
+ "fonts": [
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [],
+ "inputs": [
+  {
+   "path": "results/xspecies_expression/fig_family_stage_data.tsv",
+   "sha256": "f5463e85bc24f3b08259d975c63b60674b8c684bb64da27db3b68f7b1d5c360d",
+   "mtime": 1797081463.662293
+  },
+  {
+   "path": "results/xspecies_expression/family_calls_by_revised_class.tsv",
+   "sha256": "7817c15b6d2dd909ec89510a1e126dc1b615ff38c9f3c7a7e30b1f79893fdd19",
+   "mtime": 1797081461.8839805
+  },
+  {
+   "path": "config/frozen/family_membership.tsv",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "mtime": 1797158643.322957
+  },
+  {
+   "path": "results/antigen_family/phylogeny_r1_tips.tsv",
+   "sha256": "845937e488f8ba1e550792de7277dd1ae668b2503b5181d5103c7be389cf2939",
+   "mtime": 1797158425.1472719
+  }
+ ],
+ "files": {
+  "data": "FigS17_data.tsv",
+  "pdf": "FigS17.pdf",
+  "svg": "FigS17.svg",
+  "png": "FigS17.png",
+  "tif": "FigS17.tif"
+ },
+ "data_sha256": "54296492daa131bbe77e20cf550818b32787df7a39740e9ec3bbcb3504adaf90",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS17.grey.png",
+  "protan": "previews/FigS17.protan.png",
+  "deutan": "previews/FigS17.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

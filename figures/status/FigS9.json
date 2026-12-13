@@ -1,0 +1,80 @@
+{
+ "product_id": "FigS9",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "sample_identity",
+   "path": "results/read_based/sample_identity.tsv",
+   "kind": "tsv",
+   "sha256": "25d1ca746d29bb7e937a351033a2304c3f999c2c4039f6b0ed2cea99e5f34459",
+   "mtime": "2026-12-12T04:37:05-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/24_identity.py"
+  },
+  {
+   "name": "variant_fractions_r2",
+   "path": "results/read_based/r2_fig_variant_fractions.tsv",
+   "kind": "tsv",
+   "sha256": "a0c1d378edb05f6fc12d5d14a4c369064d89e69c3c525f31ff5eef8d469f48ac",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04)"
+  },
+  {
+   "name": "variant_counts_summary",
+   "path": "results/read_based/r2_variant_counts_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2ecec59e45d8ea1656da067ac130450578f34a25c7f3e5cc58f0b21da4c2c493",
+   "mtime": "2026-12-12T15:48:17-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/50_variant_counts_all_material.py (WP2-B, S1-04 / S2-01)"
+  },
+  {
+   "name": "key_numbers_r2_reads",
+   "path": "results/read_based/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d",
+   "mtime": "2026-12-13T10:51:49-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/90_r2_key_numbers.py"
+  }
+ ],
+ "notes": [
+  "9 pooled fractions of panel A equal to tables/draft/TableS7.tsv part C",
+  "495 cell counts equal to tables/TableS6_D.tsv (same counting rule)"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_read_variants.py",
+ "time": "2026-12-13T11:18:30-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS9.lint.json",
+  "figures/final/FigS9.pdf",
+  "figures/final/FigS9.png",
+  "figures/final/FigS9.svg",
+  "figures/final/FigS9.tif",
+  "figures/final/FigS9_data.tsv"
+ ],
+ "superseded": []
+}

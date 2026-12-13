@@ -49,7 +49,7 @@ sel = sel.assign(ci=lambda d: d.ci_all_low.map(f2) + "-" + d.ci_all_high.map(f2)
                  null=lambda d: d.null_all_lo.map(f2) + "-" + d.null_all_hi.map(f2),
                  fl=lambda d: d.flank_left_norm_all_gc.map(f2) + "/" + d.flank_right_norm_all_gc.map(f2))
 print(md(sel[["sample_id", "target_id", "named_antigen", "length", "map74", "map100", "depth_all", "norm_all_gc", "ci", "null",
-              "p_emp_all", "norm_unique_gc", "frac_mapq0", "fl", "cn_call_all", "cn_call_unique", "flags"]]))
+              "null_quantile_all", "norm_unique_gc", "frac_mapq0", "fl", "cn_call_all", "cn_call_unique", "flags"]]))
 print("\n## All OAF / oncA-like CDS_union\n")
 a = L[L["class"].isin(["OAF_modelled", "OAF_orf_fragment", "oncA_like"]) & (L.feature_type == "CDS_union")]
 a = a.assign(mmg90=a.mmg90.fillna(""), contig_edge=a.contig_edge.astype(str))
@@ -68,7 +68,7 @@ print(md(S[[c for c in S.columns if c not in ("host_fraction_table", "isolate")]
 G = pd.read_csv(R / "gene_ratio_context.tsv", sep="\t")
 print("\n## Gene context\n")
 print(md(G[G.set != "locus"][["sample_id", "set", "n", "median_ratio", "frac_ge1_5", "frac_ge2", "frac_lt0_5",
-                              "fisher_p_ge1_5_vs_all_genes", "mannwhitney_p_vs_all_genes", "median_percentile_in_all_genes"]]))
+                              "diff_frac_ge1_5_vs_all_genes", "ratio_frac_ge1_5_vs_all_genes", "median_percentile_in_all_genes"]]))
 p = R / "gene_ratio_by_family_size.tsv"
 if p.exists():
     print("\n## By orthogroup size\n")

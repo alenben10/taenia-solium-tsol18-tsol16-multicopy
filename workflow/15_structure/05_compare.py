@@ -90,7 +90,7 @@ T["target_named_type"] = T.target.map(dict(zip(ref.model_id, ref.named_type)))
 T["same_species"] = [sp[a] == sp[b] for a, b in zip(T["query"], T.target)]
 T["env_identity"] = [round(seq_identity(env[a], env[b]), 4) for a, b in zip(T["query"], T.target)]
 T["excluded"] = T.same_species | (T.env_identity >= 0.90)
-T.to_csv(DAT / "tm_pairs.tsv.gz", sep="\t", index=False)
+T.to_csv(DAT / "tm_pairs.tsv.gz", sep="\t", index=False, compression={"method": "gzip", "mtime": 0})  # byte-stable re-run
 
 # ------------------------------------------------------------------ Foldseek (secondary): 3Di+AA and TM mode
 fs_cols = "query,target,evalue,bits,alntmscore,qtmscore,ttmscore,fident,qlen,tlen"
@@ -106,7 +106,7 @@ for mode, extra in [("3diaa", []), ("tm", ["--alignment-type", "1"])]:
                         "--exhaustive-search", "1", "-e", "10", "--threads", "1", "-v", "1",
                         "--format-output", fs_cols] + extra, check=True)
         F = pd.read_csv(out, sep="\t", header=None, names=fs_cols.split(","))
-        F.to_csv(DAT / f"foldseek_{mode}.tsv.gz", sep="\t", index=False); out.unlink()
+        F.to_csv(DAT / f"foldseek_{mode}.tsv.gz", sep="\t", index=False, compression={"method": "gzip", "mtime": 0}); out.unlink()
 F3 = pd.read_csv(DAT / "foldseek_3diaa.tsv.gz", sep="\t")
 FT = pd.read_csv(DAT / "foldseek_tm.tsv.gz", sep="\t")
 for F in (F3, FT):

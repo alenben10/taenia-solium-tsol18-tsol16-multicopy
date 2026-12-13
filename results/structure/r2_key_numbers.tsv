@@ -1,0 +1,69 @@
+name	value	definition	source_file
+struct_set_n__OAF	100	models in the structure set, class OAF (OAF)	results/structure/plddt_filter_counts.tsv
+struct_confident_n__OAF	73	confident models (envelope mean pLDDT >= 70), class OAF	results/structure/plddt_filter_counts.tsv
+struct_set_n__generic_FnIII	100	models in the structure set, class generic_FnIII (generic_FnIII)	results/structure/plddt_filter_counts.tsv
+struct_confident_n__generic_FnIII	92	confident models (envelope mean pLDDT >= 70), class generic_FnIII	results/structure/plddt_filter_counts.tsv
+struct_set_n__oncA_like	50	models in the structure set, class oncA_like (oncA_like)	results/structure/plddt_filter_counts.tsv
+struct_confident_n__oncA_like	43	confident models (envelope mean pLDDT >= 70), class oncA_like	results/structure/plddt_filter_counts.tsv
+struct_set_n__Mcorti_candidates	6	models in the structure set, class Mcorti_candidates (candidate_primary)	results/structure/plddt_filter_counts.tsv
+struct_confident_n__Mcorti_candidates	5	confident models (envelope mean pLDDT >= 70), class Mcorti_candidates	results/structure/plddt_filter_counts.tsv
+struct_set_n__context	50	models in the structure set, class context (context_TsM_000955400, context_candidate_gene_units, context_hmic_interval, context_mixed_architecture, context_nontaeniid_rows)	results/structure/plddt_filter_counts.tsv
+struct_confident_n__context	35	confident models (envelope mean pLDDT >= 70), class context	results/structure/plddt_filter_counts.tsv
+struct_confident__OAF__heldout	36 of 50	confident / all models, set OAF split heldout	results/structure/plddt_filter_counts.tsv
+struct_confident__OAF__reference	37 of 50	confident / all models, set OAF split reference	results/structure/plddt_filter_counts.tsv
+struct_confident__candidate_primary	5 of 6	confident / all models, set candidate_primary	results/structure/plddt_filter_counts.tsv
+struct_confident__context_TsM_000955400	1 of 1	confident / all models, set context_TsM_000955400	results/structure/plddt_filter_counts.tsv
+struct_confident__context_candidate_gene_units	3 of 3	confident / all models, set context_candidate_gene_units	results/structure/plddt_filter_counts.tsv
+struct_confident__context_hmic_interval	0 of 12	confident / all models, set context_hmic_interval	results/structure/plddt_filter_counts.tsv
+struct_confident__context_mixed_architecture	17 of 20	confident / all models, set context_mixed_architecture	results/structure/plddt_filter_counts.tsv
+struct_confident__context_nontaeniid_rows	14 of 14	confident / all models, set context_nontaeniid_rows	results/structure/plddt_filter_counts.tsv
+struct_confident__generic_FnIII__heldout	47 of 51	confident / all models, set generic_FnIII split heldout	results/structure/plddt_filter_counts.tsv
+struct_confident__generic_FnIII__reference	45 of 49	confident / all models, set generic_FnIII split reference	results/structure/plddt_filter_counts.tsv
+struct_confident__oncA_like	43 of 50	confident / all models, set oncA_like	results/structure/plddt_filter_counts.tsv
+struct_models_total	306	unit / protein models predicted (ESMFold v1), all sets (derived: sum)	results/structure/plddt_filter_counts.tsv
+struct_models_confident_total	248	confident models, all sets (derived: sum)	results/structure/plddt_filter_counts.tsv
+struct_predictor_median_TM	0.848	median TM-score ESMFold vs AlphaFold DB v6 over the pairs with both envelope pLDDT >= 70	results/structure/calibration.tsv
+struct_predictor_n_pairs_used	18	ESMFold / AFDB pairs used (both pLDDT >= 70)	results/structure/calibration.tsv
+struct_predictor_n_pairs_compared	21	ESMFold / AFDB pairs compared	results/structure/calibration.tsv
+struct_predictor_adequacy	adequate	rule: median TM >= 0.70 adequate	results/structure/calibration.tsv
+struct_predictor_TM_range_used	0.767-0.942	range of TM (normalised by the ESMFold model) over the used pairs (derived: min-max)	results/structure/esmfold_vs_afdb.tsv
+struct_predictor_TM_TSOL18_O96346	0.875	TM ESMFold vs AFDB for the TSOL18 unit (UniProt O96346)	results/structure/esmfold_vs_afdb.tsv
+struct_calibration_AUC	1.0	ROC AUC of Delta, held-out OAF vs held-out generic (sklearn roc_auc_score)	results/structure/calibration.tsv
+struct_calibration_AUC_CI95_low	1.0	2.5th percentile of 2,000 bootstrap AUCs (positives and negatives resampled separately with replacement; numpy default_rng(20261212))	results/structure/calibration.tsv
+struct_calibration_AUC_CI95_high	1.0	97.5th percentile of the same bootstrap	results/structure/calibration.tsv
+struct_calibration_AUC_LOTO	1.0	ROC AUC of LOTO Delta (named-type units) vs the same held-out generic negatives	results/structure/calibration.tsv
+struct_calibration_n_positives_heldout_OAF	36	confident held-out OAF units (Delta vs reference halves)	results/structure/calibration.tsv
+struct_calibration_n_negatives_heldout_generic	47	confident held-out generic FnIII units	results/structure/calibration.tsv
+struct_calibration_n_positives_LOTO	28	confident named-type OAF units (both halves) scored with their own type group (both domains of 45W / Tso31) removed from the OAF reference	results/structure/calibration.tsv
+struct_calibration_can_discriminate	True	AUC >= 0.90 and AUC_CI95_low >= 0.80 and AUC_LOTO >= 0.80	results/structure/calibration.tsv
+struct_calibration_t_hi	0.078	max(t_gen95, t_oaf05)	results/structure/calibration.tsv
+struct_calibration_t_lo	-0.0731	min(t_gen95, t_oaf05)	results/structure/calibration.tsv
+struct_calibration_t_gen95	-0.0731	95th percentile of Delta among held-out generic units (numpy.percentile, linear)	results/structure/calibration.tsv
+struct_calibration_t_oaf05	0.078	5th percentile of LOTO Delta among named-type OAF units (numpy.percentile, linear)	results/structure/calibration.tsv
+struct_calibration_AUC_oncA_vs_heldout_generic	0.7561	ROC AUC of Delta, confident oncA-like vs held-out generic	results/structure/calibration.tsv
+struct_calibration_secondary_SL_separation_TM	0.7816	single linkage on Foldseek TM-mode similarity (mean of qTM and tTM, max over directions): similarity at which the first held-out generic unit joins an OAF reference unit; clusters read just above it	results/structure/calibration.tsv
+struct_calibration_Delta_range__heldout_OAF	0.0505 to 0.1838	Delta (S_OAF - S_GEN) range, positive_heldout_OAF (derived: min-max)	results/structure/calibration_units.tsv
+struct_calibration_Delta_range__LOTO	0.0505 to 0.1449	Delta (S_OAF - S_GEN) range, positive_LOTO_named_type (derived: min-max)	results/structure/calibration_units.tsv
+struct_calibration_Delta_range__heldout_generic	-0.2561 to 0.0302	Delta (S_OAF - S_GEN) range, negative_heldout_generic (derived: min-max)	results/structure/calibration_units.tsv
+struct_candidates_Delta_range	-0.029 to +0.023	Delta of the confident M. corti candidate units (derived: min-max)	results/structure/candidate_units.tsv
+struct_candidates_outcomes	0 OAF-like, 0 generic-like, 5 undecided, 1 without a confident model	outcomes of the six candidate units under the decision rule	results/structure/verdict.tsv; candidate_units.tsv
+struct_candidates_confident	5 of 6	confident candidate units	results/structure/verdict.tsv
+struct_verdict_Mcorti	undecided by structure	verdict on the M. corti group under DECISION_RULE.md	results/structure/verdict.tsv
+struct_candidates_above_heldout_generic	46 of 47	held-out generic units with Delta below the lowest confident candidate Delta (derived)	results/structure/calibration_units.tsv; candidate_units.tsv
+struct_oncA_generic_like	38 of 43 confident (75.5-94.9 %, Wilson 95 %)	oncA-like units judged generic-like (derived: Wilson interval from the two counts)	results/structure/verdict.tsv
+struct_oncA_OAF_like	0 of 43	oncA-like units judged OAF-like	results/structure/verdict.tsv
+struct_oncA_undecided	5 of 43	oncA-like units undecided	results/structure/verdict.tsv
+struct_oncA_AUC_vs_heldout_generic	0.756	ROC AUC of Delta, confident oncA-like vs held-out generic	results/structure/calibration.tsv
+struct_verdict_oncA	not closer to OAF than to generic FnIII	verdict on the oncA-like group under DECISION_RULE.md (table value 'not closer')	results/structure/verdict.tsv
+struct_verdict_Mcorti_with_sequence	undecided by sequence and by predicted structure	combined wording: structure verdict 'undecided by structure' with the sequence status 'undecided_by_sequence'	results/structure/verdict.tsv; results/antigen_family/r2_boundary_mcorti_candidates.tsv
+struct_gpu_start	2026-12-12T12:47:21	GPU burst of the structure prediction: start (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_end	2026-12-12T12:49:39	GPU burst of the structure prediction: end (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_wall_seconds	138.1	GPU burst of the structure prediction: wall_seconds (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_gpu_seconds_in_inference	135.0	GPU burst of the structure prediction: gpu_seconds_in_inference (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_n_predicted	306	GPU burst of the structure prediction: n_predicted (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_peak_allocated_GiB	8.546	GPU burst of the structure prediction: peak_allocated_GiB (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_peak_reserved_GiB	9.113	GPU burst of the structure prediction: peak_reserved_GiB (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_memory_fraction_cap	0.3681	GPU burst of the structure prediction: memory_fraction_cap (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_status	completed	GPU burst of the structure prediction: status (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_gpu_gpu	NVIDIA GeForce RTX 5090	GPU burst of the structure prediction: gpu (one burst, ruling 8)	results/structure/gpu_burst.tsv
+struct_decision_rule_sha256	4e679758517a7640fd81e381cdd528a359faef9150ec07b0d6e9730f07db9d43	sha256 of workflow/15_structure/DECISION_RULE.md (equals DECISION_RULE.sha256)	workflow/15_structure/DECISION_RULE.md

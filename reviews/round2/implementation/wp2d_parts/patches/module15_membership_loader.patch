@@ -1,0 +1,14 @@
+--- a/workflow/15_structure/02_select_sets.py	2026-12-12 13:44:15.440791569 -0500
++++ b/workflow/15_structure/02_select_sets.py	2026-12-12 13:44:15.440894257 -0500
+@@ -42,7 +42,10 @@
+ nt = nt[~nt.input.str.startswith("loci_")][["unit_id", "named_type_call"]]
+ cat = cat.merge(nt, on="unit_id", how="left", validate="1:1")
+ cand = pd.read_csv(R / "results/antigen_family/nontaeniid_OAF_like_candidates.tsv", sep="\t")
+-mixed = pd.read_csv(R / "results/antigen_family/oaf_oncA_mixed_architecture.tsv", sep="\t")
++sys.path.insert(0, str(R / "workflow" / "lib"))
++import family_membership as fm  # noqa: E402  (frozen family membership, S3-04)
++mixed = fm.load()                 # the OAF_oncA_mixed genes of the freeze (same rows/order as oaf_oncA_mixed_architecture.tsv)
++mixed = mixed[mixed.count_class == "OAF_oncA_mixed"][["protein", "tag", "gene_id", "units"]].reset_index(drop=True)
+ syn = pd.read_csv(R / "results/antigen_family/synteny_outgroup_intervals.tsv", sep="\t")
+ pfam_h = pd.read_csv(R / "results/domains/hmic.pfam.tsv", sep="\t", usecols=["gene_id", "seq_id"])
+ 

@@ -5,7 +5,7 @@ other_max_tpm / other_max_stage	max over non-oncosphere stages of the stage mean
 log2_onc_enrichment	log2((onc_tpm + 1) / (other_max_tpm + 1)); DESCRIPTIVE
 log2_onc_enrichment_excl_egg_libs	as above with egg-containing comparator libraries removed (tmul gravid proglottids and whole adult; egra adult -> NA)
 call: not_expressed	every stage mean < 1 TPM
-call: oncosphere_enriched	onc_tpm >= 1 and log2_onc_enrichment >= 1 (>= 2-fold above every other stage, pseudocount 1)
+call: oncosphere_enriched	'oncosphere-enriched': onc_tpm >= 1 and log2_onc_enrichment >= 1, i.e. two-fold over every other stage (pseudocount 1); one library per stage (emul: two non-activated oncosphere libraries); descriptive, not a tested difference. For egra the same rule compares the activated-oncosphere library with the only (egg-containing adult) library and is written 'expressed in activated oncospheres'; the tmul oncosphere library is hatched oncospheres (activation not stated)
 call: oncosphere_expressed_not_enriched	onc_tpm >= 1 and -1 < log2_onc_enrichment < 1
 call: other_stage_max:<stage>	log2_onc_enrichment <= -1, or onc_tpm < 1 while another stage mean >= 1 TPM
 call_fc4 / call_fc8	same rule at 4-fold / 8-fold (sensitivity)
@@ -18,7 +18,6 @@ HOG level used	tmul: N10 (Taenia); emul, egra: N7 (Taeniidae); hmic: N6 (H. micr
 orthology_type	from the counts of T. solium and comparator genes in the HOG: 1:1, 1:many (1 T. solium : n comparator), many:1, many:many
 orthofinder_pairwise_ortholog	yes if the pair is also listed in OrthoFinder Orthologs/tsol_wbps.tsv.gz (gene-tree orthology)
 expression percentile (pct__<run>)	percentile rank (0-100) of the gene's TPM among all genes of the species in that library
-family_vs_baseline Fisher p	one-sided Fisher exact test of enriched vs not among expressed genes, gene set vs rest of the expressed genome; conditional on the descriptive calls; does not model biological replication
 locus exon_fpm	fragments (pairs counted once; primary alignments) overlapping the locus exons per million genome-mapped fragments; first 10 M pairs; HISAT2 --max-intronlen 20000
 locus set (locus_counts.tsv)	union of results/antigen_family/family_loci.tsv (round-0 rows, with the round-1 class columns) and family_loci_r1_additions.tsv (final-OAF loci not in family_loci.tsv), keyed on coordinates (locus_key = tag:contig:start-end:strand); counted on the genome-wide HISAT2 BAMs
 locus_call_excl_egg_libs / call_excl_egg_libs	the same rule with egg-containing comparator libraries removed (tmul: gravid proglottids, whole adult); egra: NA (its only comparator library, adult, contains eggs)

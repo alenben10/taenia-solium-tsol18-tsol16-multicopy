@@ -13,7 +13,7 @@
 # Usage: 02_download_cap.sh RUN [RUN ...]
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 D="$ROOT/data/xspecies_expression"; FQ="$D/fastq"; TMPD="$D/tmp_sra"; mkdir -p "$FQ" "$TMPD"
 FR="$ROOT/manifests/xspecies_ena_filereport.tsv"
 CAP="${CAP:-30000000}"; UA="Mozilla/5.0"

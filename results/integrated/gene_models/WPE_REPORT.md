@@ -1,5 +1,7 @@
 # WP-E report: gene models and per-member description (revision round 1)
 
+> **Superseded in round 2 where stated.** The round-2 grading with cross-contig evidence and assembly colinearity (`R2_GENE_MODELS_REPORT.md`, `r2_model_evidence_classes.tsv`) withdraws the L084 hybrid (revised:TsM_000120000:curated5p_WBPS3p:tsol_wbps:L084) and its signal-peptide / GPI call: TsM_000120000 is the 3' fragment of a two-FnIII gene split across contigs and has no signal-peptide / GPI call. Model, protein and prediction columns of 16 member-table units come from the round-2 tables (`family_member_table.tsv` columns r2_model, r2_evidence_class, fragment_flag, partner_status, protein_prediction_status, model_withdrawn_round2): tsol_wbps:L119 (proven_by_transcript; fragment_no_protein_prediction), TsM_001089500 (proven_by_transcript; complete_protein), TsM_000085200 (proven_by_transcript; unresolved), TsM_000120000 (proven_by_transcript; fragment_no_protein_prediction), TsM_000819700 (proven_by_transcript; complete_protein), TsM_001033600 (probable; unresolved), tsol_wbps:L007 (probable; fragment_no_protein_prediction), tsol_wbps:L064 (probable; fragment_no_protein_prediction), tsol_wbps:L065 (probable; fragment_no_protein_prediction), tsol_wbps:L098 (probable; fragment_no_protein_prediction), tsol_wbps:L107 (probable; fragment_no_protein_prediction), tsol_wbps:L118 (probable; fragment_no_protein_prediction), tsol_wbps:L131 (probable; fragment_no_protein_prediction), tsol_wbps:L134 (probable; fragment_no_protein_prediction), TsM_000551300 (probable; fragment_no_protein_prediction), TsM_000501100 (proven_by_transcript; fragment_no_protein_prediction). Statements below about these units describe round 1 and are marked 'superseded in round 2'.
+
 All numbers below are computed by `workflow/11_integration/gene_models/e09_report.py` from the tables in `results/integrated/gene_models/` (file named at each item). Rules: `definitions.tsv`. Re-run: `README.md` of the workflow directory. Nothing was committed.
 
 ## 1. Numbers first
@@ -63,10 +65,11 @@ Suggested sentence: "Of the 15 loci with a complete curated model, 12 WBPS19 mod
 
 ### TsM_000120000 (L084) and TsM_000334200 (L060) (R2-11)
 
-* **TsM_000120000**: round 0 `curated:tsol_wbps:L084` -> selected `revised:TsM_000120000:curated5p_WBPS3p:tsol_wbps:L084` (RNA_partially_supported; a_i_round0_contradicted_replaced_by_partially_RNA_supported_model); introns: 2538-4194:no_RNA_evidence;2005-2222:RNA_supported[RNAseq_ge2_unique_in_1_library;EST_exact_splice; pooled 364, eggs 8/356; EST 1 (0 outside caveat lib)].
+_Superseded in round 2 for TsM_000120000: the L084 hybrid below is withdrawn (r2_withdrawn_models.tsv); TsM_000120000 is represented by its 3' fragment (no signal-peptide / GPI call). L060 keeps its hybrid, a single-domain transcript documented by one caveat-library EST (R2_GENE_MODELS_REPORT.md section 4)._
+* **TsM_000120000** (superseded in round 2): round 0 `curated:tsol_wbps:L084` -> selected in round 1 `revised:TsM_000120000:curated5p_WBPS3p:tsol_wbps:L084` (RNA_partially_supported; a_i_round0_contradicted_replaced_by_partially_RNA_supported_model); introns: 2538-4194:no_RNA_evidence;2005-2222:RNA_supported[RNAseq_ge2_unique_in_1_library;EST_exact_splice; pooled 364, eggs 8/356; EST 1 (0 outside caveat lib)].
   protein_length: 160 -> 159; sp_call: yes -> yes; gpi_call: no -> yes; predgpi_score: NA -> 1; n_tm: 0 -> 0; topology_class: secreted -> gpi_anchored; family_class: OAF_member -> OAF_member; unit_order: OAF -> OAF; named_type_call: divergent_unnamed -> divergent_unnamed.
   Round-0 stored values (master table): SP effective yes, WBPS topology no_sp_no_tm. Alternatives tested: WBPS:TsM_000120000=RNA_partially_supported(1s/1nonmarginal/0c/0conf;robust;qualified_but_lost_tie_break_to_revised:TsM_000120000:curated5p_WBPS3p:tsol_wbps:L084);curated:tsol_wbps:L084=contradicted_by_RNA(0s/0nonmarginal/1c/1conf;none;round0_model_contradicted_by_RNA_replaced);revised:TsM_000120000:WBPS5p_curated3p:tsol_wbps:L084=contradicted_by_RNA(0s/0nonmarginal/1c/1conf;none;contradicted_by_RNA);revised:TsM_000120000:read_corrected:curated:tsol_wbps:L084=homology_only(0s/0nonmarginal/0c/1conf;none;ineligible_revised_model(incomplete_ORF_or_noncanonical_splice_or_premature_stop)).
-* **TsM_000334200**: round 0 `curated:tsol_wbps:L060` -> selected `revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060` (RNA_supported; a_i_round0_contradicted_replaced_by_RNA_supported_model); introns: 5228-7035:RNA_supported[EST_exact_splice; EST 1 (0 outside caveat lib); marginal];7351-7569:RNA_supported[RNAseq_ge2_unique_in_1_library;EST_exact_splice; pooled 280, eggs 5/275; EST 3 (1 outside caveat lib)].
+* **TsM_000334200**: round 0 `curated:tsol_wbps:L060` -> selected in round 1 `revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060` (RNA_supported; a_i_round0_contradicted_replaced_by_RNA_supported_model); introns: 5228-7035:RNA_supported[EST_exact_splice; EST 1 (0 outside caveat lib); marginal];7351-7569:RNA_supported[RNAseq_ge2_unique_in_1_library;EST_exact_splice; pooled 280, eggs 5/275; EST 3 (1 outside caveat lib)].
   protein_length: 180 -> 159; sp_call: yes -> yes; gpi_call: no -> yes; predgpi_score: NA -> 1; n_tm: 0 -> 0; topology_class: secreted -> gpi_anchored; family_class: OAF_member -> OAF_member; unit_order: OAF -> OAF; named_type_call: divergent_unnamed -> divergent_unnamed.
   Round-0 stored values (master table): SP effective yes, WBPS topology other_single_pass. Alternatives tested: WBPS:TsM_000334200=RNA_partially_supported(1s/1nonmarginal/0c/0conf;robust;qualified_but_lost_tie_break_to_revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060);curated:tsol_wbps:L060=contradicted_by_RNA(1s/0nonmarginal/1c/1conf;marginal_only;round0_model_contradicted_by_RNA_replaced);revised:TsM_000334200:WBPS5p_curated3p:tsol_wbps:L060=contradicted_by_RNA(0s/0nonmarginal/1c/1conf;none;contradicted_by_RNA).
   * TsM_000120000 ORF of hybrid curated 5' exon 4195-4264 + 2223-2537 + WBPS 3' exon (extended to 1810, then 1712-1809): protein 159 aa; stop (1912, 1910); CDS 1910-2004,2223-2537,4195-4264; C-terminus ...LTTGGSALSSAISMVVFACMAVFFA -> stop codon upstream (5') of the 1810-1901 donor: 1810-1901 is a 3' UTR intron; the curated intron 1810-2222 shares its acceptor-side coordinate (1810) and is not used (1 fragment vs 496)
@@ -114,23 +117,23 @@ Named cases (`named_integrity_checks.tsv`):
 
 ### Fate of the withdrawn Tier 1 (`old_tier1_fate.tsv`; descriptive, not a ranking)
 
-* 14 Tier-1 genes: integrity_pass 10 / fail 4; model evidence RNA_partially_supported 3, RNA_supported 7, contradicted_by_RNA 1, homology_only 3; calibrated egg evidence no_spliced_read_multiexon 7, spliced_one_library 2, spliced_replicated 1, spliced_replicated_strong 4.
-| gene_id | corrected_name | model_evidence_class | integrity_pass | integrity_fail_reasons | egg_rna_evidence | secretion_prediction |
-|---|---|---|---|---|---|---|
-| TsM_000120000 | unnamed | RNA_partially_supported | True | NA | spliced_replicated_strong | predicted GPI-anchored (signal peptide + PredGPI omega site) |
-| TsM_000130200 | TSOL16A | RNA_supported | True | NA | spliced_one_library | predicted secreted (signal peptide, no TM segment) |
-| TsM_000308000 | unnamed | homology_only | False | no_FnIII_unit_family_associated_class;probable_pseudogene_module10 | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
-| TsM_000334200 | unnamed | RNA_supported | True | NA | spliced_replicated_strong | predicted GPI-anchored (signal peptide + PredGPI omega site) |
-| TsM_000390400 | TSOL18 | RNA_supported | True | NA | spliced_replicated_strong | predicted secreted (signal peptide, no TM segment) |
-| TsM_000406700 | unnamed | RNA_supported | True | NA | spliced_replicated_strong | predicted GPI-anchored (signal peptide + PredGPI omega site) |
-| TsM_000621200 | unnamed | RNA_supported | True | NA | spliced_replicated | predicted GPI-anchored (signal peptide + PredGPI omega site) |
-| TsM_000778800 | unnamed | RNA_supported | True | NA | no_spliced_read_multiexon | predicted secreted (signal peptide, no TM segment) |
-| TsM_000794200 | TSO45-type locus L014 (probable pseudogene) | RNA_partially_supported | False | frameshift_in_module10_curated_locus_alignment;stop_codon_in_module10_curated_locus_alignment;probable_pseudogene_module10 | spliced_one_library | predicted GPI-anchored (signal peptide + PredGPI omega site) |
-| TsM_000819700 | Tso31-like (L111, contig edge) | RNA_supported | False | no_stop_codon;stop_codon_in_module10_curated_locus_alignment;contig_edge_partial;probable_pseudogene_module10 | no_spliced_read_multiexon | predicted secreted (signal peptide, no TM segment) |
-| TsM_000885400 | unnamed | homology_only | True | NA | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
-| TsM_001033500 | unnamed | contradicted_by_RNA | True | NA | no_spliced_read_multiexon | predicted secreted (signal peptide, no TM segment) |
-| TsM_001089500 | TSO45-4-type two-FnIII product (contig-edge model) | RNA_partially_supported | False | no_stop_codon;contig_edge_partial | no_spliced_read_multiexon | predicted secreted (signal peptide, no TM segment) |
-| TsM_001089600 | TSO45-like (contig_01377) | homology_only | True | NA | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+* 14 Tier-1 genes: integrity_pass 10 / fail 4; model evidence RNA_partially_supported 1, RNA_supported 6, contradicted_by_RNA 1, homology_only 3, round2:fragment_of_gene_split_across_contigs 3; calibrated egg evidence (WBPS19 introns) no_spliced_read_multiexon 7, spliced_one_library 2, spliced_replicated 1, spliced_replicated_strong 4; on the selected gene model (coding + UTR introns, final integration) no_spliced_read_multiexon 7, spliced_one_library 1, spliced_replicated 1, spliced_replicated_strong 5.
+| gene_id | corrected_name | model_evidence_class | integrity_pass | integrity_fail_reasons | egg_rna_evidence | egg_rna_evidence_selected_model | secretion_prediction |
+|---|---|---|---|---|---|---|---|
+| TsM_000120000 | unnamed | round2:fragment_of_gene_split_across_contigs | False | no_start_Met;round2_protein_prediction_status:fragment_no_protein_prediction | spliced_replicated_strong | spliced_replicated_strong | not_called_fragment: signal peptide and C-terminal anchor not called (fragment; not a protein prediction) |
+| TsM_000130200 | TSOL16A | RNA_supported | True | NA | spliced_one_library | spliced_replicated | predicted secreted (signal peptide, no TM segment) |
+| TsM_000308000 | unnamed | homology_only | False | no_FnIII_unit_family_associated_class;probable_pseudogene_module10 | no_spliced_read_multiexon | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_000334200 | unnamed | RNA_supported | True | NA | spliced_replicated_strong | spliced_replicated_strong | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_000390400 | TSOL18 | RNA_supported | True | NA | spliced_replicated_strong | spliced_replicated_strong | predicted secreted (signal peptide, no TM segment) |
+| TsM_000406700 | unnamed | RNA_supported | True | NA | spliced_replicated_strong | spliced_replicated_strong | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_000621200 | unnamed | RNA_supported | True | NA | spliced_replicated | spliced_replicated_strong | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_000778800 | unnamed | RNA_supported | True | NA | no_spliced_read_multiexon | no_spliced_read_multiexon | predicted secreted (signal peptide, no TM segment) |
+| TsM_000794200 | TSO45-type locus L014 (probable pseudogene) | RNA_partially_supported | False | frameshift_in_module10_curated_locus_alignment;stop_codon_in_module10_curated_locus_alignment;probable_pseudogene_module10 | spliced_one_library | spliced_one_library | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_000819700 | Tso31-like (L111, contig edge) | round2:fragment_of_gene_split_across_contigs | False | stop_codon_in_module10_curated_locus_alignment;probable_pseudogene_module10 | no_spliced_read_multiexon | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_000885400 | unnamed | homology_only | True | NA | no_spliced_read_multiexon | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_001033500 | unnamed | contradicted_by_RNA | True | NA | no_spliced_read_multiexon | no_spliced_read_multiexon | predicted secreted (signal peptide, no TM segment) |
+| TsM_001089500 | TSO45-4-type two-FnIII product (contig-edge model) | round2:fragment_of_gene_split_across_contigs | True | NA | no_spliced_read_multiexon | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
+| TsM_001089600 | TSO45-like (contig_01377) | homology_only | True | NA | no_spliced_read_multiexon | no_spliced_read_multiexon | predicted GPI-anchored (signal peptide + PredGPI omega site) |
 
 * 8 Tier-2 non-OAF genes: in the member table 0; egg evidence no_spliced_read_multiexon 8.
 
@@ -170,11 +173,11 @@ Three fix-backs: (a) stricter selection rule - a candidate may replace the round
 | feature | n_compared | n_agree | n_disagree |
 |---|---|---|---|
 | sp_deepsig | 56 | 56 | 0 |
-| sp_tmbed | 56 | 56 | 0 |
-| sp_call | 56 | 56 | 0 |
+| sp_tmbed | 56 | 53 | 3 |
+| sp_call | 56 | 55 | 1 |
 | n_tm | 56 | 56 | 0 |
 | gpi_call | 56 | 56 | 0 |
-| topology_class | 56 | 56 | 0 |
+| topology_class | 56 | 55 | 1 |
 | predgpi_score | 56 | 56 | 0 |
 | sp_deepsig_genomewide | 60 | 60 | 0 |
 | topology_class_uniform | 60 | 60 | 0 |
@@ -188,23 +191,27 @@ Three fix-backs: (a) stricter selection rule - a candidate may replace the round
 
 ## 3. Member-table rows requested for spot checks (`family_member_table.tsv`, selected columns)
 
-| gene_id | family_class | named_type | corrected_name | model_selected | model_selected_source | model_evidence_class | model_support_strength | model_evidence_sources | needs_manual_review | protein_length | integrity_pass | secretion_prediction | egg_rna_evidence_gene | spliced_unique_non_egg_libraries_selected_model | depth_ratio_median_5lib | tmul_oncosphere_call |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| TsM_000390400 | OAF_member | 18K | TSOL18 | curated:tsol_wbps:L050 | curated | RNA_supported | robust | RNAseq+EST_caveat_library_only+published_cDNA | no | 130 | True | predicted secreted (signal peptide, no TM segment) | spliced_replicated_strong | 1 | 4.2 | oncosphere_enriched |
-| TsM_000130200 | OAF_member | 16K | TSOL16A | WBPS:TsM_000130200 | WBPS | RNA_supported | robust | RNAseq+EST_caveat_library_only+published_cDNA | no | 133 | True | predicted secreted (signal peptide, no TM segment) | spliced_one_library | 29 | 4.06 | unreliable_model |
-| TsM_000203200 | OAF_member | Tso31_d2 | Tso31 (Tso31a-d transcripts) | curated:tsol_wbps:L012 | curated | RNA_supported | robust | EST_caveat_library_only+published_cDNA | no | 253 | True | predicted GPI-anchored (signal peptide + PredGPI omega site) | no_spliced_read_multiexon | 0 | 1.09 | oncosphere_enriched |
-| TsM_000120000 | OAF_member | divergent_unnamed | unnamed | revised:TsM_000120000:curated5p_WBPS3p:tsol_wbps:L084 | hybrid_automatic | RNA_partially_supported | robust | RNAseq+EST_caveat_library_only | yes | 159 | True | predicted GPI-anchored (signal peptide + PredGPI omega site) | spliced_replicated_strong | 0 | 2.02 | oncosphere_enriched |
-| TsM_000334200 | OAF_member | divergent_unnamed | unnamed | revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060 | hybrid_automatic | RNA_supported | includes_marginal | RNAseq+EST | yes | 159 | True | predicted GPI-anchored (signal peptide + PredGPI omega site) | spliced_replicated_strong | 0 | 1.09 | other_stage_max:adult_whole |
-| TsM_000955400 | OAF_member | divergent_unnamed | unnamed | WBPS:TsM_000955400 | WBPS | RNA_partially_supported | marginal_only | EST_caveat_library_only | yes | 434 | True | predicted GPI-anchored (signal peptide + PredGPI omega site) | spliced_one_library | 0 | NA | oncosphere_enriched |
-| TsM_001033600 | OAF_member | divergent_unnamed | unnamed | WBPS:TsM_001033600 | WBPS | RNA_supported | robust | RNAseq+EST_caveat_library_only | yes | 118 | False | predicted secreted (signal peptide, no TM segment) | no_spliced_read_multiexon | 1569 | 1.29 | unreliable_model |
-| TsM_000495600 | OAF_oncA_mixed | divergent_unnamed | unnamed | WBPS:TsM_000495600 | WBPS | RNA_partially_supported | includes_marginal | RNAseq+EST_caveat_library_only | yes | 499 | True | predicted membrane (other single pass) | no_spliced_read_multiexon | 20 | 1.06 | oncosphere_enriched |
+Model / prediction columns of superseded units are the round-2 values; `round2_status` gives fragment_flag and protein_prediction_status.
+
+| gene_id | round2_status | family_class | named_type | corrected_name | model_selected | model_selected_source | model_evidence_class | model_support_strength | model_evidence_sources | needs_manual_review | protein_length | integrity_pass | secretion_prediction | egg_rna_evidence_gene | egg_rna_evidence_selected_model | spliced_unique_non_egg_libraries_selected_model | depth_ratio_median_5lib | tmul_oncosphere_call |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| TsM_000390400 | none; complete_protein | OAF_member | 18K | TSOL18 | curated:tsol_wbps:L050 | curated | RNA_supported | robust | RNAseq+EST_caveat_library_only+published_cDNA | no | 130 | True | predicted secreted (signal peptide, no TM segment) | spliced_replicated_strong | spliced_replicated_strong | 1 | 4.2 | oncosphere_enriched |
+| TsM_000130200 | none; complete_protein | OAF_member | 16K | TSOL16A | WBPS:TsM_000130200 | WBPS | RNA_supported | robust | RNAseq+EST_caveat_library_only+published_cDNA | no | 133 | True | predicted secreted (signal peptide, no TM segment) | spliced_one_library | spliced_replicated | 29 | 4.06 | unreliable_model |
+| TsM_000203200 | none; complete_protein | OAF_member | Tso31_d2 | Tso31 (Tso31a-d transcripts) | curated:tsol_wbps:L012 | curated | RNA_supported | robust | EST_caveat_library_only+published_cDNA | no | 253 | True | predicted GPI-anchored (signal peptide + PredGPI omega site) | no_spliced_read_multiexon | no_spliced_read_multiexon | 0 | 1.09 | oncosphere_enriched |
+| TsM_000120000 | superseded in round 2: proven_by_transcript; fragment_no_protein_prediction | OAF_member | divergent_unnamed | unnamed | r2:TsM_000120000:3prime_fragment_FnIII_tail | round2_fragment | round2:fragment_of_gene_split_across_contigs | round2_unit_grade | round2_evidence:X0021;X0052;X0056 | yes | 135 | False | not_called_fragment: signal peptide and C-terminal anchor not called (fragment; not a protein prediction) | spliced_replicated_strong | spliced_replicated_strong | 0 | 2.02 | oncosphere_enriched |
+| TsM_000334200 | none; complete_protein | OAF_member | divergent_unnamed | unnamed | revised:TsM_000334200:curated5p_WBPS3p:tsol_wbps:L060 | hybrid_automatic | RNA_supported | includes_marginal | RNAseq+EST | yes | 159 | True | predicted GPI-anchored (signal peptide + PredGPI omega site) | spliced_replicated_strong | spliced_replicated_strong | 0 | 1.09 | other_stage_max:adult_whole |
+| TsM_000955400 | none; complete_protein | OAF_member | divergent_unnamed | unnamed | WBPS:TsM_000955400 | WBPS | RNA_partially_supported | marginal_only | EST_caveat_library_only | yes | 434 | True | predicted GPI-anchored (signal peptide + PredGPI omega site) | spliced_one_library | spliced_replicated | 0 | NA | oncosphere_enriched |
+| TsM_001033600 | superseded in round 2: probable; unresolved | OAF_member | divergent_unnamed | unnamed | r2:TsM_001033600:completed_from_tsol_mex_MIEF01007566.1 | round2_completed_from_other_assembly | round2:fragment_of_gene_split_across_contigs | round2_unit_grade | round2_evidence:X0058;X0098 | yes | 155 | False | not presented as a protein prediction (round-2 gene model unresolved) | no_spliced_read_multiexon | no_spliced_read_multiexon | 1569 | 1.29 | unreliable_model |
+| TsM_000495600 | none; unresolved | OAF_oncA_mixed | divergent_unnamed | unnamed | WBPS:TsM_000495600 | WBPS | RNA_partially_supported | includes_marginal | RNAseq+EST_caveat_library_only | yes | 499 | True | predicted membrane (other single pass) | no_spliced_read_multiexon | no_spliced_read_multiexon | 20 | 1.06 | oncosphere_enriched |
+
+Egg evidence: `egg_rna_evidence_gene` is counted on the WBPS19 introns (genome-wide scale); `egg_rna_evidence_selected_model` on the coding + UTR introns of the selected model (final integration, review S-006; rule `workflow/06_expression/docs/r2_egg_splice_rule.md`; per-library counts and the coding-only class in the member table and in `results/expression/r2_egg_splice_selected_models_classes.tsv`). Family statements and Table 3 use the latter. `spliced_unique_non_egg_libraries_selected_model` is still counted on the round-1 selected model (module-11 e02 table).
 
 ## 4. Status per triage id
 
 | id | status | what | evidence |
 |---|---|---|---|
 | R2-12 | done | Every intron and model graded (RNA-seq, EST, published cDNA); '9/15 wrong' replaced by counts of differences validated by RNA. | model_intron_evidence.tsv, model_evidence.tsv, wbps_vs_curated_*.tsv |
-| R2-11 | done | Rule implemented; hybrid built and tested; L084 and L060 restored to the read-supported 3' exon; SP/GPI/topology and unit class re-derived. | model_selection.tsv, hybrid_model_tests.tsv, revised_model_features.tsv |
+| R2-11 | done | Rule implemented; hybrids built and tested for L084 and L060 (read-supported 3' exon); SP/GPI/topology and unit class re-derived. Superseded in round 2 for L084: hybrid withdrawn (R2_GENE_MODELS_REPORT.md). | model_selection.tsv, hybrid_model_tests.tsv, revised_model_features.tsv |
 | R1-34 / R2-10 | done | Integrity criterion applied to every member; named cases checked. | model_integrity.tsv, named_integrity_checks.tsv |
 | R2-06 | partly | Both FnIII-less genes are one class (module 10); here their models, integrity and evidence are reported side by side; TsM_000308000 stays a 58-aa WBPS model without RNA evidence (re-modelling from the genome is not possible without spliced reads). | family_member_table.tsv, model_integrity.tsv |
 | R1-33 / R2-25 / R3-16 | done | Tiers withdrawn; descriptive per-member table without score/tier/rank; old Tier 1 fate documented; no exon-RPM for the adhesome (not adopted by triage). | family_member_table.tsv (+ data dictionary), family_member_summary.tsv, old_tier1_fate.tsv |
@@ -217,15 +224,15 @@ Three fix-backs: (a) stricter selection rule - a candidate may replace the round
 | file:line | what this work shows |
 |---|---|
 | workflow/11_integration/gene_models/inputs_round0/SYNTHESIS.md:238 | 'wrong exon boundaries: 9' of 15: means 'differ from the homology model'; RNA validates the correction at 2 and supports WBPS against curated at 3 (section 1). |
-| workflow/11_integration/gene_models/inputs_round0/SYNTHESIS.md:241 | Curated models used for genes include L084 and L060, contradicted by RNA; restored (hybrid) here. |
+| workflow/11_integration/gene_models/inputs_round0/SYNTHESIS.md:241 | Curated models used for genes include L084 and L060, contradicted by RNA; replaced by automatic hybrids in round 1 (the L084 hybrid is withdrawn in round 2). |
 | results/antigen_family/SUMMARY.md:not_found | The WBPS acceptor of TSOL18 intron 2 is shifted by 5 nt (intron end 2956 vs 2951), not 3 nt. |
 | results/antigen_family/SUMMARY.md:not_found | TsM_001089500 is not TSO45-4B: it is identical to residues 1-180 of the TSO45-4 gene CDS AF267124 and contains the FnIII exon that the 152-aa 4B transcript skips (label_TsM_001089500.tsv). |
 | results/antigen_family/SUMMARY.md:not_found | The 4-exon two-FnIII structure is gene TSO45-4 (AF267124), not the 4B transcript. |
 | reviews/round1/implementation/team_expression.md:134 | 'curated intron 2538-4194 covered by reads' is not evidence against it: egg coverage is dominated by genomic DNA (same report, section 3); the 5' end of L084 is undecided by RNA. |
 | reviews/round1/implementation/team_expression.md:143 | Differs from this table (more models fully supported) because the published T. solium cDNAs are added as a source and the unit set is the revised membership; model_evidence_class_rnaseq_est_only gives the RNA-seq + EST view. |
-| workflow/11_integration/gene_models/inputs_round0/candidate_tiers.tsv (Tier1 rows TsM_000120000, TsM_000334200) | Topology from unsupported curated models (OncoAg / OncoAg-TM); the RNA-supported hybrids are predicted GPI-anchored. |
+| workflow/11_integration/gene_models/inputs_round0/candidate_tiers.tsv (Tier1 rows TsM_000120000, TsM_000334200) | Topology from unsupported curated models (OncoAg / OncoAg-TM); round 1 predicted the hybrids GPI-anchored; superseded in round 2 for TsM_000120000 (fragment, no signal-peptide / GPI call). |
 
-All 64 occurrences of the TSO45-4B label in module-10 and round-0 integration files are listed with a classification in `nomenclature_label_occurrences.tsv` (correct_use_for_the_152aa_transcript 11, record_name_TSO45-4B_used_for_the_252aa_two_FnIII_CDS_of_gene_record_AF267124 39, transcript_name_used_for_a_gene_or_locus 3, transcript_name_used_for_the_two_FnIII_gene_or_model 1, unclear_check_by_hand 2, wrong_label_applied_to_TsM_001089500_or_L011 8).
+All 61 occurrences of the TSO45-4B label in module-10 and round-0 integration files are listed with a classification in `nomenclature_label_occurrences.tsv` (correct_use_for_the_152aa_transcript 12, record_name_TSO45-4B_used_for_the_252aa_two_FnIII_CDS_of_gene_record_AF267124 41, transcript_name_used_for_the_two_FnIII_gene_or_model 1, unclear_check_by_hand 2, wrong_label_applied_to_TsM_001089500_or_L011 5).
 
 ## 6. Not verified, limitations, left for round 2
 

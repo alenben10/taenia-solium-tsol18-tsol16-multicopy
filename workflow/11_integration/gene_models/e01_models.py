@@ -36,7 +36,7 @@ def cds_overlap(ex1, ex2):
 def main():
     (G.OUT / "intermediate").mkdir(parents=True, exist_ok=True)
     genome = G.Genome()
-    U = G.read_tsv(G.AF / "family_union_genes.tsv")
+    U = G.family_union()
     U = U[U.tag == "tsol_wbps"].copy()
     genes = sorted(U.gene_id)
     prot = G.read_fasta(G.PROTEOME, key=lambda h: h.split()[0].split("|")[1])

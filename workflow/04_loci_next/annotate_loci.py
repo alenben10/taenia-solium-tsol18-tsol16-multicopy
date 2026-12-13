@@ -128,7 +128,8 @@ def annotate(loci: pd.DataFrame, genes: dict, min_cds_frac=0.5):
                          n_genes_cds_overlap=len(cds_genes),
                          genes_span_only=",".join(g["gene_id"] for g, o in per_gene if o == 0),
                          antisense_genes=",".join(g["gene_id"] for g in anti)))
-    ann = pd.DataFrame(rows)
+    ann = pd.DataFrame(rows, columns=["locus_id", "annotation_status", "cds_overlap_frac", "gene_ids", "gene_cds_overlap_bp",
+                                      "n_genes_cds_overlap", "genes_span_only", "antisense_genes"])  # zero loci: same schema
     out = loci.merge(ann, on="locus_id", how="left")
     grows = []
     for gid, hits in gene_hits.items():

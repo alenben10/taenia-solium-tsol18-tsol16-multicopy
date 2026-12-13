@@ -1,0 +1,3 @@
+**Copy number of the oncA-like loci of *Taenia solium***
+
+One row per locus of the oncA-like FnIII group (38), measured on the coding sequence of the locus and drawn as in {ref:s_copy_number_named_oaf}: depth range and median of the four interpretable libraries other than GA IIx, the GA IIx value apart, and the 25-mer range of the two Peruvian genotype 1 libraries (open bar, at least 1 mm wide); copies per haploid genome on a log axis with 0 after the break. Row labels: WormBase ParaSite gene model, or contig (or scaffold) and start position (bp); mixed gene, a gene with units of the FnIII-like oncosphere-antigen family and oncA-like units. Values per library: {ref:ts_locus_copy_number}.

@@ -1,0 +1,86 @@
+name	value	definition	source_file
+round1_units_RNA_supported	21	units by round-1 selected-model class	model_selection.tsv
+round1_units_RNA_partially_supported	9	units by round-1 selected-model class	model_selection.tsv
+round1_units_homology_only	39	units by round-1 selected-model class	model_selection.tsv
+round1_units_contradicted_by_RNA	10	units by round-1 selected-model class	model_selection.tsv
+round1_units_not_assessable_single_exon	16	units by round-1 selected-model class	model_selection.tsv
+round1_units_mapped_RNA_supported_complete	17	round-1 class mapped to the six-class vocabulary (no cross-contig evidence)	r2_model_evidence_classes.tsv (round1_* columns; rule r2_definitions.tsv)
+r2_units_RNA_supported_complete	14	units by r2_evidence_class	r2_model_evidence_classes.tsv
+round1_units_mapped_RNA_supported_partial	13	round-1 class mapped to the six-class vocabulary (no cross-contig evidence)	r2_model_evidence_classes.tsv (round1_* columns; rule r2_definitions.tsv)
+r2_units_RNA_supported_partial	8	units by r2_evidence_class	r2_model_evidence_classes.tsv
+round1_units_mapped_homology_only	39	round-1 class mapped to the six-class vocabulary (no cross-contig evidence)	r2_model_evidence_classes.tsv (round1_* columns; rule r2_definitions.tsv)
+r2_units_homology_only	34	units by r2_evidence_class	r2_model_evidence_classes.tsv
+round1_units_mapped_contradicted	10	round-1 class mapped to the six-class vocabulary (no cross-contig evidence)	r2_model_evidence_classes.tsv (round1_* columns; rule r2_definitions.tsv)
+r2_units_contradicted	8	units by r2_evidence_class	r2_model_evidence_classes.tsv
+round1_units_mapped_fragment_of_gene_split_across_contigs	0	round-1 class mapped to the six-class vocabulary (no cross-contig evidence)	r2_model_evidence_classes.tsv (round1_* columns; rule r2_definitions.tsv)
+r2_units_fragment_of_gene_split_across_contigs	16	units by r2_evidence_class	r2_model_evidence_classes.tsv
+round1_units_mapped_single_exon_not_assessable	16	round-1 class mapped to the six-class vocabulary (no cross-contig evidence)	r2_model_evidence_classes.tsv (round1_* columns; rule r2_definitions.tsv)
+r2_units_single_exon_not_assessable	15	units by r2_evidence_class	r2_model_evidence_classes.tsv
+r2_fragment_flag_proven_by_transcript	6	units by fragment_flag	r2_model_evidence_classes.tsv
+r2_fragment_flag_probable	10	units by fragment_flag	r2_model_evidence_classes.tsv
+r2_fragment_flag_possible_contig_edge_only	12	units by fragment_flag	r2_model_evidence_classes.tsv
+r2_fragment_flag_none	67	units by fragment_flag	r2_model_evidence_classes.tsv
+r2_protein_prediction_status_complete_protein	43	units by protein_prediction_status	r2_model_evidence_classes.tsv
+r2_protein_prediction_status_fragment_no_protein_prediction	12	units by protein_prediction_status	r2_model_evidence_classes.tsv
+r2_protein_prediction_status_unresolved	40	units by protein_prediction_status	r2_model_evidence_classes.tsv
+distinct_genes_range[OAF unit-bearing WBPS19 gene models (OAF_member + OAF_oncA_mixed, frozen membership)]	41-42	42 models/loci; range of distinct genes they represent (not a gene count; copies: results/read_based/)	r2_gene_complement_statement.tsv
+distinct_genes_range[oncA_like WBPS19 gene models]	15-15	15 models/loci; range of distinct genes they represent (not a gene count; copies: results/read_based/)	r2_gene_complement_statement.tsv
+distinct_genes_range[family_associated_noFnIII WBPS19 gene models]	3-3	3 models/loci; range of distinct genes they represent (not a gene count; copies: results/read_based/)	r2_gene_complement_statement.tsv
+distinct_genes_range[gene-less final-family loci with a row (curated / locus model)]	35-35	35 models/loci; range of distinct genes they represent (not a gene count; copies: results/read_based/)	r2_gene_complement_statement.tsv
+distinct_genes_range[all 95 units]	93-95	95 models/loci; range of distinct genes they represent (not a gene count; copies: results/read_based/)	r2_gene_complement_statement.tsv
+n_OAF_annotated_gene_models	42	OAF_member + OAF_oncA_mixed WBPS19 gene rows of the frozen membership	config/frozen/family_membership.tsv (tag tsol_wbps, in_OAF)
+n_OAF_annotated_gene_models_with_fragment_flag_proven	4	NA	r2_model_evidence_classes.tsv
+n_OAF_annotated_gene_models_with_fragment_flag_probable	1	NA	r2_model_evidence_classes.tsv
+n_OAF_annotated_gene_models_with_fragment_flag_possible	2	NA	r2_model_evidence_classes.tsv
+n_tsol_genbank_records_collected	259	T. solium nucleotide records parsed (234 mRNA via esearch + module-10 published set on disk)	inputs_round2/genbank_records_all_tsol.tsv
+n_family_relevant_records	51	records with a primary tsol_wbps alignment within 1 kb of a family feature	r2_cdna_records.tsv
+n_family_relevant_mRNA_records	35	NA	r2_cdna_records.tsv
+n_records_split_tsol_wbps	18	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_single_contig_tsol_wbps	21	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_runs_off_contig_end_tsol_wbps	12	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_split_tsol_mex	16	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_single_contig_tsol_mex	33	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_runs_off_contig_end_tsol_mex	0	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_split_tsol_hua	1	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_single_contig_tsol_hua	21	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_runs_off_contig_end_tsol_hua	25	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_split_tsol_pun	1	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_single_contig_tsol_pun	35	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_records_runs_off_contig_end_tsol_pun	1	family records by placement (best chain at >= 95 % + accepted pieces)	r2_cdna_records.tsv
+n_ESTs_examined	247	ESTs with an alignment within 1 kb of a family feature	r2_est_examination.tsv
+n_ESTs_with_supports_cross_contig_transcript_row	19	distinct ESTs with >= 1 row of this verdict	r2_cross_contig_evidence.tsv
+n_ESTs_with_paralog_exon_cross-hit_true_partner_not_in_tsol_wbps_row	15	distinct ESTs with >= 1 row of this verdict	r2_cross_contig_evidence.tsv
+n_ESTs_with_compatible_paralog_cross-hit_row	7	distinct ESTs with >= 1 row of this verdict	r2_cross_contig_evidence.tsv
+n_ESTs_with_noise_row	4	distinct ESTs with >= 1 row of this verdict	r2_cross_contig_evidence.tsv
+n_ESTs_split_or_terminal_piece_supporting_family_unit	3	distinct ESTs whose passing cross-contig row touches a unit's selected exons	r2_cross_contig_evidence.tsv
+junction_spanning_fragments_L084_contig_01079_to_02710_GU338867	0 of 0	RNA-seq fragments spanning the cross-contig junction (>= 8 nt each side) / fragments covering the 8 exon nt next to it, 35 BAMs	r2_cross_contig_evidence.tsv (n_reads_by_library)
+junction_spanning_fragments_L084_contig_08084_to_02710_GT892185	0 of 59	RNA-seq fragments spanning the cross-contig junction (>= 8 nt each side) / fragments covering the 8 exon nt next to it, 35 BAMs	r2_cross_contig_evidence.tsv (n_reads_by_library)
+junction_spanning_fragments_L111_contig_03884_to_02230_paralogue_exon	4 of 6	RNA-seq fragments spanning the cross-contig junction (>= 8 nt each side) / fragments covering the 8 exon nt next to it, 35 BAMs	r2_cross_contig_evidence.tsv (n_reads_by_library)
+junction_spanning_fragments_TSO45-1_contig_04413_to_00392	0 of 590	RNA-seq fragments spanning the cross-contig junction (>= 8 nt each side) / fragments covering the 8 exon nt next to it, 35 BAMs	r2_cross_contig_evidence.tsv (n_reads_by_library)
+L060_hybrid_intron_5228-7035	RNA-seq pooled unique 0; EST 1 (0 outside caveat library)	support of the introns of the kept L060 hybrid	model_intron_evidence.tsv
+L060_hybrid_intron_7351-7569	RNA-seq pooled unique 280; EST 3 (1 outside caveat library)	support of the introns of the kept L060 hybrid	model_intron_evidence.tsv
+seven_contradicted_TsM_000303600	contradicted; flag none; unresolved; withdrawn no	round-1 model kept although contradicted_by_RNA	r2_model_evidence_classes.tsv
+seven_contradicted_TsM_000385700	contradicted; flag none; unresolved; withdrawn no	round-1 model kept although contradicted_by_RNA	r2_model_evidence_classes.tsv
+seven_contradicted_TsM_000551300	fragment_of_gene_split_across_contigs; flag probable; fragment_no_protein_prediction; withdrawn no	round-1 model kept although contradicted_by_RNA	r2_model_evidence_classes.tsv
+seven_contradicted_TsM_000912200	contradicted; flag none; unresolved; withdrawn no	round-1 model kept although contradicted_by_RNA	r2_model_evidence_classes.tsv
+seven_contradicted_TsM_001003000	contradicted; flag none; unresolved; withdrawn no	round-1 model kept although contradicted_by_RNA	r2_model_evidence_classes.tsv
+seven_contradicted_TsM_001033500	contradicted; flag none; unresolved; withdrawn no	round-1 model kept although contradicted_by_RNA	r2_model_evidence_classes.tsv
+seven_contradicted_TsM_001066600	contradicted; flag none; unresolved; withdrawn no	round-1 model kept although contradicted_by_RNA	r2_model_evidence_classes.tsv
+n_withdrawn_models	2	NA	r2_withdrawn_models.tsv
+n_joined_or_completed_models_complete_protein	3	NA	intermediate/r2_model_catalogue.tsv
+n_gene_groups_multiunit	2	groups with >= 2 units (links passing the colinearity test)	r2_gene_groups.tsv
+n_membership_change_requests	32	NA	membership_change_requests.tsv
+mixed_n_verified_single_transcript	5	of the 24 mixed-architecture gene models (S1-14)	r2_mixed_architecture_summary.tsv
+mixed_n_contradicted_fused_models	0	of the 24 mixed-architecture gene models (S1-14)	r2_mixed_architecture_summary.tsv
+mixed_n_partly_supported	4	of the 24 mixed-architecture gene models (S1-14)	r2_mixed_architecture_summary.tsv
+mixed_n_untested_no_expression	3	of the 24 mixed-architecture gene models (S1-14)	r2_mixed_architecture_summary.tsv
+mixed_n_untested_no_transcript_data	12	of the 24 mixed-architecture gene models (S1-14)	r2_mixed_architecture_summary.tsv
+mixed_by_species[Taenia solium]	6 models: verified 0, contradicted 0, partly 4, untested_no_expression 2, untested_no_transcript_data 0	class counts per species	r2_mixed_architecture_summary.tsv
+mixed_by_species[Taenia saginata]	6 models: verified 0, contradicted 0, partly 0, untested_no_expression 0, untested_no_transcript_data 6	class counts per species	r2_mixed_architecture_summary.tsv
+mixed_by_species[Taenia asiatica]	6 models: verified 0, contradicted 0, partly 0, untested_no_expression 0, untested_no_transcript_data 6	class counts per species	r2_mixed_architecture_summary.tsv
+mixed_by_species[Taenia multiceps]	5 models: verified 4, contradicted 0, partly 0, untested_no_expression 1, untested_no_transcript_data 0	class counts per species	r2_mixed_architecture_summary.tsv
+mixed_by_species[Echinococcus multilocularis]	1 models: verified 1, contradicted 0, partly 0, untested_no_expression 0, untested_no_transcript_data 0	class counts per species	r2_mixed_architecture_summary.tsv
+mixed_verified_models	tmul|Tm4G010476;tmul|Tm4G010477;tmul|Tm4G010478;tmul|Tm4G010480;emul|EmuJ_000411000	class verified_single_transcript	r2_mixed_architecture_evidence.tsv
+mixed_linked_by_architecture_allowed	reading_i=True;reading_ii=True	triage S1-14 wording rule	r2_mixed_architecture_summary.tsv
+mixed_uniprot_A0ACN2YQD6	4: Predicted; TSMEX_010089; KAL5962180.1; identical=True	UniProt entry named by the referee	r2_mixed_architecture_summary.tsv
+mixed_tsol_recount_agreement	910/910	pysam recount = junctions_genomewide	r2_mixed_architecture_summary.tsv

@@ -1,0 +1,140 @@
+{
+ "figure_id": "FigS901",
+ "script": "workflow/18_figures/tests/demo_sample2.py",
+ "script_sha256": "faf807af3b05a8e83f89978cbe37b11de30a0edeb0ef50d3d0bdf09dd784a521",
+ "width_mm": 170.0,
+ "height_mm": 130.0,
+ "colour_scale": "GENOTYPE",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "demo (module gallery; budget recorded, not enforced)",
+  "panels": 3,
+  "gutter_mm": 4.3,
+  "smallest_area_mm": [
+   39.3,
+   33.1
+  ],
+  "words": 41,
+  "max_annotation_words": 6,
+  "counted_texts": [
+   {
+    "text": "Mexican reference genotype, 454 Titanium",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "Mexican genotype A, GA IIx",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "Mexican pool, 454 GS20",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "Peruvian genotype 1, HiSeq paired-end",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "Peruvian genotype 1, HiSeq mate-pair",
+    "words": 4,
+    "kind": "key"
+   },
+   {
+    "text": "Peruvian genotype 2, 454",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "range across the five interpretable libraries",
+    "words": 6,
+    "kind": "key"
+   },
+   {
+    "text": "0 = measured zero",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "no library for this stage",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "single-copy band",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "0/13 not seen",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "1 in 4",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "1 in 5",
+    "words": 1,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   7,
+   2
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 1.0,
+   "source": "reference label: expected fraction of one copy in four / five"
+  },
+  {
+   "value": 4.0,
+   "source": "reference label: one copy in four"
+  },
+  {
+   "value": 5.0,
+   "source": "reference label: one copy in five"
+  }
+ ],
+ "inputs": [],
+ "files": {
+  "data": "FigS901_data.tsv",
+  "pdf": "FigS901.pdf",
+  "svg": "FigS901.svg",
+  "png": "FigS901.png",
+  "tif": "FigS901.tif"
+ },
+ "data_sha256": "441fe98b1d7630b653d36ffdbd87cc89710a7ff214db1e89476029a357d83a23",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS901.grey.png",
+  "protan": "previews/FigS901.protan.png",
+  "deutan": "previews/FigS901.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

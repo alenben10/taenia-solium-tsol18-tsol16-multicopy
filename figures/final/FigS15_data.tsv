@@ -1,0 +1,83 @@
+panel	kind	family	node_ids	n	genera	species	has_tsol	names	composition_class	min_sh	min_ufb	non_taeniid_species	present_Taenia	present_Hydatigera	present_Echinococcus	present_T_solium	half	runs_recovered	n_runs	runs_meeting_criterion	min_ufb_over_runs	min_sh_over_runs	type	printed_names	criterion_min_sh	criterion_min_ufb	n_stable_groups	n_single_units	n_tips_total	n_stable_splits
+A	stable group	18k	S105	2.0	Taenia	tmul;tpis	False	TPO18	within_Taenia_ge2_species	90.6	100.0		True	False	False	False	1.0						18K type	TPO18						
+A	single units	18k	Tsol__tsol_wbps_L050_22-118;PUB_To18_O01361;PUB_TSA-18_O76992;Tasi__TASs00375g10205_23-119	4.0	Taenia	tasi;tovi;tsag;tsol	True	TSOL18, TSA-18, To18					True	False	False	True	1.0						18K type	single units: TSOL18, TSA-18, To18						
+A	all units of the type (not a stable group)	18k	Tsol__tsol_wbps_L050_22-118;PUB_To18_O01361;S105;PUB_TSA-18_O76992;Tasi__TASs00375g10205_23-119	6.0	Taenia	tasi;tmul;tovi;tpis;tsag;tsol	True						True	False	False	True	1.0	7.0	7.0	6.0	92.0	93.8	18K type	all units: in 7/7 runs, criterion met in 6/7 (minimum UFBoot 92)						
+A	stable group	16k	S017	7.0	Taenia	tasi;tmul;tovi;tsag;tsol	True	TSOL16A, TSOL16B, To16	within_Taenia_ge2_species	99.7	99.0		True	False	False	True	1.0						16K type	TSOL16A, TSOL16B, To16						
+A	stable group	45w	S001	35.0	Taenia	tasi;tmul;tovi;tsag;tsol	True	TSOL45-1A, TSO45-4 product, TSA-9, To45W (d2)	within_Taenia_ge2_species	98.0	99.0		True	False	False	True	1.0						45W type	TSOL45-1A, TSO45-4 product, TSA-9, To45W (d2)						
+A	stable group	45w	S010	11.0	Taenia	tasi;tmul;tovi;tsag	False	TSA-9, To45W (d1)	within_Taenia_ge2_species	95.4	98.0		True	False	False	False	1.0						45W type	TSA-9, To45W (d1)						
+A	stable group	45w	S075	3.0	Taenia	tasi;tmul;tsag	False		within_Taenia_ge2_species	96.0	95.0		True	False	False	False	1.0						45W type							
+A	stable group	45w	S126	2.0	Taenia	tasi;tsag	False		within_Taenia_ge2_species	95.1	100.0		True	False	False	False	1.0						45W type							
+A	stable group	45w	S131	2.0	Taenia	tasi;tsag	False		within_Taenia_ge2_species	99.5	100.0		True	False	False	False	1.0						45W type							
+A	single units	45w	Tmul__Tm1G000155_28-124;Tsol__tsol_wbps_L011_27-122;Tsol__tsol_wbps_L014_3-99;Tsol__tsol_wbps_L119_27-123;Tsol__tsol_mex_L056_27-123;Tsag__TSAs00073g07697_27-123;Tsag__TSAs00073g07691_26-126;Tasi__TASs00245g09413_28-126	8.0	Taenia	tasi;tmul;tsag;tsol	True	TSOL45-1A, TSO45-4 product (d1)					True	False	False	True	1.0						45W type	single units: TSOL45-1A, TSO45-4 product (d1)						
+A	stable group	tso31	S037	5.0	Taenia	tasi;tmul;tsag;tsol	True	Tso31a (d1)	within_Taenia_ge2_species	99.9	100.0		True	False	False	True	1.0						Tso31 type	Tso31a (d1)						
+A	stable group	tso31	S049	4.0	Taenia	tasi;tmul;tsag;tsol	True	Tso31a (d2)	within_Taenia_ge2_species	100.0	100.0		True	False	False	True	1.0						Tso31 type	Tso31a (d2)						
+A	single units	tso31	Tmul__Tm1G000158_19-113	1.0	Taenia	tmul	False						True	False	False	False	1.0						Tso31 type	single units						
+A	single units	eg95	Emul__EmuJ_000368610_23-119;PUB_EG95_Q24797;PUB_EM95_Q8MLX6;Emul__EmuJ_000328500_28-124;Egra__EG95_5_28-124	5.0	Echinococcus	egra;emul	False	EG95, EM95					False	False	True	False	1.0						EG95 type	single units: EG95, EM95						
+A	stable group	oncb	S096	2.0	Hydatigera	htae	False	oncB	species_specific	96.2	100.0		False	True	False	False	1.0						oncB type	oncB						
+A	stable group	oaf	S004	26.0	Echinococcus;Hydatigera;Taenia	egra;emul;htae;tasi;tmul;tsag;tsol	True		Taenia+Echinococcus+Hydatigera	99.5	99.0		True	True	True	True	2.0						OAF, unnamed							
+A	stable group	oaf	S005	21.0	Echinococcus;Hydatigera;Taenia	emul;htae;tasi;tmul;tsag;tsol	True		Taenia+Echinococcus+Hydatigera	97.4	96.0		True	True	True	True	2.0						OAF, unnamed							
+A	stable group	oaf	S014	9.0	Hydatigera;Taenia	htae;tasi;tmul;tsag;tsol	True		Taenia+Hydatigera	95.9	99.0		True	True	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S028	5.0	Hydatigera;Taenia	htae;tmul;tsol	True		Taenia+Hydatigera	98.6	100.0		True	True	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S029	5.0	Hydatigera;Taenia	htae;tasi;tmul;tsag;tsol	True		Taenia+Hydatigera	98.1	100.0		True	True	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S003	32.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	95.5	99.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S007	17.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	99.6	100.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S008	14.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	95.4	98.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S009	12.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	97.1	98.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S015	8.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	89.6	95.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S016	8.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	87.9	97.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S021	6.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	100.0	100.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S022	6.0	Taenia	tasi;tmul;tsag	False		within_Taenia_ge2_species	99.7	100.0		True	False	False	False	2.0						OAF, unnamed							
+A	stable group	oaf	S023	6.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	97.0	100.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S025	6.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	99.2	99.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S031	5.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	97.9	99.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S032	5.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	99.9	100.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S036	5.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	99.6	100.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S040	5.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	100.0	100.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S042	4.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	99.4	99.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S052	4.0	Taenia	tasi;tsag;tsol	True		within_Taenia_ge2_species	93.4	99.0		True	False	False	True	2.0						OAF, unnamed							
+A	stable group	oaf	S065	3.0	Taenia	tasi;tmul;tsag	False		within_Taenia_ge2_species	99.6	100.0		True	False	False	False	2.0						OAF, unnamed							
+A	stable group	oaf	S068	3.0	Taenia	tasi;tsag;tsol	True		within_Taenia_ge2_species	93.5	99.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S076	3.0	Taenia	tasi;tsag;tsol	True		within_Taenia_ge2_species	99.9	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S085	3.0	Taenia	tmul;tsol	True		within_Taenia_ge2_species	98.4	98.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S114	2.0	Taenia	tasi;tsol	True		within_Taenia_ge2_species	99.6	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S135	2.0	Taenia	tasi;tsol	True		within_Taenia_ge2_species	100.0	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S136	2.0	Taenia	tmul;tsol	True		within_Taenia_ge2_species	99.4	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S140	2.0	Taenia	tmul;tsol	True		within_Taenia_ge2_species	98.9	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S141	2.0	Taenia	tmul;tsol	True		within_Taenia_ge2_species	93.2	98.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S142	2.0	Taenia	tmul;tsol	True		within_Taenia_ge2_species	99.1	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S143	2.0	Taenia	tsag;tsol	True		within_Taenia_ge2_species	99.1	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S146	2.0	Taenia	tsol	True		species_specific	99.9	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S148	2.0	Taenia	tsol	True		species_specific	99.5	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S149	2.0	Taenia	tsol	True		species_specific	99.5	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S151	2.0	Taenia	tsol	True		species_specific	96.0	99.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S152	2.0	Taenia	tsol	True		species_specific	98.4	100.0		True	False	False	True	3.0						OAF, unnamed							
+A	stable group	oaf	S020	6.0	Hydatigera	htae	False		species_specific	94.0	97.0		False	True	False	False	3.0						OAF, unnamed							
+A	stable group	oaf	S060	3.0	Hydatigera	htae	False		species_specific	100.0	100.0		False	True	False	False	3.0						OAF, unnamed							
+A	stable group	oaf	S094	2.0	Hydatigera	htae	False		species_specific	99.8	100.0		False	True	False	False	3.0						OAF, unnamed							
+A	stable group	oaf	S095	2.0	Hydatigera	htae	False		species_specific	99.7	100.0		False	True	False	False	3.0						OAF, unnamed							
+A	stable group	oaf	S097	2.0	Hydatigera	htae	False		species_specific	93.3	97.0		False	True	False	False	3.0						OAF, unnamed							
+A	stable group	oaf	S101	2.0	Hydatigera	htae	False		species_specific	98.1	99.0		False	True	False	False	3.0						OAF, unnamed							
+A	stable group	oaf	S102	2.0	Hydatigera	htae	False		species_specific	99.8	100.0		False	True	False	False	3.0						OAF, unnamed							
+A	stable group	oaf	S104	2.0	Hydatigera	htae	False		species_specific	100.0	100.0		False	True	False	False	4.0						OAF, unnamed							
+A	stable group	oaf	S027	5.0	Echinococcus	egra	False		species_specific	93.4	97.0		False	False	True	False	4.0						OAF, unnamed							
+A	stable group	oaf	S057	3.0	Echinococcus	egra;emul	False		Echinococcus_ge2_species	99.7	100.0		False	False	True	False	4.0						OAF, unnamed							
+A	stable group	oaf	S058	3.0	Echinococcus	emul	False		species_specific	100.0	100.0		False	False	True	False	4.0						OAF, unnamed							
+A	stable group	oaf	S088	2.0	Echinococcus	egra;emul	False		Echinococcus_ge2_species	99.9	100.0		False	False	True	False	4.0						OAF, unnamed							
+A	stable group	oaf	S092	2.0	Echinococcus	egra	False		species_specific	96.6	100.0		False	False	True	False	4.0						OAF, unnamed							
+A	single units	oaf	Tsag__TSAs00073g07692_29-125;Htae__TTAC_0001102501_27-123;Htae__TTAC_0001053901_86-182;Htae__TTAC_0000962501_124-220;Tsol__tsol_wbps_O175_11-108;Htae__TTAC_0000196601_125-207;Emul__EmuJ_000375200_30-126;Htae__TTAC_0000972401_210-305;Htae__TTAC_0000565701_47-139;Htae__TTAC_0000972401_103-198;Htae__TTAC_0000972401_1-91;Htae__TTAC_0001062501_145-231;Emul__EmuJ_000940200_29-125;Htae__TTAC_0000973601_16-109;Tmul__Tm5G011448_36-126;Tasi__TASs00161g08623_31-119;Tmul__Tm5G011857_55-150;Tsag__TSAs00030g04716_55-150;Tasi__TASs00095g07265_55-150;Tsol__tsol_wbps_L105_1-94;Htae__TTAC_0000846701_25-119;Tsol__tsol_wbps_O178_1-85;Tsol__tsol_wbps_O163_20-116;Htae__TTAC_0000226801_34-125;Htae__TTAC_0000299401_43-136;Htae__TTAC_0001119601_2-98;Htae__TTAC_0000465101_48-132;Tsol__tsol_wbps_O162_41-137;Egra__ECG_09675_20-113;Egra__ECG_09681_36-131;Egra__ECG_09674_20-115;Tsol__tsol_wbps_L134_1-96;Tsol__tsol_wbps_L056_9-104	33.0	Echinococcus;Hydatigera;Taenia	egra;emul;htae;tasi;tmul;tsag;tsol	True						True	True	True	True	4.0						OAF, unnamed	single units						
+A	stable group	onca	S030	5.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	94.2	96.0		True	False	False	True	4.0						oncA-like							
+A	stable group	onca	S054	4.0	Taenia	tmul;tsag	False		within_Taenia_ge2_species	93.2	99.0		True	False	False	False	4.0						oncA-like							
+A	stable group	onca	S062	3.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	97.2	99.0		True	False	False	True	4.0						oncA-like							
+A	stable group	onca	S066	3.0	Taenia	tasi;tmul;tsag	False		within_Taenia_ge2_species	99.5	100.0		True	False	False	False	4.0						oncA-like							
+A	stable group	onca	S109	2.0	Taenia	tasi;tmul;tsag	False		within_Taenia_ge2_species	93.0	95.0		True	False	False	False	4.0						oncA-like							
+A	stable group	onca	S111	2.0	Taenia	tasi;tmul;tsag	False		within_Taenia_ge2_species	96.6	100.0		True	False	False	False	4.0						oncA-like							
+A	stable group	onca	S120	2.0	Taenia	tasi;tmul;tsag;tsol	True		within_Taenia_ge2_species	94.5	96.0		True	False	False	True	4.0						oncA-like							
+A	stable group	onca	S122	2.0	Taenia	tasi;tmul;tsag	False		within_Taenia_ge2_species	90.9	96.0		True	False	False	False	4.0						oncA-like							
+A	stable group	onca	S134	2.0	Taenia	tasi;tsol	True		within_Taenia_ge2_species	99.9	100.0		True	False	False	True	4.0						oncA-like							
+A	stable group	onca	S099	2.0	Hydatigera	htae	False		species_specific	96.0	100.0		False	True	False	False	4.0						oncA-like							
+A	single units	onca	Tmul__Tm5G010826_569-649;Tasi__TASs00300g09772_40-123;Tmul__Tm3G007931_54-146;Htae__TTAC_0000384101_22-110;Tasi__TASs00032g04369_8-99;Tmul__Tm7G012508_53-145;Tmul__Tm7G012512_22-115;Tmul__Tm2G007515_30-123;Htae__TTAC_0001153401_22-114;Tasi__TASs00584g10925_330-422;Tasi__TASs00209g09140_125-216;Htae__TTAC_0000556401_99-191;Egra__ECG_09531_137-228;Tasi__TASs00209g09139_429-520;Tasi__TASs00209g09138_535-627;Htae__TTAC_0000533401_25-116;Tmul__Tm4G010482_96-188;Egra__ECG_08382_109-201;Tasi__TASs00445g10510_155-247;Htae__TTAC_0000573301_139-231;Htae__TTAC_0000330101_326-417;Tasi__TASs02846g12955_304-396;Tasi__TASs00209g09140_22-114;Egra__ECG_08140_180-272;Htae__TTAC_0000481301_6-98;Htae__TTAC_0000330101_123-215;Egra__ECG_08135_127-219;Tasi__TASs00584g10924_522-614;Tasi__TASs00445g10510_359-451;Egra__ECG_08131_184-276;Htae__TTAC_0001152501_160-251;Tsol__tsol_wbps_L015_100-192;Tasi__TASs00226g09271_85-175;Egra__ECG_09395_101-193;Tasi__TASs00127g08047_103-194;Tasi__TASs00030g04211_215-306;Htae__TTAC_0000282701_99-191;Tasi__TASs00073g06523_126-217;Htae__TTAC_0000221601_85-174;Htae__TTAC_0001036501_304-393;Htae__TTAC_0000578401_123-235;Htae__TTAC_0000096401_22-114;Tsol__tsol_wbps_O182_5-97;Tmul__Tm7G012548_26-113;Tasi__TASs00056g05809_601-687;Tmul__Tm7G012551_26-115;Tasi__TASs00170g08753_22-110;Tmul__Tm3G009284_78-165;Tmul__Tm3G008444_26-143;Tasi__TASs00073g06523_30-120;Egra__ECG_09531_68-130;Htae__TTAC_0000282701_4-94;Tasi__TASs00209g09139_158-224;Tasi__TASs00209g09138_237-324;Emul__EmuJ_000411000_231-320;Tmul__Tm4G010476_335-397;Htae__TTAC_0000556401_4-93;Egra__ECG_08131_89-178;Tasi__TASs00445g10510_264-353;Tsol__tsol_wbps_L073_44-97;Tsag__TSAs00068g07500_4-94;Egra__ECG_09395_6-96;Tmul__Tm3G007930_30-121;Tsol__tsol_wbps_L009_2-93;Tmul__Tm5G010950_230-321;Htae__TTAC_0000597101_4-94;Htae__TTAC_0001137801_4-95	67.0	Echinococcus;Hydatigera;Taenia	egra;emul;htae;tasi;tmul;tsag;tsol	True						True	True	True	True	4.0						oncA-like	single units						
+A	stable group	generic	S059	3.0	Homo	hsap	False		other_with_non_taeniid	96.8	100.0	hsap	False	False	False	False	4.0						generic FnIII	$\mathit{Homo\ sapiens}$						
+A	stable group	generic	S093	2.0	Homo	hsap	False		other_with_non_taeniid	88.8	96.0	hsap	False	False	False	False	4.0						generic FnIII	$\mathit{Homo\ sapiens}$						
+A	single units	generic	GEN_hsap_HGNC9670_917-1006;GEN_hsap_HGNC2191_536-621;GEN_hsap_HGNC5318_624-709;GEN_hsap_HGNC3778_1995-2079;GEN_hsap_HGNC3778_1450-1534;GEN_hsap_HGNC2701_624-714;GEN_hsap_HGNC19308_896-986;GEN_hsap_HGNC19307_972-1064;GEN_hsap_HGNC1939_917-1011;GEN_hsap_HGNC9672_120-207;GEN_hsap_HGNC12403_20118-20211;GEN_hsap_HGNC12403_14018-14106;GEN_hsap_HGNC13770_849-938;GEN_hsap_HGNC26373_420-511	14.0	Homo	hsap	False					hsap	False	False	False	False	4.0						generic FnIII	single units, $\mathit{Homo\ sapiens}$						
+A	stability criterion																		7.0						80.0	95.0				
+A	summary																										72.0	132.0	518.0	152.0

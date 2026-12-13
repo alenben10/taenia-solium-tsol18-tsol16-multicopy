@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""ONE pre-specified lineage-specificity comparison with like-for-like ascertainment (R3-15). Replaces the block
-of 21 uncorrected Fisher tests (including a circular one) of 10_family_and_antigen.py / module 11.
+"""ONE lineage-specificity comparison, defined in response to review (R3-15), with like-for-like ascertainment.
+Replaces the block of 21 uncorrected Fisher tests (including a circular one) of 10_family_and_antigen.py / module 11
+(that table is withdrawn: results/orthology/superseded/adhesion_enrichment_tests.tsv).
+Round 2 (S3-17): the comparison was defined after round 1, when the same comparison had already been computed by a
+referee; nothing documents that it was fixed before any number was seen, so it is described only as "defined in
+response to review". With two
+events in the test set the odds ratio supports only "no excess". No p-value is computed or written.
 
-Pre-specified (written in workflow/09_orthology/README.md before any number was looked at):
+Definition (workflow/09_orthology/README.md):
   universe   T. solium (WBPS19) genes with >= 1 Pfam-GA domain (results/domains/tsol_wbps.pfam.tsv), minus the
-             members of the oncosphere-antigen family (OAF) and of the oncA-like FnIII group (membership tables
-             --oaf-members / --onca-like, tag tsol_wbps): both groups are DEFINED by lineage, so testing them for
+             members of the oncosphere-antigen family (OAF) and of the oncA-like FnIII group (frozen membership,
+             workflow/lib/family_membership.py, --membership, tag tsol_wbps): both groups are DEFINED by lineage, so testing them for
              lineage-specificity would be circular.
   test set   adhesion-family genes defined by Pfam-GA evidence: a Pfam-GA domain of a non-legacy family of
              config/adhesion_families.tsv (+ workflow/08_adhesome/family_definition_supplement.tsv).
@@ -13,20 +18,23 @@ Pre-specified (written in workflow/09_orthology/README.md before any number was 
   feature    results/orthology/tsol_gene_orthology.tsv phyletic_class_robust in {Tsolium_specific,
              Taenia_specific, taeniid_specific, cestode_specific} ("cestode-specific or narrower"; orthogroup and
              DIAMOND presence agree).
-  statistic  odds ratio with exact conditional 95 % CI and two-sided Fisher exact p. ONE primary comparison:
-             no multiplicity correction.
+  statistic  odds ratio (conditional MLE) with exact conditional 95 % CI, descriptive; no test, no p-value.
 Reported alongside (side by side, descriptive):
   stratum_no_pfam_ga   the same comparison among genes WITHOUT any Pfam-GA domain (adhesion genes = permissive
                        adhesome genes from the per-gene table --adhesome-table, tag tsol_wbps, that have no Pfam-GA
                        domain; same exclusions); shown because ascertainment differs between the strata
   mantel_haenszel      common OR over the two strata (Mantel-Haenszel, Robins-Breslow-Greenland 95 % CI) -- a
-                       stratified summary of the same question, not an additional claim
-Exactly two labelled SECONDARY rows (Holm-adjusted over the two):
-  secondary_excl_OAF_only   as primary, but oncA-like genes stay in the universe (shows what that group adds)
+                       stratified summary of the same question, not an additional claim (no heterogeneity test)
+Exactly two labelled DESCRIPTIVE rows (no test, no adjustment, not read inferentially):
+  secondary_excl_OAF_only   as primary, but oncA-like genes stay in the universe; the oncA-like group is lineage-defined
+                            like the OAF, so this row is circular in the same way and says nothing about adhesion genes
   secondary_strict          test set restricted to strict adhesome genes (in_strict of the per-gene table)
 Deleted (not computed any more): the test including the lineage-defined OAF (circular), comparisons against
 'all other genes' (wrong background), the post-hoc family subsets and the 'no host homologue' features.
-Output: results/orthology/adhesion_enrichment_prespecified.tsv (+ .run.json).
+Outputs: results/orthology/adhesion_enrichment_review_comparison{tag}.tsv (+ .run.json) -- the cleaned table under a
+neutral name (module-09 runs: tag '' and '.membership_round0'); and the same content under the old name
+adhesion_enrichment_prespecified{tag}.tsv (+ .run.json) for workflow/11_integration/05_orthology_recompute.py, which
+reads that name (compatibility copy; to be dropped when module 11 reads the neutral name).
 """
 import argparse
 import hashlib
@@ -37,12 +45,13 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import fisher_exact
 from scipy.stats.contingency import odds_ratio as sp_odds_ratio
 from scipy.stats import norm
 
 R = Path(__file__).resolve().parents[2]
 RES = R / "results/orthology"
+sys.path.insert(0, str(R / "workflow" / "lib"))
+import family_membership as fm  # noqa: E402  (frozen family membership, S3-04)
 LINEAGE = ["Tsolium_specific", "Taenia_specific", "taeniid_specific", "cestode_specific"]
 
 
@@ -59,7 +68,7 @@ def table2x2(test, feature, universe):
 
 
 def or_ci(tab):
-    """Sample OR, exact conditional 95 % CI (scipy), Fisher two-sided p."""
+    """Sample OR, conditional MLE OR and its exact conditional 95 % CI (scipy). No p-value (S3-17)."""
     (a, b), (c, d) = tab
     sample = (a * d) / (b * c) if b * c > 0 else (math.inf if a * d > 0 else math.nan)
     try:
@@ -68,8 +77,7 @@ def or_ci(tab):
         lo, hi, cond = float(ci.low), float(ci.high), float(r.statistic)
     except Exception:
         lo = hi = cond = math.nan
-    p = fisher_exact(tab, alternative="two-sided")[1]
-    return sample, cond, lo, hi, float(p)
+    return sample, cond, lo, hi
 
 
 def mantel_haenszel(tables, alpha=0.05):
@@ -92,14 +100,6 @@ def mantel_haenszel(tables, alpha=0.05):
     return orr, math.exp(math.log(orr) - z * math.sqrt(var)), math.exp(math.log(orr) + z * math.sqrt(var))
 
 
-def holm(ps):
-    """Holm step-down adjusted p-values."""
-    o = np.argsort(ps); m = len(ps); adj = np.empty(m); run = 0.0
-    for k, i in enumerate(o):
-        run = max(run, (m - k) * ps[i]); adj[i] = min(1.0, run)
-    return adj.tolist()
-
-
 def pfam_ga_families(pfam_tsv):
     fam = pd.read_csv(R / "config/adhesion_families.tsv", sep="\t", dtype=str).fillna("")
     fam = fam[fam.tier != "legacy_not_adhesion"]
@@ -120,8 +120,8 @@ def pfam_ga_families(pfam_tsv):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--oaf-members", default=str(R / "results/antigen_family/proteome_family_members.tsv"))
-    ap.add_argument("--onca-like", default=str(R / "results/antigen_family/proteome_oncA_like.tsv"))
+    ap.add_argument("--membership", default="current", choices=fm.VERSIONS,
+                    help="family membership version (frozen loader; round0 = named baseline)")
     ap.add_argument("--adhesome-table", default=None,
                     help="per-gene all-species table (default: canonical results/integrated/work/"
                          "all_species_adhesome_canonical.tsv if present, else data/interpro/adhesome_work/all_species_adhesome_genes.tsv)")
@@ -134,8 +134,8 @@ def main():
     g = pd.read_csv(RES / "tsol_gene_orthology.tsv", sep="\t", usecols=["gene_id", "phyletic_class_robust"],
                     keep_default_na=False).set_index("gene_id")
     has_pfam, adh_pfam = pfam_ga_families(R / "results/domains/tsol_wbps.pfam.tsv")
-    oaf = set(pd.read_csv(a.oaf_members, sep="\t", dtype=str).query("tag == 'tsol_wbps'").gene_id)
-    onca = set(pd.read_csv(a.onca_like, sep="\t", dtype=str).query("tag == 'tsol_wbps'").gene_id)
+    _gs = fm.gene_sets("tsol_wbps", version=a.membership)
+    oaf, onca = _gs["OAF"], _gs["oncA_like"]
     ad = pd.read_csv(adh_p, sep="\t", dtype=str, low_memory=False)
     ad = ad[ad.species_tag == "tsol_wbps"]
     if "removed_from_permissive" in ad.columns:
@@ -151,7 +151,7 @@ def main():
 
     def add(row_id, role, label, test, universe, correction):
         tab = table2x2(test, feat, universe)
-        orr, cond, lo, hi, p = or_ci(tab)
+        orr, cond, lo, hi = or_ci(tab)
         (x, y), (z, w) = tab
         rows.append(dict(row_id=row_id, role=role, comparison=label, feature="phyletic_class_robust cestode-specific or narrower",
                          test_with=x, test_without=y, bg_with=z, bg_without=w,
@@ -159,51 +159,48 @@ def main():
                          odds_ratio_sample=round(orr, 3) if orr == orr else np.nan,
                          odds_ratio_conditional_mle=round(cond, 3) if cond == cond else np.nan,
                          or_ci95_lo=round(lo, 3) if lo == lo else np.nan, or_ci95_hi=round(hi, 3) if hi == hi else np.nan,
-                         fisher_p_two_sided=p, multiplicity=correction))
+                         reading=correction))
         return tab
-    t1 = add("primary", "primary (pre-specified; 1 comparison, no correction needed)",
+    t1 = add("primary", "primary (one comparison defined in response to review; descriptive: odds ratio and exact 95 % CI, no test)",
              "Pfam-GA stratum: adhesion-family genes by Pfam-GA evidence vs all other Pfam-GA genes; OAF and oncA-like removed",
-             ap_, pf & ~isoaf & ~isonca, "none (single primary comparison)")
+             ap_, pf & ~isoaf & ~isonca, "two events in the test set: supports only 'no excess'")
     t2 = add("stratum_no_pfam_ga", "descriptive (second ascertainment stratum)",
              "no-Pfam-GA stratum: permissive adhesome genes without any Pfam-GA domain vs all other genes without Pfam-GA; OAF and oncA-like removed",
-             nopf_adh, ~pf & ~isoaf & ~isonca, "descriptive; p not interpreted")
+             nopf_adh, ~pf & ~isoaf & ~isonca, "descriptive (differently ascertained stratum)")
     mh, mlo, mhi = mantel_haenszel([t1, t2])
-    from statsmodels.stats.contingency_tables import StratifiedTable
-    bd = StratifiedTable([np.array(t1), np.array(t2)]).test_equal_odds()
     rows.append(dict(row_id="mantel_haenszel", role="stratified summary of the primary question (not an additional claim)",
-                     comparison=("Mantel-Haenszel common OR over the Pfam-GA and no-Pfam-GA strata (RBG 95 % CI); "
-                                 + (f"strata heterogeneous (Breslow-Day p = {bd.pvalue:.2g}), so the common OR is NOT a "
-                                    "meaningful single summary: read the strata separately" if bd.pvalue < 0.05 else
-                                    f"Breslow-Day p = {bd.pvalue:.2g} (no evidence of heterogeneity with these counts), but "
-                                    "the strata are differently ascertained: read them separately")),
+                     comparison=("Mantel-Haenszel common OR over the Pfam-GA and no-Pfam-GA strata (RBG 95 % CI); the strata "
+                                 "are differently ascertained: read them separately (no heterogeneity test is reported)"),
                      feature="phyletic_class_robust cestode-specific or narrower",
                      odds_ratio_sample=round(mh, 3), or_ci95_lo=round(mlo, 3), or_ci95_hi=round(mhi, 3),
-                     multiplicity="none"))
-    add("secondary_excl_OAF_only", "secondary (labelled; shows the oncA-like contribution)",
-        "Pfam-GA stratum, OAF removed but oncA-like genes kept", ap_, pf & ~isoaf, "Holm over the 2 secondaries")
-    add("secondary_strict", "secondary (labelled; strict adhesome)",
+                     reading="not a summary claim"))
+    add("secondary_excl_OAF_only", "labelled descriptive row: oncA-like genes kept (lineage-defined group; not read inferentially)",
+        "Pfam-GA stratum, OAF removed but oncA-like genes kept", ap_, pf & ~isoaf,
+        "descriptive only; circular like the OAF test (the oncA-like group is lineage-defined); no test")
+    add("secondary_strict", "labelled descriptive row: strict adhesome",
         "Pfam-GA stratum: strict adhesome genes with Pfam-GA adhesion-family evidence vs all other Pfam-GA genes; OAF and oncA-like removed",
-        ap_ & st_, pf & ~isoaf & ~isonca, "Holm over the 2 secondaries")
+        ap_ & st_, pf & ~isoaf & ~isonca, "descriptive only; no test")
     T = pd.DataFrame(rows)
-    sec = T.row_id.str.startswith("secondary")
-    T["p_adjusted"] = np.nan
-    T.loc[sec, "p_adjusted"] = holm(T.loc[sec, "fisher_p_two_sided"].tolist())
-    T.loc[T.row_id == "primary", "p_adjusted"] = T.loc[T.row_id == "primary", "fisher_p_two_sided"]
-    T["n_comparisons_made"] = "1 primary + 2 secondary (+ 1 descriptive stratum, 1 MH summary)"
-    T.to_csv(RES / f"adhesion_enrichment_prespecified{tag}.tsv", sep="\t", index=False)
+    T["n_comparisons_made"] = ("1 comparison defined in response to review + 2 labelled descriptive rows "
+                               "(+ 1 descriptive stratum, 1 MH summary); no tests, no p-values")
+    outs = ["adhesion_enrichment_prespecified"]                  # compatibility name (read by module 11)
+    if tag in ("", ".membership_round0"):
+        outs.insert(0, "adhesion_enrichment_review_comparison")  # neutral name (module-09 runs)
+    for o in outs:
+        T.to_csv(RES / f"{o}{tag}.tsv", sep="\t", index=False)
     # reviewer's variant for the record (permissive adhesome restricted to genes with any Pfam-GA domain)
     rv = {}
     for lab, ts in (("excl_OAF", S(perm) & pf & ~isoaf), ("excl_OAF_and_oncA_like", S(perm) & pf & ~isoaf & ~isonca)):
         uni = pf & ~isoaf if lab == "excl_OAF" else pf & ~isoaf & ~isonca
         tab = table2x2(ts, feat, uni)
         rv[lab] = dict(table=tab, odds_ratio_sample=round(or_ci(tab)[0], 3))
-    rel = lambda p_: str(Path(p_).resolve().relative_to(R)) if str(Path(p_).resolve()).startswith(str(R)) else str(p_)  # noqa: E731
-    json.dump(dict(script=str(Path(__file__).relative_to(R)), adhesome_table=str(adh_p.relative_to(R)), adhesome_table_md5=md5(adh_p),
-                   oaf_members=rel(a.oaf_members), oaf_members_md5=md5(a.oaf_members), onca_like=rel(a.onca_like),
-                   onca_like_md5=md5(a.onca_like), n_oaf_tsol=len(oaf), n_onca_tsol=len(onca),
+    run_info = dict(script=str(Path(__file__).relative_to(R)), adhesome_table=str(adh_p.relative_to(R)), adhesome_table_md5=md5(adh_p),
+                   family_membership=fm.provenance(a.membership), n_oaf_tsol=len(oaf), n_onca_tsol=len(onca),
                    n_oaf_and_onca_overlap=len(oaf & onca),
-                   reviewer_variant_permissive_adhesome_restricted_to_pfam_ga_genes=rv),
-              open(RES / f"adhesion_enrichment_prespecified{tag}.run.json", "w"), indent=1)
+                   reviewer_variant_permissive_adhesome_restricted_to_pfam_ga_genes=rv,
+                    status="one comparison defined in response to review (R3-15; S3-17); descriptive; no p-values")
+    for o in outs:
+        json.dump(run_info, open(RES / f"{o}{tag}.run.json", "w"), indent=1)
     print(T.drop(columns=["comparison", "feature", "n_comparisons_made"]).to_string(), file=sys.stderr)
     print(json.dumps(rv), file=sys.stderr)
 

@@ -25,6 +25,9 @@ RW = ROOT / "data/antigen_family/r1_recall"
 # is the subfamily of its best core seed (round-0 schema) or, for the round-1 schema, of its best
 # full-length HMM (column full_hmm_best).
 import os
+import sys  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))  # workflow/lib
+import adhesome_paths as _ap  # noqa: E402  (conda prefix + env names from config/paths.yml, S3-23)
 R0 = ROOT / "data/antigen_family/round0_snapshot/results_antigen_family"
 MEMBERS = Path(os.environ.get("OAF_MEMBERS", R0 / "proteome_family_members.tsv"))
 ONCA_LIKE = Path(os.environ.get("OAF_ONCA_LIKE", R0 / "proteome_oncA_like.tsv"))
@@ -115,7 +118,7 @@ def tblout(p):
 
 # ---- LG model --------------------------------------------------------------------------------------
 AA = "ARNDCQEGHILKMFPSTWYV"
-LG_DAT = Path(os.path.join(os.environ.get("ADHESOME_CONDA_BASE") or os.path.dirname(os.path.dirname(os.environ["CONDA_EXE"])), "envs/adhesome-antigen/dat/lg.dat"))  # PAML 4.10.7 copy of LG (Le & Gascuel 2008)
+LG_DAT = Path(os.path.join(_ap.env_prefix("adhesome-antigen"), "dat/lg.dat"))  # PAML 4.10.7 copy of LG (Le & Gascuel 2008)
 
 
 class LG:

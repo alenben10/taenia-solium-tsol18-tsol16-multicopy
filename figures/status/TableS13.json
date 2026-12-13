@@ -1,0 +1,71 @@
+{
+ "product_id": "TableS13",
+ "kind": "table",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "structure_verdict",
+   "path": "results/structure/verdict.tsv",
+   "kind": "tsv",
+   "sha256": "8847820a7932ae524553c2fa949d0cb5c41c658e0a89b2cb7146a9c28b8fba28",
+   "mtime": "2026-12-13T10:52:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/15_structure/06_calibrate_verdict.py"
+  },
+  {
+   "name": "structure_plddt_counts",
+   "path": "results/structure/plddt_filter_counts.tsv",
+   "kind": "tsv",
+   "sha256": "b546f4e8f298501cb6f878875a964e13aaf57784aae11d5a9c48074995587ed7",
+   "mtime": "2026-12-13T10:52:25-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/15_structure/05_compare.py"
+  },
+  {
+   "name": "structure_calibration",
+   "path": "results/structure/calibration.tsv",
+   "kind": "tsv",
+   "sha256": "ec845bb6ffa4d68ccc0df309c172e46337152d072eac4d223cfcfaec42c46227",
+   "mtime": "2026-12-13T10:52:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/15_structure/06_calibrate_verdict.py"
+  },
+  {
+   "name": "structure_candidates",
+   "path": "results/structure/candidate_units.tsv",
+   "kind": "tsv",
+   "sha256": "c081ebefff2533f4a9eedcbd55ce2d8e37fabd7af92cc1c6653962859e4d7503",
+   "mtime": "2026-12-13T10:52:39-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/15_structure/06_calibrate_verdict.py"
+  }
+ ],
+ "notes": [
+  "TableS13: wording check: figstyle.wording.check_text; names: figstyle.names (species) + nomenclature_synonyms.tsv (gene, transcript and protein names); key numbers: figstyle.numbers"
+ ],
+ "report_gates": [],
+ "script": "workflow/18_figures/tables/ts_structure.py",
+ "time": "2026-12-13T11:20:13-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "tables",
+ "outputs": [
+  "tables/TableS13.docx",
+  "tables/TableS13.lint.json",
+  "tables/TableS13.md",
+  "tables/TableS13_A.tsv",
+  "tables/TableS13_B.tsv",
+  "tables/TableS13_C.tsv"
+ ],
+ "superseded": []
+}

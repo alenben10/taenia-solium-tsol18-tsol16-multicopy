@@ -1,0 +1,15 @@
+
+--- stderr ---
+WARNING stale input intron_support_by_stage: results/expression/splice_evidence/intron_support_by_stage.tsv modified 2026-12-12T07:47:34-05:00, older than freeze freeze2 (created 2026-12-13T05:44:03-05:00) (FIG_DRAFT=1: loaded; the product goes to draft)
+WARNING stale input xsp_family_stage: results/xspecies_expression/fig_family_stage_data.tsv modified 2026-12-12T08:17:43-05:00, older than not_before 2026-12-12T13:33:40-05:00; results/xspecies_expression/fig_family_stage_data.tsv modified 2026-12-12T08:17:43-05:00, older than freeze freeze2 (created 2026-12-13T05:44:03-05:00) (FIG_DRAFT=1: loaded; the product goes to draft)
+Traceback (most recent call last):
+  File "REPO/workflow/18_figures/figio.py", line 716, in main_guard
+    rv = main_callable()
+         ^^^^^^^^^^^^^^^
+  File "REPO/workflow/18_figures/fig6_stage.py", line 611, in main
+    b, stages = data_b(mem_t, names, sel, mie, isb, samples)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "REPO/workflow/18_figures/fig6_stage.py", line 331, in data_b
+    if int(s_.n_introns) == 0:
+       ^^^^^^^^^^^^^^^^^
+ValueError: cannot convert float NaN to integer

@@ -1,0 +1,29 @@
+panel	species	gene	stage	log2_tpm_plus_1	n_libraries
+expression	tmul	Tm18	oncosphere	5.6	1
+expression	tmul	Tm16	oncosphere	2.7	1
+expression	tmul	TmJ_000412	oncosphere	7.2	1
+expression	tmul	Tm18	protoscolex	8.1	1
+expression	tmul	Tm16	protoscolex	7.9	1
+expression	tmul	TmJ_000412	protoscolex	4.2	1
+expression	tmul	Tm18	cyst_wall	7.0	1
+expression	tmul	Tm16	cyst_wall	0.0	1
+expression	tmul	TmJ_000412	cyst_wall	2.7	1
+expression	tmul	Tm18	adult_scolex_neck	2.0	1
+expression	tmul	Tm16	adult_scolex_neck	7.4	1
+expression	tmul	TmJ_000412	adult_scolex_neck	2.5	1
+expression	emul	EM95	oncosphere_nonactivated	2.3	2
+expression	emul	EmuJ_000851	oncosphere_nonactivated	9.0	2
+expression	emul	EmuJ_000302	oncosphere_nonactivated	1.9	2
+expression	emul	EM95	oncosphere_activated	4.0	1
+expression	emul	EmuJ_000851	oncosphere_activated	7.1	1
+expression	emul	EmuJ_000302	oncosphere_activated	1.4	1
+expression	emul	EM95	metacestode_cultured	4.5	1
+expression	emul	EmuJ_000851	metacestode_cultured	5.6	1
+expression	emul	EmuJ_000302	metacestode_cultured	5.5	1
+expression	emul	EM95	metacestode_4wk_in_vivo		0
+expression	emul	EmuJ_000851	metacestode_4wk_in_vivo		0
+expression	emul	EmuJ_000302	metacestode_4wk_in_vivo		0
+expression	egra	EG95	oncosphere_activated	0.3	1
+expression	egra	EgrG_000763	oncosphere_activated	4.2	1
+expression	egra	EG95	adult	4.6	1
+expression	egra	EgrG_000763	adult	8.3	1

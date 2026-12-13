@@ -1,0 +1,112 @@
+{
+ "product_id": "FigS8",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "window_ratio_hist",
+   "path": "results/read_based/fig_window_ratio_hist_data.tsv",
+   "kind": "tsv",
+   "sha256": "f7ae5701f5225d5e62929c3db0a4bcec5bad37543e0b8b344316742bbe5ae2a3",
+   "mtime": "2026-12-13T10:45:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "collapsed_summary",
+   "path": "results/read_based/collapsed_summary.tsv",
+   "kind": "tsv",
+   "sha256": "2d262a563d9c5a28818505d37276d60f23fa12d37ab244516283f4d485bfa1fe",
+   "mtime": "2026-12-13T10:45:18-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/13_genomewide_scan.py"
+  },
+  {
+   "name": "collapsed_by_class",
+   "path": "results/read_based/r2_collapsed_composition.tsv",
+   "kind": "tsv",
+   "sha256": "7052a6143782ad86b38a9dc0df60b49825fa1cdb3883d0624187954a689ea0e4",
+   "mtime": "2026-12-13T10:48:34-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/59_collapsed_composition.py (WP2-B, B1; S1-07)"
+  },
+  {
+   "name": "kmer_spectrum_histo",
+   "path": "results/read_based/r2_kmer_spectrum_histo.tsv",
+   "kind": "tsv",
+   "sha256": "be993e7ad6f3b6ab85b57c5c3fe719e5a2f4b4e0f3d34ec6ae0218ebf8006547",
+   "mtime": "2026-12-13T10:48:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/58_kmer_spectra_summary.py (WP2-B, S1-03 b, c)"
+  },
+  {
+   "name": "kmer_spectrum_summary",
+   "path": "results/read_based/r2_kmer_spectrum_summary.tsv",
+   "kind": "tsv",
+   "sha256": "b822d0e67b813732d443ceed143d9d6f4073d786852eefbfade6c292e7d3c91d",
+   "mtime": "2026-12-13T10:48:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/58_kmer_spectra_summary.py (WP2-B, S1-03 b, c)"
+  },
+  {
+   "name": "genomescope_fits",
+   "path": "results/read_based/r2_genomescope_fits.tsv",
+   "kind": "tsv",
+   "sha256": "151f00d2ecd95ef8c9e9e113852e12a8dccaabef6480cbbbf70edc54f578b5f5",
+   "mtime": "2026-12-13T10:48:29-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/58_kmer_spectra_summary.py (WP2-B)"
+  },
+  {
+   "name": "key_numbers_r2_reads",
+   "path": "results/read_based/r2_key_numbers.tsv",
+   "kind": "tsv",
+   "sha256": "f61cd0d8dbcd6dd6b83349c137115054ce0ac4cb5d79bc49c8a7bd7eafb8e36d",
+   "mtime": "2026-12-13T10:51:49-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": false,
+   "producer": "workflow/12_reads/90_r2_key_numbers.py"
+  }
+ ],
+ "notes": [
+  "genome sizes equal to tables/Table2_C.tsv; collapsed shares equal to tables/Table2_B.tsv"
+ ],
+ "report_gates": [
+  {
+   "team": "reads_locus",
+   "path": "reviews/round2/implementation/team_reads_locus.md",
+   "present": true,
+   "sha256": "c642b79a825326de5a12888cd02982a9a7da4114c45c55e0cc35ca64c04f4a84",
+   "mtime": "2026-12-13T05:10:25-05:00"
+  }
+ ],
+ "script": "workflow/18_figures/figS_genome_collapse.py",
+ "time": "2026-12-13T11:19:21-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS8.lint.json",
+  "figures/final/FigS8.pdf",
+  "figures/final/FigS8.png",
+  "figures/final/FigS8.svg",
+  "figures/final/FigS8.tif",
+  "figures/final/FigS8_data.tsv"
+ ],
+ "superseded": []
+}

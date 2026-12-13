@@ -1,0 +1,17 @@
+key	value
+archive	adhesome_smoke_bundle.tar.xz
+default_location	data/smoke/adhesome_smoke_bundle.tar.xz
+archive_bytes	139170648
+archive_sha256	5b83d84267310a50dc41c698c935a7de40599dfa9af16f4a0fecc0ede9e70b85
+n_input_files	388
+input_bytes_uncompressed	512237730
+n_input_dirs	42
+n_code_files	72
+cut_source	T0 snapshot inputs (2026-12-12 13:24) + data/ unchanged since T0 + current workflow/ and config/ (freeze1)
+cut_git_head	db8a989
+cut_freeze	freeze1
+cut_date	2026-12-12T15:23:01-05:00
+cut_python	3.11.18
+cut_run_exit	1
+cut_run_seconds	38
+command	bash workflow/11_integration/run_all.sh --outdir <empty temp dir> --skip-mapping

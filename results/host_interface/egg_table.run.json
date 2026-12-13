@@ -23,10 +23,25 @@
    "share_of_strict_secreted_genes": 0.0
   }
  },
+ "fragment_genes_not_called": {
+  "freeze_id": "freeze2",
+  "genes": [
+   "TsM_000085200",
+   "TsM_000120000",
+   "TsM_000501100",
+   "TsM_000551300"
+  ],
+  "in_egg_table": [
+   "TsM_000120000",
+   "TsM_000501100",
+   "TsM_000551300"
+  ],
+  "rule": "frozen sp_gpi_topology_call_r2 == not_called_fragment"
+ },
  "inputs": {
   "annotation": {
    "exists": true,
-   "md5": "7e8d0a41737b7c9831ffc9e5e3e80b69",
+   "md5": "d6805495b96553923902ac2532e4e89d",
    "path": "results/orthology/tsol_gene_annotation_genomewide.tsv"
   },
   "bam_evidence_SRR14668032": {
@@ -44,15 +59,14 @@
    "md5": "",
    "path": "none"
   },
-  "oaf_members": {
-   "exists": true,
-   "md5": "623911b97e9646362afb29b4752c0f08",
-   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_family_members.tsv"
-  },
-  "onca_like": {
-   "exists": true,
-   "md5": "4b795ba9a2ea1cd4996f66435fb44064",
-   "path": "data/orthology/membership_inputs/r1_20261212T0026/proteome_oncA_like.tsv"
+  "family_membership": {
+   "created": "2026-12-13T05:44:03-05:00",
+   "freeze_id": "freeze2",
+   "loci_sha256": "5f08f99c53dcda915843e1b7765e18736769f14d5907db6e301abe46f04bf99c",
+   "path": "config/frozen/family_membership.tsv",
+   "sets_sha256": "1f540b8fd157c14bc4d7c87693d25543a96f5ed7c892005602940216760cbb7d",
+   "sha256": "7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549",
+   "version": "current"
   },
   "panel_membership": {
    "exists": true,
@@ -67,13 +81,13 @@
  },
  "n_multilabel_oaf_and_oncA_like_tsol": 3,
  "n_secreted_or_gpi": 48,
- "n_tm_flagged": 155,
+ "n_tm_flagged": 153,
  "reviewer_reproduction": {
   "lenient_no_count_floor": 496,
   "lenient_no_count_floor_deepsig_sp": 27,
   "lenient_no_count_floor_deepsig_sp_outside_adhesome": 20,
   "strict_no_count_floor": 122,
-  "strict_no_count_floor_in_adhesome": 11
+  "strict_no_count_floor_in_adhesome": 10
  },
  "rule": {
   "discordance": {

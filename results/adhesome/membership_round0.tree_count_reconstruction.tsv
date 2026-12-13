@@ -1526,15 +1526,15 @@ fn3	strict	mcor	tip	N5	mcor	26.0	1		26	26	26	0.0
 fn3	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		26	26	26	0.0
 fn3	strict	hmic	tip	N6	hmic	24.0	1		24	24	24	-2.0
 fn3	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		26	26	31	0.0
-fn3	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		27	27	33	1.0
-fn3	strict	htae	tip	N9	htae	33.0	1		33	33	33	6.0
-fn3	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		27	27	33	0.0
-fn3	strict	tsol_wbps	tip	N10	tsol_wbps	27.0	1		27	27	27	0.0
-fn3	strict	N11	internal	N10	tasi,tmul,tsag		1		68	68	72	41.0
-fn3	strict	tmul	tip	N11	tmul	78.0	1		78	78	78	10.0
-fn3	strict	N12	internal	N11	tasi,tsag		1		68	68	72	0.0
-fn3	strict	tsag	tip	N12	tsag	68.0	1		68	68	68	0.0
-fn3	strict	tasi	tip	N12	tasi	72.0	1		72	72	72	4.0
+fn3	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		26	26	32	0.0
+fn3	strict	htae	tip	N9	htae	32.0	1		32	32	32	6.0
+fn3	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		26	26	32	0.0
+fn3	strict	tsol_wbps	tip	N10	tsol_wbps	25.0	1		25	25	25	-1.0
+fn3	strict	N11	internal	N10	tasi,tmul,tsag		1		67	67	70	41.0
+fn3	strict	tmul	tip	N11	tmul	76.0	1		76	76	76	9.0
+fn3	strict	N12	internal	N11	tasi,tsag		1		67	67	70	0.0
+fn3	strict	tsag	tip	N12	tsag	67.0	1		67	67	67	0.0
+fn3	strict	tasi	tip	N12	tasi	70.0	1		70	70	70	3.0
 fn3	strict	N8	internal	N7	egra,emul		1		26	26	31	0.0
 fn3	strict	emul	tip	N8	emul	17.0	1		17	17	17	-9.0
 fn3	strict	egra	tip	N8	egra	31.0	1		31	31	31	5.0
@@ -1634,15 +1634,15 @@ fn3_excl_onco_antigen	strict	mcor	tip	N5	mcor	26.0	1		26	26	26	0.0
 fn3_excl_onco_antigen	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		24	24	24	-2.0
 fn3_excl_onco_antigen	strict	hmic	tip	N6	hmic	24.0	1		24	24	24	0.0
 fn3_excl_onco_antigen	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		15	12	15	-9.0
-fn3_excl_onco_antigen	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		15	12	15	0.0
-fn3_excl_onco_antigen	strict	htae	tip	N9	htae	12.0	1		12	12	12	-3.0
-fn3_excl_onco_antigen	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		15	12	15	0.0
-fn3_excl_onco_antigen	strict	tsol_wbps	tip	N10	tsol_wbps	12.0	1		12	12	12	-3.0
-fn3_excl_onco_antigen	strict	N11	internal	N10	tasi,tmul,tsag		1		33	33	38	18.0
-fn3_excl_onco_antigen	strict	tmul	tip	N11	tmul	41.0	1		41	41	41	8.0
-fn3_excl_onco_antigen	strict	N12	internal	N11	tasi,tsag		1		33	33	38	0.0
-fn3_excl_onco_antigen	strict	tsag	tip	N12	tsag	38.0	1		38	38	38	5.0
-fn3_excl_onco_antigen	strict	tasi	tip	N12	tasi	33.0	1		33	33	33	0.0
+fn3_excl_onco_antigen	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		15	11	15	0.0
+fn3_excl_onco_antigen	strict	htae	tip	N9	htae	11.0	1		11	11	11	-4.0
+fn3_excl_onco_antigen	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		15	11	15	0.0
+fn3_excl_onco_antigen	strict	tsol_wbps	tip	N10	tsol_wbps	10.0	1		10	10	10	-5.0
+fn3_excl_onco_antigen	strict	N11	internal	N10	tasi,tmul,tsag		1		31	31	37	16.0
+fn3_excl_onco_antigen	strict	tmul	tip	N11	tmul	39.0	1		39	39	39	8.0
+fn3_excl_onco_antigen	strict	N12	internal	N11	tasi,tsag		1		31	31	37	0.0
+fn3_excl_onco_antigen	strict	tsag	tip	N12	tsag	37.0	1		37	37	37	6.0
+fn3_excl_onco_antigen	strict	tasi	tip	N12	tasi	31.0	1		31	31	31	0.0
 fn3_excl_onco_antigen	strict	N8	internal	N7	egra,emul		1		15	12	15	0.0
 fn3_excl_onco_antigen	strict	emul	tip	N8	emul	12.0	1		12	12	12	-3.0
 fn3_excl_onco_antigen	strict	egra	tip	N8	egra	15.0	1		15	15	15	0.0
@@ -1661,13 +1661,13 @@ fn3_excl_oaf_and_oncA_like	strict	mcor	tip	N5	mcor	26.0	1		26	26	26	0.0
 fn3_excl_oaf_and_oncA_like	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		24	24	24	-2.0
 fn3_excl_oaf_and_oncA_like	strict	hmic	tip	N6	hmic	24.0	1		24	24	24	0.0
 fn3_excl_oaf_and_oncA_like	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		13	12	13	-11.0
-fn3_excl_oaf_and_oncA_like	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		13	11	13	0.0
-fn3_excl_oaf_and_oncA_like	strict	htae	tip	N9	htae	11.0	1		11	11	11	-2.0
-fn3_excl_oaf_and_oncA_like	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		13	11	13	0.0
-fn3_excl_oaf_and_oncA_like	strict	tsol_wbps	tip	N10	tsol_wbps	11.0	1		11	11	11	-2.0
-fn3_excl_oaf_and_oncA_like	strict	N11	internal	N10	tasi,tmul,tsag		1		28	28	30	15.0
-fn3_excl_oaf_and_oncA_like	strict	tmul	tip	N11	tmul	31.0	1		31	31	31	3.0
-fn3_excl_oaf_and_oncA_like	strict	N12	internal	N11	tasi,tsag		1		28	28	30	0.0
+fn3_excl_oaf_and_oncA_like	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		13	10	13	0.0
+fn3_excl_oaf_and_oncA_like	strict	htae	tip	N9	htae	10.0	1		10	10	10	-3.0
+fn3_excl_oaf_and_oncA_like	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		13	10	13	0.0
+fn3_excl_oaf_and_oncA_like	strict	tsol_wbps	tip	N10	tsol_wbps	10.0	1		10	10	10	-3.0
+fn3_excl_oaf_and_oncA_like	strict	N11	internal	N10	tasi,tmul,tsag		1		28	28	29	15.0
+fn3_excl_oaf_and_oncA_like	strict	tmul	tip	N11	tmul	29.0	1		29	29	29	1.0
+fn3_excl_oaf_and_oncA_like	strict	N12	internal	N11	tasi,tsag		1		28	28	29	0.0
 fn3_excl_oaf_and_oncA_like	strict	tsag	tip	N12	tsag	30.0	1		30	30	30	2.0
 fn3_excl_oaf_and_oncA_like	strict	tasi	tip	N12	tasi	28.0	1		28	28	28	0.0
 fn3_excl_oaf_and_oncA_like	strict	N8	internal	N7	egra,emul		1		13	12	13	0.0
@@ -1688,15 +1688,15 @@ ALL_ADHESOME	strict	mcor	tip	N5	mcor	144.0	1		144	144	144	0.0
 ALL_ADHESOME	strict	N6	internal	N5	egra,emul,hmic,htae,tasi,tmul,tsag,tsol_wbps		1		144	144	144	0.0
 ALL_ADHESOME	strict	hmic	tip	N6	hmic	133.0	1		133	133	133	-11.0
 ALL_ADHESOME	strict	N7	internal	N6	egra,emul,htae,tasi,tmul,tsag,tsol_wbps		1		144	144	146	0.0
-ALL_ADHESOME	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		155	155	156	11.0
-ALL_ADHESOME	strict	htae	tip	N9	htae	156.0	1		156	156	156	1.0
-ALL_ADHESOME	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		155	155	156	0.0
-ALL_ADHESOME	strict	tsol_wbps	tip	N10	tsol_wbps	155.0	1		155	155	155	0.0
-ALL_ADHESOME	strict	N11	internal	N10	tasi,tmul,tsag		1		190	190	196	35.0
-ALL_ADHESOME	strict	tmul	tip	N11	tmul	205.0	1		205	205	205	15.0
-ALL_ADHESOME	strict	N12	internal	N11	tasi,tsag		1		190	190	196	0.0
-ALL_ADHESOME	strict	tsag	tip	N12	tsag	190.0	1		190	190	190	0.0
-ALL_ADHESOME	strict	tasi	tip	N12	tasi	196.0	1		196	196	196	6.0
+ALL_ADHESOME	strict	N9	internal	N7	htae,tasi,tmul,tsag,tsol_wbps		1		153	153	155	9.0
+ALL_ADHESOME	strict	htae	tip	N9	htae	155.0	1		155	155	155	2.0
+ALL_ADHESOME	strict	N10	internal	N9	tasi,tmul,tsag,tsol_wbps		1		153	153	155	0.0
+ALL_ADHESOME	strict	tsol_wbps	tip	N10	tsol_wbps	153.0	1		153	153	153	0.0
+ALL_ADHESOME	strict	N11	internal	N10	tasi,tmul,tsag		1		189	189	194	36.0
+ALL_ADHESOME	strict	tmul	tip	N11	tmul	203.0	1		203	203	203	14.0
+ALL_ADHESOME	strict	N12	internal	N11	tasi,tsag		1		189	189	194	0.0
+ALL_ADHESOME	strict	tsag	tip	N12	tsag	189.0	1		189	189	189	0.0
+ALL_ADHESOME	strict	tasi	tip	N12	tasi	194.0	1		194	194	194	5.0
 ALL_ADHESOME	strict	N8	internal	N7	egra,emul		1		144	144	146	0.0
 ALL_ADHESOME	strict	emul	tip	N8	emul	130.0	1		130	130	130	-14.0
 ALL_ADHESOME	strict	egra	tip	N8	egra	146.0	1		146	146	146	2.0

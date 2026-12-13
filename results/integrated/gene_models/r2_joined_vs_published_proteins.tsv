@@ -1,0 +1,15 @@
+model_id	record	record_protein_length	model_protein_length	model_status	aligned_residues	identical	identity	record_start_in_model	differences_record_pos_model
+r2:TsM_000120000:3prime_fragment_FnIII_tail	GU338867.1	139	135	fragment_3prime	135	134	0.9926	-3	I92T
+r2:TsM_000501100:3prime_fragment	AF267115.1	253	73	fragment_3prime	73	73	1	-179	none
+r2:TsM_000501100:3prime_fragment	AF267121.1	152	73	fragment_3prime	73	73	1	-78	none
+r2:TsM_000501100:3prime_fragment	AF267123.1	253	73	fragment_3prime	73	73	1	-179	none
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	AF267119.1	152	252	completed_from_other_assembly	152	128	0.8421	101	M1T;S3T;Q4A;L5N;C6L;L7G;I8E;L9N;L10T;V11T;T12I;S13V;V14L;L15R;A16K;L17T;D18I;Y19H;R20T;E21P;S22A;I23N;S24G;F144L
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	AF267124.1	252	252	completed_from_other_assembly	252	251	0.996	1	F244L
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	AY379478.1	152	252	completed_from_other_assembly	152	128	0.8421	101	M1T;S3T;Q4A;L5N;C6L;L7G;I8E;L9N;L10T;V11T;T12I;S13V;V14L;L15R;A16K;L17T;D18I;Y19H;R20T;E21P;S22A;I23N;S24G;N50D
+r2:TsM_001089500:completed_from_tsol_mex_MIEF01007009.1	AY379479.1	152	252	completed_from_other_assembly	152	129	0.8487	101	M1T;S3T;Q4A;L5N;C6L;L7G;I8E;L9N;L10T;V11T;T12I;S13V;V14L;L15R;A16K;L17T;D18I;Y19H;R20T;E21P;S22A;I23N;S24G
+r2:joined:L028_5prime+TsM_000120000:GU338867_type	GU338867.1	139	440	joined_5prime_unresolved	139	138	0.9928	302	I92T
+r2:joined:L119+TsM_000501100:TSO45-1C_form	AF267122.1	55	55	joined_complete	55	54	0.9818	1	K20E
+r2:joined:L119+TsM_000501100:TSO45-1C_form	AF525461.1	55	55	joined_complete	55	53	0.9636	1	K20E;C24R
+r2:joined:TsM_000085200+TsM_000120000:GU338867_type	GU338867.1	139	326	joined_5prime_unresolved	139	138	0.9928	188	I92T
+r2:tsol_wbps:L119:5prime_fragment_SP_FnIII	AF267115.1	253	124	fragment_5prime	124	122	0.9839	1	K20E;K91E
+r2:tsol_wbps:L119:5prime_fragment_SP_FnIII	AF267123.1	253	124	fragment_5prime	124	122	0.9839	1	K20E;K91E

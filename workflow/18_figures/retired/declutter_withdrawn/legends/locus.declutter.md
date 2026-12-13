@@ -1,0 +1,5 @@
+**The *TSOL18* locus of *Taenia solium*: read depth, junctions and a compatible arrangement**
+
+(A) Read depth along contig_01408 of WBPS19 in 200-bp windows, relative to single-copy depth (dashed line), in two of the five libraries usable for depth; light grey band, the {num:r2read_tsol18_unit_length_bp}-bp unit; *TSOL18* as exon–intron glyph. All five libraries, the four assemblies, GC and every junction: {ref:s_locus_detail}; other loci and libraries: {ref:s_contigs}, {ref:s_depth_other_loci}, {ref:s_library_gc}.
+(B) One split-read junction of each class in the Peruvian genotype 1 paired-end library (the one with most reads; copies per haploid genome: {ref:ts_junctions}).
+(C) Two inverted arms of units joined head to tail, a flank at each outer end; //, more units (number not drawn); white, partial unit ends; dotted box, spacer; light grey, continuing contig. Compatible with every junction, k-mer and read-pair count; arm sizes and order not resolved. Not to scale; the locus is not one array with one flank.

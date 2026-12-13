@@ -7,7 +7,7 @@
 # Output: results/expression/antigen_locus_vs_mRNA_rpm.tsv  (reads per million read pairs)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/adhesome-quant/bin}"; export PATH="$ENVBIN:$PATH"
+ENVBIN="${ENVBIN:-${ADHESOME_CONDA_BASE:-$(conda info --base)}/envs/${ADHESOME_ENV_ADHESOME_QUANT:-adhesome-quant}/bin}"; export PATH="$ENVBIN:$PATH"
 D="$ROOT/data/rnaseq"; W="$D/antigen_locus_check"; mkdir -p "$W"
 cat > "$W/loci.bed" <<'BED'
 pathogen_TSM_contig_01408	843	4132	TSOL18_TsM_000390400_locus

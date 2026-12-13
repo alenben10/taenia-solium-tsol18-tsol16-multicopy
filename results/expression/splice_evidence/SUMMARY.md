@@ -10,11 +10,11 @@ The locus list follows the family membership revised on 12 Dec (02:30). Membersh
 
 | role | path | md5 | rows_used |
 |---|---|---|---|
-| family_loci | results/antigen_family/family_loci.tsv | a8c52125971dbb06ae852daa169820b6 | 71 |
+| family_loci | results/antigen_family/family_loci.tsv | 727d6604c099dbf4856345f588d5273f | 71 |
 | family_loci_r1_additions | results/antigen_family/family_loci_r1_additions.tsv | 5d13a74a41fa915c3a2359eb94b0a329 | 22 |
-| family_union_genes | results/antigen_family/family_union_genes.tsv | 2190d06d8a7891254db4d3fda3b2293e | 60 |
+| family_union_genes | config/frozen/family_membership.tsv | sha256:7bdc63ca0a3bf54218b236080d302829cc849079221e7380b14929e89d61e549 (freeze2) | 60 |
 | prerevision_v1 (locus list of the first run; frozen) | results/expression/splice_evidence/loci_v1.tsv | 72ce53ac8a087b6e6a569cb14309b27d | 90 |
-| curated models | results/antigen_family/tsol_curated.gff3 | f4f4bfb5c1f48a8aa29dd0997b1a000e |  |
+| curated models | results/antigen_family/tsol_curated.gff3 | db57f2be2c9d486b5c035e23beddf228 |  |
 | WBPS19 annotation | data/rnaseq/ref/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz | 264bc2e0e3a261a177cbce227cdda328 | 12467 |
 
 Old vs current counts (`old_vs_new_counts.tsv`; v1 tables frozen in `superseded_v1/`):
@@ -710,9 +710,9 @@ ESTs per locus and EST library (`est_support_by_library.tsv` also has spliced ES
   locus_key (contig:start-end; the stable key), strands, window_start/window_end (span incl. all tested models), sources
   (explicit source names: family_loci, family_loci_r1_additions, family_union_genes, prerevision_v1_locus,
   prerevision_v1_WBPS_OAF_gene, prerevision_v1_WBPS_oncA_like_gene), oaf_loci (family_loci.tsv loci), r1_addition_loci,
-  wbps_oaf_genes / wbps_oncA_like_genes (CHANGED meaning: now the current membership of family_union_genes.tsv, class
-  OAF_member or OAF_oncA_mixed / oncA_like or OAF_oncA_mixed; v1: proteome_family_members / proteome_oncA_like before the
-  revision), wbps_noFnIII_genes, union_genes_family_class (gene:family_class), family_class_r1, in_final_OAF_set,
+  wbps_oaf_genes / wbps_oncA_like_genes (CHANGED meaning: now the frozen membership config/frozen/family_membership.tsv
+  (S3-04; module-10 round-1 classes), class OAF_member or OAF_oncA_mixed / oncA_like or OAF_oncA_mixed; v1: the module-10
+  OAF / oncA-like member lists before the revision), wbps_noFnIII_genes, union_genes_family_class (gene:family_class), family_class_r1, in_final_OAF_set,
   in_final_oncA_like_set (family_loci.tsv), r1_additions_family_class, current_OAF_locus, current_oncA_like_locus,
   current_family_classes, in_current_membership, prerevision_only, prerevision_v1_locus_keys,
   prerevision_wbps_oaf_genes, prerevision_wbps_oncA_like_genes, prerevision_only_genes, wbps_models_tested (every WBPS

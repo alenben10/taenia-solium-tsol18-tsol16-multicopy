@@ -1,0 +1,15 @@
+figure_id	check_no	check	status	detail
+GraphicalAbstract	0	lint	PASS	5 finding(s), none an error
+GraphicalAbstract	1	page-size	PASS	170.0 x 60.0 mm, 1 page(s); expected 170.0 x 60.0 mm
+GraphicalAbstract	2	fonts	PASS	GRPFYF+LiberationSans-Bold CID TrueType emb=yes; FALWVH+LiberationSans-BoldItalic CID TrueType emb=yes; DKGWLE+LiberationSans-Italic CID TrueType emb=yes; ELBQNR+LiberationSans CID TrueType emb=yes
+GraphicalAbstract	3	font-sizes	PASS	sizes [8.0]
+GraphicalAbstract	4	raster	PASS	0 image(s)
+GraphicalAbstract	5	alpha	PASS	none below 1
+GraphicalAbstract	6	tiff	PASS	RGB tiff_lzw 600 dpi 4015 x 1417 px (expected width 4016)
+GraphicalAbstract	7	file-size	PASS	all <= 10 MB
+GraphicalAbstract	8	names	FAIL	bad name GraphicalAbstract.pdf; bad name GraphicalAbstract.tif; bad name GraphicalAbstract.svg; bad name GraphicalAbstract.png; stray file GraphicalAbstract_1328x531.png (file names must match Fig(S)<n>.<ext>; previews go to previews/); stray file GraphicalAbstract_920x300.png (file names must match Fig(S)<n>.<ext>; previews go to previews/)
+GraphicalAbstract	9	wording	PASS	54 text lines checked
+GraphicalAbstract	10	numbers	PASS	1 key(s) current
+GraphicalAbstract	11	data-table	PASS	6 input(s) recorded
+GraphicalAbstract	12	min-font	PASS	minimum 8 pt
+GraphicalAbstract	13	collisions	PASS	raster test clean

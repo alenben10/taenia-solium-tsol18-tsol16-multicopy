@@ -1,0 +1,262 @@
+{
+ "figure_id": "FigS903",
+ "script": "workflow/18_figures/tests/demo_sample3.py",
+ "script_sha256": "c1b2ac4344f33c879da6791cc9703a535769e8a05a8e028ec4639c51902053db",
+ "width_mm": 170.0,
+ "height_mm": 215.0,
+ "colour_scale": "FAMILY",
+ "allow_raster": false,
+ "strict": true,
+ "report_only": false,
+ "budget": {
+  "kind": "demo (module gallery; budget recorded, not enforced)",
+  "panels": 3,
+  "gutter_mm": 13.3,
+  "smallest_area_mm": [
+   50.2,
+   7.3
+  ],
+  "words": 64,
+  "max_annotation_words": 8,
+  "counted_texts": [
+   {
+    "text": "split stable in all runs",
+    "words": 5,
+    "kind": "key"
+   },
+   {
+    "text": "Annotated gene models per gene set; 0 = not detected",
+    "words": 8,
+    "kind": "text"
+   },
+   {
+    "text": "Taenia",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "other Taeniidae",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "other cestodes",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "trematodes and monogeneans",
+    "words": 3,
+    "kind": "key"
+   },
+   {
+    "text": "free-living flatworms",
+    "words": 2,
+    "kind": "key"
+   },
+   {
+    "text": "hosts",
+    "words": 1,
+    "kind": "key"
+   },
+   {
+    "text": "18K type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n = 29",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "16K type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n = 12",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "45W type, domain 1",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "n = 46",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "45W type, domain 2",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "n = 125",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "EG95 type",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n = 243",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "OAF, no named type",
+    "words": 4,
+    "kind": "text"
+   },
+   {
+    "text": "n = 301",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "oncA-like FnIII group",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "n = 388",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "undecided",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "n = 5",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "generic FnIII",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "n = 2,194",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "type",
+    "words": 1,
+    "kind": "text"
+   },
+   {
+    "text": "species groups",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "0.5 substitutions per site",
+    "words": 3,
+    "kind": "text"
+   },
+   {
+    "text": "5.36-kb unit",
+    "words": 2,
+    "kind": "text"
+   },
+   {
+    "text": "TSOL18",
+    "words": 1,
+    "kind": "text"
+   }
+  ],
+  "keys": [
+   1,
+   6
+  ]
+ },
+ "compact": [],
+ "profile": "plos",
+ "main_figure": false,
+ "findings": [],
+ "n_errors": 0,
+ "fonts": [
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-Regular.ttf"
+ ],
+ "font_sizes": [
+  8.0,
+  12.0
+ ],
+ "numbers": {},
+ "numbers_tables": {},
+ "declared_numbers": [
+  {
+   "value": 29.0,
+   "source": "tip count of clade 18K type in the tree"
+  },
+  {
+   "value": 12.0,
+   "source": "tip count of clade 16K type in the tree"
+  },
+  {
+   "value": 46.0,
+   "source": "tip count of clade 45W type, domain 1 in the tree"
+  },
+  {
+   "value": 125.0,
+   "source": "tip count of clade 45W type, domain 2 in the tree"
+  },
+  {
+   "value": 243.0,
+   "source": "tip count of clade EG95 type in the tree"
+  },
+  {
+   "value": 301.0,
+   "source": "tip count of clade OAF, no named type in the tree"
+  },
+  {
+   "value": 388.0,
+   "source": "tip count of clade oncA-like FnIII group in the tree"
+  },
+  {
+   "value": 5.0,
+   "source": "tip count of clade undecided in the tree"
+  },
+  {
+   "value": 2194.0,
+   "source": "tip count of clade generic FnIII in the tree"
+  },
+  {
+   "value": 0.5,
+   "source": "tree scale-bar length"
+  },
+  {
+   "value": 5360.0,
+   "source": "unit length (bp) of the synthetic locus"
+  }
+ ],
+ "inputs": [],
+ "files": {
+  "data": "FigS903_data.tsv",
+  "pdf": "FigS903.pdf",
+  "svg": "FigS903.svg",
+  "png": "FigS903.png",
+  "tif": "FigS903.tif"
+ },
+ "data_sha256": "75d926e16258f09a32aff32ff6c3de9739744fa9c8fb0a53812f2ee6506d84c9",
+ "tif_dpi": 600,
+ "previews": {
+  "grey": "previews/FigS903.grey.png",
+  "protan": "previews/FigS903.protan.png",
+  "deutan": "previews/FigS903.deutan.png"
+ },
+ "git_commit": "db8a98946ef9e36cff593257def072e6253fd45b"
+}

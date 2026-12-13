@@ -1,0 +1,68 @@
+--- a/workflow/12_reads/19_depth_common.py	2026-12-12 13:42:58.392066801 -0500
++++ b/workflow/12_reads/19_depth_common.py	2026-12-12 13:42:58.392156358 -0500
+@@ -32,7 +32,20 @@
+ 
+ FAMILY_LOCI = REPO / "results/antigen_family/family_loci.tsv"
+ CURATED_GFF = REPO / "results/antigen_family/tsol_curated.gff3"
+-ONCA = REPO / "results/antigen_family/proteome_oncA_like.tsv"
++# family membership: ONLY through the frozen-membership loader (workflow/lib/family_membership.py, S3-04)
++import sys as _sys  # noqa: E402
++_sys.path.insert(0, str(REPO / "workflow" / "lib"))
++import family_membership as fm  # noqa: E402
++
++
++def onca_frame() -> pd.DataFrame:
++    """oncA-like unit-bearing genes (oncA_like_only + OAF_oncA_mixed), legacy proteome_oncA_like.tsv layout"""
++    return fm.onca_like_frame()
++
++
++def round1_loci(tag: str = "tsol_wbps") -> pd.DataFrame:
++    """round-1 locus list of the freeze (in_OAF / in_oncA_like / r1_status; 88 OAF loci for tsol_wbps)"""
++    return fm.loci(tag)
+ WBPS_GFF = REPO / "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz"
+ BUSCO10 = REPO / "data/assembly_qc/tsol_wbps.metazoa_odb10/metazoa_odb10/full_table.tsv"
+ BUSCO12 = REPO / "data/assembly_qc/tsol_wbps.metazoa_odb12/metazoa_odb12/full_table.tsv"
+--- a/workflow/12_reads/10_targets.py	2026-12-12 13:42:58.393139130 -0500
++++ b/workflow/12_reads/10_targets.py	2026-12-12 13:42:58.393185028 -0500
+@@ -225,7 +225,7 @@
+             m = re.match(r"tsol_wbps_(L\d+)\.t1", a.get("Parent", ""))
+             if m:
+                 cur.setdefault("tsol_wbps:" + m.group(1), []).append((int(f[3]) - 1, int(f[4])))
+-    onca = pd.read_csv(dc.ONCA, sep="\t")
++    onca = dc.onca_frame()
+     onca = onca[onca.tag == "tsol_wbps"].copy()
+ 
+     # all "family-like" spans to exclude from flanks
+--- a/workflow/12_reads/39_family_common.py	2026-12-12 13:42:58.394035840 -0500
++++ b/workflow/12_reads/39_family_common.py	2026-12-12 13:42:58.394080987 -0500
+@@ -30,7 +30,9 @@
+ FAMILY_LOCI = ROOT / "results/antigen_family/family_loci.tsv"
+ CURATED_GFF = ROOT / "results/antigen_family/tsol_curated.gff3"
+ CURATED_FAA = ROOT / "results/antigen_family/tsol_curated.faa"
+-ONCA_TSV = ROOT / "results/antigen_family/proteome_oncA_like.tsv"
++import sys as _sys  # noqa: E402
++_sys.path.insert(0, str(ROOT / "workflow" / "lib"))
++import family_membership as fm  # noqa: E402  (frozen family membership, S3-04)
+ WBPS_GFF = ROOT / "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.annotations.gff3.gz"
+ WBPS_PROT = ROOT / "data/annotation/raw/wbps/taenia_solium.PRJNA170813/taenia_solium.PRJNA170813.WBPS19.protein.fa.gz"
+ TARGETS = RES / "targets.tsv"
+@@ -152,7 +154,7 @@
+ def onca_genes() -> pd.DataFrame:
+     """Union of the current oncA-like list (proteome_oncA_like.tsv, tag tsol_wbps) and the list used
+     for the depth targets (targets.tsv class oncA_like); flags say which list a gene is on."""
+-    cur = pd.read_csv(ONCA_TSV, sep="\t")
++    cur = fm.onca_like_frame()
+     cur = cur[cur.tag == "tsol_wbps"]
+     cur_ids = list(cur.gene_id)
+     t = pd.read_csv(TARGETS, sep="\t", usecols=["target_id", "class", "parent", "feature_type"])
+--- a/workflow/12_reads/12_copy_number.py	2026-12-12 13:42:58.394857343 -0500
++++ b/workflow/12_reads/12_copy_number.py	2026-12-12 13:42:58.394903667 -0500
+@@ -609,7 +609,7 @@
+             elif sf in cn_tab.index:
+                 ass = f"genome_core_loci_total={cn_tab.loc[sf, 'genome_core_loci_total']}"
+             elif gname == "oncA_like":
+-                ass = "18 proteome members (proteome_oncA_like.tsv)"
++                ass = "18 proteome members (frozen membership: oncA_like_only + OAF_oncA_mixed)"
+             S_r = float(np.nansum(r_i))
+             dosage_rows.append(dict(sample_id=run, isolate=meta["isolate"], **{k: LIB.get(run, {}).get(k, "") for k in ("platform", "genotype_group")},
+                                     group=gname, n_assembled_loci=n_ass,

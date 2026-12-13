@@ -1,0 +1,601 @@
+figure	level	rule	artist	message
+Fig1	error	10 capitals	Text 'genome'	axis titles and bold heads are in sentence case with a capital
+Fig1	error	10 capitals	Text 'assembly'	axis titles and bold heads are in sentence case with a capital
+Fig1	error	10 capitals	Text 'reads mapped\nto the assembly'	axis titles and bold heads are in sentence case with a capital
+Fig1	error	9 rotated-heads	Text 'gene set in the census'	45-degree heads 'published antigen se' and 'gene set in the cens' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'family search, gene set'	45-degree heads 'gene set in the cens' and 'family search, gene ' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'family search, genome'	45-degree heads 'family search, gene ' and 'family search, genom' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'positional comparison'	45-degree heads 'family search, genom' and 'positional compariso' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'genomic short reads (runs)'	45-degree heads 'positional compariso' and 'genomic short reads ' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'read counts at variant sites'	45-degree heads 'used for depth' and 'read counts at varia' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'WBPS19 (PRJNA170813)'	45-degree heads 'read counts at varia' and 'WBPS19 (PRJNA170813)' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'GCA_001870725.1'	45-degree heads 'WBPS19 (PRJNA170813)' and 'GCA_001870725.1' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'GCA_002082475.1'	45-degree heads 'GCA_001870725.1' and 'GCA_002082475.1' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	9 rotated-heads	Text 'GCA_002221735.1'	45-degree heads 'GCA_002082475.1' and 'GCA_002221735.1' at a pitch of 4.2 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+Fig1	error	13 min-size	Axes	labelled rows 3.0 mm apart (minimum 3.6 mm)
+Fig1	error	9 raster-ink	Text 'assembly built from the reads'	text touches or crosses non-text ink: 4 px of other colours than #ffffff under its glyphs (at 145, 70 mm)
+Fig1	error	9 raster-text	Text 'Peruvian genotype 1'	glyphs touch or overlap text 'HiSeq paired-end' (at 118, 91 mm)
+Fig2	error	9 overlap	Annotation '29.8 bits: $\\mathit{Mesocestoides\\ corti'	overlaps or touches text 'Units in the component\nholding the proto'
+Fig2	error	1 size	figure	main figure Fig2 is 205 mm high: main figures are at most 180 mm (split the figure)
+Fig2	warning	10 head-statement	Text '45W/Tso31 array\nshared among $\\mathbfit{'	a bold head names the object; it never states a result (6 words)
+Fig2	error	10 capitals	Text 'array of unnamed OAF loci\nshared by $\\ma'	axis titles and bold heads are in sentence case with a capital
+Fig2	warning	10 head-statement	Text 'array of unnamed OAF loci\nshared by $\\ma'	a bold head names the object; it never states a result (10 words)
+Fig2	error	10 capitals	Text 'unnamed OAF and 18K type loci\nshared by '	axis titles and bold heads are in sentence case with a capital
+Fig2	warning	10 head-statement	Text 'unnamed OAF and 18K type loci\nshared by '	a bold head names the object; it never states a result (11 words)
+Fig2	error	8 key-handles	key entry 'non-taeniid units'	the key shows a 'o' marker (face #ffffff, edge #1a1a1a) that the figure does not draw
+Fig2	error	8 key-handles	key entry 'anchor gene'	the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw
+Fig2	error	13 min-size	Axes	x-y data area 87 x 23 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+Fig2	error	13 min-size	Axes	x-y data area 31 x 27 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+Fig2	error	13 min-size	Axes	labelled rows 3.0 mm apart (minimum 3.6 mm)
+Fig2	error	4 marker-shape	Line2D [after removal of 659 contigs (2.5 Mb) of $\mathit{T.\,multiceps}$ sequence]	'v' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+Fig2	error	9 raster-ink	Annotation 'no candidate in 140 kb'	text touches or crosses non-text ink: 160 px of other colours than #ffffff under its glyphs (at 85, 194 mm)
+Fig2	error	9 raster-ink	Annotation 'no candidate in 352 kb'	text touches or crosses non-text ink: 205 px of other colours than #ffffff under its glyphs (at 135, 194 mm)
+Fig2	error	9 raster-text	Annotation '29.8 bits: $\\mathit{Mesocestoides\\ corti'	glyphs touch or overlap text 'Units in the component\nholding the proto' (at 8, 11 mm)
+Fig3	error	9 overlap	Annotation 'unassembled\n0.57 (0.25–1.21)'	overlaps or touches text 'contig_05389, reversed\n1.40 (0.81–2.44)'
+Fig3	error	9 overlap	Annotation 'unassembled\n0.26 (0.07–0.70)'	overlaps or touches text 'contig_05397\n0.64 (0.30–1.30)'
+Fig3	error	1 size	figure	main figure Fig3 is 210 mm high: main figures are at most 180 mm (split the figure)
+Fig3	error	10 focal-species	Text '$\\mathit{T.\\,solium}$\ncontig_01408 (kb)'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+Fig3	error	10 focal-species	Annotation 'homolog of the\n$\\mathit{T.\\,solium}$ fla'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+Fig3	error	10 focal-species	Annotation 'homolog of the\n$\\mathit{T.\\,solium}$ fla'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+Fig3	error	8 key-missing	figure	'divergent, nearest type 18K' is drawn (lighter tint) but has no key entry or direct label (LocusFigure.gene_handles)
+Fig3	error	13 min-size	Axes	depth row 9.8 mm high (minimum 12 mm)
+Fig3	error	13 min-size	Axes	depth row 9.8 mm high (minimum 12 mm)
+Fig3	error	13 min-size	Axes	depth row 9.8 mm high (minimum 12 mm)
+Fig3	error	13 min-size	Axes	depth row 9.8 mm high (minimum 12 mm)
+Fig3	error	13 min-size	Axes	depth row 9.8 mm high (minimum 12 mm)
+Fig3	error	9 margin	figure	non-text ink within 0.5 mm of the page edge (at 169.5, 165.4 mm from the top left)
+Fig3	error	9 margin	Text 'Mexican reference genotype\n454 Titanium'	text within 1.0 mm of the page edge (at 152, 10 mm)
+Fig3	error	9 margin	Text 'GC (%)'	text within 1.0 mm of the page edge (at 2, 73 mm)
+Fig3	error	9 raster-ink	Annotation 'H69Y'	text touches or crosses non-text ink: 18 px of other colours than #ffffff under its glyphs (at 19, 81 mm)
+Fig3	error	9 margin	Annotation 'compatible, not resolved'	text within 1.0 mm of the page edge (at 16, 127 mm)
+Fig3	error	9 margin	Annotation 'fits the junction counts;\nexcluded by re'	text within 1.0 mm of the page edge (at 16, 132 mm)
+Fig3	error	9 raster-ink	Annotation '0 carry the one assembled here'	text touches or crosses non-text ink: 527 px of other colours than #ffffff under its glyphs (at 97, 200 mm)
+Fig3	error	9 margin	Text 'reads per J sequence'	text within 1.0 mm of the page edge (at 14, 197 mm)
+Fig3	error	9 margin	Text 'Position on $\\mathit{T.\\,multiceps}$ LG5'	text within 1.0 mm of the page edge (at 99, 208 mm)
+Fig3	error	9 raster-text	Annotation 'unassembled\n0.26 (0.07–0.70)'	glyphs touch or overlap text 'contig_05397\n0.64 (0.30–1.30)' (at 108, 100 mm)
+Fig3	warning	10 data-wording	column 'track'	"value 'reads typed to a J allele (legend)': allele: ""allele"" in ""reads typed to a J allele (legend)"": write ""paralogous sequence variant"""
+Fig3	warning	10 data-wording	column 'feature'	"value 'J (inner; reads carry the J_arm2 allele here)': allele: ""allele"" in ""J (inner; reads carry the J arm2 allele here)"": write ""paralogous sequence variant"""
+Fig3	warning	10 data-wording	column 'kmer_usable'	"value 'no: 454 homopolymer errors and <= 9x depth': fold_x: ""9x"" in ""no: 454 homopolymer errors and <= 9x depth"": ""x"" alone is not a unit: write ""depth relative to single-copy depth"""
+Fig3	warning	10 data-wording	column 'read_support'	"value 'long reads (PacBio molecules of the assembled isolate)': isolate: ""isolate"" in ""long reads (PacBio molecules of the assembled isolate)"": write ""genotype"" (with accession)"
+Fig5	error	8 key-inside	figure key	the key stands on the data area of an axes
+Fig5	error	4 marker-shape	Line2D [model ends at a contig edge (n = 24)]	'^' marker at the nominal size 3 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+Fig5	error	4 marker-shape	Line2D	'^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+Fig5	error	9 raster-ink	Text '440'	text touches or crosses non-text ink: 9 px of other colours than #ffffff under its glyphs (at 136, 19 mm)
+Fig5	error	9 raster-ink	Text 'no RNA-seq read spans the join'	text touches or crosses non-text ink: 20 px of other colours than #ffffff under its glyphs (at 60, 114 mm)
+Fig5	error	9 raster-ink	Text 'no RNA-seq read spans the join'	text touches or crosses non-text ink: 6 px of other colours than #ffffff under its glyphs (at 60, 128 mm)
+Fig5	error	9 raster-ink	Text '$\\mathit{TSOL16A}$'	text touches or crosses non-text ink: 13 px of other colours than #ffffff under its glyphs (at 45, 137 mm)
+Fig5	error	9 raster-ink	Text '$\\mathit{TSO45}\\text{-}\\mathit{4}$'	text touches or crosses non-text ink: 19 px of other colours than #ffffff under its glyphs (at 58, 137 mm)
+Fig5	error	9 raster-ink	Text '$\\mathit{Tso31}$'	text touches or crosses non-text ink: 8 px of other colours than #ffffff under its glyphs (at 69, 137 mm)
+GraphicalAbstract	error	10 capitals	Text 'genome'	axis titles and bold heads are in sentence case with a capital
+GraphicalAbstract	error	10 capitals	Text 'assembly'	axis titles and bold heads are in sentence case with a capital
+GraphicalAbstract	error	10 capitals	Text 'reads mapped\nto the assembly'	axis titles and bold heads are in sentence case with a capital
+FigS1	warning	10 data-wording	column 'feature'	"value 't-SNE (module 10, 23_unit_clustering.py)': process_word: ""module 10"" in ""t-SNE (module 10, 23 unit clustering.py)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS2	error	10 wording	Text 'margin 10 bits (frozen margin)'	"process_word: ""frozen margin"" in ""margin 10 bits (frozen margin)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS2	error	10 names	Text 'margin 10 bits (frozen margin)'	"names: ""frozen margin"" in ""margin 10 bits (frozen margin)"": write ""rule used in this study / rule floor"" (figstyle.names)"
+FigS2	error	10 wording	Text 'frozen rule: floor 32, margin 10 bits'	"internal_id: ""frozen rule"" in ""frozen rule: floor 32, margin 10 bits"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS2	error	10 wording	Text 'frozen rule: floor 32, margin 10 bits'	"process_word: ""frozen rule"" in ""frozen rule: floor 32, margin 10 bits"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS2	error	10 names	Text 'frozen rule: floor 32, margin 10 bits'	"names: ""frozen rule"" in ""frozen rule: floor 32, margin 10 bits"": write ""rule used in this study / rule floor"" (figstyle.names)"
+FigS2	error	8 key-position	key at 'outside center left'	a key stands below or right of the panel it explains (STYLE_AMENDMENTS 10)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 24 x 15 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	13 min-size	Axes	x-y data area 53 x 33 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS2	error	4 marker-shape	Line2D [$\mathit{Hymenolepis\ microstoma}$ unit]	'^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+FigS2	error	9 margin	Text '$\\mathit{Hymenolepis\\ diminuta}$ (WBPS19'	text within 1.0 mm of the page edge (at 148, 59 mm)
+FigS2	warning	10 data-wording	column 'feature'	"value 'frozen rule': process_word: ""frozen rule"" in ""frozen rule"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS3	error	10 names	Text '45W d2 and Tso31 type'	"names: ""45W d2 and Tso31 type"" in ""45W d2 and Tso31 type"": write ""45W/Tso31 type"" (figstyle.names)"
+FigS3	error	10 names	Text 'EG95 and oncB types'	"names: ""EG95 and oncB types"" in ""EG95 and oncB types"": write ""EG95/oncB type"" (figstyle.names)"
+FigS3	error	10 names	Text '45W d2 and Tso31 types'	"names: ""45W d2 and Tso31 types"" in ""45W d2 and Tso31 types"": write ""45W/Tso31 type"" (figstyle.names)"
+FigS3	error	10 names	Text 'EG95 and oncB types'	"names: ""EG95 and oncB types"" in ""EG95 and oncB types"": write ""EG95/oncB type"" (figstyle.names)"
+FigS3	error	9 overlap	Text 'inter-quartile range of rates'	text leaves the canvas
+FigS3	error	9 overlap	Text 'Taeniidae–Mesocestoididae split'	text leaves the canvas
+FigS3	error	8 key-position	key at 'outside upper center'	a key stands below or right of the panel it explains (STYLE_AMENDMENTS 10)
+FigS3	error	13 min-size	Axes	x-y data area 35 x 22 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS3	error	10 gene-protein	tick labels	italic gene names and roman protein names in one row of labels (one class per row of labels)
+FigS3	error	9 margin	Text 'inter-quartile range of rates'	text within 1.0 mm of the page edge (at 60, 178 mm)
+FigS3	error	9 margin	Text 'Taeniidae–Mesocestoididae split'	text within 1.0 mm of the page edge (at 110, 178 mm)
+FigS4	error	8 key-position	key at 'outside upper center'	a key stands below or right of the panel it explains (STYLE_AMENDMENTS 10)
+FigS4	warning	10 data-wording	column 'group'	"value 'M. corti candidates': genus_abbreviation: ""M. corti"" in ""M. corti candidates"": only Taenia and Echinococcus are abbreviated; write the genus in full"
+FigS5	error	10 wording	Text 'not stable: recovered in\n7 of 7 runs, mi'	"fraction_kn: ""7 of 7"" in ""not stable: recovered in 7 of 7 runs, minimum UFBoot 92"": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac)"
+FigS5	warning	8 key-handles	key entry 'units of a stable bipartition'	the key shows a '<' marker (face #d9d9d9, edge #1a1a1a) that the figure does not draw
+FigS6	error	10 wording	Annotation '$\\mathit{Hymenolepis\\ microstoma}$ HMN_0'	"internal_id: ""HMN_02_pilon"" in ""Hymenolepis microstoma HMN_02_pilon"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Text '45W/Tso31 array (SG001), shared among $\\'	"internal_id: ""SG001"" in ""45W/Tso31 array (SG001), shared among Taenia species"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Annotation '$\\mathit{Hymenolepis\\ microstoma}$ HMN_0'	"internal_id: ""HMN_04_pilon"" in ""Hymenolepis microstoma HMN_04_pilon"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Text 'array of unnamed OAF loci (SG023), share'	"internal_id: ""SG023"" in ""array of unnamed OAF loci (SG023), shared by Taenia and Echinococcus"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Annotation '$\\mathit{Hymenolepis\\ microstoma}$ HMN_0'	"internal_id: ""HMN_01_pilon"" in ""Hymenolepis microstoma HMN_01_pilon"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Text 'unnamed OAF and 18K type loci (SG129), s'	"internal_id: ""SG129"" in ""unnamed OAF and 18K type loci (SG129), shared by Taenia and Echinococcus"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Text '18K type, unnamed OAF loci (SG133); posi'	"internal_id: ""SG133"" in ""18K type, unnamed OAF loci (SG133); positional evidence in T. multiceps only"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Text '16K type loci (SG138–SG140); positional '	"internal_id: ""SG138"" in ""16K type loci (SG138–SG140); positional evidence in T. multiceps only"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Text 'EG95 type loci (SG014–SG015); projection'	"internal_id: ""SG014"" in ""EG95 type loci (SG014–SG015); projection only, no positional evidence"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	error	10 wording	Text 'unnamed OAF loci (SG078); projection onl'	"internal_id: ""SG078"" in ""unnamed OAF loci (SG078); projection only, no positional evidence"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS6	warning	10 head-statement	Text '45W/Tso31 array (SG001), shared among $\\'	a bold head names the object; it never states a result (7 words)
+FigS6	error	10 capitals	Text 'array of unnamed OAF loci (SG023), share'	axis titles and bold heads are in sentence case with a capital
+FigS6	warning	10 head-statement	Text 'array of unnamed OAF loci (SG023), share'	a bold head names the object; it never states a result (11 words)
+FigS6	error	10 capitals	Text 'unnamed OAF and 18K type loci (SG129), s'	axis titles and bold heads are in sentence case with a capital
+FigS6	warning	10 head-statement	Text 'unnamed OAF and 18K type loci (SG129), s'	a bold head names the object; it never states a result (12 words)
+FigS6	warning	10 head-statement	Text '18K type, unnamed OAF loci (SG133); posi'	a bold head names the object; it never states a result (12 words)
+FigS6	warning	10 head-statement	Text '16K type loci (SG138–SG140); positional '	a bold head names the object; it never states a result (10 words)
+FigS6	warning	10 head-statement	Text 'EG95 type loci (SG014–SG015); projection'	a bold head names the object; it never states a result (9 words)
+FigS6	error	10 capitals	Text 'unnamed OAF loci (SG078); projection onl'	axis titles and bold heads are in sentence case with a capital
+FigS6	warning	10 head-statement	Text 'unnamed OAF loci (SG078); projection onl'	a bold head names the object; it never states a result (9 words)
+FigS6	error	8 key-handles	key entry 'anchor gene'	the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw
+FigS6	warning	10 data-wording	column 'freeze_id'	"value 'freeze2': process_word: ""freeze2"" in ""freeze2"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (bracketed, 8 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (bracketed, 11 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (bracketed, 13 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (bracketed, 10 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (bracketed, 9 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (one sided, 5 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (one sided, 9 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (one sided, 10 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS6	warning	10 data-wording	column 'reason'	"value 'no array of the group: module 10 placed an anchor interval (': process_word: ""module 10"" in ""no array of the group: module 10 placed an anchor interval (one sided, 7 anchors)"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS7	warning	10 head-statement	Text '$\\mathbfit{T.\\,solium}$ contigs carrying'	a bold head names the object; it never states a result (5 words)
+FigS7	warning	10 head-statement	Text '$\\mathbfit{T.\\,solium}$ contigs carrying'	a bold head names the object; it never states a result (5 words)
+FigS7	warning	10 head-statement	Text '$\\mathbfit{T.\\,solium}$ contigs carrying'	a bold head names the object; it never states a result (9 words)
+FigS7	error	8 key-handles	key entry 'contig end'	the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw
+FigS7	warning	10 data-wording	column 'freeze_id'	"value 'freeze2': process_word: ""freeze2"" in ""freeze2"": process words are not text for readers (write what the rule is: 'rule used in this study', 'S1 Data')"
+FigS8	error	8 key-missing	figure	'divergent, nearest type Tso31' is drawn (lighter tint) but has no key entry or direct label (LocusFigure.gene_handles)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS8	error	13 min-size	Axes	depth row 9.0 mm high (minimum 12 mm)
+FigS9	error	10 names	Text 'Copies relative to single-copy depth'	"names: ""Copies relative to single-copy depth"" in ""Copies relative to single-copy depth"": write ""Copies per haploid genome / Depth relative to single-copy depth"" (figstyle.names)"
+FigS9	error	10 wording	Text 'L119 (TSO45-type)'	"internal_id: ""L119"" in ""L119 (TSO45-type)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L050 (TSOL18)'	"internal_id: ""L050"" in ""L050 (TSOL18)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L079 (TSOL16)'	"internal_id: ""L079"" in ""L079 (TSOL16)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L011 (TSO45-type)'	"internal_id: ""L011"" in ""L011 (TSO45-type)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L111 (Tso31-like)'	"internal_id: ""L111"" in ""L111 (Tso31-like)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L014 (TSO45-type)'	"internal_id: ""L014"" in ""L014 (TSO45-type)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L047 (TSO45-type)'	"internal_id: ""L047"" in ""L047 (TSO45-type)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L012 (Tso31)'	"internal_id: ""L012"" in ""L012 (Tso31)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L013 (Tso31-like)'	"internal_id: ""L013"" in ""L013 (Tso31-like)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O185 (TSO45-type)'	"internal_id: ""O185"" in ""O185 (TSO45-type)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O188'	"internal_id: ""O188"" in ""O188"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L078'	"internal_id: ""L078"" in ""L078"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L148'	"internal_id: ""L148"" in ""L148"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L098'	"internal_id: ""L098"" in ""L098"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L022'	"internal_id: ""L022"" in ""L022"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L105'	"internal_id: ""L105"" in ""L105"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L106'	"internal_id: ""L106"" in ""L106"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L147'	"internal_id: ""L147"" in ""L147"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L107'	"internal_id: ""L107"" in ""L107"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L080'	"internal_id: ""L080"" in ""L080"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L004'	"internal_id: ""L004"" in ""L004"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L100'	"internal_id: ""L100"" in ""L100"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O159'	"internal_id: ""O159"" in ""O159"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L023'	"internal_id: ""L023"" in ""L023"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L071'	"internal_id: ""L071"" in ""L071"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L065'	"internal_id: ""L065"" in ""L065"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L038'	"internal_id: ""L038"" in ""L038"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O181'	"internal_id: ""O181"" in ""O181"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O178'	"internal_id: ""O178"" in ""O178"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L029'	"internal_id: ""L029"" in ""L029"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L092'	"internal_id: ""L092"" in ""L092"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L130'	"internal_id: ""L130"" in ""L130"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L034'	"internal_id: ""L034"" in ""L034"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O167'	"internal_id: ""O167"" in ""O167"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L064'	"internal_id: ""L064"" in ""L064"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L069'	"internal_id: ""L069"" in ""L069"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L134'	"internal_id: ""L134"" in ""L134"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L046'	"internal_id: ""L046"" in ""L046"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O184'	"internal_id: ""O184"" in ""O184"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L114'	"internal_id: ""L114"" in ""L114"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L062'	"internal_id: ""L062"" in ""L062"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L030'	"internal_id: ""L030"" in ""L030"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O175'	"internal_id: ""O175"" in ""O175"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L033'	"internal_id: ""L033"" in ""L033"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O172 (mixed gene)'	"internal_id: ""O172"" in ""O172 (mixed gene)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L056'	"internal_id: ""L056"" in ""L056"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L084'	"internal_id: ""L084"" in ""L084"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L131'	"internal_id: ""L131"" in ""L131"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L141'	"internal_id: ""L141"" in ""L141"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L104'	"internal_id: ""L104"" in ""L104"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L007'	"internal_id: ""L007"" in ""L007"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L028'	"internal_id: ""L028"" in ""L028"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L093'	"internal_id: ""L093"" in ""L093"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O164'	"internal_id: ""O164"" in ""O164"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L077'	"internal_id: ""L077"" in ""L077"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L066'	"internal_id: ""L066"" in ""L066"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O173'	"internal_id: ""O173"" in ""O173"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L086'	"internal_id: ""L086"" in ""L086"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O156'	"internal_id: ""O156"" in ""O156"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L099'	"internal_id: ""L099"" in ""L099"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L021'	"internal_id: ""L021"" in ""L021"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L083'	"internal_id: ""L083"" in ""L083"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L019'	"internal_id: ""L019"" in ""L019"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 names	Text 'Copies relative to single-copy depth'	"names: ""Copies relative to single-copy depth"" in ""Copies relative to single-copy depth"": write ""Copies per haploid genome / Depth relative to single-copy depth"" (figstyle.names)"
+FigS9	error	10 wording	Text 'L096 (mixed gene)'	"internal_id: ""L096"" in ""L096 (mixed gene)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O158'	"internal_id: ""O158"" in ""O158"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L039'	"internal_id: ""L039"" in ""L039"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L001'	"internal_id: ""L001"" in ""L001"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L108'	"internal_id: ""L108"" in ""L108"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L072'	"internal_id: ""L072"" in ""L072"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O163'	"internal_id: ""O163"" in ""O163"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L112'	"internal_id: ""L112"" in ""L112"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L060'	"internal_id: ""L060"" in ""L060"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L027'	"internal_id: ""L027"" in ""L027"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O155'	"internal_id: ""O155"" in ""O155"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L048'	"internal_id: ""L048"" in ""L048"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L076'	"internal_id: ""L076"" in ""L076"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O170'	"internal_id: ""O170"" in ""O170"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L127'	"internal_id: ""L127"" in ""L127"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L085'	"internal_id: ""L085"" in ""L085"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L052'	"internal_id: ""L052"" in ""L052"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L124'	"internal_id: ""L124"" in ""L124"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L122'	"internal_id: ""L122"" in ""L122"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O162'	"internal_id: ""O162"" in ""O162"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L118'	"internal_id: ""L118"" in ""L118"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L020'	"internal_id: ""L020"" in ""L020"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L018'	"internal_id: ""L018"" in ""L018"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L126'	"internal_id: ""L126"" in ""L126"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L088'	"internal_id: ""L088"" in ""L088"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L150'	"internal_id: ""L150"" in ""L150"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L015'	"internal_id: ""L015"" in ""L015"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L016'	"internal_id: ""L016"" in ""L016"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L115'	"internal_id: ""L115"" in ""L115"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L054'	"internal_id: ""L054"" in ""L054"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L152'	"internal_id: ""L152"" in ""L152"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L087'	"internal_id: ""L087"" in ""L087"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L067'	"internal_id: ""L067"" in ""L067"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L101'	"internal_id: ""L101"" in ""L101"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L091'	"internal_id: ""L091"" in ""L091"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O182'	"internal_id: ""O182"" in ""O182"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O183'	"internal_id: ""O183"" in ""O183"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O177'	"internal_id: ""O177"" in ""O177"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L082'	"internal_id: ""L082"" in ""L082"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L145'	"internal_id: ""L145"" in ""L145"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L053 (mixed gene)'	"internal_id: ""L053"" in ""L053 (mixed gene)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L049'	"internal_id: ""L049"" in ""L049"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L121'	"internal_id: ""L121"" in ""L121"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O169'	"internal_id: ""O169"" in ""O169"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'O166'	"internal_id: ""O166"" in ""O166"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L063'	"internal_id: ""L063"" in ""L063"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L008'	"internal_id: ""L008"" in ""L008"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L074'	"internal_id: ""L074"" in ""L074"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L025'	"internal_id: ""L025"" in ""L025"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L045'	"internal_id: ""L045"" in ""L045"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L113'	"internal_id: ""L113"" in ""L113"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L010'	"internal_id: ""L010"" in ""L010"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L044'	"internal_id: ""L044"" in ""L044"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L003'	"internal_id: ""L003"" in ""L003"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L097 (mixed gene)'	"internal_id: ""L097"" in ""L097 (mixed gene)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L073'	"internal_id: ""L073"" in ""L073"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L043'	"internal_id: ""L043"" in ""L043"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L026'	"internal_id: ""L026"" in ""L026"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L009'	"internal_id: ""L009"" in ""L009"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L042 (mixed gene)'	"internal_id: ""L042"" in ""L042 (mixed gene)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L041'	"internal_id: ""L041"" in ""L041"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L075'	"internal_id: ""L075"" in ""L075"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 wording	Text 'L006'	"internal_id: ""L006"" in ""L006"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS9	error	10 copy-axis	Text 'Copies relative to single-copy depth'	copy-number axis title 'Copies relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'
+FigS9	error	10 capitals	Text 'Named loci (n = 10)'	key entries and row / column labels start in lower case unless they begin with a proper noun or a registered name (data/proper_nouns.tsv)
+FigS9	error	10 copy-axis	Text 'Copies relative to single-copy depth'	copy-number axis title 'Copies relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'
+FigS9	error	13 min-size	Axes	labelled rows 2.7 mm apart (minimum 3.6 mm)
+FigS9	error	13 min-size	Axes	labelled rows 2.7 mm apart (minimum 3.6 mm)
+FigS9	error	10 log-ticks	x axis	7 labelled ticks on a log axis (at most six)
+FigS9	error	10 log-ticks	x axis	log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS9	error	10 log-ticks	x axis	7 labelled ticks on a log axis (at most six)
+FigS9	error	10 log-ticks	x axis	log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS10	error	10 copy-axis	Text 'Fitted depth relative to\nsingle-copy dep'	copy-number axis title 'Fitted depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'
+FigS10	error	10 copy-axis	Text 'Window depth relative to single-copy dep'	copy-number axis title 'Window depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'
+FigS10	error	13 min-size	Axes	labelled rows 3.2 mm apart (minimum 3.6 mm)
+FigS10	error	4 marker-shape	Line2D [gene coding sequences]	's' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+FigS10	error	4 marker-shape	Line2D [family-locus coding sequences]	'^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+FigS11	error	10 wording	Text 'not seen (0 of at least 20 reads)'	"fraction_kn: ""0 of at least 20"" in ""not seen (0 of at least 20 reads)"": read fractions are written k/n without spaces (fs.text.frac / figstyle.names.frac)"
+FigS11	error	10 wording	Text 'TSO45-4-type L011'	"internal_id: ""L011"" in ""TSO45-4-type L011"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS11	error	10 wording	Text 'L014'	"internal_id: ""L014"" in ""L014"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS11	error	10 wording	Text 'L047'	"internal_id: ""L047"" in ""L047"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS11	error	10 wording	Text 'L111'	"internal_id: ""L111"" in ""L111"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS11	error	10 wording	Text 'TSO45-type L119'	"internal_id: ""L119"" in ""TSO45-type L119"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS11	error	9 overlap	Text 'Y133Y'	overlaps or touches text 'Y133H'
+FigS11	error	9 overlap	Text 'Y133H'	overlaps or touches text 'P136P'
+FigS11	error	9 overlap	Text 'P136P'	overlaps or touches text 'D150D'
+FigS11	error	9 overlap	Text 'D150D'	overlaps or touches text 'E152V'
+FigS11	error	9 overlap	Text 'E152V'	overlaps or touches text 'E153D'
+FigS11	error	9 overlap	Text 'E153D'	overlaps or touches text 'T154A'
+FigS11	error	9 overlap	Text 'T154A'	overlaps or touches text '155fs'
+FigS11	error	9 overlap	Text '155fs'	overlaps or touches text 'R155S'
+FigS11	error	9 overlap	Text 'R155S'	overlaps or touches text 'N156S'
+FigS11	error	9 overlap	Text 'N156S'	overlaps or touches text 'N156Y'
+FigS11	error	9 overlap	Text 'N156Y'	overlaps or touches text 'N156D'
+FigS11	error	9 overlap	Text 'N156D'	overlaps or touches text '157fs'
+FigS11	error	9 overlap	Text '157fs'	overlaps or touches text 'A157G'
+FigS11	error	9 overlap	Text 'A157G'	overlaps or touches text 'A157T'
+FigS11	error	9 overlap	Text 'A157T'	overlaps or touches text 'I159V'
+FigS11	error	9 overlap	Text 'I159V'	overlaps or touches text 'L161L'
+FigS11	error	9 overlap	Text 'L161L'	overlaps or touches text 'A166V'
+FigS11	error	9 overlap	Text 'A166V'	overlaps or touches text 'S167S'
+FigS11	error	9 overlap	Text 'S167S'	overlaps or touches text 'S167S′'
+FigS11	error	9 overlap	Text 'S167S′'	overlaps or touches text 'N168K'
+FigS11	error	9 overlap	Text 'N168K'	overlaps or touches text 'A177A'
+FigS11	error	9 overlap	Text 'A177A'	overlaps or touches text 'V179F'
+FigS11	error	9 overlap	Text 'V179F'	overlaps or touches text 'T184I'
+FigS11	error	9 overlap	Text 'T184I'	overlaps or touches text 'P210L'
+FigS11	error	9 overlap	Text 'P210L'	overlaps or touches text 'V68G'
+FigS11	error	9 overlap	Text 'S127S'	overlaps or touches text 'T136I'
+FigS11	error	9 overlap	Text 'T136I'	overlaps or touches text 'E20K'
+FigS11	error	9 overlap	Text 'E20K'	overlaps or touches text 'R24W'
+FigS11	error	9 overlap	Text 'R24W'	overlaps or touches text 'E25K'
+FigS11	error	9 overlap	Text 'E25K'	overlaps or touches text 'L35F'
+FigS11	error	9 overlap	Text 'L35F'	overlaps or touches text 'L37H'
+FigS11	error	9 overlap	Text 'L37H'	overlaps or touches text 'G39V'
+FigS11	error	9 overlap	Text 'G39V'	overlaps or touches text 'P41A'
+FigS11	error	9 overlap	Text 'P41A'	overlaps or touches text 'K45T'
+FigS11	error	9 overlap	Text 'K45T'	overlaps or touches text 'K45E'
+FigS11	error	9 overlap	Text 'K45E'	overlaps or touches text 'D51Y'
+FigS11	error	9 overlap	Text 'D51Y'	overlaps or touches text 'K61N'
+FigS11	error	9 overlap	Text 'K61N'	overlaps or touches text 'S71S'
+FigS11	error	9 overlap	Text 'S71S'	overlaps or touches text 'T78A'
+FigS11	error	9 overlap	Text 'T78A'	overlaps or touches text '81fs'
+FigS11	error	9 overlap	Text '81fs'	overlaps or touches text 'L83H'
+FigS11	error	9 overlap	Text 'L83H'	overlaps or touches text '85fs'
+FigS11	error	9 overlap	Text '85fs'	overlaps or touches text 'Y85H'
+FigS11	error	9 overlap	Text 'Y85H'	overlaps or touches text 'R87S'
+FigS11	error	9 overlap	Text 'R87S'	overlaps or touches text 'A88V'
+FigS11	error	9 overlap	Text 'A88V'	overlaps or touches text 'E91K'
+FigS11	error	9 overlap	Text 'E91K'	overlaps or touches text 'H120Q'
+FigS11	error	9 overlap	Text 'H120Q'	overlaps or touches text 'P122S'
+FigS11	error	9 overlap	Text 'P122S'	overlaps or touches text 'R133Q'
+FigS11	error	9 overlap	Text 'R133Q'	overlaps or touches text 'H139D'
+FigS11	error	10 copy-axis	Text 'Window depth relative to single-copy dep'	copy-number axis title 'Window depth relative to single-copy depth': write 'Copies per haploid genome' or 'Depth relative to single-copy depth'
+FigS11	error	2 line-spacing	Text 'Heterozygous-looking\nsites per kb'	multi-line text at line spacing 1.0 (1.05 only)
+FigS11	error	2 line-spacing	Text 'Mexican\ngenotype A'	multi-line text at line spacing 1.0 (1.05 only)
+FigS11	error	2 line-spacing	Text 'Peruvian\ngenotype 1'	multi-line text at line spacing 1.0 (1.05 only)
+FigS11	error	2 line-spacing	Text 'both\ngenotypes'	multi-line text at line spacing 1.0 (1.05 only)
+FigS11	error	2 line-spacing	Text 'Sites where this genotype is\nhomozygous '	multi-line text at line spacing 1.0 (1.05 only)
+FigS11	error	9 rotated-heads	Text 'Y133H'	45-degree heads 'Y133Y' and 'Y133H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'P136P'	45-degree heads 'Y133H' and 'P136P' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'D150D'	45-degree heads 'P136P' and 'D150D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'E152V'	45-degree heads 'D150D' and 'E152V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'E153D'	45-degree heads 'E152V' and 'E153D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'T154A'	45-degree heads 'E153D' and 'T154A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text '155fs'	45-degree heads 'T154A' and '155fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'R155S'	45-degree heads '155fs' and 'R155S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'N156S'	45-degree heads 'R155S' and 'N156S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'N156Y'	45-degree heads 'N156S' and 'N156Y' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'N156D'	45-degree heads 'N156Y' and 'N156D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text '157fs'	45-degree heads 'N156D' and '157fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'A157G'	45-degree heads '157fs' and 'A157G' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'A157T'	45-degree heads 'A157G' and 'A157T' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'I159V'	45-degree heads 'A157T' and 'I159V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'L161L'	45-degree heads 'I159V' and 'L161L' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'A166V'	45-degree heads 'L161L' and 'A166V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'S167S'	45-degree heads 'A166V' and 'S167S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'S167S′'	45-degree heads 'S167S' and 'S167S′' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'N168K'	45-degree heads 'S167S′' and 'N168K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'A177A'	45-degree heads 'N168K' and 'A177A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'V179F'	45-degree heads 'A177A' and 'V179F' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'T184I'	45-degree heads 'V179F' and 'T184I' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'P210L'	45-degree heads 'T184I' and 'P210L' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'V68G'	45-degree heads 'P210L' and 'V68G' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'T136I'	45-degree heads 'S127S' and 'T136I' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'E20K'	45-degree heads 'T136I' and 'E20K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'R24W'	45-degree heads 'E20K' and 'R24W' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'E25K'	45-degree heads 'R24W' and 'E25K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'L35F'	45-degree heads 'E25K' and 'L35F' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'L37H'	45-degree heads 'L35F' and 'L37H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'G39V'	45-degree heads 'L37H' and 'G39V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'P41A'	45-degree heads 'G39V' and 'P41A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'K45T'	45-degree heads 'P41A' and 'K45T' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'K45E'	45-degree heads 'K45T' and 'K45E' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'D51Y'	45-degree heads 'K45E' and 'D51Y' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'K61N'	45-degree heads 'D51Y' and 'K61N' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'S71S'	45-degree heads 'K61N' and 'S71S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'T78A'	45-degree heads 'S71S' and 'T78A' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text '81fs'	45-degree heads 'T78A' and '81fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'L83H'	45-degree heads '81fs' and 'L83H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text '85fs'	45-degree heads 'L83H' and '85fs' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'Y85H'	45-degree heads '85fs' and 'Y85H' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'R87S'	45-degree heads 'Y85H' and 'R87S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'A88V'	45-degree heads 'R87S' and 'A88V' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'E91K'	45-degree heads 'A88V' and 'E91K' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'H120Q'	45-degree heads 'E91K' and 'H120Q' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'P122S'	45-degree heads 'H120Q' and 'P122S' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'R133Q'	45-degree heads 'P122S' and 'R133Q' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	9 rotated-heads	Text 'H139D'	45-degree heads 'R133Q' and 'H139D' at a pitch of 3.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS11	error	13 min-size	heat map	labelled rows 3.32 mm apart (minimum 3.6 mm)
+FigS11	error	13 min-size	Axes	labelled rows 3.3 mm apart (minimum 3.6 mm)
+FigS11	error	13 min-size	Axes	labelled rows 3.3 mm apart (minimum 3.6 mm)
+FigS11	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS11	error	9 raster-text	Text 'H120Q'	glyphs touch or overlap text 'P122S' (at 130, 194 mm)
+FigS11	error	9 raster-text	Text 'P122S'	glyphs touch or overlap text 'R133Q' (at 133, 194 mm)
+FigS11	error	9 raster-text	Text 'R133Q'	glyphs touch or overlap text 'H139D' (at 136, 194 mm)
+FigS12	error	9 overlap	Text '139'	overlaps or touches text '0'
+FigS12	error	9 overlap	Text '0'	overlaps or touches text '55'
+FigS12	error	9 overlap	Text '55'	overlaps or touches text '102'
+FigS12	error	9 overlap	Text 'outer J sequence'	overlaps or touches text 'inner J, sequence assembled after arm 1'
+FigS12	error	9 overlap	Text 'inner J, sequence assembled after arm 1'	overlaps or touches text 'inner J, sequence assembled at arm 2'
+FigS12	error	9 overlap	Text 'inner J, sequence assembled at arm 2'	overlaps or touches text 'J, sequence not decided'
+FigS12	error	9 overlap	Text '6'	overlaps or touches text '7'
+FigS12	error	9 overlap	Text '7'	overlaps or touches text '0'
+FigS12	error	9 overlap	Text '0'	overlaps or touches text '4'
+FigS12	error	9 overlap	Text '4'	overlaps or touches text '2'
+FigS12	error	9 overlap	Text '2'	overlaps or touches text '2'
+FigS12	error	9 overlap	Text '2'	overlaps or touches text '12'
+FigS12	error	9 overlap	Text '12'	overlaps or touches text '0'
+FigS12	error	9 overlap	Text '0'	overlaps or touches text '0'
+FigS12	error	9 overlap	Text 'outer end: J, partial unit, units'	overlaps or touches text 'inner end: units, J, spacer'
+FigS12	error	9 overlap	Text 'inner end: units, J, spacer'	overlaps or touches text 'whole arm 1, end to end'
+FigS12	error	9 overlap	Text 'whole arm 1, end to end'	overlaps or touches text 'spacer, unique part'
+FigS12	error	9 overlap	Text 'spacer, unique part'	overlaps or touches text 'assembled arm 2 (not read-supported): J,'
+FigS12	error	9 overlap	Text 'assembled arm 2 (not read-supported): J,'	overlaps or touches text 'assembled arm 2 (not read-supported): un'
+FigS12	error	9 overlap	Text 'assembled arm 2 (not read-supported): un'	overlaps or touches text 'beyond gap 2'
+FigS12	error	9 overlap	Text 'beyond gap 2'	overlaps or touches text 'gap 1, either edge'
+FigS12	error	9 overlap	Text 'gap 1, either edge'	overlaps or touches text 'gap 2, either edge'
+FigS12	error	9 overlap	Text 'cut once (16 enzymes)'	overlaps or touches text '$\\mathit{Nhe}$I'
+FigS12	error	9 overlap	Text '$\\mathit{Bsp}$HI'	overlaps or touches text '$\\mathit{Stu}$I'
+FigS12	error	9 overlap	Text '$\\mathit{Hpa}$I'	overlaps or touches text '$\\mathit{Mfe}$I'
+FigS12	error	10 focal-species	Text 'homolog of the $\\mathit{T.\\,solium}$ fla'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,solium}$\nWBPS19 (PRJNA17081'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	10 focal-species	Text '$\\mathit{T.\\,solium}$\nWBPS19 (PRJNA17081'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,solium}$\nGCA_001870725.1'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	10 focal-species	Text '$\\mathit{T.\\,solium}$\nGCA_001870725.1'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,solium}$\nGCA_002082475.1'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	10 focal-species	Text '$\\mathit{T.\\,solium}$\nGCA_002082475.1'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,solium}$\nGCA_002221735.1'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	10 focal-species	Text '$\\mathit{T.\\,solium}$\nGCA_002221735.1'	T. solium is bold italic wherever it stands (fs.species('tsol', bold=True))
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,saginata}$\none scaffold'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,asiatica}$\n4 scaffolds'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,multiceps}$\nLG5, the To18 a'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	2 line-spacing	Text '$\\mathit{T.\\,multiceps}$\nother unit copi'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	2 line-spacing	Text 'most informative\nmolecules\nn = 30'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	2 line-spacing	Text 'one read per\narray-end class\nn = 25'	multi-line text at line spacing 1.0 (1.05 only)
+FigS12	error	8 key-handles	key entry 'end of contig or scaffold'	the key shows a '|' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw
+FigS12	error	8 key-handles	key entry 'scaffold gap'	the key shows a '$//$' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw
+FigS12	error	13 min-size	Axes	x-y data area 30 x 12 mm (minimum 35 mm; fs.compact(ax, reason) for small multiples or an inset)
+FigS12	error	13 min-size	Axes	labelled rows 2.4 mm apart (minimum 3.6 mm)
+FigS12	error	13 min-size	Axes	labelled rows 2.3 mm apart (minimum 3.6 mm)
+FigS12	error	13 min-size	Axes	labelled rows 2.4 mm apart (minimum 3.6 mm)
+FigS12	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS12	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS12	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS12	error	9 raster-text	Text 'assembled arm 2 (not read-supported): J,'	glyphs touch or overlap text 'assembled arm 2 (not read-supported): un' (at 103, 137 mm)
+FigS12	error	9 raster-text	Text 'assembled arm 2 (not read-supported): un'	glyphs touch or overlap text 'beyond gap 2' (at 122, 139 mm)
+FigS12	error	9 raster-text	Text 'beyond gap 2'	glyphs touch or overlap text 'gap 1, either edge' (at 122, 141 mm)
+FigS12	error	9 raster-text	Text '$\\mathit{Bsp}$HI'	glyphs touch or overlap text '$\\mathit{Stu}$I' (at 27, 188 mm)
+FigS12	error	9 raster-text	Text '$\\mathit{Sph}$I'	glyphs touch or overlap text '$\\mathit{Hpa}$I' (at 27, 198 mm)
+FigS12	warning	10 data-wording	column 'segment'	"value 'J (inner; reads carry the J_arm2 allele here)': allele: ""allele"" in ""J (inner; reads carry the J arm2 allele here)"": write ""paralogous sequence variant"""
+FigS13	error	2 line-spacing	Text '18K\nunit'	multi-line text at line spacing 1.0 (1.05 only)
+FigS13	error	2 line-spacing	Text '45W\nd1'	multi-line text at line spacing 1.0 (1.05 only)
+FigS13	error	2 line-spacing	Text '45W\nd2'	multi-line text at line spacing 1.0 (1.05 only)
+FigS13	error	2 line-spacing	Text 'Tso31\nd1'	multi-line text at line spacing 1.0 (1.05 only)
+FigS13	error	2 line-spacing	Text 'Tso31\nd2'	multi-line text at line spacing 1.0 (1.05 only)
+FigS13	error	2 line-spacing	Text 'OAF,\nunnamed'	multi-line text at line spacing 1.0 (1.05 only)
+FigS13	error	2 line-spacing	Text 'oncA-\nlike'	multi-line text at line spacing 1.0 (1.05 only)
+FigS13	error	10 log-ticks	y axis	log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS13	error	10 log-ticks	y axis	log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS13	error	10 log-ticks	y axis	log axis labels ['0.3', '3', '30'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS13	error	4 marker-shape	Line2D [second run (k-mers)]	's' marker at the nominal size 3.5 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+FigS14	error	10 wording	Annotation '$\\mathit{TSOL16A}$, TsM_000130200, L079;'	"internal_id: ""L079"" in ""TSOL16A, TsM_000130200, L079; 16K type"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS14	error	10 wording	Annotation 'TsM_000794200, L014; 45W type'	"internal_id: ""L014"" in ""TsM_000794200, L014; 45W type"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS14	error	10 wording	Annotation 'TsM_001033600, L077; OAF, unnamed'	"internal_id: ""L077"" in ""TsM_001033600, L077; OAF, unnamed"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS14	error	10 names	Text '$\\mathbfit{Taenia\\ solium}$ (WBPS19)'	"names: ""Taenia solium"" in ""Taenia solium (WBPS19)"": figures write the short form (""T. solium"")"
+FigS14	error	10 names	Text '$\\mathbfit{Taenia\\ solium}$ (GenBank ann'	"names: ""Taenia solium"" in ""Taenia solium (GenBank annotation)"": figures write the short form (""T. solium"")"
+FigS14	error	10 names	Text '$\\mathit{Taenia\\ saginata}$'	"names: ""Taenia saginata"" in ""Taenia saginata"": figures write the short form (""T. saginata"")"
+FigS14	error	10 names	Text '$\\mathit{Taenia\\ asiatica}$'	"names: ""Taenia asiatica"" in ""Taenia asiatica"": figures write the short form (""T. asiatica"")"
+FigS14	error	10 names	Text '$\\mathit{Taenia\\ multiceps}$'	"names: ""Taenia multiceps"" in ""Taenia multiceps"": figures write the short form (""T. multiceps"")"
+FigS14	error	10 names	Text '$\\mathit{Echinococcus\\ multilocularis}$'	"names: ""Echinococcus multilocularis"" in ""Echinococcus multilocularis"": figures write the short form (""E. multilocularis"")"
+FigS14	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS14	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS14	error	4 marker-shape	Line2D	'^' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+FigS15	error	10 names	Text 'TPM in a non-cultured cyst library'	"names: ""non-cultured cyst"" in ""TPM in a non-cultured cyst library"": write ""cysticercus, not cultured"" (figstyle.names)"
+FigS15	error	10 names	Text 'chosen K'	"names: ""chosen K"" in ""chosen K"": write ""chosen k"" (figstyle.names)"
+FigS15	error	14 hexagon	density()	gridsize=26 set by the script: the hexagon is 2.2 mm in every figure (drop gridsize=)
+FigS15	error	8 colour-scale	colourbar 'Genes per bin'	colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)
+FigS15	warning	8 key-inside	key in an axes	a key inside an axes: attach it below or right of the panel (fs.key / fs.legend with the panel), or label directly
+FigS15	error	8 colour-scale	colour bar 'Genes per bin'	colour-bar title as an axis label: it stands horizontally above the bar
+FigS15	error	10 log-ticks	x axis	log axis labels ['2', '5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS15	error	9 raster-ink	Text 'spliced-matched'	text touches or crosses non-text ink: 23 px of other colours than #ffffff under its glyphs (at 144, 47 mm)
+FigS16	error	9 overlap	Text 'cysticercus, 6 h in culture, not evagina'	text leaves the canvas
+FigS16	error	9 overlap	Text 'Spearman correlation\nof log2(TPM + 1)'	text leaves the canvas
+FigS16	error	10 capitals	Text 'all runs, n = 33'	axis titles and bold heads are in sentence case with a capital
+FigS16	error	10 capitals	Text 'runs in the order of the rows'	axis titles and bold heads are in sentence case with a capital
+FigS16	error	8 key-handles	key entry 'egg'	the key shows a 'o' marker (face #1a1a1a, edge #1a1a1a) that the figure does not draw
+FigS16	error	8 key-handles	key entry 'metacestode'	the key shows a 's' marker (face #808080, edge #1a1a1a) that the figure does not draw
+FigS16	error	9 margin	Text 'cysticercus, 6 h in culture, not evagina'	text within 1.0 mm of the page edge (at 30, 123 mm)
+FigS16	error	9 margin	Text 'Spearman correlation\nof log2(TPM + 1)'	text within 1.0 mm of the page edge (at 157, 128 mm)
+FigS17	error	10 names	Text 'EG95_1'	"names: ""EG95_1"" in ""EG95_1"": write ""the published name with a hyphen (EG95-1)"" (figstyle.names)"
+FigS17	error	10 names	Text 'EG95_6'	"names: ""EG95_6"" in ""EG95_6"": write ""the published name with a hyphen (EG95-1)"" (figstyle.names)"
+FigS17	error	10 names	Text 'EG95_5'	"names: ""EG95_5"" in ""EG95_5"": write ""the published name with a hyphen (EG95-1)"" (figstyle.names)"
+FigS17	error	10 names	Text 'EG95_4'	"names: ""EG95_4"" in ""EG95_4"": write ""the published name with a hyphen (EG95-1)"" (figstyle.names)"
+FigS17	error	10 names	Text '45W or Tso31 type'	"names: ""45W or Tso31 type"" in ""45W or Tso31 type"": write ""45W/Tso31 type"" (figstyle.names)"
+FigS17	error	9 rotated-heads	Text '16K'	45-degree heads '18K' and '16K' at a pitch of 3.9 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS17	error	9 rotated-heads	Text 'Tso31'	45-degree heads '45W' and 'Tso31' at a pitch of 4.4 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS17	error	8 colour-scale	quantity 'Mean TPM'	3 different colour scales for one quantity in one figure (colourbar 'Mean TPM'): one fs.scale(...) per quantity
+FigS17	error	8 colour-scale	colour bar 'mean tpm'	3 colour bars for one quantity (one bar per quantity per figure)
+FigS17	error	13 min-size	heat map	cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)
+FigS17	error	13 min-size	heat map	cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)
+FigS17	error	13 min-size	heat map	cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)
+FigS17	error	13 min-size	heat map	cells 1.10 mm wide (minimum 2.0 mm: heatmap(wrap=k) or split the figure)
+FigS17	error	9 margin	Text 'T. multiceps'	text within 1.0 mm of the page edge (at 9, 11 mm)
+FigS17	error	9 margin	Text 'T. multiceps'	text within 1.0 mm of the page edge (at 9, 50 mm)
+FigS17	error	9 margin	Text 'E. multilocularis'	text within 1.0 mm of the page edge (at 12, 90 mm)
+FigS17	error	9 margin	Text 'E. granulosus'	text within 1.0 mm of the page edge (at 10, 118 mm)
+FigS19	error	10 wording	Text 'OG0000028'	"internal_id: ""OG0000028"" in ""OG0000028"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000050'	"internal_id: ""OG0000050"" in ""OG0000050"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000088'	"internal_id: ""OG0000088"" in ""OG0000088"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000106'	"internal_id: ""OG0000106"" in ""OG0000106"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000124'	"internal_id: ""OG0000124"" in ""OG0000124"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000157'	"internal_id: ""OG0000157"" in ""OG0000157"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000163'	"internal_id: ""OG0000163"" in ""OG0000163"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000167'	"internal_id: ""OG0000167"" in ""OG0000167"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000177 (OAF)'	"internal_id: ""OG0000177"" in ""OG0000177 (OAF)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000178'	"internal_id: ""OG0000178"" in ""OG0000178"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000179'	"internal_id: ""OG0000179"" in ""OG0000179"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000185'	"internal_id: ""OG0000185"" in ""OG0000185"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000216'	"internal_id: ""OG0000216"" in ""OG0000216"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000220'	"internal_id: ""OG0000220"" in ""OG0000220"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000239'	"internal_id: ""OG0000239"" in ""OG0000239"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000177 (OAF)'	"internal_id: ""OG0000177"" in ""OG0000177 (OAF)"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000028'	"internal_id: ""OG0000028"" in ""OG0000028"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000239'	"internal_id: ""OG0000239"" in ""OG0000239"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000050'	"internal_id: ""OG0000050"" in ""OG0000050"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000167'	"internal_id: ""OG0000167"" in ""OG0000167"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000157'	"internal_id: ""OG0000157"" in ""OG0000157"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000088'	"internal_id: ""OG0000088"" in ""OG0000088"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000106'	"internal_id: ""OG0000106"" in ""OG0000106"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000124'	"internal_id: ""OG0000124"" in ""OG0000124"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000163'	"internal_id: ""OG0000163"" in ""OG0000163"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000178'	"internal_id: ""OG0000178"" in ""OG0000178"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000179'	"internal_id: ""OG0000179"" in ""OG0000179"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000185'	"internal_id: ""OG0000185"" in ""OG0000185"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000216'	"internal_id: ""OG0000216"" in ""OG0000216"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	error	10 wording	Text 'OG0000332'	"internal_id: ""OG0000332"" in ""OG0000332"": internal identifiers are not text for readers (a supplementary figure may print an identifier only if the same-numbered supplementary table uses it: data/supplementary_id_allowlist.tsv)"
+FigS19	warning	8 key-handles	key entry 'other unit, most gene models with\npredicted signal peptide'	the key shows a 'D' marker (face #808080, edge #ffffff) that the figure does not draw
+FigS19	error	13 min-size	Axes	labelled rows 3.2 mm apart (minimum 3.6 mm)
+FigS19	error	13 min-size	Axes	labelled rows 3.2 mm apart (minimum 3.6 mm)
+FigS19	error	13 min-size	Axes	labelled rows 3.2 mm apart (minimum 3.6 mm)
+FigS19	error	10 log-ticks	x axis	log axis labels ['5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS19	error	10 log-ticks	x axis	log axis labels ['5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS19	error	10 log-ticks	x axis	log axis labels ['5', '20', '50'] between decades: decades are labelled, 2 and 5 are unlabelled minor ticks
+FigS19	error	4 marker-shape	Line2D [other unit, most gene models with predicted signal peptide]	'D' marker at the nominal size 4 pt: draw markers through fs.dots / fs.library_style / class marker_kw (size factor per shape for equal ink, A-001)
+FigS20	error	10 names	Text 'TSP1 repeat (2)'	"names: ""TSP1 repeat"" in ""TSP1 repeat (2)"": write ""TSP1-repeat proteins"" (figstyle.names)"
+FigS20	error	10 names	Text 'CUB domain (1)'	"names: ""CUB domain"" in ""CUB domain (1)"": write ""CUB-domain proteins"" (figstyle.names)"
+FigS20	error	10 names	Text 'LDL receptor class A (3)'	"names: ""LDL receptor class A"" in ""LDL receptor class A (3)"": write ""LDL-receptor class A proteins"" (figstyle.names)"
+FigS20	error	10 names	Text 'Ig superfamily (22)'	"names: ""Ig superfamily"" in ""Ig superfamily (22)"": write ""Ig-superfamily proteins"" (figstyle.names)"
+FigS20	error	10 names	Text 'FnIII domain (6)'	"names: ""FnIII domain"" in ""FnIII domain (6)"": write ""FnIII-domain proteins"" (figstyle.names)"
+FigS20	error	8 colour-scale	colourbar 'B: mean TPM'	colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)
+FigS20	error	8 colour-scale	colourbar 'C: mean TPM'	colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)
+FigS20	error	8 colour-scale	colourbar 'D: mean TPM'	colour bars are vertical at the right of the panel group with a horizontal title above (orient='h' is refused)
+FigS20	error	9 rotated-heads	Text 'adhesion GPCRs (1)'	45-degree heads 'integrins (5)' and 'adhesion GPCRs (1)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'claudins (2)'	45-degree heads 'adhesion GPCRs (1)' and 'claudins (2)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'laminins (5)'	45-degree heads 'claudins (2)' and 'laminins (5)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'galectins (2)'	45-degree heads 'laminins (5)' and 'galectins (2)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'C-type lectins (4)'	45-degree heads 'galectins (2)' and 'C-type lectins (4)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'collagens (11)'	45-degree heads 'C-type lectins (4)' and 'collagens (11)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'catenins (4)'	45-degree heads 'collagens (11)' and 'catenins (4)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'vinculin and talin (5)'	45-degree heads 'catenins (4)' and 'vinculin and talin (' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'TSP1 repeat (2)'	45-degree heads 'vinculin and talin (' and 'TSP1 repeat (2)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'CUB domain (1)'	45-degree heads 'TSP1 repeat (2)' and 'CUB domain (1)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'LDL receptor class A (3)'	45-degree heads 'CUB domain (1)' and 'LDL receptor class A' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'Ig superfamily (22)'	45-degree heads 'LDL receptor class A' and 'Ig superfamily (22)' at a pitch of 4.3 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	9 rotated-heads	Text 'FnIII domain (6)'	45-degree heads 'Ig superfamily (22)' and 'FnIII domain (6)' at a pitch of 4.4 mm (minimum 5.1 mm: bracket heads or a turned matrix)
+FigS20	error	8 colour-scale	colour bar 'B: mean TPM'	colour-bar title as an axis label: it stands horizontally above the bar
+FigS20	error	8 colour-scale	colour bar 'C: mean TPM'	colour-bar title as an axis label: it stands horizontally above the bar
+FigS20	error	8 colour-scale	colour bar 'D: mean TPM'	colour-bar title as an axis label: it stands horizontally above the bar
+FigS20	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS20	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS20	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))
+FigS20	warning	11 letters	Axes	a plot with its own tick labels has no panel letter (an inset or sub-plot is a panel: letter it, or fs.subpanel(ax, of=panel))

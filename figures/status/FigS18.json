@@ -1,0 +1,58 @@
+{
+ "product_id": "FigS18",
+ "kind": "figure",
+ "status": "FINAL",
+ "reasons": [],
+ "inputs": [
+  {
+   "name": "expansion_screen_units",
+   "path": "results/orthology/taeniid_expansion_screen_units.tsv",
+   "kind": "tsv",
+   "sha256": "a1f3ac48c586338d642f8272ba7208dca8d57155cdcc363e4a5c5a17361b8610",
+   "mtime": "2026-12-13T10:33:49-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/22_family_agnostic_screen.py"
+  },
+  {
+   "name": "expansion_screen_summary",
+   "path": "results/orthology/taeniid_expansion_screen_focal_summary.tsv",
+   "kind": "tsv",
+   "sha256": "5251964d38936ca8cfe3364109d8a67638695fc18a4c38534e62f96e840ab042",
+   "mtime": "2026-12-13T10:33:50-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/22_family_agnostic_screen.py"
+  },
+  {
+   "name": "expansion_screen_fig",
+   "path": "results/orthology/figures/fig_expansion_screen.data.tsv",
+   "kind": "tsv",
+   "sha256": "6f5bf328251e87c37e75a3deb25c5d861b1bb8c16d995e771932330821e866ee",
+   "mtime": "2026-12-13T10:33:52-05:00",
+   "fresh": true,
+   "stale_reasons": [],
+   "depends_on_freeze": true,
+   "producer": "workflow/09_orthology/23_figures_round1_screens.py"
+  }
+ ],
+ "notes": [],
+ "report_gates": [],
+ "script": "workflow/18_figures/figS_family_screen.py",
+ "time": "2026-12-13T11:19:30-05:00",
+ "freeze_id": "freeze2",
+ "final_freeze_id": "freeze2",
+ "draft_mode": false,
+ "outdir": "figures/final",
+ "outputs": [
+  "figures/final/FigS18.lint.json",
+  "figures/final/FigS18.pdf",
+  "figures/final/FigS18.png",
+  "figures/final/FigS18.svg",
+  "figures/final/FigS18.tif",
+  "figures/final/FigS18_data.tsv"
+ ],
+ "superseded": []
+}
