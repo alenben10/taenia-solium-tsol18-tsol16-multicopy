@@ -1,31 +1,34 @@
-# Citation metadata of the v2 study (review point S3-12). DRAFT FOR THE OWNER - version 2.0.0 is UNRELEASED.
-# Everything marked TODO(owner) must be supplied or confirmed by the repository owner before the release:
-#   * the author list, order, affiliations and e-mail below are copied unchanged from the 2024 CITATION.cff
-#     (git revision db8a989) and have NOT been confirmed for v2 - TODO(owner): confirm or replace;
+# Citation metadata for: Current Taenia solium genomes hide multiple copies of the vaccine antigen genes TSOL18 and TSOL16.
+# Everything marked TODO(owner) must be supplied or confirmed by the repository owner before final release:
+#   * the author list, order, affiliations and e-mail below are provisional - TODO(owner): confirm or replace;
 #   * date-released: add when the release is tagged (TODO(owner));
 #   * DOIs: the software DOI (Zenodo record of the tagged release) and the data DOIs (docs/DEPOSIT_PLAN.md) do not
 #     exist yet - add them as `doi:` / `identifiers:` entries when they do (TODO(owner));
-#   * preferred-citation: the article does not exist yet - replace the stub (TODO(owner)).
-# The 2024 BLASTX pipeline (v1.0.0) keeps its own citation metadata in git history (db8a989:CITATION.cff) and, after
-# the relocation of S3-12, in legacy/2024/CITATION.cff.
+#   * preferred-citation: update journal, year, and DOI once published (TODO(owner)).
+# The superseded 2024 BLASTX pipeline (v1.0.0) keeps its own citation metadata in git history (db8a989:CITATION.cff)
+# and, after relocation, in legacy/2024/CITATION.cff.
 cff-version: 1.2.0
-title: "taenia-solium-adhesome v2: the FnIII-like oncosphere-antigen family (OAF), the oncA-like FnIII group and an adhesion-domain census of Taenia solium from public data"
-message: "If you use this workflow or its data products, please cite it using the metadata from this file (TODO(owner): replace with the article citation once it exists)."
+title: "Current Taenia solium genomes hide multiple copies of the vaccine antigen genes TSOL18 and TSOL16"
+message: "If you use this workflow, notebooks, or data products, please cite this repository using the metadata below."
 type: software
 version: "2.0.0"
 license: MIT
-repository-code: "https://github.com/alenben10/taenia-solium-adhesome"
+repository-code: "https://github.com/alenben10/taenia-solium-tsol18-tsol16-multicopy"
 abstract: >-
-  Gene- and locus-level study of the FnIII-like oncosphere-antigen family (OAF) and the oncA-like FnIII group of
-  the pork tapeworm Taenia solium, with an adhesion-domain census, built only from public genome, transcriptome and
-  protein data. The workflow (workflow/, stage table workflow/stages.tsv) regenerates every quoted number from module
-  outputs (results/integrated/key_numbers.tsv). UNRELEASED DRAFT.
+  Reproducible genomic and transcriptomic analysis demonstrating that public Taenia solium short-read genome
+  assemblies collapse multiple copies of the vaccine antigen genes TSOL18 and TSOL16 into single loci, estimating
+  haploid copy numbers and paralogous versus inter-genotype sequence variation directly from reads, curating
+  splice-supported gene models, characterising stage transcription across taeniids, and defining the FnIII-like
+  oncosphere-antigen family (OAF), oncA-like FnIII group, and genome-wide adhesion-domain census from public data.
 keywords:
   - Taenia solium
+  - TSOL18
+  - TSOL16
   - Taeniidae
   - oncosphere antigens
+  - copy number variation
+  - paralogous sequence variants
   - fibronectin type III
-  - adhesion domains
   - comparative genomics
   - reproducible workflow
 authors:
@@ -53,11 +56,24 @@ authors:
     email: "mirko.zimic@upch.pe"
     affiliation: "Universidad Peruana Cayetano Heredia"
 preferred-citation:
-  # TODO(owner): stub - replace with the article (title, journal, year, DOI) when it exists.
+  # TODO(owner): add journal, year, and DOI once published.
   type: article
-  title: "TODO(owner): title of the v2 article"
+  title: "Current Taenia solium genomes hide multiple copies of the vaccine antigen genes TSOL18 and TSOL16"
   authors:
-    - name: "TODO(owner): article authors"
+    - family-names: Landa
+      given-names: Mishell
+    - family-names: Balta
+      given-names: María B.
+    - family-names: Zimic
+      given-names: Alen
+    - family-names: Sheen
+      given-names: Patricia
+    - family-names: Gilman
+      given-names: Robert H.
+    - family-names: García
+      given-names: Hector H.
+    - family-names: Zimic
+      given-names: Mirko
 references:
   # Data products of this study (Zenodo records proposed in docs/DEPOSIT_PLAN.md; not yet uploaded).
   - type: data

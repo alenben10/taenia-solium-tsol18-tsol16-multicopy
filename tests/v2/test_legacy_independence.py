@@ -124,10 +124,11 @@ def test_legacy_entry_points_carry_superseded_banner():
     for d in ("src", "analysis", "scripts", "notebooks"):
         if not (root / d / "LEGACY.md").exists():
             missing.append(f"{(root / d).relative_to(REPO)}/LEGACY.md")
-    for nb in sorted((root / "notebooks").glob("*.ipynb")):
-        first = json.loads(nb.read_text(encoding="utf-8"))["cells"][0]
+    legacy_nb = root / "notebooks" / "01_taenia_solium_adhesome_pipeline_demo.ipynb"
+    if legacy_nb.exists():
+        first = json.loads(legacy_nb.read_text(encoding="utf-8"))["cells"][0]
         if "SUPERSEDED" not in "".join(first["source"]):
-            missing.append(f"{nb.relative_to(REPO)} (first cell)")
+            missing.append(f"{legacy_nb.relative_to(REPO)} (first cell)")
     for f in ("environment.yml", "requirements.txt", "pyproject.toml"):
         p = root / f
         if p.exists() and "SUPERSEDED" not in p.read_text(encoding="utf-8").splitlines()[0]:

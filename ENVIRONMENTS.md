@@ -1,8 +1,8 @@
-# Environments: where they are (v2) and what the top-level files are (2024)
+# Environments: study workflow (`envs/`) and superseded 2024 pipeline
 
-**The v2 study does not use the top-level `environment.yml`, `requirements.txt` or `pyproject.toml`.**
+**This study does not use the top-level `environment.yml`, `requirements.txt` or `pyproject.toml`.**
 
-## v2 (this study)
+## Study workflow (`envs/`)
 
 Every stage runs in one of the conda environments below; each has a specification (`envs/<env>.yml`) and an explicit
 lock file (`envs/<env>.explicit.txt`, with md5 per package). Index: [`envs/environments.tsv`](envs/environments.tsv)

@@ -1,47 +1,65 @@
-# *Taenia solium*: the FnIII-like oncosphere-antigen family, the oncA-like FnIII group and an adhesion-domain census (v2)
+# Current *Taenia solium* genomes hide multiple copies of the vaccine antigen genes *TSOL18* and *TSOL16*
 
-**Status: revision study, version 2.0.0 UNRELEASED.** Authorship, affiliations, DOIs, funding and acknowledgements
-are not part of this README: TODO(owner) (draft citation metadata in [`CITATION.cff`](CITATION.cff)).
+Reproducible code, data provenance, manuscript source, and figure-replication notebooks for our comparative genomic and transcriptomic analysis of multi-copy vaccine-antigen loci (*TSOL18*, *TSOL16*, *Tso31*, *TSO45*) and the FnIII-like oncosphere-antigen family (OAF) in *Taenia solium* and related taeniids. Authorship, affiliations, DOIs, funding and acknowledgements remain provisional until final journal publication (see [`CITATION.cff`](CITATION.cff)).
 
-## What the study is
+## What the study analyses
 
-A gene- and locus-level study of the pork tapeworm *Taenia solium*, built only from public data (genome assemblies
-and annotations, protein databases, RNA-seq and genomic reads, ESTs and published sequences):
+A gene- and locus-level analysis of the pork tapeworm *Taenia solium* and comparative flatworms, built entirely from public data (genome assemblies and annotations, protein databases, genomic short and long reads, RNA-seq, ESTs, and published antigen sequences):
 
-* the **FnIII-like oncosphere-antigen family (OAF)** of the Taeniidae, which contains the TSOL18, TSOL16 and
-  TSOL45 vaccine antigens: membership, gene models, loci in the assemblies, copy number from read depth, stage
-  expression and comparison across cestodes (`workflow/10_antigen_family`, `12_reads`, `06_expression`,
-  `13_xspecies_expression`, `15_structure`, `11_integration`);
-* the **oncA-like FnIII group**, the second named group of FnIII-like units (membership of both groups: `config/frozen/`);
-* an **adhesion-domain census** of the *T. solium* gene set compared with other flatworms and hosts
-  (`workflow/05_domains`, `08_adhesome`, `09_orthology`, `14_host_interface`).
+* **Collapsed multi-copy vaccine-antigen loci and repeat organisation**: demonstrating that all four public *T. solium* short-read assemblies collapse *TSOL18* and *TSOL16* to single loci, estimating haploid copy numbers from read depth, 25-mers, and split-read junctions (with *Tso31* as a single-copy control), comparing the 5,363-bp 18K repeat unit across *Taenia* species and *T. multiceps* PacBio long reads, and separating paralogous sequence variants (*TSOL18* H69Y, *TSOL16* A/B, *TSO45*) from inter-genotype variation (`workflow/12_reads`, `17_conservation`);
+* **FnIII-like oncosphere-antigen family (OAF) and oncA-like FnIII group**: uniform unit-level classification (`config/frozen/`), phylogenetic distribution across 28 species, simulated divergence detection limits, predicted-structure tests (ESMFold/TM-score), and positional synteny (`workflow/10_antigen_family`, `15_structure`, `17_conservation`, `11_integration`);
+* **Gene-model curation and stage-specific transcription**: splice-supported curation of *T. solium* OAF models (including the 130-aa *TSOL18* model and split genes) and stage-specific transcription across *T. solium* and comparator taeniids (`workflow/11a_gene_models`, `06_expression`, `13_xspecies_expression`);
+* **Genome-wide adhesion-domain census**: comparison of adhesion-domain and host-interface families across flatworms and hosts (`workflow/05_domains`, `08_adhesome`, `09_orthology`, `14_host_interface`).
 
 The genome-wide translated search of four *T. solium* assemblies against a UniProt-derived adhesion protein library
 (`workflow/02_library`, `03_search`, `04_loci`, `07_run`) is a **supplementary resource and methods validation, not a
 core result**. What the study concludes, and with which strength, is written in
 [`results/integrated/SYNTHESIS.md`](results/integrated/SYNTHESIS.md); every number quoted there is a row of
-[`results/integrated/key_numbers.tsv`](results/integrated/key_numbers.tsv). This README quotes no result.
+[`results/integrated/key_numbers.tsv`](results/integrated/key_numbers.tsv). The manuscript draft and compiled PDFs live in [`manuscript/final/`](manuscript/final/).
 
 ## Repository map
 
 | path | content |
 |---|---|
-| [`workflow/`](workflow/) | the v2 workflow: one directory per stage (`00_env` … `15_structure`, `17_conservation`, `18_figures`), most with a `README.md`; stage table [`workflow/stages.tsv`](workflow/stages.tsv); single entry point [`workflow/run_all.sh`](workflow/run_all.sh); shared code [`workflow/lib/`](workflow/lib/); repository tools [`workflow/repo_tools/`](workflow/repo_tools/) |
+| [`notebooks/`](notebooks/) | **interactive Jupyter notebooks replicating every main figure (Fig 1–8, Graphical Abstract) and supplementary figure (Fig S1–S25)** directly from repository data and `workflow/18_figures/` scripts ([`notebooks/README.md`](notebooks/README.md)) |
+| [`workflow/`](workflow/) | the analysis workflow: one directory per stage (`00_env` … `15_structure`, `17_conservation`, `18_figures`), most with a `README.md`; stage table [`workflow/stages.tsv`](workflow/stages.tsv); single entry point [`workflow/run_all.sh`](workflow/run_all.sh); shared code [`workflow/lib/`](workflow/lib/); repository tools [`workflow/repo_tools/`](workflow/repo_tools/) |
 | [`config/`](config/) | study configuration: family definitions (`adhesion_families.tsv`, `host_interface_families.tsv`), machine paths (`paths.yml`, `paths.README.md`), **frozen family membership** ([`config/frozen/`](config/frozen/)) |
 | [`results/`](results/) | module results (`results/<module>/`, each with a `SUMMARY.md`); integrated tables and the synthesis in [`results/integrated/`](results/integrated/) |
 | [`manifests/`](manifests/) | provenance: checksums of every input, run tables, tool versions, the public-data accession table, the deposit manifest |
 | [`envs/`](envs/) | conda environment specifications and explicit locks, external tools ([`ENVIRONMENTS.md`](ENVIRONMENTS.md)) |
 | [`tests/`](tests/) | `tests/v2` (search, loci, synthetic truth set, repository checks); module tests live in `workflow/*/tests` ([`tests/README.md`](tests/README.md)) |
 | [`docs/`](docs/) | [`REPRODUCE.md`](docs/REPRODUCE.md), [`DEPOSIT_PLAN.md`](docs/DEPOSIT_PLAN.md), [`DATA_LICENCES.md`](docs/DATA_LICENCES.md), [`METHODS_STATEMENTS.md`](docs/METHODS_STATEMENTS.md), [`COMMIT_PLAN.md`](docs/COMMIT_PLAN.md), [`LEGACY.md`](docs/LEGACY.md) |
-| `figures/`, `tables/` | manuscript figures and tables (`workflow/18_figures`) |
+| [`figures/`](figures/), [`tables/`](tables/) | manuscript figures and tables (`workflow/18_figures`) |
+| [`manuscript/`](manuscript/) | manuscript sections, build scripts, and final compiled PDFs/DOCX ([`manuscript/final/`](manuscript/final/)) |
 | `data/` | downloaded and derived data (git-ignored except small provenance files; deposit: `docs/DEPOSIT_PLAN.md`) |
 | `reviews/` | review rounds, triage and implementation reports |
 <!-- LEGACY-LOCATION:BEGIN (workflow/repo_tools/relocate_legacy_2024.sh swaps this block) -->
-| `src/`, `analysis/`, `scripts/`, `notebooks/`, `tests/test_*.py`, `environment.yml`, `requirements.txt`, `pyproject.toml` | **superseded 2024 BLASTX pipeline** (v1.0.0), kept for provenance, not used by v2; to be moved to `legacy/2024/` ([`docs/LEGACY.md`](docs/LEGACY.md)) |
+| `src/`, `analysis/`, `scripts/`, `notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb`, `tests/test_*.py`, `environment.yml`, `requirements.txt`, `pyproject.toml` | **superseded 2024 BLASTX pipeline** (v1.0.0), kept for provenance, not used by this study; to be moved to `legacy/2024/` ([`docs/LEGACY.md`](docs/LEGACY.md)) |
 <!-- LEGACY-LOCATION:AFTER
-| [`legacy/2024/`](legacy/2024/) | **superseded 2024 BLASTX pipeline** (v1.0.0), kept for provenance, not used by v2 ([`docs/LEGACY.md`](docs/LEGACY.md)) |
+| [`legacy/2024/`](legacy/2024/) | **superseded 2024 BLASTX pipeline** (v1.0.0), kept for provenance, not used by this study ([`docs/LEGACY.md`](docs/LEGACY.md)) |
 LEGACY-LOCATION:AFTER-END -->
 <!-- LEGACY-LOCATION:END -->
+
+## Replicating the figures (Jupyter notebooks)
+
+Every figure in the paper—all **8 main figures**, the **Graphical Abstract**, and all **25 supplementary figures (Fig S1–S25)**—can be inspected and re-rendered interactively using the Jupyter notebooks in [`notebooks/`](notebooks/README.md):
+
+| Notebook | Figures replicated |
+|---|---|
+| [`Fig1_study_design.ipynb`](notebooks/Fig1_study_design.ipynb) | **Fig 1** (study design, 28-species matrix, *T. solium* material) & **Graphical Abstract** |
+| [`Fig2_tsol18_locus.ipynb`](notebooks/Fig2_tsol18_locus.ipynb) | **Fig 2** (*TSOL18* locus: contigs, read depth, split-read junctions, compatible arrangement) |
+| [`Fig3_18k_unit_species.ipynb`](notebooks/Fig3_18k_unit_species.ipynb) | **Fig 3** (18K unit across *Taenia* species and *T. multiceps* PacBio long reads) |
+| [`Fig4_copy_number_and_variants.ipynb`](notebooks/Fig4_copy_number_and_variants.ipynb) | **Fig 4** (haploid copy numbers, Y69 & TSOL16B paralogous variants, cross-species 18K copies) |
+| [`Fig5_oaf_family_and_limits.ipynb`](notebooks/Fig5_oaf_family_and_limits.ipynb) | **Fig 5** (OAF & oncA-like distribution, simulated divergence recall, *H. microstoma* synteny) |
+| [`Fig6_gene_models.ipynb`](notebooks/Fig6_gene_models.ipynb) | **Fig 6** (curated *TSOL18* & OAF gene models, splice arcs, split genes, evidence classes) |
+| [`Fig7_stage_transcription_tsol.ipynb`](notebooks/Fig7_stage_transcription_tsol.ipynb) | **Fig 7** (*T. solium* egg spliced fragments and stage transcription across 33 RNA-seq libraries) |
+| [`Fig8_stage_transcription_taeniids.ipynb`](notebooks/Fig8_stage_transcription_taeniids.ipynb) | **Fig 8** (stage-specific OAF TPM sums across *T. multiceps*, *E. multilocularis*, *E. granulosus*) |
+| [`FigS01_S10_loci_copy_number_and_variants.ipynb`](notebooks/FigS01_S10_loci_copy_number_and_variants.ipynb) | **Fig S1 – Fig S10** (contigs, depth tracks, GC bias, long reads, all locus copy numbers, collapse, variants) |
+| [`FigS11_S16_family_boundary_structure_and_recall.ipynb`](notebooks/FigS11_S16_family_boundary_structure_and_recall.ipynb) | **Fig S11 – Fig S16** (single-linkage boundary, grid sensitivity, t-SNE, ESMFold/TM-score, stable groups, recall) |
+| [`FigS17_S19_synteny_expansion_and_adhesion_census.ipynb`](notebooks/FigS17_S19_synteny_expansion_and_adhesion_census.ipynb) | **Fig S17 – Fig S19** (synteny arrays, family-agnostic expansion screen, genome-wide adhesion-domain census) |
+| [`FigS20_S25_gene_models_and_expression.ipynb`](notebooks/FigS20_S25_gene_models_and_expression.ipynb) | **Fig S20 – Fig S25** (other gene structures, egg calibration, RNA-seq QC, adhesion & comparator expression) |
+
+Each notebook runs the exact production script from `workflow/18_figures/` into an isolated output directory (`notebooks/_output/`, git-ignored) without overwriting `figures/final/`, displays the freshly rendered figure inline, and checks exact replication of the exported plot data table against `figures/final/Fig*_data.tsv`. Requirements: Python 3 with `numpy`, `pandas`, `scipy`, `matplotlib`, `Pillow`, and `jupyter` (all included in `envs/adhesome.yml` plus Jupyter).
 
 ## Quick start
 
@@ -199,9 +217,9 @@ TODO(owner): the article and the DOIs of the code release and the data records d
 ## The 2024 pipeline (legacy)
 
 <!-- LEGACY-LOCATION:BEGIN (workflow/repo_tools/relocate_legacy_2024.sh swaps this block) -->
-The superseded 2024 BLASTX pipeline (version 1.0.0; `src/`, `analysis/`, `scripts/`, `notebooks/`, `tests/test_*.py`,
+The superseded 2024 BLASTX pipeline (version 1.0.0; `src/`, `analysis/`, `scripts/`, `notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb`, `tests/test_*.py`,
 `tests/conftest.py`, `config/parameters.json`, `data/demo/`, `data/datasets.json`, `data/README.md`, the top-level
-`environment.yml`, `requirements.txt`, `pyproject.toml`) is kept for provenance and is not used by v2. Its README and
+`environment.yml`, `requirements.txt`, `pyproject.toml`) is kept for provenance and is not used by this study. Its README and
 citation metadata are in git history (`git show db8a989:README.md`). It will be moved to `legacy/2024/` by
 `workflow/repo_tools/relocate_legacy_2024.sh` after the owner's approval; its tests run with `make test-legacy`.
 Details: [`docs/LEGACY.md`](docs/LEGACY.md).

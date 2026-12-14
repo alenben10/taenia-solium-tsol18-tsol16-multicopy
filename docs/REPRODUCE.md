@@ -1,4 +1,4 @@
-# Reproducing the v2 study from a clean clone (review points R3-02, R3-03, R3-32)
+# Reproducing the *Taenia solium* multi-copy antigen and OAF analysis from a clean clone
 
 Status 2026-12-12 (round-1 integration): the entry point, the path configuration, the environment locks and the
 deposit plan exist; the machine-path rewrite has been applied to every module except the production-driver directories

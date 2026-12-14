@@ -65,7 +65,9 @@ tracked() { git ls-files --error-unmatch -- "$1" >/dev/null 2>&1; }
 # ---- 1. plan of moves ------------------------------------------------------------------------------------------
 declare -a SRC=() DST=()
 plan() { SRC+=("$1"); DST+=("$2"); }
-for d in src analysis scripts notebooks; do plan "$d" "$DEST/$d"; done
+for d in src analysis scripts; do plan "$d" "$DEST/$d"; done
+plan notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb "$DEST/notebooks/01_taenia_solium_adhesome_pipeline_demo.ipynb"
+plan notebooks/LEGACY.md "$DEST/notebooks/LEGACY.md"
 plan tests/conftest.py "$DEST/tests/conftest.py"
 for f in $(git ls-files -- 'tests/test_*.py' 2>/dev/null) $(cd "$DEST/tests" 2>/dev/null && ls test_*.py 2>/dev/null | sed 's|^|tests/|'); do
     plan "$f" "$DEST/$f"
