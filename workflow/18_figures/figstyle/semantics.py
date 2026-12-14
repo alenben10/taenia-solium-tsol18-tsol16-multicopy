@@ -7,9 +7,12 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field, replace
+from matplotlib.patches import Patch
 
 from . import names as NM
 from . import palette as P
+
+_HAS_HATCHCOLOR = hasattr(Patch, "set_hatchcolor")
 
 INK, N700, N500, N300, N200, N100, WHITE = P.INK, P.N700, P.N500, P.N300, P.N200, P.N100, P.WHITE
 
@@ -162,7 +165,9 @@ class FamilyClass:
         """keyword arguments for a Rectangle/Polygon of this class (cells, swatches, gene boxes)"""
         kw = dict(facecolor=self.colour, edgecolor=self.edge or "none", linewidth=self.edge_lw if self.edge else 0)
         if self.hatch:
-            kw.update(hatch=self.hatch, hatchcolor=N700)
+            kw["hatch"] = self.hatch
+            if _HAS_HATCHCOLOR:
+                kw["hatchcolor"] = N700
         return kw
 
     def marker_kw(self, size: float | None = None) -> dict:
@@ -534,7 +539,9 @@ class Level:
     def patch_kw(self) -> dict:
         kw = dict(facecolor=self.colour, edgecolor=self.edge or "none", linewidth=self.edge_lw if self.edge else 0)
         if self.hatch:
-            kw.update(hatch=self.hatch, hatchcolor=self.hatch_colour or N700)
+            kw["hatch"] = self.hatch
+            if _HAS_HATCHCOLOR:
+                kw["hatchcolor"] = self.hatch_colour or N700
         return kw
 
     def marker_kw(self, size: float | None = None) -> dict:

@@ -6,10 +6,10 @@ These interactive Jupyter notebooks provide a transparent, panel-by-panel walkth
 
 Each notebook corresponds to **one main figure** and breaks it down into **individual panels** (Panel A, Panel B, Panel C, ...). Every notebook:
 
-* declares all analysis parameters, thresholds, library lists, and study colours explicitly at the top so they can be inspected and modified;
-* loads the exact git-tracked result tables directly with `pandas.read_csv(...)`;
-* walks through the filtering, aggregation, and statistical calculations (e.g., GC-corrected relative read depth, exact Clopper-Pearson 95% binomial intervals, frozen OAF counts, coding vs 3′-UTR spliced-read support, and per-type TPM sums);
-* generates **each panel as its own standalone matplotlib plot** directly beneath the code that produces it — with no hidden wrapper functions.
+* imports the actual production module (`workflow/18_figures/fig<N>_*.py`) and `figstyle` engine so every individual panel matches the published manuscript figure **pixel-for-pixel**;
+* prints all production parameters, thresholds, library lists, and layout constants explicitly;
+* runs the exact `data_*()` builders step by step and displays the intermediate DataFrames (e.g., filtered split-read junctions, joint-likelihood intervals, frozen OAF counts, egg spliced-fragment tables, and split/disrupted model proportions);
+* renders **each panel individually** via the exact `draw_*()` and `key_*()` functions without overwriting any files under `figures/final/`.
 
 ## Main Figure Walkthroughs
 
