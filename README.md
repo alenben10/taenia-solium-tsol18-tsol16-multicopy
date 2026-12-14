@@ -21,7 +21,7 @@ core result**. What the study concludes, and with which strength, is written in
 
 | path | content |
 |---|---|
-| [`notebooks/`](notebooks/) | **interactive Jupyter notebooks replicating every main figure (Fig 1–8, Graphical Abstract) and supplementary figure (Fig S1–S25)** directly from repository data and `workflow/18_figures/` scripts ([`notebooks/README.md`](notebooks/README.md)) |
+| [`notebooks/`](notebooks/) | **panel-by-panel Jupyter walkthrough notebooks for Main Figures 1–8**, showing all analysis parameters, source data loading, calculations, and individual panel plots ([`notebooks/README.md`](notebooks/README.md)) |
 | [`workflow/`](workflow/) | the analysis workflow: one directory per stage (`00_env` … `15_structure`, `17_conservation`, `18_figures`), most with a `README.md`; stage table [`workflow/stages.tsv`](workflow/stages.tsv); single entry point [`workflow/run_all.sh`](workflow/run_all.sh); shared code [`workflow/lib/`](workflow/lib/); repository tools [`workflow/repo_tools/`](workflow/repo_tools/) |
 | [`config/`](config/) | study configuration: family definitions (`adhesion_families.tsv`, `host_interface_families.tsv`), machine paths (`paths.yml`, `paths.README.md`), **frozen family membership** ([`config/frozen/`](config/frozen/)) |
 | [`results/`](results/) | module results (`results/<module>/`, each with a `SUMMARY.md`); integrated tables and the synthesis in [`results/integrated/`](results/integrated/) |
@@ -40,26 +40,22 @@ core result**. What the study concludes, and with which strength, is written in
 LEGACY-LOCATION:AFTER-END -->
 <!-- LEGACY-LOCATION:END -->
 
-## Replicating the figures (Jupyter notebooks)
+## Replicating the figures (panel-by-panel Jupyter walkthroughs)
 
-Every figure in the paper—all **8 main figures**, the **Graphical Abstract**, and all **25 supplementary figures (Fig S1–S25)**—can be inspected and re-rendered interactively using the Jupyter notebooks in [`notebooks/`](notebooks/README.md):
+Each of the **8 main figures** has a self-contained Jupyter walkthrough notebook in [`notebooks/`](notebooks/README.md) that explicitly exposes the analysis parameters, loads the git-tracked result tables directly with `pandas`, runs the calculations step by step, and plots **each panel individually** with `matplotlib`:
 
-| Notebook | Figures replicated |
+| Notebook | Individual panels walked through |
 |---|---|
-| [`Fig1_study_design.ipynb`](notebooks/Fig1_study_design.ipynb) | **Fig 1** (study design, 28-species matrix, *T. solium* material) & **Graphical Abstract** |
-| [`Fig2_tsol18_locus.ipynb`](notebooks/Fig2_tsol18_locus.ipynb) | **Fig 2** (*TSOL18* locus: contigs, read depth, split-read junctions, compatible arrangement) |
-| [`Fig3_18k_unit_species.ipynb`](notebooks/Fig3_18k_unit_species.ipynb) | **Fig 3** (18K unit across *Taenia* species and *T. multiceps* PacBio long reads) |
-| [`Fig4_copy_number_and_variants.ipynb`](notebooks/Fig4_copy_number_and_variants.ipynb) | **Fig 4** (haploid copy numbers, Y69 & TSOL16B paralogous variants, cross-species 18K copies) |
-| [`Fig5_oaf_family_and_limits.ipynb`](notebooks/Fig5_oaf_family_and_limits.ipynb) | **Fig 5** (OAF & oncA-like distribution, simulated divergence recall, *H. microstoma* synteny) |
-| [`Fig6_gene_models.ipynb`](notebooks/Fig6_gene_models.ipynb) | **Fig 6** (curated *TSOL18* & OAF gene models, splice arcs, split genes, evidence classes) |
-| [`Fig7_stage_transcription_tsol.ipynb`](notebooks/Fig7_stage_transcription_tsol.ipynb) | **Fig 7** (*T. solium* egg spliced fragments and stage transcription across 33 RNA-seq libraries) |
-| [`Fig8_stage_transcription_taeniids.ipynb`](notebooks/Fig8_stage_transcription_taeniids.ipynb) | **Fig 8** (stage-specific OAF TPM sums across *T. multiceps*, *E. multilocularis*, *E. granulosus*) |
-| [`FigS01_S10_loci_copy_number_and_variants.ipynb`](notebooks/FigS01_S10_loci_copy_number_and_variants.ipynb) | **Fig S1 – Fig S10** (contigs, depth tracks, GC bias, long reads, all locus copy numbers, collapse, variants) |
-| [`FigS11_S16_family_boundary_structure_and_recall.ipynb`](notebooks/FigS11_S16_family_boundary_structure_and_recall.ipynb) | **Fig S11 – Fig S16** (single-linkage boundary, grid sensitivity, t-SNE, ESMFold/TM-score, stable groups, recall) |
-| [`FigS17_S19_synteny_expansion_and_adhesion_census.ipynb`](notebooks/FigS17_S19_synteny_expansion_and_adhesion_census.ipynb) | **Fig S17 – Fig S19** (synteny arrays, family-agnostic expansion screen, genome-wide adhesion-domain census) |
-| [`FigS20_S25_gene_models_and_expression.ipynb`](notebooks/FigS20_S25_gene_models_and_expression.ipynb) | **Fig S20 – Fig S25** (other gene structures, egg calibration, RNA-seq QC, adhesion & comparator expression) |
+| [`Fig1_study_design.ipynb`](notebooks/Fig1_study_design.ipynb) | **Fig 1A–C**: locus-collapse schematic, 28-species evidence matrix, *T. solium* genomic & 33 RNA-seq libraries |
+| [`Fig2_tsol18_locus.ipynb`](notebooks/Fig2_tsol18_locus.ipynb) | **Fig 2A–D**: *TSOL18* contigs across 4 assemblies, read depth & GC on `contig_01408`, split-read junction census, compatible vs excluded arrangements |
+| [`Fig3_18k_unit_species.ipynb`](notebooks/Fig3_18k_unit_species.ipynb) | **Fig 3A–F**: cross-species 18K unit loci, *T. multiceps* LG5 array & dot plot, PacBio junction support, units per read, J-sequence typing & spanning reads |
+| [`Fig4_copy_number_and_variants.ipynb`](notebooks/Fig4_copy_number_and_variants.ipynb) | **Fig 4A–E**: haploid copy numbers & joint CIs, *TSOL18* H69Y & *TSOL16B* Clopper-Pearson intervals, single-copy control, cross-species 18K copies |
+| [`Fig5_oaf_family_and_limits.ipynb`](notebooks/Fig5_oaf_family_and_limits.ipynb) | **Fig 5A–C**: frozen OAF & oncA-like species matrix + BUSCO, simulated-divergence recall & held-out specificity, *H. microstoma* positional synteny |
+| [`Fig6_gene_models.ipynb`](notebooks/Fig6_gene_models.ipynb) | **Fig 6A–C**: curated *TSOL18* vs WBPS19/GenBank splice support & acceptor inset, split *Tsol15* gene across contigs, 42-model evidence tile grid |
+| [`Fig7_stage_transcription_tsol.ipynb`](notebooks/Fig7_stage_transcription_tsol.ipynb) | **Fig 7A–C**: egg coding vs 3′-UTR spliced scatter, egg vs metacestode spliced share, 33-library stage-group spliced support heatmap |
+| [`Fig8_stage_transcription_taeniids.ipynb`](notebooks/Fig8_stage_transcription_taeniids.ipynb) | **Fig 8**: per-type summed TPM heatmap, split/disrupted model counts (`k/n`), and stage profiles across *T. multiceps*, *E. multilocularis*, *E. granulosus* |
 
-Each notebook runs the exact production script from `workflow/18_figures/` into an isolated output directory (`notebooks/_output/`, git-ignored) without overwriting `figures/final/`, displays the freshly rendered figure inline, and checks exact replication of the exported plot data table against `figures/final/Fig*_data.tsv`. Requirements: Python 3 with `numpy`, `pandas`, `scipy`, `matplotlib`, `Pillow`, and `jupyter` (all included in `envs/adhesome.yml` plus Jupyter).
+All 8 notebooks run in ~1–2 seconds each on a fresh clone using standard Python (`numpy`, `pandas`, `scipy`, `matplotlib`, `jupyter`). To regenerate the journal-formatted composite multi-panel PDF/SVG/TIFs (including Supplementary Figures S1–S25 and all tables), run `bash workflow/18_figures/build_all.sh` (see [`figures/README.md`](figures/README.md)).
 
 ## Quick start
 
